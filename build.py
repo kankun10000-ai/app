@@ -55,3 +55,9 @@ open(os.path.join(D, 'dist', 'index.html'), 'w', encoding='utf-8').write(html)
 for f in glob.glob(os.path.join(D, 'src', 'pwa', '*')):
     shutil.copy(f, os.path.join(D, 'dist'))
 print(len(cards), 'cards', len(questions), 'questions ->', os.path.join(D, 'dist', 'index.html'))
+# GitHub Pages 用：dist/ を docs/ にそのまま写す（main ブランチの /docs を公開している）
+docs = os.path.join(D, 'docs')
+if os.path.isdir(docs): shutil.rmtree(docs)
+shutil.copytree(os.path.join(D, 'dist'), docs)
+open(os.path.join(docs, '.nojekyll'), 'w').close()
+print('copied ->', docs)
