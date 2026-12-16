@@ -1,0 +1,739 @@
+[
+ {
+  "id": "DO-01",
+  "unit": "動名詞",
+  "title": "remember to do / ～ing",
+  "level": "基礎",
+  "pattern": "remember to do（忘れずに～する）／ remember ～ing（～したことを覚えている）",
+  "points": [
+   "to do は「これから先のこと」、～ing は「すでにしたこと」を表す。",
+   "remember to do＝忘れずに～する（未来）。命令文や before ～, tomorrow などと相性がよい。",
+   "remember ～ing＝～したことを覚えている（過去）。ago, when I was ～, last ～ などが手がかり。",
+   "過去の受け身の体験は remember being p.p.（～されたことを覚えている）。"
+  ],
+  "examples": [
+   {
+    "en": "Remember to buy some eggs on your way home.",
+    "ja": "帰りに忘れずに卵を買ってきてね。"
+   },
+   {
+    "en": "I remember climbing this hill with my grandfather.",
+    "ja": "祖父とこの丘に登ったことを覚えている。"
+   }
+  ],
+  "steps": [
+   "空所の動作が「これから」か「もう済んだ」かを決める",
+   "時を表す語（tomorrow / before you leave / ago / when I was ～）を探す",
+   "これから→to do、済んだこと→～ing"
+  ],
+  "pitfalls": [
+   "ago や when I was a child があるのに to do を選ぶ。",
+   "「忘れずに～する」の意味で ～ing を選ぶ。"
+  ],
+  "related": [
+   "DO-02",
+   "DO-03",
+   "DO-04"
+  ]
+ },
+ {
+  "id": "DO-02",
+  "unit": "動名詞",
+  "title": "forget to do / ～ing",
+  "level": "基礎",
+  "pattern": "forget to do（～し忘れる）／ forget ～ing（～したことを忘れる）",
+  "points": [
+   "forget to do＝（これからすべきことを）し忘れる。Don't forget to do＝忘れずに～して。",
+   "forget ～ing＝（過去に）～したことを忘れる。never forget ～ing＝～したことを決して忘れない。",
+   "「したのに忘れて、もう一度してしまった」という文脈なら forget ～ing / having p.p.。"
+  ],
+  "examples": [
+   {
+    "en": "Don't forget to turn off the heater.",
+    "ja": "忘れずにヒーターを消してね。"
+   },
+   {
+    "en": "I'll never forget swimming with dolphins in Okinawa.",
+    "ja": "沖縄でイルカと泳いだことを決して忘れない。"
+   }
+  ],
+  "steps": [
+   "「し忘れた（やっていない）」のか「やったことを忘れた」のかを文脈で判断する",
+   "やっていない→to do、やった事実を忘れた→～ing"
+  ],
+  "pitfalls": [
+   "「鍵をかけ忘れて泥棒に入られた」のような文で locking を選ぶ。",
+   "never forget の後は必ず to do だと思い込む。"
+  ],
+  "related": [
+   "DO-01",
+   "DO-07"
+  ]
+ },
+ {
+  "id": "DO-03",
+  "unit": "動名詞",
+  "title": "try to do / ～ing",
+  "level": "基礎",
+  "pattern": "try to do（～しようと努力する）／ try ～ing（試しに～してみる）",
+  "points": [
+   "try to do＝実現しようと努力する。うまくいかなかったこと（but couldn't / in vain）とよく結びつく。",
+   "try ～ing＝（できるかどうかではなく）試しにやってみる。簡単にできる行為の結果を確かめる。",
+   "tried hard / did my best のように「努力」を強調する語があれば to do。"
+  ],
+  "examples": [
+   {
+    "en": "I tried to open the window, but it was stuck.",
+    "ja": "窓を開けようとしたが、引っかかって開かなかった。"
+   },
+   {
+    "en": "Try drinking some tea with ginger for your cold.",
+    "ja": "かぜには、しょうが入りのお茶を飲んでみて。"
+   }
+  ],
+  "steps": [
+   "その動作が「努力が必要なこと」か「やってみるだけのこと」かを考える",
+   "失敗・努力の手がかり（but / in vain / hard）があれば to do"
+  ],
+  "pitfalls": [
+   "試しにやってみる意味なのに to do を選ぶ。",
+   "fall asleep のように自分の意志で試せない動作に ～ing を使う。"
+  ],
+  "related": [
+   "DO-01"
+  ]
+ },
+ {
+  "id": "DO-04",
+  "unit": "動名詞",
+  "title": "regret to do / ～ing",
+  "level": "基礎",
+  "pattern": "regret to do（残念ながら～する）／ regret ～ing（～したことを後悔する）",
+  "points": [
+   "regret to do は tell / inform / say / announce と使い、「残念ながら～します」と悪い知らせを伝える。",
+   "regret ～ing は「（過去に）～したことを後悔する」。having p.p. でもよい。",
+   "「～しなかったことを後悔する」は regret not ～ing。"
+  ],
+  "examples": [
+   {
+    "en": "We regret to say that the concert has been canceled.",
+    "ja": "残念ながら、コンサートは中止になりました。"
+   },
+   {
+    "en": "He regrets eating so much cake last night.",
+    "ja": "彼は昨夜ケーキを食べすぎたことを後悔している。"
+   }
+  ],
+  "steps": [
+   "後ろが tell / inform などの「知らせる」動詞か確認する",
+   "過去の行為への後悔なら ～ing"
+  ],
+  "pitfalls": [
+   "悪い知らせを伝える文で telling / informing を選ぶ。"
+  ],
+  "related": [
+   "DO-01",
+   "DO-05"
+  ]
+ },
+ {
+  "id": "DO-05",
+  "unit": "動名詞",
+  "title": "動名詞の否定",
+  "level": "基礎",
+  "pattern": "not / never＋～ing（not having p.p. / not being p.p.）",
+  "points": [
+   "動名詞を否定する not / never は動名詞の直前に置く。",
+   "完了形なら not having p.p.、受け身なら not being p.p.、完了受け身なら not having been p.p.。",
+   "～ing not や not to ～ing の形はない。前置詞の後に not to do も置けない。"
+  ],
+  "examples": [
+   {
+    "en": "Excuse me for not replying to your message.",
+    "ja": "メッセージに返信しなかったことを許してください。"
+   },
+   {
+    "en": "Not having a car makes life in the countryside difficult.",
+    "ja": "車を持っていないと田舎の生活は大変だ。"
+   }
+  ],
+  "steps": [
+   "否定したいのはどの動作かを確認する",
+   "その動名詞のかたまりの先頭に not / never を置く"
+  ],
+  "pitfalls": [
+   "having not p.p.、being not p.p. のように not を途中に入れる。",
+   "前置詞の後に not to do を置く。"
+  ],
+  "related": [
+   "DO-06",
+   "DO-07"
+  ]
+ },
+ {
+  "id": "DO-06",
+  "unit": "動名詞",
+  "title": "動名詞の受動態（being p.p.）",
+  "level": "基礎",
+  "pattern": "being＋過去分詞（～されること）",
+  "points": [
+   "主語（意味上の主語）が「～される」側なら being p.p.。",
+   "laugh at / talk about / speak to などの群動詞は being laughed at のように前置詞まで残す。",
+   "avoid / enjoy / mind / like などの目的語や、前置詞の後でよく使う。"
+  ],
+  "examples": [
+   {
+    "en": "Nobody enjoys being criticized in public.",
+    "ja": "人前で批判されるのを楽しむ人はいない。"
+   },
+   {
+    "en": "The cat ran away to avoid being caught.",
+    "ja": "その猫は捕まらないように逃げた。"
+   }
+  ],
+  "steps": [
+   "主語と動作の関係が「する」か「される」かを考える",
+   "される側なら being p.p.、群動詞なら前置詞も忘れない"
+  ],
+  "pitfalls": [
+   "される側なのに能動の ～ing を選ぶ。",
+   "being laughed のように群動詞の前置詞を落とす。"
+  ],
+  "related": [
+   "DO-05",
+   "DO-07",
+   "DO-19"
+  ]
+ },
+ {
+  "id": "DO-07",
+  "unit": "動名詞",
+  "title": "完了動名詞（having p.p.）",
+  "level": "基礎",
+  "pattern": "having＋過去分詞（述語動詞より前のこと）",
+  "points": [
+   "文の動詞より前に起きたことをはっきり示すときは having p.p.。",
+   "受け身でしかも前のことなら having been p.p.。",
+   "is proud of / is ashamed of / denies / admits の後で、last year などの過去の語と結びつくことが多い。"
+  ],
+  "examples": [
+   {
+    "en": "She is proud of having won the gold medal.",
+    "ja": "彼女は金メダルを取ったことを誇りにしている。"
+   },
+   {
+    "en": "He admitted having lied to his friends.",
+    "ja": "彼は友人にうそをついたことを認めた。"
+   }
+  ],
+  "steps": [
+   "述語動詞の時と、空所の動作の時を比べる",
+   "前のことなら having p.p.、さらに受け身なら having been p.p."
+  ],
+  "pitfalls": [
+   "能動の having p.p. と受け身の having been p.p. を取り違える。",
+   "deny / admit の後に to have p.p. を置く。"
+  ],
+  "related": [
+   "DO-05",
+   "DO-06"
+  ]
+ },
+ {
+  "id": "DO-08",
+  "unit": "動名詞",
+  "title": "動名詞の意味上の主語",
+  "level": "基礎",
+  "pattern": "所有格 / 目的格＋～ing",
+  "points": [
+   "動名詞の動作をする人が文の主語と違うときは、～ing の前に所有格（口語では目的格）を置く。",
+   "人以外の名詞（the train, the report など）はそのままの形で置く。",
+   "主格（I / he）や節（he wins）を前置詞の後に置くことはできない。",
+   "insist that S (should) do ⇔ insist on 所有格＋～ing のように、that 節を言い換えられる。"
+  ],
+  "examples": [
+   {
+    "en": "Do you mind my using your pen?",
+    "ja": "あなたのペンを使ってもかまいませんか。"
+   },
+   {
+    "en": "I'm sure of the plan succeeding.",
+    "ja": "その計画が成功すると確信している。"
+   }
+  ],
+  "steps": [
+   "～ing の動作をするのはだれかを確かめる",
+   "主語と違えば所有格 / 目的格を前に置く",
+   "前置詞の後に S＋V や主格を置いていないか確認する"
+  ],
+  "pitfalls": [
+   "I opening / he winning のように主格を使う。",
+   "前置詞の後に he wins のような節を置く。"
+  ],
+  "related": [
+   "DO-07",
+   "DO-11"
+  ]
+ },
+ {
+  "id": "DO-09",
+  "unit": "動名詞",
+  "title": "動名詞を目的語・補語にとる動詞",
+  "level": "標準",
+  "pattern": "mind / enjoy / finish / admit / avoid / suggest＋～ing",
+  "points": [
+   "mind, enjoy, finish, avoid, admit, deny, suggest, give up, put off などは動名詞を目的語にとり、不定詞はとらない。",
+   "動名詞は be 動詞の後で補語にもなる（My job is ～ing）。",
+   "「すでに経験していること・現実のこと」を表す動詞が多い。"
+  ],
+  "examples": [
+   {
+    "en": "Have you finished writing your report?",
+    "ja": "レポートを書き終えましたか。"
+   },
+   {
+    "en": "The doctor suggested taking a short rest.",
+    "ja": "医者は少し休むことを提案した。"
+   }
+  ],
+  "steps": [
+   "空所の前の動詞が動名詞だけをとる動詞か確認する",
+   "動名詞をとる動詞なら to do は選ばない"
+  ],
+  "pitfalls": [
+   "suggest to do / enjoy to do のように不定詞を続ける。"
+  ],
+  "related": [
+   "DO-10",
+   "DO-11"
+  ]
+ },
+ {
+  "id": "DO-10",
+  "unit": "動名詞",
+  "title": "Would you mind ～? への応答",
+  "level": "応用",
+  "pattern": "Would you mind ～ing? / Would you mind if I ～? の答え方",
+  "points": [
+   "mind は「いやがる」。Would you mind ～? は「～するのはいやですか」とたずねている。",
+   "引き受ける（いやではない）ときは Not at all. / Of course not. / Certainly not. / No, not at all.",
+   "断る（いやだ）ときは I'm afraid I do. / I'd rather you didn't. などで、Yes 側の答えになる。"
+  ],
+  "examples": [
+   {
+    "en": "\"Would you mind waiting a moment?\" \"Not at all.\"",
+    "ja": "「少し待っていただけますか」「いいですよ」"
+   },
+   {
+    "en": "\"Do you mind if I sit here?\" \"Of course not.\"",
+    "ja": "「ここに座ってもいいですか」「もちろんどうぞ」"
+   }
+  ],
+  "steps": [
+   "mind＝いやがる、と置き換えて質問を読む",
+   "後ろの発言（Go ahead. など）が承諾か拒否かを見る",
+   "承諾なら否定の答え、拒否なら肯定の答え"
+  ],
+  "pitfalls": [
+   "日本語の「はい、どうぞ」につられて Yes を選ぶ。"
+  ],
+  "related": [
+   "DO-09"
+  ]
+ },
+ {
+  "id": "DO-11",
+  "unit": "動名詞",
+  "title": "前置詞＋動名詞",
+  "level": "標準",
+  "pattern": "前置詞（for / of / about / instead of など）＋～ing",
+  "points": [
+   "前置詞の後に動詞を置くときは必ず動名詞にする（原形・to do は不可）。",
+   "thank A for ～ing / blame A for ～ing / accuse A of ～ing / praise A for ～ing。",
+   "be ashamed of / be afraid of / How about ～ing? / for the purpose of ～ing。"
+  ],
+  "examples": [
+   {
+    "en": "Thank you for helping me with my homework.",
+    "ja": "宿題を手伝ってくれてありがとう。"
+   },
+   {
+    "en": "How about having lunch in the park?",
+    "ja": "公園でお昼を食べるのはどう？"
+   }
+  ],
+  "steps": [
+   "空所の直前が前置詞か確認する",
+   "前置詞なら ～ing（否定・受け身・完了の形にも注意）"
+  ],
+  "pitfalls": [
+   "前置詞の後に to do や原形を置く。"
+  ],
+  "related": [
+   "DO-08",
+   "DO-12"
+  ]
+ },
+ {
+  "id": "DO-12",
+  "unit": "動名詞",
+  "title": "to が前置詞の慣用表現",
+  "level": "基礎",
+  "pattern": "look forward to / object to / What do you say to / When it comes to / with a view to など＋～ing",
+  "points": [
+   "これらの to は前置詞なので、後ろは名詞か動名詞。原形は置けない。",
+   "look forward to ～ing（～を楽しみに待つ）、object to ～ing（～に反対する）、What do you say to ～ing?（～しませんか）。",
+   "When it comes to ～ing（～のことになると）、with a view to ～ing（～する目的で）、devote oneself to / be dedicated to ～ing（～に打ち込む）。",
+   "ほかに in addition to, contribute to, come close to, be opposed to など。"
+  ],
+  "examples": [
+   {
+    "en": "I'm looking forward to meeting your family.",
+    "ja": "あなたの家族に会えるのを楽しみにしている。"
+   },
+   {
+    "en": "When it comes to drawing, Mika is the best in our class.",
+    "ja": "絵を描くことになると、ミカがクラスで一番だ。"
+   }
+  ],
+  "steps": [
+   "to の前の語句がこのグループの表現かを確認する",
+   "このグループなら to の後は ～ing（受け身なら being p.p.）"
+  ],
+  "pitfalls": [
+   "to を不定詞の to と思って原形を選ぶ（最も多いミス）。"
+  ],
+  "related": [
+   "DO-11",
+   "DO-22"
+  ]
+ },
+ {
+  "id": "DO-13",
+  "unit": "動名詞",
+  "title": "There is no ～ing",
+  "level": "基礎",
+  "pattern": "There is no ～ing＝～することはできない",
+  "points": [
+   "There is no ～ing は It is impossible to do と同じ意味。",
+   "There is no knowing / telling（わからない）、There is no denying（否定できない）がよく出る。",
+   "no の後に to do は置かない。"
+  ],
+  "examples": [
+   {
+    "en": "There is no telling what she will say next.",
+    "ja": "彼女が次に何を言うかはわからない。"
+   },
+   {
+    "en": "There is no denying that the town has changed.",
+    "ja": "その町が変わったことは否定できない。"
+   }
+  ],
+  "steps": [
+   "There is no の直後に動詞が来ているか確認する",
+   "動詞なら ～ing にする（to do・原形は不可）"
+  ],
+  "pitfalls": [
+   "There is no to do / There is no know の形を選ぶ。"
+  ],
+  "related": [
+   "DO-21"
+  ]
+ },
+ {
+  "id": "DO-14",
+  "unit": "動名詞",
+  "title": "cannot help ～ing / cannot but do",
+  "level": "基礎",
+  "pattern": "cannot help ～ing＝cannot but＋原形＝～せずにはいられない",
+  "points": [
+   "cannot help ～ing の help は「避ける」の意味。後ろは動名詞。",
+   "cannot but の後は動詞の原形（but は「～以外」）。",
+   "受け身なら cannot help being p.p.（～されずにはいられない）。"
+  ],
+  "examples": [
+   {
+    "en": "I couldn't help smiling when I saw the puppy.",
+    "ja": "その子犬を見て思わずほほえんだ。"
+   },
+   {
+    "en": "We cannot but respect his honesty.",
+    "ja": "彼の正直さを尊敬せずにはいられない。"
+   }
+  ],
+  "steps": [
+   "help の後か but の後かを見る",
+   "help→～ing、but→原形"
+  ],
+  "pitfalls": [
+   "cannot but の後に ～ing や to do を置く。",
+   "cannot help の後に to do を置く。"
+  ],
+  "related": [
+   "DO-09"
+  ]
+ },
+ {
+  "id": "DO-15",
+  "unit": "動名詞",
+  "title": "feel like ～ing",
+  "level": "基礎",
+  "pattern": "feel like ～ing＝～したい気がする",
+  "points": [
+   "feel like の like は前置詞なので後ろは動名詞。",
+   "否定文 don't feel like ～ing（～する気になれない）でよく使う。",
+   "would like to do（～したい）との混同に注意。"
+  ],
+  "examples": [
+   {
+    "en": "I feel like eating pizza tonight.",
+    "ja": "今夜はピザが食べたい気分だ。"
+   },
+   {
+    "en": "He didn't feel like studying after the game.",
+    "ja": "試合の後、彼は勉強する気になれなかった。"
+   }
+  ],
+  "steps": [
+   "feel like の like が前置詞であることを確認する",
+   "後ろの動詞は ～ing にする（would like to do と区別）"
+  ],
+  "pitfalls": [
+   "would like to do と混ぜて feel like to do とする。"
+  ],
+  "related": [
+   "DO-11"
+  ]
+ },
+ {
+  "id": "DO-16",
+  "unit": "動名詞",
+  "title": "on ～ing / in ～ing",
+  "level": "基礎",
+  "pattern": "On ～ing, S V（～するとすぐに）／ in ～ing（～する際に）",
+  "points": [
+   "On ～ing＝As soon as S V（～するとすぐに）。",
+   "in ～ing＝when S V（～するときに・～する際に）。",
+   "～ing の意味上の主語は主節の主語と同じでなければならない。"
+  ],
+  "examples": [
+   {
+    "en": "On entering the room, he turned on the light.",
+    "ja": "部屋に入るとすぐ、彼は明かりをつけた。"
+   },
+   {
+    "en": "Be polite in speaking to older people.",
+    "ja": "年上の人と話すときは礼儀正しくしなさい。"
+   }
+  ],
+  "steps": [
+   "「～するとすぐ」なら On、「～する際に」なら in",
+   "主節の主語が ～ing の動作をする人と同じか確認する"
+  ],
+  "pitfalls": [
+   "On の後に原形や過去分詞を置く。",
+   "主節の主語が ～ing の動作主と違う文を選ぶ。"
+  ],
+  "related": [
+   "DO-11"
+  ]
+ },
+ {
+  "id": "DO-17",
+  "unit": "動名詞",
+  "title": "O＋前置詞＋動名詞（prevent from / talk into）",
+  "level": "基礎",
+  "pattern": "prevent / keep / stop O from ～ing／talk O into ～ing／talk O out of ～ing",
+  "points": [
+   "prevent O from ～ing＝O が～するのを妨げる（O can't ～ に言い換えられる）。受け身は be prevented from ～ing。",
+   "talk O into ～ing＝O を説得して～させる。",
+   "talk O out of ～ing＝O を説得して～するのをやめさせる。"
+  ],
+  "examples": [
+   {
+    "en": "The fog prevented the ferry from leaving the port.",
+    "ja": "霧のためフェリーは港を出られなかった。"
+   },
+   {
+    "en": "She talked her brother into joining the choir.",
+    "ja": "彼女は弟を説得して合唱団に入らせた。"
+   }
+  ],
+  "steps": [
+   "動詞が prevent 型か talk 型かを見る",
+   "talk なら「させる」→into、「やめさせる」→out of",
+   "前置詞の後は ～ing"
+  ],
+  "pitfalls": [
+   "prevent O to do とする。",
+   "talk O into と talk O out of を逆にする。"
+  ],
+  "related": [
+   "DO-11"
+  ]
+ },
+ {
+  "id": "DO-18",
+  "unit": "動名詞",
+  "title": "without ～ing / It goes without saying",
+  "level": "基礎",
+  "pattern": "without ～ing（～せずに）／ It goes without saying that ～（～は言うまでもない）",
+  "points": [
+   "without は前置詞なので後ろは動名詞（受け身なら without being p.p.）。",
+   "It goes without saying that ～＝～は言うまでもない（Needless to say, ～）。"
+  ],
+  "examples": [
+   {
+    "en": "She went to bed without brushing her teeth.",
+    "ja": "彼女は歯をみがかずに寝た。"
+   },
+   {
+    "en": "It goes without saying that safety comes first.",
+    "ja": "安全が第一なのは言うまでもない。"
+   }
+  ],
+  "steps": [
+   "without の後の動詞は ～ing にする",
+   "「言うまでもない」は It goes without saying で固定"
+  ],
+  "pitfalls": [
+   "without の後に原形や to do を置く。",
+   "It goes with saying のように前置詞を変える。"
+  ],
+  "related": [
+   "DO-11"
+  ]
+ },
+ {
+  "id": "DO-19",
+  "unit": "動名詞",
+  "title": "be worth ～ing / need ～ing",
+  "level": "基礎",
+  "pattern": "S is worth ～ing（～する価値がある）／ S need(s) ～ing（～される必要がある）",
+  "points": [
+   "be worth ～ing は能動形で「～される価値がある」。主語が ～ing の意味上の目的語なので、後ろに it などを重ねない。",
+   "think about / listen to のような群動詞は前置詞を残す（worth thinking about）。",
+   "need ～ing＝need to be p.p.（～される必要がある）。need to do だと主語が自分でする意味になる。"
+  ],
+  "examples": [
+   {
+    "en": "This dictionary is worth buying.",
+    "ja": "この辞書は買う価値がある。"
+   },
+   {
+    "en": "The curtains need washing.",
+    "ja": "カーテンは洗う必要がある。"
+   }
+  ],
+  "steps": [
+   "主語が ～ing の動作を「される」側か確認する",
+   "worth / need の後は能動の ～ing、目的語は重ねない"
+  ],
+  "pitfalls": [
+   "worth reading it のように目的語を重ねる。",
+   "need to repair（主語が修理する意味になる）を選ぶ。"
+  ],
+  "related": [
+   "DO-06"
+  ]
+ },
+ {
+  "id": "DO-20",
+  "unit": "動名詞",
+  "title": "spend / have difficulty / be busy ～ing",
+  "level": "基礎",
+  "pattern": "spend 時間・お金 (in) ～ing／have difficulty [trouble / a hard time] (in) ～ing／be busy (in) ～ing",
+  "points": [
+   "spend＋時間・お金＋～ing＝～して時間・お金を使う。",
+   "have difficulty / trouble / a hard time (in) ～ing＝～するのに苦労する。",
+   "be busy (in) ～ing＝～するのに忙しい。いずれも to do は使わない。"
+  ],
+  "examples": [
+   {
+    "en": "He spent two hours fixing his bike.",
+    "ja": "彼は自転車の修理に2時間を費やした。"
+   },
+   {
+    "en": "I had trouble understanding the lecture.",
+    "ja": "講義を理解するのに苦労した。"
+   }
+  ],
+  "steps": [
+   "spend＋時間・お金、have difficulty / trouble / a hard time、be busy の形を見つける",
+   "その後ろの動詞は ～ing にする（to do は不可）"
+  ],
+  "pitfalls": [
+   "have difficulty to do / be busy to do とする。"
+  ],
+  "related": [
+   "DO-11"
+  ]
+ },
+ {
+  "id": "DO-21",
+  "unit": "動名詞",
+  "title": "その他の動名詞慣用表現",
+  "level": "基礎",
+  "pattern": "far from ～ing / above ～ing / of one's own ～ing / There is no sense in ～ing / It is no use ～ing",
+  "points": [
+   "far from ～ing＝決して～ではない・～するどころか。",
+   "above ～ing＝～するようなことはしない（人柄が上）。",
+   "名詞＋of one's own ～ing＝自分で～した名詞。",
+   "There is no sense in ～ing / It is no use ～ing＝～してもむだだ。"
+  ],
+  "examples": [
+   {
+    "en": "The test was far from being easy.",
+    "ja": "そのテストは決して簡単ではなかった。"
+   },
+   {
+    "en": "It is no use crying about it now.",
+    "ja": "今さらそのことで泣いてもむだだ。"
+   }
+  ],
+  "steps": [
+   "far from / above / of one's own / no sense in / no use などのかたまりを見つける",
+   "その後ろの動詞は ～ing にする"
+  ],
+  "pitfalls": [
+   "above と beyond を取り違える。",
+   "It is no use の後に to do を置く。"
+  ],
+  "related": [
+   "DO-13"
+  ]
+ },
+ {
+  "id": "DO-22",
+  "unit": "動名詞",
+  "title": "be used to ～ing / used to do",
+  "level": "基礎",
+  "pattern": "be [get] used to ～ing（～に慣れている［慣れる］）／ used to do（以前は～した）／ be used to do（～するのに使われる）",
+  "points": [
+   "be used to ～ing＝～するのに慣れている。to は前置詞。be accustomed to ～ing も同じ意味。",
+   "used to do＝以前はよく～した・以前は～だった（今はちがう）。",
+   "be used to do＝～するのに使われる（use の受け身＋不定詞）。主語は道具など。"
+  ],
+  "examples": [
+   {
+    "en": "I'm used to walking long distances.",
+    "ja": "長い距離を歩くのには慣れている。"
+   },
+   {
+    "en": "There used to be a bakery on this corner.",
+    "ja": "以前はこの角にパン屋があった。"
+   }
+  ],
+  "steps": [
+   "be 動詞（get）があるか、主語が人か物かを見る",
+   "人＋be used to→～ing、物＋be used to→原形、be なし used to→原形"
+  ],
+  "pitfalls": [
+   "be used to の後に原形を置く。",
+   "used to の後に ～ing を置く。"
+  ],
+  "related": [
+   "DO-12"
+  ]
+ }
+]

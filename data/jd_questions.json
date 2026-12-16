@@ -1,0 +1,2072 @@
+[
+ {
+  "id": "JD-K-001",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "JD-01",
+  "type": "空所補充",
+  "stem": "Emma has been running for two hours. She ( ) be very tired now.",
+  "choices": [
+   "can't",
+   "need",
+   "must",
+   "shall"
+  ],
+  "answer": "must",
+  "ja": "エマは2時間走り続けている。今はとても疲れているに違いない。",
+  "why": "2時間走り続けたという根拠から「～に違いない」と推量しているので must。",
+  "wrong": {
+   "can't": "「疲れているはずがない」となり、2時間走ったという根拠と逆の推量になる。",
+   "need": "助動詞の need は肯定文では使えず、推量の意味もない。",
+   "shall": "shall には「～に違いない」という推量の意味はない。"
+  }
+ },
+ {
+  "id": "JD-K-002",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "JD-02",
+  "type": "空所補充",
+  "stem": "There are footprints in the snow outside. Someone ( ) the garden last night.",
+  "choices": [
+   "must enter",
+   "must have entered",
+   "can't have entered",
+   "has to enter"
+  ],
+  "answer": "must have entered",
+  "ja": "外の雪に足跡がある。昨夜誰かが庭に入ったに違いない。",
+  "why": "昨夜（過去）の出来事を、雪の足跡を根拠に推量しているので must have p.p.。",
+  "wrong": {
+   "must enter": "must＋原形は現在・未来についての推量か義務で、last night（過去）と合わない。",
+   "can't have entered": "「入ったはずがない」となり、足跡があるという根拠と逆になる。",
+   "has to enter": "has to は「～しなければならない」という義務で、過去の推量を表せない。"
+  }
+ },
+ {
+  "id": "JD-K-003",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "JD-02",
+  "type": "空所補充",
+  "stem": "Ken isn't answering his phone. He ( ) it at home.",
+  "choices": [
+   "may leave",
+   "may have left",
+   "must leave",
+   "has to leave"
+  ],
+  "answer": "may have left",
+  "ja": "ケンが電話に出ない。家に置いてきたのかもしれない。",
+  "why": "置いてきたのは過去のことで、「～したかもしれない」と推量しているので may have p.p.。",
+  "wrong": {
+   "may leave": "may＋原形はこれからのことの推量になり、すでに置いてきた状況に合わない。",
+   "must leave": "must＋原形は現在の推量か義務で、過去の行為を表せない。",
+   "has to leave": "has to は義務の意味で、過去の推量にならない。"
+  }
+ },
+ {
+  "id": "JD-K-004",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "JD-04",
+  "type": "空所補充",
+  "stem": "The museum reopens next month, so we ( ) wait a few more weeks.",
+  "choices": [
+   "will have to",
+   "will must",
+   "must will",
+   "have to will"
+  ],
+  "answer": "will have to",
+  "ja": "博物館は来月再開するので、あと数週間待たなければならないだろう。",
+  "why": "must には未来形がないので、未来の義務は will have to で表す。",
+  "wrong": {
+   "will must": "will と must の助動詞を2つ並べることはできない。",
+   "must will": "助動詞を2つ並べることはできず、語順も成り立たない。",
+   "have to will": "語順が誤り。未来の義務は will have to の順になる。"
+  }
+ },
+ {
+  "id": "JD-K-005",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "JD-05",
+  "type": "空所補充",
+  "stem": "You look pale. You ( ) go to bed early tonight.",
+  "choices": [
+   "had better to",
+   "better had",
+   "had better",
+   "have better"
+  ],
+  "answer": "had better",
+  "ja": "顔色が悪いよ。今夜は早く寝たほうがいい。",
+  "why": "had better＋原形で「～したほうがいい」。後ろの go は原形なので had better。",
+  "wrong": {
+   "had better to": "had better の後ろに to は付けない。",
+   "better had": "語順が誤り。had better の順で使う。",
+   "have better": "had better は形が決まっていて、have better とはしない。"
+  }
+ },
+ {
+  "id": "JD-K-006",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "JD-06",
+  "type": "空所補充",
+  "stem": "It's raining hard and the last bus has gone. We ( ) take a taxi.",
+  "choices": [
+   "might well as",
+   "as well might",
+   "may as good",
+   "might as well"
+  ],
+  "answer": "might as well",
+  "ja": "雨は激しいし最終バスも出てしまった。タクシーに乗ったほうがいい。",
+  "why": "ほかに手段がない状況で「～したほうがいい」と提案しているので might as well。",
+  "wrong": {
+   "might well as": "語順が誤り。might as well の順で使う。",
+   "as well might": "語順が誤り。as well は助動詞の後ろに置く。",
+   "may as good": "as good ではなく as well を使う。"
+  }
+ },
+ {
+  "id": "JD-K-007",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "JD-07",
+  "type": "空所補充",
+  "stem": "However carefully you ( ) the plan, something can still go wrong.",
+  "choices": [
+   "check may",
+   "may checked",
+   "may check",
+   "may to check"
+  ],
+  "answer": "may check",
+  "ja": "どんなに注意深く計画を確認しても、それでも何かがうまくいかないことはありうる。",
+  "why": "However＋副詞＋S may V で「どんなに～しても」。may の後ろは原形。",
+  "wrong": {
+   "check may": "語順が誤り。助動詞 may は動詞の前に置く。",
+   "may checked": "助動詞の後ろは原形で、過去形 checked は置けない。",
+   "may to check": "may の後ろに to は付けない。"
+  }
+ },
+ {
+  "id": "JD-K-008",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "JD-07",
+  "type": "空所補充",
+  "stem": "( ) your journey be safe and pleasant!",
+  "choices": [
+   "Must",
+   "Shall",
+   "Can",
+   "May"
+  ],
+  "answer": "May",
+  "ja": "旅が安全で楽しいものになりますように！",
+  "why": "文頭の May S＋原形 ...! で「～しますように」という祈願を表す。",
+  "wrong": {
+   "Must": "Must を文頭に置くと疑問文になり、祈願の意味にならない。",
+   "Shall": "Shall を文頭に置いても祈願の意味は表せない。",
+   "Can": "Can を文頭に置くと疑問文になり、文末の ! と合わない。"
+  }
+ },
+ {
+  "id": "JD-K-009",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "JD-08",
+  "type": "空所補充",
+  "stem": "When I was a child, I ( ) swim in the river near my grandmother's house every summer.",
+  "choices": [
+   "was used to",
+   "am used to",
+   "would often",
+   "would often to"
+  ],
+  "answer": "would often",
+  "ja": "子どもの頃、毎年夏になると祖母の家の近くの川でよく泳いだものだ。",
+  "why": "過去にくり返した動作を「よく～したものだ」と述べているので would often＋原形。",
+  "wrong": {
+   "was used to": "be used to は「～に慣れている」で、後ろは名詞か動名詞（swimming）になる。",
+   "am used to": "現在形で When I was a child と合わず、後ろに原形も置けない。",
+   "would often to": "would の後ろに to は付けない。"
+  }
+ },
+ {
+  "id": "JD-K-010",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "JD-12",
+  "type": "空所補充",
+  "stem": "If you want to borrow my bike, you ( ) ask me.",
+  "choices": [
+   "have only to",
+   "have only",
+   "must only to",
+   "only to"
+  ],
+  "answer": "have only to",
+  "ja": "私の自転車を借りたいなら、私に頼みさえすればいい。",
+  "why": "have only to V で「～しさえすればよい」。only は have と to の間に置く。",
+  "wrong": {
+   "have only": "to がないと have の後ろに原形 ask を続けられない。",
+   "must only to": "must の後ろに to は付けない。",
+   "only to": "述語動詞がなく、文が成り立たない。"
+  }
+ },
+ {
+  "id": "JD-K-011",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "JD-01",
+  "type": "空所補充",
+  "stem": "That man ( ) be Mr. Sato. Mr. Sato is in London on business this week.",
+  "choices": [
+   "must",
+   "may",
+   "can't",
+   "should"
+  ],
+  "answer": "can't",
+  "ja": "あの男性が佐藤さんのはずがない。佐藤さんは今週ロンドンに出張中だ。",
+  "why": "佐藤さんはロンドンにいるという根拠から「～のはずがない」と推量しているので can't。",
+  "wrong": {
+   "must": "「～に違いない」となり、ロンドンにいるという根拠と逆の推量になる。",
+   "may": "「～かもしれない」では、ロンドンにいるという事実と矛盾する。",
+   "should": "「～のはずだ」となり、根拠と矛盾する。"
+  }
+ },
+ {
+  "id": "JD-K-012",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "JD-02",
+  "type": "空所補充",
+  "stem": "Tom ( ) the window. He was with me all afternoon.",
+  "choices": [
+   "can't have broken",
+   "must have broken",
+   "can't break",
+   "must break"
+  ],
+  "answer": "can't have broken",
+  "ja": "トムが窓を割ったはずがない。彼は午後ずっと私と一緒にいた。",
+  "why": "過去の出来事について、一緒にいたという根拠から「～したはずがない」と推量しているので can't have p.p.。",
+  "wrong": {
+   "must have broken": "「割ったに違いない」となり、一緒にいたという根拠と逆になる。",
+   "can't break": "can't＋原形は現在の能力・推量で、過去の出来事を表せない。",
+   "must break": "must＋原形は現在の推量か義務で、過去の出来事を表せず、意味も逆になる。"
+  }
+ },
+ {
+  "id": "JD-K-013",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "JD-05",
+  "type": "空所補充",
+  "stem": "It's very cold outside. You ( ) go out without a coat.",
+  "choices": [
+   "had not better",
+   "not had better",
+   "had better don't",
+   "had better not"
+  ],
+  "answer": "had better not",
+  "ja": "外はとても寒い。コートなしで出かけないほうがいい。",
+  "why": "had better の否定は had better not＋原形。not は better の後ろに置く。",
+  "wrong": {
+   "had not better": "not の位置が誤り。had better not の順になる。",
+   "not had better": "not を had better の前に置くことはできない。",
+   "had better don't": "had better の後ろは原形で、don't は置けない。"
+  }
+ },
+ {
+  "id": "JD-K-014",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "JD-06",
+  "type": "空所補充",
+  "stem": "She practiced the piano every day for ten years. She ( ) be proud of her prize.",
+  "choices": [
+   "well may to",
+   "may well",
+   "may to well",
+   "may good"
+  ],
+  "answer": "may well",
+  "ja": "彼女は10年間毎日ピアノを練習した。賞を誇りに思うのももっともだ。",
+  "why": "10年の努力を根拠に「～するのももっともだ」と述べているので may well＋原形。",
+  "wrong": {
+   "well may to": "語順が誤りで、may の後ろに to も付けない。",
+   "may to well": "may の後ろに to は付けず、語順も誤り。",
+   "may good": "may good という表現はない。"
+  }
+ },
+ {
+  "id": "JD-K-015",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "JD-07",
+  "type": "空所補充",
+  "stem": "We will hold the festival on Sunday, come ( ) may.",
+  "choices": [
+   "which",
+   "what",
+   "that",
+   "it"
+  ],
+  "answer": "what",
+  "ja": "何が起ころうとも、私たちは日曜日に祭りを開く。",
+  "why": "come what may で「何が起ころうとも」という決まった言い方。",
+  "wrong": {
+   "which": "come which may という言い方はしない。",
+   "that": "come that may という言い方はしない。",
+   "it": "come it may という言い方はしない。"
+  }
+ },
+ {
+  "id": "JD-K-016",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "JD-08",
+  "type": "空所補充",
+  "stem": "My grandmother ( ) be a nurse, but now she runs a small café.",
+  "choices": [
+   "would",
+   "was used to",
+   "used to",
+   "use to"
+  ],
+  "answer": "used to",
+  "ja": "祖母は以前は看護師だったが、今は小さなカフェを経営している。",
+  "why": "今と対比して「以前は～だった」という過去の状態なので used to。",
+  "wrong": {
+   "would": "would は過去の動作のくり返しに使い、be のような状態には使えない。",
+   "was used to": "be used to は「～に慣れている」で、後ろに原形は置けない。",
+   "use to": "肯定文では used to の形で使う。"
+  }
+ },
+ {
+  "id": "JD-K-017",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "JD-09",
+  "type": "空所補充",
+  "stem": "It is natural that the team ( ) celebrate after winning the final.",
+  "choices": [
+   "must",
+   "ought",
+   "shall",
+   "should"
+  ],
+  "answer": "should",
+  "ja": "決勝で勝ったあとにチームが祝うのは当然だ。",
+  "why": "It is natural that ～ のように判断を表す語の後の that 節では should を使う。",
+  "wrong": {
+   "must": "must では「祝わなければならない」となり、It is natural that の文に合わない。",
+   "ought": "ought の後ろには to が必要。",
+   "shall": "that 節の中で判断を表す用法は shall にはない。"
+  }
+ },
+ {
+  "id": "JD-K-018",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "JD-10",
+  "type": "空所補充",
+  "stem": "When you use a kitchen knife, you ( ) be too careful. Even a small slip can cause a deep cut.",
+  "choices": [
+   "cannot",
+   "must not",
+   "need not",
+   "should not"
+  ],
+  "answer": "cannot",
+  "ja": "包丁を使うときは、いくら注意してもしすぎることはない。ちょっと手がすべっただけで深い切り傷になりうる。",
+  "why": "cannot be too ～ で「いくら～してもしすぎることはない」。ちょっとしたミスでも深い傷になるという後の文に合う。",
+  "wrong": {
+   "must not": "「注意しすぎてはいけない」となり、後の文の内容と逆になる。",
+   "need not": "「注意しすぎる必要はない」となり、後の文の内容と合わない。",
+   "should not": "「注意しすぎるべきではない」となり、後の文の内容と合わない。"
+  }
+ },
+ {
+  "id": "JD-K-019",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "JD-11",
+  "type": "空所補充",
+  "stem": "( ) I open the window? — Yes, please. It's hot in here.",
+  "choices": [
+   "Will",
+   "Shall",
+   "Did",
+   "Have"
+  ],
+  "answer": "Shall",
+  "ja": "窓を開けましょうか。― ええ、お願いします。ここは暑いですね。",
+  "why": "Shall I ～? は「（私が）～しましょうか」という申し出。Yes, please. の応答と合う。",
+  "wrong": {
+   "Will": "Will I ～? は自分の未来のことを尋ねる形で、申し出にならない。",
+   "Did": "過去のことを尋ねる文になり、Yes, please. の応答と合わない。",
+   "Have": "Have の後ろに原形 open は続かない。"
+  }
+ },
+ {
+  "id": "JD-K-020",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "JD-12",
+  "type": "空所補充",
+  "stem": "Can I use your dictionary? — ( ) I'm not using it now.",
+  "choices": [
+   "No, you can't.",
+   "Never mind.",
+   "Go ahead.",
+   "You're welcome."
+  ],
+  "answer": "Go ahead.",
+  "ja": "辞書を使ってもいい？ ― どうぞ。今は使っていないから。",
+  "why": "許可を求められて「どうぞ」と答えるのは Go ahead.。後の「今は使っていない」とも合う。",
+  "wrong": {
+   "No, you can't.": "断る返事になり、「今は使っていない」という後の文と合わない。",
+   "Never mind.": "「気にしないで」という意味で、許可を与える返事にならない。",
+   "You're welcome.": "お礼に対する返事で、許可を求める発言への応答にならない。"
+  }
+ },
+ {
+  "id": "JD-K-021",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "JD-02",
+  "type": "空所補充",
+  "stem": "Look, the lights in Mika's room are off. She ( ) to bed already.",
+  "choices": [
+   "must go",
+   "can't have gone",
+   "must be going",
+   "must have gone"
+  ],
+  "answer": "must have gone",
+  "ja": "見て、ミカの部屋の明かりが消えている。もう寝たに違いない。",
+  "why": "すでに寝た（過去・完了）ことを、明かりが消えているという根拠から推量しているので must have p.p.。",
+  "wrong": {
+   "must go": "must＋原形は現在の義務か推量で、already（もう～した）と合わない。",
+   "can't have gone": "「寝たはずがない」となり、明かりが消えているという根拠と逆になる。",
+   "must be going": "進行形では「今まさに寝ようとしている」となり、already と合わない。"
+  }
+ },
+ {
+  "id": "JD-K-022",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "JD-06",
+  "type": "空所補充",
+  "stem": "You ( ) say so. He really is an excellent player.",
+  "choices": [
+   "may to well",
+   "may well",
+   "well to may",
+   "may well to"
+  ],
+  "answer": "may well",
+  "ja": "あなたがそう言うのももっともだ。彼は本当にすばらしい選手だ。",
+  "why": "may well＋原形で「～するのももっともだ」。後の文がその理由になっている。",
+  "wrong": {
+   "may to well": "may の後ろに to は付けず、語順も誤り。",
+   "well to may": "語順が誤りで、to も不要。",
+   "may well to": "may well の後ろに to は付けない。"
+  }
+ },
+ {
+  "id": "JD-K-023",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "JD-07",
+  "type": "空所補充",
+  "stem": "No matter how far the station ( ), we have to walk there.",
+  "choices": [
+   "may be",
+   "may is",
+   "be may",
+   "may being"
+  ],
+  "answer": "may be",
+  "ja": "駅がどんなに遠くても、私たちはそこまで歩かなければならない。",
+  "why": "No matter how＋形容詞＋S may V で「どんなに～でも」。may の後ろは原形 be。",
+  "wrong": {
+   "may is": "助動詞の後ろは原形で、is は置けない。",
+   "be may": "語順が誤り。may は動詞の前に置く。",
+   "may being": "助動詞の後ろは原形で、～ing 形は置けない。"
+  }
+ },
+ {
+  "id": "JD-K-024",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "JD-07",
+  "type": "空所補充",
+  "stem": "Rich as he ( ) be, he is not a happy man.",
+  "choices": [
+   "is to",
+   "may",
+   "being",
+   "been"
+  ],
+  "answer": "may",
+  "ja": "彼は金持ちかもしれないが、幸せな人ではない。",
+  "why": "形容詞＋as S may V で「～かもしれないが・どんなに～でも」という譲歩を表す。",
+  "wrong": {
+   "is to": "is to be では譲歩の形にならず、「金持ちになる予定だ」という意味になってしまう。",
+   "being": "being では節の述語にならない。",
+   "been": "been では節の述語にならない。"
+  }
+ },
+ {
+  "id": "JD-K-025",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "JD-08",
+  "type": "空所補充",
+  "stem": "My father ( ) smoke, but he quit ten years ago.",
+  "choices": [
+   "is used to",
+   "was used to",
+   "use to",
+   "used to"
+  ],
+  "answer": "used to",
+  "ja": "父は以前たばこを吸っていたが、10年前にやめた。",
+  "why": "「以前は～していた（今はしていない）」なので used to＋原形。",
+  "wrong": {
+   "is used to": "be used to は「～に慣れている」で、後ろは名詞か動名詞になる。現在形も合わない。",
+   "was used to": "be used to の後ろは名詞か動名詞（smoking）で、原形は置けない。",
+   "use to": "肯定文では used to の形で使う。"
+  }
+ },
+ {
+  "id": "JD-K-026",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "JD-09",
+  "type": "空所補充",
+  "stem": "It is strange that our cat ( ) hide under the bed all day.",
+  "choices": [
+   "should",
+   "has",
+   "is",
+   "to"
+  ],
+  "answer": "should",
+  "ja": "うちの猫が一日中ベッドの下に隠れているなんて変だ。",
+  "why": "It is strange that ～ のように感情・判断を表す語の後の that 節で should＋原形を使う。",
+  "wrong": {
+   "has": "has の後ろに原形 hide は続かない。",
+   "is": "is の後ろに原形 hide は続かない。",
+   "to": "that 節に述語動詞がなくなり、文が成り立たない。"
+  }
+ },
+ {
+  "id": "JD-K-027",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "JD-11",
+  "type": "空所補充",
+  "stem": "Last summer I ( ) to swim across the lake for the first time.",
+  "choices": [
+   "could",
+   "can",
+   "was able",
+   "am able"
+  ],
+  "answer": "was able",
+  "ja": "去年の夏、私は初めて湖を泳いで渡ることができた。",
+  "why": "空所の後に to があるので be able to。過去に1回できたことなので was able to。",
+  "wrong": {
+   "could": "could の後ろは原形で、to は置けない。",
+   "can": "can の後ろに to は置けず、時制も Last summer と合わない。",
+   "am able": "現在形で Last summer と合わない。"
+  }
+ },
+ {
+  "id": "JD-K-028",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "JD-11",
+  "type": "空所補充",
+  "stem": "My little brother ( ) eat his vegetables, no matter what Mom says.",
+  "choices": [
+   "shouldn't",
+   "mustn't",
+   "won't",
+   "needn't"
+  ],
+  "answer": "won't",
+  "ja": "弟は、母が何を言っても、どうしても野菜を食べようとしない。",
+  "why": "will not は「どうしても～しようとしない」という拒絶。母が何を言ってもという文脈に合う。",
+  "wrong": {
+   "shouldn't": "「食べるべきではない」となり、母が何を言ってもという文脈に合わない。",
+   "mustn't": "「食べてはいけない」という禁止になり、文脈に合わない。",
+   "needn't": "「食べる必要はない」となり、文脈に合わない。"
+  }
+ },
+ {
+  "id": "JD-K-029",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "JD-12",
+  "type": "空所補充",
+  "stem": "All you have to do ( ) press this button.",
+  "choices": [
+   "is",
+   "are",
+   "does",
+   "has"
+  ],
+  "answer": "is",
+  "ja": "このボタンを押しさえすればいい。",
+  "why": "All you have to do is (to) V で「～しさえすればよい」。主語の All は単数扱いで is。",
+  "wrong": {
+   "are": "All you have to do は単数扱いなので are にはならない。",
+   "does": "does の後ろに press を置いても「～しさえすればよい」の形にならない。",
+   "has": "has の後ろに原形 press は続かない。"
+  }
+ },
+ {
+  "id": "JD-K-030",
+  "unit": "助動詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "JD-12",
+  "type": "空所補充",
+  "stem": "Let's eat out tonight. — ( ) I don't feel like cooking.",
+  "choices": [
+   "Why do you?",
+   "Why don't you?",
+   "Why not?",
+   "Why was it?"
+  ],
+  "answer": "Why not?",
+  "ja": "今夜は外食しよう。― いいね。料理する気分じゃないんだ。",
+  "why": "誘いに「いいね、そうしよう」と応じるのは Why not?。",
+  "wrong": {
+   "Why do you?": "「なぜそうするの？」と理由を尋ねる文になり、賛成の返事にならない。",
+   "Why don't you?": "「あなたがしたら？」という提案になり、誘いへの返事にならない。",
+   "Why was it?": "時制も内容も合わず、誘いへの返事にならない。"
+  }
+ },
+ {
+  "id": "JD-H-001",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 1,
+  "card": "JD-01",
+  "type": "空所補充",
+  "stem": "Your sister has read every book on this shelf? She ( ) love reading.",
+  "choices": [
+   "can't",
+   "mustn't",
+   "had better",
+   "must"
+  ],
+  "answer": "must",
+  "ja": "お姉さんはこの棚の本を全部読んだの？ 読書が大好きに違いない。",
+  "why": "棚の本を全部読んだという根拠から「～に違いない」と推量しているので must。",
+  "wrong": {
+   "can't": "「大好きなはずがない」となり、全部読んだという根拠と逆になる。",
+   "mustn't": "mustn't は「～してはいけない」という禁止で、推量にならない。",
+   "had better": "「大好きになったほうがいい」という忠告になり、根拠と合わない。"
+  }
+ },
+ {
+  "id": "JD-H-002",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 1,
+  "card": "JD-02",
+  "type": "空所補充",
+  "stem": "Sara didn't come to the party. She ( ) about it, because nobody told her.",
+  "choices": [
+   "must have known",
+   "can't know",
+   "can't have known",
+   "must know"
+  ],
+  "answer": "can't have known",
+  "ja": "サラはパーティーに来なかった。誰も伝えなかったのだから、彼女がそれを知っていたはずがない。",
+  "why": "過去のことを「誰も伝えなかった」という根拠から否定的に推量しているので can't have p.p.。",
+  "wrong": {
+   "must have known": "「知っていたに違いない」となり、誰も伝えなかったという根拠と逆になる。",
+   "can't know": "原形 know では現在の推量になり、過去のパーティーの話と合わない。",
+   "must know": "現在の推量で、意味も根拠と逆になる。"
+  }
+ },
+ {
+  "id": "JD-H-003",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 1,
+  "card": "JD-03",
+  "type": "空所補充",
+  "stem": "I'm so hungry. I ( ) breakfast this morning.",
+  "choices": [
+   "should eat",
+   "must have eaten",
+   "can't have eaten",
+   "should have eaten"
+  ],
+  "answer": "should have eaten",
+  "ja": "おなかがぺこぺこだ。今朝、朝食を食べておけばよかった。",
+  "why": "朝食をとらなかったことを後悔しているので should have p.p.「～すべきだった」。",
+  "wrong": {
+   "should eat": "should＋原形は今やこれからのことで、this morning と合わない。",
+   "must have eaten": "「食べたに違いない」という推量で、空腹という状況と合わない。",
+   "can't have eaten": "自分のことを推量する形になり、後悔の意味にならない。"
+  }
+ },
+ {
+  "id": "JD-H-004",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 1,
+  "card": "JD-05",
+  "type": "空所補充",
+  "stem": "My legs still hurt from yesterday, so I'd rather ( ) to the gym today.",
+  "choices": [
+   "don't go",
+   "not to go",
+   "not go",
+   "go not"
+  ],
+  "answer": "not go",
+  "ja": "昨日の筋肉痛がまだ残っているので、今日はジムに行きたくない。",
+  "why": "would rather の否定は would rather not＋原形。'd rather の後ろに not go を置く。",
+  "wrong": {
+   "don't go": "would rather の後ろは原形で、don't は置けない。",
+   "not to go": "would rather の後ろに to は付けない。",
+   "go not": "not の位置が誤り。動詞の前に置く。"
+  }
+ },
+ {
+  "id": "JD-H-005",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 1,
+  "card": "JD-05",
+  "type": "空所補充",
+  "stem": "I would rather walk ( ) take a crowded bus.",
+  "choices": [
+   "than",
+   "to",
+   "rather",
+   "but"
+  ],
+  "answer": "than",
+  "ja": "混んだバスに乗るよりは歩きたい。",
+  "why": "would rather A than B で「B するよりむしろ A したい」。",
+  "wrong": {
+   "to": "prefer A to B と混同した形で、would rather とは使わない。",
+   "rather": "rather を重ねても比較の相手を示せない。",
+   "but": "but では比較の意味にならない。"
+  }
+ },
+ {
+  "id": "JD-H-006",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 1,
+  "card": "JD-06",
+  "type": "空所補充",
+  "stem": "After working for twelve hours without a break, he ( ) feel exhausted.",
+  "choices": [
+   "may well",
+   "well may to",
+   "may good",
+   "as well may"
+  ],
+  "answer": "may well",
+  "ja": "休憩なしで12時間働いたのだから、彼がくたくただと感じるのももっともだ。",
+  "why": "12時間働いたことを理由に「～するのももっともだ」と述べているので may well＋原形。",
+  "wrong": {
+   "well may to": "語順が誤りで、may の後ろに to も付けない。",
+   "may good": "may good という言い方はない。",
+   "as well may": "語順が誤り。as well は助動詞の後ろに置き、意味も「～したほうがいい」になってしまう。"
+  }
+ },
+ {
+  "id": "JD-H-007",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 1,
+  "card": "JD-07",
+  "type": "空所補充",
+  "stem": "Strange as it ( ), the story is true.",
+  "choices": [
+   "may sounding",
+   "may sound",
+   "sounds may",
+   "may to sound"
+  ],
+  "answer": "may sound",
+  "ja": "奇妙に聞こえるかもしれないが、その話は本当だ。",
+  "why": "形容詞＋as S may V で「～かもしれないが」という譲歩を表す。may の後ろは原形。",
+  "wrong": {
+   "may sounding": "助動詞の後ろは原形で、～ing 形は置けない。",
+   "sounds may": "語順が誤り。may は動詞の前に置く。",
+   "may to sound": "may の後ろに to は付けない。"
+  }
+ },
+ {
+  "id": "JD-H-008",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 1,
+  "card": "JD-08",
+  "type": "空所補充",
+  "stem": "I ( ) getting up early because I work at a bakery.",
+  "choices": [
+   "used to",
+   "am used to",
+   "would",
+   "use to"
+  ],
+  "answer": "am used to",
+  "ja": "パン屋で働いているので、早起きには慣れている。",
+  "why": "後ろが動名詞 getting なので be used to ～ing「～に慣れている」。",
+  "wrong": {
+   "used to": "used to の後ろは原形で、～ing 形は置けない。",
+   "would": "would の後ろは原形で、～ing 形は置けない。",
+   "use to": "use to という形では使わず、後ろに～ing も置けない。"
+  }
+ },
+ {
+  "id": "JD-H-009",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 1,
+  "card": "JD-10",
+  "type": "空所補充",
+  "stem": "We cannot praise the volunteers ( ) for all their hard work after the flood.",
+  "choices": [
+   "very",
+   "enough",
+   "such",
+   "so"
+  ],
+  "answer": "enough",
+  "ja": "洪水のあとのボランティアの人たちの懸命な働きは、いくらほめても足りない。",
+  "why": "cannot V ～ enough で「いくら～しても足りない」。",
+  "wrong": {
+   "very": "very は動詞を直接修飾できない。",
+   "such": "such は名詞の前に置く語で、ここでは使えない。",
+   "so": "cannot praise ～ so では意味をなさない。"
+  }
+ },
+ {
+  "id": "JD-H-010",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 1,
+  "card": "JD-11",
+  "type": "空所補充",
+  "stem": "How ( ) you read my diary without asking!",
+  "choices": [
+   "daring",
+   "to dare",
+   "dares",
+   "dare"
+  ],
+  "answer": "dare",
+  "ja": "よくも黙って私の日記を読めたものね！",
+  "why": "How dare you V! で「よくも～できるね」という憤りを表す。dare は助動詞で原形を続ける。",
+  "wrong": {
+   "daring": "～ing 形では文の述語にならない。",
+   "to dare": "to 不定詞では文の述語にならない。",
+   "dares": "助動詞の dare に三単現の s は付かず、主語も you である。"
+  }
+ },
+ {
+  "id": "JD-H-011",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 2,
+  "card": "JD-02",
+  "type": "空所補充",
+  "stem": "Jim looks happy today. He ( ) good news from the university, though I'm not sure.",
+  "choices": [
+   "must have received",
+   "may be received",
+   "may have received",
+   "can't have received"
+  ],
+  "answer": "may have received",
+  "ja": "ジムは今日うれしそうだ。確かではないが、大学からよい知らせを受け取ったのかもしれない。",
+  "why": "すでに受け取ったかを「確かではない」程度で推量しているので may have p.p.。",
+  "wrong": {
+   "must have received": "「受け取ったに違いない」は強い確信で、though I'm not sure と矛盾する。",
+   "may be received": "受動態になり、He が知らせを「受け取られる」という不自然な意味になる。",
+   "can't have received": "「受け取ったはずがない」となり、うれしそうだという様子と合わない。"
+  }
+ },
+ {
+  "id": "JD-H-012",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 2,
+  "card": "JD-03",
+  "type": "空所補充",
+  "stem": "You ( ) a taxi yesterday. The station was only five minutes' walk from the hotel.",
+  "choices": [
+   "needn't have taken",
+   "mustn't have taken",
+   "needn't take",
+   "must have taken"
+  ],
+  "answer": "needn't have taken",
+  "ja": "昨日タクシーに乗る必要はなかったのに。駅はホテルから歩いてたった5分だったよ。",
+  "why": "実際にはタクシーに乗ったが「その必要はなかった」ので need not have p.p.。",
+  "wrong": {
+   "mustn't have taken": "mustn't have p.p. は「～する必要はなかった」の意味にならない。",
+   "needn't take": "needn't＋原形は今やこれからのことで、yesterday と合わない。",
+   "must have taken": "「乗ったに違いない」という推量で、後の文の内容と合わない。"
+  }
+ },
+ {
+  "id": "JD-H-013",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 2,
+  "card": "JD-04",
+  "type": "空所補充",
+  "stem": "You ( ) cook dinner tonight. We're going out to a restaurant.",
+  "choices": [
+   "must not",
+   "don't have to",
+   "have not to",
+   "ought to"
+  ],
+  "answer": "don't have to",
+  "ja": "今夜は夕食を作る必要はないよ。レストランに行くから。",
+  "why": "外食するので「～する必要はない」＝ don't have to。",
+  "wrong": {
+   "must not": "「作ってはいけない」という禁止になり、文脈に合わない。",
+   "have not to": "have to の否定は don't have to で、have not to とはしない。",
+   "ought to": "「作るべきだ」となり、レストランに行くという後の文と合わない。"
+  }
+ },
+ {
+  "id": "JD-H-014",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 2,
+  "card": "JD-05",
+  "type": "空所補充",
+  "stem": "We'd better ( ) late for the meeting, or the manager will get angry.",
+  "choices": [
+   "be not",
+   "not be",
+   "not to be",
+   "don't be"
+  ],
+  "answer": "not be",
+  "ja": "会議に遅れないほうがいい。さもないと部長が怒るだろう。",
+  "why": "had better の否定は had better not＋原形。'd better の後ろに not be を置く。",
+  "wrong": {
+   "be not": "not の位置が誤り。had better not be の順になる。",
+   "not to be": "had better の後ろに to は付けない。",
+   "don't be": "had better の後ろは原形で、don't は置けない。"
+  }
+ },
+ {
+  "id": "JD-H-015",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 2,
+  "card": "JD-06",
+  "type": "空所補充",
+  "stem": "There's nothing more to do here, so we ( ) go home.",
+  "choices": [
+   "might well as",
+   "had as well",
+   "as well might",
+   "might as well"
+  ],
+  "answer": "might as well",
+  "ja": "ここでもうすることはないので、帰ったほうがいい。",
+  "why": "ほかにすることがないので「～したほうがいい」と控えめに提案する might as well。",
+  "wrong": {
+   "might well as": "語順が誤り。might as well の順になる。",
+   "had as well": "had as well という言い方はしない。",
+   "as well might": "語順が誤り。as well は助動詞の後ろに置く。"
+  }
+ },
+ {
+  "id": "JD-H-016",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 2,
+  "card": "JD-07",
+  "type": "空所補充",
+  "stem": "Whatever you ( ) say, I won't change my mind.",
+  "choices": [
+   "have",
+   "are",
+   "may",
+   "to"
+  ],
+  "answer": "may",
+  "ja": "あなたが何を言おうと、私は考えを変えない。",
+  "why": "Whatever S may V で「何を～しようとも」という譲歩。",
+  "wrong": {
+   "have": "have の後ろに原形 say は続かない。",
+   "are": "are の後ろに原形 say は続かない。",
+   "to": "節の述語動詞がなくなり、文が成り立たない。"
+  }
+ },
+ {
+  "id": "JD-H-017",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 2,
+  "card": "JD-08",
+  "type": "空所補充",
+  "stem": "This town is quiet now, but it ( ) be full of tourists.",
+  "choices": [
+   "would",
+   "was used to",
+   "is used to",
+   "used to"
+  ],
+  "answer": "used to",
+  "ja": "この町は今は静かだが、以前は観光客でいっぱいだった。",
+  "why": "今と対比して「以前は～だった」という過去の状態なので used to。",
+  "wrong": {
+   "would": "would は過去の動作のくり返しに使い、be のような状態には使えない。",
+   "was used to": "be used to は「～に慣れている」で、後ろに原形は置けない。",
+   "is used to": "be used to は「～に慣れている」で、後ろに原形は置けず、意味も合わない。"
+  }
+ },
+ {
+  "id": "JD-H-018",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 2,
+  "card": "JD-09",
+  "type": "空所補充",
+  "stem": "It is a shame that such a talented singer ( ) give up music.",
+  "choices": [
+   "should",
+   "had",
+   "ought",
+   "being"
+  ],
+  "answer": "should",
+  "ja": "あんなに才能のある歌手が音楽をあきらめるなんて残念だ。",
+  "why": "It is a shame that ～ のように感情を表す語の後の that 節で should＋原形を使う。",
+  "wrong": {
+   "had": "had の後ろに原形 give は続かない。",
+   "ought": "ought の後ろには to が必要。",
+   "being": "being では that 節の述語にならない。"
+  }
+ },
+ {
+  "id": "JD-H-019",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 2,
+  "card": "JD-11",
+  "type": "空所補充",
+  "stem": "She left home early so that she ( ) the first train.",
+  "choices": [
+   "can caught",
+   "could caught",
+   "could catch",
+   "catches could"
+  ],
+  "answer": "could catch",
+  "ja": "彼女は始発電車に乗れるように早く家を出た。",
+  "why": "so that S could V で「～できるように」。主節が過去なので could、後ろは原形。",
+  "wrong": {
+   "can caught": "助動詞の後ろに過去形は置けず、時制も合わない。",
+   "could caught": "助動詞の後ろは原形で、過去形 caught は置けない。",
+   "catches could": "語順が誤り。助動詞は動詞の前に置く。"
+  }
+ },
+ {
+  "id": "JD-H-020",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 2,
+  "card": "JD-12",
+  "type": "空所補充",
+  "stem": "To stop the machine, you have only ( ) the red button.",
+  "choices": [
+   "press",
+   "pressing",
+   "to press",
+   "pressed"
+  ],
+  "answer": "to press",
+  "ja": "機械を止めるには、赤いボタンを押しさえすればよい。",
+  "why": "have only to V で「～しさえすればよい」。only の後ろに to＋原形が必要。",
+  "wrong": {
+   "press": "to がないと have only の後ろに動詞を続けられない。",
+   "pressing": "have only to の後ろは原形で、～ing 形は置けない。",
+   "pressed": "have only to の形にならず、過去分詞は置けない。"
+  }
+ },
+ {
+  "id": "JD-H-021",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 3,
+  "card": "JD-02",
+  "type": "空所補充",
+  "stem": "He speaks Japanese very well. He ( ) in Japan for a long time.",
+  "choices": [
+   "must have lived",
+   "must live",
+   "can't have lived",
+   "has to live"
+  ],
+  "answer": "must have lived",
+  "ja": "彼は日本語がとても上手だ。長い間日本に住んでいたに違いない。",
+  "why": "過去に長く住んでいたことを、日本語が上手だという根拠から推量しているので must have p.p.。",
+  "wrong": {
+   "must live": "must＋原形は現在の義務・推量で、過去の経験を表せない。",
+   "can't have lived": "「住んでいたはずがない」となり、日本語が上手だという根拠と逆になる。",
+   "has to live": "「住まなければならない」という義務になり、推量にならない。"
+  }
+ },
+ {
+  "id": "JD-H-022",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 3,
+  "card": "JD-02",
+  "type": "空所補充",
+  "stem": "This vase ( ) by a beginner. The design is far too skillful.",
+  "choices": [
+   "must have been made",
+   "couldn't have been made",
+   "can't make",
+   "may have made"
+  ],
+  "answer": "couldn't have been made",
+  "ja": "この花びんが初心者によって作られたはずがない。デザインがあまりにも見事だ。",
+  "why": "過去に作られたことを、見事なデザインという根拠から「～だったはずがない」と推量しているので couldn't have been p.p.。",
+  "wrong": {
+   "must have been made": "「作られたに違いない」となり、見事すぎるという根拠と逆になる。",
+   "can't make": "能動態の原形で、花びんが「作ることができない」という意味になってしまう。",
+   "may have made": "能動態なので、花びんが何かを作ったという意味になってしまう。"
+  }
+ },
+ {
+  "id": "JD-H-023",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 3,
+  "card": "JD-03",
+  "type": "空所補充",
+  "stem": "The meeting started without me. I ( ) home earlier.",
+  "choices": [
+   "ought to leave",
+   "ought to have left",
+   "ought have left",
+   "must have left"
+  ],
+  "answer": "ought to have left",
+  "ja": "会議は私抜きで始まってしまった。もっと早く家を出るべきだった。",
+  "why": "早く出なかったことを後悔しているので ought to have p.p.「～すべきだった」。",
+  "wrong": {
+   "ought to leave": "ought to＋原形は今やこれからのことで、すでに始まった会議の話と合わない。",
+   "ought have left": "ought の後ろには to が必要。",
+   "must have left": "「出たに違いない」という推量になり、後悔の意味にならない。"
+  }
+ },
+ {
+  "id": "JD-H-024",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 3,
+  "card": "JD-05",
+  "type": "空所補充",
+  "stem": "Which would you ( ), watch a movie at home or go shopping?",
+  "choices": [
+   "rather to do",
+   "better do",
+   "rather doing",
+   "rather do"
+  ],
+  "answer": "rather do",
+  "ja": "家で映画を見るのと買い物に行くのでは、どちらがしたい？",
+  "why": "Which would you rather do, A or B? で「A と B のどちらがしたいか」。would rather の後ろは原形。",
+  "wrong": {
+   "rather to do": "would rather の後ろに to は付けない。",
+   "better do": "would better という形はなく、選択を尋ねる文にならない。",
+   "rather doing": "would rather の後ろに～ing 形は置けない。"
+  }
+ },
+ {
+  "id": "JD-H-025",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 3,
+  "card": "JD-06",
+  "type": "空所補充",
+  "stem": "When you are that tired, you might as well sleep ( ) study all night.",
+  "choices": [
+   "as",
+   "than",
+   "to",
+   "like"
+  ],
+  "answer": "as",
+  "ja": "そんなに疲れているなら、徹夜で勉強するのは寝るのと同じだ（寝たほうがましだ）。",
+  "why": "might as well A as B で「B するのは A するのも同然だ（A するほうがまし）」。",
+  "wrong": {
+   "than": "might as well A as B の形で、than は使わない。",
+   "to": "to では比較の相手を示せない。",
+   "like": "like では might as well A as B の形にならない。"
+  }
+ },
+ {
+  "id": "JD-H-026",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 3,
+  "card": "JD-07",
+  "type": "空所補充",
+  "stem": "No matter what people ( ) say about him, I believe he is honest.",
+  "choices": [
+   "must",
+   "to",
+   "have",
+   "may"
+  ],
+  "answer": "may",
+  "ja": "人が彼について何と言おうと、私は彼が正直だと信じている。",
+  "why": "No matter what S may V で「何を～しようとも」という譲歩。",
+  "wrong": {
+   "must": "must では「言わなければならない」となり、譲歩の意味にならない。",
+   "to": "節の述語動詞がなくなり、文が成り立たない。",
+   "have": "have の後ろに原形 say は続かない。"
+  }
+ },
+ {
+  "id": "JD-H-027",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 3,
+  "card": "JD-08",
+  "type": "空所補充",
+  "stem": "Do you still play the violin? — No, but I ( ) when I was in high school.",
+  "choices": [
+   "used to",
+   "am used to it",
+   "was used to",
+   "use to"
+  ],
+  "answer": "used to",
+  "ja": "今もバイオリンを弾いているの？ ― いいえ、でも高校時代は弾いていたよ。",
+  "why": "「以前は～していた」。後ろの play the violin を省略した代不定詞 used to。",
+  "wrong": {
+   "am used to it": "「それに慣れている」となり意味が合わず、時制も when I was ～ と合わない。",
+   "was used to": "be used to は「～に慣れている」で、後ろに名詞が必要。意味も合わない。",
+   "use to": "肯定文では used to の形で使う。"
+  }
+ },
+ {
+  "id": "JD-H-028",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 3,
+  "card": "JD-09",
+  "type": "空所補充",
+  "stem": "It is odd that she ( ) know nothing about the plan.",
+  "choices": [
+   "ought",
+   "is",
+   "should",
+   "been"
+  ],
+  "answer": "should",
+  "ja": "彼女がその計画について何も知らないなんて変だ。",
+  "why": "It is odd that ～ のように判断を表す語の後の that 節で should＋原形を使う。",
+  "wrong": {
+   "ought": "ought の後ろには to が必要。",
+   "is": "is の後ろに原形 know は続かない。",
+   "been": "been では that 節の述語にならない。"
+  }
+ },
+ {
+  "id": "JD-H-029",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 3,
+  "card": "JD-10",
+  "type": "空所補充",
+  "stem": "When you handle chemicals in the lab, you cannot be ( ) careful.",
+  "choices": [
+   "enough",
+   "much",
+   "so much",
+   "too"
+  ],
+  "answer": "too",
+  "ja": "実験室で薬品を扱うときは、いくら注意してもしすぎることはない。",
+  "why": "cannot be too ～ で「いくら～してもしすぎることはない」。",
+  "wrong": {
+   "enough": "enough は形容詞の後ろに置くので、enough careful の語順にならない。",
+   "much": "much は原級の形容詞 careful を直接修飾しない。",
+   "so much": "so much は原級の形容詞 careful を直接修飾しない。"
+  }
+ },
+ {
+  "id": "JD-H-030",
+  "unit": "助動詞",
+  "level": "標準",
+  "set": 3,
+  "card": "JD-11",
+  "type": "空所補充",
+  "stem": "( ) I apologize? It was your mistake, not mine.",
+  "choices": [
+   "How should",
+   "When must",
+   "Why should",
+   "Shall"
+  ],
+  "answer": "Why should",
+  "ja": "どうして私が謝らなければならないの？ あなたのミスで、私のではない。",
+  "why": "Why should I ～? は「なぜ私が～しなければならないのか（いや、ない）」という反語。後の文の反論と合う。",
+  "wrong": {
+   "How should": "謝り方を尋ねる文になり、「あなたのミスだ」という反論と合わない。",
+   "When must": "謝る時期を尋ねる文になり、反論と合わない。",
+   "Shall": "「謝りましょうか」という申し出になり、反論と合わない。"
+  }
+ },
+ {
+  "id": "JD-O-001",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 1,
+  "card": "JD-01",
+  "type": "空所補充",
+  "stem": "Kate ( ) hungry. She has just eaten a huge lunch.",
+  "choices": [
+   "can't be",
+   "must be",
+   "mustn't be",
+   "can't have been"
+  ],
+  "answer": "can't be",
+  "ja": "ケイトがおなかをすかせているはずがない。ちょうど大盛りの昼食を食べたところだ。",
+  "why": "今の状態について、昼食を食べたばかりという根拠から「～のはずがない」と推量しているので can't be。",
+  "wrong": {
+   "must be": "「空腹に違いない」となり、昼食を食べたばかりという根拠と逆になる。",
+   "mustn't be": "mustn't は「～してはいけない」という禁止で、推量の否定にならない。",
+   "can't have been": "過去の推量になり、今の状態の話と合わない。"
+  }
+ },
+ {
+  "id": "JD-O-002",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 1,
+  "card": "JD-02",
+  "type": "空所補充",
+  "stem": "The kitchen floor is covered in water. The pipe under the sink ( ) during the night.",
+  "choices": [
+   "can't have leaked",
+   "must have leaked",
+   "must leak",
+   "should have leaked"
+  ],
+  "answer": "must have leaked",
+  "ja": "台所の床が水びたしだ。流しの下の管が夜のうちに水漏れしたに違いない。",
+  "why": "すでに起きたことを、床が水びたしという結果から推量しているので must have p.p.。",
+  "wrong": {
+   "can't have leaked": "「漏れたはずがない」となり、床が水びたしという結果と逆になる。",
+   "must leak": "must＋原形は現在の義務・推量で、during the night（過去）の出来事を表せない。",
+   "should have leaked": "「漏れるべきだった」という意味になり、文脈に合わない。"
+  }
+ },
+ {
+  "id": "JD-O-003",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 1,
+  "card": "JD-02",
+  "type": "空所補充",
+  "stem": "Do you think Yuki drew this graffiti? — She ( ). She hasn't been to school for a week.",
+  "choices": [
+   "mustn't have",
+   "must have",
+   "shouldn't have",
+   "couldn't have"
+  ],
+  "answer": "couldn't have",
+  "ja": "この落書きはユキが描いたと思う？ ― そんなはずはないよ。彼女は1週間学校に来ていないんだから。",
+  "why": "後ろの drawn it が省略された形。1週間登校していないという根拠から「～したはずがない」＝ couldn't have (drawn it)。",
+  "wrong": {
+   "mustn't have": "mustn't have は「～したはずがない」の意味にならない。",
+   "must have": "「描いたに違いない」となり、登校していないという根拠と逆になる。",
+   "shouldn't have": "「描くべきではなかった」という非難になり、描いたことを前提にしてしまう。"
+  }
+ },
+ {
+  "id": "JD-O-004",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 1,
+  "card": "JD-03",
+  "type": "空所補充",
+  "stem": "I can't sleep at all. I ( ) so much coffee this evening.",
+  "choices": [
+   "mustn't have drunk",
+   "shouldn't drink",
+   "needn't drink",
+   "shouldn't have drunk"
+  ],
+  "answer": "shouldn't have drunk",
+  "ja": "まったく眠れない。今晩あんなにコーヒーを飲むべきではなかった。",
+  "why": "実際に飲んでしまったことを後悔しているので shouldn't have p.p.。",
+  "wrong": {
+   "mustn't have drunk": "mustn't have p.p. は後悔の意味にならない。",
+   "shouldn't drink": "shouldn't＋原形は今やこれからのことで、this evening に飲んだ話と合わない。",
+   "needn't drink": "needn't＋原形は「～する必要はない」で、過去の後悔を表せない。"
+  }
+ },
+ {
+  "id": "JD-O-005",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 1,
+  "card": "JD-04",
+  "type": "空所補充",
+  "stem": "The report isn't due until Friday, so you ( ) finish it today.",
+  "choices": [
+   "need not to",
+   "don't need",
+   "need",
+   "needn't"
+  ],
+  "answer": "needn't",
+  "ja": "報告書の締め切りは金曜日なので、今日仕上げる必要はない。",
+  "why": "助動詞の need は否定文で need not (needn't)＋原形。",
+  "wrong": {
+   "need not to": "助動詞の need の後ろに to は付けない。",
+   "don't need": "一般動詞の need なら don't need to finish と to が必要。",
+   "need": "助動詞の need は肯定文では使えず、意味も合わない。"
+  }
+ },
+ {
+  "id": "JD-O-006",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 1,
+  "card": "JD-05",
+  "type": "空所補充",
+  "stem": "Mr. Hill is still in the hospital. You had better ( ) him about the accident yet.",
+  "choices": [
+   "not to tell",
+   "don't tell",
+   "not tell",
+   "tell not"
+  ],
+  "answer": "not tell",
+  "ja": "ヒルさんはまだ入院中だ。事故のことはまだ彼に話さないほうがいい。",
+  "why": "had better の否定は had better not＋原形。",
+  "wrong": {
+   "not to tell": "had better の後ろに to は付けない。",
+   "don't tell": "had better の後ろは原形で、don't は置けない。",
+   "tell not": "not の位置が誤り。動詞の前に置く。"
+  }
+ },
+ {
+  "id": "JD-O-007",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 1,
+  "card": "JD-06",
+  "type": "空所補充",
+  "stem": "Well ( ) she be upset; her best friend moved abroad without saying goodbye.",
+  "choices": [
+   "may",
+   "must",
+   "does",
+   "can"
+  ],
+  "answer": "may",
+  "ja": "彼女が動揺するのももっともだ。親友があいさつもなしに外国へ引っ越したのだから。",
+  "why": "may well V を強調した倒置の形 Well may S V で「～するのももっともだ」。",
+  "wrong": {
+   "must": "Well must S V という形はなく、「もっともだ」の意味にならない。",
+   "does": "does の後ろに be は置けない。",
+   "can": "Well can S V という形はなく、「もっともだ」の意味にならない。"
+  }
+ },
+ {
+  "id": "JD-O-008",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 1,
+  "card": "JD-07",
+  "type": "空所補充",
+  "stem": "( ) as he might, he could not open the jar.",
+  "choices": [
+   "Trying",
+   "Try",
+   "Tried",
+   "To try"
+  ],
+  "answer": "Try",
+  "ja": "どんなにがんばっても、彼はそのびんを開けられなかった。",
+  "why": "V as S may (might) で「どんなに～しても」。文頭の動詞は原形。",
+  "wrong": {
+   "Trying": "～ing 形では譲歩の V as S might の形にならない。",
+   "Tried": "過去形では譲歩の V as S might の形にならない。",
+   "To try": "to 不定詞では譲歩の V as S might の形にならない。"
+  }
+ },
+ {
+  "id": "JD-O-009",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 1,
+  "card": "JD-09",
+  "type": "空所補充",
+  "stem": "It is surprising that a child of six ( ) solved such a difficult problem.",
+  "choices": [
+   "should",
+   "should have",
+   "has to",
+   "would"
+  ],
+  "answer": "should have",
+  "ja": "6歳の子どもがあんなに難しい問題を解いたとは驚きだ。",
+  "why": "感情を表す It is surprising that の節で、過去のことなので should have p.p.。",
+  "wrong": {
+   "should": "should の後ろは原形で、過去分詞 solved は置けない。",
+   "has to": "has to の後ろは原形で、過去分詞 solved は置けない。",
+   "would": "would の後ろは原形で、過去分詞 solved は置けない。"
+  }
+ },
+ {
+  "id": "JD-O-010",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 1,
+  "card": "JD-11",
+  "type": "空所補充",
+  "stem": "I tried to start the engine, but it ( ).",
+  "choices": [
+   "mustn't",
+   "shouldn't",
+   "wouldn't",
+   "needn't"
+  ],
+  "answer": "wouldn't",
+  "ja": "エンジンをかけようとしたが、どうしてもかからなかった。",
+  "why": "would not は過去の「どうしても～しようとしなかった」という拒絶。物が主語でも使える。",
+  "wrong": {
+   "mustn't": "「～してはいけない」という禁止になり、文脈に合わない。",
+   "shouldn't": "「～すべきではない」となり、文脈に合わない。",
+   "needn't": "「～する必要はない」となり、文脈に合わない。"
+  }
+ },
+ {
+  "id": "JD-O-011",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 2,
+  "card": "JD-02",
+  "type": "空所補充",
+  "stem": "Linda got a perfect score on the exam. She ( ) very hard.",
+  "choices": [
+   "can't have studied",
+   "must study",
+   "must have studied",
+   "may study"
+  ],
+  "answer": "must have studied",
+  "ja": "リンダは試験で満点を取った。とても熱心に勉強したに違いない。",
+  "why": "満点という結果から、過去の行為を「～したに違いない」と推量しているので must have p.p.。",
+  "wrong": {
+   "can't have studied": "「勉強したはずがない」となり、満点という結果と逆になる。",
+   "must study": "must＋原形は現在の義務・推量で、過去の行為を表せない。",
+   "may study": "may＋原形はこれからのことの推量で、すでに取った満点の理由にならない。"
+  }
+ },
+ {
+  "id": "JD-O-012",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 2,
+  "card": "JD-02",
+  "type": "空所補充",
+  "stem": "He ( ) the news yet; otherwise he would have called me.",
+  "choices": [
+   "must have heard",
+   "mustn't have heard",
+   "can't have heard",
+   "can't hear"
+  ],
+  "answer": "can't have heard",
+  "ja": "彼はまだその知らせを聞いたはずがない。聞いていたら電話してきただろうから。",
+  "why": "電話がないことを根拠に、過去のことを「～したはずがない」と推量しているので can't have p.p.。",
+  "wrong": {
+   "must have heard": "「聞いたに違いない」となり、電話がないという根拠と逆になる。",
+   "mustn't have heard": "mustn't have p.p. は「～したはずがない」の意味にならない。",
+   "can't hear": "can't＋原形は現在の能力・推量で、yet（まだ～していない）の完了の意味を表せない。"
+  }
+ },
+ {
+  "id": "JD-O-013",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 2,
+  "card": "JD-03",
+  "type": "空所補充",
+  "stem": "Only three guests came to the party, so I ( ) so much food.",
+  "choices": [
+   "needn't have prepared",
+   "didn't need prepare",
+   "mustn't have prepared",
+   "needn't prepare"
+  ],
+  "answer": "needn't have prepared",
+  "ja": "客は3人しか来なかったので、あんなにたくさんの料理を用意する必要はなかった。",
+  "why": "実際には用意したが「その必要はなかった」ので need not have p.p.。",
+  "wrong": {
+   "didn't need prepare": "一般動詞の need なら didn't need to prepare と to が必要。",
+   "mustn't have prepared": "mustn't have p.p. は「～する必要はなかった」の意味にならない。",
+   "needn't prepare": "needn't＋原形は今やこれからのことで、過去のパーティーの話と合わない。"
+  }
+ },
+ {
+  "id": "JD-O-014",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 2,
+  "card": "JD-04",
+  "type": "空所補充",
+  "stem": "You ( ) to drive so fast in the rain.",
+  "choices": [
+   "had better not",
+   "ought not",
+   "should not",
+   "must not"
+  ],
+  "answer": "ought not",
+  "ja": "雨の中であんなにスピードを出して運転すべきではない。",
+  "why": "空所の後に to があるので ought to の否定 ought not to。",
+  "wrong": {
+   "had better not": "had better not の後ろに to は付けない。",
+   "should not": "should not の後ろに to は付けない。",
+   "must not": "must not の後ろに to は付けない。"
+  }
+ },
+ {
+  "id": "JD-O-015",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 2,
+  "card": "JD-05",
+  "type": "空所補充",
+  "stem": "The party was really boring. I would rather ( ) at home.",
+  "choices": [
+   "stayed",
+   "to stay",
+   "staying",
+   "have stayed"
+  ],
+  "answer": "have stayed",
+  "ja": "パーティーは本当に退屈だった。家にいたほうがよかった。",
+  "why": "過去にしなかったことについて「～したほうがよかった」と言うので would rather have p.p.。",
+  "wrong": {
+   "stayed": "主語が同じ自分なので、would rather の後ろに過去形は置けない。",
+   "to stay": "would rather の後ろに to は付けない。",
+   "staying": "would rather の後ろに～ing 形は置けない。"
+  }
+ },
+ {
+  "id": "JD-O-016",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 2,
+  "card": "JD-06",
+  "type": "空所補充",
+  "stem": "With prices this high, you might as well buy a new phone ( ) repair the old one.",
+  "choices": [
+   "than",
+   "to",
+   "like",
+   "as"
+  ],
+  "answer": "as",
+  "ja": "こんなに値段が高いなら、古い電話を修理するくらいなら新しいのを買うほうがましだ。",
+  "why": "might as well A as B で「B するのは A するのも同然だ」。",
+  "wrong": {
+   "than": "might as well A as B の形で、than は使わない。",
+   "to": "to では比較の相手を示せない。",
+   "like": "like では might as well A as B の形にならない。"
+  }
+ },
+ {
+  "id": "JD-O-017",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 2,
+  "card": "JD-08",
+  "type": "空所補充",
+  "stem": "I'm not used to ( ) in such a cold climate.",
+  "choices": [
+   "living",
+   "live",
+   "lived",
+   "have lived"
+  ],
+  "answer": "living",
+  "ja": "こんなに寒い気候で暮らすことには慣れていない。",
+  "why": "be used to ～ing「～に慣れている」の to は前置詞なので、後ろは動名詞。",
+  "wrong": {
+   "live": "be used to の to は前置詞で、原形は置けない。",
+   "lived": "前置詞の後ろに過去形は置けない。",
+   "have lived": "前置詞の後ろに have p.p. の形は置けない。"
+  }
+ },
+ {
+  "id": "JD-O-018",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 2,
+  "card": "JD-09",
+  "type": "空所補充",
+  "stem": "Who ( ) come into the room but my old teacher!",
+  "choices": [
+   "must",
+   "shall",
+   "was",
+   "should"
+  ],
+  "answer": "should",
+  "ja": "部屋に入ってきたのが、なんと昔の先生だった！",
+  "why": "Who should V but ～! は「～以外の誰が…しようか（なんと～が…した）」という驚きの should。",
+  "wrong": {
+   "must": "Who must ～ but では驚きを表す形にならない。",
+   "shall": "shall には驚きを表す用法はない。",
+   "was": "was の後ろに原形 come は続かない。"
+  }
+ },
+ {
+  "id": "JD-O-019",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 2,
+  "card": "JD-10",
+  "type": "空所補充",
+  "stem": "Parents cannot ( ) careful about what their small children put in their mouths.",
+  "choices": [
+   "too be",
+   "enough be",
+   "be too",
+   "be very much"
+  ],
+  "answer": "be too",
+  "ja": "親は、小さな子どもが何を口に入れるかについて、いくら注意してもしすぎることはない。",
+  "why": "cannot be too ～ で「いくら～してもしすぎることはない」。",
+  "wrong": {
+   "too be": "語順が誤り。be too careful の順になる。",
+   "enough be": "語順が誤り。enough は形容詞の後ろに置く。",
+   "be very much": "very much は原級の形容詞 careful を直接修飾しない。"
+  }
+ },
+ {
+  "id": "JD-O-020",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 2,
+  "card": "JD-11",
+  "type": "空所補充",
+  "stem": "After three hours of searching, we ( ) find the lost key under the sofa.",
+  "choices": [
+   "could be able to",
+   "were able to",
+   "were able",
+   "are able to"
+  ],
+  "answer": "were able to",
+  "ja": "3時間探したあと、私たちはソファの下でなくした鍵を見つけることができた。",
+  "why": "過去に1回実際にできたことなので were able to＋原形。",
+  "wrong": {
+   "could be able to": "助動詞 could と be able to を重ねることはできない。",
+   "were able": "be able の後ろに to がないと原形 find を続けられない。",
+   "are able to": "現在形で、3時間探したあとの過去の出来事と合わない。"
+  }
+ },
+ {
+  "id": "JD-O-021",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 3,
+  "card": "JD-02",
+  "type": "空所補充",
+  "stem": "I'm not sure, but I ( ) the back door unlocked when I left.",
+  "choices": [
+   "must have left",
+   "can't have left",
+   "may have left",
+   "may leave"
+  ],
+  "answer": "may have left",
+  "ja": "確かではないが、出かけるときに裏口に鍵をかけ忘れたかもしれない。",
+  "why": "過去のことを I'm not sure 程度の確信で推量しているので may have p.p.。",
+  "wrong": {
+   "must have left": "「～したに違いない」という強い確信で、I'm not sure と矛盾する。",
+   "can't have left": "「～したはずがない」という強い確信で、I'm not sure と矛盾する。",
+   "may leave": "may＋原形はこれからのことで、when I left（過去）と合わない。"
+  }
+ },
+ {
+  "id": "JD-O-022",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 3,
+  "card": "JD-02",
+  "type": "空所補充",
+  "stem": "Look at all these photos — your trip ( ) a lot of fun!",
+  "choices": [
+   "must be",
+   "can't have been",
+   "must have",
+   "must have been"
+  ],
+  "answer": "must have been",
+  "ja": "これだけの写真を見てよ。旅行はとても楽しかったに違いない！",
+  "why": "すでに終わった旅行について、写真を根拠に推量しているので must have been。",
+  "wrong": {
+   "must be": "must be は今のことの推量で、終わった旅行の話と合わない。",
+   "can't have been": "「楽しかったはずがない」となり、文末の ! や写真の様子と合わない。",
+   "must have": "must have の後ろに過去分詞がなく、文が成り立たない。"
+  }
+ },
+ {
+  "id": "JD-O-023",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 3,
+  "card": "JD-03",
+  "type": "空所補充",
+  "stem": "You ( ) him your password. Now he can read all your e-mails.",
+  "choices": [
+   "ought to have told",
+   "shouldn't have told",
+   "needn't tell",
+   "mustn't tell"
+  ],
+  "answer": "shouldn't have told",
+  "ja": "彼にパスワードを教えるべきではなかった。今や彼はあなたのメールを全部読めてしまう。",
+  "why": "すでに教えてしまったことを非難しているので shouldn't have p.p.。",
+  "wrong": {
+   "ought to have told": "「教えるべきだった」となり、メールを読まれてしまうという結果と合わない。",
+   "needn't tell": "needn't＋原形はこれからのことで、すでに教えてしまった状況と合わない。",
+   "mustn't tell": "mustn't＋原形はこれからの禁止で、すでに教えてしまった状況と合わない。"
+  }
+ },
+ {
+  "id": "JD-O-024",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 3,
+  "card": "JD-03",
+  "type": "空所補充",
+  "stem": "All the papers on my desk blew away. I ought ( ) the window open last night.",
+  "choices": [
+   "not to have left",
+   "to not have leave",
+   "not have left",
+   "to have not leaving"
+  ],
+  "answer": "not to have left",
+  "ja": "机の上の書類がすべて飛ばされた。昨夜窓を開けっぱなしにするべきではなかった。",
+  "why": "ought to have p.p. の否定は ought not to have p.p.。not は to の前に置く。",
+  "wrong": {
+   "to not have leave": "have の後ろは過去分詞で、原形 leave は置けない。",
+   "not have left": "ought の後ろに to が必要。",
+   "to have not leaving": "have の後ろは過去分詞で、～ing 形は置けない。"
+  }
+ },
+ {
+  "id": "JD-O-025",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 3,
+  "card": "JD-04",
+  "type": "空所補充",
+  "stem": "Visitors ( ) touch the paintings. If they do, an alarm will go off.",
+  "choices": [
+   "must not",
+   "need not",
+   "don't have to",
+   "have not to"
+  ],
+  "answer": "must not",
+  "ja": "来館者は絵に触れてはいけない。触ると警報が鳴る。",
+  "why": "触ると警報が鳴るので「～してはいけない」という禁止の must not。",
+  "wrong": {
+   "need not": "「触る必要はない」となり、警報が鳴るという後の文と合わない。",
+   "don't have to": "「触る必要はない」となり、禁止の意味にならない。",
+   "have not to": "have to の否定は don't have to で、have not to とはしない。"
+  }
+ },
+ {
+  "id": "JD-O-026",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 3,
+  "card": "JD-07",
+  "type": "空所補充",
+  "stem": "May this little charm ( ) you from harm on your long trip.",
+  "choices": [
+   "protects",
+   "protected",
+   "protecting",
+   "protect"
+  ],
+  "answer": "protect",
+  "ja": "この小さなお守りが長旅のあいだあなたを危険から守ってくれますように。",
+  "why": "祈願の May S V では、主語が三人称単数でも動詞は原形。",
+  "wrong": {
+   "protects": "助動詞 May の後ろなので、三単現の s は付かない。",
+   "protected": "助動詞の後ろに過去形は置けない。",
+   "protecting": "助動詞の後ろに～ing 形は置けない。"
+  }
+ },
+ {
+  "id": "JD-O-027",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 3,
+  "card": "JD-08",
+  "type": "空所補充",
+  "stem": "You ( ) to live in Osaka, didn't you?",
+  "choices": [
+   "would",
+   "were used",
+   "used",
+   "use"
+  ],
+  "answer": "used",
+  "ja": "以前は大阪に住んでいたよね？",
+  "why": "過去の状態を表す used to。付加疑問が didn't you なので一般動詞の過去形 used。",
+  "wrong": {
+   "would": "would の後ろに to は付かず、live のような状態にも使えない。",
+   "were used": "be used to は「～に慣れている」で後ろは名詞・動名詞。付加疑問も weren't になる。",
+   "use": "付加疑問 didn't が過去を示すので、現在形 use は合わない。"
+  }
+ },
+ {
+  "id": "JD-O-028",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 3,
+  "card": "JD-09",
+  "type": "空所補充",
+  "stem": "I'm sorry that you ( ) think so badly of me.",
+  "choices": [
+   "should",
+   "must",
+   "shall",
+   "ought"
+  ],
+  "answer": "should",
+  "ja": "あなたが私のことをそんなに悪く思うなんて残念だ。",
+  "why": "I'm sorry that ～ のように感情を表す語の後の that 節で should＋原形を使う。",
+  "wrong": {
+   "must": "must では「思わなければならない」となり、感情の that 節の意味にならない。",
+   "shall": "shall には感情の that 節で使う用法はない。",
+   "ought": "ought の後ろには to が必要。"
+  }
+ },
+ {
+  "id": "JD-O-029",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 3,
+  "card": "JD-09",
+  "type": "空所補充",
+  "stem": "It is natural that parents ( ) worried about their children.",
+  "choices": [
+   "should",
+   "being",
+   "should be",
+   "be to"
+  ],
+  "answer": "should be",
+  "ja": "親が子どものことを心配するのは当然だ。",
+  "why": "判断を表す It is natural that の節で should＋原形。worried の前に be が必要。",
+  "wrong": {
+   "should": "should の後ろに be がないと、形容詞 worried を続けられない。",
+   "being": "being では that 節の述語にならない。",
+   "be to": "be to では文の形が成り立たない。"
+  }
+ },
+ {
+  "id": "JD-O-030",
+  "unit": "助動詞",
+  "level": "応用",
+  "set": 3,
+  "card": "JD-11",
+  "type": "空所補充",
+  "stem": "He ( ) tell his father the truth.",
+  "choices": [
+   "not dared",
+   "dared not",
+   "dared not to",
+   "did dare not"
+  ],
+  "answer": "dared not",
+  "ja": "彼は父親に本当のことを言う勇気がなかった。",
+  "why": "助動詞の dare は否定で dare (dared) not＋原形「～する勇気がない」。",
+  "wrong": {
+   "not dared": "not の位置が誤り。助動詞 dared の後ろに置く。",
+   "dared not to": "助動詞の dare の後ろに to は付けない。",
+   "did dare not": "did の後ろに dare not を置く形は成り立たない。"
+  }
+ }
+]

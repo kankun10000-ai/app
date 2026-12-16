@@ -1,0 +1,4142 @@
+[
+ {
+  "id": "ZE-K-001",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "ZE-18",
+  "type": "空所補充",
+  "stem": "My opinion is different ( ) yours.",
+  "choices": [
+   "with",
+   "of",
+   "from",
+   "at"
+  ],
+  "answer": "from",
+  "ja": "私の意見はあなたの意見と違う。",
+  "why": "be different from ～で「～と違う」。",
+  "wrong": {
+   "with": "different with とは言わない。",
+   "of": "different of とは言わない。",
+   "at": "different at とは言わない。"
+  }
+ },
+ {
+  "id": "ZE-K-002",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "ZE-04",
+  "type": "空所補充",
+  "stem": "Many students were reading books ( ) the train.",
+  "choices": [
+   "on",
+   "to",
+   "by",
+   "at"
+  ],
+  "answer": "on",
+  "ja": "多くの生徒が電車の中で本を読んでいた。",
+  "why": "電車などの大型・公共の乗り物に乗っているときは on。",
+  "wrong": {
+   "at": "at は地点を表す。",
+   "by": "by train は手段の言い方で、the がつくと使えない。",
+   "to": "to は方向を表す。"
+  }
+ },
+ {
+  "id": "ZE-K-003",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "ZE-08",
+  "type": "空所補充",
+  "stem": "We have lived in this town ( ) 2015.",
+  "choices": [
+   "from",
+   "during",
+   "for",
+   "since"
+  ],
+  "answer": "since",
+  "ja": "私たちは2015年からこの町に住んでいる。",
+  "why": "現在完了で「～以来ずっと」の起点を表すのは since。",
+  "wrong": {
+   "from": "from は単なる起点で、現在完了の継続の起点には since を使う。",
+   "for": "for の後ろには期間の長さを置く。",
+   "during": "during の後ろには期間の名前を置き、年号だけは置かない。"
+  }
+ },
+ {
+  "id": "ZE-K-004",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "ZE-21",
+  "type": "空所補充",
+  "stem": "Ken can swim ( ) a fish.",
+  "choices": [
+   "to",
+   "as",
+   "of",
+   "like"
+  ],
+  "answer": "like",
+  "ja": "ケンは魚のように泳げる。",
+  "why": "「～のように（似ている）」は like。",
+  "wrong": {
+   "as": "as a fish だと「魚として（魚の立場で）」の意味になる。",
+   "to": "to は方向を表す。",
+   "of": "of は所属・部分を表す。"
+  }
+ },
+ {
+  "id": "ZE-K-005",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "ZE-12",
+  "type": "空所補充",
+  "stem": "Divide the cake ( ) you and your brother.",
+  "choices": [
+   "between",
+   "among",
+   "during",
+   "across"
+  ],
+  "answer": "between",
+  "ja": "ケーキをあなたと弟とで分けなさい。",
+  "why": "you and your brother の2人の間なので between。",
+  "wrong": {
+   "among": "among は3人以上に使う。",
+   "across": "across は「横切って」を表す。",
+   "during": "during は期間を表す。"
+  }
+ },
+ {
+  "id": "ZE-K-006",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "ZE-06",
+  "type": "空所補充",
+  "stem": "She stayed in Kyoto ( ) three days.",
+  "choices": [
+   "during",
+   "since",
+   "for",
+   "while"
+  ],
+  "answer": "for",
+  "ja": "彼女は京都に3日間滞在した。",
+  "why": "three days は数字の期間なので for。",
+  "wrong": {
+   "during": "during の後ろには the vacation など期間の名前を置き、数字の期間は置かない。",
+   "since": "since は起点を表し、現在完了とともに使う。",
+   "while": "while は接続詞なので後ろに S V が必要。"
+  }
+ },
+ {
+  "id": "ZE-K-007",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "ZE-01",
+  "type": "空所補充",
+  "stem": "The concert starts ( ) seven thirty tonight.",
+  "choices": [
+   "on",
+   "at",
+   "in",
+   "for"
+  ],
+  "answer": "at",
+  "ja": "コンサートは今夜7時半に始まる。",
+  "why": "seven thirty は時刻（時の一点）なので at。",
+  "wrong": {
+   "on": "on は日・曜日に使う。",
+   "in": "in は月・年など幅のある期間に使う。",
+   "for": "for は期間の長さを表すので、開始時刻には使えない。"
+  }
+ },
+ {
+  "id": "ZE-K-008",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "ZE-10",
+  "type": "空所補充",
+  "stem": "The letter was written ( ) English.",
+  "choices": [
+   "with",
+   "in",
+   "by",
+   "on"
+  ],
+  "answer": "in",
+  "ja": "その手紙は英語で書かれていた。",
+  "why": "言語は in。",
+  "wrong": {
+   "with": "with は道具に使い、言語には使わない。",
+   "by": "by は交通・通信の手段や受動態の行為者に使う。",
+   "on": "on は接触を表す。"
+  }
+ },
+ {
+  "id": "ZE-K-009",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "ZE-02",
+  "type": "空所補充",
+  "stem": "Let's go to the park ( ).",
+  "choices": [
+   "in this afternoon",
+   "this afternoon",
+   "on this afternoon",
+   "at this afternoon"
+  ],
+  "answer": "this afternoon",
+  "ja": "今日の午後、公園に行こう。",
+  "why": "this がつく時の語句には前置詞をつけない。",
+  "wrong": {
+   "in this afternoon": "in the afternoon とは言うが、this がつくと in は不要。",
+   "on this afternoon": "this afternoon の前に on は不要。",
+   "at this afternoon": "this afternoon の前に at は不要。"
+  }
+ },
+ {
+  "id": "ZE-K-010",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "ZE-14",
+  "type": "空所補充",
+  "stem": "Her grandfather died ( ) cancer last year.",
+  "choices": [
+   "by",
+   "at",
+   "with",
+   "of"
+  ],
+  "answer": "of",
+  "ja": "彼女の祖父は昨年がんで亡くなった。",
+  "why": "病気が原因で死ぬのは die of。",
+  "wrong": {
+   "by": "by は行為者・手段を表し、病気による死には使わない。",
+   "with": "with は感情による身体反応（tremble with fear）などに使う。",
+   "at": "at は時・場所の一点を表す。"
+  }
+ },
+ {
+  "id": "ZE-K-011",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "ZE-12",
+  "type": "空所補充",
+  "stem": "She was the youngest ( ) the five members.",
+  "choices": [
+   "among",
+   "across",
+   "during",
+   "between"
+  ],
+  "answer": "among",
+  "ja": "彼女は5人のメンバーの中で一番若かった。",
+  "why": "5人という3人以上の集団の中なので among。",
+  "wrong": {
+   "between": "between は2者の間に使う。",
+   "during": "during は期間を表す。",
+   "across": "across は「横切って」を表す。"
+  }
+ },
+ {
+  "id": "ZE-K-012",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "ZE-04",
+  "type": "空所補充",
+  "stem": "Get ( ) the car, Ken. We're late.",
+  "choices": [
+   "in",
+   "at",
+   "by",
+   "on"
+  ],
+  "answer": "in",
+  "ja": "ケン、車に乗って。遅れちゃうよ。",
+  "why": "乗用車に乗り込むのは get in（get into）。",
+  "wrong": {
+   "on": "試験では乗用車に on は使わない（on はバス・電車など）。",
+   "at": "get at は「～に手が届く」の意味になる。",
+   "by": "get by は「何とかやっていく」の意味になる。"
+  }
+ },
+ {
+  "id": "ZE-K-013",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "ZE-01",
+  "type": "空所補充",
+  "stem": "My grandmother was born ( ) 1958.",
+  "choices": [
+   "on",
+   "to",
+   "at",
+   "in"
+  ],
+  "answer": "in",
+  "ja": "祖母は1958年に生まれた。",
+  "why": "年は幅のある期間なので in。",
+  "wrong": {
+   "at": "at は時刻など時の一点に使う。",
+   "on": "on は日付・曜日に使う。",
+   "to": "to は方向・到達点を表し、生まれた年には使わない。"
+  }
+ },
+ {
+  "id": "ZE-K-014",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "ZE-10",
+  "type": "空所補充",
+  "stem": "He sent me the photos ( ) e-mail.",
+  "choices": [
+   "by",
+   "on",
+   "with",
+   "in"
+  ],
+  "answer": "by",
+  "ja": "彼はメールで写真を送ってくれた。",
+  "why": "通信手段は by＋無冠詞の名詞。",
+  "wrong": {
+   "with": "with は手に持つ道具に使う。",
+   "in": "in は言語・材料に使う。",
+   "on": "on は接触を表し、通信手段には使わない。"
+  }
+ },
+ {
+  "id": "ZE-K-015",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "ZE-16",
+  "type": "空所補充",
+  "stem": "This dictionary will be ( ) great use to you.",
+  "choices": [
+   "with",
+   "in",
+   "for",
+   "of"
+  ],
+  "answer": "of",
+  "ja": "この辞書はあなたにとても役立つだろう。",
+  "why": "of＋抽象名詞で形容詞の働き。of great use＝very useful。",
+  "wrong": {
+   "in": "in use は「使用中で」の意味で、great はつけない。",
+   "with": "with＋抽象名詞は副詞の働きで、be 動詞の補語にならない。",
+   "for": "for use は「使うための」で、great use to you とつながらない。"
+  }
+ },
+ {
+  "id": "ZE-K-016",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "ZE-06",
+  "type": "空所補充",
+  "stem": "He fell asleep ( ) the meeting.",
+  "choices": [
+   "while",
+   "during",
+   "for",
+   "since"
+  ],
+  "answer": "during",
+  "ja": "彼は会議中に眠ってしまった。",
+  "why": "the meeting は特定の期間を表す名詞なので during。",
+  "wrong": {
+   "for": "for は「どれくらいの間」と長さを表すので、会議という出来事には合わない。",
+   "while": "while は接続詞なので後ろに S V が必要。",
+   "since": "since は「～以来」で、過去形の文には合わない。"
+  }
+ },
+ {
+  "id": "ZE-K-017",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "ZE-08",
+  "type": "空所補充",
+  "stem": "The shop is open ( ) Monday to Saturday.",
+  "choices": [
+   "from",
+   "since",
+   "for",
+   "by"
+  ],
+  "answer": "from",
+  "ja": "その店は月曜日から土曜日まで開いている。",
+  "why": "to と組になって範囲の起点を表すのは from。",
+  "wrong": {
+   "since": "since は現在完了とともに「～以来」を表し、to と組にならない。",
+   "for": "for は期間の長さを表す。",
+   "by": "by は期限を表す。"
+  }
+ },
+ {
+  "id": "ZE-K-018",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "ZE-19",
+  "type": "空所補充",
+  "stem": "Whether we go or not depends ( ) the weather.",
+  "choices": [
+   "at",
+   "in",
+   "of",
+   "on"
+  ],
+  "answer": "on",
+  "ja": "行くかどうかは天気次第だ。",
+  "why": "depend on ～で「～次第だ」。",
+  "wrong": {
+   "in": "depend in とは言わない。",
+   "of": "depend of とは言わない。",
+   "at": "depend at とは言わない。"
+  }
+ },
+ {
+  "id": "ZE-K-019",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "ZE-22",
+  "type": "空所補充",
+  "stem": "( ) English, she can speak French and Chinese.",
+  "choices": [
+   "Beside",
+   "Except",
+   "Among",
+   "Besides"
+  ],
+  "answer": "Besides",
+  "ja": "英語に加えて、彼女はフランス語と中国語が話せる。",
+  "why": "「～に加えて」は besides。",
+  "wrong": {
+   "Except": "except は「～を除いて」で、英語が話せないことになってしまう。",
+   "Beside": "beside は「～のそばに」で場所を表す。",
+   "Among": "among は「3つ以上の間で」を表す。"
+  }
+ },
+ {
+  "id": "ZE-K-020",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "ZE-02",
+  "type": "空所補充",
+  "stem": "The library will be closed ( ).",
+  "choices": [
+   "in tomorrow",
+   "on tomorrow",
+   "at tomorrow",
+   "tomorrow"
+  ],
+  "answer": "tomorrow",
+  "ja": "図書館は明日休館だ。",
+  "why": "tomorrow はそれだけで副詞なので前置詞はつけない。",
+  "wrong": {
+   "in tomorrow": "tomorrow の前に in は置けない。",
+   "on tomorrow": "tomorrow の前に on は置けない。",
+   "at tomorrow": "tomorrow の前に at は置けない。"
+  }
+ },
+ {
+  "id": "ZE-K-021",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "ZE-06",
+  "type": "空所補充",
+  "stem": "I have known Mika ( ) ten years.",
+  "choices": [
+   "for",
+   "during",
+   "while",
+   "since"
+  ],
+  "answer": "for",
+  "ja": "私はミカと知り合って10年になる。",
+  "why": "ten years は数字の期間なので for。",
+  "wrong": {
+   "since": "since の後ろには起点（2015, last year など）を置く。期間の長さは置かない。",
+   "during": "during の後ろには数字の期間を置かない。",
+   "while": "while は接続詞なので後ろに S V が必要。"
+  }
+ },
+ {
+  "id": "ZE-K-022",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "ZE-11",
+  "type": "空所補充",
+  "stem": "Our team won the game ( ) three points.",
+  "choices": [
+   "with",
+   "in",
+   "for",
+   "by"
+  ],
+  "answer": "by",
+  "ja": "私たちのチームは3点差で試合に勝った。",
+  "why": "勝ち負けの「差」は by。",
+  "wrong": {
+   "with": "with は道具や同伴を表し、点差には使わない。",
+   "in": "in は時間・範囲を表す。",
+   "for": "for は目的・期間を表す。"
+  }
+ },
+ {
+  "id": "ZE-K-023",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "ZE-05",
+  "type": "空所補充",
+  "stem": "Please hand in your report ( ) Friday.",
+  "choices": [
+   "by",
+   "until",
+   "for",
+   "since"
+  ],
+  "answer": "by",
+  "ja": "金曜日までにレポートを提出してください。",
+  "why": "提出は1回で終わる動作なので、期限の by。",
+  "wrong": {
+   "until": "until は「～までずっと」で、提出し続けることになってしまう。",
+   "for": "for は期間の長さを表す。",
+   "since": "since は「～以来」で現在完了とともに使う。"
+  }
+ },
+ {
+  "id": "ZE-K-024",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "ZE-16",
+  "type": "空所補充",
+  "stem": "She solved the problem ( ) ease.",
+  "choices": [
+   "by",
+   "of",
+   "with",
+   "at"
+  ],
+  "answer": "with",
+  "ja": "彼女はその問題をたやすく解いた。",
+  "why": "with＋抽象名詞で副詞の働き。with ease＝easily。",
+  "wrong": {
+   "of": "of ease は形容詞の働きで、動詞 solved を修飾できない。",
+   "by": "by ease という言い方はない。",
+   "at": "at ease は「くつろいで」の意味で、問題を解く様子には合わない。"
+  }
+ },
+ {
+  "id": "ZE-K-025",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "ZE-01",
+  "type": "空所補充",
+  "stem": "We have no classes ( ) Saturdays.",
+  "choices": [
+   "in",
+   "at",
+   "to",
+   "on"
+  ],
+  "answer": "on",
+  "ja": "土曜日は授業がない。",
+  "why": "曜日は on。Saturdays と複数形にすると「毎週土曜日」。",
+  "wrong": {
+   "in": "in は月・年・季節に使う。",
+   "at": "at は時刻に使う。",
+   "to": "to は方向・到達点を表す。"
+  }
+ },
+ {
+  "id": "ZE-K-026",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "ZE-09",
+  "type": "空所補充",
+  "stem": "The boy swam ( ) the river to the other side.",
+  "choices": [
+   "under",
+   "along",
+   "across",
+   "above"
+  ],
+  "answer": "across",
+  "ja": "少年は川を泳いで向こう岸に渡った。",
+  "why": "向こう側へ横切るのは across。",
+  "wrong": {
+   "along": "along は「～に沿って」で、向こう岸には渡らない。",
+   "above": "above は「～より上方に」で、泳ぐ動きには合わない。",
+   "under": "under は「～の下に」で、川を渡る意味にならない。"
+  }
+ },
+ {
+  "id": "ZE-K-027",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "ZE-22",
+  "type": "空所補充",
+  "stem": "Come and sit ( ) me.",
+  "choices": [
+   "among",
+   "besides",
+   "except",
+   "beside"
+  ],
+  "answer": "beside",
+  "ja": "こっちに来て私の隣に座って。",
+  "why": "場所の「～のそばに」は s のない beside。",
+  "wrong": {
+   "besides": "besides は「～に加えて」で、場所は表さない。",
+   "except": "except は「～を除いて」。",
+   "among": "among は3者以上の集団の中に使う。"
+  }
+ },
+ {
+  "id": "ZE-K-028",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "ZE-13",
+  "type": "空所補充",
+  "stem": "The game was put off ( ) the heavy rain.",
+  "choices": [
+   "because",
+   "because of",
+   "while",
+   "although"
+  ],
+  "answer": "because of",
+  "ja": "大雨のために試合は延期された。",
+  "why": "後ろが名詞（the heavy rain）だけなので前置詞の because of。",
+  "wrong": {
+   "because": "because は接続詞なので後ろに S V が必要。",
+   "although": "although は接続詞で、意味も「～だけれども」となり合わない。",
+   "while": "while は接続詞なので後ろに S V が必要。"
+  }
+ },
+ {
+  "id": "ZE-K-029",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "ZE-19",
+  "type": "空所補充",
+  "stem": "Water consists ( ) hydrogen and oxygen.",
+  "choices": [
+   "on",
+   "of",
+   "from",
+   "in"
+  ],
+  "answer": "of",
+  "ja": "水は水素と酸素から成る。",
+  "why": "consist of ～で「～から成る（材料）」。",
+  "wrong": {
+   "in": "consist in は「～にある（本質）」で、材料には使わない。",
+   "on": "consist on とは言わない。",
+   "from": "consist from とは言わない。"
+  }
+ },
+ {
+  "id": "ZE-K-030",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "ZE-03",
+  "type": "空所補充",
+  "stem": "There is a big map ( ) the wall of our classroom.",
+  "choices": [
+   "into",
+   "in",
+   "on",
+   "at"
+  ],
+  "answer": "on",
+  "ja": "私たちの教室の壁には大きな地図が貼ってある。",
+  "why": "壁の表面に接しているので on。",
+  "wrong": {
+   "in": "in the wall だと壁の内部に埋まっている意味になる。",
+   "at": "at は地点を表し、壁に貼られた状態には使わない。",
+   "into": "into は「～の中へ」という動きを表す。"
+  }
+ },
+ {
+  "id": "ZE-K-031",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "ZE-23",
+  "type": "空所補充",
+  "stem": "Thank you for ( ) me.",
+  "choices": [
+   "to help",
+   "helped",
+   "helping",
+   "help"
+  ],
+  "answer": "helping",
+  "ja": "手伝ってくれてありがとう。",
+  "why": "前置詞 for の後ろの動詞は動名詞にする。",
+  "wrong": {
+   "help": "前置詞の後ろに動詞の原形は置けない。",
+   "to help": "前置詞の後ろに to 不定詞は置けない。",
+   "helped": "前置詞の後ろに過去形は置けない。"
+  }
+ },
+ {
+  "id": "ZE-K-032",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "ZE-06",
+  "type": "空所補充",
+  "stem": "The phone rang twice ( ) the night.",
+  "choices": [
+   "since",
+   "during",
+   "while",
+   "for"
+  ],
+  "answer": "during",
+  "ja": "夜の間に電話が2回鳴った。",
+  "why": "「その期間のうちのいつか」に起きたことなので during。",
+  "wrong": {
+   "for": "for は期間の長さを表し、2回鳴ったという出来事の時には合わない。",
+   "while": "while は接続詞なので後ろに S V が必要。",
+   "since": "since は「～以来」で現在完了とともに使う。"
+  }
+ },
+ {
+  "id": "ZE-K-033",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "ZE-13",
+  "type": "空所補充",
+  "stem": "We went out ( ) it was raining hard.",
+  "choices": [
+   "although",
+   "despite",
+   "during",
+   "because of"
+  ],
+  "answer": "although",
+  "ja": "激しく雨が降っていたが、私たちは外出した。",
+  "why": "後ろに S V（it was raining）があるので接続詞。意味は「～だけれども」の although。",
+  "wrong": {
+   "despite": "despite は前置詞なので後ろに S V を置けない。",
+   "during": "during は前置詞なので後ろに S V を置けない。",
+   "because of": "because of は前置詞なので後ろに S V を置けない。"
+  }
+ },
+ {
+  "id": "ZE-K-034",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "ZE-05",
+  "type": "空所補充",
+  "stem": "I waited for her ( ) six o'clock, but she didn't come.",
+  "choices": [
+   "until",
+   "on",
+   "by",
+   "in"
+  ],
+  "answer": "until",
+  "ja": "私は6時まで彼女を待ったが、彼女は来なかった。",
+  "why": "待つという動作が6時まで続いたので、継続の until。",
+  "wrong": {
+   "by": "by は「～までに」と完了の期限を表し、待つ動作の継続には合わない。",
+   "on": "on は日・曜日に使う。",
+   "in": "in は月・年など幅のある期間に使う。"
+  }
+ },
+ {
+  "id": "ZE-K-035",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "ZE-17",
+  "type": "空所補充",
+  "stem": "Don't speak so loudly ( ) public.",
+  "choices": [
+   "by",
+   "in",
+   "on",
+   "at"
+  ],
+  "answer": "in",
+  "ja": "人前でそんなに大声で話してはいけない。",
+  "why": "in public で「人前で・公の場で」。",
+  "wrong": {
+   "on": "on public という言い方はない。",
+   "at": "at public という言い方はない。",
+   "by": "by public という言い方はない。"
+  }
+ },
+ {
+  "id": "ZE-K-036",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "ZE-03",
+  "type": "空所補充",
+  "stem": "Let's meet ( ) the bus stop at four.",
+  "choices": [
+   "in",
+   "to",
+   "at",
+   "on"
+  ],
+  "answer": "at",
+  "ja": "4時にバス停で会おう。",
+  "why": "バス停は待ち合わせの「地点」なので at。",
+  "wrong": {
+   "in": "in は建物や空間の中に使う。バス停は中に入る場所ではない。",
+   "on": "on は表面に接していることを表す。",
+   "to": "to は方向を表し、meet ( ) the bus stop の場所には使わない。"
+  }
+ },
+ {
+  "id": "ZE-K-037",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "ZE-09",
+  "type": "空所補充",
+  "stem": "There are many cherry trees ( ) this river.",
+  "choices": [
+   "along",
+   "across",
+   "above",
+   "through"
+  ],
+  "answer": "along",
+  "ja": "この川沿いにたくさんの桜の木がある。",
+  "why": "川に沿って並んでいるので along。",
+  "wrong": {
+   "across": "across は「横切って」で、木が並ぶ様子には合わない。",
+   "above": "above は「上方に」で、木が川の上に浮かぶことになる。",
+   "through": "through は「中を通り抜けて」を表す。"
+  }
+ },
+ {
+  "id": "ZE-K-038",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "ZE-11",
+  "type": "空所補充",
+  "stem": "My sister is older than me ( ) two years.",
+  "choices": [
+   "in",
+   "with",
+   "for",
+   "by"
+  ],
+  "answer": "by",
+  "ja": "姉は私より2歳年上だ。",
+  "why": "比較級と使う「差」は by。",
+  "wrong": {
+   "with": "with は差を表さない。",
+   "in": "in two years だと「2年後に」の意味になる。",
+   "for": "for two years だと「2年間」の意味になる。"
+  }
+ },
+ {
+  "id": "ZE-K-039",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "ZE-01",
+  "type": "空所補充",
+  "stem": "It often snows here ( ) February.",
+  "choices": [
+   "at",
+   "for",
+   "in",
+   "on"
+  ],
+  "answer": "in",
+  "ja": "ここでは2月によく雪が降る。",
+  "why": "月は幅のある期間なので in。",
+  "wrong": {
+   "on": "on は特定の日・曜日に使う。",
+   "at": "at は時刻などの一点に使う。",
+   "for": "for は「～の間」と長さを表すので、何月かを言うときには使わない。"
+  }
+ },
+ {
+  "id": "ZE-K-040",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "ZE-20",
+  "type": "空所補充",
+  "stem": "Let's play cards ( ) watching TV.",
+  "choices": [
+   "according to",
+   "in front of",
+   "instead of",
+   "thanks to"
+  ],
+  "answer": "instead of",
+  "ja": "テレビを見る代わりにトランプをしよう。",
+  "why": "instead of で「～の代わりに」。",
+  "wrong": {
+   "according to": "according to は「～によれば」。",
+   "thanks to": "thanks to は「～のおかげで」で意味が合わない。",
+   "in front of": "in front of は「～の前で」で、watching TV とつながらない。"
+  }
+ },
+ {
+  "id": "ZE-K-041",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "ZE-20",
+  "type": "空所補充",
+  "stem": "( ) the weather forecast, it will snow tomorrow.",
+  "choices": [
+   "Because",
+   "In addition to",
+   "According to",
+   "Instead of"
+  ],
+  "answer": "According to",
+  "ja": "天気予報によると、明日は雪が降る。",
+  "why": "according to で「～によれば」。",
+  "wrong": {
+   "Instead of": "instead of は「～の代わりに」で意味が合わない。",
+   "In addition to": "in addition to は「～に加えて」で意味が合わない。",
+   "Because": "because は接続詞なので後ろに S V が必要。"
+  }
+ },
+ {
+  "id": "ZE-K-042",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "ZE-07",
+  "type": "空所補充",
+  "stem": "The train will leave ( ) ten minutes.",
+  "choices": [
+   "in",
+   "since",
+   "after",
+   "for"
+  ],
+  "answer": "in",
+  "ja": "電車は10分後に出発する。",
+  "why": "今から見た未来の「～後」は in。",
+  "wrong": {
+   "after": "after は過去の出来事を基準にした「～後」に使い、今から先の「～後」には使わない。",
+   "for": "for は期間の長さを表す。",
+   "since": "since は起点を表し、未来の文には使わない。"
+  }
+ },
+ {
+  "id": "ZE-K-043",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "ZE-02",
+  "type": "空所補充",
+  "stem": "I'm going to visit my uncle ( ).",
+  "choices": [
+   "in next Sunday",
+   "at next Sunday",
+   "on next Sunday",
+   "next Sunday"
+  ],
+  "answer": "next Sunday",
+  "ja": "私は今度の日曜日におじを訪ねるつもりだ。",
+  "why": "next がつく時の語句は副詞として働くので前置詞をつけない。",
+  "wrong": {
+   "on next Sunday": "next Sunday の前に on は不要。",
+   "in next Sunday": "next Sunday の前に in は不要（曜日に in も使わない）。",
+   "at next Sunday": "next Sunday の前に at は不要。"
+  }
+ },
+ {
+  "id": "ZE-K-044",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "ZE-12",
+  "type": "空所補充",
+  "stem": "Mt. Fuji stands ( ) Shizuoka and Yamanashi.",
+  "choices": [
+   "between",
+   "through",
+   "among",
+   "during"
+  ],
+  "answer": "between",
+  "ja": "富士山は静岡と山梨の間にそびえている。",
+  "why": "A and B の2者の間は between。",
+  "wrong": {
+   "among": "among は3つ以上の集団の中に使う。",
+   "during": "during は期間を表す。",
+   "through": "through は「～を通り抜けて」を表す。"
+  }
+ },
+ {
+  "id": "ZE-K-045",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "ZE-10",
+  "type": "空所補充",
+  "stem": "I usually go to school ( ) bus.",
+  "choices": [
+   "on",
+   "in",
+   "by",
+   "with"
+  ],
+  "answer": "by",
+  "ja": "私はふだんバスで通学している。",
+  "why": "交通手段は by＋無冠詞の名詞。",
+  "wrong": {
+   "with": "with は手に持つ道具に使う。",
+   "in": "in は乗用車などに使い、その場合も in a car のように冠詞が必要。",
+   "on": "on を使うなら on the bus と冠詞が必要。"
+  }
+ },
+ {
+  "id": "ZE-K-046",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "ZE-13",
+  "type": "空所補充",
+  "stem": "Someone called me ( ) I was taking a bath.",
+  "choices": [
+   "while",
+   "because of",
+   "despite",
+   "during"
+  ],
+  "answer": "while",
+  "ja": "私が風呂に入っている間に誰かが電話をかけてきた。",
+  "why": "後ろに S V があり「～している間に」なので接続詞の while。",
+  "wrong": {
+   "during": "during は前置詞なので後ろに S V を置けない。",
+   "despite": "despite は前置詞なので後ろに S V を置けない。",
+   "because of": "because of は前置詞なので後ろに S V を置けない。"
+  }
+ },
+ {
+  "id": "ZE-K-047",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "ZE-17",
+  "type": "空所補充",
+  "stem": "You can't use this elevator. It's ( ) of order.",
+  "choices": [
+   "in",
+   "out",
+   "up",
+   "off"
+  ],
+  "answer": "out",
+  "ja": "このエレベーターは使えません。故障中です。",
+  "why": "out of order で「故障して」。",
+  "wrong": {
+   "in": "in of order という言い方はない。",
+   "off": "off of order という言い方はない。",
+   "up": "up of order という言い方はない。"
+  }
+ },
+ {
+  "id": "ZE-K-048",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "ZE-05",
+  "type": "空所補充",
+  "stem": "The store is open ( ) ten p.m. every day.",
+  "choices": [
+   "on",
+   "in",
+   "until",
+   "by"
+  ],
+  "answer": "until",
+  "ja": "その店は毎日午後10時まで開いている。",
+  "why": "開いている状態が10時まで続くので until。",
+  "wrong": {
+   "by": "by だと「10時までに開く」となり意味が通らない。",
+   "in": "in は時刻には使わない。",
+   "on": "on は日・曜日に使う。"
+  }
+ },
+ {
+  "id": "ZE-K-049",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "ZE-23",
+  "type": "空所補充",
+  "stem": "We talked about ( ) we should go during the trip.",
+  "choices": [
+   "it",
+   "where",
+   "that",
+   "to"
+  ],
+  "answer": "where",
+  "ja": "私たちは旅行中にどこへ行くべきか話し合った。",
+  "why": "前置詞の後ろに wh 節は置ける。go の行き先を問う where。",
+  "wrong": {
+   "that": "前置詞 about の後ろに that 節は置けない。",
+   "it": "it を入れると we should go と文がつながらない。",
+   "to": "to を入れると about to we should go となり文にならない。"
+  }
+ },
+ {
+  "id": "ZE-K-050",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "ZE-03",
+  "type": "空所補充",
+  "stem": "Who is the girl ( ) this picture?",
+  "choices": [
+   "at",
+   "to",
+   "on",
+   "in"
+  ],
+  "answer": "in",
+  "ja": "この写真の中の女の子は誰ですか。",
+  "why": "写真・絵に写っているものは「その中」にいるので in。",
+  "wrong": {
+   "on": "on this picture は写真の表面に何かが乗っている意味になる。",
+   "at": "at は地点に使い、写真の中の人物には使わない。",
+   "to": "to は方向を表す。"
+  }
+ },
+ {
+  "id": "ZE-K-051",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "ZE-10",
+  "type": "空所補充",
+  "stem": "Please write your name ( ) a pen.",
+  "choices": [
+   "on",
+   "with",
+   "at",
+   "by"
+  ],
+  "answer": "with",
+  "ja": "ペンで名前を書いてください。",
+  "why": "手に持って使う道具は with。",
+  "wrong": {
+   "by": "by は交通・通信の手段に使い、道具には使わない。",
+   "on": "on a pen だとペンの表面に書くことになる。",
+   "at": "at は地点を表す。"
+  }
+ },
+ {
+  "id": "ZE-K-052",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "ZE-03",
+  "type": "空所補充",
+  "stem": "Not a single cloud could be seen ( ) the sky.",
+  "choices": [
+   "at",
+   "in",
+   "to",
+   "on"
+  ],
+  "answer": "in",
+  "ja": "空には雲ひとつ見えなかった。",
+  "why": "空は広がりのある空間なので in the sky。",
+  "wrong": {
+   "on": "空の表面に接するわけではないので on は使わない。",
+   "at": "空は地点ではないので at は使わない。",
+   "to": "to は方向を表す。"
+  }
+ },
+ {
+  "id": "ZE-K-053",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "ZE-12",
+  "type": "空所補充",
+  "stem": "The singer is popular ( ) young people.",
+  "choices": [
+   "within",
+   "among",
+   "between",
+   "during"
+  ],
+  "answer": "among",
+  "ja": "その歌手は若者の間で人気がある。",
+  "why": "若者という3人以上の集団の中なので among。",
+  "wrong": {
+   "between": "between は2者の間に使う。",
+   "during": "during は期間を表す。",
+   "within": "within は「～以内に」を表す。"
+  }
+ },
+ {
+  "id": "ZE-K-054",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "ZE-05",
+  "type": "空所補充",
+  "stem": "Can you finish the work ( ) noon?",
+  "choices": [
+   "in",
+   "by",
+   "on",
+   "until"
+  ],
+  "answer": "by",
+  "ja": "正午までにその仕事を終えられますか。",
+  "why": "finish は1回で完了する動作なので期限の by。",
+  "wrong": {
+   "until": "until は継続を表すので、「終える」という完了の動作には合わない。",
+   "in": "noon には at を使い、in は使わない。",
+   "on": "on は日・曜日に使う。"
+  }
+ },
+ {
+  "id": "ZE-K-055",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "ZE-24",
+  "type": "空所補充",
+  "stem": "Do you know the girl ( ) long hair?",
+  "choices": [
+   "in",
+   "of",
+   "with",
+   "has"
+  ],
+  "answer": "with",
+  "ja": "長い髪の女の子を知っていますか。",
+  "why": "名詞のあとで「～を持った」と説明するのは with。",
+  "wrong": {
+   "has": "has は動詞なので、関係代名詞なしで名詞の後ろに置けない。",
+   "in": "in long hair という言い方はしない。",
+   "of": "of long hair という言い方はしない。"
+  }
+ },
+ {
+  "id": "ZE-K-056",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "ZE-21",
+  "type": "空所補充",
+  "stem": "My mother has worked ( ) a nurse for twenty years.",
+  "choices": [
+   "like",
+   "as",
+   "to",
+   "at"
+  ],
+  "answer": "as",
+  "ja": "母は20年間看護師として働いている。",
+  "why": "実際の職業・役割を表す「～として」は as。",
+  "wrong": {
+   "like": "like は「～のように」で、本当は看護師ではないのに似ている意味になる。",
+   "to": "work to という形では役割を表せない。",
+   "at": "at は場所を表す。"
+  }
+ },
+ {
+  "id": "ZE-K-057",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "ZE-02",
+  "type": "空所補充",
+  "stem": "She called me ( ).",
+  "choices": [
+   "last night",
+   "on last night",
+   "in last night",
+   "at last night"
+  ],
+  "answer": "last night",
+  "ja": "彼女は昨夜私に電話をくれた。",
+  "why": "last がつく時の語句は前置詞なしで副詞として使う。",
+  "wrong": {
+   "in last night": "last night の前に in は不要。",
+   "on last night": "last night の前に on は不要。",
+   "at last night": "at night とは言うが、last がつくと前置詞はつけない。"
+  }
+ },
+ {
+  "id": "ZE-K-058",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "ZE-13",
+  "type": "空所補充",
+  "stem": "She went to school ( ) her bad cold.",
+  "choices": [
+   "while",
+   "although",
+   "because",
+   "despite"
+  ],
+  "answer": "despite",
+  "ja": "ひどい風邪をひいていたにもかかわらず、彼女は学校へ行った。",
+  "why": "後ろが名詞だけで「～にもかかわらず」なので前置詞の despite。",
+  "wrong": {
+   "although": "although は接続詞なので後ろに S V が必要。",
+   "because": "because は接続詞なので後ろに S V が必要。",
+   "while": "while は接続詞なので後ろに S V が必要。"
+  }
+ },
+ {
+  "id": "ZE-K-059",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "ZE-07",
+  "type": "空所補充",
+  "stem": "Please return the book ( ) a week.",
+  "choices": [
+   "among",
+   "since",
+   "within",
+   "during"
+  ],
+  "answer": "within",
+  "ja": "1週間以内にその本を返してください。",
+  "why": "「～以内に」は within。",
+  "wrong": {
+   "since": "since は起点を表す。",
+   "during": "during の後ろには the summer など期間の名前を置く。",
+   "among": "among は「3つ以上の間で」を表す。"
+  }
+ },
+ {
+  "id": "ZE-K-060",
+  "unit": "前置詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "ZE-18",
+  "type": "空所補充",
+  "stem": "I'm proud ( ) my father.",
+  "choices": [
+   "with",
+   "for",
+   "of",
+   "at"
+  ],
+  "answer": "of",
+  "ja": "私は父を誇りに思っている。",
+  "why": "be proud of ～で「～を誇りに思う」。",
+  "wrong": {
+   "for": "proud は for をとらない。",
+   "with": "proud は with をとらない。",
+   "at": "proud は at をとらない。"
+  }
+ },
+ {
+  "id": "ZE-H-001",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 1,
+  "card": "ZE-15",
+  "type": "空所補充",
+  "stem": "The view from the top of the mountain was beautiful ( ) description.",
+  "choices": [
+   "under",
+   "across",
+   "beyond",
+   "among"
+  ],
+  "answer": "beyond",
+  "ja": "山頂からの眺めは言葉で表せないほど美しかった。",
+  "why": "beyond description で「言葉で表せないほど」。",
+  "wrong": {
+   "under": "under description という言い方はない。",
+   "across": "across は「横切って」。",
+   "among": "among は「3つ以上の間で」。"
+  }
+ },
+ {
+  "id": "ZE-H-002",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 1,
+  "card": "ZE-04",
+  "type": "空所補充",
+  "stem": "Get ( ) the bus at the third stop, and you'll see the museum.",
+  "choices": [
+   "off",
+   "down",
+   "out",
+   "from"
+  ],
+  "answer": "off",
+  "ja": "3つ目の停留所でバスを降りれば、博物館が見えます。",
+  "why": "バス・電車など大型の乗り物から降りるのは get off。",
+  "wrong": {
+   "out": "get out は乗用車・タクシーから降りるときに of をつけて使う（get out of the car）。",
+   "from": "get from the bus という言い方はしない。",
+   "down": "get down the bus という言い方はしない。"
+  }
+ },
+ {
+  "id": "ZE-H-003",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 1,
+  "card": "ZE-08",
+  "type": "空所補充",
+  "stem": "It has been snowing ( ) last night.",
+  "choices": [
+   "from",
+   "since",
+   "for",
+   "at"
+  ],
+  "answer": "since",
+  "ja": "昨夜からずっと雪が降っている。",
+  "why": "現在完了進行形で「～以来ずっと」の起点なので since。",
+  "wrong": {
+   "from": "from は単なる起点で、現在完了の継続の起点には since を使う。",
+   "for": "for の後ろには期間の長さを置く。",
+   "at": "at は時刻の一点を表す。"
+  }
+ },
+ {
+  "id": "ZE-H-004",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 1,
+  "card": "ZE-22",
+  "type": "空所補充",
+  "stem": "( ) being a good doctor, he is also a talented pianist.",
+  "choices": [
+   "Except",
+   "Among",
+   "Beside",
+   "Besides"
+  ],
+  "answer": "Besides",
+  "ja": "優れた医者であるうえに、彼は才能あるピアニストでもある。",
+  "why": "also とともに「～に加えて」を表すのは besides。",
+  "wrong": {
+   "Beside": "beside は「～のそばに」で場所を表す。",
+   "Except": "except は「～を除いて」で also と合わない。",
+   "Among": "among は「3つ以上の間で」。"
+  }
+ },
+ {
+  "id": "ZE-H-005",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 1,
+  "card": "ZE-11",
+  "type": "空所補充",
+  "stem": "I missed the last train ( ) five minutes.",
+  "choices": [
+   "with",
+   "in",
+   "by",
+   "for"
+  ],
+  "answer": "by",
+  "ja": "私は5分差で終電に乗り遅れた。",
+  "why": "「差」を表すのは by。",
+  "wrong": {
+   "for": "for five minutes だと「5分間」になる。",
+   "in": "in five minutes だと「5分後に」になる。",
+   "with": "with は差を表さない。"
+  }
+ },
+ {
+  "id": "ZE-H-006",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 1,
+  "card": "ZE-13",
+  "type": "空所補充",
+  "stem": "The flight was delayed ( ) the snowstorm.",
+  "choices": [
+   "although",
+   "because of",
+   "despite",
+   "because"
+  ],
+  "answer": "because of",
+  "ja": "吹雪のために飛行機が遅れた。",
+  "why": "後ろが名詞だけで理由を表すので because of。",
+  "wrong": {
+   "because": "because は接続詞なので後ろに S V が必要。",
+   "despite": "despite は「～にもかかわらず」で、遅れた理由にならない。",
+   "although": "although は接続詞で、後ろに S V が必要。"
+  }
+ },
+ {
+  "id": "ZE-H-007",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 1,
+  "card": "ZE-17",
+  "type": "空所補充",
+  "stem": "The new library is ( ) construction now.",
+  "choices": [
+   "at",
+   "in",
+   "on",
+   "under"
+  ],
+  "answer": "under",
+  "ja": "新しい図書館は今、建設中だ。",
+  "why": "under construction で「建設中・工事中」。",
+  "wrong": {
+   "on": "on construction という言い方はない。",
+   "in": "in construction という言い方はしない。",
+   "at": "at construction という言い方はない。"
+  }
+ },
+ {
+  "id": "ZE-H-008",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 1,
+  "card": "ZE-06",
+  "type": "空所補充",
+  "stem": "Nobody spoke ( ) the meal.",
+  "choices": [
+   "during",
+   "while",
+   "for",
+   "since"
+  ],
+  "answer": "during",
+  "ja": "食事の間、誰も口をきかなかった。",
+  "why": "the meal は期間を表す名詞なので during。",
+  "wrong": {
+   "while": "while は接続詞なので後ろに S V が必要。",
+   "for": "for the meal だと「食事のために」の意味になる。",
+   "since": "since は「～以来」で過去形の文には合わない。"
+  }
+ },
+ {
+  "id": "ZE-H-009",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 1,
+  "card": "ZE-01",
+  "type": "空所補充",
+  "stem": "We arrived in London ( ) the morning of May 5.",
+  "choices": [
+   "in",
+   "at",
+   "by",
+   "on"
+  ],
+  "answer": "on",
+  "ja": "私たちは5月5日の朝にロンドンに着いた。",
+  "why": "morning に日付（of May 5）がついて特定の日の朝になっているので on。",
+  "wrong": {
+   "in": "in the morning は一般的な「朝に」。特定の日の朝には on を使う。",
+   "at": "at は時刻などの一点に使う。",
+   "by": "by は「～までに」で、arrived と組むと期限の意味になり合わない。"
+  }
+ },
+ {
+  "id": "ZE-H-010",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 1,
+  "card": "ZE-20",
+  "type": "空所補充",
+  "stem": "( ) addition to English, he speaks Spanish.",
+  "choices": [
+   "In",
+   "On",
+   "With",
+   "By"
+  ],
+  "answer": "In",
+  "ja": "英語に加えて、彼はスペイン語を話す。",
+  "why": "in addition to で「～に加えて」。",
+  "wrong": {
+   "On": "on addition to という言い方はない。",
+   "By": "by addition to という言い方はない。",
+   "With": "with addition to という言い方はない。"
+  }
+ },
+ {
+  "id": "ZE-H-011",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 2,
+  "card": "ZE-18",
+  "type": "空所補充",
+  "stem": "Are you familiar ( ) this software?",
+  "choices": [
+   "with",
+   "of",
+   "to",
+   "for"
+  ],
+  "answer": "with",
+  "ja": "あなたはこのソフトウェアに詳しいですか。",
+  "why": "主語が人（you）で「物をよく知っている」なので familiar with。",
+  "wrong": {
+   "to": "familiar to は主語が物で「人によく知られている」ときに使う。",
+   "of": "familiar of とは言わない。",
+   "for": "familiar for とは言わない。"
+  }
+ },
+ {
+  "id": "ZE-H-012",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 2,
+  "card": "ZE-20",
+  "type": "空所補充",
+  "stem": "I'm writing to you ( ) behalf of my company.",
+  "choices": [
+   "for",
+   "by",
+   "at",
+   "on"
+  ],
+  "answer": "on",
+  "ja": "会社を代表してご連絡しております。",
+  "why": "on behalf of で「～を代表して」。",
+  "wrong": {
+   "at": "at behalf of という言い方はない。",
+   "by": "by behalf of という言い方はない。",
+   "for": "for behalf of という言い方はない。"
+  }
+ },
+ {
+  "id": "ZE-H-013",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 2,
+  "card": "ZE-11",
+  "type": "空所補充",
+  "stem": "Prices have gone up ( ) 10 percent since last year.",
+  "choices": [
+   "for",
+   "at",
+   "by",
+   "with"
+  ],
+  "answer": "by",
+  "ja": "物価は昨年から10％上がった。",
+  "why": "増減の「幅」は by。",
+  "wrong": {
+   "with": "with は幅を表さない。",
+   "for": "for は目的・期間を表す。",
+   "at": "at 10 percent だと「10％の水準で」となり、上がった幅にならない。"
+  }
+ },
+ {
+  "id": "ZE-H-014",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 2,
+  "card": "ZE-13",
+  "type": "空所補充",
+  "stem": "( ) she was young, she was very wise.",
+  "choices": [
+   "During",
+   "Although",
+   "In spite of",
+   "Despite"
+  ],
+  "answer": "Although",
+  "ja": "彼女は若かったが、とても賢かった。",
+  "why": "後ろに S V（she was young）があるので接続詞の although。",
+  "wrong": {
+   "Despite": "despite は前置詞なので後ろに S V を置けない。",
+   "In spite of": "in spite of は前置詞なので後ろに S V を置けない。",
+   "During": "during は前置詞なので後ろに S V を置けない。"
+  }
+ },
+ {
+  "id": "ZE-H-015",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 2,
+  "card": "ZE-22",
+  "type": "空所補充",
+  "stem": "There is a small lamp ( ) the bed.",
+  "choices": [
+   "except",
+   "besides",
+   "among",
+   "beside"
+  ],
+  "answer": "beside",
+  "ja": "ベッドのそばに小さなランプがある。",
+  "why": "場所の「～のそばに」は s のない beside。",
+  "wrong": {
+   "besides": "besides は「～に加えて」で場所を表さない。",
+   "except": "except は「～を除いて」。",
+   "among": "among は3者以上の集団の中。"
+  }
+ },
+ {
+  "id": "ZE-H-016",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 2,
+  "card": "ZE-06",
+  "type": "空所補充",
+  "stem": "The patient slept ( ) twelve hours after the operation.",
+  "choices": [
+   "for",
+   "while",
+   "since",
+   "during"
+  ],
+  "answer": "for",
+  "ja": "その患者は手術の後、12時間眠った。",
+  "why": "twelve hours は数字の期間なので for。",
+  "wrong": {
+   "during": "during の後ろに数字の期間は置かない。",
+   "while": "while は接続詞なので後ろに S V が必要。",
+   "since": "since は起点を表し、期間の長さは置かない。"
+  }
+ },
+ {
+  "id": "ZE-H-017",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 2,
+  "card": "ZE-05",
+  "type": "空所補充",
+  "stem": "You need to return these books to the library ( ) the end of this month.",
+  "choices": [
+   "for",
+   "by",
+   "since",
+   "until"
+  ],
+  "answer": "by",
+  "ja": "今月末までにこれらの本を図書館に返す必要がある。",
+  "why": "返却は1回で終わる動作なので期限の by。",
+  "wrong": {
+   "until": "until は「～までずっと」で、返却し続けることになってしまう。",
+   "since": "since は「～以来」で現在完了とともに使う。",
+   "for": "for は期間の長さを表す。"
+  }
+ },
+ {
+  "id": "ZE-H-018",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 2,
+  "card": "ZE-09",
+  "type": "空所補充",
+  "stem": "She put a blanket ( ) the sleeping baby.",
+  "choices": [
+   "through",
+   "over",
+   "above",
+   "along"
+  ],
+  "answer": "over",
+  "ja": "彼女は眠っている赤ちゃんに毛布をかけた。",
+  "why": "覆いかぶせるのは over。",
+  "wrong": {
+   "above": "above は離れた上方を表し、覆う意味はない。",
+   "along": "along は「～に沿って」。",
+   "through": "through は「～を通り抜けて」。"
+  }
+ },
+ {
+  "id": "ZE-H-019",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 2,
+  "card": "ZE-16",
+  "type": "空所補充",
+  "stem": "This information is ( ) great importance to our research.",
+  "choices": [
+   "with",
+   "in",
+   "of",
+   "by"
+  ],
+  "answer": "of",
+  "ja": "この情報は私たちの研究にとって非常に重要だ。",
+  "why": "of＋抽象名詞で形容詞の働き。of great importance＝very important。",
+  "wrong": {
+   "in": "in importance は補語として使わない。",
+   "with": "with＋抽象名詞は副詞の働きで、be 動詞の補語にならない。",
+   "by": "by importance という言い方はない。"
+  }
+ },
+ {
+  "id": "ZE-H-020",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 2,
+  "card": "ZE-01",
+  "type": "空所補充",
+  "stem": "I'll call you ( ) Christmas Day.",
+  "choices": [
+   "on",
+   "to",
+   "in",
+   "at"
+  ],
+  "answer": "on",
+  "ja": "クリスマスの日に電話するね。",
+  "why": "Christmas Day は特定の日なので on。",
+  "wrong": {
+   "in": "in は月・年・季節に使う。",
+   "at": "at Christmas（クリスマスの時期に）とは言うが、Day がつくと特定の日なので on。",
+   "to": "to は方向を表す。"
+  }
+ },
+ {
+  "id": "ZE-H-021",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 3,
+  "card": "ZE-09",
+  "type": "空所補充",
+  "stem": "The train passed ( ) a long tunnel.",
+  "choices": [
+   "above",
+   "through",
+   "along",
+   "across"
+  ],
+  "answer": "through",
+  "ja": "電車は長いトンネルを通り抜けた。",
+  "why": "トンネルの中を通り抜けるので through。",
+  "wrong": {
+   "across": "across は「横切って向こう側へ」で、トンネルの中を通る意味にならない。",
+   "along": "along は「～に沿って」。",
+   "above": "above は「～の上方を」で、トンネルの中を通らない。"
+  }
+ },
+ {
+  "id": "ZE-H-022",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 3,
+  "card": "ZE-11",
+  "type": "空所補充",
+  "stem": "This bridge is longer than that one ( ) 200 meters.",
+  "choices": [
+   "with",
+   "by",
+   "in",
+   "for"
+  ],
+  "answer": "by",
+  "ja": "この橋はあの橋より200メートル長い。",
+  "why": "比較級の「差」は by。",
+  "wrong": {
+   "with": "with は差を表さない。",
+   "for": "for は目的・期間を表す。",
+   "in": "in 200 meters は差の表し方ではない。"
+  }
+ },
+ {
+  "id": "ZE-H-023",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 3,
+  "card": "ZE-13",
+  "type": "空所補充",
+  "stem": "I met an old friend ( ) my stay in Hokkaido.",
+  "choices": [
+   "during",
+   "while",
+   "because",
+   "although"
+  ],
+  "answer": "during",
+  "ja": "北海道に滞在している間に、昔の友人に会った。",
+  "why": "後ろが名詞（my stay）だけなので前置詞の during。",
+  "wrong": {
+   "while": "while は接続詞なので後ろに S V が必要。",
+   "although": "although は接続詞で、意味も合わない。",
+   "because": "because は接続詞で、意味も合わない。"
+  }
+ },
+ {
+  "id": "ZE-H-024",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 3,
+  "card": "ZE-20",
+  "type": "空所補充",
+  "stem": "Anyone can join the club ( ) of age.",
+  "choices": [
+   "instead",
+   "regardless",
+   "ahead",
+   "out"
+  ],
+  "answer": "regardless",
+  "ja": "年齢に関係なく誰でもそのクラブに入れる。",
+  "why": "regardless of で「～に関係なく」。",
+  "wrong": {
+   "instead": "instead of は「～の代わりに」で意味が合わない。",
+   "ahead": "ahead of は「～より先に」で意味が合わない。",
+   "out": "out of age という言い方はしない。"
+  }
+ },
+ {
+  "id": "ZE-H-025",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 3,
+  "card": "ZE-16",
+  "type": "空所補充",
+  "stem": "I met her ( ) chance at the station.",
+  "choices": [
+   "of",
+   "with",
+   "in",
+   "by"
+  ],
+  "answer": "by",
+  "ja": "私は駅で偶然彼女に会った。",
+  "why": "by chance で「偶然に」。",
+  "wrong": {
+   "with": "with chance という言い方はない。",
+   "of": "of chance は形容詞の働きで、met を修飾できない。",
+   "in": "in chance という言い方はない。"
+  }
+ },
+ {
+  "id": "ZE-H-026",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 3,
+  "card": "ZE-18",
+  "type": "空所補充",
+  "stem": "His name is familiar ( ) many young people.",
+  "choices": [
+   "for",
+   "of",
+   "with",
+   "to"
+  ],
+  "answer": "to",
+  "ja": "彼の名前は多くの若者によく知られている。",
+  "why": "主語が物（His name）で「人によく知られている」なので familiar to。",
+  "wrong": {
+   "with": "familiar with は主語が人のときに使う。",
+   "of": "familiar of とは言わない。",
+   "for": "familiar for とは言わない。"
+  }
+ },
+ {
+  "id": "ZE-H-027",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 3,
+  "card": "ZE-05",
+  "type": "空所補充",
+  "stem": "The museum will be closed ( ) the end of March. It will reopen on April 1.",
+  "choices": [
+   "since",
+   "until",
+   "for",
+   "by"
+  ],
+  "answer": "until",
+  "ja": "博物館は3月末まで休館する。4月1日に再開する予定だ。",
+  "why": "休館の状態が3月末まで続くので until。",
+  "wrong": {
+   "by": "by だと「3月末までに閉館する」となり、再開の話とつながらない。",
+   "since": "since は「～以来」で現在完了とともに使う。",
+   "for": "for の後ろには期間の長さを置き、終わりの時点は置かない。"
+  }
+ },
+ {
+  "id": "ZE-H-028",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 3,
+  "card": "ZE-23",
+  "type": "空所補充",
+  "stem": "She is interested in ( ) abroad.",
+  "choices": [
+   "studied",
+   "to study",
+   "studying",
+   "study"
+  ],
+  "answer": "studying",
+  "ja": "彼女は留学することに興味がある。",
+  "why": "前置詞 in の後ろの動詞は動名詞にする。",
+  "wrong": {
+   "study": "前置詞の後ろに動詞の原形は置けない。",
+   "to study": "前置詞の後ろに to 不定詞は置けない。",
+   "studied": "前置詞の後ろに過去形は置けない。"
+  }
+ },
+ {
+  "id": "ZE-H-029",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 3,
+  "card": "ZE-07",
+  "type": "空所補充",
+  "stem": "The doctor will be back ( ) a few minutes.",
+  "choices": [
+   "during",
+   "in",
+   "since",
+   "after"
+  ],
+  "answer": "in",
+  "ja": "医師は数分後に戻ります。",
+  "why": "今から見た未来の「～後」は in。",
+  "wrong": {
+   "after": "after は過去の出来事を基準にした「～後」に使う。",
+   "since": "since は起点を表す。",
+   "during": "during は期間の名前の前に置く。"
+  }
+ },
+ {
+  "id": "ZE-H-030",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 3,
+  "card": "ZE-02",
+  "type": "空所補充",
+  "stem": "The meeting was held ( ) Thursday.",
+  "choices": [
+   "in last",
+   "on last",
+   "last",
+   "at last"
+  ],
+  "answer": "last",
+  "ja": "会議はこの前の木曜日に開かれた。",
+  "why": "last がつく時の語句には前置詞をつけない。",
+  "wrong": {
+   "on last": "曜日には on を使うが、last がつくと on は不要。",
+   "in last": "曜日に in は使わない。",
+   "at last": "at last は「ついに」という別の熟語になる。"
+  }
+ },
+ {
+  "id": "ZE-H-031",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 4,
+  "card": "ZE-02",
+  "type": "空所補充",
+  "stem": "We went shopping ( ).",
+  "choices": [
+   "yesterday afternoon",
+   "at yesterday afternoon",
+   "on yesterday afternoon",
+   "in yesterday afternoon"
+  ],
+  "answer": "yesterday afternoon",
+  "ja": "私たちは昨日の午後、買い物に行った。",
+  "why": "yesterday がつく時の語句は前置詞なしで副詞になる。",
+  "wrong": {
+   "on yesterday afternoon": "yesterday afternoon の前に on は不要。",
+   "in yesterday afternoon": "in the afternoon とは言うが、yesterday がつくと in は不要。",
+   "at yesterday afternoon": "yesterday afternoon の前に at は不要。"
+  }
+ },
+ {
+  "id": "ZE-H-032",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 4,
+  "card": "ZE-12",
+  "type": "空所補充",
+  "stem": "She was the only woman ( ) the passengers.",
+  "choices": [
+   "among",
+   "between",
+   "along",
+   "during"
+  ],
+  "answer": "among",
+  "ja": "乗客の中で女性は彼女だけだった。",
+  "why": "乗客という3人以上の集団の中なので among。",
+  "wrong": {
+   "between": "between は2者の間に使う。",
+   "during": "during は期間を表す。",
+   "along": "along は「～に沿って」。"
+  }
+ },
+ {
+  "id": "ZE-H-033",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 4,
+  "card": "ZE-18",
+  "type": "空所補充",
+  "stem": "She was not aware ( ) the danger.",
+  "choices": [
+   "of",
+   "to",
+   "for",
+   "with"
+  ],
+  "answer": "of",
+  "ja": "彼女はその危険に気づいていなかった。",
+  "why": "be aware of ～で「～に気づいている」。",
+  "wrong": {
+   "with": "aware with とは言わない。",
+   "to": "aware to とは言わない。",
+   "for": "aware for とは言わない。"
+  }
+ },
+ {
+  "id": "ZE-H-034",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 4,
+  "card": "ZE-14",
+  "type": "空所補充",
+  "stem": "Many people in that country are suffering ( ) hunger.",
+  "choices": [
+   "of",
+   "from",
+   "at",
+   "by"
+  ],
+  "answer": "from",
+  "ja": "その国の多くの人々が飢えに苦しんでいる。",
+  "why": "suffer from ～で「～に苦しむ」。",
+  "wrong": {
+   "of": "suffer of とは言わない。",
+   "at": "suffer at とは言わない。",
+   "by": "by は行為者・手段を表す。"
+  }
+ },
+ {
+  "id": "ZE-H-035",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 4,
+  "card": "ZE-23",
+  "type": "空所補充",
+  "stem": "Our plan depends on ( ) much money we can raise.",
+  "choices": [
+   "so",
+   "that",
+   "very",
+   "how"
+  ],
+  "answer": "how",
+  "ja": "私たちの計画はどれだけお金を集められるか次第だ。",
+  "why": "前置詞の後ろに wh 節は置ける。how much で「どれだけ多くの」。",
+  "wrong": {
+   "that": "前置詞 on の後ろに that 節は置けない。",
+   "so": "so much money we can raise では節にならない。",
+   "very": "very much money we can raise では節にならない。"
+  }
+ },
+ {
+  "id": "ZE-H-036",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 4,
+  "card": "ZE-10",
+  "type": "空所補充",
+  "stem": "Most customers pay ( ) credit card at this store.",
+  "choices": [
+   "on",
+   "for",
+   "in",
+   "by"
+  ],
+  "answer": "by",
+  "ja": "この店ではほとんどの客がクレジットカードで払う。",
+  "why": "支払いの手段は by＋無冠詞の名詞。",
+  "wrong": {
+   "for": "pay for は「～の代金を払う」で、カードの代金を払う意味になる。",
+   "in": "in は言語・材料などに使う。",
+   "on": "on credit card とは言わない。"
+  }
+ },
+ {
+  "id": "ZE-H-037",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 4,
+  "card": "ZE-07",
+  "type": "空所補充",
+  "stem": "( ) two hours of discussion, we finally reached an agreement.",
+  "choices": [
+   "Since",
+   "Until",
+   "After",
+   "Among"
+  ],
+  "answer": "After",
+  "ja": "2時間の話し合いの後、私たちはようやく合意に達した。",
+  "why": "過去の出来事（話し合い）を基準にした「～の後」なので after。",
+  "wrong": {
+   "Since": "since は「～以来」で現在完了とともに使い、過去形の文には合わない。",
+   "Among": "among は「3つ以上の間で」で、時間には使わない。",
+   "Until": "until は「～までずっと」で、finally reached（ようやく達した）と合わない。"
+  }
+ },
+ {
+  "id": "ZE-H-038",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 4,
+  "card": "ZE-16",
+  "type": "空所補充",
+  "stem": "He finished the work ( ) haste and made many mistakes.",
+  "choices": [
+   "at",
+   "on",
+   "of",
+   "in"
+  ],
+  "answer": "in",
+  "ja": "彼は急いでその仕事を終えたので、たくさん間違えた。",
+  "why": "in haste で「急いで」（＝hastily）。",
+  "wrong": {
+   "of": "of haste は形容詞の働きで、finished を修飾できない。",
+   "on": "on haste という言い方はない。",
+   "at": "at haste という言い方はない。"
+  }
+ },
+ {
+  "id": "ZE-H-039",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 4,
+  "card": "ZE-05",
+  "type": "空所補充",
+  "stem": "The report has to be finished ( ) tomorrow morning.",
+  "choices": [
+   "since",
+   "on",
+   "by",
+   "until"
+  ],
+  "answer": "by",
+  "ja": "その報告書は明日の朝までに仕上げなければならない。",
+  "why": "finish は完了の動作なので期限の by。",
+  "wrong": {
+   "until": "until は継続を表すので、完成という一度の動作には合わない。",
+   "since": "since は過去の起点を表す。",
+   "on": "on tomorrow morning とは言わない（tomorrow には前置詞をつけない）。"
+  }
+ },
+ {
+  "id": "ZE-H-040",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 4,
+  "card": "ZE-21",
+  "type": "空所補充",
+  "stem": "His brother is very outgoing. ( ) him, Tom is very shy.",
+  "choices": [
+   "Except",
+   "Like",
+   "Unlike",
+   "As"
+  ],
+  "answer": "Unlike",
+  "ja": "彼の兄はとても社交的だ。兄と違って、トムはとても内気だ。",
+  "why": "社交的な兄と内気なトムを対比しているので「～と違って」の unlike。",
+  "wrong": {
+   "Like": "like だと「兄と同じように」となり、内気と矛盾する。",
+   "As": "as him は「彼として」で意味が通らない。",
+   "Except": "except は「～を除いて」で意味が合わない。"
+  }
+ },
+ {
+  "id": "ZE-H-041",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 5,
+  "card": "ZE-19",
+  "type": "空所補充",
+  "stem": "The accident resulted ( ) the driver's carelessness.",
+  "choices": [
+   "from",
+   "in",
+   "of",
+   "on"
+  ],
+  "answer": "from",
+  "ja": "その事故は運転手の不注意から起こった。",
+  "why": "主語（事故）が結果、目的語（不注意）が原因なので result from。",
+  "wrong": {
+   "in": "result in だと「事故の結果、不注意が生じた」と因果が逆になる。",
+   "of": "result of とは言わない（名詞の result of は別）。",
+   "on": "result on とは言わない。"
+  }
+ },
+ {
+  "id": "ZE-H-042",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 5,
+  "card": "ZE-10",
+  "type": "空所補充",
+  "stem": "He went to the station ( ) his father's car.",
+  "choices": [
+   "by",
+   "on",
+   "in",
+   "with"
+  ],
+  "answer": "in",
+  "ja": "彼は父親の車で駅へ行った。",
+  "why": "所有格がつくと by は使えず、乗用車は in。",
+  "wrong": {
+   "by": "by car は無冠詞のときだけ。his father's がつくと by は使えない。",
+   "with": "with は手に持つ道具に使う。",
+   "on": "試験では乗用車に on は使わない。"
+  }
+ },
+ {
+  "id": "ZE-H-043",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 5,
+  "card": "ZE-21",
+  "type": "空所補充",
+  "stem": "She is famous ( ) a singer, but she also writes novels.",
+  "choices": [
+   "with",
+   "as",
+   "like",
+   "to"
+  ],
+  "answer": "as",
+  "ja": "彼女は歌手として有名だが、小説も書いている。",
+  "why": "実際の立場「歌手として」なので as。",
+  "wrong": {
+   "like": "like a singer だと「歌手のように」となり、本当は歌手でないことになる。",
+   "to": "famous to とは言わない。",
+   "with": "famous with は「～に人気がある」の意味で、a singer とは合わない。"
+  }
+ },
+ {
+  "id": "ZE-H-044",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 5,
+  "card": "ZE-24",
+  "type": "空所補充",
+  "stem": "He stood there ( ) his hands in his pockets.",
+  "choices": [
+   "in",
+   "on",
+   "by",
+   "with"
+  ],
+  "answer": "with",
+  "ja": "彼は両手をポケットに入れてそこに立っていた。",
+  "why": "with＋O＋前置詞句で「O を～の状態にして」。",
+  "wrong": {
+   "in": "in his hands だと「手の中に」となり、in his pockets とつながらない。",
+   "by": "by his hands は「手で」と手段の意味になる。",
+   "on": "on his hands は「手の上に」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "ZE-H-045",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 5,
+  "card": "ZE-12",
+  "type": "空所補充",
+  "stem": "The road ( ) the two cities is always crowded.",
+  "choices": [
+   "during",
+   "across",
+   "between",
+   "among"
+  ],
+  "answer": "between",
+  "ja": "その2つの都市の間の道路はいつも混んでいる。",
+  "why": "two cities の2者の間なので between。",
+  "wrong": {
+   "among": "among は3者以上に使う。",
+   "across": "across は「横切って」で、2都市の間をつなぐ意味にならない。",
+   "during": "during は期間を表す。"
+  }
+ },
+ {
+  "id": "ZE-H-046",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 5,
+  "card": "ZE-14",
+  "type": "空所補充",
+  "stem": "( ) your help, we were able to finish the project on time.",
+  "choices": [
+   "Because",
+   "Thanks to",
+   "Instead of",
+   "Despite"
+  ],
+  "answer": "Thanks to",
+  "ja": "あなたの助けのおかげで、私たちは計画を期限内に終えられた。",
+  "why": "良い結果の原因を表す「～のおかげで」は thanks to。",
+  "wrong": {
+   "Because": "because は接続詞なので後ろに S V が必要。",
+   "Despite": "despite は「～にもかかわらず」で意味が合わない。",
+   "Instead of": "instead of は「～の代わりに」で意味が合わない。"
+  }
+ },
+ {
+  "id": "ZE-H-047",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 5,
+  "card": "ZE-17",
+  "type": "空所補充",
+  "stem": "I was ( ) a loss what to say.",
+  "choices": [
+   "at",
+   "by",
+   "on",
+   "in"
+  ],
+  "answer": "at",
+  "ja": "私は何と言ってよいか途方に暮れた。",
+  "why": "at a loss で「途方に暮れて」。",
+  "wrong": {
+   "in": "in a loss という言い方はない。",
+   "on": "on a loss という言い方はない。",
+   "by": "by a loss という言い方はない。"
+  }
+ },
+ {
+  "id": "ZE-H-048",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 5,
+  "card": "ZE-05",
+  "type": "空所補充",
+  "stem": "He kept studying ( ) late at night.",
+  "choices": [
+   "until",
+   "during",
+   "since",
+   "by"
+  ],
+  "answer": "until",
+  "ja": "彼は夜遅くまで勉強し続けた。",
+  "why": "kept studying は継続の動作なので until。",
+  "wrong": {
+   "by": "by は期限を表し、勉強し続ける継続には合わない。",
+   "since": "since は「～以来」で現在完了とともに使う。",
+   "during": "during late at night とは言わない。during の後ろは期間の名前。"
+  }
+ },
+ {
+  "id": "ZE-H-049",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 5,
+  "card": "ZE-07",
+  "type": "空所補充",
+  "stem": "You must answer the questions ( ) thirty minutes. You can't take any longer.",
+  "choices": [
+   "within",
+   "after",
+   "since",
+   "until"
+  ],
+  "answer": "within",
+  "ja": "30分以内に問題に答えなければならない。それ以上時間はかけられない。",
+  "why": "「それ以上かけられない」ので「～以内に」の within。",
+  "wrong": {
+   "after": "after thirty minutes だと「30分後に」となり、時間制限の意味にならない。",
+   "since": "since は起点を表す。",
+   "until": "until の後ろには期間の長さではなく時点を置く。"
+  }
+ },
+ {
+  "id": "ZE-H-050",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 5,
+  "card": "ZE-03",
+  "type": "空所補充",
+  "stem": "There was a large fly ( ) the ceiling.",
+  "choices": [
+   "at",
+   "in",
+   "on",
+   "into"
+  ],
+  "answer": "on",
+  "ja": "天井に大きなハエがとまっていた。",
+  "why": "天井の表面にくっついているので、下向きの面でも on。",
+  "wrong": {
+   "in": "in the ceiling だと天井の内部（中）に入っていることになる。",
+   "at": "at は地点を表し、面に接している様子には使わない。",
+   "into": "into は中へ入る動きを表す。"
+  }
+ },
+ {
+  "id": "ZE-H-051",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 6,
+  "card": "ZE-10",
+  "type": "空所補充",
+  "stem": "Please fill out the form ( ) black ink.",
+  "choices": [
+   "in",
+   "at",
+   "on",
+   "by"
+  ],
+  "answer": "in",
+  "ja": "黒のインクで用紙に記入してください。",
+  "why": "インク・鉛筆など書く材料は in。",
+  "wrong": {
+   "by": "by は交通・通信の手段に使う。",
+   "on": "on black ink だとインクの上に書くことになる。",
+   "at": "at は地点を表す。"
+  }
+ },
+ {
+  "id": "ZE-H-052",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 6,
+  "card": "ZE-06",
+  "type": "空所補充",
+  "stem": "The shop is open all ( ) the year.",
+  "choices": [
+   "for",
+   "during",
+   "through",
+   "since"
+  ],
+  "answer": "through",
+  "ja": "その店は一年中開いている。",
+  "why": "all through で「始めから終わりまでずっと」。",
+  "wrong": {
+   "during": "all during the year という言い方はしない。",
+   "for": "for の後ろには数字の期間を置く。",
+   "since": "since は「～以来」で現在完了とともに使う。"
+  }
+ },
+ {
+  "id": "ZE-H-053",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 6,
+  "card": "ZE-13",
+  "type": "空所補充",
+  "stem": "( ) his efforts, he failed the exam.",
+  "choices": [
+   "Because",
+   "Although",
+   "While",
+   "Despite"
+  ],
+  "answer": "Despite",
+  "ja": "努力したにもかかわらず、彼は試験に落ちた。",
+  "why": "後ろが名詞（his efforts）だけで「～にもかかわらず」なので前置詞の despite。",
+  "wrong": {
+   "Although": "although は接続詞なので後ろに S V が必要。",
+   "Because": "because は接続詞なので後ろに S V が必要。",
+   "While": "while は接続詞なので後ろに S V が必要。"
+  }
+ },
+ {
+  "id": "ZE-H-054",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 6,
+  "card": "ZE-08",
+  "type": "空所補充",
+  "stem": "( ) now on, I'll be more careful.",
+  "choices": [
+   "At",
+   "Since",
+   "By",
+   "From"
+  ],
+  "answer": "From",
+  "ja": "今後はもっと気をつけます。",
+  "why": "from now on で「今後は・これからは」。",
+  "wrong": {
+   "Since": "since now on という言い方はない。",
+   "By": "by now は「今ごろはもう」で on とつながらない。",
+   "At": "at now on という言い方はない。"
+  }
+ },
+ {
+  "id": "ZE-H-055",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 6,
+  "card": "ZE-19",
+  "type": "空所補充",
+  "stem": "Could you look ( ) my cat while I'm traveling? She needs food twice a day.",
+  "choices": [
+   "for",
+   "after",
+   "into",
+   "up"
+  ],
+  "answer": "after",
+  "ja": "旅行中、私の猫の世話をしてくれませんか。1日2回えさが必要なんです。",
+  "why": "look after ～で「～の世話をする」。",
+  "wrong": {
+   "into": "look into は「～を調べる」。",
+   "for": "look for は「～を探す」で、猫はいなくなっていない。",
+   "up": "look up は「（辞書などで）調べる・見上げる」。"
+  }
+ },
+ {
+  "id": "ZE-H-056",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 6,
+  "card": "ZE-22",
+  "type": "空所補充",
+  "stem": "There is nobody here ( ) me.",
+  "choices": [
+   "without",
+   "along",
+   "among",
+   "but"
+  ],
+  "answer": "but",
+  "ja": "ここには私以外誰もいない。",
+  "why": "nobody の後で「～以外」を表すのは but。",
+  "wrong": {
+   "without": "without は「～なしで」で、nobody here とつながらない。",
+   "among": "among は3者以上の集団の中に使い、me 1人には使えない。",
+   "along": "along は「～に沿って」。"
+  }
+ },
+ {
+  "id": "ZE-H-057",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 6,
+  "card": "ZE-03",
+  "type": "空所補充",
+  "stem": "The bus stopped ( ) the traffic light.",
+  "choices": [
+   "in",
+   "at",
+   "to",
+   "on"
+  ],
+  "answer": "at",
+  "ja": "バスは信号のところで止まった。",
+  "why": "信号を「地点」としてとらえているので at。",
+  "wrong": {
+   "in": "in は空間の中に使う。",
+   "on": "on は表面への接触を表し、信号の上に止まることになる。",
+   "to": "to は方向を表し、stopped とは合わない。"
+  }
+ },
+ {
+  "id": "ZE-H-058",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 6,
+  "card": "ZE-24",
+  "type": "空所補充",
+  "stem": "I want to live in a house ( ) a large garden.",
+  "choices": [
+   "to",
+   "has",
+   "of",
+   "with"
+  ],
+  "answer": "with",
+  "ja": "広い庭のある家に住みたい。",
+  "why": "名詞のあとで「～のある」と説明するのは with。",
+  "wrong": {
+   "has": "has は動詞なので、関係代名詞なしで名詞の後ろに置けない。",
+   "of": "a house of a large garden という言い方はしない。",
+   "to": "to a large garden だと「広い庭へ」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "ZE-H-059",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 6,
+  "card": "ZE-17",
+  "type": "空所補充",
+  "stem": "She broke the vase ( ) purpose.",
+  "choices": [
+   "in",
+   "by",
+   "on",
+   "at"
+  ],
+  "answer": "on",
+  "ja": "彼女はわざと花びんを割った。",
+  "why": "on purpose で「わざと」。",
+  "wrong": {
+   "in": "in purpose という言い方はない。",
+   "by": "by purpose という言い方はない（by chance＝偶然と混同しない）。",
+   "at": "at purpose という言い方はない。"
+  }
+ },
+ {
+  "id": "ZE-H-060",
+  "unit": "前置詞",
+  "level": "標準",
+  "set": 6,
+  "card": "ZE-15",
+  "type": "空所補充",
+  "stem": "Are you for or ( ) the new plan?",
+  "choices": [
+   "with",
+   "over",
+   "against",
+   "to"
+  ],
+  "answer": "against",
+  "ja": "あなたは新しい計画に賛成ですか、反対ですか。",
+  "why": "for（賛成）と対になる「反対して」は against。",
+  "wrong": {
+   "with": "with は「～と一緒に」で、for と対にならない。",
+   "to": "to は方向を表す。",
+   "over": "over は「～の上に・～を超えて」で、反対の意味はない。"
+  }
+ },
+ {
+  "id": "ZE-O-001",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 1,
+  "card": "ZE-22",
+  "type": "空所補充",
+  "stem": "The plan is perfect ( ) that it costs too much.",
+  "choices": [
+   "besides",
+   "among",
+   "except",
+   "beside"
+  ],
+  "answer": "except",
+  "ja": "その計画は費用がかかりすぎる点を除けば完璧だ。",
+  "why": "except that ～で「～ということを除けば」。",
+  "wrong": {
+   "besides": "besides は「～に加えて」で、that 節を直接続けない。",
+   "beside": "beside は「～のそばに」で場所を表す。",
+   "among": "among は「3つ以上の間で」。"
+  }
+ },
+ {
+  "id": "ZE-O-002",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 1,
+  "card": "ZE-11",
+  "type": "空所補充",
+  "stem": "Our team lost the final ( ) a narrow margin.",
+  "choices": [
+   "at",
+   "in",
+   "by",
+   "with"
+  ],
+  "answer": "by",
+  "ja": "私たちのチームは僅差で決勝に敗れた。",
+  "why": "勝敗の「差」は by（by a narrow margin＝僅差で）。",
+  "wrong": {
+   "with": "with は差を表さない。",
+   "in": "in a narrow margin という言い方はない。",
+   "at": "at は一点を表し、差には使わない。"
+  }
+ },
+ {
+  "id": "ZE-O-003",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 1,
+  "card": "ZE-16",
+  "type": "空所補充",
+  "stem": "This old map is ( ) no use to us now.",
+  "choices": [
+   "at",
+   "in",
+   "of",
+   "with"
+  ],
+  "answer": "of",
+  "ja": "この古い地図は今の私たちには役に立たない。",
+  "why": "of no use＝useless（形容詞の働き）。",
+  "wrong": {
+   "in": "in no use という言い方はない。",
+   "with": "with＋抽象名詞は副詞の働きで、補語にならない。",
+   "at": "at no use という言い方はない。"
+  }
+ },
+ {
+  "id": "ZE-O-004",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 1,
+  "card": "ZE-20",
+  "type": "空所補充",
+  "stem": "( ) terms of quality, this product is the best.",
+  "choices": [
+   "For",
+   "By",
+   "On",
+   "In"
+  ],
+  "answer": "In",
+  "ja": "品質の点では、この製品が一番だ。",
+  "why": "in terms of で「～の点で」。",
+  "wrong": {
+   "On": "on terms of という言い方はない。",
+   "By": "by terms of という言い方はない。",
+   "For": "for terms of という言い方はない。"
+  }
+ },
+ {
+  "id": "ZE-O-005",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 1,
+  "card": "ZE-05",
+  "type": "空所補充",
+  "stem": "The application form must reach us ( ) March 31 at the latest.",
+  "choices": [
+   "from",
+   "by",
+   "until",
+   "for"
+  ],
+  "answer": "by",
+  "ja": "申込書は遅くとも3月31日までに届かなければならない。",
+  "why": "at the latest（遅くとも）とあり、届くという1回の動作の期限なので by。",
+  "wrong": {
+   "until": "until は継続を表し、届くという1回の動作には合わない。",
+   "for": "for は期間の長さを表す。",
+   "from": "from は起点を表す。"
+  }
+ },
+ {
+  "id": "ZE-O-006",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 1,
+  "card": "ZE-01",
+  "type": "空所補充",
+  "stem": "The accident happened ( ) a cold night in December.",
+  "choices": [
+   "on",
+   "in",
+   "by",
+   "at"
+  ],
+  "answer": "on",
+  "ja": "その事故は12月のある寒い夜に起きた。",
+  "why": "night に形容詞（cold）がついて特定の夜になっているので on。",
+  "wrong": {
+   "in": "in the night は一般的な「夜の間に」。特定の夜には on を使う。",
+   "at": "at night は冠詞なしの決まった形で、a cold night には使わない。",
+   "by": "by は「～までに」で、happened と組むと意味が通らない。"
+  }
+ },
+ {
+  "id": "ZE-O-007",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 1,
+  "card": "ZE-08",
+  "type": "空所補充",
+  "stem": "Bus fares will be raised by 5 percent ( ) April 1.",
+  "choices": [
+   "from",
+   "among",
+   "since",
+   "during"
+  ],
+  "answer": "from",
+  "ja": "バスの運賃は4月1日から5％値上げされる。",
+  "why": "未来の起点「～から」は from。",
+  "wrong": {
+   "since": "since は現在完了とともに過去からの継続を表し、未来の文には使わない。",
+   "during": "during は期間の名前の前に置き、日付の一点には使わない。",
+   "among": "among は「3つ以上の間で」。"
+  }
+ },
+ {
+  "id": "ZE-O-008",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 1,
+  "card": "ZE-18",
+  "type": "空所補充",
+  "stem": "The country is rich ( ) natural resources.",
+  "choices": [
+   "in",
+   "for",
+   "at",
+   "of"
+  ],
+  "answer": "in",
+  "ja": "その国は天然資源が豊富だ。",
+  "why": "be rich in ～で「～が豊富だ」。",
+  "wrong": {
+   "of": "rich of とは言わない。",
+   "at": "rich at とは言わない。",
+   "for": "rich for とは言わない。"
+  }
+ },
+ {
+  "id": "ZE-O-009",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 1,
+  "card": "ZE-14",
+  "type": "空所補充",
+  "stem": "The children were trembling ( ) fear.",
+  "choices": [
+   "with",
+   "of",
+   "by",
+   "at"
+  ],
+  "answer": "with",
+  "ja": "子どもたちは恐怖で震えていた。",
+  "why": "感情が原因の体の反応は with（tremble with fear）。",
+  "wrong": {
+   "of": "tremble of fear とは言わない。",
+   "at": "tremble at fear とは言わない（tremble at ～は「～を聞いて・見て震える」で、fear とは組まない）。",
+   "by": "by は行為者・手段を表す。"
+  }
+ },
+ {
+  "id": "ZE-O-010",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 1,
+  "card": "ZE-17",
+  "type": "空所補充",
+  "stem": "These textbooks are ( ) of date.",
+  "choices": [
+   "out",
+   "in",
+   "off",
+   "up"
+  ],
+  "answer": "out",
+  "ja": "これらの教科書は時代遅れだ。",
+  "why": "out of date で「時代遅れの」。",
+  "wrong": {
+   "in": "in of date という言い方はない。",
+   "off": "off of date という言い方はない。",
+   "up": "up of date という言い方はない（up to date＝最新の）。"
+  }
+ },
+ {
+  "id": "ZE-O-011",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 2,
+  "card": "ZE-09",
+  "type": "空所補充",
+  "stem": "Her performance in the test was well ( ) average.",
+  "choices": [
+   "along",
+   "above",
+   "across",
+   "through"
+  ],
+  "answer": "above",
+  "ja": "テストでの彼女の成績は平均をかなり上回っていた。",
+  "why": "基準より上は above（above average）。",
+  "wrong": {
+   "along": "along は「～に沿って」。",
+   "across": "across は「横切って」。",
+   "through": "through は「～を通り抜けて」。"
+  }
+ },
+ {
+  "id": "ZE-O-012",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 2,
+  "card": "ZE-05",
+  "type": "空所補充",
+  "stem": "I didn't realize my mistake ( ) the next morning.",
+  "choices": [
+   "by",
+   "for",
+   "until",
+   "since"
+  ],
+  "answer": "until",
+  "ja": "翌朝になって初めて自分の間違いに気づいた。",
+  "why": "not ～ until … で「…まで～しない」＝「…になって初めて～する」。",
+  "wrong": {
+   "by": "by を使うと「翌朝までに気づかなかった」となり、気づいた時点を表せない。",
+   "since": "since は「～以来」で現在完了とともに使う。",
+   "for": "for は期間の長さを表す。"
+  }
+ },
+ {
+  "id": "ZE-O-013",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 2,
+  "card": "ZE-12",
+  "type": "空所補充",
+  "stem": "Switzerland lies ( ) France, Germany, Austria, Italy and Liechtenstein.",
+  "choices": [
+   "among",
+   "beyond",
+   "between",
+   "across"
+  ],
+  "answer": "between",
+  "ja": "スイスはフランス、ドイツ、オーストリア、イタリア、リヒテンシュタインの間に位置する。",
+  "why": "はっきり区別される国々の間の位置関係は、3つ以上でも between。",
+  "wrong": {
+   "among": "among は区別されない集団の中に使い、国境を接する国々に囲まれた位置には使わない。",
+   "across": "across は「横切って」。",
+   "beyond": "beyond は「～の向こうに」。"
+  }
+ },
+ {
+  "id": "ZE-O-014",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 2,
+  "card": "ZE-01",
+  "type": "空所補充",
+  "stem": "( ) the age of twenty, she started her own business.",
+  "choices": [
+   "In",
+   "For",
+   "On",
+   "At"
+  ],
+  "answer": "At",
+  "ja": "20歳のときに、彼女は自分の会社を始めた。",
+  "why": "at the age of ～で「～歳のときに」（人生の一点）。",
+  "wrong": {
+   "In": "in the age of は「～の時代に」の意味になる。",
+   "On": "on the age of という言い方はない。",
+   "For": "for the age of は「～歳向けに」の意味になる。"
+  }
+ },
+ {
+  "id": "ZE-O-015",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 2,
+  "card": "ZE-16",
+  "type": "空所補充",
+  "stem": "The two problems are ( ) the same importance.",
+  "choices": [
+   "of",
+   "with",
+   "in",
+   "by"
+  ],
+  "answer": "of",
+  "ja": "その2つの問題は同じくらい重要だ。",
+  "why": "of＋抽象名詞で形容詞の働き。of the same importance＝同じくらい重要な。",
+  "wrong": {
+   "in": "in the same importance という言い方はない。",
+   "with": "with the same importance は副詞の働きで、be 動詞の補語にならない。",
+   "by": "by the same importance という言い方はない。"
+  }
+ },
+ {
+  "id": "ZE-O-016",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 2,
+  "card": "ZE-20",
+  "type": "空所補充",
+  "stem": "Bees communicate ( ) means of a special dance.",
+  "choices": [
+   "in",
+   "with",
+   "by",
+   "for"
+  ],
+  "answer": "by",
+  "ja": "ミツバチは特別なダンスによって情報を伝え合う。",
+  "why": "by means of で「～によって」。",
+  "wrong": {
+   "in": "in means of という言い方はない。",
+   "with": "with means of という言い方はない。",
+   "for": "for means of という言い方はない。"
+  }
+ },
+ {
+  "id": "ZE-O-017",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 2,
+  "card": "ZE-18",
+  "type": "空所補充",
+  "stem": "She is very particular ( ) food.",
+  "choices": [
+   "of",
+   "to",
+   "with",
+   "about"
+  ],
+  "answer": "about",
+  "ja": "彼女は食べ物にとてもこだわりがある。",
+  "why": "be particular about ～で「～にこだわる・好みがうるさい」。",
+  "wrong": {
+   "with": "particular with とは言わない。",
+   "to": "particular to は「～に特有の」で意味が違う。",
+   "of": "particular of とは言わない。"
+  }
+ },
+ {
+  "id": "ZE-O-018",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 2,
+  "card": "ZE-22",
+  "type": "空所補充",
+  "stem": "In the photo, she was standing ( ) her husband.",
+  "choices": [
+   "beside",
+   "except",
+   "among",
+   "besides"
+  ],
+  "answer": "beside",
+  "ja": "写真の中で、彼女は夫のそばに立っていた。",
+  "why": "場所の「～のそばに」は s のない beside。",
+  "wrong": {
+   "besides": "besides は「～に加えて」で、場所は表さない。",
+   "except": "except は「～を除いて」。",
+   "among": "among は3者以上の集団の中に使う。"
+  }
+ },
+ {
+  "id": "ZE-O-019",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 2,
+  "card": "ZE-14",
+  "type": "空所補充",
+  "stem": "The concert was canceled ( ) to the typhoon.",
+  "choices": [
+   "according",
+   "thanks",
+   "close",
+   "due"
+  ],
+  "answer": "due",
+  "ja": "台風のためにコンサートは中止された。",
+  "why": "悪い結果の原因を表すのは due to。",
+  "wrong": {
+   "thanks": "thanks to は「～のおかげで」で、中止という悪い結果には使わない。",
+   "according": "according to は「～によれば」で意味が合わない。",
+   "close": "close to は「～の近くに」で意味が合わない。"
+  }
+ },
+ {
+  "id": "ZE-O-020",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 2,
+  "card": "ZE-17",
+  "type": "空所補充",
+  "stem": "The nurse is ( ) duty tonight.",
+  "choices": [
+   "in",
+   "by",
+   "at",
+   "on"
+  ],
+  "answer": "on",
+  "ja": "その看護師は今夜勤務中だ。",
+  "why": "on duty で「勤務中で」。",
+  "wrong": {
+   "in": "in duty という言い方はない。",
+   "at": "at duty という言い方はない。",
+   "by": "by duty という言い方はない。"
+  }
+ },
+ {
+  "id": "ZE-O-021",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 3,
+  "card": "ZE-17",
+  "type": "空所補充",
+  "stem": "( ) the whole, the plan went well.",
+  "choices": [
+   "At",
+   "In",
+   "On",
+   "By"
+  ],
+  "answer": "On",
+  "ja": "全体として見れば、計画はうまくいった。",
+  "why": "on the whole で「全体として・概して」。",
+  "wrong": {
+   "In": "in the whole という言い方はしない。",
+   "At": "at the whole という言い方はない。",
+   "By": "by the whole という言い方はない。"
+  }
+ },
+ {
+  "id": "ZE-O-022",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 3,
+  "card": "ZE-16",
+  "type": "空所補充",
+  "stem": "He answered all the questions ( ) confidence.",
+  "choices": [
+   "with",
+   "of",
+   "at",
+   "by"
+  ],
+  "answer": "with",
+  "ja": "彼は自信を持ってすべての質問に答えた。",
+  "why": "with confidence＝confidently（副詞の働き）。",
+  "wrong": {
+   "of": "of confidence は形容詞の働きで、answered を修飾できない。",
+   "by": "by confidence という言い方はない。",
+   "at": "at confidence という言い方はない。"
+  }
+ },
+ {
+  "id": "ZE-O-023",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 3,
+  "card": "ZE-19",
+  "type": "空所補充",
+  "stem": "Happiness consists ( ) being content with what you have.",
+  "choices": [
+   "from",
+   "on",
+   "of",
+   "in"
+  ],
+  "answer": "in",
+  "ja": "幸福とは、持っているもので満足することにある。",
+  "why": "consist in ～で「～にある（本質）」。",
+  "wrong": {
+   "of": "consist of は「～から成る（材料）」で、幸福の本質を言う意味にならない。",
+   "on": "consist on とは言わない。",
+   "from": "consist from とは言わない。"
+  }
+ },
+ {
+  "id": "ZE-O-024",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 3,
+  "card": "ZE-21",
+  "type": "空所補充",
+  "stem": "( ) a child, he lived in Canada.",
+  "choices": [
+   "For",
+   "Unlike",
+   "As",
+   "Like"
+  ],
+  "answer": "As",
+  "ja": "子どものころ、彼はカナダに住んでいた。",
+  "why": "as a child で「子どものころ（子どもとして）」。",
+  "wrong": {
+   "Like": "like a child は「子どものように」で、子どもらしい振る舞いを表す。",
+   "Unlike": "unlike a child は「子どもと違って」で意味が通らない。",
+   "For": "for a child は「子どもにしては・子どものために」の意味になる。"
+  }
+ },
+ {
+  "id": "ZE-O-025",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 3,
+  "card": "ZE-23",
+  "type": "空所補充",
+  "stem": "She was proud of ( ) chosen as captain.",
+  "choices": [
+   "to be",
+   "be",
+   "been",
+   "being"
+  ],
+  "answer": "being",
+  "ja": "彼女はキャプテンに選ばれたことを誇りに思った。",
+  "why": "前置詞 of の後ろは動名詞。受け身の意味なので being chosen。",
+  "wrong": {
+   "be": "前置詞の後ろに動詞の原形は置けない。",
+   "to be": "前置詞の後ろに to 不定詞は置けない。",
+   "been": "been は過去分詞なので単独で前置詞の後ろに置けない。"
+  }
+ },
+ {
+  "id": "ZE-O-026",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 3,
+  "card": "ZE-02",
+  "type": "空所補充",
+  "stem": "I'll finish the report ( ) evening.",
+  "choices": [
+   "on this",
+   "this",
+   "in this",
+   "at this"
+  ],
+  "answer": "this",
+  "ja": "今晩、報告書を仕上げます。",
+  "why": "this がつく時の語句には前置詞をつけない。",
+  "wrong": {
+   "in this": "in the evening とは言うが、this がつくと in は不要。",
+   "on this": "this evening の前に on は不要。",
+   "at this": "this evening の前に at は不要。"
+  }
+ },
+ {
+  "id": "ZE-O-027",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 3,
+  "card": "ZE-06",
+  "type": "空所補充",
+  "stem": "( ) his stay in London, he visited many museums.",
+  "choices": [
+   "For",
+   "Since",
+   "During",
+   "While"
+  ],
+  "answer": "During",
+  "ja": "ロンドン滞在中に、彼は多くの美術館を訪れた。",
+  "why": "後ろが名詞（his stay）で「～の間に」なので during。",
+  "wrong": {
+   "While": "while は接続詞なので後ろに S V が必要。",
+   "For": "for の後ろには数字の期間を置く。",
+   "Since": "since は「～以来」で過去形の文には合わない。"
+  }
+ },
+ {
+  "id": "ZE-O-028",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 3,
+  "card": "ZE-13",
+  "type": "空所補充",
+  "stem": "( ) the fact that he was tired, he kept working.",
+  "choices": [
+   "While",
+   "Despite",
+   "Because",
+   "Although"
+  ],
+  "answer": "Despite",
+  "ja": "疲れていたにもかかわらず、彼は働き続けた。",
+  "why": "後ろは名詞 the fact（that 節は同格）なので前置詞の despite。",
+  "wrong": {
+   "Although": "although は接続詞なので、the fact という名詞を直接続けられない。",
+   "Because": "because は接続詞で、意味も合わない。",
+   "While": "while は接続詞なので後ろに S V が必要。"
+  }
+ },
+ {
+  "id": "ZE-O-029",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 3,
+  "card": "ZE-15",
+  "type": "空所補充",
+  "stem": "This book is ( ) me; I can't understand it at all.",
+  "choices": [
+   "against",
+   "beyond",
+   "for",
+   "under"
+  ],
+  "answer": "beyond",
+  "ja": "この本は私には難しすぎる。まったく理解できない。",
+  "why": "beyond me で「私の理解を超えている」。",
+  "wrong": {
+   "under": "under me は「私の下に」の意味になる。",
+   "against": "against me は「私に反対して」の意味になる。",
+   "for": "for me は「私のために・私に賛成して」で、理解できない意味にならない。"
+  }
+ },
+ {
+  "id": "ZE-O-030",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 3,
+  "card": "ZE-09",
+  "type": "空所補充",
+  "stem": "The thief escaped ( ) the bathroom window.",
+  "choices": [
+   "above",
+   "across",
+   "along",
+   "through"
+  ],
+  "answer": "through",
+  "ja": "泥棒は浴室の窓から逃げた。",
+  "why": "窓を通り抜けて出たので through。",
+  "wrong": {
+   "across": "across は「横切って向こう側へ」で、窓を抜ける意味にならない。",
+   "along": "along は「～に沿って」。",
+   "above": "above は「～の上方に」。"
+  }
+ },
+ {
+  "id": "ZE-O-031",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 4,
+  "card": "ZE-16",
+  "type": "空所補充",
+  "stem": "She walked out of the room ( ) silence.",
+  "choices": [
+   "in",
+   "with",
+   "by",
+   "of"
+  ],
+  "answer": "in",
+  "ja": "彼女は黙って部屋を出ていった。",
+  "why": "in silence＝silently（黙って）。",
+  "wrong": {
+   "of": "of silence は形容詞の働きで、walked を修飾できない。",
+   "with": "with silence という言い方はしない。",
+   "by": "by silence という言い方はない。"
+  }
+ },
+ {
+  "id": "ZE-O-032",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 4,
+  "card": "ZE-10",
+  "type": "空所補充",
+  "stem": "Shall we go there ( ) foot or by bus?",
+  "choices": [
+   "with",
+   "at",
+   "in",
+   "on"
+  ],
+  "answer": "on",
+  "ja": "そこへは歩いて行こうか、それともバスで行こうか。",
+  "why": "「徒歩で」は on foot。by bus と対比しても on foot。",
+  "wrong": {
+   "at": "at foot という言い方はない。",
+   "in": "in foot という言い方はない。",
+   "with": "with foot という言い方はない。"
+  }
+ },
+ {
+  "id": "ZE-O-033",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 4,
+  "card": "ZE-23",
+  "type": "空所補充",
+  "stem": "The two plans are similar ( ) that both aim to reduce waste.",
+  "choices": [
+   "on",
+   "by",
+   "of",
+   "in"
+  ],
+  "answer": "in",
+  "ja": "その2つの計画は、どちらもごみを減らすことを目指している点で似ている。",
+  "why": "in that ～で「～という点で」。前置詞＋that 節の例外。",
+  "wrong": {
+   "of": "of that という形で that 節は続けられない。",
+   "by": "by that という形で that 節は続けられない。",
+   "on": "on that という形で that 節は続けられない。"
+  }
+ },
+ {
+  "id": "ZE-O-034",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 4,
+  "card": "ZE-17",
+  "type": "空所補充",
+  "stem": "He was ( ) a hurry and forgot his umbrella.",
+  "choices": [
+   "in",
+   "by",
+   "on",
+   "at"
+  ],
+  "answer": "in",
+  "ja": "彼は急いでいて傘を忘れた。",
+  "why": "in a hurry で「急いで」。",
+  "wrong": {
+   "at": "at a hurry という言い方はない。",
+   "on": "on a hurry という言い方はない。",
+   "by": "by a hurry という言い方はない。"
+  }
+ },
+ {
+  "id": "ZE-O-035",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 4,
+  "card": "ZE-13",
+  "type": "空所補充",
+  "stem": "( ) being sick, she came to the meeting.",
+  "choices": [
+   "In spite of",
+   "Despite of",
+   "Because",
+   "Regardless"
+  ],
+  "answer": "In spite of",
+  "ja": "病気だったにもかかわらず、彼女は会議に来た。",
+  "why": "後ろが動名詞（being sick）なので前置詞の in spite of。",
+  "wrong": {
+   "Despite of": "despite には of をつけない（despite being sick が正しい形）。",
+   "Because": "because は接続詞なので後ろに S V が必要で、意味も合わない。",
+   "Regardless": "regardless は of をつけて regardless of とする。"
+  }
+ },
+ {
+  "id": "ZE-O-036",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 4,
+  "card": "ZE-19",
+  "type": "空所補充",
+  "stem": "Hard work often results ( ) success.",
+  "choices": [
+   "in",
+   "of",
+   "on",
+   "from"
+  ],
+  "answer": "in",
+  "ja": "努力はしばしば成功という結果になる。",
+  "why": "主語（努力）が原因、目的語（成功）が結果なので result in。",
+  "wrong": {
+   "from": "result from だと「努力は成功から生じる」と因果が逆になる。",
+   "of": "result of とは言わない（名詞の result of は別）。",
+   "on": "result on とは言わない。"
+  }
+ },
+ {
+  "id": "ZE-O-037",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 4,
+  "card": "ZE-03",
+  "type": "空所補充",
+  "stem": "Write your answer ( ) the line below.",
+  "choices": [
+   "at",
+   "to",
+   "in",
+   "on"
+  ],
+  "answer": "on",
+  "ja": "答えを下の線の上に書きなさい。",
+  "why": "紙の上の線に接して書くので on。",
+  "wrong": {
+   "in": "in the line だと「列に並んで」の意味になる。",
+   "at": "at the line は地点としての線で、書く場所には使わない。",
+   "to": "to は方向を表す。"
+  }
+ },
+ {
+  "id": "ZE-O-038",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 4,
+  "card": "ZE-06",
+  "type": "空所補充",
+  "stem": "The baby cried all ( ) the night, and none of us could sleep.",
+  "choices": [
+   "since",
+   "while",
+   "by",
+   "through"
+  ],
+  "answer": "through",
+  "ja": "赤ちゃんが一晩中泣いたので、私たちは誰も眠れなかった。",
+  "why": "all through で「始めから終わりまでずっと」。",
+  "wrong": {
+   "while": "while は接続詞なので後ろに S V が必要。",
+   "since": "since は「～以来」で過去形の文には合わない。",
+   "by": "by the night という言い方は期限の意味になり、all と合わない。"
+  }
+ },
+ {
+  "id": "ZE-O-039",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 4,
+  "card": "ZE-15",
+  "type": "空所補充",
+  "stem": "He is ( ) telling lies.",
+  "choices": [
+   "beyond",
+   "under",
+   "above",
+   "across"
+  ],
+  "answer": "above",
+  "ja": "彼はうそをつくような人ではない。",
+  "why": "above ～ing で「～するようなことはしない（そんなことをするには立派すぎる）」。",
+  "wrong": {
+   "beyond": "beyond telling lies という言い方はない。",
+   "under": "under telling lies という言い方はない。",
+   "across": "across telling lies という言い方はない。"
+  }
+ },
+ {
+  "id": "ZE-O-040",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 4,
+  "card": "ZE-21",
+  "type": "空所補充",
+  "stem": "That sounds ( ) a good idea.",
+  "choices": [
+   "as",
+   "like",
+   "for",
+   "unlike"
+  ],
+  "answer": "like",
+  "ja": "それはいい考えのようだね。",
+  "why": "sound like＋名詞で「～のように聞こえる」。",
+  "wrong": {
+   "as": "sound as＋名詞とは言わない。",
+   "unlike": "unlike だと「いい考えとは違うように聞こえる」となり不自然。",
+   "for": "sound for とは言わない。"
+  }
+ },
+ {
+  "id": "ZE-O-041",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 5,
+  "card": "ZE-07",
+  "type": "空所補充",
+  "stem": "The new station will be completed ( ) two years from now.",
+  "choices": [
+   "for",
+   "in",
+   "since",
+   "after"
+  ],
+  "answer": "in",
+  "ja": "新しい駅は今から2年後に完成する予定だ。",
+  "why": "今を基準にした未来の「～後」は in。",
+  "wrong": {
+   "after": "after は過去の出来事を基準にした「～後」に使う。",
+   "since": "since は起点を表す。",
+   "for": "for two years だと「2年間」となり、完成の時を表せない。"
+  }
+ },
+ {
+  "id": "ZE-O-042",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 5,
+  "card": "ZE-10",
+  "type": "空所補充",
+  "stem": "The first draft of the poem was written ( ) pencil.",
+  "choices": [
+   "in",
+   "by",
+   "on",
+   "at"
+  ],
+  "answer": "in",
+  "ja": "その詩の最初の下書きは鉛筆で書かれていた。",
+  "why": "書く材料（インク・鉛筆）は in。in pencil は無冠詞。",
+  "wrong": {
+   "by": "by pencil とは言わない（by は交通・通信手段）。",
+   "on": "on pencil だと鉛筆の表面に書くことになる。",
+   "at": "at は地点を表す。"
+  }
+ },
+ {
+  "id": "ZE-O-043",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 5,
+  "card": "ZE-19",
+  "type": "空所補充",
+  "stem": "The police are looking ( ) the cause of the fire.",
+  "choices": [
+   "by",
+   "after",
+   "into",
+   "off"
+  ],
+  "answer": "into",
+  "ja": "警察は火事の原因を調べている。",
+  "why": "look into ～で「～を調べる」。",
+  "wrong": {
+   "after": "look after は「～の世話をする」。",
+   "off": "look off は「目をそらす」の意味で目的語をとらない。",
+   "by": "look by という言い方はしない。"
+  }
+ },
+ {
+  "id": "ZE-O-044",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 5,
+  "card": "ZE-16",
+  "type": "空所補充",
+  "stem": "We found the key ( ) accident under the sofa.",
+  "choices": [
+   "with",
+   "of",
+   "by",
+   "in"
+  ],
+  "answer": "by",
+  "ja": "私たちは偶然ソファーの下で鍵を見つけた。",
+  "why": "by accident＝偶然に。",
+  "wrong": {
+   "with": "with accident という言い方はない。",
+   "of": "of accident は副詞の働きをしない。",
+   "in": "in accident という言い方はない。"
+  }
+ },
+ {
+  "id": "ZE-O-045",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 5,
+  "card": "ZE-03",
+  "type": "空所補充",
+  "stem": "I found a small hole ( ) my sock.",
+  "choices": [
+   "on",
+   "in",
+   "to",
+   "at"
+  ],
+  "answer": "in",
+  "ja": "靴下に小さな穴が開いているのを見つけた。",
+  "why": "穴は物の内部に開いた空間なので in。",
+  "wrong": {
+   "on": "on だと靴下の表面に何かが乗っていることになる。",
+   "at": "at は地点を表し、穴の位置には使わない。",
+   "to": "to は方向を表す。"
+  }
+ },
+ {
+  "id": "ZE-O-046",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 5,
+  "card": "ZE-15",
+  "type": "空所補充",
+  "stem": "Most of the villagers voted ( ) the new dam because it would destroy the forest.",
+  "choices": [
+   "against",
+   "with",
+   "over",
+   "for"
+  ],
+  "answer": "against",
+  "ja": "ダムが森を壊すことになるので、村人のほとんどは新しいダムに反対票を投じた。",
+  "why": "森を壊すという理由から「反対して」の against。",
+  "wrong": {
+   "for": "for は「賛成して」で、森を壊すという理由と矛盾する。",
+   "with": "vote with ～は「～と同じ側に投票する」で、the new dam とは合わない。",
+   "over": "vote over は投票の対象を表す言い方ではない。"
+  }
+ },
+ {
+  "id": "ZE-O-047",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 5,
+  "card": "ZE-22",
+  "type": "空所補充",
+  "stem": "Nobody ( ) Kate knew the answer.",
+  "choices": [
+   "beside",
+   "but",
+   "among",
+   "along"
+  ],
+  "answer": "but",
+  "ja": "ケイト以外は誰も答えを知らなかった。",
+  "why": "nobody の後で「～以外」を表すのは but。",
+  "wrong": {
+   "along": "along は「～に沿って」。",
+   "among": "among は3者以上の集団の中に使い、Kate 1人には使えない。",
+   "beside": "beside は「～のそばに」で、意味が通らない。"
+  }
+ },
+ {
+  "id": "ZE-O-048",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 5,
+  "card": "ZE-24",
+  "type": "空所補充",
+  "stem": "She came into the room ( ) a cup of tea in her hand.",
+  "choices": [
+   "on",
+   "with",
+   "in",
+   "by"
+  ],
+  "answer": "with",
+  "ja": "彼女は紅茶のカップを手に持って部屋に入ってきた。",
+  "why": "with＋O＋前置詞句で「O を～の状態にして」。",
+  "wrong": {
+   "in": "in a cup of tea だと「紅茶の中に」となり意味が通らない。",
+   "by": "by a cup of tea は「紅茶によって・紅茶のそばを」の意味になる。",
+   "on": "on a cup of tea は「紅茶の上に」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "ZE-O-049",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 5,
+  "card": "ZE-18",
+  "type": "空所補充",
+  "stem": "My grandmother is not familiar ( ) smartphones.",
+  "choices": [
+   "for",
+   "with",
+   "to",
+   "of"
+  ],
+  "answer": "with",
+  "ja": "祖母はスマートフォンに詳しくない。",
+  "why": "主語が人で「物をよく知っている」なので familiar with。",
+  "wrong": {
+   "to": "familiar to は主語が物で「人に知られている」ときに使う。",
+   "of": "familiar of とは言わない。",
+   "for": "familiar for とは言わない。"
+  }
+ },
+ {
+  "id": "ZE-O-050",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 5,
+  "card": "ZE-13",
+  "type": "空所補充",
+  "stem": "The game continued ( ) it began to rain.",
+  "choices": [
+   "in spite of",
+   "regardless of",
+   "even though",
+   "despite"
+  ],
+  "answer": "even though",
+  "ja": "雨が降り始めたにもかかわらず、試合は続いた。",
+  "why": "後ろに S V（it began）があるので接続詞の even though。",
+  "wrong": {
+   "despite": "despite は前置詞なので後ろに S V を置けない。",
+   "in spite of": "in spite of は前置詞なので後ろに S V を置けない。",
+   "regardless of": "regardless of は前置詞なので後ろに S V を置けない。"
+  }
+ },
+ {
+  "id": "ZE-O-051",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 6,
+  "card": "ZE-24",
+  "type": "空所補充",
+  "stem": "A man ( ) a gray beard was waiting at the door.",
+  "choices": [
+   "has",
+   "with",
+   "in",
+   "of"
+  ],
+  "answer": "with",
+  "ja": "灰色のあごひげの男性が玄関で待っていた。",
+  "why": "名詞のあとで「～を持った」と説明するのは with。",
+  "wrong": {
+   "has": "has は動詞なので、関係代名詞なしで名詞の後ろに置けない（文の動詞は was）。",
+   "of": "a man of a gray beard という言い方はしない。",
+   "in": "in a gray beard という言い方はしない。"
+  }
+ },
+ {
+  "id": "ZE-O-052",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 6,
+  "card": "ZE-15",
+  "type": "空所補充",
+  "stem": "I'm all ( ) your idea. Let's try it.",
+  "choices": [
+   "beyond",
+   "against",
+   "above",
+   "for"
+  ],
+  "answer": "for",
+  "ja": "あなたの案に大賛成だ。やってみよう。",
+  "why": "Let's try it とあるので「賛成して」の for。",
+  "wrong": {
+   "against": "against だと「反対」となり、Let's try it と矛盾する。",
+   "beyond": "beyond your idea は「あなたの案を超えて」の意味になる。",
+   "above": "above your idea という言い方はしない。"
+  }
+ },
+ {
+  "id": "ZE-O-053",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 6,
+  "card": "ZE-11",
+  "type": "空所補充",
+  "stem": "He is taller than his father ( ) a head.",
+  "choices": [
+   "with",
+   "by",
+   "in",
+   "for"
+  ],
+  "answer": "by",
+  "ja": "彼は父親より頭ひとつ背が高い。",
+  "why": "比較級の「差」は by。",
+  "wrong": {
+   "with": "with a head は「頭のある」の意味になる。",
+   "in": "in a head という言い方では差を表せない。",
+   "for": "for は目的・期間を表す。"
+  }
+ },
+ {
+  "id": "ZE-O-054",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 6,
+  "card": "ZE-04",
+  "type": "空所補充",
+  "stem": "We traveled around the island ( ) a rented car.",
+  "choices": [
+   "at",
+   "on",
+   "in",
+   "by"
+  ],
+  "answer": "in",
+  "ja": "私たちはレンタカーで島をめぐった。",
+  "why": "冠詞（a）がつくと by は使えない。乗用車は in。",
+  "wrong": {
+   "by": "by car は無冠詞のときだけで、a rented car には使えない。",
+   "on": "試験では乗用車に on は使わない。",
+   "at": "at は地点を表す。"
+  }
+ },
+ {
+  "id": "ZE-O-055",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 6,
+  "card": "ZE-07",
+  "type": "空所補充",
+  "stem": "You'll receive the results ( ) a week of the exam.",
+  "choices": [
+   "after",
+   "during",
+   "since",
+   "within"
+  ],
+  "answer": "within",
+  "ja": "試験から1週間以内に結果を受け取ります。",
+  "why": "within＋期間＋of ～で「～から…以内に」。",
+  "wrong": {
+   "after": "after a week of the exam では「試験の1週間後」の形にならない（a week after the exam の語順が必要）。",
+   "since": "since は起点を表す。",
+   "during": "during は期間の名前の前に置き、a week of the exam とはつながらない。"
+  }
+ },
+ {
+  "id": "ZE-O-056",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 6,
+  "card": "ZE-19",
+  "type": "空所補充",
+  "stem": "My sister insisted ( ) carrying the heavy box by herself.",
+  "choices": [
+   "at",
+   "on",
+   "of",
+   "in"
+  ],
+  "answer": "on",
+  "ja": "姉はその重い箱を自分で運ぶと言い張った。",
+  "why": "insist on ～ing で「～すると言い張る」。",
+  "wrong": {
+   "in": "insist in とは言わない。",
+   "of": "insist of とは言わない。",
+   "at": "insist at とは言わない。"
+  }
+ },
+ {
+  "id": "ZE-O-057",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 6,
+  "card": "ZE-22",
+  "type": "空所補充",
+  "stem": "( ) being expensive, the hotel was far from the station.",
+  "choices": [
+   "Beside",
+   "Among",
+   "Besides",
+   "Except"
+  ],
+  "answer": "Besides",
+  "ja": "値段が高いうえに、そのホテルは駅から遠かった。",
+  "why": "欠点を重ねて「～に加えて」なので besides。",
+  "wrong": {
+   "Except": "except は「～を除いて」で、高いことを除外する意味になり合わない。",
+   "Beside": "beside は「～のそばに」で場所を表す。",
+   "Among": "among は「3つ以上の間で」。"
+  }
+ },
+ {
+  "id": "ZE-O-058",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 6,
+  "card": "ZE-17",
+  "type": "空所補充",
+  "stem": "The winners were chosen ( ) random.",
+  "choices": [
+   "in",
+   "at",
+   "on",
+   "by"
+  ],
+  "answer": "at",
+  "ja": "当選者は無作為に選ばれた。",
+  "why": "at random で「無作為に・手当たり次第に」。",
+  "wrong": {
+   "by": "by random という言い方はない。",
+   "in": "in random という言い方はない。",
+   "on": "on random という言い方はない。"
+  }
+ },
+ {
+  "id": "ZE-O-059",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 6,
+  "card": "ZE-18",
+  "type": "空所補充",
+  "stem": "This city is not familiar ( ) me, so I often get lost.",
+  "choices": [
+   "to",
+   "of",
+   "with",
+   "for"
+  ],
+  "answer": "to",
+  "ja": "この街は私にはなじみがないので、よく道に迷う。",
+  "why": "主語が物（This city）で「人になじみがある」なので familiar to。",
+  "wrong": {
+   "with": "familiar with は主語が人のときに使う。",
+   "of": "familiar of とは言わない。",
+   "for": "familiar for とは言わない。"
+  }
+ },
+ {
+  "id": "ZE-O-060",
+  "unit": "前置詞",
+  "level": "応用",
+  "set": 6,
+  "card": "ZE-13",
+  "type": "空所補充",
+  "stem": "We stayed indoors ( ) the storm lasted.",
+  "choices": [
+   "because of",
+   "despite",
+   "during",
+   "while"
+  ],
+  "answer": "while",
+  "ja": "嵐が続いている間、私たちは家の中にいた。",
+  "why": "後ろに S V（the storm lasted）があり「～している間」なので接続詞の while。",
+  "wrong": {
+   "during": "during は前置詞なので後ろに S V を置けない。",
+   "despite": "despite は前置詞なので後ろに S V を置けない。",
+   "because of": "because of は前置詞なので後ろに S V を置けない。"
+  }
+ }
+]

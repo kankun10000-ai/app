@@ -1,0 +1,876 @@
+[
+ {
+  "id": "GH-01",
+  "unit": "疑問文と否定",
+  "title": "間接疑問：疑問詞＋S＋V の語順",
+  "level": "基礎",
+  "pattern": "know / wonder / ask / tell など＋疑問詞＋S＋V",
+  "points": [
+   "疑問文が文の一部（目的語など）に入ると、語順はふつうの文と同じ「疑問詞＋S＋V」になる。",
+   "do / does / did は消え、動詞は主語と時制に合わせた形にもどる（where does he live → where he lives）。",
+   "主節が過去なら、間接疑問の中の動詞も過去や過去完了に合わせる（時制の一致）。",
+   "when の間接疑問は「いつ」という時点を聞くので、現在完了は使わない（when he has come ×）。"
+  ],
+  "examples": [
+   {
+    "en": "I wonder where my little brother hid the remote control.",
+    "ja": "弟はリモコンをどこに隠したのだろう。"
+   },
+   {
+    "en": "She asked me why I had quit the brass band.",
+    "ja": "彼女は私に、なぜ吹奏楽部をやめたのかと尋ねた。"
+   }
+  ],
+  "steps": [
+   "空所の前に know / wonder / tell me などがあり、後ろに疑問詞の節が続くかを確かめる。",
+   "疑問詞の後ろを「S＋V」の順にし、do / does / did を消す。",
+   "主節の時制に合わせて、節の中の動詞の時制を決める。"
+  ],
+  "pitfalls": [
+   "Do you know where is the station? のように疑問文の語順を残してしまう。",
+   "I don't know what does he want. のように does を残してしまう。"
+  ],
+  "related": [
+   "GH-02",
+   "GH-03",
+   "GH-08"
+  ]
+ },
+ {
+  "id": "GH-02",
+  "unit": "疑問文と否定",
+  "title": "疑問詞が主語の間接疑問",
+  "level": "基礎",
+  "pattern": "疑問詞（who / what / which＋名詞）＋V",
+  "points": [
+   "who / what が節の主語のときは、もともと「疑問詞＋V」の語順なので、間接疑問にしても語順は変わらない。",
+   "主語を補ったり、do / did を入れたりしない（who did break ×）。",
+   "疑問詞が主語のときは3人称単数として扱うのがふつう（who knows / what happened）。"
+  ],
+  "examples": [
+   {
+    "en": "Nobody knows who left the gate open.",
+    "ja": "だれが門を開けっぱなしにしたのか、だれも知らない。"
+   },
+   {
+    "en": "Tell me what made you so happy.",
+    "ja": "何がそんなにうれしかったのか教えて。"
+   }
+  ],
+  "steps": [
+   "疑問詞の後ろに主語があるかどうかを確かめる。",
+   "主語が欠けていれば、疑問詞そのものが主語。すぐ後ろに動詞を置く。"
+  ],
+  "pitfalls": [
+   "Do you know who he broke the cup? のように余計な主語を入れてしまう。",
+   "what did happen のように did を入れてしまう。"
+  ],
+  "related": [
+   "GH-01",
+   "GH-09"
+  ]
+ },
+ {
+  "id": "GH-03",
+  "unit": "疑問文と否定",
+  "title": "疑問詞＋名詞／形容詞・副詞のかたまり",
+  "level": "基礎",
+  "pattern": "how＋形容詞・副詞／what・which・whose＋名詞／how many・much＋名詞 ＋S＋V",
+  "points": [
+   "how far / how often / how long などは2語で1つの疑問詞。切り離さずに節の先頭に置く。",
+   "what kind of ～ / which bus / whose bag / what time も名詞まで含めて1つのかたまり。",
+   "how many は数えられる名詞、how much は数えられない名詞（money, water など）に使う。",
+   "形容詞＋名詞なら how＋形容詞＋a＋名詞（how big a house）の語順になる。"
+  ],
+  "examples": [
+   {
+    "en": "Do you know how deep this lake is?",
+    "ja": "この湖がどれくらい深いか知っていますか。"
+   },
+   {
+    "en": "I can't decide which color I should choose.",
+    "ja": "どの色を選べばよいか決められない。"
+   }
+  ],
+  "steps": [
+   "疑問詞のすぐ後ろの名詞・形容詞・副詞が、疑問詞と一体かどうかを確かめる。",
+   "かたまりを節の先頭に置き、その後ろを S＋V の順にする。",
+   "名詞が数えられるかどうかで many と much を決める。"
+  ],
+  "pitfalls": [
+   "how she is tall のように how と形容詞を切り離してしまう。",
+   "how many money のように many と much を取り違える。"
+  ],
+  "related": [
+   "GH-01",
+   "GH-09"
+  ]
+ },
+ {
+  "id": "GH-04",
+  "unit": "疑問文と否定",
+  "title": "主語になる間接疑問",
+  "level": "基礎",
+  "pattern": "疑問詞＋S＋V ＋V（単数）…",
+  "points": [
+   "「疑問詞＋S＋V」のかたまりが文の主語になることがある（Why he left is a mystery.）。",
+   "主語になった間接疑問は1つのことがらなので単数扱い。動詞は is / depends などにする。",
+   "主語の中も平叙文の語順。疑問文の語順にしない。"
+  ],
+  "examples": [
+   {
+    "en": "Where the new stadium will be built has not been decided.",
+    "ja": "新しい競技場がどこに建てられるかはまだ決まっていない。"
+   },
+   {
+    "en": "How the universe began is a big question for scientists.",
+    "ja": "宇宙がどのように始まったかは科学者にとって大きな問題だ。"
+   }
+  ],
+  "steps": [
+   "文頭の疑問詞から、どこまでが主語のかたまりかを見つける。",
+   "かたまりの中を S＋V の順にし、文全体の動詞を単数の形にする。"
+  ],
+  "pitfalls": [
+   "Why did he leave is ～ のように疑問文の語順を主語に使ってしまう。",
+   "かたまりの中の名詞が複数だからといって、文の動詞を複数形にしてしまう。"
+  ],
+  "related": [
+   "GH-05",
+   "GH-01"
+  ]
+ },
+ {
+  "id": "GH-05",
+  "unit": "疑問文と否定",
+  "title": "補語になる間接疑問",
+  "level": "標準",
+  "pattern": "S＋be＋疑問詞＋S＋V",
+  "points": [
+   "The problem is / The question is / What I want to know is の後ろに間接疑問を置ける。",
+   "be 動詞の後ろの間接疑問も「疑問詞＋S＋V」の語順。",
+   "is の後ろだからといって疑問文の語順にしない。"
+  ],
+  "examples": [
+   {
+    "en": "The question is how we can reduce plastic waste.",
+    "ja": "問題は、どうすればプラスチックごみを減らせるかだ。"
+   },
+   {
+    "en": "What I'd like to ask is why the bus was late.",
+    "ja": "私が聞きたいのは、なぜバスが遅れたのかということだ。"
+   }
+  ],
+  "steps": [
+   "is / was の後ろに疑問詞が来ているかを確かめる。",
+   "疑問詞の後ろを S＋V の順にする。"
+  ],
+  "pitfalls": [
+   "The problem is how can we ～ と疑問文の語順にしてしまう。"
+  ],
+  "related": [
+   "GH-04",
+   "GH-01"
+  ]
+ },
+ {
+  "id": "GH-06",
+  "unit": "疑問文と否定",
+  "title": "前置詞・名詞の後の間接疑問",
+  "level": "基礎",
+  "pattern": "about / as to / of＋疑問詞節、no idea / any idea＋疑問詞節",
+  "points": [
+   "前置詞（about, as to, of など）の目的語に間接疑問を置ける。",
+   "idea / question などの名詞の後ろに、内容を説明する間接疑問が続くことがある（I have no idea where he is.）。",
+   "「疑問詞＋to do」も前置詞や名詞の後ろに置ける（no idea what to say）。"
+  ],
+  "examples": [
+   {
+    "en": "We argued about which team would win the final.",
+    "ja": "決勝でどちらのチームが勝つかについて言い合った。"
+   },
+   {
+    "en": "I have no idea how this machine works.",
+    "ja": "この機械がどう動くのかまったくわからない。"
+   }
+  ],
+  "steps": [
+   "前置詞や idea の後ろに疑問詞があるかを確かめる。",
+   "意味が「何を・どこで・どのように」なら that ではなく疑問詞を選ぶ。",
+   "疑問詞の後ろを S＋V の順にする。"
+  ],
+  "pitfalls": [
+   "I have no idea that ～ のように that を選んでしまう。",
+   "about を落としたり、疑問詞の後ろに置いたりする。"
+  ],
+  "related": [
+   "GH-01"
+  ]
+ },
+ {
+  "id": "GH-07",
+  "unit": "疑問文と否定",
+  "title": "前置詞が後ろに残る間接疑問",
+  "level": "基礎",
+  "pattern": "what ～ like / what ～ for / who ～ with / where ～ from",
+  "points": [
+   "「どんな～か」は what S is like。like は前置詞なので、後ろに残す。",
+   "「どう」につられて how を使わない（how S is like ×）。",
+   "who ～ with / where ～ from / what ～ for のように、前置詞が節の最後に残る形がある。"
+  ],
+  "examples": [
+   {
+    "en": "I'd love to know what the city was like in the Edo period.",
+    "ja": "江戸時代にその町がどんなふうだったのか知りたい。"
+   },
+   {
+    "en": "Can you tell me who you shared the room with?",
+    "ja": "だれと部屋を一緒に使ったのか教えてくれますか。"
+   }
+  ],
+  "steps": [
+   "文の最後に前置詞が残っているか、または残すべき前置詞が欠けているかを確かめる。",
+   "like があれば疑問詞は what。how は使わない。"
+  ],
+  "pitfalls": [
+   "what it is like の like を落とす。",
+   "how ～ like と how と like を一緒に使ってしまう。"
+  ],
+  "related": [
+   "GH-09",
+   "GH-01"
+  ]
+ },
+ {
+  "id": "GH-08",
+  "unit": "疑問文と否定",
+  "title": "疑問詞＋do you think＋(S)V",
+  "level": "標準",
+  "pattern": "疑問詞＋do you think / suppose / believe＋(S)＋V ？",
+  "points": [
+   "think / suppose / believe / guess は Yes / No で答えられないので、疑問詞を文頭に出す（Where do you think he went?）。",
+   "know / remember は Yes / No で答えられるので、Do you know＋疑問詞＋S＋V の形のまま。",
+   "do you think の後ろは平叙文の語順。疑問詞が主語なら「疑問詞＋do you think＋V」になる。",
+   "間接疑問の中に入れると「疑問詞＋S think＋S＋V」（how old I thought she was）。"
+  ],
+  "examples": [
+   {
+    "en": "What do you think she will cook for dinner?",
+    "ja": "彼女は夕食に何を作ると思いますか。"
+   },
+   {
+    "en": "Who do you suppose painted this picture?",
+    "ja": "だれがこの絵を描いたと思いますか。"
+   }
+  ],
+  "steps": [
+   "使われている動詞が think 型か know 型かを確かめる。",
+   "think 型なら疑問詞を文頭に、know 型なら Do you know を文頭に置く。",
+   "do you think の後ろを平叙文の語順にする（主語が欠けていれば V をすぐ置く）。"
+  ],
+  "pitfalls": [
+   "Do you think where he lives? のように think 型で Do you から始めてしまう。",
+   "What do you think is he doing? のように think の後ろを疑問文の語順にする。",
+   "Who do you think that broke ～ のように疑問詞が主語なのに that を入れる。"
+  ],
+  "related": [
+   "GH-01",
+   "GH-09"
+  ]
+ },
+ {
+  "id": "GH-09",
+  "unit": "疑問文と否定",
+  "title": "疑問詞の選択",
+  "level": "標準",
+  "pattern": "欠けている要素 → what / how / which / who を決める",
+  "points": [
+   "後ろの文で名詞（主語・目的語・補語）が欠けていれば what / who / which、文がそろっていれば how / why / when / where。",
+   "「どう思う？」は What do you think of ～?。think の目的語が欠けているので How は使えない。",
+   "人口・値段・名前などをたずねるときは What is the population / price / name ～?。",
+   "「どう？」と様子・感想を聞くときは How do you like ～? / How is ～?。"
+  ],
+  "examples": [
+   {
+    "en": "What did you think of the fireworks last night?",
+    "ja": "昨夜の花火をどう思いましたか。"
+   },
+   {
+    "en": "What is the price of this bike?",
+    "ja": "この自転車の値段はいくらですか。"
+   }
+  ],
+  "steps": [
+   "空所の後ろで、主語・目的語・補語が欠けているかどうかを確かめる。",
+   "欠けていれば名詞の働きをする what / who、そろっていれば副詞の働きをする how / why を選ぶ。"
+  ],
+  "pitfalls": [
+   "「どう思う？」を How do you think of ～? としてしまう。",
+   "人口をたずねるのに How many is the population としてしまう。"
+  ],
+  "related": [
+   "GH-08",
+   "GH-03"
+  ]
+ },
+ {
+  "id": "GH-10",
+  "unit": "疑問文と否定",
+  "title": "疑問詞＋強調構文",
+  "level": "応用",
+  "pattern": "疑問詞＋is it that ～? ／ 疑問詞＋it is that ～（間接疑問）",
+  "points": [
+   "強調構文 It is ～ that … の～の部分を疑問詞にして文頭に出すと Who was it that ～? になる。",
+   "間接疑問の中では平叙文の語順にもどり「疑問詞＋it is＋that ～」になる。",
+   "it と that は落とさない。強調構文そのものは特殊構文の単元で学ぶ。"
+  ],
+  "examples": [
+   {
+    "en": "What was it that changed your mind?",
+    "ja": "あなたの考えを変えたのはいったい何だったのですか。"
+   },
+   {
+    "en": "I don't understand why it is that she always arrives early.",
+    "ja": "なぜ彼女はいつも早く着くのか理解できない。"
+   }
+  ],
+  "steps": [
+   "文中に it と that があり、疑問詞が強調されている形かを確かめる。",
+   "直接の疑問文なら 疑問詞＋is it that、間接疑問なら 疑問詞＋it is that にする。"
+  ],
+  "pitfalls": [
+   "間接疑問の中で what is it that と疑問文の語順を残してしまう。"
+  ],
+  "related": [
+   "GH-01"
+  ]
+ },
+ {
+  "id": "GH-11",
+  "unit": "疑問文と否定",
+  "title": "付加疑問の基本",
+  "level": "基礎",
+  "pattern": "肯定文, 否定の短縮形＋代名詞? ／ 否定文, 肯定形＋代名詞?",
+  "points": [
+   "肯定文には否定のタグ、否定文には肯定のタグをつける。",
+   "タグの動詞は主節に合わせる：be 動詞なら be、助動詞ならその助動詞、一般動詞なら do / does / did。",
+   "時制も主節と同じにし、主語は代名詞（he / she / it / they）にする。",
+   "have to や used to などの一般動詞の形は do / did、had better は had で受ける。"
+  ],
+  "examples": [
+   {
+    "en": "Your cousin lives in Hokkaido, doesn't she?",
+    "ja": "あなたのいとこは北海道に住んでいるんですよね。"
+   },
+   {
+    "en": "The museum wasn't crowded, was it?",
+    "ja": "博物館は混んでいなかったよね。"
+   }
+  ],
+  "steps": [
+   "主節の動詞が be・助動詞・一般動詞のどれかを確かめ、時制も見る。",
+   "主節が肯定か否定かでタグの肯定・否定を決める。",
+   "主語を代名詞にしてタグを作る。"
+  ],
+  "pitfalls": [
+   "一般動詞の文に isn't をつけるなど、動詞の種類を取り違える。",
+   "主節が過去なのに現在形のタグをつける。",
+   "タグの主語に名詞をそのまま使う。"
+  ],
+  "related": [
+   "GH-12",
+   "GH-13"
+  ]
+ },
+ {
+  "id": "GH-12",
+  "unit": "疑問文と否定",
+  "title": "付加疑問の特殊形",
+  "level": "基礎",
+  "pattern": "Let's ～, shall we? ／ 命令文, will you? ／ I am ～, aren't I? ／ There is ～, isn't there?",
+  "points": [
+   "Let's ～ には shall we? をつける（Let's not ～ にも shall we?）。",
+   "命令文には will you? をつける。否定の命令文（Don't ～）にも will you?。",
+   "I am ～ のタグは aren't I?。There is ～ のタグは isn't there?（主語は there）。",
+   "never / hardly / nobody / neither などの否定語を含む文は否定文なので、タグは肯定。nobody / neither of us の主語は they / we で受ける。"
+  ],
+  "examples": [
+   {
+    "en": "Let's eat lunch outside, shall we?",
+    "ja": "外でお昼を食べましょうよ。"
+   },
+   {
+    "en": "He seldom gets angry, does he?",
+    "ja": "彼はめったに怒らないよね。"
+   }
+  ],
+  "steps": [
+   "文が Let's・命令文・I am・There is のどれで始まるかを確かめる。",
+   "never / hardly / nobody などの否定語があれば、文全体を否定文として扱う。"
+  ],
+  "pitfalls": [
+   "Let's ～, won't you? としてしまう。",
+   "hardly の文に否定のタグをつけてしまう。",
+   "There is ～, isn't it? としてしまう。"
+  ],
+  "related": [
+   "GH-11"
+  ]
+ },
+ {
+  "id": "GH-13",
+  "unit": "疑問文と否定",
+  "title": "否定疑問文への答え方",
+  "level": "基礎",
+  "pattern": "答えの内容が肯定 → Yes ～／否定 → No ～ not",
+  "points": [
+   "英語は質問の形ではなく、答えの内容で Yes / No を決める。内容が肯定なら Yes、否定なら No。",
+   "Yes の後ろは肯定、No の後ろは否定。Yes, I don't. / No, I do. のような組み合わせはない。",
+   "日本語の「はい・いいえ」と逆になることがある（「行かないの？」「うん、行かない」→ No, I'm not.）。"
+  ],
+  "examples": [
+   {
+    "en": "A: Don't you have a pen? B: Yes, I do. Here you are.",
+    "ja": "A: ペン持ってないの？ B: いや、持ってるよ。はいどうぞ。"
+   },
+   {
+    "en": "A: Isn't he coming? B: No, he isn't. He caught a cold.",
+    "ja": "A: 彼は来ないの？ B: うん、来ないよ。かぜをひいたんだ。"
+   }
+  ],
+  "steps": [
+   "Yes / No の後ろに続く文（I do / I don't）が答えの内容に合っているかを確かめる。",
+   "日本語の「はい・いいえ」ではなく、「する・しない」で Yes / No を決める。"
+  ],
+  "pitfalls": [
+   "「うん、行かない」を Yes, I'm not. としてしまう。"
+  ],
+  "related": [
+   "GH-11"
+  ]
+ },
+ {
+  "id": "GH-14",
+  "unit": "疑問文と否定",
+  "title": "疑問の慣用表現",
+  "level": "基礎",
+  "pattern": "How come S V? ／ What ～ for? ／ What if ～? ／ Why not ～? ／ What do you say to ～ing?",
+  "points": [
+   "How come ～? は「どうして～」。後ろは平叙文の語順（How come you are here?）。",
+   "What ～ for? は「何のために」。What if ～? は「もし～したらどうなるだろう／どうしよう」。",
+   "Why not ～? は「～したらどう？／～しようよ」で、後ろは動詞の原形。",
+   "What do you say to ～ing? の to は前置詞なので、後ろは動名詞。"
+  ],
+  "examples": [
+   {
+    "en": "How come the shop is closed today?",
+    "ja": "どうして今日その店は閉まっているの？"
+   },
+   {
+    "en": "What do you say to having a picnic on Sunday?",
+    "ja": "日曜日にピクニックをするのはどう？"
+   }
+  ],
+  "steps": [
+   "文頭の表現が慣用表現かどうかを確かめる。",
+   "How come なら平叙文の語順、Why not なら原形、say to なら ～ing を選ぶ。"
+  ],
+  "pitfalls": [
+   "How come did you ～? と疑問文の語順にしてしまう。",
+   "What do you say to go ～? と原形にしてしまう。"
+  ],
+  "related": [
+   "GH-15"
+  ]
+ },
+ {
+  "id": "GH-15",
+  "unit": "疑問文と否定",
+  "title": "修辞疑問",
+  "level": "標準",
+  "pattern": "Who knows? ／ What is the use of ～ing? ／ Who would have thought ～?",
+  "points": [
+   "答えを求めず、反対の内容を強く言う疑問文を修辞疑問という。",
+   "Who knows? ＝ Nobody knows.（だれにもわからない）。",
+   "What is the use of ～ing? ＝ ～しても何にもならない。Who would have thought ～? ＝ だれも思わなかった。"
+  ],
+  "examples": [
+   {
+    "en": "Who cares what they say?",
+    "ja": "彼らが何と言おうとだれが気にするものか（だれも気にしない）。"
+   },
+   {
+    "en": "What is the use of crying over it now?",
+    "ja": "今さらそれを嘆いて何になるのか。"
+   }
+  ],
+  "steps": [
+   "文の内容から、答えを求めている疑問か、反対の意味を強めている疑問かを見分ける。",
+   "訳すときは「だれが～するだろうか（いや、だれも～ない）」と否定の意味をこめる。"
+  ],
+  "pitfalls": [
+   "文字どおりの質問として訳してしまう。"
+  ],
+  "related": [
+   "GH-14"
+  ]
+ },
+ {
+  "id": "GH-16",
+  "unit": "疑問文と否定",
+  "title": "部分否定",
+  "level": "基礎",
+  "pattern": "not＋all / every / always / necessarily / both / quite",
+  "points": [
+   "not と「全部・いつも」を表す語がいっしょに使われると「すべて～とは限らない」という部分否定になる。",
+   "not always（いつも～とは限らない）、not necessarily（必ずしも～ない）、not all / not every（すべてが～とは限らない）。",
+   "not both は「両方とも～とは限らない（片方だけ）」、not quite は「完全には～ない」。"
+  ],
+  "examples": [
+   {
+    "en": "Expensive food is not always delicious.",
+    "ja": "高い食べ物がいつもおいしいとは限らない。"
+   },
+   {
+    "en": "Not every student in my class has a smartphone.",
+    "ja": "クラスの生徒全員がスマートフォンを持っているわけではない。"
+   }
+  ],
+  "steps": [
+   "not の近くに all / every / always / both / necessarily などがあるかを確かめる。",
+   "あれば「全部ではない（一部はそうだ）」という意味で読む。",
+   "後ろの文に「一部は～」「片方は～」とあれば部分否定を選ぶ。"
+  ],
+  "pitfalls": [
+   "not always を「決して～ない」と全体否定で読んでしまう。"
+  ],
+  "related": [
+   "GH-17"
+  ]
+ },
+ {
+  "id": "GH-17",
+  "unit": "疑問文と否定",
+  "title": "全体否定",
+  "level": "基礎",
+  "pattern": "none / neither / no / not ～ any / never / nowhere",
+  "points": [
+   "「どれも（だれも）～ない」は全体否定。none, neither, no, not ～ any, never などを使う。",
+   "2つ（2人）なら neither、3つ（3人）以上なら none。",
+   "no＋名詞、none of＋名詞。no は名詞の前、none は代名詞として使う。",
+   "not ～ any ＝ no。not と never・no を重ねない。"
+  ],
+  "examples": [
+   {
+    "en": "Neither of the twins likes spicy food.",
+    "ja": "双子のどちらも辛い食べ物が好きではない。"
+   },
+   {
+    "en": "None of the four plans was accepted.",
+    "ja": "4つの計画のうち1つも採用されなかった。"
+   }
+  ],
+  "steps": [
+   "何人（いくつ）について話しているかを確かめる。",
+   "2者なら neither、3者以上なら none。名詞の前なら no を選ぶ。"
+  ],
+  "pitfalls": [
+   "2者に none、3者以上に neither を使ってしまう。",
+   "not both（片方だけ）と neither（どちらも～ない）を取り違える。"
+  ],
+  "related": [
+   "GH-16"
+  ]
+ },
+ {
+  "id": "GH-18",
+  "unit": "疑問文と否定",
+  "title": "二重否定",
+  "level": "基礎",
+  "pattern": "never … without ～ing ／ never fail to do ／ not＋un-（not unusual）",
+  "points": [
+   "否定を2つ重ねると強い肯定になる。",
+   "never A without B-ing ＝ A すると必ず B する。without の後ろは動名詞。",
+   "never fail to do ＝ 必ず～する。not unusual ＝ 珍しくない（よくある）。"
+  ],
+  "examples": [
+   {
+    "en": "My grandfather never visits us without bringing some fruit.",
+    "ja": "祖父は来るときは必ず果物を持ってくる。"
+   },
+   {
+    "en": "It is not uncommon for students here to study abroad.",
+    "ja": "ここの生徒が留学するのは珍しいことではない。"
+   }
+  ],
+  "steps": [
+   "否定語が2つあるかを確かめる（never と without、not と un- など）。",
+   "否定×否定＝肯定として「必ず～する」「よくある」と読む。"
+  ],
+  "pitfalls": [
+   "否定×否定をそのまま否定の意味で訳してしまう。",
+   "without の後ろに動詞の原形を置いてしまう。"
+  ],
+  "related": [
+   "GH-17"
+  ]
+ },
+ {
+  "id": "GH-19",
+  "unit": "疑問文と否定",
+  "title": "否定の強調",
+  "level": "基礎",
+  "pattern": "not ～ at all / not ～ in the least / by no means / not ～ a bit",
+  "points": [
+   "not ～ at all / not ～ in the least / not ～ a bit / by no means は「まったく～ない」。",
+   "not a little は「少なからず（大いに）」で、意味が逆になるので注意。",
+   "by no means は「決して～ない」。no と means の語順を変えない。"
+  ],
+  "examples": [
+   {
+    "en": "I don't mind waiting at all.",
+    "ja": "待つのはまったく構いません。"
+   },
+   {
+    "en": "She was not a little upset by the rumor.",
+    "ja": "彼女はそのうわさにかなり動揺した。"
+   }
+  ],
+  "steps": [
+   "not と組み合わさる語句が a bit か a little かを確かめる。",
+   "前後の文の内容が「まったく～ない」か「大いに～」かで選ぶ。"
+  ],
+  "pitfalls": [
+   "not a bit（少しも～ない）と not a little（大いに）を取り違える。"
+  ],
+  "related": [
+   "GH-20"
+  ]
+ },
+ {
+  "id": "GH-20",
+  "unit": "疑問文と否定",
+  "title": "否定語を使わない否定①",
+  "level": "標準",
+  "pattern": "far from ～ ／ anything but ～ ／ free from ～",
+  "points": [
+   "far from ～ ＝ 決して～ではない（～からほど遠い）。",
+   "anything but ～ ＝ 決して～ではない。",
+   "free from ～ ＝ ～がない（～から解放されている）。beyond description ＝ 言葉で表せない。"
+  ],
+  "examples": [
+   {
+    "en": "The hotel room was far from clean.",
+    "ja": "そのホテルの部屋は決して清潔ではなかった。"
+   },
+   {
+    "en": "This drink is free from sugar.",
+    "ja": "この飲み物には砂糖が入っていない。"
+   }
+  ],
+  "steps": [
+   "not や no がなくても、否定の意味をもつ表現があるかを確かめる。",
+   "前後の文の内容が否定的かどうかを手がかりにする。"
+  ],
+  "pitfalls": [
+   "anything but を「～以外なら何でも」とだけ読んでしまう。"
+  ],
+  "related": [
+   "GH-21"
+  ]
+ },
+ {
+  "id": "GH-21",
+  "unit": "疑問文と否定",
+  "title": "否定語を使わない否定② anything but / nothing but / all but",
+  "level": "標準",
+  "pattern": "anything but ～（決して～ない）／ nothing but ～（～だけ）／ all but ～（ほとんど）",
+  "points": [
+   "anything but ～ ＝ 決して～ではない。",
+   "nothing but ～ ＝ ～だけ（only）。do nothing but＋動詞の原形 ＝ ～してばかりいる。",
+   "all but ～ ＝ ほとんど（almost）。"
+  ],
+  "examples": [
+   {
+    "en": "The test was anything but easy.",
+    "ja": "そのテストは決して簡単ではなかった。"
+   },
+   {
+    "en": "The baby did nothing but sleep all afternoon.",
+    "ja": "赤ちゃんは午後ずっと眠ってばかりいた。"
+   }
+  ],
+  "steps": [
+   "but の前が anything / nothing / all のどれかを確かめる。",
+   "後ろの文の内容（否定・それだけ・ほとんど）に合う表現を選ぶ。"
+  ],
+  "pitfalls": [
+   "3つの but 表現の意味を取り違える。"
+  ],
+  "related": [
+   "GH-20"
+  ]
+ },
+ {
+  "id": "GH-22",
+  "unit": "疑問文と否定",
+  "title": "the last ～ to do ／ 未完了の否定",
+  "level": "標準",
+  "pattern": "the last＋名詞＋to do ／ remain to be p.p. ／ have yet to do・be yet to do",
+  "points": [
+   "the last person to do ＝ 最も～しそうにない人 → 決して～しない人。",
+   "remain to be p.p. ＝ まだ～されていない（これから～されるべきだ）。",
+   "have yet to do / be yet to be p.p. ＝ まだ～していない／まだ～されていない。"
+  ],
+  "examples": [
+   {
+    "en": "He is the last man to break a promise.",
+    "ja": "彼は決して約束を破るような人ではない。"
+   },
+   {
+    "en": "The truth has yet to be revealed.",
+    "ja": "真実はまだ明らかにされていない。"
+   }
+  ],
+  "steps": [
+   "the last / remain / yet があるかを確かめる。",
+   "remain to の後ろは be p.p.、yet の前は have か be かを見る。"
+  ],
+  "pitfalls": [
+   "the last を「最後の」と訳してしまう。",
+   "remain to p.p. と be を落としてしまう。"
+  ],
+  "related": [
+   "GH-17"
+  ]
+ },
+ {
+  "id": "GH-23",
+  "unit": "疑問文と否定",
+  "title": "否定の繰上げ・否定の代用",
+  "level": "基礎",
+  "pattern": "I don't think S V ／ I hope not ／ I'm afraid not",
+  "points": [
+   "「～ではないと思う」は I don't think S V がふつう（think / believe / suppose / imagine）。",
+   "hope は否定を前に出さない。「～でないといい」は I hope ～ not / I hope not。I don't hope は使わない。",
+   "I hope so / I'm afraid so（そうだと思う）、I hope not / I'm afraid not（そうではないと思う）。not が that 節の代わり。"
+  ],
+  "examples": [
+   {
+    "en": "I don't think this sweater will fit you.",
+    "ja": "このセーターはあなたには合わないと思う。"
+   },
+   {
+    "en": "A: Will the game be canceled? B: I hope not.",
+    "ja": "A: 試合は中止になるかな。 B: そうならないといいけど。"
+   }
+  ],
+  "steps": [
+   "think 型の動詞なら not を前に出した I don't think を選ぶ。",
+   "hope / be afraid の後ろで「そうではない」と答えるなら not、「そうだ」なら so を選ぶ。"
+  ],
+  "pitfalls": [
+   "I don't hope ～ としてしまう。",
+   "I hope so not のように so と not を重ねてしまう。"
+  ],
+  "related": [
+   "GH-13"
+  ]
+ },
+ {
+  "id": "GH-24",
+  "unit": "疑問文と否定",
+  "title": "It will not be long before ～",
+  "level": "標準",
+  "pattern": "It will not be long before S＋V（現在形）",
+  "points": [
+   "It will not be long before ～ ＝ まもなく～するだろう。",
+   "before 節は時の副詞節なので、未来のことでも現在形を使う（will は使わない）。",
+   "過去の話では It was not long before S＋V（過去形）＝ まもなく～した。"
+  ],
+  "examples": [
+   {
+    "en": "It will not be long before the rainy season begins.",
+    "ja": "まもなく梅雨に入るだろう。"
+   },
+   {
+    "en": "It was not long before the children fell asleep.",
+    "ja": "まもなく子どもたちは眠りについた。"
+   }
+  ],
+  "steps": [
+   "It ～ not be long before の形かを確かめる。",
+   "before 節の動詞を現在形（過去の話なら過去形）にする。"
+  ],
+  "pitfalls": [
+   "before 節に will を入れてしまう。"
+  ],
+  "related": [
+   "GH-25"
+  ]
+ },
+ {
+  "id": "GH-25",
+  "unit": "疑問文と否定",
+  "title": "cannot ～ too … との識別",
+  "level": "標準",
+  "pattern": "cannot＋動詞＋too＋形容詞・副詞",
+  "points": [
+   "cannot ～ too … ＝ いくら…しても～しすぎることはない。",
+   "「～しすぎてはいけない」という意味ではない。",
+   "動詞そのものを強めるときは cannot＋動詞＋too much（cannot thank her too much）。詳しくは助動詞の単元で学ぶ。"
+  ],
+  "examples": [
+   {
+    "en": "You cannot be too careful with fire.",
+    "ja": "火にはいくら注意してもしすぎることはない。"
+   },
+   {
+    "en": "We cannot thank her too much.",
+    "ja": "彼女にはいくら感謝してもしすぎることはない。"
+   }
+  ],
+  "steps": [
+   "cannot と too がいっしょに使われているかを確かめる。",
+   "あれば「いくら～してもしすぎない」と強い肯定の意味で読む。"
+  ],
+  "pitfalls": [
+   "「～しすぎてはいけない」と訳してしまう。"
+  ],
+  "related": [
+   "GH-19"
+  ]
+ },
+ {
+  "id": "GH-26",
+  "unit": "疑問文と否定",
+  "title": "疑問・否定の強調語",
+  "level": "基礎",
+  "pattern": "疑問詞＋on earth / in the world ／ no＋名詞＋whatever",
+  "points": [
+   "疑問詞の直後に on earth / in the world を置くと「いったい」と疑問を強める。",
+   "no / any＋名詞の後ろに whatever を置くと「少しも～ない」と否定を強める。",
+   "on earth は疑問詞のすぐ後ろに置く。文末には置かない。"
+  ],
+  "examples": [
+   {
+    "en": "What in the world happened to your bike?",
+    "ja": "いったい君の自転車に何があったの？"
+   },
+   {
+    "en": "There is no reason whatever to worry.",
+    "ja": "心配する理由はまったくない。"
+   }
+  ],
+  "steps": [
+   "疑問詞のすぐ後ろに強調の語句が来ているかを確かめる。",
+   "否定の名詞の後ろなら whatever を選ぶ。"
+  ],
+  "pitfalls": [
+   "on earth を in earth / on the earth と取り違える。"
+  ],
+  "related": [
+   "GH-19"
+  ]
+ }
+]

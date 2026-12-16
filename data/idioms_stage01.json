@@ -1,0 +1,1702 @@
+[
+ {
+  "id": "I0001",
+  "w": "take after A",
+  "ja": "〜に似ている",
+  "note": "親・祖先など血縁者に似る。=resemble A",
+  "ex": {
+   "en": "The baby really takes ( ) his father; they have the same curly hair.",
+   "ans": "after",
+   "ch": [
+    "after",
+    "over",
+    "off",
+    "up"
+   ],
+   "ja": "その赤ちゃんは本当に父親似で、二人とも同じ巻き毛だ。"
+  }
+ },
+ {
+  "id": "I0002",
+  "w": "be regarded as A",
+  "ja": "〜とみなされている",
+  "note": "regard A as B「AをBとみなす」の受動態",
+  "ex": {
+   "en": "Ichiro is widely regarded ( ) one of the greatest baseball players in Japan.",
+   "ans": "as",
+   "ch": [
+    "as",
+    "for",
+    "to",
+    "with"
+   ],
+   "ja": "イチローは日本で最も偉大な野球選手の一人と広くみなされている。"
+  }
+ },
+ {
+  "id": "I0003",
+  "w": "put off A / put A off",
+  "ja": "〜を延期する",
+  "note": "=postpone A。後ろは動名詞",
+  "ex": {
+   "en": "Stop putting ( ) your trip to the dentist; your toothache will only get worse.",
+   "ans": "off",
+   "ch": [
+    "off",
+    "out",
+    "away",
+    "in"
+   ],
+   "ja": "歯医者に行くのを先延ばしにするのはやめなさい。歯痛はひどくなる一方だよ。"
+  }
+ },
+ {
+  "id": "I0004",
+  "w": "rely on A",
+  "ja": "〜に頼る",
+  "note": "=depend on A / count on A",
+  "ex": {
+   "en": "You can always rely ( ) Ken; he never breaks a promise.",
+   "ans": "on",
+   "ch": [
+    "on",
+    "at",
+    "with",
+    "for"
+   ],
+   "ja": "ケンならいつでも頼りにできるよ。彼は決して約束を破らないから。"
+  }
+ },
+ {
+  "id": "I0005",
+  "w": "turn up",
+  "ja": "現れる・姿を見せる",
+  "note": "=show up / appear",
+  "ex": {
+   "en": "Only five people turned ( ) for the first meeting of the new club.",
+   "ans": "up",
+   "ch": [
+    "up",
+    "over",
+    "off",
+    "down"
+   ],
+   "ja": "新しい部の最初の集まりには5人しか姿を見せなかった。"
+  }
+ },
+ {
+  "id": "I0006",
+  "w": "turn down A / turn A down",
+  "ja": "〜を断る",
+  "note": "=reject A / refuse A",
+  "ex": {
+   "en": "She turned ( ) the job offer because the office was too far from her home.",
+   "ans": "down",
+   "ch": [
+    "down",
+    "up",
+    "over",
+    "out"
+   ],
+   "ja": "会社が家から遠すぎたので、彼女はその仕事の申し出を断った。"
+  }
+ },
+ {
+  "id": "I0007",
+  "w": "come about",
+  "ja": "起こる",
+  "note": "=happen / occur。経緯を問う文で多い",
+  "ex": {
+   "en": "How did it come ( ) that you two live in the same apartment building?",
+   "ans": "about",
+   "ch": [
+    "about",
+    "across",
+    "along",
+    "over"
+   ],
+   "ja": "君たち二人が同じマンションに住むことになったのはどういういきさつなの？"
+  }
+ },
+ {
+  "id": "I0008",
+  "w": "come across A",
+  "ja": "〜に偶然出会う・見つける",
+  "note": "=run across A",
+  "ex": {
+   "en": "While cleaning my room, I came ( ) an old photo of my parents.",
+   "ans": "across",
+   "ch": [
+    "across",
+    "about",
+    "off",
+    "over"
+   ],
+   "ja": "部屋を掃除していたら、両親の古い写真を偶然見つけた。"
+  }
+ },
+ {
+  "id": "I0009",
+  "w": "turn out to be ~",
+  "ja": "〜だとわかる",
+  "note": "=prove to be ~",
+  "ex": {
+   "en": "The rumor about the new teacher turned ( ) to be completely false.",
+   "ans": "out",
+   "ch": [
+    "out",
+    "up",
+    "off",
+    "over"
+   ],
+   "ja": "新しい先生についてのうわさは、まったくのうそだとわかった。"
+  }
+ },
+ {
+  "id": "I0010",
+  "w": "take part in A",
+  "ja": "〜に参加する",
+  "note": "=participate in A / join A",
+  "ex": {
+   "en": "My little sister will take ( ) in a speech contest for the first time next month.",
+   "ans": "part",
+   "ch": [
+    "part",
+    "place",
+    "care",
+    "hold"
+   ],
+   "ja": "妹は来月、初めてスピーチコンテストに参加する。"
+  }
+ },
+ {
+  "id": "I0011",
+  "w": "make believe ~",
+  "ja": "〜のふりをする",
+  "note": "=pretend ~。子どもの「ごっこ遊び」にも",
+  "ex": {
+   "en": "The children made ( ) they were astronauts flying to the moon.",
+   "ans": "believe",
+   "ch": [
+    "believe",
+    "think",
+    "guess",
+    "know"
+   ],
+   "ja": "子どもたちは月へ飛んでいく宇宙飛行士のふりをして遊んだ。"
+  }
+ },
+ {
+  "id": "I0012",
+  "w": "make up for A",
+  "ja": "〜の埋め合わせをする",
+  "note": "=compensate for A",
+  "ex": {
+   "en": "He bought her flowers to make up ( ) forgetting her birthday.",
+   "ans": "for",
+   "ch": [
+    "for",
+    "with",
+    "to",
+    "on"
+   ],
+   "ja": "彼は彼女の誕生日を忘れた埋め合わせに花を買った。"
+  }
+ },
+ {
+  "id": "I0013",
+  "w": "call off A / call A off",
+  "ja": "〜を中止する",
+  "note": "=cancel A",
+  "ex": {
+   "en": "Ken called ( ) his birthday party when half of his friends caught colds.",
+   "ans": "off",
+   "ch": [
+    "off",
+    "on",
+    "for",
+    "back"
+   ],
+   "ja": "友達の半分がかぜをひいたので、ケンは誕生日パーティーを中止した。"
+  }
+ },
+ {
+  "id": "I0014",
+  "w": "do away with A",
+  "ja": "〜を廃止する",
+  "note": "=abolish A / get rid of A",
+  "ex": {
+   "en": "Many cafés are trying to do away ( ) plastic straws to protect the ocean.",
+   "ans": "with",
+   "ch": [
+    "with",
+    "from",
+    "for",
+    "of"
+   ],
+   "ja": "多くのカフェが海を守るためにプラスチックのストローをなくそうとしている。"
+  }
+ },
+ {
+  "id": "I0015",
+  "w": "put up with A",
+  "ja": "〜を我慢する",
+  "note": "=tolerate A / stand A / bear A",
+  "ex": {
+   "en": "How do you put up ( ) a roommate who never washes the dishes?",
+   "ans": "with",
+   "ch": [
+    "with",
+    "to",
+    "for",
+    "on"
+   ],
+   "ja": "皿を一度も洗わないルームメイトによく我慢できるね。"
+  }
+ },
+ {
+  "id": "I0016",
+  "w": "bring about A / bring A about",
+  "ja": "〜を引き起こす",
+  "note": "=cause A / lead to A",
+  "ex": {
+   "en": "The long drought brought ( ) a serious shortage of rice.",
+   "ans": "about",
+   "ch": [
+    "about",
+    "up",
+    "down",
+    "over"
+   ],
+   "ja": "長い干ばつが深刻な米不足を引き起こした。"
+  }
+ },
+ {
+  "id": "I0017",
+  "w": "leave out A / leave A out",
+  "ja": "〜を省く・抜かす",
+  "note": "=omit A",
+  "ex": {
+   "en": "You left ( ) the most important step in the recipe, so the cake didn't rise.",
+   "ans": "out",
+   "ch": [
+    "out",
+    "up",
+    "down",
+    "away"
+   ],
+   "ja": "レシピの一番大事な手順を抜かしたから、ケーキがふくらまなかったんだよ。"
+  }
+ },
+ {
+  "id": "I0018",
+  "w": "make use of A",
+  "ja": "〜を利用する",
+  "note": "=use A。good/the most of で強調可",
+  "ex": {
+   "en": "You should make good ( ) of your free time during summer vacation.",
+   "ans": "use",
+   "ch": [
+    "use",
+    "care",
+    "sense",
+    "part"
+   ],
+   "ja": "夏休み中は自由な時間を有効に使うべきだ。"
+  }
+ },
+ {
+  "id": "I0019",
+  "w": "call for A",
+  "ja": "〜を必要とする・要求する",
+  "note": "=require A / demand A",
+  "ex": {
+   "en": "This recipe calls ( ) two eggs and a cup of milk.",
+   "ans": "for",
+   "ch": [
+    "for",
+    "on",
+    "off",
+    "up"
+   ],
+   "ja": "このレシピには卵2個と牛乳1カップが必要だ。"
+  }
+ },
+ {
+  "id": "I0020",
+  "w": "give up A / give A up",
+  "ja": "〜をやめる・あきらめる",
+  "note": "後ろは動名詞（give up ~ing）",
+  "ex": {
+   "en": "She gave ( ) playing the piano when she entered high school.",
+   "ans": "up",
+   "ch": [
+    "up",
+    "in",
+    "off",
+    "out"
+   ],
+   "ja": "彼女は高校に入ったときにピアノをやめた。"
+  }
+ },
+ {
+  "id": "I0021",
+  "w": "account for A",
+  "ja": "〜を説明する・〜の原因となる",
+  "note": "=explain A。「割合を占める」の意も",
+  "ex": {
+   "en": "Scientists still cannot account ( ) the strange lights seen over the lake.",
+   "ans": "for",
+   "ch": [
+    "for",
+    "to",
+    "with",
+    "on"
+   ],
+   "ja": "湖の上空で目撃された奇妙な光を、科学者たちはいまだに説明できない。"
+  }
+ },
+ {
+  "id": "I0022",
+  "w": "make up one's mind",
+  "ja": "決心する",
+  "note": "=decide / determine。to do が続く",
+  "ex": {
+   "en": "After a long talk with her parents, she made up her ( ) to study abroad.",
+   "ans": "mind",
+   "ch": [
+    "mind",
+    "heart",
+    "head",
+    "will"
+   ],
+   "ja": "両親と長く話し合った後、彼女は留学することを決心した。"
+  }
+ },
+ {
+  "id": "I0023",
+  "w": "by heart",
+  "ja": "暗記して",
+  "note": "learn A by heart=memorize A",
+  "ex": {
+   "en": "The actor learned all his lines ( ) heart in just two days.",
+   "ans": "by",
+   "ch": [
+    "by",
+    "in",
+    "with",
+    "at"
+   ],
+   "ja": "その俳優はわずか2日ですべてのせりふを暗記した。"
+  }
+ },
+ {
+  "id": "I0024",
+  "w": "get rid of A",
+  "ja": "〜を取り除く・処分する",
+  "note": "=remove A / dispose of A",
+  "ex": {
+   "en": "We need to get rid ( ) these old magazines to make space in the room.",
+   "ans": "of",
+   "ch": [
+    "of",
+    "from",
+    "off",
+    "with"
+   ],
+   "ja": "部屋の場所を空けるため、これらの古い雑誌を処分する必要がある。"
+  }
+ },
+ {
+  "id": "I0025",
+  "w": "find fault with A",
+  "ja": "〜のあら探しをする",
+  "note": "=criticize A。fault は「欠点」",
+  "ex": {
+   "en": "The critic found ( ) with almost every scene of the new movie.",
+   "ans": "fault",
+   "ch": [
+    "fault",
+    "error",
+    "blame",
+    "mistake"
+   ],
+   "ja": "その評論家は新作映画のほとんどすべての場面にけちをつけた。"
+  }
+ },
+ {
+  "id": "I0026",
+  "w": "put out A / put A out",
+  "ja": "〜を消す",
+  "note": "=extinguish A（火・明かりなど）",
+  "ex": {
+   "en": "Firefighters worked all night to put ( ) the fire in the old warehouse.",
+   "ans": "out",
+   "ch": [
+    "out",
+    "off",
+    "away",
+    "up"
+   ],
+   "ja": "消防士たちは古い倉庫の火事を消すために夜通し作業した。"
+  }
+ },
+ {
+  "id": "I0027",
+  "w": "stand for A",
+  "ja": "〜を表す",
+  "note": "=represent A。略語・記号が表すものに",
+  "ex": {
+   "en": "On this map, the red dots stand ( ) hospitals.",
+   "ans": "for",
+   "ch": [
+    "for",
+    "by",
+    "with",
+    "on"
+   ],
+   "ja": "この地図では、赤い点は病院を表している。"
+  }
+ },
+ {
+  "id": "I0028",
+  "w": "make out A / make A out",
+  "ja": "〜を理解する・判読する",
+  "note": "=understand A。否定文・canと共に多い",
+  "ex": {
+   "en": "The ink on the old letter had faded so much that I could hardly make ( ) a single word.",
+   "ans": "out",
+   "ch": [
+    "out",
+    "up",
+    "off",
+    "over"
+   ],
+   "ja": "古い手紙のインクがひどく薄れていて、ほとんど一語も判読できなかった。"
+  }
+ },
+ {
+  "id": "I0029",
+  "w": "take in A / take A in",
+  "ja": "〜をだます",
+  "note": "=deceive A。受動態 be taken in が多い",
+  "ex": {
+   "en": "Don't be taken ( ) by ads that promise you can lose ten kilos in a week.",
+   "ans": "in",
+   "ch": [
+    "in",
+    "off",
+    "after",
+    "up"
+   ],
+   "ja": "1週間で10キロやせられるとうたう広告にだまされてはいけない。"
+  }
+ },
+ {
+  "id": "I0030",
+  "w": "look up to A",
+  "ja": "〜を尊敬する",
+  "note": "=respect A。反意は look down on A",
+  "ex": {
+   "en": "Many young players look up ( ) the team captain as a role model.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "at",
+    "for",
+    "on"
+   ],
+   "ja": "多くの若い選手がチームのキャプテンを手本として尊敬している。"
+  }
+ },
+ {
+  "id": "I0031",
+  "w": "look down on A",
+  "ja": "〜を見下す・軽蔑する",
+  "note": "=despise A。反意は look up to A",
+  "ex": {
+   "en": "Never look down ( ) someone just because they make mistakes in English.",
+   "ans": "on",
+   "ch": [
+    "on",
+    "with",
+    "to",
+    "for"
+   ],
+   "ja": "英語で間違えるからといって、決して人を見下してはいけない。"
+  }
+ },
+ {
+  "id": "I0032",
+  "w": "hand in A / hand A in",
+  "ja": "〜を提出する",
+  "note": "=submit A / turn in A",
+  "ex": {
+   "en": "Everyone must hand ( ) a permission slip signed by a parent before the school trip.",
+   "ans": "in",
+   "ch": [
+    "in",
+    "off",
+    "on",
+    "up"
+   ],
+   "ja": "全員、修学旅行の前に保護者が署名した同意書を提出しなければならない。"
+  }
+ },
+ {
+  "id": "I0033",
+  "w": "give in to A",
+  "ja": "〜に屈する",
+  "note": "=yield to A / surrender to A",
+  "ex": {
+   "en": "The government refused to give ( ) to the kidnappers' demands.",
+   "ans": "in",
+   "ch": [
+    "in",
+    "up",
+    "off",
+    "out"
+   ],
+   "ja": "政府は誘拐犯の要求に屈することを拒んだ。"
+  }
+ },
+ {
+  "id": "I0034",
+  "w": "dispense with A",
+  "ja": "〜なしで済ます",
+  "note": "=do without A",
+  "ex": {
+   "en": "The meeting was informal, so we dispensed ( ) the usual opening speeches.",
+   "ans": "with",
+   "ch": [
+    "with",
+    "of",
+    "from",
+    "for"
+   ],
+   "ja": "その会議は略式だったので、いつもの開会のあいさつは省いた。"
+  }
+ },
+ {
+  "id": "I0035",
+  "w": "go with A",
+  "ja": "〜と調和する・似合う",
+  "note": "=match A。物が主語",
+  "ex": {
+   "en": "Does white wine go well ( ) fish?",
+   "ans": "with",
+   "ch": [
+    "with",
+    "to",
+    "for",
+    "on"
+   ],
+   "ja": "白ワインは魚料理によく合いますか。"
+  }
+ },
+ {
+  "id": "I0036",
+  "w": "catch up with A",
+  "ja": "〜に追いつく",
+  "note": "keep up with A「遅れずについていく」と区別",
+  "ex": {
+   "en": "After missing two weeks of school, Ken studied hard to catch up ( ) the rest of the class.",
+   "ans": "with",
+   "ch": [
+    "with",
+    "at",
+    "for",
+    "on"
+   ],
+   "ja": "2週間学校を休んだ後、ケンはクラスのみんなに追いつこうと一生懸命勉強した。"
+  }
+ },
+ {
+  "id": "I0037",
+  "w": "carry out A / carry A out",
+  "ja": "〜を実行する",
+  "note": "=perform A / execute A",
+  "ex": {
+   "en": "The scientists carried ( ) a series of experiments to test their theory.",
+   "ans": "out",
+   "ch": [
+    "out",
+    "up",
+    "off",
+    "away"
+   ],
+   "ja": "科学者たちは自分たちの理論を検証するために一連の実験を行った。"
+  }
+ },
+ {
+  "id": "I0038",
+  "w": "make fun of A",
+  "ja": "〜をからかう",
+  "note": "=laugh at A / ridicule A",
+  "ex": {
+   "en": "The other kids made ( ) of him for wearing his big brother's old shoes.",
+   "ans": "fun",
+   "ch": [
+    "fun",
+    "joke",
+    "laugh",
+    "play"
+   ],
+   "ja": "ほかの子どもたちは、兄のお古の靴をはいている彼をからかった。"
+  }
+ },
+ {
+  "id": "I0039",
+  "w": "take care of A",
+  "ja": "〜の世話をする",
+  "note": "=look after A",
+  "ex": {
+   "en": "My older sister takes ( ) of our grandmother, who can no longer walk well.",
+   "ans": "care",
+   "ch": [
+    "care",
+    "hold",
+    "part",
+    "place"
+   ],
+   "ja": "姉は、もううまく歩けない祖母の世話をしている。"
+  }
+ },
+ {
+  "id": "I0040",
+  "w": "cut down on A",
+  "ja": "〜を減らす",
+  "note": "=reduce A。飲食物・出費などに",
+  "ex": {
+   "en": "To save money, we're trying to cut down ( ) eating out.",
+   "ans": "on",
+   "ch": [
+    "on",
+    "in",
+    "with",
+    "at"
+   ],
+   "ja": "お金を節約するため、私たちは外食を減らそうとしている。"
+  }
+ },
+ {
+  "id": "I0041",
+  "w": "look over A / look A over",
+  "ja": "〜にざっと目を通す",
+  "note": "=examine A briefly",
+  "ex": {
+   "en": "Could you look ( ) my essay before I hand it in?",
+   "ans": "over",
+   "ch": [
+    "over",
+    "after",
+    "out",
+    "up"
+   ],
+   "ja": "提出する前に私の作文に目を通してもらえますか。"
+  }
+ },
+ {
+  "id": "I0042",
+  "w": "look into A",
+  "ja": "〜を調べる",
+  "note": "=investigate A / examine A",
+  "ex": {
+   "en": "The school is looking ( ) why so many students were late this morning.",
+   "ans": "into",
+   "ch": [
+    "into",
+    "out",
+    "after",
+    "up"
+   ],
+   "ja": "学校は、今朝なぜそんなに多くの生徒が遅刻したのかを調べている。"
+  }
+ },
+ {
+  "id": "I0043",
+  "w": "go through A",
+  "ja": "〜を経験する",
+  "note": "=experience A（つらいこと）",
+  "ex": {
+   "en": "Our town went ( ) a terrible flood three years ago.",
+   "ans": "through",
+   "ch": [
+    "through",
+    "over",
+    "across",
+    "along"
+   ],
+   "ja": "私たちの町は3年前にひどい洪水を経験した。"
+  }
+ },
+ {
+  "id": "I0044",
+  "w": "get over A",
+  "ja": "〜を克服する・〜から立ち直る",
+  "note": "=overcome A / recover from A",
+  "ex": {
+   "en": "It took her months to get ( ) the shock of losing her pet.",
+   "ans": "over",
+   "ch": [
+    "over",
+    "along",
+    "off",
+    "across"
+   ],
+   "ja": "彼女がペットを失ったショックから立ち直るのに何か月もかかった。"
+  }
+ },
+ {
+  "id": "I0045",
+  "w": "lay off A / lay A off",
+  "ja": "〜を一時解雇する",
+  "note": "不況などによる解雇。名詞 layoff",
+  "ex": {
+   "en": "When sales dropped, the restaurant had to lay ( ) three of its cooks.",
+   "ans": "off",
+   "ch": [
+    "off",
+    "out",
+    "down",
+    "aside"
+   ],
+   "ja": "売り上げが落ちたとき、そのレストランは料理人のうち3人を一時解雇しなければならなかった。"
+  }
+ },
+ {
+  "id": "I0046",
+  "w": "stand by A",
+  "ja": "〜を支持する・味方する",
+  "note": "=support A / back up A",
+  "ex": {
+   "en": "Even when everyone else criticized her, her family stood ( ) her.",
+   "ans": "by",
+   "ch": [
+    "by",
+    "out",
+    "off",
+    "at"
+   ],
+   "ja": "ほかのみんなが彼女を批判したときでさえ、家族は彼女の味方をした。"
+  }
+ },
+ {
+  "id": "I0047",
+  "w": "keep on ~ing",
+  "ja": "〜し続ける",
+  "note": "=continue ~ing",
+  "ex": {
+   "en": "The baby kept ( ) crying all through the night.",
+   "ans": "on",
+   "ch": [
+    "on",
+    "in",
+    "off",
+    "out"
+   ],
+   "ja": "その赤ちゃんは一晩中泣き続けた。"
+  }
+ },
+ {
+  "id": "I0048",
+  "w": "come by A",
+  "ja": "〜を手に入れる",
+  "note": "=obtain A。hard to come by 頻出",
+  "ex": {
+   "en": "How did you come ( ) such a rare comic book?",
+   "ans": "by",
+   "ch": [
+    "by",
+    "off",
+    "about",
+    "over"
+   ],
+   "ja": "そんな珍しい漫画本をどうやって手に入れたの？"
+  }
+ },
+ {
+  "id": "I0049",
+  "w": "bring up A / bring A up",
+  "ja": "〜を育てる",
+  "note": "=raise A / rear A。「話題を持ち出す」の意も",
+  "ex": {
+   "en": "She was brought ( ) by her grandparents in a small fishing village.",
+   "ans": "up",
+   "ch": [
+    "up",
+    "about",
+    "out",
+    "in"
+   ],
+   "ja": "彼女は小さな漁村で祖父母に育てられた。"
+  }
+ },
+ {
+  "id": "I0050",
+  "w": "break out",
+  "ja": "（戦争・火事などが）起こる",
+  "note": "突発的に発生する。名詞 outbreak",
+  "ex": {
+   "en": "World War II broke ( ) in 1939.",
+   "ans": "out",
+   "ch": [
+    "out",
+    "up",
+    "down",
+    "off"
+   ],
+   "ja": "第二次世界大戦は1939年に勃発した。"
+  }
+ },
+ {
+  "id": "I0051",
+  "w": "call on A",
+  "ja": "〜を訪問する",
+  "note": "人を訪ねる。場所は call at A",
+  "ex": {
+   "en": "I called ( ) my aunt in the hospital last Sunday.",
+   "ans": "on",
+   "ch": [
+    "on",
+    "at",
+    "for",
+    "off"
+   ],
+   "ja": "先週の日曜日、入院中のおばを訪ねた。"
+  }
+ },
+ {
+  "id": "I0052",
+  "w": "get through A",
+  "ja": "〜を終える・切り抜ける",
+  "note": "=finish A。困難を乗り切る意も",
+  "ex": {
+   "en": "With the help of our neighbors, we got ( ) the hard winter.",
+   "ans": "through",
+   "ch": [
+    "through",
+    "along",
+    "across",
+    "off"
+   ],
+   "ja": "近所の人たちの助けで、私たちは厳しい冬を乗り切った。"
+  }
+ },
+ {
+  "id": "I0053",
+  "w": "keep an eye on A",
+  "ja": "〜から目を離さない",
+  "note": "=watch A carefully。見張る・気をつける",
+  "ex": {
+   "en": "Could you keep an ( ) on the soup so it doesn't boil over?",
+   "ans": "eye",
+   "ch": [
+    "eye",
+    "ear",
+    "hand",
+    "look"
+   ],
+   "ja": "スープがふきこぼれないように見ていてくれる？"
+  }
+ },
+ {
+  "id": "I0054",
+  "w": "set in",
+  "ja": "（季節などが）始まる",
+  "note": "好ましくないもの（梅雨・冬）が始まる",
+  "ex": {
+   "en": "Winter has set ( ), and the lake will soon freeze.",
+   "ans": "in",
+   "ch": [
+    "in",
+    "up",
+    "off",
+    "out"
+   ],
+   "ja": "冬が始まり、湖はまもなく凍るだろう。"
+  }
+ },
+ {
+  "id": "I0055",
+  "w": "come to",
+  "ja": "意識を取り戻す",
+  "note": "=come to oneself",
+  "ex": {
+   "en": "The boxer was knocked out, but he came ( ) a few minutes later.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "up",
+    "off",
+    "over"
+   ],
+   "ja": "そのボクサーはノックアウトされたが、数分後に意識を取り戻した。"
+  }
+ },
+ {
+  "id": "I0056",
+  "w": "all at once",
+  "ja": "突然",
+  "note": "=suddenly / all of a sudden",
+  "ex": {
+   "en": "We were walking in the park when, all at ( ), a big dog ran toward us.",
+   "ans": "once",
+   "ch": [
+    "once",
+    "last",
+    "first",
+    "least"
+   ],
+   "ja": "公園を歩いていたら、突然大きな犬がこちらに走ってきた。"
+  }
+ },
+ {
+  "id": "I0057",
+  "w": "at once",
+  "ja": "すぐに",
+  "note": "=immediately / right away",
+  "ex": {
+   "en": "The patient's condition is serious, so please call a doctor at ( ).",
+   "ans": "once",
+   "ch": [
+    "once",
+    "last",
+    "first",
+    "all"
+   ],
+   "ja": "患者の容体が深刻なので、すぐに医者を呼んでください。"
+  }
+ },
+ {
+  "id": "I0058",
+  "w": "once in a while",
+  "ja": "ときどき",
+  "note": "=sometimes / occasionally",
+  "ex": {
+   "en": "Once in a ( ), my family eats out at a nice Italian restaurant.",
+   "ans": "while",
+   "ch": [
+    "while",
+    "time",
+    "day",
+    "way"
+   ],
+   "ja": "ときどき、私の家族はすてきなイタリア料理店で外食する。"
+  }
+ },
+ {
+  "id": "I0059",
+  "w": "at last",
+  "ja": "ついに・やっと",
+  "note": "=finally / in the end",
+  "ex": {
+   "en": "After climbing for five hours, we reached the top of the mountain at ( ).",
+   "ans": "last",
+   "ch": [
+    "last",
+    "most",
+    "first",
+    "least"
+   ],
+   "ja": "5時間登った後、私たちはついに山頂にたどり着いた。"
+  }
+ },
+ {
+  "id": "I0060",
+  "w": "as a rule",
+  "ja": "概して・ふつうは",
+  "note": "=generally / usually",
+  "ex": {
+   "en": "As a ( ), I go to bed before eleven on weekdays.",
+   "ans": "rule",
+   "ch": [
+    "rule",
+    "law",
+    "habit",
+    "usual"
+   ],
+   "ja": "ふつう、私は平日は11時前に寝る。"
+  }
+ },
+ {
+  "id": "I0061",
+  "w": "for good",
+  "ja": "永久に",
+  "note": "=forever / permanently",
+  "ex": {
+   "en": "The old bookstore on Main Street closed for ( ) last month.",
+   "ans": "good",
+   "ch": [
+    "good",
+    "well",
+    "best",
+    "long"
+   ],
+   "ja": "大通りの古い本屋は先月、永久に閉店した。"
+  }
+ },
+ {
+  "id": "I0062",
+  "w": "on time",
+  "ja": "時間通りに",
+  "note": "in time (for A)「間に合って」と区別",
+  "ex": {
+   "en": "Our teacher always starts class on ( ), so don't be late.",
+   "ans": "time",
+   "ch": [
+    "time",
+    "hour",
+    "date",
+    "clock"
+   ],
+   "ja": "先生はいつも時間通りに授業を始めるから、遅れないようにね。"
+  }
+ },
+ {
+  "id": "I0063",
+  "w": "by degrees",
+  "ja": "徐々に",
+  "note": "=gradually / little by little",
+  "ex": {
+   "en": "Her English improved ( ) degrees after she moved to London.",
+   "ans": "by",
+   "ch": [
+    "by",
+    "in",
+    "at",
+    "with"
+   ],
+   "ja": "ロンドンに引っ越してから、彼女の英語は徐々に上達した。"
+  }
+ },
+ {
+  "id": "I0064",
+  "w": "by chance",
+  "ja": "偶然に",
+  "note": "=by accident / accidentally",
+  "ex": {
+   "en": "I met my old classmate ( ) chance at the airport in Hawaii.",
+   "ans": "by",
+   "ch": [
+    "by",
+    "in",
+    "on",
+    "for"
+   ],
+   "ja": "ハワイの空港で昔の同級生に偶然会った。"
+  }
+ },
+ {
+  "id": "I0065",
+  "w": "on purpose",
+  "ja": "わざと・故意に",
+  "note": "=intentionally。反意は by accident",
+  "ex": {
+   "en": "She left her umbrella at his house on ( ) so that she would have a reason to visit again.",
+   "ans": "purpose",
+   "ch": [
+    "purpose",
+    "intention",
+    "aim",
+    "reason"
+   ],
+   "ja": "彼女はまた訪ねる口実ができるように、わざと彼の家に傘を置いてきた。"
+  }
+ },
+ {
+  "id": "I0066",
+  "w": "be angry with A",
+  "ja": "〜に腹を立てている",
+  "note": "人に対して with/at、物事には about/at",
+  "ex": {
+   "en": "Are you still angry ( ) me about what I said yesterday?",
+   "ans": "with",
+   "ch": [
+    "with",
+    "to",
+    "for",
+    "on"
+   ],
+   "ja": "昨日私が言ったことで、まだ私に腹を立てているの？"
+  }
+ },
+ {
+  "id": "I0067",
+  "w": "be popular with A",
+  "ja": "〜に人気がある",
+  "note": "among A も可",
+  "ex": {
+   "en": "This singer is very popular ( ) teenagers all over Asia.",
+   "ans": "with",
+   "ch": [
+    "with",
+    "for",
+    "to",
+    "on"
+   ],
+   "ja": "この歌手はアジア中の10代に大人気だ。"
+  }
+ },
+ {
+  "id": "I0068",
+  "w": "be capable of ~ing",
+  "ja": "〜する能力がある",
+  "note": "=be able to do。of の後は動名詞",
+  "ex": {
+   "en": "Cheetahs are capable ( ) running at over 100 kilometers per hour.",
+   "ans": "of",
+   "ch": [
+    "of",
+    "to",
+    "for",
+    "in"
+   ],
+   "ja": "チーターは時速100キロ以上で走ることができる。"
+  }
+ },
+ {
+  "id": "I0069",
+  "w": "be responsible for A",
+  "ja": "〜に責任がある",
+  "note": "名詞 responsibility for A",
+  "ex": {
+   "en": "Who is responsible ( ) feeding the class rabbit this week?",
+   "ans": "for",
+   "ch": [
+    "for",
+    "to",
+    "with",
+    "of"
+   ],
+   "ja": "今週クラスのウサギにえさをやる担当はだれですか。"
+  }
+ },
+ {
+  "id": "I0070",
+  "w": "be aware of A",
+  "ja": "〜に気づいている",
+  "note": "=be conscious of A。that節も可",
+  "ex": {
+   "en": "Are you aware ( ) the risks of posting personal information online?",
+   "ans": "of",
+   "ch": [
+    "of",
+    "to",
+    "with",
+    "in"
+   ],
+   "ja": "ネットに個人情報を載せる危険性に気づいていますか。"
+  }
+ },
+ {
+  "id": "I0071",
+  "w": "be equal to A",
+  "ja": "〜に対処する力がある",
+  "note": "「〜に等しい」の意も。toは前置詞",
+  "ex": {
+   "en": "Do you think our young goalkeeper is equal ( ) the pressure of the final?",
+   "ans": "to",
+   "ch": [
+    "to",
+    "with",
+    "for",
+    "of"
+   ],
+   "ja": "うちの若いゴールキーパーに決勝戦の重圧に耐える力があると思う？"
+  }
+ },
+ {
+  "id": "I0072",
+  "w": "be short of A",
+  "ja": "〜が不足している",
+  "note": "=lack A。run short of A「〜が不足する」",
+  "ex": {
+   "en": "The hospital is short ( ) nurses, so the doctors are working very long hours.",
+   "ans": "of",
+   "ch": [
+    "of",
+    "in",
+    "for",
+    "with"
+   ],
+   "ja": "その病院は看護師が不足しているので、医師たちはとても長時間働いている。"
+  }
+ },
+ {
+  "id": "I0073",
+  "w": "be dependent on A",
+  "ja": "〜に頼っている",
+  "note": "=depend on A / rely on A",
+  "ex": {
+   "en": "Japan is heavily dependent ( ) other countries for oil and gas.",
+   "ans": "on",
+   "ch": [
+    "on",
+    "of",
+    "to",
+    "with"
+   ],
+   "ja": "日本は石油やガスを他国に大きく依存している。"
+  }
+ },
+ {
+  "id": "I0074",
+  "w": "be independent of A",
+  "ja": "〜から独立している",
+  "note": "dependent on と前置詞の違いに注意",
+  "ex": {
+   "en": "After a long struggle, the small country became independent ( ) its powerful neighbor.",
+   "ans": "of",
+   "ch": [
+    "of",
+    "on",
+    "with",
+    "to"
+   ],
+   "ja": "長い闘いの末、その小国は強大な隣国から独立した。"
+  }
+ },
+ {
+  "id": "I0075",
+  "w": "be indispensable to A",
+  "ja": "〜に不可欠である",
+  "note": "=be essential to A。for も可",
+  "ex": {
+   "en": "Clean water is indispensable ( ) all living things on Earth.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "of",
+    "with",
+    "at"
+   ],
+   "ja": "きれいな水は地球上のすべての生物にとって不可欠だ。"
+  }
+ },
+ {
+  "id": "I0076",
+  "w": "be senior to A",
+  "ja": "〜より年上・先輩である",
+  "note": "ラテン比較級。than でなく to",
+  "ex": {
+   "en": "In the tennis club, all the third-year students are senior ( ) us.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "than",
+    "of",
+    "for"
+   ],
+   "ja": "テニス部では、3年生は全員私たちの先輩だ。"
+  }
+ },
+ {
+  "id": "I0077",
+  "w": "be superior to A",
+  "ja": "〜より優れている",
+  "note": "ラテン比較級。反意 be inferior to A",
+  "ex": {
+   "en": "This new model is far superior ( ) the old one in quality.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "than",
+    "of",
+    "for"
+   ],
+   "ja": "この新型は品質の点で旧型よりはるかに優れている。"
+  }
+ },
+ {
+  "id": "I0078",
+  "w": "be similar to A",
+  "ja": "〜に似ている",
+  "note": "=resemble A。with は誤り",
+  "ex": {
+   "en": "My opinion on this issue is similar ( ) yours in many ways.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "with",
+    "as",
+    "for"
+   ],
+   "ja": "この問題についての私の意見は、多くの点であなたの意見に似ている。"
+  }
+ },
+ {
+  "id": "I0079",
+  "w": "be subject to A",
+  "ja": "〜にかかりやすい・受けやすい",
+  "note": "「〜を条件とする」の意も",
+  "ex": {
+   "en": "This train schedule is subject ( ) change without notice.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "of",
+    "for",
+    "in"
+   ],
+   "ja": "この列車の時刻表は予告なしに変更されることがある。"
+  }
+ },
+ {
+  "id": "I0080",
+  "w": "be indifferent to A",
+  "ja": "〜に無関心である",
+  "note": "名詞 indifference to A",
+  "ex": {
+   "en": "Many young people today seem indifferent ( ) politics.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "with",
+    "of",
+    "for"
+   ],
+   "ja": "今日の若者の多くは政治に無関心なようだ。"
+  }
+ },
+ {
+  "id": "I0081",
+  "w": "be familiar with A",
+  "ja": "〜をよく知っている",
+  "note": "A(物) is familiar to 人 と主語が逆",
+  "ex": {
+   "en": "Are you familiar ( ) this area? I think I'm a little lost.",
+   "ans": "with",
+   "ch": [
+    "with",
+    "to",
+    "for",
+    "of"
+   ],
+   "ja": "このあたりに詳しいですか。少し道に迷ったようなんです。"
+  }
+ },
+ {
+  "id": "I0082",
+  "w": "be worthy of A",
+  "ja": "〜に値する",
+  "note": "=deserve A。be worth ~ing と区別",
+  "ex": {
+   "en": "He is not worthy ( ) your trust; he has lied to you many times.",
+   "ans": "of",
+   "ch": [
+    "of",
+    "to",
+    "for",
+    "with"
+   ],
+   "ja": "彼は君の信頼に値しない。何度も君にうそをついてきたんだから。"
+  }
+ },
+ {
+  "id": "I0083",
+  "w": "be ashamed of A",
+  "ja": "〜を恥じている",
+  "note": "動名詞・that節も可",
+  "ex": {
+   "en": "I'm ashamed ( ) my messy handwriting, so I usually type my notes.",
+   "ans": "of",
+   "ch": [
+    "of",
+    "for",
+    "with",
+    "at"
+   ],
+   "ja": "自分の汚い字が恥ずかしいので、ふだんノートはパソコンで打っている。"
+  }
+ },
+ {
+  "id": "I0084",
+  "w": "be absorbed in A",
+  "ja": "〜に没頭している",
+  "note": "=be lost in A",
+  "ex": {
+   "en": "She is absorbed ( ) her research these days and rarely goes out.",
+   "ans": "in",
+   "ch": [
+    "in",
+    "with",
+    "on",
+    "at"
+   ],
+   "ja": "彼女は最近研究に没頭していて、めったに外出しない。"
+  }
+ },
+ {
+  "id": "I0085",
+  "w": "be involved in A",
+  "ja": "〜に関わっている",
+  "note": "事件・活動に巻き込まれる意も",
+  "ex": {
+   "en": "How many cars were involved ( ) the accident on the highway?",
+   "ans": "in",
+   "ch": [
+    "in",
+    "to",
+    "on",
+    "at"
+   ],
+   "ja": "高速道路の事故には何台の車が関わっていましたか。"
+  }
+ },
+ {
+  "id": "I0086",
+  "w": "be fed up with A",
+  "ja": "〜にうんざりしている",
+  "note": "=be tired of A / be sick of A",
+  "ex": {
+   "en": "I'm fed up ( ) my brother always using my bike without asking.",
+   "ans": "with",
+   "ch": [
+    "with",
+    "for",
+    "on",
+    "at"
+   ],
+   "ja": "弟がいつも断りなしに私の自転車を使うのにはうんざりだ。"
+  }
+ },
+ {
+  "id": "I0087",
+  "w": "become acquainted with A",
+  "ja": "〜と知り合いになる",
+  "note": "=get to know A",
+  "ex": {
+   "en": "I became acquainted ( ) Emma at a summer camp in Canada.",
+   "ans": "with",
+   "ch": [
+    "with",
+    "to",
+    "for",
+    "at"
+   ],
+   "ja": "私はカナダのサマーキャンプでエマと知り合いになった。"
+  }
+ },
+ {
+  "id": "I0088",
+  "w": "be satisfied with A",
+  "ja": "〜に満足している",
+  "note": "=be content with A",
+  "ex": {
+   "en": "The customers were satisfied ( ) the quick and friendly service.",
+   "ans": "with",
+   "ch": [
+    "with",
+    "of",
+    "at",
+    "for"
+   ],
+   "ja": "客たちは素早く親切なサービスに満足した。"
+  }
+ },
+ {
+  "id": "I0089",
+  "w": "be pleased with A",
+  "ja": "〜を気に入っている",
+  "note": "=be happy with A",
+  "ex": {
+   "en": "The teacher was pleased ( ) our group's presentation.",
+   "ans": "with",
+   "ch": [
+    "with",
+    "of",
+    "to",
+    "for"
+   ],
+   "ja": "先生は私たちのグループの発表を気に入ってくれた。"
+  }
+ },
+ {
+  "id": "I0090",
+  "w": "be caught in A",
+  "ja": "（にわか雨など）にあう",
+  "note": "渋滞・嵐に巻き込まれる場合も",
+  "ex": {
+   "en": "We were caught ( ) a traffic jam and missed the first half of the movie.",
+   "ans": "in",
+   "ch": [
+    "in",
+    "at",
+    "on",
+    "with"
+   ],
+   "ja": "私たちは渋滞に巻き込まれて、映画の前半を見逃した。"
+  }
+ },
+ {
+  "id": "I0091",
+  "w": "be engaged in A",
+  "ja": "〜に従事している",
+  "note": "be engaged to A は「〜と婚約している」",
+  "ex": {
+   "en": "My uncle is engaged ( ) research on renewable energy.",
+   "ans": "in",
+   "ch": [
+    "in",
+    "to",
+    "on",
+    "at"
+   ],
+   "ja": "私のおじは再生可能エネルギーの研究に従事している。"
+  }
+ },
+ {
+  "id": "I0092",
+  "w": "be married to A",
+  "ja": "〜と結婚している",
+  "note": "marry A（他動詞）。with は誤り",
+  "ex": {
+   "en": "She has been married ( ) a doctor for ten years.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "with",
+    "for",
+    "by"
+   ],
+   "ja": "彼女は医者と結婚して10年になる。"
+  }
+ },
+ {
+  "id": "I0093",
+  "w": "be used to ~ing",
+  "ja": "〜することに慣れている",
+  "note": "to は前置詞。used to do「昔〜した」と区別",
+  "ex": {
+   "en": "Having grown up in Hokkaido, she is used ( ) driving on snowy roads.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "for",
+    "in",
+    "with"
+   ],
+   "ja": "北海道育ちなので、彼女は雪道の運転に慣れている。"
+  }
+ },
+ {
+  "id": "I0094",
+  "w": "be ready to do",
+  "ja": "進んで〜する",
+  "note": "=be willing to do。「準備ができている」も",
+  "ex": {
+   "en": "Our neighbor is always ready ( ) lend us tools when we need them.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "for",
+    "with",
+    "at"
+   ],
+   "ja": "隣の人は、私たちが必要なときにはいつも進んで道具を貸してくれる。"
+  }
+ },
+ {
+  "id": "I0095",
+  "w": "be eager for A to do",
+  "ja": "Aが〜することを切望する",
+  "note": "for A は不定詞の意味上の主語",
+  "ex": {
+   "en": "The parents are eager ( ) their son to pass the entrance exam.",
+   "ans": "for",
+   "ch": [
+    "for",
+    "to",
+    "of",
+    "with"
+   ],
+   "ja": "両親は息子が入試に合格することを切に願っている。"
+  }
+ },
+ {
+  "id": "I0096",
+  "w": "be reluctant to do",
+  "ja": "〜したがらない",
+  "note": "=be unwilling to do",
+  "ex": {
+   "en": "Tom was reluctant ( ) lend his new bike to anyone.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "for",
+    "of",
+    "about"
+   ],
+   "ja": "トムは新しい自転車をだれにも貸したがらなかった。"
+  }
+ },
+ {
+  "id": "I0097",
+  "w": "be about to do",
+  "ja": "まさに〜しようとしている",
+  "note": "未来を表す語（tomorrowなど）と併用不可",
+  "ex": {
+   "en": "I was just ( ) to leave home when the phone suddenly rang.",
+   "ans": "about",
+   "ch": [
+    "about",
+    "around",
+    "over",
+    "near"
+   ],
+   "ja": "ちょうど家を出ようとしていたとき、突然電話が鳴った。"
+  }
+ },
+ {
+  "id": "I0098",
+  "w": "be supposed to do",
+  "ja": "〜することになっている",
+  "note": "規則・予定・義務を表す",
+  "ex": {
+   "en": "The train is ( ) to arrive at 3:15, but it's running late.",
+   "ans": "supposed",
+   "ch": [
+    "supposed",
+    "imagined",
+    "guessed",
+    "wondered"
+   ],
+   "ja": "その電車は3時15分に着くことになっているが、遅れている。"
+  }
+ },
+ {
+  "id": "I0099",
+  "w": "be likely to do",
+  "ja": "〜しそうである",
+  "note": "It is likely that ~ も可",
+  "ex": {
+   "en": "Look at those dark clouds. It's ( ) to rain this afternoon.",
+   "ans": "likely",
+   "ch": [
+    "likely",
+    "possible",
+    "probable",
+    "doubtful"
+   ],
+   "ja": "あの黒い雲を見て。今日の午後は雨が降りそうだ。"
+  }
+ },
+ {
+  "id": "I0100",
+  "w": "be willing to do",
+  "ja": "〜するのをいとわない",
+  "note": "反意は be reluctant to do",
+  "ex": {
+   "en": "He is willing ( ) work overtime to finish the project on schedule.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "for",
+    "with",
+    "of"
+   ],
+   "ja": "彼は予定通りに計画を終えるために残業するのをいとわない。"
+  }
+ }
+]

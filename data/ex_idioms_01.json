@@ -1,0 +1,2897 @@
+{
+ "agree with A": {
+  "ja": "〜（人・意見）に同意する",
+  "note": "提案に同意する場合は agree to A",
+  "ex": {
+   "en": "I agree ( ) Ken that our class should plant more trees in the schoolyard.",
+   "ans": "with",
+   "ch": [
+    "with",
+    "to",
+    "at",
+    "for"
+   ],
+   "ja": "私たちのクラスは校庭にもっと木を植えるべきだという点でケンに賛成だ。"
+  }
+ },
+ "arrive at A": {
+  "ja": "〜に到着する",
+  "note": "広い場所は arrive in。= reach A",
+  "ex": {
+   "en": "Our train will ( ) at Kyoto Station at ten thirty tomorrow morning.",
+   "ans": "arrive",
+   "ch": [
+    "arrive",
+    "reach",
+    "get",
+    "visit"
+   ],
+   "ja": "私たちの電車は明日の朝10時半に京都駅に到着する予定だ。"
+  }
+ },
+ "ask for A": {
+  "ja": "〜を求める",
+  "note": "ask A for B「AにBを求める」",
+  "ex": {
+   "en": "The child asked ( ) a glass of water before going to bed.",
+   "ans": "for",
+   "ch": [
+    "for",
+    "to",
+    "at",
+    "with"
+   ],
+   "ja": "その子は寝る前に水を1杯ほしいと頼んだ。"
+  }
+ },
+ "come back": {
+  "ja": "戻る",
+  "note": "come back to A「Aに戻る」",
+  "ex": {
+   "en": "My brother is studying in Canada, and he will come ( ) to Japan next spring.",
+   "ans": "back",
+   "ch": [
+    "back",
+    "off",
+    "out",
+    "apart"
+   ],
+   "ja": "兄はカナダで勉強していて、来年の春に日本に戻ってくる。"
+  }
+ },
+ "come from A": {
+  "ja": "〜の出身である",
+  "note": "= be from A",
+  "ex": {
+   "en": "Most of the coffee beans sold in this shop come ( ) Colombia and Ethiopia.",
+   "ans": "from",
+   "ch": [
+    "from",
+    "into",
+    "off",
+    "out"
+   ],
+   "ja": "この店で売られているコーヒー豆のほとんどはコロンビア産とエチオピア産だ。"
+  }
+ },
+ "get off A": {
+  "ja": "〜（乗り物）を降りる",
+  "note": "反意は get on。車は get out of",
+  "ex": {
+   "en": "Please get ( ) the bus at the third stop and walk to the hospital.",
+   "ans": "off",
+   "ch": [
+    "off",
+    "on",
+    "out",
+    "up"
+   ],
+   "ja": "3つ目の停留所でバスを降りて、病院まで歩いてください。"
+  }
+ },
+ "get on A": {
+  "ja": "〜（乗り物）に乗る",
+  "note": "車・タクシーは get in / into A",
+  "ex": {
+   "en": "We got ( ) the ferry at Kobe and arrived in Shikoku three hours later.",
+   "ans": "on",
+   "ch": [
+    "on",
+    "off",
+    "at",
+    "up"
+   ],
+   "ja": "私たちは神戸でフェリーに乗り、3時間後に四国に着いた。"
+  }
+ },
+ "get to A": {
+  "ja": "〜に到着する",
+  "note": "home・there・here の前では to 不要",
+  "ex": {
+   "en": "Excuse me, could you tell me how to get ( ) the nearest post office?",
+   "ans": "to",
+   "ch": [
+    "to",
+    "at",
+    "in",
+    "for"
+   ],
+   "ja": "すみません、いちばん近い郵便局への行き方を教えていただけますか。"
+  }
+ },
+ "get up": {
+  "ja": "起きる・起床する",
+  "note": "wake up は「目を覚ます」",
+  "ex": {
+   "en": "My grandfather gets ( ) at five every morning to walk his dog.",
+   "ans": "up",
+   "ch": [
+    "up",
+    "on",
+    "off",
+    "over"
+   ],
+   "ja": "祖父は犬の散歩をするために毎朝5時に起きる。"
+  }
+ },
+ "help A with B": {
+  "ja": "AのBを手伝う",
+  "note": "help A (to) do も可",
+  "ex": {
+   "en": "Could you help me ( ) my science report this weekend?",
+   "ans": "with",
+   "ch": [
+    "with",
+    "for",
+    "to",
+    "at"
+   ],
+   "ja": "今週末、私の理科のレポートを手伝ってくれませんか。"
+  }
+ },
+ "listen to A": {
+  "ja": "〜を聞く・〜に耳を傾ける",
+  "note": "hear は「自然に聞こえる」",
+  "ex": {
+   "en": "My sister likes to listen ( ) jazz while she studies in her room.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "at",
+    "for",
+    "with"
+   ],
+   "ja": "姉は部屋で勉強しながらジャズを聴くのが好きだ。"
+  }
+ },
+ "look at A": {
+  "ja": "〜を見る",
+  "note": "意識して目を向けるのが look at",
+  "ex": {
+   "en": "Look ( ) that beautiful rainbow over the mountains!",
+   "ans": "at",
+   "ch": [
+    "at",
+    "to",
+    "with",
+    "from"
+   ],
+   "ja": "山の上のあのきれいな虹を見て！"
+  }
+ },
+ "look for A": {
+  "ja": "〜を探す",
+  "note": "= search for A",
+  "ex": {
+   "en": "I'm looking ( ) my house key. Have you seen it anywhere?",
+   "ans": "for",
+   "ch": [
+    "for",
+    "at",
+    "after",
+    "like"
+   ],
+   "ja": "家の鍵を探しているんだ。どこかで見なかった？"
+  }
+ },
+ "look forward to ~ing": {
+  "ja": "〜を楽しみに待つ",
+  "note": "to は前置詞なので後ろは名詞か動名詞",
+  "ex": {
+   "en": "The students are looking ( ) to the school trip to Okinawa next month.",
+   "ans": "forward",
+   "ch": [
+    "forward",
+    "back",
+    "up",
+    "down"
+   ],
+   "ja": "生徒たちは来月の沖縄への修学旅行を楽しみにしている。"
+  }
+ },
+ "put on A / put A on": {
+  "ja": "〜を身につける",
+  "note": "put on は動作、wear は状態",
+  "ex": {
+   "en": "My grandfather always puts ( ) his glasses before he reads the newspaper.",
+   "ans": "on",
+   "ch": [
+    "on",
+    "off",
+    "up",
+    "down"
+   ],
+   "ja": "祖父は新聞を読む前にいつも眼鏡をかける。"
+  }
+ },
+ "sit down": {
+  "ja": "座る",
+  "note": "反意は stand up",
+  "ex": {
+   "en": "Please sit ( ) and make yourself comfortable while I make some tea.",
+   "ans": "down",
+   "ch": [
+    "down",
+    "off",
+    "away",
+    "along"
+   ],
+   "ja": "お茶をいれる間、座ってくつろいでいてください。"
+  }
+ },
+ "stand up": {
+  "ja": "立ち上がる",
+  "note": "stand up for A「Aを擁護する」",
+  "ex": {
+   "en": "When the principal entered the gym, all the students stood ( ).",
+   "ans": "up",
+   "ch": [
+    "up",
+    "on",
+    "off",
+    "in"
+   ],
+   "ja": "校長先生が体育館に入ってくると、生徒全員が立ち上がった。"
+  }
+ },
+ "talk to A": {
+  "ja": "〜と話す",
+  "note": "= talk with A",
+  "ex": {
+   "en": "Our class teacher wants to talk ( ) you about the volunteer event.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "at",
+    "for",
+    "on"
+   ],
+   "ja": "担任の先生がボランティア行事についてあなたと話したがっている。"
+  }
+ },
+ "thank A for B": {
+  "ja": "BのことでAに感謝する",
+  "note": "for の後ろは名詞・動名詞",
+  "ex": {
+   "en": "I want to thank you ( ) helping me move to my new apartment.",
+   "ans": "for",
+   "ch": [
+    "for",
+    "to",
+    "with",
+    "at"
+   ],
+   "ja": "新しいアパートへの引っ越しを手伝ってくれたことにお礼を言いたい。"
+  }
+ },
+ "think about A": {
+  "ja": "〜について考える",
+  "note": "think of A は「〜を思いつく・考える」",
+  "ex": {
+   "en": "Please think ( ) my suggestion and give me your answer tomorrow.",
+   "ans": "about",
+   "ch": [
+    "about",
+    "for",
+    "to",
+    "with"
+   ],
+   "ja": "私の提案についてよく考えて、明日返事をください。"
+  }
+ },
+ "turn off A / turn A off": {
+  "ja": "〜（電気など）を消す",
+  "note": "反意は turn on。= switch off",
+  "ex": {
+   "en": "Please turn ( ) your phones before the movie starts.",
+   "ans": "off",
+   "ch": [
+    "off",
+    "on",
+    "in",
+    "over"
+   ],
+   "ja": "映画が始まる前に携帯電話の電源をお切りください。"
+  }
+ },
+ "turn on A / turn A on": {
+  "ja": "〜（電気など）をつける",
+  "note": "= switch on",
+  "ex": {
+   "en": "It's getting dark in here. Could you turn ( ) the light in the hallway?",
+   "ans": "on",
+   "ch": [
+    "on",
+    "off",
+    "out",
+    "in"
+   ],
+   "ja": "ここは暗くなってきた。廊下の明かりをつけてくれる？"
+  }
+ },
+ "wait for A": {
+  "ja": "〜を待つ",
+  "note": "wait for A to do「Aが〜するのを待つ」",
+  "ex": {
+   "en": "Many people were waiting ( ) the bus in the cold wind.",
+   "ans": "for",
+   "ch": [
+    "for",
+    "to",
+    "at",
+    "with"
+   ],
+   "ja": "冷たい風の中、たくさんの人がバスを待っていた。"
+  }
+ },
+ "wake up": {
+  "ja": "目を覚ます・起こす",
+  "note": "wake A up「Aを起こす」",
+  "ex": {
+   "en": "The loud thunder woke me ( ) in the middle of the night.",
+   "ans": "up",
+   "ch": [
+    "up",
+    "out",
+    "off",
+    "on"
+   ],
+   "ja": "大きな雷の音で私は真夜中に目を覚ました。"
+  }
+ },
+ "go back": {
+  "ja": "帰る・戻る",
+  "note": "go back to A「Aに戻る」",
+  "ex": {
+   "en": "I left my umbrella at the station, so I have to go ( ) and get it.",
+   "ans": "back",
+   "ch": [
+    "back",
+    "apart",
+    "under",
+    "against"
+   ],
+   "ja": "駅に傘を置いてきたので、取りに戻らなければならない。"
+  }
+ },
+ "graduate from A": {
+  "ja": "〜を卒業する",
+  "note": "from を落とさない。名詞は graduation",
+  "ex": {
+   "en": "After she graduated ( ) high school, Aya started working at a bakery in Kobe.",
+   "ans": "from",
+   "ch": [
+    "from",
+    "to",
+    "at",
+    "for"
+   ],
+   "ja": "高校を卒業した後、アヤは神戸のパン屋で働き始めた。"
+  }
+ },
+ "happen to A": {
+  "ja": "〜に起こる",
+  "note": "happen to do は「偶然〜する」",
+  "ex": {
+   "en": "I hope nothing bad has happened ( ) Ken; he hasn't answered my calls.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "at",
+    "for",
+    "on"
+   ],
+   "ja": "ケンに何も悪いことが起きていないといいけど。電話に出ないんだ。"
+  }
+ },
+ "hurry up": {
+  "ja": "急ぐ",
+  "note": "命令文 Hurry up! の形でよく使う",
+  "ex": {
+   "en": "Hurry ( ), or we'll miss the last bus home!",
+   "ans": "up",
+   "ch": [
+    "up",
+    "down",
+    "over",
+    "back"
+   ],
+   "ja": "急いで、さもないと帰りの最終バスに乗り遅れるよ！"
+  }
+ },
+ "pick up A / pick A up": {
+  "ja": "〜を拾い上げる・車で迎えに行く",
+  "note": "「車で迎えに行く」の意味も重要",
+  "ex": {
+   "en": "Could you pick me ( ) at the station at seven tonight?",
+   "ans": "up",
+   "ch": [
+    "up",
+    "on",
+    "off",
+    "over"
+   ],
+   "ja": "今夜7時に駅まで車で迎えに来てくれる？"
+  }
+ },
+ "take A to B": {
+  "ja": "AをBに連れて行く",
+  "note": "こちらへ連れて来るは bring A to B",
+  "ex": {
+   "en": "My father took me ( ) the zoo last Sunday.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "at",
+    "on",
+    "with"
+   ],
+   "ja": "父はこの前の日曜日に私を動物園に連れて行ってくれた。"
+  }
+ },
+ "worry about A": {
+  "ja": "〜を心配する",
+  "note": "= be worried about A",
+  "ex": {
+   "en": "Don't worry ( ) the test; you've studied hard for it.",
+   "ans": "about",
+   "ch": [
+    "about",
+    "at",
+    "with",
+    "to"
+   ],
+   "ja": "テストのことは心配しないで。一生懸命勉強してきたんだから。"
+  }
+ },
+ "write down A / write A down": {
+  "ja": "〜を書き留める",
+  "note": "代名詞は write it down の語順",
+  "ex": {
+   "en": "During the lecture, I wrote ( ) the key points in my notebook.",
+   "ans": "down",
+   "ch": [
+    "down",
+    "off",
+    "away",
+    "over"
+   ],
+   "ja": "講義の間、私は要点をノートに書き留めた。"
+  }
+ },
+ "write to A": {
+  "ja": "〜に手紙を書く",
+  "note": "= write A a letter",
+  "ex": {
+   "en": "I'm going to write ( ) my host family in Canada to thank them.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "for",
+    "with",
+    "at"
+   ],
+   "ja": "カナダのホストファミリーにお礼の手紙を書くつもりだ。"
+  }
+ },
+ "a couple of A": {
+  "ja": "2つ3つの〜・2、3の〜",
+  "note": "厳密には「2つの」。後ろは複数名詞",
+  "ex": {
+   "en": "I'll be back in a ( ) of minutes, so please wait here.",
+   "ans": "couple",
+   "ch": [
+    "couple",
+    "pair",
+    "piece",
+    "cup"
+   ],
+   "ja": "2、3分で戻るので、ここで待っていてください。"
+  }
+ },
+ "a few A": {
+  "ja": "少数の〜（数）",
+  "note": "可算名詞に。few だけだと「ほとんどない」",
+  "ex": {
+   "en": "There were only a ( ) people in the park because of the rain.",
+   "ans": "few",
+   "ch": [
+    "few",
+    "little",
+    "much",
+    "bit"
+   ],
+   "ja": "雨のせいで、公園には数人しかいなかった。"
+  }
+ },
+ "a little A": {
+  "ja": "少量の〜（量）",
+  "note": "不可算名詞に。little だけだと「ほとんどない」",
+  "ex": {
+   "en": "Would you like a ( ) milk in your coffee?",
+   "ans": "little",
+   "ch": [
+    "little",
+    "few",
+    "many",
+    "number"
+   ],
+   "ja": "コーヒーにミルクを少し入れますか。"
+  }
+ },
+ "a lot of A": {
+  "ja": "たくさんの〜",
+  "note": "可算・不可算どちらにも使える。= lots of",
+  "ex": {
+   "en": "Our town gets a ( ) of snow every winter.",
+   "ans": "lot",
+   "ch": [
+    "lot",
+    "few",
+    "many",
+    "number"
+   ],
+   "ja": "私たちの町は毎年冬にたくさん雪が降る。"
+  }
+ },
+ "a piece of A": {
+  "ja": "1つの〜",
+  "note": "不可算名詞を数える。two pieces of advice",
+  "ex": {
+   "en": "My teacher gave me a good ( ) of advice about choosing a university.",
+   "ans": "piece",
+   "ch": [
+    "piece",
+    "glass",
+    "cup",
+    "pair"
+   ],
+   "ja": "先生は大学選びについて良いアドバイスを1つくれた。"
+  }
+ },
+ "all over the world": {
+  "ja": "世界中で",
+  "note": "= around the world",
+  "ex": {
+   "en": "This anime is popular with young people all ( ) the world.",
+   "ans": "over",
+   "ch": [
+    "over",
+    "on",
+    "at",
+    "by"
+   ],
+   "ja": "このアニメは世界中の若者に人気がある。"
+  }
+ },
+ "and so on": {
+  "ja": "〜など",
+  "note": "= and so forth",
+  "ex": {
+   "en": "In our garden we grow tomatoes, cucumbers, eggplants, and ( ) on.",
+   "ans": "so",
+   "ch": [
+    "so",
+    "as",
+    "such",
+    "then"
+   ],
+   "ja": "私たちの庭ではトマト、キュウリ、ナスなどを育てている。"
+  }
+ },
+ "as soon as ~": {
+  "ja": "〜するとすぐに",
+  "note": "未来のことでも節内は現在形",
+  "ex": {
+   "en": "Please call me as ( ) as you get to the airport.",
+   "ans": "soon",
+   "ch": [
+    "soon",
+    "fast",
+    "quick",
+    "early"
+   ],
+   "ja": "空港に着いたらすぐに電話してください。"
+  }
+ },
+ "ask A to do": {
+  "ja": "Aに〜するよう頼む",
+  "note": "否定は ask A not to do",
+  "ex": {
+   "en": "Mom ( ) me to buy some eggs on my way home.",
+   "ans": "asked",
+   "ch": [
+    "asked",
+    "said",
+    "spoke",
+    "talked"
+   ],
+   "ja": "母は私に帰り道で卵を買ってくるよう頼んだ。"
+  }
+ },
+ "at first": {
+  "ja": "最初は",
+  "note": "後の変化を含意。first of all は「まず第一に」",
+  "ex": {
+   "en": "At ( ), I couldn't understand the rules of cricket, but now I love it.",
+   "ans": "first",
+   "ch": [
+    "first",
+    "last",
+    "least",
+    "once"
+   ],
+   "ja": "最初はクリケットのルールがわからなかったが、今は大好きだ。"
+  }
+ },
+ "at home": {
+  "ja": "家で・くつろいで",
+  "note": "feel at home「くつろぐ」",
+  "ex": {
+   "en": "I usually stay ( ) home and read books on rainy weekends.",
+   "ans": "at",
+   "ch": [
+    "at",
+    "in",
+    "on",
+    "to"
+   ],
+   "ja": "雨の週末はたいてい家にいて本を読む。"
+  }
+ },
+ "at the age of A": {
+  "ja": "A歳で",
+  "note": "= when A was ... years old",
+  "ex": {
+   "en": "Mozart started writing music at the ( ) of five.",
+   "ans": "age",
+   "ch": [
+    "age",
+    "year",
+    "time",
+    "day"
+   ],
+   "ja": "モーツァルトは5歳で作曲を始めた。"
+  }
+ },
+ "at the end of A": {
+  "ja": "〜の終わりに",
+  "note": "in the end は「結局」",
+  "ex": {
+   "en": "Our family is moving to Osaka at the ( ) of this month.",
+   "ans": "end",
+   "ch": [
+    "end",
+    "last",
+    "finish",
+    "stop"
+   ],
+   "ja": "私たちの家族は今月末に大阪へ引っ越す。"
+  }
+ },
+ "be able to do": {
+  "ja": "〜することができる",
+  "note": "will be able to のように助動詞と併用可",
+  "ex": {
+   "en": "My little brother is ( ) to swim 100 meters now.",
+   "ans": "able",
+   "ch": [
+    "able",
+    "good",
+    "fond",
+    "capable"
+   ],
+   "ja": "弟は今では100メートル泳ぐことができる。"
+  }
+ },
+ "be afraid of A": {
+  "ja": "〜を恐れる・怖がる",
+  "note": "be afraid that ~「残念ながら〜」",
+  "ex": {
+   "en": "My little sister is afraid ( ) big dogs.",
+   "ans": "of",
+   "ch": [
+    "of",
+    "at",
+    "for",
+    "with"
+   ],
+   "ja": "妹は大きな犬を怖がっている。"
+  }
+ },
+ "be different from A": {
+  "ja": "〜と異なる",
+  "note": "名詞 difference、動詞 differ from",
+  "ex": {
+   "en": "Life in Tokyo is very different ( ) life in my hometown.",
+   "ans": "from",
+   "ch": [
+    "from",
+    "at",
+    "with",
+    "for"
+   ],
+   "ja": "東京での生活は私の故郷での生活とはまったく違う。"
+  }
+ },
+ "be famous for A": {
+  "ja": "〜で有名である",
+  "note": "be famous as A は「Aとして有名」",
+  "ex": {
+   "en": "Kagawa Prefecture is famous ( ) its delicious udon noodles.",
+   "ans": "for",
+   "ch": [
+    "for",
+    "of",
+    "with",
+    "at"
+   ],
+   "ja": "香川県はおいしいうどんで有名だ。"
+  }
+ },
+ "be full of A": {
+  "ja": "〜でいっぱいである",
+  "note": "= be filled with A",
+  "ex": {
+   "en": "The bookstore was full ( ) students buying textbooks.",
+   "ans": "of",
+   "ch": [
+    "of",
+    "at",
+    "for",
+    "from"
+   ],
+   "ja": "書店は教科書を買う学生でいっぱいだった。"
+  }
+ },
+ "be going to do": {
+  "ja": "〜するつもりだ・〜しそうだ",
+  "note": "兆候からの予測にも使う",
+  "ex": {
+   "en": "It's very cloudy. I think it's ( ) to rain this afternoon.",
+   "ans": "going",
+   "ch": [
+    "going",
+    "coming",
+    "getting",
+    "making"
+   ],
+   "ja": "すごく曇っている。午後は雨が降りそうだ。"
+  }
+ },
+ "be good at A": {
+  "ja": "〜が得意である",
+  "note": "反意は be poor at A",
+  "ex": {
+   "en": "Ken is good ( ) drawing pictures of animals.",
+   "ans": "at",
+   "ch": [
+    "at",
+    "of",
+    "on",
+    "to"
+   ],
+   "ja": "ケンは動物の絵を描くのが得意だ。"
+  }
+ },
+ "be interested in A": {
+  "ja": "〜に興味がある",
+  "note": "主語が物なら interesting",
+  "ex": {
+   "en": "My friend is interested ( ) Japanese history, especially the Edo period.",
+   "ans": "in",
+   "ch": [
+    "in",
+    "at",
+    "on",
+    "for"
+   ],
+   "ja": "私の友達は日本史、特に江戸時代に興味がある。"
+  }
+ },
+ "be late for A": {
+  "ja": "〜に遅れる",
+  "note": "反意は be in time for A",
+  "ex": {
+   "en": "Taro was late ( ) the meeting because his train stopped.",
+   "ans": "for",
+   "ch": [
+    "for",
+    "of",
+    "with",
+    "by"
+   ],
+   "ja": "電車が止まったので、太郎は会議に遅れた。"
+  }
+ },
+ "be proud of A": {
+  "ja": "〜を誇りに思う",
+  "note": "= take pride in A",
+  "ex": {
+   "en": "The coach was proud ( ) his team for winning the tournament.",
+   "ans": "of",
+   "ch": [
+    "of",
+    "at",
+    "with",
+    "for"
+   ],
+   "ja": "コーチはトーナメントで優勝したチームを誇りに思った。"
+  }
+ },
+ "be surprised at A": {
+  "ja": "〜に驚く",
+  "note": "be surprised by A も可",
+  "ex": {
+   "en": "Everyone was surprised ( ) the news about the new shopping mall.",
+   "ans": "at",
+   "ch": [
+    "at",
+    "of",
+    "for",
+    "on"
+   ],
+   "ja": "新しいショッピングモールの知らせにみんな驚いた。"
+  }
+ },
+ "be worried about A": {
+  "ja": "〜を心配している",
+  "note": "= worry about A",
+  "ex": {
+   "en": "Our parents are worried ( ) the heavy traffic near the school.",
+   "ans": "about",
+   "ch": [
+    "about",
+    "of",
+    "at",
+    "with"
+   ],
+   "ja": "親たちは学校近くの交通量の多さを心配している。"
+  }
+ },
+ "because of A": {
+  "ja": "〜のために・〜が原因で",
+  "note": "後ろは名詞。because の後ろは節",
+  "ex": {
+   "en": "The baseball game was canceled because ( ) the heavy rain.",
+   "ans": "of",
+   "ch": [
+    "of",
+    "for",
+    "to",
+    "from"
+   ],
+   "ja": "大雨のため、野球の試合は中止になった。"
+  }
+ },
+ "between A and B": {
+  "ja": "AとBの間に",
+  "note": "3者以上の間は among",
+  "ex": {
+   "en": "The bakery is between the bank ( ) the flower shop.",
+   "ans": "and",
+   "ch": [
+    "and",
+    "or",
+    "but",
+    "with"
+   ],
+   "ja": "そのパン屋は銀行と花屋の間にある。"
+  }
+ },
+ "both A and B": {
+  "ja": "AもBも両方",
+  "note": "主語なら動詞は複数扱い",
+  "ex": {
+   "en": "( ) my father and my mother enjoy cooking on weekends.",
+   "ans": "Both",
+   "ch": [
+    "Both",
+    "Either",
+    "Neither",
+    "Not"
+   ],
+   "ja": "父も母も週末に料理を楽しんでいる。"
+  }
+ },
+ "by oneself": {
+  "ja": "一人で・独力で",
+  "note": "= alone。for oneself は「自分のために」",
+  "ex": {
+   "en": "Emi made this birthday cake all by ( ).",
+   "ans": "herself",
+   "ch": [
+    "herself",
+    "himself",
+    "myself",
+    "themselves"
+   ],
+   "ja": "エミはこの誕生日ケーキを全部一人で作った。"
+  }
+ },
+ "by the way": {
+  "ja": "ところで",
+  "note": "話題を変えるときの表現",
+  "ex": {
+   "en": "By the ( ), I heard that Ms. Tanaka is getting married next month.",
+   "ans": "way",
+   "ch": [
+    "way",
+    "road",
+    "time",
+    "how"
+   ],
+   "ja": "ところで、田中先生が来月結婚するって聞いたよ。"
+  }
+ },
+ "each other": {
+  "ja": "お互い",
+  "note": "代名詞。talk to each other",
+  "ex": {
+   "en": "The two students helped ( ) other with their homework.",
+   "ans": "each",
+   "ch": [
+    "each",
+    "one",
+    "every",
+    "all"
+   ],
+   "ja": "その2人の生徒はお互いに宿題を手伝い合った。"
+  }
+ },
+ "either A or B": {
+  "ja": "AかBのどちらか",
+  "note": "主語なら動詞はBに一致",
+  "ex": {
+   "en": "You can choose ( ) tea or coffee after dinner.",
+   "ans": "either",
+   "ch": [
+    "either",
+    "both",
+    "neither",
+    "not"
+   ],
+   "ja": "夕食後は紅茶かコーヒーのどちらかを選べます。"
+  }
+ },
+ "first of all": {
+  "ja": "まず第一に",
+  "note": "列挙の最初に使う",
+  "ex": {
+   "en": "First ( ) all, let me explain the rules of the game.",
+   "ans": "of",
+   "ch": [
+    "of",
+    "in",
+    "at",
+    "for"
+   ],
+   "ja": "まず第一に、ゲームのルールを説明させてください。"
+  }
+ },
+ "for a long time": {
+  "ja": "長い間",
+  "note": "現在完了とよく使う",
+  "ex": {
+   "en": "I haven't seen my cousin for a long ( ).",
+   "ans": "time",
+   "ch": [
+    "time",
+    "day",
+    "year",
+    "hour"
+   ],
+   "ja": "いとこには長い間会っていない。"
+  }
+ },
+ "for example": {
+  "ja": "例えば",
+  "note": "= for instance",
+  "ex": {
+   "en": "There are many ways to save water; for ( ), you can take shorter showers.",
+   "ans": "example",
+   "ch": [
+    "example",
+    "sample",
+    "case",
+    "kind"
+   ],
+   "ja": "水を節約する方法はたくさんある。例えば、シャワーの時間を短くすることができる。"
+  }
+ },
+ "for the first time": {
+  "ja": "初めて",
+  "note": "at first「最初は」と区別",
+  "ex": {
+   "en": "I visited Kyoto for the first ( ) last year.",
+   "ans": "time",
+   "ch": [
+    "time",
+    "day",
+    "hour",
+    "once"
+   ],
+   "ja": "私は去年初めて京都を訪れた。"
+  }
+ },
+ "from A to B": {
+  "ja": "AからBまで",
+  "note": "時間・場所・範囲に使う",
+  "ex": {
+   "en": "The museum is open ( ) nine to five, Tuesday through Sunday.",
+   "ans": "from",
+   "ch": [
+    "from",
+    "at",
+    "between",
+    "since"
+   ],
+   "ja": "その博物館は火曜から日曜まで、9時から5時まで開いている。"
+  }
+ },
+ "go for a walk": {
+  "ja": "散歩に行く",
+  "note": "= take a walk",
+  "ex": {
+   "en": "My grandparents go ( ) a walk in the park every evening after dinner.",
+   "ans": "for",
+   "ch": [
+    "for",
+    "to",
+    "at",
+    "with"
+   ],
+   "ja": "祖父母は毎晩夕食後に公園へ散歩に行く。"
+  }
+ },
+ "go to bed": {
+  "ja": "寝る・床につく",
+  "note": "bed は無冠詞。go to sleep は「眠りにつく」",
+  "ex": {
+   "en": "You should go ( ) bed early because you have a test tomorrow.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "at",
+    "in",
+    "for"
+   ],
+   "ja": "明日テストがあるのだから、早く寝たほうがいい。"
+  }
+ },
+ "go ~ing": {
+  "ja": "〜しに行く",
+  "note": "場所は to でなく in / at",
+  "ex": {
+   "en": "Let's ( ) shopping at the new mall after the exam is over.",
+   "ans": "go",
+   "ch": [
+    "go",
+    "play",
+    "make",
+    "take"
+   ],
+   "ja": "試験が終わったら新しいショッピングモールへ買い物に行こう。"
+  }
+ },
+ "have a good time": {
+  "ja": "楽しい時を過ごす",
+  "note": "= enjoy oneself",
+  "ex": {
+   "en": "We had a good ( ) at the summer festival last night.",
+   "ans": "time",
+   "ch": [
+    "time",
+    "fun",
+    "play",
+    "joy"
+   ],
+   "ja": "私たちは昨夜の夏祭りで楽しい時を過ごした。"
+  }
+ },
+ "How about ~ing (疑問文)": {
+  "ja": "〜してはどうか",
+  "note": "= What about ~ing?",
+  "ex": {
+   "en": "How ( ) going to the new aquarium this Saturday?",
+   "ans": "about",
+   "ch": [
+    "about",
+    "for",
+    "to",
+    "of"
+   ],
+   "ja": "今度の土曜日、新しい水族館に行くのはどう？"
+  }
+ },
+ "in a hurry": {
+  "ja": "急いで",
+  "note": "= in haste",
+  "ex": {
+   "en": "He left home in a ( ) and forgot his lunch box.",
+   "ans": "hurry",
+   "ch": [
+    "hurry",
+    "speed",
+    "run",
+    "fast"
+   ],
+   "ja": "彼は急いで家を出て、弁当箱を忘れた。"
+  }
+ },
+ "in front of A": {
+  "ja": "〜の前に",
+  "note": "反意は behind A",
+  "ex": {
+   "en": "Let's meet in ( ) of the station at three.",
+   "ans": "front",
+   "ch": [
+    "front",
+    "face",
+    "head",
+    "side"
+   ],
+   "ja": "3時に駅の前で会おう。"
+  }
+ },
+ "in the future": {
+  "ja": "将来",
+  "note": "in future は「今後は」",
+  "ex": {
+   "en": "I want to work as a nurse in the ( ).",
+   "ans": "future",
+   "ch": [
+    "future",
+    "past",
+    "tomorrow",
+    "later"
+   ],
+   "ja": "私は将来、看護師として働きたい。"
+  }
+ },
+ "make friends with A": {
+  "ja": "〜と友達になる",
+  "note": "friends は必ず複数形",
+  "ex": {
+   "en": "My brother finds it easy to make friends ( ) people from other countries.",
+   "ans": "with",
+   "ch": [
+    "with",
+    "to",
+    "for",
+    "at"
+   ],
+   "ja": "兄は外国の人とすぐ友達になれる。"
+  }
+ },
+ "next to A": {
+  "ja": "〜の隣に",
+  "note": "= beside A",
+  "ex": {
+   "en": "Can I sit next ( ) you on the bus?",
+   "ans": "to",
+   "ch": [
+    "to",
+    "by",
+    "at",
+    "for"
+   ],
+   "ja": "バスであなたの隣に座ってもいい？"
+  }
+ },
+ "not only A but also B": {
+  "ja": "AだけでなくBも",
+  "note": "= B as well as A",
+  "ex": {
+   "en": "This new app is not only cheap ( ) also very easy to use.",
+   "ans": "but",
+   "ch": [
+    "but",
+    "and",
+    "or",
+    "so"
+   ],
+   "ja": "この新しいアプリは安いだけでなく、とても使いやすい。"
+  }
+ },
+ "on foot": {
+  "ja": "徒歩で",
+  "note": "= walk to A。by foot は不可",
+  "ex": {
+   "en": "It takes about twenty minutes on ( ) from the station to the museum.",
+   "ans": "foot",
+   "ch": [
+    "foot",
+    "walk",
+    "feet",
+    "legs"
+   ],
+   "ja": "駅から博物館まで歩いて約20分かかる。"
+  }
+ },
+ "on the phone": {
+  "ja": "電話中で・電話で",
+  "note": "talk on the phone「電話で話す」",
+  "ex": {
+   "en": "My grandmother doesn't like to discuss important things ( ) the phone.",
+   "ans": "on",
+   "ch": [
+    "on",
+    "in",
+    "at",
+    "of"
+   ],
+   "ja": "祖母は大事なことを電話で話し合うのが好きではない。"
+  }
+ },
+ "one day": {
+  "ja": "（過去の）ある日・いつか",
+  "note": "未来の「いつか」は some day も可",
+  "ex": {
+   "en": "One ( ), a strange cat came into our garden.",
+   "ans": "day",
+   "ch": [
+    "day",
+    "hour",
+    "place",
+    "once"
+   ],
+   "ja": "ある日、見知らぬ猫が庭に入ってきた。"
+  }
+ },
+ "one of A": {
+  "ja": "〜のうちの1つ",
+  "note": "A は複数名詞。主語なら単数扱い",
+  "ex": {
+   "en": "Mt. Fuji is one ( ) the most beautiful mountains in the world.",
+   "ans": "of",
+   "ch": [
+    "of",
+    "in",
+    "from",
+    "at"
+   ],
+   "ja": "富士山は世界で最も美しい山の1つだ。"
+  }
+ },
+ "so ~ that ...": {
+  "ja": "とても〜なので…",
+  "note": "名詞を含むなら such a ~ that ...",
+  "ex": {
+   "en": "The soup was ( ) hot that I couldn't eat it right away.",
+   "ans": "so",
+   "ch": [
+    "so",
+    "too",
+    "very",
+    "such"
+   ],
+   "ja": "スープはとても熱かったので、すぐには飲めなかった。"
+  }
+ },
+ "such as A": {
+  "ja": "例えば〜のような",
+  "note": "= like A",
+  "ex": {
+   "en": "Our city has started using clean energy, ( ) as solar and wind power.",
+   "ans": "such",
+   "ch": [
+    "such",
+    "so",
+    "same",
+    "much"
+   ],
+   "ja": "私たちの市は、太陽光や風力のようなクリーンエネルギーを使い始めた。"
+  }
+ },
+ "take a picture": {
+  "ja": "写真を撮る",
+  "note": "take a picture of A「Aの写真を撮る」",
+  "ex": {
+   "en": "Could you ( ) a picture of us with this old castle behind us?",
+   "ans": "take",
+   "ch": [
+    "take",
+    "make",
+    "do",
+    "have"
+   ],
+   "ja": "この古いお城を背景に、私たちの写真を撮っていただけますか。"
+  }
+ },
+ "tell A to do": {
+  "ja": "Aに〜するよう言う",
+  "note": "say は人を目的語にとれない",
+  "ex": {
+   "en": "The doctor ( ) my father to stop smoking.",
+   "ans": "told",
+   "ch": [
+    "told",
+    "said",
+    "suggested",
+    "explained"
+   ],
+   "ja": "医者は父にたばこをやめるように言った。"
+  }
+ },
+ "the other day": {
+  "ja": "先日",
+  "note": "過去形と使う",
+  "ex": {
+   "en": "I met my old teacher at the supermarket the ( ) day.",
+   "ans": "other",
+   "ch": [
+    "other",
+    "another",
+    "some",
+    "each"
+   ],
+   "ja": "先日スーパーで昔の先生に会った。"
+  }
+ },
+ "these days": {
+  "ja": "近頃は",
+  "note": "現在形と使う。in those days は「当時は」",
+  "ex": {
+   "en": "( ) days, many people read the news on their smartphones.",
+   "ans": "These",
+   "ch": [
+    "These",
+    "This",
+    "Them",
+    "Such"
+   ],
+   "ja": "近頃は、多くの人がスマートフォンでニュースを読む。"
+  }
+ },
+ "too ~ to do": {
+  "ja": "〜すぎて…できない",
+  "note": "= so ~ that A can't ...",
+  "ex": {
+   "en": "This suitcase is ( ) heavy for me to carry.",
+   "ans": "too",
+   "ch": [
+    "too",
+    "so",
+    "very",
+    "enough"
+   ],
+   "ja": "このスーツケースは重すぎて私には運べない。"
+  }
+ },
+ "want A to do": {
+  "ja": "Aに〜してほしい",
+  "note": "丁寧には would like A to do",
+  "ex": {
+   "en": "I ( ) you to come to my birthday party next Friday.",
+   "ans": "want",
+   "ch": [
+    "want",
+    "hope",
+    "say",
+    "think"
+   ],
+   "ja": "今度の金曜日の誕生日パーティーにあなたに来てほしい。"
+  }
+ },
+ "What do you think of A (疑問文)": {
+  "ja": "〜をどう思うか",
+  "note": "How do you think ~? は誤り",
+  "ex": {
+   "en": "What did you think ( ) the movie we saw last night?",
+   "ans": "of",
+   "ch": [
+    "of",
+    "to",
+    "in",
+    "for"
+   ],
+   "ja": "昨夜見た映画をどう思った？"
+  }
+ },
+ "would like to do": {
+  "ja": "〜したい（丁寧）",
+  "note": "want to do の丁寧な言い方",
+  "ex": {
+   "en": "I would ( ) to try that new Italian restaurant.",
+   "ans": "like",
+   "ch": [
+    "like",
+    "enjoy",
+    "mind",
+    "feel"
+   ],
+   "ja": "あの新しいイタリア料理店に行ってみたい。"
+  }
+ },
+ "a bit of A": {
+  "ja": "少しの〜",
+  "note": "不可算名詞に使う。a bit だけで「少し」",
+  "ex": {
+   "en": "Could you give me a ( ) of help with these heavy boxes?",
+   "ans": "bit",
+   "ch": [
+    "bit",
+    "few",
+    "many",
+    "number"
+   ],
+   "ja": "この重い箱を運ぶのを少し手伝ってもらえますか。"
+  }
+ },
+ "a cup of A": {
+  "ja": "カップ1杯の〜",
+  "note": "温かい飲み物に。two cups of tea",
+  "ex": {
+   "en": "My grandmother drinks a ( ) of green tea every morning.",
+   "ans": "cup",
+   "ch": [
+    "cup",
+    "piece",
+    "slice",
+    "sheet"
+   ],
+   "ja": "祖母は毎朝緑茶を1杯飲む。"
+  }
+ },
+ "a glass of A": {
+  "ja": "コップ1杯の〜",
+  "note": "冷たい飲み物に。two glasses of water",
+  "ex": {
+   "en": "After running ten kilometers, he drank a ( ) of cold water.",
+   "ans": "glass",
+   "ch": [
+    "glass",
+    "loaf",
+    "sheet",
+    "pair"
+   ],
+   "ja": "10キロ走ったあと、彼は冷たい水をコップ1杯飲んだ。"
+  }
+ },
+ "a kind of A": {
+  "ja": "一種の〜",
+  "note": "= a sort of A",
+  "ex": {
+   "en": "Sushi is a ( ) of Japanese food that is popular overseas.",
+   "ans": "kind",
+   "ch": [
+    "kind",
+    "cup",
+    "glass",
+    "couple"
+   ],
+   "ja": "すしは海外で人気のある日本料理の一種だ。"
+  }
+ },
+ "after school": {
+  "ja": "放課後",
+  "note": "school は無冠詞",
+  "ex": {
+   "en": "Let's practice basketball in the gym ( ) school today.",
+   "ans": "after",
+   "ch": [
+    "after",
+    "among",
+    "under",
+    "across"
+   ],
+   "ja": "今日の放課後、体育館でバスケットボールの練習をしよう。"
+  }
+ },
+ "all day (long)": {
+  "ja": "一日中",
+  "note": "all night (long)「一晩中」",
+  "ex": {
+   "en": "It rained all ( ) long, so we stayed inside and played cards.",
+   "ans": "day",
+   "ch": [
+    "day",
+    "time",
+    "hours",
+    "once"
+   ],
+   "ja": "一日中雨が降ったので、私たちは家の中でトランプをした。"
+  }
+ },
+ "as usual": {
+  "ja": "いつものように",
+  "note": "than usual「いつもより」",
+  "ex": {
+   "en": "The bus was late again this morning as ( ).",
+   "ans": "usual",
+   "ch": [
+    "usual",
+    "often",
+    "normal",
+    "soon"
+   ],
+   "ja": "今朝もいつものようにバスが遅れた。"
+  }
+ },
+ "as well": {
+  "ja": "〜もまた",
+  "note": "= too。文末に置く",
+  "ex": {
+   "en": "I'm going to buy a notebook, and I need some pens as ( ).",
+   "ans": "well",
+   "ch": [
+    "well",
+    "too",
+    "also",
+    "much"
+   ],
+   "ja": "ノートを買うつもりで、ペンも何本か必要だ。"
+  }
+ },
+ "as ~ as one can": {
+  "ja": "できるだけ〜",
+  "note": "= as ~ as possible",
+  "ex": {
+   "en": "Please speak as slowly as you ( ) so the children can understand.",
+   "ans": "can",
+   "ch": [
+    "can",
+    "may",
+    "must",
+    "shall"
+   ],
+   "ja": "子どもたちが理解できるように、できるだけゆっくり話してください。"
+  }
+ },
+ "at the same time": {
+  "ja": "同時に",
+  "note": "「しかし同時に」と譲歩の意味もある",
+  "ex": {
+   "en": "Don't all talk at the same ( ); raise your hand first.",
+   "ans": "time",
+   "ch": [
+    "time",
+    "hour",
+    "way",
+    "case"
+   ],
+   "ja": "みんなで同時に話さないで。まず手を挙げてね。"
+  }
+ },
+ "be absent from A": {
+  "ja": "〜を欠席する",
+  "note": "名詞 absence。反意は be present at A",
+  "ex": {
+   "en": "Yuki was absent ( ) school yesterday because she had a fever.",
+   "ans": "from",
+   "ch": [
+    "from",
+    "at",
+    "in",
+    "of"
+   ],
+   "ja": "ユキは熱があったので昨日学校を休んだ。"
+  }
+ },
+ "be covered with A": {
+  "ja": "〜でおおわれている",
+  "note": "be covered in A も可",
+  "ex": {
+   "en": "The top of the mountain was covered ( ) snow even in May.",
+   "ans": "with",
+   "ch": [
+    "with",
+    "of",
+    "from",
+    "at"
+   ],
+   "ja": "山頂は5月でも雪におおわれていた。"
+  }
+ },
+ "be glad to do": {
+  "ja": "〜してうれしい",
+  "note": "= be happy to do。「喜んで〜する」の意味も",
+  "ex": {
+   "en": "I'm glad ( ) hear that you passed the entrance exam.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "for",
+    "of",
+    "at"
+   ],
+   "ja": "あなたが入試に合格したと聞いてうれしい。"
+  }
+ },
+ "be kind to A": {
+  "ja": "〜に親切である",
+  "note": "It is kind of A to do も重要",
+  "ex": {
+   "en": "Our neighbor is always kind ( ) children and animals.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "for",
+    "at",
+    "in"
+   ],
+   "ja": "近所の人はいつも子どもや動物に親切だ。"
+  }
+ },
+ "be made from A": {
+  "ja": "〜から作られる（原料）",
+  "note": "原料の質が変わる。材料がわかるなら of",
+  "ex": {
+   "en": "Cheese is made ( ) milk, so it is rich in calcium.",
+   "ans": "from",
+   "ch": [
+    "from",
+    "of",
+    "by",
+    "into"
+   ],
+   "ja": "チーズは牛乳から作られるので、カルシウムが豊富だ。"
+  }
+ },
+ "be made of A": {
+  "ja": "〜でできている（材料）",
+  "note": "材料の質が変わらない。原料なら from",
+  "ex": {
+   "en": "This old bridge over the river is made ( ) stone.",
+   "ans": "of",
+   "ch": [
+    "of",
+    "from",
+    "by",
+    "into"
+   ],
+   "ja": "川にかかるこの古い橋は石でできている。"
+  }
+ },
+ "catch a cold": {
+  "ja": "風邪をひく",
+  "note": "状態は have a cold",
+  "ex": {
+   "en": "Put on a sweater, or you'll ( ) a cold.",
+   "ans": "catch",
+   "ch": [
+    "catch",
+    "make",
+    "keep",
+    "bring"
+   ],
+   "ja": "セーターを着なさい、さもないと風邪をひくよ。"
+  }
+ },
+ "change trains": {
+  "ja": "電車を乗り換える",
+  "note": "trains は必ず複数形",
+  "ex": {
+   "en": "On our trip to Nagano, we had to ( ) trains twice.",
+   "ans": "change",
+   "ch": [
+    "change",
+    "turn",
+    "put",
+    "keep"
+   ],
+   "ja": "長野への旅行では、電車を2回乗り換えなければならなかった。"
+  }
+ },
+ "for a while": {
+  "ja": "しばらくの間",
+  "note": "after a while「しばらくして」",
+  "ex": {
+   "en": "Let's rest here for a ( ) before we climb the next hill.",
+   "ans": "while",
+   "ch": [
+    "while",
+    "few",
+    "lot",
+    "much"
+   ],
+   "ja": "次の丘を登る前に、ここでしばらく休もう。"
+  }
+ },
+ "had better do": {
+  "ja": "〜したほうがよい",
+  "note": "否定は had better not do。目上には使わない",
+  "ex": {
+   "en": "You had ( ) see a doctor about that bad cough.",
+   "ans": "better",
+   "ch": [
+    "better",
+    "good",
+    "well",
+    "more"
+   ],
+   "ja": "そのひどいせきは医者に診てもらったほうがいい。"
+  }
+ },
+ "lots of A": {
+  "ja": "たくさんの〜",
+  "note": "= a lot of A",
+  "ex": {
+   "en": "There are ( ) of beautiful beaches in Okinawa.",
+   "ans": "lots",
+   "ch": [
+    "lots",
+    "many",
+    "much",
+    "few"
+   ],
+   "ja": "沖縄には美しいビーチがたくさんある。"
+  }
+ },
+ "on one's way to A": {
+  "ja": "〜へ行く途中で",
+  "note": "home の前は to 不要：on my way home",
+  "ex": {
+   "en": "I met Ken on my ( ) to the library this morning.",
+   "ans": "way",
+   "ch": [
+    "way",
+    "road",
+    "street",
+    "path"
+   ],
+   "ja": "今朝、図書館へ行く途中でケンに会った。"
+  }
+ },
+ "say hello to A": {
+  "ja": "〜によろしく言う",
+  "note": "= give my (best) regards to A",
+  "ex": {
+   "en": "Please say hello ( ) your parents for me.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "for",
+    "with",
+    "at"
+   ],
+   "ja": "ご両親によろしくお伝えください。"
+  }
+ },
+ "some day": {
+  "ja": "（未来の）いつか",
+  "note": "someday とも書く",
+  "ex": {
+   "en": "I hope I can visit the pyramids in Egypt ( ) day.",
+   "ans": "some",
+   "ch": [
+    "some",
+    "other",
+    "same",
+    "few"
+   ],
+   "ja": "いつかエジプトのピラミッドを訪れたい。"
+  }
+ },
+ "What is A like (疑問文)": {
+  "ja": "Aはどのようなものか",
+  "note": "この like は前置詞「〜のような」",
+  "ex": {
+   "en": "What is your new teacher ( )? — She is kind and funny.",
+   "ans": "like",
+   "ch": [
+    "like",
+    "as",
+    "about",
+    "for"
+   ],
+   "ja": "新しい先生はどんな人？―優しくておもしろいよ。"
+  }
+ },
+ "What ~ for (疑問文)": {
+  "ja": "何のために",
+  "note": "= Why ~? 目的を尋ねる",
+  "ex": {
+   "en": "What did you go to the city hall ( )? — To get a passport.",
+   "ans": "for",
+   "ch": [
+    "for",
+    "to",
+    "at",
+    "with"
+   ],
+   "ja": "何のために市役所へ行ったの？―パスポートを取るためだよ。"
+  }
+ },
+ "Why not (疑問文)": {
+  "ja": "もちろん・いいとも",
+  "note": "Why not do?「〜してはどうか」の用法もある",
+  "ex": {
+   "en": "Shall we play tennis this afternoon? — Why ( )? That sounds fun.",
+   "ans": "not",
+   "ch": [
+    "not",
+    "so",
+    "yes",
+    "no"
+   ],
+   "ja": "今日の午後テニスをしない？―もちろん。楽しそうだね。"
+  }
+ },
+ "~ enough to do": {
+  "ja": "…するのに十分〜",
+  "note": "enough は形容詞・副詞の後ろに置く",
+  "ex": {
+   "en": "My sister is old ( ) to drive a car now.",
+   "ans": "enough",
+   "ch": [
+    "enough",
+    "too",
+    "so",
+    "very"
+   ],
+   "ja": "姉はもう車を運転できる年齢だ。"
+  }
+ },
+ "比較級 than any other A": {
+  "ja": "他のどのAよりも〜",
+  "note": "other の後ろは単数名詞。最上級と同じ意味",
+  "ex": {
+   "en": "Emma runs faster than any ( ) girl on our track team.",
+   "ans": "other",
+   "ch": [
+    "other",
+    "another",
+    "else",
+    "more"
+   ],
+   "ja": "エマは陸上部の他のどの女子よりも速く走る。"
+  }
+ },
+ "apply for A": {
+  "ja": "〜に応募する・申し込む",
+  "note": "apply to A は「Aに当てはまる」",
+  "ex": {
+   "en": "Many students applied ( ) the scholarship to study abroad in Australia.",
+   "ans": "for",
+   "ch": [
+    "for",
+    "at",
+    "with",
+    "of"
+   ],
+   "ja": "多くの生徒がオーストラリア留学のための奨学金に応募した。"
+  }
+ },
+ "belong to A": {
+  "ja": "〜に属する・〜のものである",
+  "note": "進行形にしない",
+  "ex": {
+   "en": "Kenta belongs ( ) the science club and studies insects after school.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "for",
+    "with",
+    "at"
+   ],
+   "ja": "ケンタは科学部に所属していて、放課後に昆虫の研究をしている。"
+  }
+ },
+ "break down": {
+  "ja": "故障する",
+  "note": "名詞 breakdown「故障」",
+  "ex": {
+   "en": "The elevator in our apartment broke ( ), so we had to use the stairs.",
+   "ans": "down",
+   "ch": [
+    "down",
+    "up",
+    "out",
+    "over"
+   ],
+   "ja": "マンションのエレベーターが故障したので、階段を使わなければならなかった。"
+  }
+ },
+ "calm down": {
+  "ja": "落ち着く",
+  "note": "calm A down「Aを落ち着かせる」",
+  "ex": {
+   "en": "Calm ( ) and tell me exactly what happened.",
+   "ans": "down",
+   "ch": [
+    "down",
+    "up",
+    "off",
+    "out"
+   ],
+   "ja": "落ち着いて、何が起きたのか正確に話して。"
+  }
+ },
+ "cheer up": {
+  "ja": "元気を出す・元気づける",
+  "note": "cheer A up「Aを元気づける」",
+  "ex": {
+   "en": "The clown's funny tricks cheered ( ) the children in the hospital.",
+   "ans": "up",
+   "ch": [
+    "up",
+    "down",
+    "off",
+    "out"
+   ],
+   "ja": "ピエロのおもしろい芸が入院中の子どもたちを元気づけた。"
+  }
+ },
+ "complain about A": {
+  "ja": "〜について不平を言う",
+  "note": "complain to A「Aに苦情を言う」",
+  "ex": {
+   "en": "The hotel guests complained ( ) the noise from the room next door.",
+   "ans": "about",
+   "ch": [
+    "about",
+    "at",
+    "with",
+    "to"
+   ],
+   "ja": "ホテルの客は隣の部屋からの騒音について苦情を言った。"
+  }
+ },
+ "depend on A": {
+  "ja": "〜に頼る・〜次第である",
+  "note": "= rely on A。形容詞 dependent",
+  "ex": {
+   "en": "Whether we can have the picnic depends ( ) the weather.",
+   "ans": "on",
+   "ch": [
+    "on",
+    "in",
+    "at",
+    "to"
+   ],
+   "ja": "ピクニックができるかどうかは天気次第だ。"
+  }
+ },
+ "feel like ~ing": {
+  "ja": "〜したい気がする",
+  "note": "like は前置詞なので後ろは動名詞",
+  "ex": {
+   "en": "It's such a hot day that everyone feels ( ) eating ice cream.",
+   "ans": "like",
+   "ch": [
+    "like",
+    "as",
+    "for",
+    "to"
+   ],
+   "ja": "とても暑い日なので、みんなアイスクリームを食べたい気分だ。"
+  }
+ },
+ "find out A / find A out": {
+  "ja": "〜を見つけ出す・知る",
+  "note": "調べて事実を知るときに使う",
+  "ex": {
+   "en": "I want to find ( ) more about the history of my town.",
+   "ans": "out",
+   "ch": [
+    "out",
+    "up",
+    "off",
+    "over"
+   ],
+   "ja": "自分の町の歴史についてもっと知りたい。"
+  }
+ },
+ "get along with A": {
+  "ja": "〜とうまくやっていく",
+  "note": "= get on with A",
+  "ex": {
+   "en": "Do you get ( ) with your new roommate at the dormitory?",
+   "ans": "along",
+   "ch": [
+    "along",
+    "away",
+    "out",
+    "into"
+   ],
+   "ja": "寮の新しいルームメートとはうまくやっている？"
+  }
+ },
+ "go out": {
+  "ja": "外出する",
+  "note": "go out for dinner「外食する」",
+  "ex": {
+   "en": "It's raining hard, so we decided not to go ( ) tonight.",
+   "ans": "out",
+   "ch": [
+    "out",
+    "off",
+    "up",
+    "over"
+   ],
+   "ja": "雨が激しいので、今夜は外出しないことにした。"
+  }
+ },
+ "grow up": {
+  "ja": "成長する・大人になる",
+  "note": "grow up to be A「成長してAになる」",
+  "ex": {
+   "en": "I grew ( ) in a small fishing village in Kyushu.",
+   "ans": "up",
+   "ch": [
+    "up",
+    "out",
+    "on",
+    "off"
+   ],
+   "ja": "私は九州の小さな漁村で育った。"
+  }
+ },
+ "hear from A": {
+  "ja": "〜から便りがある",
+  "note": "hear of A「〜のうわさを聞く」と区別",
+  "ex": {
+   "en": "I was happy to hear ( ) my old friend in Brazil; she sent me a long email.",
+   "ans": "from",
+   "ch": [
+    "from",
+    "to",
+    "at",
+    "with"
+   ],
+   "ja": "ブラジルの旧友から便りがあってうれしかった。長いメールをくれたのだ。"
+  }
+ },
+ "look after A": {
+  "ja": "〜の世話をする",
+  "note": "= take care of A",
+  "ex": {
+   "en": "My aunt is a nurse who looks ( ) elderly patients at a hospital.",
+   "ans": "after",
+   "ch": [
+    "after",
+    "up",
+    "like",
+    "out"
+   ],
+   "ja": "おばは病院でお年寄りの患者の世話をしている看護師だ。"
+  }
+ },
+ "look like A": {
+  "ja": "〜のように見える",
+  "note": "look + 形容詞「〜に見える」",
+  "ex": {
+   "en": "That white cloud looks ( ) a giant rabbit.",
+   "ans": "like",
+   "ch": [
+    "like",
+    "as",
+    "to",
+    "for"
+   ],
+   "ja": "あの白い雲は巨大なウサギのように見える。"
+  }
+ },
+ "look up A / look A up": {
+  "ja": "〜を（辞書などで）調べる",
+  "note": "代名詞は look it up の語順",
+  "ex": {
+   "en": "I looked ( ) the train times on the website before leaving home.",
+   "ans": "up",
+   "ch": [
+    "up",
+    "after",
+    "like",
+    "off"
+   ],
+   "ja": "家を出る前に、ウェブサイトで電車の時刻を調べた。"
+  }
+ },
+ "pay for A": {
+  "ja": "〜の代金を払う",
+  "note": "pay A for B「BのためにAを払う」",
+  "ex": {
+   "en": "How much did you pay ( ) these concert tickets?",
+   "ans": "for",
+   "ch": [
+    "for",
+    "on",
+    "to",
+    "with"
+   ],
+   "ja": "このコンサートのチケットにいくら払ったの？"
+  }
+ },
+ "prepare for A": {
+  "ja": "〜の準備をする",
+  "note": "prepare A「Aを用意する」と区別",
+  "ex": {
+   "en": "The students are busy preparing ( ) the school festival.",
+   "ans": "for",
+   "ch": [
+    "for",
+    "to",
+    "with",
+    "on"
+   ],
+   "ja": "生徒たちは文化祭の準備で忙しい。"
+  }
+ },
+ "share A with B": {
+  "ja": "AをBと分け合う",
+  "note": "「Bと共有する」の意味でも使う",
+  "ex": {
+   "en": "The three countries share information ( ) each other to predict earthquakes.",
+   "ans": "with",
+   "ch": [
+    "with",
+    "to",
+    "for",
+    "at"
+   ],
+   "ja": "その3か国は地震を予測するために互いに情報を共有している。"
+  }
+ },
+ "spend A on B": {
+  "ja": "AをBに使う",
+  "note": "時間なら spend A (in) ~ing も可",
+  "ex": {
+   "en": "My brother spends too much money ( ) video games.",
+   "ans": "on",
+   "ch": [
+    "on",
+    "for",
+    "to",
+    "at"
+   ],
+   "ja": "兄はテレビゲームにお金を使いすぎる。"
+  }
+ },
+ "take off": {
+  "ja": "離陸する",
+  "note": "take off A は「Aを脱ぐ」。反意は land",
+  "ex": {
+   "en": "The rocket will take ( ) from the space center in Kagoshima tomorrow morning.",
+   "ans": "off",
+   "ch": [
+    "off",
+    "up",
+    "out",
+    "on"
+   ],
+   "ja": "そのロケットは明日の朝、鹿児島の宇宙センターから打ち上がる。"
+  }
+ },
+ "throw away A / throw A away": {
+  "ja": "〜を捨てる",
+  "note": "= throw out A",
+  "ex": {
+   "en": "Don't throw ( ) plastic bottles; put them in the recycling box.",
+   "ans": "away",
+   "ch": [
+    "away",
+    "off",
+    "up",
+    "in"
+   ],
+   "ja": "ペットボトルを捨てないで。リサイクルボックスに入れて。"
+  }
+ },
+ "try on A / try A on": {
+  "ja": "〜を試着する",
+  "note": "代名詞は try it on の語順",
+  "ex": {
+   "en": "Mika tried ( ) five dresses before she found one she liked.",
+   "ans": "on",
+   "ch": [
+    "on",
+    "off",
+    "in",
+    "at"
+   ],
+   "ja": "ミカは気に入る1着を見つけるまでにドレスを5着試着した。"
+  }
+ },
+ "apologize to A for B": {
+  "ja": "AにBのことで謝る",
+  "note": "名詞 apology",
+  "ex": {
+   "en": "The bus driver apologized ( ) the passengers for the long delay caused by snow.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "at",
+    "with",
+    "on"
+   ],
+   "ja": "バスの運転手は、雪による大幅な遅れについて乗客に謝った。"
+  }
+ },
+ "believe in A": {
+  "ja": "〜の存在・良さを信じる",
+  "note": "believe A は「Aの言葉を信じる」",
+  "ex": {
+   "en": "Do you believe ( ) ghosts? My brother says he saw one last summer.",
+   "ans": "in",
+   "ch": [
+    "in",
+    "on",
+    "at",
+    "to"
+   ],
+   "ja": "幽霊の存在を信じる？兄は去年の夏に見たと言っているんだ。"
+  }
+ },
+ "borrow A from B": {
+  "ja": "BからAを借りる",
+  "note": "lend は「貸す」。borrow は無料で借りる",
+  "ex": {
+   "en": "Can I borrow this dictionary ( ) you until Friday?",
+   "ans": "from",
+   "ch": [
+    "from",
+    "to",
+    "for",
+    "with"
+   ],
+   "ja": "この辞書を金曜日まで借りてもいい？"
+  }
+ },
+ "care about A": {
+  "ja": "〜を気にかける",
+  "note": "care for A は「世話をする・好む」",
+  "ex": {
+   "en": "Many young people today care ( ) protecting the environment.",
+   "ans": "about",
+   "ch": [
+    "about",
+    "of",
+    "with",
+    "at"
+   ],
+   "ja": "今日の多くの若者は環境保護を気にかけている。"
+  }
+ },
+ "clean up A / clean A up": {
+  "ja": "〜をきれいに片付ける",
+  "note": "名詞 cleanup「清掃」",
+  "ex": {
+   "en": "Let's clean ( ) the park after the fireworks festival.",
+   "ans": "up",
+   "ch": [
+    "up",
+    "over",
+    "away",
+    "on"
+   ],
+   "ja": "花火大会の後、公園をきれいに片付けよう。"
+  }
+ },
+ "come out": {
+  "ja": "出てくる・咲く・出版される",
+  "note": "「（花が）咲く」「明らかになる」の意味も",
+  "ex": {
+   "en": "The cherry blossoms came ( ) early this year because of the warm weather.",
+   "ans": "out",
+   "ch": [
+    "out",
+    "off",
+    "by",
+    "down"
+   ],
+   "ja": "暖かい天気のせいで、今年は桜が早く咲いた。"
+  }
+ },
+ "come up": {
+  "ja": "（話題などが）出る",
+  "note": "come up with A「Aを思いつく」",
+  "ex": {
+   "en": "Many interesting ideas came ( ) during our class discussion.",
+   "ans": "up",
+   "ch": [
+    "up",
+    "off",
+    "down",
+    "away"
+   ],
+   "ja": "クラスの話し合いでたくさんの面白い意見が出た。"
+  }
+ },
+ "compare A with B": {
+  "ja": "AとBを比べる",
+  "note": "compare A to B は「AをBにたとえる」も",
+  "ex": {
+   "en": "Compare your answers ( ) your partner's before you hand them in.",
+   "ans": "with",
+   "ch": [
+    "with",
+    "for",
+    "at",
+    "from"
+   ],
+   "ja": "提出する前に、自分の答えをペアの人の答えと比べなさい。"
+  }
+ },
+ "divide A into B": {
+  "ja": "AをBに分ける",
+  "note": "= split A into B",
+  "ex": {
+   "en": "The teacher divided the class ( ) four groups.",
+   "ans": "into",
+   "ch": [
+    "into",
+    "for",
+    "at",
+    "on"
+   ],
+   "ja": "先生はクラスを4つのグループに分けた。"
+  }
+ },
+ "fall down": {
+  "ja": "倒れる・転ぶ",
+  "note": "fall down the stairs「階段から落ちる」",
+  "ex": {
+   "en": "Be careful not to fall ( ) on the icy road.",
+   "ans": "down",
+   "ch": [
+    "down",
+    "up",
+    "away",
+    "into"
+   ],
+   "ja": "凍った道で転ばないように気をつけて。"
+  }
+ },
+ "get back": {
+  "ja": "戻る・帰る",
+  "note": "get A back「Aを取り戻す」",
+  "ex": {
+   "en": "What time will you get ( ) from your trip to Hokkaido?",
+   "ans": "back",
+   "ch": [
+    "back",
+    "off",
+    "out",
+    "up"
+   ],
+   "ja": "北海道旅行から何時に戻ってくるの？"
+  }
+ },
+ "get out of A": {
+  "ja": "〜から出る・（車）を降りる",
+  "note": "反意は get into A",
+  "ex": {
+   "en": "Get ( ) of the pool; it's starting to thunder.",
+   "ans": "out",
+   "ch": [
+    "out",
+    "away",
+    "down",
+    "up"
+   ],
+   "ja": "プールから出なさい。雷が鳴り始めたよ。"
+  }
+ },
+ "go away": {
+  "ja": "立ち去る・消える",
+  "note": "痛み・問題が「なくなる」にも使う",
+  "ex": {
+   "en": "The pain in my knee went ( ) after a few days of rest.",
+   "ans": "away",
+   "ch": [
+    "away",
+    "along",
+    "from",
+    "into"
+   ],
+   "ja": "数日休んだら、ひざの痛みは消えた。"
+  }
+ },
+ "go on ~ing": {
+  "ja": "〜し続ける",
+  "note": "go on to do「次に〜する」",
+  "ex": {
+   "en": "Although he was tired, he went ( ) running until he reached the finish line.",
+   "ans": "on",
+   "ch": [
+    "on",
+    "up",
+    "out",
+    "off"
+   ],
+   "ja": "疲れていたが、彼はゴールに着くまで走り続けた。"
+  }
+ },
+ "hang up": {
+  "ja": "電話を切る",
+  "note": "Hold on.「（電話を）切らずに待って」",
+  "ex": {
+   "en": "Don't hang ( ) yet; I have something else to tell you.",
+   "ans": "up",
+   "ch": [
+    "up",
+    "off",
+    "down",
+    "out"
+   ],
+   "ja": "まだ電話を切らないで。ほかにも話したいことがあるんだ。"
+  }
+ },
+ "hear of A": {
+  "ja": "〜のことを耳にする",
+  "note": "hear from A「〜から便りがある」と区別",
+  "ex": {
+   "en": "I've never heard ( ) that singer. Is she famous?",
+   "ans": "of",
+   "ch": [
+    "of",
+    "at",
+    "for",
+    "with"
+   ],
+   "ja": "その歌手のことは聞いたことがない。有名なの？"
+  }
+ },
+ "hope for A": {
+  "ja": "〜を望む",
+  "note": "hope to do / hope that ~ も重要",
+  "ex": {
+   "en": "Farmers in this area are hoping ( ) rain after the long dry season.",
+   "ans": "for",
+   "ch": [
+    "for",
+    "to",
+    "at",
+    "on"
+   ],
+   "ja": "長い乾季の後で、この地域の農家は雨を望んでいる。"
+  }
+ },
+ "laugh at A": {
+  "ja": "〜を笑う・あざ笑う",
+  "note": "受動態 be laughed at by A",
+  "ex": {
+   "en": "It's rude to laugh ( ) people when they make mistakes.",
+   "ans": "at",
+   "ch": [
+    "at",
+    "to",
+    "on",
+    "for"
+   ],
+   "ja": "人が間違えたときに笑うのは失礼だ。"
+  }
+ },
+ "name A after B": {
+  "ja": "Bにちなんで Aと名づける",
+  "note": "受動態 A is named after B",
+  "ex": {
+   "en": "The new species of frog was named ( ) the scientist who discovered it.",
+   "ans": "after",
+   "ch": [
+    "after",
+    "to",
+    "with",
+    "at"
+   ],
+   "ja": "その新種のカエルは、発見した科学者にちなんで名づけられた。"
+  }
+ },
+ "reply to A": {
+  "ja": "〜に返事をする",
+  "note": "= answer A（to 不要）",
+  "ex": {
+   "en": "Please reply ( ) this email by Friday.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "for",
+    "at",
+    "on"
+   ],
+   "ja": "金曜日までにこのメールに返信してください。"
+  }
+ },
+ "run away": {
+  "ja": "逃げる",
+  "note": "run away from A「Aから逃げる」",
+  "ex": {
+   "en": "The thief ran ( ) when he saw the police officer.",
+   "ans": "away",
+   "ch": [
+    "away",
+    "up",
+    "down",
+    "on"
+   ],
+   "ja": "泥棒は警察官を見て逃げた。"
+  }
+ },
+ "search for A": {
+  "ja": "〜を探す",
+  "note": "search A for B「Bを求めてAを捜索する」",
+  "ex": {
+   "en": "Rescue workers searched ( ) the missing hikers all night.",
+   "ans": "for",
+   "ch": [
+    "for",
+    "to",
+    "at",
+    "on"
+   ],
+   "ja": "救助隊は一晩中、行方不明の登山者を捜した。"
+  }
+ },
+ "slow down": {
+  "ja": "速度を落とす",
+  "note": "反意は speed up",
+  "ex": {
+   "en": "Please slow ( ); you're driving too fast.",
+   "ans": "down",
+   "ch": [
+    "down",
+    "up",
+    "off",
+    "out"
+   ],
+   "ja": "スピードを落として。運転が速すぎるよ。"
+  }
+ },
+ "sound like A": {
+  "ja": "〜のように聞こえる",
+  "note": "sound + 形容詞「〜に聞こえる」",
+  "ex": {
+   "en": "That sounds ( ) a great idea! Let's try it this weekend.",
+   "ans": "like",
+   "ch": [
+    "like",
+    "as",
+    "for",
+    "to"
+   ],
+   "ja": "それはすばらしい考えのようだね！今週末にやってみよう。"
+  }
+ },
+ "move in": {
+  "ja": "引っ越してくる",
+  "note": "反意は move out「引っ越して出ていく」",
+  "ex": {
+   "en": "A new family moved ( ) next door last week.",
+   "ans": "in",
+   "ch": [
+    "in",
+    "at",
+    "to",
+    "on"
+   ],
+   "ja": "先週、新しい家族が隣に引っ越してきた。"
+  }
+ },
+ "A as well as B": {
+  "ja": "BだけでなくAも",
+  "note": "= not only B but also A",
+  "ex": {
+   "en": "She plays the violin as well ( ) the piano.",
+   "ans": "as",
+   "ch": [
+    "as",
+    "so",
+    "to",
+    "than"
+   ],
+   "ja": "彼女はピアノだけでなくバイオリンも弾く。"
+  }
+ },
+ "a large amount of A": {
+  "ja": "大量の〜",
+  "note": "不可算名詞に使う",
+  "ex": {
+   "en": "The factory uses a large ( ) of water every day.",
+   "ans": "amount",
+   "ch": [
+    "amount",
+    "number",
+    "many",
+    "few"
+   ],
+   "ja": "その工場は毎日大量の水を使う。"
+  }
+ },
+ "a large number of A": {
+  "ja": "多数の〜",
+  "note": "可算名詞の複数形に使う",
+  "ex": {
+   "en": "A large ( ) of tourists visit Kyoto every autumn.",
+   "ans": "number",
+   "ch": [
+    "number",
+    "amount",
+    "much",
+    "deal"
+   ],
+   "ja": "毎年秋には多数の観光客が京都を訪れる。"
+  }
+ },
+ "a number of A": {
+  "ja": "いくつかの〜・多数の〜",
+  "note": "the number of A は「Aの数」で単数扱い",
+  "ex": {
+   "en": "There are a ( ) of reasons why I like living in this town.",
+   "ans": "number",
+   "ch": [
+    "number",
+    "amount",
+    "deal",
+    "much"
+   ],
+   "ja": "私がこの町に住むのが好きな理由はいくつかある。"
+  }
+ },
+ "according to A": {
+  "ja": "〜によれば",
+  "note": "「〜に従って」の意味もある",
+  "ex": {
+   "en": "According ( ) the weather forecast, it will snow tomorrow.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "for",
+    "with",
+    "as"
+   ],
+   "ja": "天気予報によれば、明日は雪が降る。"
+  }
+ },
+ "after all": {
+  "ja": "結局・何しろ〜だから",
+  "note": "理由を添える「何しろ〜だから」も重要",
+  "ex": {
+   "en": "I studied hard, but I failed the test after ( ).",
+   "ans": "all",
+   "ch": [
+    "all",
+    "last",
+    "much",
+    "only"
+   ],
+   "ja": "一生懸命勉強したが、結局テストに落ちてしまった。"
+  }
+ },
+ "allow A to do": {
+  "ja": "Aが〜するのを許す",
+  "note": "= let A do（to 不要）",
+  "ex": {
+   "en": "Our school doesn't ( ) students to use smartphones during class.",
+   "ans": "allow",
+   "ch": [
+    "allow",
+    "let",
+    "make",
+    "have"
+   ],
+   "ja": "私たちの学校は、授業中に生徒がスマートフォンを使うことを許していない。"
+  }
+ },
+ "as a result": {
+  "ja": "その結果",
+  "note": "as a result of A「Aの結果として」",
+  "ex": {
+   "en": "He practiced every day. As a ( ), he won the speech contest.",
+   "ans": "result",
+   "ch": [
+    "result",
+    "reason",
+    "cause",
+    "fact"
+   ],
+   "ja": "彼は毎日練習した。その結果、スピーチコンテストで優勝した。"
+  }
+ },
+ "as if ~": {
+  "ja": "まるで〜かのように",
+  "note": "現在の事実に反するなら過去形",
+  "ex": {
+   "en": "The old house was so quiet that it felt as ( ) nobody had lived there for years.",
+   "ans": "if",
+   "ch": [
+    "if",
+    "so",
+    "for",
+    "well"
+   ],
+   "ja": "その古い家はとても静かで、まるで何年もだれも住んでいなかったかのように感じられた。"
+  }
+ },
+ "as long as ~": {
+  "ja": "〜する限り・〜しさえすれば",
+  "note": "条件。範囲の「限り」は as far as",
+  "ex": {
+   "en": "As ( ) as it doesn't rain, the fireworks festival will be held on Saturday.",
+   "ans": "long",
+   "ch": [
+    "long",
+    "much",
+    "many",
+    "little"
+   ],
+   "ja": "雨が降らない限り、花火大会は土曜日に開かれる。"
+  }
+ },
+ "at all": {
+  "ja": "（否定で）全く・少しでも",
+  "note": "not ~ at all「全く〜ない」",
+  "ex": {
+   "en": "I don't like horror movies at ( ).",
+   "ans": "all",
+   "ch": [
+    "all",
+    "least",
+    "last",
+    "once"
+   ],
+   "ja": "私はホラー映画が全く好きではない。"
+  }
+ },
+ "at least": {
+  "ja": "少なくとも",
+  "note": "反意は at most「多くとも」",
+  "ex": {
+   "en": "Doctors say teenagers should sleep at ( ) eight hours a night.",
+   "ans": "least",
+   "ch": [
+    "least",
+    "last",
+    "first",
+    "all"
+   ],
+   "ja": "医者によると、10代は一晩に少なくとも8時間眠るべきだ。"
+  }
+ },
+ "at the beginning of A": {
+  "ja": "〜の初めに",
+  "note": "= at the start of A",
+  "ex": {
+   "en": "We started a new class schedule at the ( ) of April.",
+   "ans": "beginning",
+   "ch": [
+    "beginning",
+    "first",
+    "head",
+    "front"
+   ],
+   "ja": "4月の初めに新しい時間割が始まった。"
+  }
+ },
+ "at the moment": {
+  "ja": "今のところ・ちょうど今",
+  "note": "= now / right now",
+  "ex": {
+   "en": "Mr. Sato is busy at the ( ), so please call back later.",
+   "ans": "moment",
+   "ch": [
+    "moment",
+    "while",
+    "period",
+    "hour"
+   ],
+   "ja": "佐藤さんはただいま手が離せないので、後でおかけ直しください。"
+  }
+ },
+ "be crowded with A": {
+  "ja": "〜で混雑している",
+  "note": "crowded は形容詞「混雑した」",
+  "ex": {
+   "en": "The beach was crowded ( ) families on the holiday.",
+   "ans": "with",
+   "ch": [
+    "with",
+    "of",
+    "at",
+    "for"
+   ],
+   "ja": "祝日、浜辺は家族連れで混雑していた。"
+  }
+ },
+ "be excited about A": {
+  "ja": "〜にわくわくしている",
+  "note": "主語が物なら exciting",
+  "ex": {
+   "en": "The children are excited ( ) the trip to the zoo tomorrow.",
+   "ans": "about",
+   "ch": [
+    "about",
+    "of",
+    "with",
+    "to"
+   ],
+   "ja": "子どもたちは明日の動物園への遠足にわくわくしている。"
+  }
+ },
+ "be filled with A": {
+  "ja": "〜でいっぱいである",
+  "note": "= be full of A",
+  "ex": {
+   "en": "The stadium was filled ( ) cheering fans.",
+   "ans": "with",
+   "ch": [
+    "with",
+    "of",
+    "at",
+    "for"
+   ],
+   "ja": "スタジアムは声援を送るファンでいっぱいだった。"
+  }
+ },
+ "be fond of A": {
+  "ja": "〜が好きである",
+  "note": "= like A",
+  "ex": {
+   "en": "My uncle is fond ( ) old Japanese movies.",
+   "ans": "of",
+   "ch": [
+    "of",
+    "with",
+    "at",
+    "for"
+   ],
+   "ja": "おじは古い日本映画が好きだ。"
+  }
+ },
+ "be good for A": {
+  "ja": "〜に良い",
+  "note": "反意は be bad for A",
+  "ex": {
+   "en": "Eating plenty of vegetables is good ( ) your health.",
+   "ans": "for",
+   "ch": [
+    "for",
+    "at",
+    "to",
+    "with"
+   ],
+   "ja": "野菜をたくさん食べることは健康に良い。"
+  }
+ },
+ "be known as A": {
+  "ja": "〜として知られている",
+  "note": "as の後ろは主語と同一のもの",
+  "ex": {
+   "en": "In Japan, this small sweet orange is known ( ) mikan.",
+   "ans": "as",
+   "ch": [
+    "as",
+    "for",
+    "to",
+    "by"
+   ],
+   "ja": "日本では、この小さくて甘いオレンジは「みかん」として知られている。"
+  }
+ },
+ "be known for A": {
+  "ja": "〜で知られている",
+  "note": "be known to A は「Aに知られている」",
+  "ex": {
+   "en": "Dr. Kato is known ( ) her research on ocean pollution.",
+   "ans": "for",
+   "ch": [
+    "for",
+    "as",
+    "to",
+    "at"
+   ],
+   "ja": "加藤博士は海洋汚染の研究で知られている。"
+  }
+ }
+}

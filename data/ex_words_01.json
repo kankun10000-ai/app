@@ -1,0 +1,4863 @@
+{
+ "arrive|v": {
+  "ja": "到着する",
+  "note": "arrive at（地点）/ in（都市・国）",
+  "ex": {
+   "en": "Our train will ( ) at Kyoto Station in about ten minutes.",
+   "ans": "arrive",
+   "ch": [
+    "arrive",
+    "reach",
+    "visit",
+    "enter"
+   ],
+   "ja": "私たちの電車は約10分後に京都駅に到着します。"
+  }
+ },
+ "believe|v": {
+  "ja": "信じる",
+  "note": "believe in 〜「〜の存在・価値を信じる」",
+  "ex": {
+   "en": "I couldn't ( ) my eyes when I saw snow in April.",
+   "ans": "believe",
+   "ch": [
+    "believe",
+    "hope",
+    "wish",
+    "agree"
+   ],
+   "ja": "4月に雪を見たとき、自分の目が信じられなかった。"
+  }
+ },
+ "break|v": {
+  "ja": "壊す・割る",
+  "note": "break-broke-broken",
+  "ex": {
+   "en": "My little brother ( ) the window with a baseball yesterday.",
+   "ans": "broke",
+   "ch": [
+    "broke",
+    "caught",
+    "threw",
+    "kicked"
+   ],
+   "ja": "弟は昨日、野球のボールで窓を割った。"
+  }
+ },
+ "bring|v": {
+  "ja": "持ってくる",
+  "note": "take は「持って行く」",
+  "ex": {
+   "en": "Please ( ) your own lunch to the field trip tomorrow.",
+   "ans": "bring",
+   "ch": [
+    "bring",
+    "wear",
+    "build",
+    "catch"
+   ],
+   "ja": "明日の遠足には自分のお弁当を持ってきてください。"
+  }
+ },
+ "build|v": {
+  "ja": "建てる",
+  "note": "build-built-built",
+  "ex": {
+   "en": "The town plans to ( ) a new library near the station next year.",
+   "ans": "build",
+   "ch": [
+    "build",
+    "grow",
+    "climb",
+    "pass"
+   ],
+   "ja": "町は来年、駅の近くに新しい図書館を建てる予定だ。"
+  }
+ },
+ "care|v": {
+  "ja": "気にかける・世話をする",
+  "note": "care for 〜「〜の世話をする」",
+  "ex": {
+   "en": "Volunteers ( ) for the injured birds until they can fly again.",
+   "ans": "care",
+   "ch": [
+    "care",
+    "smile",
+    "arrive",
+    "hurry"
+   ],
+   "ja": "ボランティアはけがをした鳥がまた飛べるようになるまで世話をする。"
+  }
+ },
+ "carry|v": {
+  "ja": "運ぶ",
+  "note": "3単現carries・過去carried",
+  "ex": {
+   "en": "Could you help me ( ) these boxes up to the third floor?",
+   "ans": "carry",
+   "ch": [
+    "carry",
+    "wear",
+    "solve",
+    "plant"
+   ],
+   "ja": "これらの箱を3階まで運ぶのを手伝ってくれませんか。"
+  }
+ },
+ "catch|v": {
+  "ja": "捕まえる・間に合う",
+  "note": "catch the bus「バスに間に合う」",
+  "ex": {
+   "en": "Hurry up, or we won't ( ) the last bus home.",
+   "ans": "catch",
+   "ch": [
+    "catch",
+    "throw",
+    "climb",
+    "wear"
+   ],
+   "ja": "急いで、そうしないと帰りの最終バスに間に合わないよ。"
+  }
+ },
+ "change|v": {
+  "ja": "変える・乗り換える",
+  "note": "change trains（複数形）「乗り換える」",
+  "ex": {
+   "en": "I'm going to ( ) trains at Shinjuku to get to the stadium.",
+   "ans": "change",
+   "ch": [
+    "change",
+    "break",
+    "build",
+    "keep"
+   ],
+   "ja": "スタジアムへ行くために新宿で電車を乗り換えるつもりだ。"
+  }
+ },
+ "check|v": {
+  "ja": "確認する",
+  "ex": {
+   "en": "Please ( ) your answers again before you hand in the test.",
+   "ans": "check",
+   "ch": [
+    "check",
+    "break",
+    "throw",
+    "wear"
+   ],
+   "ja": "テストを提出する前にもう一度答えを確認してください。"
+  }
+ },
+ "choose|v": {
+  "ja": "選ぶ",
+  "note": "choose-chose-chosen／名詞choice",
+  "ex": {
+   "en": "It was hard to ( ) just one cake because they all looked delicious.",
+   "ans": "choose",
+   "ch": [
+    "choose",
+    "climb",
+    "hurry",
+    "arrive"
+   ],
+   "ja": "どれもおいしそうだったので、ケーキを1つだけ選ぶのは難しかった。"
+  }
+ },
+ "climb|v": {
+  "ja": "登る",
+  "note": "語末のbは発音しない",
+  "ex": {
+   "en": "We got up early to ( ) the mountain and watch the sunrise.",
+   "ans": "climb",
+   "ch": [
+    "climb",
+    "build",
+    "catch",
+    "carry"
+   ],
+   "ja": "私たちは山に登って日の出を見るために早起きした。"
+  }
+ },
+ "continue|v": {
+  "ja": "続ける",
+  "note": "continue to do / doing",
+  "ex": {
+   "en": "Even though it started to rain, the players ( ) the game.",
+   "ans": "continued",
+   "ch": [
+    "continued",
+    "decided",
+    "believed",
+    "arrived"
+   ],
+   "ja": "雨が降り始めたが、選手たちは試合を続けた。"
+  }
+ },
+ "decide|v": {
+  "ja": "決める",
+  "note": "decide to do／名詞decision",
+  "ex": {
+   "en": "After a long talk, my sister ( ) to study in Canada.",
+   "ans": "decided",
+   "ch": [
+    "decided",
+    "enjoyed",
+    "finished",
+    "gave"
+   ],
+   "ja": "長い話し合いの末、姉はカナダで勉強することに決めた。"
+  }
+ },
+ "die|v": {
+  "ja": "死ぬ・枯れる",
+  "note": "die of 〜（病気など）／形dead・名death",
+  "ex": {
+   "en": "Many trees in this forest ( ) because there was no rain all summer.",
+   "ans": "died",
+   "ch": [
+    "died",
+    "killed",
+    "lost",
+    "kept"
+   ],
+   "ja": "夏中雨が降らなかったので、この森の多くの木が枯れた。"
+  }
+ },
+ "draw|v": {
+  "ja": "描く・引く",
+  "note": "draw（線で描く）/ paint（絵の具で描く）",
+  "ex": {
+   "en": "The boy likes to ( ) pictures of trains in his notebook.",
+   "ans": "draw",
+   "ch": [
+    "draw",
+    "catch",
+    "hit",
+    "pull"
+   ],
+   "ja": "その男の子はノートに電車の絵を描くのが好きだ。"
+  }
+ },
+ "drop|v": {
+  "ja": "落とす",
+  "note": "過去形dropped（pを重ねる）",
+  "ex": {
+   "en": "Be careful! You almost ( ) your phone into the river.",
+   "ans": "dropped",
+   "ch": [
+    "dropped",
+    "laughed",
+    "arrived",
+    "smiled"
+   ],
+   "ja": "気をつけて！もう少しで携帯を川に落とすところだったよ。"
+  }
+ },
+ "enjoy|v": {
+  "ja": "楽しむ",
+  "note": "enjoy doing（不定詞は不可）",
+  "ex": {
+   "en": "Did you ( ) swimming in the sea during summer vacation?",
+   "ans": "enjoy",
+   "ch": [
+    "enjoy",
+    "decide",
+    "hope",
+    "want"
+   ],
+   "ja": "夏休みの間、海で泳ぐのを楽しみましたか。"
+  }
+ },
+ "exercise|v": {
+  "ja": "運動する",
+  "note": "名詞「運動・練習問題」も重要",
+  "ex": {
+   "en": "My doctor told me to ( ) for thirty minutes every day.",
+   "ans": "exercise",
+   "ch": [
+    "exercise",
+    "sell",
+    "lose",
+    "build"
+   ],
+   "ja": "医者は私に毎日30分運動するように言った。"
+  }
+ },
+ "fall|v": {
+  "ja": "落ちる",
+  "note": "fall-fell-fallen",
+  "ex": {
+   "en": "Leaves ( ) from the trees in autumn.",
+   "ans": "fall",
+   "ch": [
+    "fall",
+    "throw",
+    "push",
+    "pull"
+   ],
+   "ja": "秋には木から葉が落ちる。"
+  }
+ },
+ "finish|v": {
+  "ja": "終える",
+  "note": "finish doing（不定詞は不可）",
+  "ex": {
+   "en": "Have you ( ) your homework yet? Dinner is almost ready.",
+   "ans": "finished",
+   "ch": [
+    "finished",
+    "arrived",
+    "laughed",
+    "hurried"
+   ],
+   "ja": "もう宿題は終わった？夕食がもうすぐできるよ。"
+  }
+ },
+ "forget|v": {
+  "ja": "忘れる",
+  "note": "forget to do「〜し忘れる」",
+  "ex": {
+   "en": "Don't ( ) to lock the door when you leave the house.",
+   "ans": "forget",
+   "ch": [
+    "forget",
+    "enjoy",
+    "finish",
+    "mind"
+   ],
+   "ja": "家を出るときにドアのかぎをかけるのを忘れないで。"
+  }
+ },
+ "grow|v": {
+  "ja": "育つ・育てる",
+  "note": "grow-grew-grown／grow up「成長する」",
+  "ex": {
+   "en": "My grandfather ( ) tomatoes and cucumbers in his garden.",
+   "ans": "grows",
+   "ch": [
+    "grows",
+    "climbs",
+    "hurries",
+    "laughs"
+   ],
+   "ja": "祖父は庭でトマトとキュウリを育てている。"
+  }
+ },
+ "guess|v": {
+  "ja": "推測する",
+  "note": "I guess 〜「〜だと思う」",
+  "ex": {
+   "en": "Try to ( ) the meaning of the word from the sentences around it.",
+   "ans": "guess",
+   "ch": [
+    "guess",
+    "hurry",
+    "laugh",
+    "arrive"
+   ],
+   "ja": "前後の文からその単語の意味を推測してみなさい。"
+  }
+ },
+ "hold|v": {
+  "ja": "持つ・開催する",
+  "note": "hold-held-held",
+  "ex": {
+   "en": "Our school will ( ) a sports day on October 10.",
+   "ans": "hold",
+   "ch": [
+    "hold",
+    "catch",
+    "wear",
+    "drop"
+   ],
+   "ja": "私たちの学校は10月10日に運動会を開催する。"
+  }
+ },
+ "hope|v": {
+  "ja": "望む",
+  "note": "hope (that) 〜／wishは仮定法",
+  "ex": {
+   "en": "I ( ) you will feel better soon.",
+   "ans": "hope",
+   "ch": [
+    "hope",
+    "wish",
+    "want",
+    "enjoy"
+   ],
+   "ja": "すぐに具合がよくなるといいですね。"
+  }
+ },
+ "hurry|v": {
+  "ja": "急ぐ",
+  "note": "in a hurry「急いで」",
+  "ex": {
+   "en": "We have to ( ) because the movie starts in five minutes.",
+   "ans": "hurry",
+   "ch": [
+    "hurry",
+    "relax",
+    "sleep",
+    "laugh"
+   ],
+   "ja": "映画があと5分で始まるので急がなければならない。"
+  }
+ },
+ "introduce|v": {
+  "ja": "紹介する",
+  "note": "introduce A to B「AをBに紹介する」",
+  "ex": {
+   "en": "The host family ( ) me to their neighbors at a barbecue party.",
+   "ans": "introduced",
+   "ch": [
+    "introduced",
+    "said",
+    "told",
+    "spoke"
+   ],
+   "ja": "ホストファミリーはバーベキューパーティーで私を近所の人たちに紹介した。"
+  }
+ },
+ "keep|v": {
+  "ja": "保つ",
+  "note": "keep O C「OをCに保つ」",
+  "ex": {
+   "en": "Please ( ) the classroom clean after lunch.",
+   "ans": "keep",
+   "ch": [
+    "keep",
+    "bring",
+    "wear",
+    "catch"
+   ],
+   "ja": "昼食後は教室をきれいに保ってください。"
+  }
+ },
+ "laugh|v": {
+  "ja": "笑う",
+  "note": "laugh at 〜「〜を笑う」",
+  "ex": {
+   "en": "Everyone in the class ( ) at his funny story.",
+   "ans": "laughed",
+   "ch": [
+    "laughed",
+    "arrived",
+    "hurried",
+    "died"
+   ],
+   "ja": "クラスのみんなが彼のおかしな話に笑った。"
+  }
+ },
+ "lose|v": {
+  "ja": "失う・負ける",
+  "note": "lose-lost-lost／名詞loss",
+  "ex": {
+   "en": "I ( ) five kilograms after I started jogging.",
+   "ans": "lost",
+   "ch": [
+    "lost",
+    "won",
+    "broke",
+    "held"
+   ],
+   "ja": "ジョギングを始めてから5キロやせた。"
+  }
+ },
+ "mean|v": {
+  "ja": "意味する",
+  "note": "名詞meaning「意味」",
+  "ex": {
+   "en": "What do you ( ) by \"soon\"? Today or tomorrow?",
+   "ans": "mean",
+   "ch": [
+    "mean",
+    "speak",
+    "talk",
+    "tell"
+   ],
+   "ja": "「すぐに」とはどういう意味？今日、それとも明日？"
+  }
+ },
+ "move|v": {
+  "ja": "動かす・引っ越す",
+  "note": "move to 〜「〜へ引っ越す」",
+  "ex": {
+   "en": "My family ( ) to Osaka when I was ten.",
+   "ans": "moved",
+   "ch": [
+    "moved",
+    "stayed",
+    "lived",
+    "lost"
+   ],
+   "ja": "私が10歳のとき、家族は大阪に引っ越した。"
+  }
+ },
+ "pass|v": {
+  "ja": "通る・手渡す",
+  "note": "pass A B「AにBを手渡す」",
+  "ex": {
+   "en": "The bus ( ) by my house without stopping.",
+   "ans": "passed",
+   "ch": [
+    "passed",
+    "arrived",
+    "stayed",
+    "reached"
+   ],
+   "ja": "バスは止まらずに私の家のそばを通り過ぎた。"
+  }
+ },
+ "pay|v": {
+  "ja": "払う",
+  "note": "pay A for B「Bの代金としてAを払う」",
+  "ex": {
+   "en": "How much did you ( ) for this jacket?",
+   "ans": "pay",
+   "ch": [
+    "pay",
+    "cost",
+    "buy",
+    "sell"
+   ],
+   "ja": "このジャケットにいくら払いましたか。"
+  }
+ },
+ "pick|v": {
+  "ja": "摘む・選ぶ",
+  "note": "pick up「車で迎えに行く・拾う」",
+  "ex": {
+   "en": "My dad will ( ) me up at the station at six.",
+   "ans": "pick",
+   "ch": [
+    "pick",
+    "show",
+    "give",
+    "send"
+   ],
+   "ja": "父が6時に駅まで私を車で迎えに来てくれる。"
+  }
+ },
+ "plan|v": {
+  "ja": "計画する",
+  "note": "plan to do／ing形はplanning",
+  "ex": {
+   "en": "We are ( ) a surprise party for our teacher.",
+   "ans": "planning",
+   "ch": [
+    "planning",
+    "hoping",
+    "deciding",
+    "enjoying"
+   ],
+   "ja": "私たちは先生のためにサプライズパーティーを計画している。"
+  }
+ },
+ "plant|v": {
+  "ja": "植える",
+  "note": "名詞「植物・工場」",
+  "ex": {
+   "en": "The students ( ) sunflower seeds along the school fence.",
+   "ans": "planted",
+   "ch": [
+    "planted",
+    "climbed",
+    "hurried",
+    "built"
+   ],
+   "ja": "生徒たちは学校のフェンスに沿ってヒマワリの種をまいた。"
+  }
+ },
+ "reach|v": {
+  "ja": "到着する・届く",
+  "note": "reach＋場所（前置詞不要）",
+  "ex": {
+   "en": "The climbers finally ( ) the top of the mountain at noon.",
+   "ans": "reached",
+   "ch": [
+    "reached",
+    "arrived",
+    "got",
+    "went"
+   ],
+   "ja": "登山者たちは正午についに山頂に到着した。"
+  }
+ },
+ "receive|v": {
+  "ja": "受け取る",
+  "note": "名詞receipt「領収書」",
+  "ex": {
+   "en": "I ( ) a lot of birthday cards from my classmates.",
+   "ans": "received",
+   "ch": [
+    "received",
+    "built",
+    "planted",
+    "climbed"
+   ],
+   "ja": "クラスメートからたくさんの誕生日カードを受け取った。"
+  }
+ },
+ "relax|v": {
+  "ja": "くつろぐ",
+  "ex": {
+   "en": "Taking a warm bath helps me ( ) after a long day.",
+   "ans": "relax",
+   "ch": [
+    "relax",
+    "hurry",
+    "worry",
+    "wake"
+   ],
+   "ja": "温かいお風呂に入ると長い一日の後にくつろげる。"
+  }
+ },
+ "remember|v": {
+  "ja": "覚えている・思い出す",
+  "note": "remember to do / doing",
+  "ex": {
+   "en": "Do you ( ) the name of the hotel we stayed at last year?",
+   "ans": "remember",
+   "ch": [
+    "remember",
+    "laugh",
+    "hurry",
+    "smile"
+   ],
+   "ja": "去年泊まったホテルの名前を覚えていますか。"
+  }
+ },
+ "repeat|v": {
+  "ja": "繰り返す",
+  "note": "名詞repetition",
+  "ex": {
+   "en": "Could you ( ) that, please? I didn't hear you.",
+   "ans": "repeat",
+   "ch": [
+    "repeat",
+    "laugh",
+    "arrive",
+    "die"
+   ],
+   "ja": "もう一度言っていただけますか。聞こえませんでした。"
+  }
+ },
+ "return|v": {
+  "ja": "戻る・返す",
+  "note": "return A to B「AをBに返す」",
+  "ex": {
+   "en": "Please ( ) these books to the library by Friday.",
+   "ans": "return",
+   "ch": [
+    "return",
+    "borrow",
+    "read",
+    "buy"
+   ],
+   "ja": "金曜日までにこれらの本を図書館に返してください。"
+  }
+ },
+ "save|v": {
+  "ja": "救う・貯める",
+  "note": "save money「お金を貯める」",
+  "ex": {
+   "en": "She is ( ) money to buy a new bicycle.",
+   "ans": "saving",
+   "ch": [
+    "saving",
+    "losing",
+    "dropping",
+    "throwing"
+   ],
+   "ja": "彼女は新しい自転車を買うためにお金を貯めている。"
+  }
+ },
+ "sell|v": {
+  "ja": "売る",
+  "note": "sell-sold-sold",
+  "ex": {
+   "en": "That shop ( ) fresh vegetables from local farms.",
+   "ans": "sells",
+   "ch": [
+    "sells",
+    "climbs",
+    "hurries",
+    "smiles"
+   ],
+   "ja": "あの店は地元の農場の新鮮な野菜を売っている。"
+  }
+ },
+ "send|v": {
+  "ja": "送る",
+  "note": "send A B = send B to A",
+  "ex": {
+   "en": "I will ( ) you the photos from the trip tonight.",
+   "ans": "send",
+   "ch": [
+    "send",
+    "say",
+    "speak",
+    "talk"
+   ],
+   "ja": "今夜、旅行の写真をあなたに送ります。"
+  }
+ },
+ "share|v": {
+  "ja": "共有する・分け合う",
+  "note": "share A with B「AをBと共有する」",
+  "ex": {
+   "en": "Let's ( ) this pizza among the four of us.",
+   "ans": "share",
+   "ch": [
+    "share",
+    "tell",
+    "speak",
+    "say"
+   ],
+   "ja": "このピザを4人で分けよう。"
+  }
+ },
+ "smile|v": {
+  "ja": "ほほえむ",
+  "note": "smile at 〜「〜にほほえみかける」",
+  "ex": {
+   "en": "The baby ( ) at me when I waved.",
+   "ans": "smiled",
+   "ch": [
+    "smiled",
+    "arrived",
+    "reached",
+    "solved"
+   ],
+   "ja": "私が手を振ると、赤ちゃんは私にほほえんだ。"
+  }
+ },
+ "solve|v": {
+  "ja": "解決する・解く",
+  "note": "名詞solution",
+  "ex": {
+   "en": "Nobody in the class could ( ) the last math problem.",
+   "ans": "solve",
+   "ch": [
+    "solve",
+    "catch",
+    "climb",
+    "plant"
+   ],
+   "ja": "クラスの誰も最後の数学の問題を解けなかった。"
+  }
+ },
+ "stay|v": {
+  "ja": "滞在する",
+  "note": "stay at（場所）/ with（人）",
+  "ex": {
+   "en": "We ( ) at a small hotel near the beach for three nights.",
+   "ans": "stayed",
+   "ch": [
+    "stayed",
+    "visited",
+    "reached",
+    "spent"
+   ],
+   "ja": "私たちは浜辺近くの小さなホテルに3泊した。"
+  }
+ },
+ "surprise|v": {
+  "ja": "驚かせる",
+  "note": "be surprised at 〜「〜に驚く」",
+  "ex": {
+   "en": "The news of his sudden marriage ( ) everyone in the office.",
+   "ans": "surprised",
+   "ch": [
+    "surprised",
+    "laughed",
+    "smiled",
+    "arrived"
+   ],
+   "ja": "彼の突然の結婚の知らせは職場のみんなを驚かせた。"
+  }
+ },
+ "throw|v": {
+  "ja": "投げる",
+  "note": "throw away「捨てる」／threw-thrown",
+  "ex": {
+   "en": "Please don't ( ) trash on the street.",
+   "ans": "throw",
+   "ch": [
+    "throw",
+    "hurry",
+    "smile",
+    "arrive"
+   ],
+   "ja": "道にごみを捨てないでください。"
+  }
+ },
+ "touch|v": {
+  "ja": "触れる",
+  "note": "be touched「感動する」",
+  "ex": {
+   "en": "Please don't ( ) the paintings in the museum.",
+   "ans": "touch",
+   "ch": [
+    "touch",
+    "laugh",
+    "die",
+    "relax"
+   ],
+   "ja": "美術館の絵に触れないでください。"
+  }
+ },
+ "travel|v": {
+  "ja": "旅行する",
+  "note": "travel around 〜「〜を旅して回る」",
+  "ex": {
+   "en": "My aunt likes to ( ) around Europe by train.",
+   "ans": "travel",
+   "ch": [
+    "travel",
+    "reach",
+    "carry",
+    "catch"
+   ],
+   "ja": "おばは電車でヨーロッパを旅して回るのが好きだ。"
+  }
+ },
+ "understand|v": {
+  "ja": "理解する",
+  "note": "過去・過去分詞understood",
+  "ex": {
+   "en": "I can't ( ) what he is saying because he speaks too fast.",
+   "ans": "understand",
+   "ch": [
+    "understand",
+    "arrive",
+    "laugh",
+    "relax"
+   ],
+   "ja": "彼は話すのが速すぎて、何を言っているのか理解できない。"
+  }
+ },
+ "wake|v": {
+  "ja": "目を覚ます・起こす",
+  "note": "wake-woke-woken／wake up",
+  "ex": {
+   "en": "The noise of the thunder ( ) me up at midnight.",
+   "ans": "woke",
+   "ch": [
+    "woke",
+    "slept",
+    "fell",
+    "sat"
+   ],
+   "ja": "雷の音で真夜中に目が覚めた。"
+  }
+ },
+ "wear|v": {
+  "ja": "身につけている",
+  "note": "wear（状態）/ put on（動作）",
+  "ex": {
+   "en": "Students must ( ) uniforms at our school.",
+   "ans": "wear",
+   "ch": [
+    "wear",
+    "put",
+    "dress",
+    "laugh"
+   ],
+   "ja": "私たちの学校では生徒は制服を着なければならない。"
+  }
+ },
+ "win|v": {
+  "ja": "勝つ・獲得する",
+  "note": "win＋試合・賞／beat＋相手",
+  "ex": {
+   "en": "Our class ( ) first prize in the chorus contest.",
+   "ans": "won",
+   "ch": [
+    "won",
+    "beat",
+    "defeated",
+    "hit"
+   ],
+   "ja": "私たちのクラスは合唱コンクールで1位を獲得した。"
+  }
+ },
+ "wish|v": {
+  "ja": "願う",
+  "note": "I wish＋仮定法「〜ならいいのに」",
+  "ex": {
+   "en": "I ( ) I could fly like a bird.",
+   "ans": "wish",
+   "ch": [
+    "wish",
+    "hope",
+    "want",
+    "enjoy"
+   ],
+   "ja": "鳥のように飛べたらいいのに。"
+  }
+ },
+ "worry|v": {
+  "ja": "心配する",
+  "note": "worry about 〜「〜を心配する」",
+  "ex": {
+   "en": "Mom always ( ) when I go out after dark.",
+   "ans": "worries",
+   "ch": [
+    "worries",
+    "hurries",
+    "arrives",
+    "dies"
+   ],
+   "ja": "私が暗くなってから出かけると、母はいつも心配する。"
+  }
+ },
+ "cover|v": {
+  "ja": "覆う",
+  "note": "be covered with 〜「〜で覆われている」",
+  "ex": {
+   "en": "Snow ( ) the whole town this morning.",
+   "ans": "covered",
+   "ch": [
+    "covered",
+    "dropped",
+    "climbed",
+    "laughed"
+   ],
+   "ja": "今朝、雪が町全体を覆った。"
+  }
+ },
+ "fight|v": {
+  "ja": "戦う",
+  "note": "fight-fought-fought",
+  "ex": {
+   "en": "The two countries ( ) for many years over the land.",
+   "ans": "fought",
+   "ch": [
+    "fought",
+    "beat",
+    "hit",
+    "lost"
+   ],
+   "ja": "その2国はその土地をめぐって何年も戦った。"
+  }
+ },
+ "fill|v": {
+  "ja": "満たす",
+  "note": "fill A with B「AをBで満たす」",
+  "ex": {
+   "en": "Please ( ) this bottle with water before the hike.",
+   "ans": "fill",
+   "ch": [
+    "fill",
+    "put",
+    "pour",
+    "drink"
+   ],
+   "ja": "ハイキングの前にこのびんを水で満たしてください。"
+  }
+ },
+ "guide|v": {
+  "ja": "案内する",
+  "note": "名詞「案内人・ガイド」",
+  "ex": {
+   "en": "A local volunteer ( ) us around the old temple.",
+   "ans": "guided",
+   "ch": [
+    "guided",
+    "told",
+    "spoke",
+    "said"
+   ],
+   "ja": "地元のボランティアが古い寺を案内してくれた。"
+  }
+ },
+ "hang|v": {
+  "ja": "掛ける・つるす",
+  "note": "hang-hung-hung",
+  "ex": {
+   "en": "Let's ( ) the calendar on the wall next to the door.",
+   "ans": "hang",
+   "ch": [
+    "hang",
+    "kick",
+    "laugh",
+    "smile"
+   ],
+   "ja": "ドアの横の壁にカレンダーを掛けよう。"
+  }
+ },
+ "hit|v": {
+  "ja": "打つ・ぶつかる",
+  "note": "hit-hit-hit",
+  "ex": {
+   "en": "The ball ( ) the window and broke it.",
+   "ans": "hit",
+   "ch": [
+    "hit",
+    "threw",
+    "kicked",
+    "caught"
+   ],
+   "ja": "ボールが窓に当たって割れた。"
+  }
+ },
+ "kick|v": {
+  "ja": "蹴る",
+  "ex": {
+   "en": "He ( ) the ball with his left foot and scored a goal.",
+   "ans": "kicked",
+   "ch": [
+    "kicked",
+    "threw",
+    "caught",
+    "held"
+   ],
+   "ja": "彼は左足でボールを蹴ってゴールを決めた。"
+  }
+ },
+ "kill|v": {
+  "ja": "殺す",
+  "note": "be killed in 〜「〜（事故など）で死ぬ」",
+  "ex": {
+   "en": "This spray can ( ) the insects in your garden.",
+   "ans": "kill",
+   "ch": [
+    "kill",
+    "die",
+    "fall",
+    "sleep"
+   ],
+   "ja": "このスプレーで庭の虫を殺すことができる。"
+  }
+ },
+ "paint|v": {
+  "ja": "塗る・描く",
+  "note": "名詞painting「絵画」／painter「画家」",
+  "ex": {
+   "en": "We ( ) the fence white last weekend.",
+   "ans": "painted",
+   "ch": [
+    "painted",
+    "drew",
+    "wrote",
+    "said"
+   ],
+   "ja": "先週末、私たちはフェンスを白く塗った。"
+  }
+ },
+ "point|v": {
+  "ja": "指さす",
+  "note": "point at / to 〜",
+  "ex": {
+   "en": "It's rude to ( ) at people with your finger.",
+   "ans": "point",
+   "ch": [
+    "point",
+    "arrive",
+    "hurry",
+    "push"
+   ],
+   "ja": "指で人を指さすのは失礼だ。"
+  }
+ },
+ "pull|v": {
+  "ja": "引く",
+  "note": "反意語push「押す」",
+  "ex": {
+   "en": "You need to ( ) this door, not push it.",
+   "ans": "pull",
+   "ch": [
+    "pull",
+    "kick",
+    "wear",
+    "hang"
+   ],
+   "ja": "このドアは押すのではなく引く必要がある。"
+  }
+ },
+ "push|v": {
+  "ja": "押す",
+  "note": "反意語pull「引く」",
+  "ex": {
+   "en": "Please ( ) the button to call the elevator.",
+   "ans": "push",
+   "ch": [
+    "push",
+    "kick",
+    "catch",
+    "wear"
+   ],
+   "ja": "エレベーターを呼ぶにはボタンを押してください。"
+  }
+ },
+ "report|v": {
+  "ja": "報告する・報道する",
+  "note": "名詞reporter「記者」",
+  "ex": {
+   "en": "The reporter ( ) on the forest fire from the scene.",
+   "ans": "reported",
+   "ch": [
+    "reported",
+    "told",
+    "said",
+    "explained"
+   ],
+   "ja": "記者は現場から森林火災について報道した。"
+  }
+ },
+ "ring|v": {
+  "ja": "鳴る",
+  "note": "ring-rang-rung",
+  "ex": {
+   "en": "My phone ( ) during the class, and the teacher got angry.",
+   "ans": "rang",
+   "ch": [
+    "rang",
+    "hit",
+    "sang",
+    "spoke"
+   ],
+   "ja": "授業中に私の電話が鳴り、先生が怒った。"
+  }
+ },
+ "shout|v": {
+  "ja": "叫ぶ",
+  "note": "shout at 〜「〜に向かって叫ぶ」",
+  "ex": {
+   "en": "The coach ( ) at the players to run faster.",
+   "ans": "shouted",
+   "ch": [
+    "shouted",
+    "smiled",
+    "laughed",
+    "arrived"
+   ],
+   "ja": "コーチは選手たちにもっと速く走れと叫んだ。"
+  }
+ },
+ "smell|v": {
+  "ja": "においがする",
+  "note": "smell＋形容詞「〜なにおいがする」",
+  "ex": {
+   "en": "This soup ( ) really good. What did you put in it?",
+   "ans": "smells",
+   "ch": [
+    "smells",
+    "eats",
+    "cooks",
+    "makes"
+   ],
+   "ja": "このスープはとてもいいにおいがする。何を入れたの？"
+  }
+ },
+ "steal|v": {
+  "ja": "盗む",
+  "note": "steal＋物／rob＋人 of 物",
+  "ex": {
+   "en": "Someone ( ) my bike from the station parking lot.",
+   "ans": "stole",
+   "ch": [
+    "stole",
+    "robbed",
+    "kept",
+    "held"
+   ],
+   "ja": "誰かが駅の駐輪場から私の自転車を盗んだ。"
+  }
+ },
+ "wave|v": {
+  "ja": "手を振る",
+  "note": "wave goodbye「手を振って別れを告げる」",
+  "ex": {
+   "en": "The children ( ) goodbye to their grandparents at the station.",
+   "ans": "waved",
+   "ch": [
+    "waved",
+    "told",
+    "talked",
+    "spoke"
+   ],
+   "ja": "子どもたちは駅で祖父母に手を振って別れを告げた。"
+  }
+ },
+ "welcome|v": {
+  "ja": "歓迎する",
+  "note": "Welcome to 〜.「〜へようこそ」",
+  "ex": {
+   "en": "The whole village came out to ( ) the new teacher.",
+   "ans": "welcome",
+   "ch": [
+    "welcome",
+    "hurry",
+    "arrive",
+    "smile"
+   ],
+   "ja": "村中の人が新しい先生を歓迎するために出てきた。"
+  }
+ },
+ "accident|n": {
+  "ja": "事故",
+  "note": "by accident「偶然に」",
+  "ex": {
+   "en": "Three people were hurt in a car ( ) on the highway last night.",
+   "ans": "accident",
+   "ch": [
+    "accident",
+    "event",
+    "festival",
+    "trip"
+   ],
+   "ja": "昨夜、高速道路の自動車事故で3人がけがをした。"
+  }
+ },
+ "activity|n": {
+  "ja": "活動",
+  "note": "複数形activities",
+  "ex": {
+   "en": "Club ( ) after school are a good way to make friends.",
+   "ans": "activities",
+   "ch": [
+    "activities",
+    "accidents",
+    "problems",
+    "examples"
+   ],
+   "ja": "放課後の部活動は友達を作るよい方法だ。"
+  }
+ },
+ "airport|n": {
+  "ja": "空港",
+  "ex": {
+   "en": "We took a bus to the ( ) to catch an early flight.",
+   "ans": "airport",
+   "ch": [
+    "airport",
+    "museum",
+    "castle",
+    "beach"
+   ],
+   "ja": "私たちは早朝の便に乗るためにバスで空港へ行った。"
+  }
+ },
+ "area|n": {
+  "ja": "地域・区域",
+  "ex": {
+   "en": "This ( ) of the city is famous for its old wooden houses.",
+   "ans": "area",
+   "ch": [
+    "area",
+    "size",
+    "shape",
+    "century"
+   ],
+   "ja": "市のこの地域は古い木造の家で有名だ。"
+  }
+ },
+ "art|n": {
+  "ja": "芸術・美術",
+  "note": "artist「芸術家」",
+  "ex": {
+   "en": "She wants to study ( ) at a school in Paris.",
+   "ans": "art",
+   "ch": [
+    "art",
+    "artist",
+    "museum",
+    "theater"
+   ],
+   "ja": "彼女はパリの学校で美術を学びたいと思っている。"
+  }
+ },
+ "beach|n": {
+  "ja": "浜辺",
+  "ex": {
+   "en": "The kids built a sandcastle on the ( ).",
+   "ans": "beach",
+   "ch": [
+    "beach",
+    "forest",
+    "bridge",
+    "floor"
+   ],
+   "ja": "子どもたちは浜辺で砂の城を作った。"
+  }
+ },
+ "building|n": {
+  "ja": "建物",
+  "note": "動詞build「建てる」",
+  "ex": {
+   "en": "The tallest ( ) in our city has sixty floors.",
+   "ans": "building",
+   "ch": [
+    "building",
+    "island",
+    "village",
+    "forest"
+   ],
+   "ja": "私たちの市でいちばん高い建物は60階建てだ。"
+  }
+ },
+ "century|n": {
+  "ja": "世紀",
+  "note": "in the 21st century「21世紀に」",
+  "ex": {
+   "en": "This temple was built in the 8th ( ).",
+   "ans": "century",
+   "ch": [
+    "century",
+    "season",
+    "schedule",
+    "weekend"
+   ],
+   "ja": "この寺は8世紀に建てられた。"
+  }
+ },
+ "chance|n": {
+  "ja": "機会",
+  "note": "have a chance to do「〜する機会がある」",
+  "ex": {
+   "en": "I had a ( ) to talk with a famous soccer player.",
+   "ans": "chance",
+   "ch": [
+    "chance",
+    "reason",
+    "result",
+    "mistake"
+   ],
+   "ja": "私は有名なサッカー選手と話す機会があった。"
+  }
+ },
+ "change|n": {
+  "ja": "変化・おつり",
+  "note": "「おつり・小銭」の意味では不可算",
+  "ex": {
+   "en": "Here is your ( ). Thank you for shopping with us.",
+   "ans": "change",
+   "ch": [
+    "change",
+    "chance",
+    "peace",
+    "success"
+   ],
+   "ja": "おつりです。お買い上げありがとうございます。"
+  }
+ },
+ "company|n": {
+  "ja": "会社・仲間",
+  "note": "「同席・一緒にいること」の意味もある",
+  "ex": {
+   "en": "My father works for a computer ( ) in Tokyo.",
+   "ans": "company",
+   "ch": [
+    "company",
+    "hobby",
+    "island",
+    "peace"
+   ],
+   "ja": "父は東京のコンピューター会社に勤めている。"
+  }
+ },
+ "contest|n": {
+  "ja": "コンテスト",
+  "ex": {
+   "en": "Mika won first prize in the speech ( ).",
+   "ans": "contest",
+   "ch": [
+    "contest",
+    "lesson",
+    "meal",
+    "weekend"
+   ],
+   "ja": "ミカはスピーチコンテストで1位を取った。"
+  }
+ },
+ "country|n": {
+  "ja": "国・田舎",
+  "note": "the country「田舎」",
+  "ex": {
+   "en": "Canada is a large ( ) with many lakes.",
+   "ans": "country",
+   "ch": [
+    "country",
+    "dictionary",
+    "newspaper",
+    "hobby"
+   ],
+   "ja": "カナダは湖の多い大きな国だ。"
+  }
+ },
+ "dictionary|n": {
+  "ja": "辞書",
+  "note": "look up「（辞書で）調べる」",
+  "ex": {
+   "en": "Look up the word in your ( ) if you don't know it.",
+   "ans": "dictionary",
+   "ch": [
+    "dictionary",
+    "uniform",
+    "pocket",
+    "bottle"
+   ],
+   "ja": "その単語を知らなければ辞書で調べなさい。"
+  }
+ },
+ "dream|n": {
+  "ja": "夢",
+  "note": "動詞dream of 〜「〜を夢見る」",
+  "ex": {
+   "en": "My ( ) is to become a doctor and help sick people.",
+   "ans": "dream",
+   "ch": [
+    "dream",
+    "hobby",
+    "health",
+    "peace"
+   ],
+   "ja": "私の夢は医者になって病気の人を助けることだ。"
+  }
+ },
+ "earth|n": {
+  "ja": "地球",
+  "note": "ふつう the earth",
+  "ex": {
+   "en": "The ( ) goes around the sun once a year.",
+   "ans": "earth",
+   "ch": [
+    "earth",
+    "ocean",
+    "island",
+    "forest"
+   ],
+   "ja": "地球は1年に1回太陽の周りを回る。"
+  }
+ },
+ "event|n": {
+  "ja": "行事・出来事",
+  "ex": {
+   "en": "The school festival is the biggest ( ) of the year for us.",
+   "ans": "event",
+   "ch": [
+    "event",
+    "accident",
+    "reason",
+    "size"
+   ],
+   "ja": "文化祭は私たちにとって1年で最大の行事だ。"
+  }
+ },
+ "exam|n": {
+  "ja": "試験",
+  "note": "examinationの短縮形",
+  "ex": {
+   "en": "I have to study hard for the math ( ) next Monday.",
+   "ans": "exam",
+   "ch": [
+    "exam",
+    "meal",
+    "peace",
+    "prize"
+   ],
+   "ja": "来週の月曜日の数学の試験に向けて一生懸命勉強しなければならない。"
+  }
+ },
+ "example|n": {
+  "ja": "例",
+  "note": "for example「たとえば」",
+  "ex": {
+   "en": "Can you give me an ( ) of a word that has two meanings?",
+   "ans": "example",
+   "ch": [
+    "example",
+    "opinion",
+    "adult",
+    "address"
+   ],
+   "ja": "2つの意味を持つ単語の例を挙げてくれますか。"
+  }
+ },
+ "festival|n": {
+  "ja": "祭り",
+  "ex": {
+   "en": "People wear yukata at the summer ( ) in our town.",
+   "ans": "festival",
+   "ch": [
+    "festival",
+    "meeting",
+    "accident",
+    "exam"
+   ],
+   "ja": "私たちの町の夏祭りでは人々が浴衣を着る。"
+  }
+ },
+ "fire|n": {
+  "ja": "火・火事",
+  "note": "catch fire「火がつく」",
+  "ex": {
+   "en": "A ( ) broke out in the kitchen, but no one was hurt.",
+   "ans": "fire",
+   "ch": [
+    "fire",
+    "peace",
+    "prize",
+    "dream"
+   ],
+   "ja": "台所で火事が起きたが、けが人はいなかった。"
+  }
+ },
+ "floor|n": {
+  "ja": "床・階",
+  "note": "on the 〜 floor「〜階に」",
+  "ex": {
+   "en": "The shoe shop is on the fifth ( ) of this department store.",
+   "ans": "floor",
+   "ch": [
+    "floor",
+    "step",
+    "side",
+    "size"
+   ],
+   "ja": "靴売り場はこのデパートの5階にある。"
+  }
+ },
+ "forest|n": {
+  "ja": "森",
+  "ex": {
+   "en": "Many wild animals live deep in the ( ).",
+   "ans": "forest",
+   "ch": [
+    "forest",
+    "office",
+    "lesson",
+    "message"
+   ],
+   "ja": "多くの野生動物が森の奥深くに住んでいる。"
+  }
+ },
+ "fun|n": {
+  "ja": "楽しみ",
+  "note": "have fun「楽しむ」／funnyは「おかしい」",
+  "ex": {
+   "en": "We had a lot of ( ) at the camping trip.",
+   "ans": "fun",
+   "ch": [
+    "fun",
+    "game",
+    "trip",
+    "kind"
+   ],
+   "ja": "キャンプ旅行はとても楽しかった。"
+  }
+ },
+ "future|n": {
+  "ja": "未来",
+  "note": "in the future「将来」",
+  "ex": {
+   "en": "Nobody knows what will happen in the ( ).",
+   "ans": "future",
+   "ch": [
+    "future",
+    "past",
+    "century",
+    "address"
+   ],
+   "ja": "将来何が起こるかは誰にもわからない。"
+  }
+ },
+ "gift|n": {
+  "ja": "贈り物・才能",
+  "note": "presentとほぼ同意",
+  "ex": {
+   "en": "This watch was a ( ) from my grandfather.",
+   "ans": "gift",
+   "ch": [
+    "gift",
+    "letter",
+    "ticket",
+    "message"
+   ],
+   "ja": "この腕時計は祖父からの贈り物だった。"
+  }
+ },
+ "goal|n": {
+  "ja": "目標・ゴール",
+  "note": "reach one's goal「目標を達成する」",
+  "ex": {
+   "en": "My ( ) this year is to read fifty books.",
+   "ans": "goal",
+   "ch": [
+    "goal",
+    "health",
+    "size",
+    "peace"
+   ],
+   "ja": "今年の私の目標は本を50冊読むことだ。"
+  }
+ },
+ "health|n": {
+  "ja": "健康",
+  "note": "形容詞healthy「健康な」",
+  "ex": {
+   "en": "Eating too much sugar is bad for your ( ).",
+   "ans": "health",
+   "ch": [
+    "health",
+    "peace",
+    "hobby",
+    "art"
+   ],
+   "ja": "砂糖をとりすぎるのは健康に悪い。"
+  }
+ },
+ "hobby|n": {
+  "ja": "趣味",
+  "note": "複数形hobbies",
+  "ex": {
+   "en": "My ( ) is collecting old coins from different countries.",
+   "ans": "hobby",
+   "ch": [
+    "hobby",
+    "health",
+    "peace",
+    "earth"
+   ],
+   "ja": "私の趣味はいろいろな国の古い硬貨を集めることだ。"
+  }
+ },
+ "information|n": {
+  "ja": "情報",
+  "note": "不可算（an / 複数形にしない）",
+  "ex": {
+   "en": "You can find more ( ) about the tour on our website.",
+   "ans": "information",
+   "ch": [
+    "information",
+    "example",
+    "opinion",
+    "mistake"
+   ],
+   "ja": "ツアーについての詳しい情報は当社のウェブサイトで見られます。"
+  }
+ },
+ "island|n": {
+  "ja": "島",
+  "note": "sは発音しない",
+  "ex": {
+   "en": "Okinawa has many beautiful ( ) with white beaches.",
+   "ans": "islands",
+   "ch": [
+    "islands",
+    "buildings",
+    "offices",
+    "letters"
+   ],
+   "ja": "沖縄には白い砂浜のある美しい島がたくさんある。"
+  }
+ },
+ "kind|n": {
+  "ja": "種類",
+  "note": "a kind of 〜「一種の〜」",
+  "ex": {
+   "en": "What ( ) of music do you like?",
+   "ans": "kind",
+   "ch": [
+    "kind",
+    "size",
+    "part",
+    "side"
+   ],
+   "ja": "どんな種類の音楽が好きですか。"
+  }
+ },
+ "language|n": {
+  "ja": "言語",
+  "ex": {
+   "en": "English is spoken as a first ( ) in many countries.",
+   "ans": "language",
+   "ch": [
+    "language",
+    "letter",
+    "lesson",
+    "message"
+   ],
+   "ja": "英語は多くの国で第一言語として話されている。"
+  }
+ },
+ "lesson|n": {
+  "ja": "授業・教訓",
+  "note": "take lessons「レッスンを受ける」",
+  "ex": {
+   "en": "I take piano ( ) every Saturday morning near my house.",
+   "ans": "lessons",
+   "ch": [
+    "lessons",
+    "letters",
+    "rules",
+    "meals"
+   ],
+   "ja": "私は毎週土曜日の朝、家の近くでピアノのレッスンを受けている。"
+  }
+ },
+ "letter|n": {
+  "ja": "手紙・文字",
+  "note": "capital letter「大文字」",
+  "ex": {
+   "en": "I wrote a thank-you ( ) to my host family.",
+   "ans": "letter",
+   "ch": [
+    "letter",
+    "rule",
+    "size",
+    "side"
+   ],
+   "ja": "私はホストファミリーにお礼の手紙を書いた。"
+  }
+ },
+ "life|n": {
+  "ja": "生活・生命",
+  "note": "複数形lives",
+  "ex": {
+   "en": "City ( ) is busy, but it is convenient.",
+   "ans": "life",
+   "ch": [
+    "life",
+    "rule",
+    "size",
+    "art"
+   ],
+   "ja": "都会の生活は忙しいが便利だ。"
+  }
+ },
+ "magazine|n": {
+  "ja": "雑誌",
+  "ex": {
+   "en": "I read a fashion ( ) while waiting at the dentist's.",
+   "ans": "magazine",
+   "ch": [
+    "magazine",
+    "bottle",
+    "pocket",
+    "castle"
+   ],
+   "ja": "歯医者で待っている間にファッション雑誌を読んだ。"
+  }
+ },
+ "meal|n": {
+  "ja": "食事",
+  "ex": {
+   "en": "We should eat three ( ) a day.",
+   "ans": "meals",
+   "ch": [
+    "meals",
+    "letters",
+    "rules",
+    "steps"
+   ],
+   "ja": "1日3回食事をとるべきだ。"
+  }
+ },
+ "member|n": {
+  "ja": "一員・メンバー",
+  "note": "a member of 〜「〜の一員」",
+  "ex": {
+   "en": "Ken is a ( ) of the baseball team.",
+   "ans": "member",
+   "ch": [
+    "member",
+    "guest",
+    "tourist",
+    "citizen"
+   ],
+   "ja": "ケンは野球部の一員だ。"
+  }
+ },
+ "message|n": {
+  "ja": "伝言",
+  "note": "leave a message「伝言を残す」",
+  "ex": {
+   "en": "She isn't here now. Can I take a ( )?",
+   "ans": "message",
+   "ch": [
+    "message",
+    "rule",
+    "size",
+    "gift"
+   ],
+   "ja": "彼女は今ここにいません。ご伝言を承りましょうか。"
+  }
+ },
+ "mistake|n": {
+  "ja": "誤り",
+  "note": "make a mistake「間違える」",
+  "ex": {
+   "en": "Don't be afraid of making ( ) when you speak English.",
+   "ans": "mistakes",
+   "ch": [
+    "mistakes",
+    "rules",
+    "prizes",
+    "steps"
+   ],
+   "ja": "英語を話すときに間違えることを恐れてはいけない。"
+  }
+ },
+ "museum|n": {
+  "ja": "博物館・美術館",
+  "note": "発音[mjuːzíːəm]",
+  "ex": {
+   "en": "We saw dinosaur bones at the science ( ).",
+   "ans": "museum",
+   "ch": [
+    "museum",
+    "theater",
+    "restaurant",
+    "airport"
+   ],
+   "ja": "私たちは科学博物館で恐竜の骨を見た。"
+  }
+ },
+ "newspaper|n": {
+  "ja": "新聞",
+  "ex": {
+   "en": "My grandfather reads the ( ) every morning with his coffee.",
+   "ans": "newspaper",
+   "ch": [
+    "newspaper",
+    "uniform",
+    "bottle",
+    "ticket"
+   ],
+   "ja": "祖父は毎朝コーヒーを飲みながら新聞を読む。"
+  }
+ },
+ "office|n": {
+  "ja": "事務所・会社",
+  "ex": {
+   "en": "My mother goes to her ( ) by train.",
+   "ans": "office",
+   "ch": [
+    "office",
+    "country",
+    "forest",
+    "ocean"
+   ],
+   "ja": "母は電車で会社に行く。"
+  }
+ },
+ "opinion|n": {
+  "ja": "意見",
+  "note": "in my opinion「私の意見では」",
+  "ex": {
+   "en": "In my ( ), we should use less plastic.",
+   "ans": "opinion",
+   "ch": [
+    "opinion",
+    "idea",
+    "reason",
+    "example"
+   ],
+   "ja": "私の意見では、プラスチックの使用を減らすべきだ。"
+  }
+ },
+ "part|n": {
+  "ja": "部分",
+  "note": "take part in 〜「〜に参加する」",
+  "ex": {
+   "en": "Which ( ) of the movie did you like best?",
+   "ans": "part",
+   "ch": [
+    "part",
+    "size",
+    "kind",
+    "shape"
+   ],
+   "ja": "その映画のどの部分がいちばん好きでしたか。"
+  }
+ },
+ "peace|n": {
+  "ja": "平和",
+  "note": "同音語piece「1切れ」",
+  "ex": {
+   "en": "Everyone wants to live in ( ) without war.",
+   "ans": "peace",
+   "ch": [
+    "peace",
+    "piece",
+    "fire",
+    "noise"
+   ],
+   "ja": "誰もが戦争のない平和の中で暮らしたいと思っている。"
+  }
+ },
+ "plane|n": {
+  "ja": "飛行機",
+  "note": "by plane「飛行機で」（無冠詞）",
+  "ex": {
+   "en": "We flew to Hokkaido by ( ) for our winter vacation.",
+   "ans": "plane",
+   "ch": [
+    "plane",
+    "ticket",
+    "gate",
+    "airport"
+   ],
+   "ja": "私たちは冬休みに飛行機で北海道へ行った。"
+  }
+ },
+ "player|n": {
+  "ja": "選手",
+  "ex": {
+   "en": "He is one of the best tennis ( ) in Japan.",
+   "ans": "players",
+   "ch": [
+    "players",
+    "games",
+    "rules",
+    "prizes"
+   ],
+   "ja": "彼は日本で最も優れたテニス選手の1人だ。"
+  }
+ },
+ "police|n": {
+  "ja": "警察",
+  "note": "the policeは複数扱い",
+  "ex": {
+   "en": "Call the ( ) if you see something strange.",
+   "ans": "police",
+   "ch": [
+    "police",
+    "island",
+    "forest",
+    "bridge"
+   ],
+   "ja": "何か怪しいものを見たら警察を呼びなさい。"
+  }
+ },
+ "prize|n": {
+  "ja": "賞",
+  "note": "win first prize「1等賞を取る」",
+  "ex": {
+   "en": "She got first ( ) in the art contest.",
+   "ans": "prize",
+   "ch": [
+    "prize",
+    "peace",
+    "rule",
+    "size"
+   ],
+   "ja": "彼女は美術コンクールで1等賞を取った。"
+  }
+ },
+ "problem|n": {
+  "ja": "問題",
+  "note": "No problem.「いいですよ・どういたしまして」",
+  "ex": {
+   "en": "Air pollution is a serious ( ) in many big cities.",
+   "ans": "problem",
+   "ch": [
+    "problem",
+    "chance",
+    "hobby",
+    "prize"
+   ],
+   "ja": "大気汚染は多くの大都市で深刻な問題だ。"
+  }
+ },
+ "program|n": {
+  "ja": "番組・計画",
+  "ex": {
+   "en": "My favorite TV ( ) starts at eight.",
+   "ans": "program",
+   "ch": [
+    "program",
+    "magazine",
+    "ticket",
+    "poster"
+   ],
+   "ja": "私の大好きなテレビ番組は8時に始まる。"
+  }
+ },
+ "reason|n": {
+  "ja": "理由",
+  "note": "the reason why 〜「〜する理由」",
+  "ex": {
+   "en": "Tell me the ( ) why you were late.",
+   "ans": "reason",
+   "ch": [
+    "reason",
+    "result",
+    "example",
+    "rule"
+   ],
+   "ja": "遅れた理由を教えて。"
+  }
+ },
+ "restaurant|n": {
+  "ja": "レストラン",
+  "ex": {
+   "en": "Let's have dinner at the Italian ( ) near the park.",
+   "ans": "restaurant",
+   "ch": [
+    "restaurant",
+    "museum",
+    "hospital",
+    "theater"
+   ],
+   "ja": "公園の近くのイタリアンレストランで夕食を食べよう。"
+  }
+ },
+ "result|n": {
+  "ja": "結果",
+  "note": "as a result「その結果」",
+  "ex": {
+   "en": "The ( ) of the test will be announced next week.",
+   "ans": "results",
+   "ch": [
+    "results",
+    "reasons",
+    "examples",
+    "rules"
+   ],
+   "ja": "テストの結果は来週発表される。"
+  }
+ },
+ "rule|n": {
+  "ja": "規則",
+  "note": "follow the rules「規則に従う」",
+  "ex": {
+   "en": "All students must follow the school ( ) about phones.",
+   "ans": "rules",
+   "ch": [
+    "rules",
+    "prizes",
+    "islands",
+    "meals"
+   ],
+   "ja": "すべての生徒は携帯電話に関する校則に従わなければならない。"
+  }
+ },
+ "schedule|n": {
+  "ja": "予定表",
+  "ex": {
+   "en": "Let me check my ( ) to see if I'm free on Friday.",
+   "ans": "schedule",
+   "ch": [
+    "schedule",
+    "dictionary",
+    "bottle",
+    "uniform"
+   ],
+   "ja": "金曜日に空いているか予定表を確認させて。"
+  }
+ },
+ "science|n": {
+  "ja": "科学・理科",
+  "note": "scientist「科学者」",
+  "ex": {
+   "en": "I'm interested in ( ), especially space and stars.",
+   "ans": "science",
+   "ch": [
+    "science",
+    "peace",
+    "health",
+    "business"
+   ],
+   "ja": "私は科学、特に宇宙や星に興味がある。"
+  }
+ },
+ "season|n": {
+  "ja": "季節",
+  "ex": {
+   "en": "Which ( ) do you like best, spring or autumn?",
+   "ans": "season",
+   "ch": [
+    "season",
+    "century",
+    "area",
+    "weekend"
+   ],
+   "ja": "春と秋、どちらの季節がいちばん好きですか。"
+  }
+ },
+ "speech|n": {
+  "ja": "演説・スピーチ",
+  "note": "make / give a speech「スピーチをする」",
+  "ex": {
+   "en": "He gave a ( ) about the environment in front of the whole school.",
+   "ans": "speech",
+   "ch": [
+    "speech",
+    "letter",
+    "rule",
+    "mistake"
+   ],
+   "ja": "彼は全校生徒の前で環境についてスピーチをした。"
+  }
+ },
+ "story|n": {
+  "ja": "物語・（建物の）階",
+  "note": "「階」の意味もある（英storey）",
+  "ex": {
+   "en": "My grandmother told me a scary ( ) about a ghost.",
+   "ans": "story",
+   "ch": [
+    "story",
+    "letter",
+    "size",
+    "rule"
+   ],
+   "ja": "祖母は幽霊についての怖い話をしてくれた。"
+  }
+ },
+ "success|n": {
+  "ja": "成功",
+  "note": "動succeed／形successful",
+  "ex": {
+   "en": "Hard work is the key to ( ).",
+   "ans": "success",
+   "ch": [
+    "success",
+    "size",
+    "side",
+    "shape"
+   ],
+   "ja": "努力が成功のかぎだ。"
+  }
+ },
+ "ticket|n": {
+  "ja": "切符・チケット",
+  "ex": {
+   "en": "I bought two ( ) for the concert online.",
+   "ans": "tickets",
+   "ch": [
+    "tickets",
+    "islands",
+    "villages",
+    "rules"
+   ],
+   "ja": "私はネットでそのコンサートのチケットを2枚買った。"
+  }
+ },
+ "tourist|n": {
+  "ja": "観光客",
+  "note": "tourism「観光業」",
+  "ex": {
+   "en": "Kyoto is full of ( ) from all over the world.",
+   "ans": "tourists",
+   "ch": [
+    "tourists",
+    "forests",
+    "oceans",
+    "bottles"
+   ],
+   "ja": "京都は世界中からの観光客でいっぱいだ。"
+  }
+ },
+ "trip|n": {
+  "ja": "旅行",
+  "note": "travelは不可算名詞（a travelは不可）",
+  "ex": {
+   "en": "We went on a school ( ) to Nara.",
+   "ans": "trip",
+   "ch": [
+    "trip",
+    "travel",
+    "ticket",
+    "plane"
+   ],
+   "ja": "私たちは奈良へ修学旅行に行った。"
+  }
+ },
+ "university|n": {
+  "ja": "大学",
+  "note": "an ではなく a university",
+  "ex": {
+   "en": "My brother studies law at a ( ) in Kyoto.",
+   "ans": "university",
+   "ch": [
+    "university",
+    "castle",
+    "village",
+    "pond"
+   ],
+   "ja": "兄は京都の大学で法律を学んでいる。"
+  }
+ },
+ "vacation|n": {
+  "ja": "休暇",
+  "note": "on vacation「休暇中で」",
+  "ex": {
+   "en": "We are going to visit Hawaii during summer ( ).",
+   "ans": "vacation",
+   "ch": [
+    "vacation",
+    "schedule",
+    "business",
+    "ticket"
+   ],
+   "ja": "私たちは夏休みにハワイを訪れる予定だ。"
+  }
+ },
+ "village|n": {
+  "ja": "村",
+  "ex": {
+   "en": "My grandparents live in a small ( ) in the mountains.",
+   "ans": "village",
+   "ch": [
+    "village",
+    "office",
+    "museum",
+    "airport"
+   ],
+   "ja": "祖父母は山あいの小さな村に住んでいる。"
+  }
+ },
+ "volunteer|n": {
+  "ja": "ボランティア",
+  "note": "動詞「進んで申し出る」",
+  "ex": {
+   "en": "Many ( ) helped clean the beach after the storm.",
+   "ans": "volunteers",
+   "ch": [
+    "volunteers",
+    "islands",
+    "offices",
+    "letters"
+   ],
+   "ja": "嵐の後、多くのボランティアが浜辺の掃除を手伝った。"
+  }
+ },
+ "war|n": {
+  "ja": "戦争",
+  "note": "反意語peace「平和」",
+  "ex": {
+   "en": "Many people lost their homes during the ( ).",
+   "ans": "war",
+   "ch": [
+    "war",
+    "peace",
+    "success",
+    "hobby"
+   ],
+   "ja": "戦争中、多くの人々が家を失った。"
+  }
+ },
+ "weekend|n": {
+  "ja": "週末",
+  "note": "on weekends「毎週末に」",
+  "ex": {
+   "en": "What are you going to do this ( )?",
+   "ans": "weekend",
+   "ch": [
+    "weekend",
+    "century",
+    "address",
+    "area"
+   ],
+   "ja": "この週末は何をする予定ですか。"
+  }
+ },
+ "address|n": {
+  "ja": "住所・演説",
+  "note": "動詞「話しかける・取り組む」",
+  "ex": {
+   "en": "Please write your name and ( ) on this form.",
+   "ans": "address",
+   "ch": [
+    "address",
+    "opinion",
+    "peace",
+    "health"
+   ],
+   "ja": "この用紙に名前と住所を書いてください。"
+  }
+ },
+ "adult|n": {
+  "ja": "大人",
+  "note": "反意語child",
+  "ex": {
+   "en": "Children under twelve must come with an ( ).",
+   "ans": "adult",
+   "ch": [
+    "adult",
+    "insect",
+    "island",
+    "area"
+   ],
+   "ja": "12歳未満の子どもは大人と一緒に来なければならない。"
+  }
+ },
+ "adventure|n": {
+  "ja": "冒険",
+  "ex": {
+   "en": "The boy read a book about a great ( ) in the jungle.",
+   "ans": "adventure",
+   "ch": [
+    "adventure",
+    "opinion",
+    "address",
+    "office"
+   ],
+   "ja": "その男の子はジャングルでの大冒険についての本を読んだ。"
+  }
+ },
+ "artist|n": {
+  "ja": "芸術家",
+  "note": "art「芸術」",
+  "ex": {
+   "en": "Picasso is a famous ( ) from Spain.",
+   "ans": "artist",
+   "ch": [
+    "artist",
+    "art",
+    "museum",
+    "island"
+   ],
+   "ja": "ピカソはスペイン出身の有名な芸術家だ。"
+  }
+ },
+ "band|n": {
+  "ja": "楽団・バンド",
+  "ex": {
+   "en": "My brother plays the guitar in a rock ( ).",
+   "ans": "band",
+   "ch": [
+    "band",
+    "castle",
+    "shelf",
+    "pond"
+   ],
+   "ja": "兄はロックバンドでギターを弾いている。"
+  }
+ },
+ "bottle|n": {
+  "ja": "びん",
+  "note": "a bottle of water「水1本」",
+  "ex": {
+   "en": "Don't forget to bring a ( ) of water on the hike.",
+   "ans": "bottle",
+   "ch": [
+    "bottle",
+    "shelf",
+    "pocket",
+    "hole"
+   ],
+   "ja": "ハイキングに水を1本持ってくるのを忘れないで。"
+  }
+ },
+ "bridge|n": {
+  "ja": "橋",
+  "ex": {
+   "en": "A new ( ) was built across the river.",
+   "ans": "bridge",
+   "ch": [
+    "bridge",
+    "castle",
+    "church",
+    "gate"
+   ],
+   "ja": "川に新しい橋がかけられた。"
+  }
+ },
+ "business|n": {
+  "ja": "仕事・商売",
+  "note": "on business「仕事で」",
+  "ex": {
+   "en": "My uncle started his own ( ) selling bread.",
+   "ans": "business",
+   "ch": [
+    "business",
+    "cousin",
+    "dentist",
+    "castle"
+   ],
+   "ja": "おじはパンを売る自分の商売を始めた。"
+  }
+ },
+ "cartoon|n": {
+  "ja": "漫画・アニメ",
+  "ex": {
+   "en": "My little sister watches ( ) on TV every morning.",
+   "ans": "cartoons",
+   "ch": [
+    "cartoons",
+    "posters",
+    "castles",
+    "bottles"
+   ],
+   "ja": "妹は毎朝テレビでアニメを見ている。"
+  }
+ },
+ "castle|n": {
+  "ja": "城",
+  "note": "tは発音しない",
+  "ex": {
+   "en": "We visited an old ( ) where a famous samurai lord lived.",
+   "ans": "castle",
+   "ch": [
+    "castle",
+    "bridge",
+    "pond",
+    "gate"
+   ],
+   "ja": "私たちは有名な大名が住んでいた古い城を訪れた。"
+  }
+ },
+ "church|n": {
+  "ja": "教会",
+  "ex": {
+   "en": "They got married in a small ( ) near the lake.",
+   "ans": "church",
+   "ch": [
+    "church",
+    "pond",
+    "shelf",
+    "pocket"
+   ],
+   "ja": "彼らは湖の近くの小さな教会で結婚した。"
+  }
+ },
+ "coach|n": {
+  "ja": "コーチ",
+  "note": "「長距離バス」の意味もある",
+  "ex": {
+   "en": "Our ( ) makes us run ten laps before practice.",
+   "ans": "coach",
+   "ch": [
+    "coach",
+    "dentist",
+    "guest",
+    "writer"
+   ],
+   "ja": "コーチは練習の前に私たちにグラウンドを10周走らせる。"
+  }
+ },
+ "course|n": {
+  "ja": "講座・進路",
+  "note": "of course「もちろん」",
+  "ex": {
+   "en": "I'm taking a cooking ( ) at the community center.",
+   "ans": "course",
+   "ch": [
+    "course",
+    "dish",
+    "castle",
+    "shelf"
+   ],
+   "ja": "私は公民館で料理講座を受けている。"
+  }
+ },
+ "cousin|n": {
+  "ja": "いとこ",
+  "note": "発音[kʌ́zn]",
+  "ex": {
+   "en": "My ( ) is my uncle's daughter, and she lives in Osaka.",
+   "ans": "cousin",
+   "ch": [
+    "cousin",
+    "aunt",
+    "sister",
+    "grandmother"
+   ],
+   "ja": "私のいとこはおじの娘で、大阪に住んでいる。"
+  }
+ },
+ "dentist|n": {
+  "ja": "歯医者",
+  "ex": {
+   "en": "I have a toothache, so I'm going to see the ( ).",
+   "ans": "dentist",
+   "ch": [
+    "dentist",
+    "coach",
+    "writer",
+    "guest"
+   ],
+   "ja": "歯が痛いので歯医者に行くつもりだ。"
+  }
+ },
+ "department|n": {
+  "ja": "売り場・部門",
+  "note": "department store「デパート」",
+  "ex": {
+   "en": "The toy ( ) is on the sixth floor.",
+   "ans": "department",
+   "ch": [
+    "department",
+    "hall",
+    "side",
+    "step"
+   ],
+   "ja": "おもちゃ売り場は6階にある。"
+  }
+ },
+ "dessert|n": {
+  "ja": "デザート",
+  "note": "desert「砂漠」とつづり・発音が違う",
+  "ex": {
+   "en": "We had ice cream for ( ) after the big dinner.",
+   "ans": "dessert",
+   "ch": [
+    "dessert",
+    "desert",
+    "dish",
+    "meal"
+   ],
+   "ja": "私たちはたっぷりの夕食の後、デザートにアイスクリームを食べた。"
+  }
+ },
+ "dish|n": {
+  "ja": "皿・料理",
+  "note": "do the dishes「皿洗いをする」",
+  "ex": {
+   "en": "Sushi is a traditional Japanese ( ) loved around the world.",
+   "ans": "dish",
+   "ch": [
+    "dish",
+    "shelf",
+    "castle",
+    "gate"
+   ],
+   "ja": "すしは世界中で愛されている伝統的な日本料理だ。"
+  }
+ },
+ "exit|n": {
+  "ja": "出口",
+  "note": "反意語entrance「入口」",
+  "ex": {
+   "en": "In case of fire, please use the emergency ( ).",
+   "ans": "exit",
+   "ch": [
+    "exit",
+    "shape",
+    "pocket",
+    "pond"
+   ],
+   "ja": "火事の際は非常口を使ってください。"
+  }
+ },
+ "gate|n": {
+  "ja": "門",
+  "ex": {
+   "en": "Let's meet in front of the school ( ) at eight.",
+   "ans": "gate",
+   "ch": [
+    "gate",
+    "hole",
+    "pocket",
+    "shelf"
+   ],
+   "ja": "8時に校門の前で会おう。"
+  }
+ },
+ "ground|n": {
+  "ja": "地面・運動場",
+  "ex": {
+   "en": "The ripe apple fell from the tree to the ( ).",
+   "ans": "ground",
+   "ch": [
+    "ground",
+    "secret",
+    "size",
+    "shape"
+   ],
+   "ja": "熟したリンゴが木から地面に落ちた。"
+  }
+ },
+ "guest|n": {
+  "ja": "客",
+  "note": "customer「（店の）客」との違い",
+  "ex": {
+   "en": "We have ( ) coming for dinner tonight, so let's clean the house.",
+   "ans": "guests",
+   "ch": [
+    "guests",
+    "insects",
+    "shelves",
+    "holes"
+   ],
+   "ja": "今夜は夕食にお客さんが来るので、家を掃除しよう。"
+  }
+ },
+ "hall|n": {
+  "ja": "ホール・廊下",
+  "note": "city hall「市役所」",
+  "ex": {
+   "en": "The concert will be held in the city ( ).",
+   "ans": "hall",
+   "ch": [
+    "hall",
+    "pond",
+    "pocket",
+    "hole"
+   ],
+   "ja": "コンサートは市民ホールで開かれる。"
+  }
+ },
+ "hero|n": {
+  "ja": "英雄",
+  "note": "複数形heroes",
+  "ex": {
+   "en": "The firefighter became a ( ) after saving the child.",
+   "ans": "hero",
+   "ch": [
+    "hero",
+    "insect",
+    "dentist",
+    "cousin"
+   ],
+   "ja": "その消防士は子どもを救って英雄になった。"
+  }
+ },
+ "insect|n": {
+  "ja": "昆虫",
+  "ex": {
+   "en": "All ( ) have six legs, but spiders have eight.",
+   "ans": "insects",
+   "ch": [
+    "insects",
+    "birds",
+    "fish",
+    "animals"
+   ],
+   "ja": "すべての昆虫は6本脚だが、クモは8本だ。"
+  }
+ },
+ "machine|n": {
+  "ja": "機械",
+  "note": "vending machine「自動販売機」",
+  "ex": {
+   "en": "This ( ) can wash and dry clothes.",
+   "ans": "machine",
+   "ch": [
+    "machine",
+    "musician",
+    "middle",
+    "noise"
+   ],
+   "ja": "この機械は服を洗って乾かすことができる。"
+  }
+ },
+ "medicine|n": {
+  "ja": "薬・医学",
+  "note": "take medicine「薬を飲む」",
+  "ex": {
+   "en": "This ( ) tastes bitter, but it will make your fever go down.",
+   "ans": "medicine",
+   "ch": [
+    "medicine",
+    "pain",
+    "noise",
+    "ocean"
+   ],
+   "ja": "この薬は苦いが、熱を下げてくれるだろう。"
+  }
+ },
+ "meeting|n": {
+  "ja": "会議",
+  "ex": {
+   "en": "The ( ) will start at three in the conference room.",
+   "ans": "meeting",
+   "ch": [
+    "meeting",
+    "noise",
+    "pain",
+    "pocket"
+   ],
+   "ja": "会議は3時に会議室で始まる。"
+  }
+ },
+ "middle|n": {
+  "ja": "真ん中",
+  "note": "in the middle of 〜「〜の真ん中に」",
+  "ex": {
+   "en": "There is a big tree in the ( ) of the park.",
+   "ans": "middle",
+   "ch": [
+    "middle",
+    "side",
+    "size",
+    "shape"
+   ],
+   "ja": "公園の真ん中に大きな木がある。"
+  }
+ },
+ "musician|n": {
+  "ja": "音楽家",
+  "note": "music「音楽」",
+  "ex": {
+   "en": "Mozart was a great ( ) who wrote over 600 works.",
+   "ans": "musician",
+   "ch": [
+    "musician",
+    "music",
+    "insect",
+    "noise"
+   ],
+   "ja": "モーツァルトは600以上の作品を書いた偉大な音楽家だった。"
+  }
+ },
+ "neighbor|n": {
+  "ja": "隣人",
+  "note": "ghは発音しない／英neighbour",
+  "ex": {
+   "en": "Our ( ) next door gave us some apples from his garden.",
+   "ans": "neighbor",
+   "ch": [
+    "neighbor",
+    "citizen",
+    "insect",
+    "uniform"
+   ],
+   "ja": "隣の家の人が庭で採れたリンゴをくれた。"
+  }
+ },
+ "noise|n": {
+  "ja": "騒音・物音",
+  "note": "形容詞noisy「うるさい」",
+  "ex": {
+   "en": "Please don't make any ( ) in the library.",
+   "ans": "noise",
+   "ch": [
+    "noise",
+    "pain",
+    "shape",
+    "size"
+   ],
+   "ja": "図書館では音を立てないでください。"
+  }
+ },
+ "note|n": {
+  "ja": "メモ",
+  "note": "take notes「メモを取る」",
+  "ex": {
+   "en": "I wrote a ( ) on my hand so I wouldn't forget the phone number.",
+   "ans": "note",
+   "ch": [
+    "note",
+    "poster",
+    "report",
+    "secret"
+   ],
+   "ja": "電話番号を忘れないように手にメモを書いた。"
+  }
+ },
+ "ocean|n": {
+  "ja": "大洋・海",
+  "ex": {
+   "en": "Whales are the largest animals in the ( ).",
+   "ans": "ocean",
+   "ch": [
+    "ocean",
+    "pond",
+    "hole",
+    "pocket"
+   ],
+   "ja": "クジラは海で最も大きな動物だ。"
+  }
+ },
+ "pain|n": {
+  "ja": "痛み",
+  "note": "形容詞painful「痛い」",
+  "ex": {
+   "en": "I feel a sharp ( ) in my back.",
+   "ans": "pain",
+   "ch": [
+    "pain",
+    "noise",
+    "shape",
+    "side"
+   ],
+   "ja": "背中に鋭い痛みを感じる。"
+  }
+ },
+ "performance|n": {
+  "ja": "公演・成績",
+  "note": "動詞perform「演じる」",
+  "ex": {
+   "en": "The band's ( ) at the festival was amazing.",
+   "ans": "performance",
+   "ch": [
+    "performance",
+    "middle",
+    "pocket",
+    "pond"
+   ],
+   "ja": "フェスティバルでのそのバンドの演奏はすばらしかった。"
+  }
+ },
+ "poster|n": {
+  "ja": "ポスター",
+  "note": "put up a poster「ポスターを貼る」",
+  "ex": {
+   "en": "The students put up ( ) about the school festival.",
+   "ans": "posters",
+   "ch": [
+    "posters",
+    "shelves",
+    "ponds",
+    "holes"
+   ],
+   "ja": "生徒たちは文化祭のポスターを貼った。"
+  }
+ },
+ "report|n": {
+  "ja": "報告書・レポート",
+  "note": "write a report「レポートを書く」",
+  "ex": {
+   "en": "I have to write a ( ) on global warming by Friday.",
+   "ans": "report",
+   "ch": [
+    "report",
+    "uniform",
+    "pocket",
+    "shelf"
+   ],
+   "ja": "金曜日までに地球温暖化についてのレポートを書かなければならない。"
+  }
+ },
+ "scientist|n": {
+  "ja": "科学者",
+  "ex": {
+   "en": "The ( ) discovered a new kind of frog in the rainforest.",
+   "ans": "scientist",
+   "ch": [
+    "scientist",
+    "uniform",
+    "theater",
+    "pocket"
+   ],
+   "ja": "その科学者は熱帯雨林で新種のカエルを発見した。"
+  }
+ },
+ "secret|n": {
+  "ja": "秘密",
+  "note": "keep a secret「秘密を守る」",
+  "ex": {
+   "en": "Can you keep a ( )? Don't tell anyone.",
+   "ans": "secret",
+   "ch": [
+    "secret",
+    "shape",
+    "size",
+    "step"
+   ],
+   "ja": "秘密を守れる？誰にも言わないでね。"
+  }
+ },
+ "shape|n": {
+  "ja": "形",
+  "note": "in the shape of 〜「〜の形をした」",
+  "ex": {
+   "en": "The cookies are in the ( ) of stars.",
+   "ans": "shape",
+   "ch": [
+    "shape",
+    "side",
+    "size",
+    "stage"
+   ],
+   "ja": "そのクッキーは星の形をしている。"
+  }
+ },
+ "side|n": {
+  "ja": "側・面",
+  "note": "side by side「並んで」",
+  "ex": {
+   "en": "In Japan, cars drive on the left ( ) of the road.",
+   "ans": "side",
+   "ch": [
+    "side",
+    "shape",
+    "size",
+    "stage"
+   ],
+   "ja": "日本では車は道路の左側を走る。"
+  }
+ },
+ "size|n": {
+  "ja": "大きさ・サイズ",
+  "ex": {
+   "en": "Do you have these shoes in a smaller ( )?",
+   "ans": "size",
+   "ch": [
+    "size",
+    "side",
+    "stage",
+    "step"
+   ],
+   "ja": "この靴のもっと小さいサイズはありますか。"
+  }
+ },
+ "stage|n": {
+  "ja": "舞台・段階",
+  "note": "at this stage「この段階で」",
+  "ex": {
+   "en": "The singer came onto the ( ) and the audience cheered.",
+   "ans": "stage",
+   "ch": [
+    "stage",
+    "shape",
+    "size",
+    "secret"
+   ],
+   "ja": "歌手が舞台に上がると観客が歓声を上げた。"
+  }
+ },
+ "step|n": {
+  "ja": "一歩・段階",
+  "note": "step by step「一歩一歩」",
+  "ex": {
+   "en": "Learning basic words is the first ( ) to speaking English.",
+   "ans": "step",
+   "ch": [
+    "step",
+    "shape",
+    "size",
+    "pocket"
+   ],
+   "ja": "基本単語を学ぶことは英語を話すための第一歩だ。"
+  }
+ },
+ "theater|n": {
+  "ja": "劇場",
+  "note": "英theatre",
+  "ex": {
+   "en": "We watched a musical at the ( ) last night.",
+   "ans": "theater",
+   "ch": [
+    "theater",
+    "pocket",
+    "pond",
+    "shelf"
+   ],
+   "ja": "昨夜、劇場でミュージカルを見た。"
+  }
+ },
+ "tour|n": {
+  "ja": "旅行・見学",
+  "note": "guided tour「ガイド付きツアー」",
+  "ex": {
+   "en": "We joined a guided ( ) of the old castle.",
+   "ans": "tour",
+   "ch": [
+    "tour",
+    "uniform",
+    "shelf",
+    "pond"
+   ],
+   "ja": "私たちは古城のガイド付き見学ツアーに参加した。"
+  }
+ },
+ "uniform|n": {
+  "ja": "制服",
+  "ex": {
+   "en": "Our school ( ) is navy blue with a red tie.",
+   "ans": "uniform",
+   "ch": [
+    "uniform",
+    "writer",
+    "citizen",
+    "hole"
+   ],
+   "ja": "私たちの学校の制服は紺色で赤いネクタイがついている。"
+  }
+ },
+ "writer|n": {
+  "ja": "作家",
+  "ex": {
+   "en": "Natsume Soseki is a famous Japanese ( ).",
+   "ans": "writer",
+   "ch": [
+    "writer",
+    "citizen",
+    "uniform",
+    "shelf"
+   ],
+   "ja": "夏目漱石は有名な日本の作家だ。"
+  }
+ },
+ "citizen|n": {
+  "ja": "市民",
+  "ex": {
+   "en": "Every ( ) has the right to vote at eighteen.",
+   "ans": "citizen",
+   "ch": [
+    "citizen",
+    "insect",
+    "pocket",
+    "pond"
+   ],
+   "ja": "すべての市民は18歳で投票する権利を持つ。"
+  }
+ },
+ "hole|n": {
+  "ja": "穴",
+  "ex": {
+   "en": "The dog dug a ( ) in the garden to hide its bone.",
+   "ans": "hole",
+   "ch": [
+    "hole",
+    "shelf",
+    "pocket",
+    "uniform"
+   ],
+   "ja": "犬は骨を隠すために庭に穴を掘った。"
+  }
+ },
+ "pocket|n": {
+  "ja": "ポケット",
+  "ex": {
+   "en": "He put the key in his ( ) and left the room.",
+   "ans": "pocket",
+   "ch": [
+    "pocket",
+    "pond",
+    "shelf",
+    "hole"
+   ],
+   "ja": "彼はかぎをポケットに入れて部屋を出た。"
+  }
+ },
+ "pond|n": {
+  "ja": "池",
+  "ex": {
+   "en": "There are many goldfish in the ( ) in the park.",
+   "ans": "pond",
+   "ch": [
+    "pond",
+    "shelf",
+    "pocket",
+    "uniform"
+   ],
+   "ja": "公園の池にはたくさんの金魚がいる。"
+  }
+ },
+ "post|n": {
+  "ja": "郵便・地位",
+  "note": "post office「郵便局」",
+  "ex": {
+   "en": "He was given an important ( ) in the company.",
+   "ans": "post",
+   "ch": [
+    "post",
+    "pond",
+    "shelf",
+    "hole"
+   ],
+   "ja": "彼は会社で重要な地位を与えられた。"
+  }
+ },
+ "shelf|n": {
+  "ja": "棚",
+  "note": "複数形shelves",
+  "ex": {
+   "en": "Put the books back on the ( ) when you finish reading.",
+   "ans": "shelf",
+   "ch": [
+    "shelf",
+    "pocket",
+    "pond",
+    "hole"
+   ],
+   "ja": "読み終わったら本を棚に戻しなさい。"
+  }
+ },
+ "abroad|adv": {
+  "ja": "外国に・海外で",
+  "note": "副詞なので go abroad（to不要）",
+  "ex": {
+   "en": "My sister wants to study ( ) in Canada after high school.",
+   "ans": "abroad",
+   "ch": [
+    "abroad",
+    "away",
+    "almost",
+    "already"
+   ],
+   "ja": "姉は高校卒業後にカナダに留学したいと思っている。"
+  }
+ },
+ "afraid|adj": {
+  "ja": "恐れて・心配して",
+  "note": "be afraid of 〜「〜を恐れる」",
+  "ex": {
+   "en": "My little brother is ( ) of big dogs.",
+   "ans": "afraid",
+   "ch": [
+    "afraid",
+    "angry",
+    "glad",
+    "lucky"
+   ],
+   "ja": "弟は大きな犬を怖がっている。"
+  }
+ },
+ "almost|adv": {
+  "ja": "ほとんど",
+  "note": "nearlyとほぼ同意",
+  "ex": {
+   "en": "It's ( ) seven. We should leave now.",
+   "ans": "almost",
+   "ch": [
+    "almost",
+    "ever",
+    "yet",
+    "once"
+   ],
+   "ja": "もうすぐ7時だ。もう出発したほうがいい。"
+  }
+ },
+ "alone|adv": {
+  "ja": "一人で",
+  "note": "live alone「一人暮らしをする」",
+  "ex": {
+   "en": "My grandmother lives ( ) in a small house.",
+   "ans": "alone",
+   "ch": [
+    "alone",
+    "almost",
+    "ever",
+    "yet"
+   ],
+   "ja": "祖母は小さな家に一人で住んでいる。"
+  }
+ },
+ "already|adv": {
+  "ja": "すでに",
+  "note": "肯定文で使う（否定・疑問ではyet）",
+  "ex": {
+   "en": "I have ( ) finished my homework, so I can play now.",
+   "ans": "already",
+   "ch": [
+    "already",
+    "yet",
+    "ever",
+    "still"
+   ],
+   "ja": "もう宿題を終えたので、今から遊べる。"
+  }
+ },
+ "angry|adj": {
+  "ja": "怒った",
+  "note": "be angry with 人 / about 事",
+  "ex": {
+   "en": "Mom got ( ) because I broke her favorite cup.",
+   "ans": "angry",
+   "ch": [
+    "angry",
+    "glad",
+    "lucky",
+    "healthy"
+   ],
+   "ja": "私が母のお気に入りのカップを割ったので母は怒った。"
+  }
+ },
+ "another|adj": {
+  "ja": "もう一つの・別の",
+  "note": "another＋単数名詞",
+  "ex": {
+   "en": "This shirt is too small. Can I see ( ) one?",
+   "ans": "another",
+   "ch": [
+    "another",
+    "other",
+    "many",
+    "few"
+   ],
+   "ja": "このシャツは小さすぎます。別のものを見せてもらえますか。"
+  }
+ },
+ "asleep|adj": {
+  "ja": "眠って",
+  "note": "fall asleep「眠り込む」（名詞の前には置かない）",
+  "ex": {
+   "en": "I was so tired that I was ( ) before the movie ended.",
+   "ans": "asleep",
+   "ch": [
+    "asleep",
+    "afraid",
+    "alive",
+    "angry"
+   ],
+   "ja": "とても疲れていたので、映画が終わる前に眠ってしまっていた。"
+  }
+ },
+ "away|adv": {
+  "ja": "離れて",
+  "note": "〜 away from …「…から〜離れて」",
+  "ex": {
+   "en": "The station is five kilometers ( ) from here.",
+   "ans": "away",
+   "ch": [
+    "away",
+    "abroad",
+    "alone",
+    "almost"
+   ],
+   "ja": "駅はここから5キロ離れている。"
+  }
+ },
+ "bright|adj": {
+  "ja": "明るい・賢い",
+  "note": "a bright student「賢い生徒」",
+  "ex": {
+   "en": "The moon is very ( ) tonight, so we don't need a flashlight.",
+   "ans": "bright",
+   "ch": [
+    "bright",
+    "cheap",
+    "crowded",
+    "angry"
+   ],
+   "ja": "今夜は月がとても明るいので懐中電灯はいらない。"
+  }
+ },
+ "careful|adj": {
+  "ja": "注意深い",
+  "note": "副詞carefully",
+  "ex": {
+   "en": "Be ( ) when you cross the street.",
+   "ans": "careful",
+   "ch": [
+    "careful",
+    "carefully",
+    "crowded",
+    "cheap"
+   ],
+   "ja": "通りを渡るときは気をつけなさい。"
+  }
+ },
+ "cheap|adj": {
+  "ja": "安い",
+  "note": "反意語expensive",
+  "ex": {
+   "en": "This bag was really ( ). It was only 500 yen.",
+   "ans": "cheap",
+   "ch": [
+    "cheap",
+    "expensive",
+    "heavy",
+    "dirty"
+   ],
+   "ja": "このかばんは本当に安かった。たった500円だった。"
+  }
+ },
+ "clear|adj": {
+  "ja": "澄んだ・明らかな",
+  "note": "It is clear that 〜「〜は明らかだ」",
+  "ex": {
+   "en": "The water in this lake is so ( ) that you can see the fish.",
+   "ans": "clear",
+   "ch": [
+    "clear",
+    "dirty",
+    "crowded",
+    "cheap"
+   ],
+   "ja": "この湖の水はとても澄んでいて魚が見える。"
+  }
+ },
+ "close|adj": {
+  "ja": "近い・親しい",
+  "note": "close to 〜「〜の近くに」（発音[klóus]）",
+  "ex": {
+   "en": "My house is ( ) to the station, so I walk there.",
+   "ans": "close",
+   "ch": [
+    "close",
+    "far",
+    "different",
+    "careful"
+   ],
+   "ja": "私の家は駅に近いので歩いて行く。"
+  }
+ },
+ "crowded|adj": {
+  "ja": "混雑した",
+  "note": "be crowded with 〜「〜で混雑している」",
+  "ex": {
+   "en": "The train was so ( ) that I couldn't find a seat.",
+   "ans": "crowded",
+   "ch": [
+    "crowded",
+    "empty",
+    "cheap",
+    "bright"
+   ],
+   "ja": "電車がとても混んでいて座る席が見つからなかった。"
+  }
+ },
+ "dangerous|adj": {
+  "ja": "危険な",
+  "note": "名詞danger「危険」",
+  "ex": {
+   "en": "It is ( ) to swim in this river because the water is deep and fast.",
+   "ans": "dangerous",
+   "ch": [
+    "dangerous",
+    "safe",
+    "easy",
+    "glad"
+   ],
+   "ja": "水が深く流れが速いので、この川で泳ぐのは危険だ。"
+  }
+ },
+ "delicious|adj": {
+  "ja": "とてもおいしい",
+  "note": "veryで強めない（really / so は可）",
+  "ex": {
+   "en": "The curry my father made was so ( ) that I ate two plates.",
+   "ans": "delicious",
+   "ch": [
+    "delicious",
+    "boring",
+    "terrible",
+    "heavy"
+   ],
+   "ja": "父が作ったカレーはとてもおいしかったので2皿食べた。"
+  }
+ },
+ "different|adj": {
+  "ja": "異なる",
+  "note": "be different from 〜「〜と異なる」",
+  "ex": {
+   "en": "My opinion is ( ) from yours, but that's okay.",
+   "ans": "different",
+   "ch": [
+    "different",
+    "same",
+    "similar",
+    "own"
+   ],
+   "ja": "私の意見はあなたとは違うけれど、それでかまわない。"
+  }
+ },
+ "difficult|adj": {
+  "ja": "難しい",
+  "note": "名詞difficulty",
+  "ex": {
+   "en": "This question is too ( ) for me to answer.",
+   "ans": "difficult",
+   "ch": [
+    "difficult",
+    "glad",
+    "lucky",
+    "crowded"
+   ],
+   "ja": "この問題は難しすぎて私には答えられない。"
+  }
+ },
+ "dirty|adj": {
+  "ja": "汚い",
+  "note": "反意語clean",
+  "ex": {
+   "en": "Your shoes are ( ). Wash them before you come in.",
+   "ans": "dirty",
+   "ch": [
+    "dirty",
+    "clean",
+    "quiet",
+    "lucky"
+   ],
+   "ja": "靴が汚れているよ。入る前に洗いなさい。"
+  }
+ },
+ "easily|adv": {
+  "ja": "簡単に",
+  "note": "形容詞easy",
+  "ex": {
+   "en": "She ( ) solved the puzzle in a few seconds.",
+   "ans": "easily",
+   "ch": [
+    "easily",
+    "easy",
+    "ever",
+    "yet"
+   ],
+   "ja": "彼女は数秒でそのパズルを簡単に解いた。"
+  }
+ },
+ "enough|adj": {
+  "ja": "十分な",
+  "note": "enough＋名詞／形容詞＋enough to do",
+  "ex": {
+   "en": "We don't have ( ) chairs for all the guests.",
+   "ans": "enough",
+   "ch": [
+    "enough",
+    "much",
+    "another",
+    "every"
+   ],
+   "ja": "お客さん全員の分のいすが足りない。"
+  }
+ },
+ "even|adv": {
+  "ja": "〜でさえ",
+  "note": "比較級の強調「さらに」もある",
+  "ex": {
+   "en": "This game is so easy that ( ) a child can play it.",
+   "ans": "even",
+   "ch": [
+    "even",
+    "ever",
+    "yet",
+    "already"
+   ],
+   "ja": "このゲームはとても簡単なので子どもでさえ遊べる。"
+  }
+ },
+ "ever|adv": {
+  "ja": "今までに",
+  "note": "Have you ever＋過去分詞？",
+  "ex": {
+   "en": "Have you ( ) seen a shooting star?",
+   "ans": "ever",
+   "ch": [
+    "ever",
+    "still",
+    "later",
+    "someday"
+   ],
+   "ja": "今までに流れ星を見たことがありますか。"
+  }
+ },
+ "excited|adj": {
+  "ja": "わくわくした",
+  "note": "人が主語／be excited about 〜",
+  "ex": {
+   "en": "The children were ( ) about the trip to the zoo.",
+   "ans": "excited",
+   "ch": [
+    "excited",
+    "exciting",
+    "interesting",
+    "boring"
+   ],
+   "ja": "子どもたちは動物園への遠足にわくわくしていた。"
+  }
+ },
+ "exciting|adj": {
+  "ja": "わくわくさせる",
+  "note": "物事が主語",
+  "ex": {
+   "en": "The final game was really ( ). Everyone was shouting.",
+   "ans": "exciting",
+   "ch": [
+    "exciting",
+    "excited",
+    "interested",
+    "worried"
+   ],
+   "ja": "決勝戦は本当にわくわくした。みんな叫んでいた。"
+  }
+ },
+ "expensive|adj": {
+  "ja": "高価な",
+  "note": "反意語cheap／price は high・low",
+  "ex": {
+   "en": "This restaurant is too ( ) for students.",
+   "ans": "expensive",
+   "ch": [
+    "expensive",
+    "cheap",
+    "glad",
+    "asleep"
+   ],
+   "ja": "このレストランは学生には高すぎる。"
+  }
+ },
+ "famous|adj": {
+  "ja": "有名な",
+  "note": "be famous for 〜「〜で有名だ」",
+  "ex": {
+   "en": "Kyoto is ( ) for its old temples.",
+   "ans": "famous",
+   "ch": [
+    "famous",
+    "interested",
+    "excited",
+    "afraid"
+   ],
+   "ja": "京都は古い寺で有名だ。"
+  }
+ },
+ "favorite|adj": {
+  "ja": "お気に入りの",
+  "note": "英favourite",
+  "ex": {
+   "en": "What is your ( ) subject at school?",
+   "ans": "favorite",
+   "ch": [
+    "favorite",
+    "heavy",
+    "angry",
+    "afraid"
+   ],
+   "ja": "学校でいちばん好きな教科は何ですか。"
+  }
+ },
+ "finally|adv": {
+  "ja": "ついに",
+  "note": "at lastとほぼ同意",
+  "ex": {
+   "en": "After waiting for two hours, we ( ) got on the roller coaster.",
+   "ans": "finally",
+   "ch": [
+    "finally",
+    "ever",
+    "yet",
+    "once"
+   ],
+   "ja": "2時間待って、私たちはついにジェットコースターに乗れた。"
+  }
+ },
+ "foreign|adj": {
+  "ja": "外国の",
+  "note": "名詞foreigner／gは発音しない",
+  "ex": {
+   "en": "Learning a ( ) language opens up new worlds.",
+   "ans": "foreign",
+   "ch": [
+    "foreign",
+    "asleep",
+    "afraid",
+    "alive"
+   ],
+   "ja": "外国語を学ぶと新しい世界が開ける。"
+  }
+ },
+ "free|adj": {
+  "ja": "自由な・無料の・暇な",
+  "note": "free of charge「無料で」",
+  "ex": {
+   "en": "Admission to the museum is ( ) for children under six.",
+   "ans": "free",
+   "ch": [
+    "free",
+    "busy",
+    "glad",
+    "tired"
+   ],
+   "ja": "その博物館の入館料は6歳未満の子どもは無料だ。"
+  }
+ },
+ "friendly|adj": {
+  "ja": "親しみやすい",
+  "note": "-lyだが形容詞",
+  "ex": {
+   "en": "The people in this town are very ( ) to visitors.",
+   "ans": "friendly",
+   "ch": [
+    "friendly",
+    "afraid",
+    "asleep",
+    "interested"
+   ],
+   "ja": "この町の人々は観光客にとても親切だ。"
+  }
+ },
+ "glad|adj": {
+  "ja": "うれしい",
+  "note": "be glad to do「〜してうれしい」",
+  "ex": {
+   "en": "I'm ( ) to hear that you passed the exam.",
+   "ans": "glad",
+   "ch": [
+    "glad",
+    "tired",
+    "busy",
+    "careful"
+   ],
+   "ja": "あなたが試験に合格したと聞いてうれしい。"
+  }
+ },
+ "healthy|adj": {
+  "ja": "健康な・健康によい",
+  "note": "名詞health",
+  "ex": {
+   "en": "A ( ) breakfast gives you energy for the whole morning.",
+   "ans": "healthy",
+   "ch": [
+    "healthy",
+    "health",
+    "asleep",
+    "afraid"
+   ],
+   "ja": "健康的な朝食は午前中ずっと元気をくれる。"
+  }
+ },
+ "heavy|adj": {
+  "ja": "重い・激しい",
+  "note": "heavy rain「大雨」",
+  "ex": {
+   "en": "This suitcase is too ( ) for me to carry.",
+   "ans": "heavy",
+   "ch": [
+    "heavy",
+    "cheap",
+    "bright",
+    "quiet"
+   ],
+   "ja": "このスーツケースは重すぎて私には運べない。"
+  }
+ },
+ "important|adj": {
+  "ja": "重要な",
+  "note": "名詞importance",
+  "ex": {
+   "en": "It is ( ) to get enough sleep before an exam.",
+   "ans": "important",
+   "ch": [
+    "important",
+    "famous",
+    "crowded",
+    "angry"
+   ],
+   "ja": "試験の前に十分な睡眠をとることは重要だ。"
+  }
+ },
+ "interested|adj": {
+  "ja": "興味がある",
+  "note": "be interested in 〜（人が主語）",
+  "ex": {
+   "en": "Are you ( ) in Japanese history, especially the samurai period?",
+   "ans": "interested",
+   "ch": [
+    "interested",
+    "interesting",
+    "excited",
+    "exciting"
+   ],
+   "ja": "日本の歴史、特に武士の時代に興味がありますか。"
+  }
+ },
+ "interesting|adj": {
+  "ja": "興味深い",
+  "note": "物事が主語",
+  "ex": {
+   "en": "This book is so ( ) that I read it all night.",
+   "ans": "interesting",
+   "ch": [
+    "interesting",
+    "interested",
+    "boring",
+    "bored"
+   ],
+   "ja": "この本はとてもおもしろいので一晩中読んだ。"
+  }
+ },
+ "kind|adj": {
+  "ja": "親切な",
+  "note": "It is kind of 人 to do",
+  "ex": {
+   "en": "It was very ( ) of you to help me with my bag.",
+   "ans": "kind",
+   "ch": [
+    "kind",
+    "glad",
+    "sorry",
+    "ready"
+   ],
+   "ja": "かばんを運ぶのを手伝ってくれてどうもありがとう。"
+  }
+ },
+ "later|adv": {
+  "ja": "後で",
+  "note": "See you later.「またね」",
+  "ex": {
+   "en": "I'm busy now, so I'll call you back ( ).",
+   "ans": "later",
+   "ch": [
+    "later",
+    "ago",
+    "yet",
+    "ever"
+   ],
+   "ja": "今は忙しいので、後で折り返し電話します。"
+  }
+ },
+ "lucky|adj": {
+  "ja": "幸運な",
+  "note": "名詞luck",
+  "ex": {
+   "en": "We were ( ) to get the last two tickets.",
+   "ans": "lucky",
+   "ch": [
+    "lucky",
+    "angry",
+    "dirty",
+    "heavy"
+   ],
+   "ja": "私たちは運よく最後の2枚のチケットを手に入れられた。"
+  }
+ },
+ "maybe|adv": {
+  "ja": "たぶん",
+  "note": "perhapsとほぼ同意（probablyより確信度が低い）",
+  "ex": {
+   "en": "It's cloudy, so ( ) it will rain this afternoon.",
+   "ans": "maybe",
+   "ch": [
+    "maybe",
+    "already",
+    "ever",
+    "yet"
+   ],
+   "ja": "曇っているので、たぶん午後は雨が降るだろう。"
+  }
+ },
+ "once|adv": {
+  "ja": "一度・かつて",
+  "note": "twice「2回」／three times「3回」",
+  "ex": {
+   "en": "I have been to Okinawa only ( ).",
+   "ans": "once",
+   "ch": [
+    "once",
+    "ever",
+    "yet",
+    "already"
+   ],
+   "ja": "沖縄には一度しか行ったことがない。"
+  }
+ },
+ "outside|adv": {
+  "ja": "外で",
+  "note": "反意語inside",
+  "ex": {
+   "en": "It's sunny, so let's eat lunch ( ).",
+   "ans": "outside",
+   "ch": [
+    "outside",
+    "almost",
+    "ever",
+    "yet"
+   ],
+   "ja": "晴れているので外でお昼を食べよう。"
+  }
+ },
+ "own|adj": {
+  "ja": "自分自身の",
+  "note": "one's own＋名詞",
+  "ex": {
+   "en": "I want to have my ( ) room.",
+   "ans": "own",
+   "ch": [
+    "own",
+    "alone",
+    "alive",
+    "afraid"
+   ],
+   "ja": "自分の部屋がほしい。"
+  }
+ },
+ "poor|adj": {
+  "ja": "貧しい・下手な",
+  "note": "be poor at 〜「〜が下手だ」",
+  "ex": {
+   "en": "I'm ( ) at singing, so I don't like karaoke.",
+   "ans": "poor",
+   "ch": [
+    "poor",
+    "good",
+    "glad",
+    "interested"
+   ],
+   "ja": "歌うのが下手なので、カラオケは好きではない。"
+  }
+ },
+ "popular|adj": {
+  "ja": "人気のある",
+  "note": "popular among / with 〜",
+  "ex": {
+   "en": "This song is ( ) among young people.",
+   "ans": "popular",
+   "ch": [
+    "popular",
+    "interested",
+    "afraid",
+    "kind"
+   ],
+   "ja": "この歌は若者の間で人気がある。"
+  }
+ },
+ "possible|adj": {
+  "ja": "可能な",
+  "note": "It is possible for 人 to do",
+  "ex": {
+   "en": "Is it ( ) to finish this work by tomorrow?",
+   "ans": "possible",
+   "ch": [
+    "possible",
+    "able",
+    "sure",
+    "ready"
+   ],
+   "ja": "明日までにこの仕事を終えることは可能ですか。"
+  }
+ },
+ "probably|adv": {
+  "ja": "おそらく",
+  "note": "maybeより確信度が高い",
+  "ex": {
+   "en": "He is ( ) at home now because his car is outside.",
+   "ans": "probably",
+   "ch": [
+    "probably",
+    "almost",
+    "ever",
+    "once"
+   ],
+   "ja": "車が外にあるので、彼はおそらく今家にいる。"
+  }
+ },
+ "quickly|adv": {
+  "ja": "速く・すぐに",
+  "note": "形容詞quick",
+  "ex": {
+   "en": "Please eat ( ). The bus is leaving soon.",
+   "ans": "quickly",
+   "ch": [
+    "quickly",
+    "quick",
+    "slowly",
+    "ever"
+   ],
+   "ja": "急いで食べて。バスがもうすぐ出発するよ。"
+  }
+ },
+ "quiet|adj": {
+  "ja": "静かな",
+  "note": "quite「かなり」と区別",
+  "ex": {
+   "en": "Please be ( ) in the library so others can study.",
+   "ans": "quiet",
+   "ch": [
+    "quiet",
+    "quite",
+    "quickly",
+    "noisy"
+   ],
+   "ja": "ほかの人が勉強できるように図書館では静かにしてください。"
+  }
+ },
+ "ready|adj": {
+  "ja": "用意ができた",
+  "note": "be ready to do / for 〜",
+  "ex": {
+   "en": "Excuse me, are you ( ) to order your meal now?",
+   "ans": "ready",
+   "ch": [
+    "ready",
+    "kind",
+    "glad",
+    "busy"
+   ],
+   "ja": "すみません、お食事のご注文はお決まりですか。"
+  }
+ },
+ "safe|adj": {
+  "ja": "安全な",
+  "note": "名詞safety",
+  "ex": {
+   "en": "Keep your passport in a ( ) place.",
+   "ans": "safe",
+   "ch": [
+    "safe",
+    "asleep",
+    "afraid",
+    "alone"
+   ],
+   "ja": "パスポートは安全な場所に保管しなさい。"
+  }
+ },
+ "someday|adv": {
+  "ja": "いつか",
+  "note": "未来について使う（過去はonce）",
+  "ex": {
+   "en": "I hope I can visit Egypt ( ).",
+   "ans": "someday",
+   "ch": [
+    "someday",
+    "ago",
+    "yet",
+    "already"
+   ],
+   "ja": "いつかエジプトを訪れたい。"
+  }
+ },
+ "special|adj": {
+  "ja": "特別な",
+  "ex": {
+   "en": "Today is a ( ) day because it's my parents' anniversary.",
+   "ans": "special",
+   "ch": [
+    "special",
+    "crowded",
+    "heavy",
+    "afraid"
+   ],
+   "ja": "今日は両親の結婚記念日なので特別な日だ。"
+  }
+ },
+ "still|adv": {
+  "ja": "まだ・それでも",
+  "note": "肯定文の「まだ」はstill",
+  "ex": {
+   "en": "It's ten o'clock, but my brother is ( ) sleeping.",
+   "ans": "still",
+   "ch": [
+    "still",
+    "yet",
+    "ever",
+    "ago"
+   ],
+   "ja": "10時なのに弟はまだ寝ている。"
+  }
+ },
+ "suddenly|adv": {
+  "ja": "突然",
+  "note": "all of a suddenとほぼ同意",
+  "ex": {
+   "en": "The lights ( ) went out during the concert, and everyone screamed.",
+   "ans": "suddenly",
+   "ch": [
+    "suddenly",
+    "sudden",
+    "yet",
+    "ever"
+   ],
+   "ja": "コンサート中に突然明かりが消え、みんなが悲鳴を上げた。"
+  }
+ },
+ "sure|adj": {
+  "ja": "確かな",
+  "note": "be sure of / that 〜／Sure.「いいよ」",
+  "ex": {
+   "en": "Are you ( ) that the shop is open today?",
+   "ans": "sure",
+   "ch": [
+    "sure",
+    "ready",
+    "kind",
+    "busy"
+   ],
+   "ja": "今日その店が開いているのは確かですか。"
+  }
+ },
+ "surprised|adj": {
+  "ja": "驚いた",
+  "note": "be surprised at 〜／to do",
+  "ex": {
+   "en": "I was ( ) to see so many people at the event.",
+   "ans": "surprised",
+   "ch": [
+    "surprised",
+    "surprising",
+    "exciting",
+    "boring"
+   ],
+   "ja": "そのイベントにあまりにも多くの人がいて驚いた。"
+  }
+ },
+ "tired|adj": {
+  "ja": "疲れた",
+  "note": "be tired of 〜「〜にうんざりする」",
+  "ex": {
+   "en": "I was very ( ) after the long hike, so I went to bed early.",
+   "ans": "tired",
+   "ch": [
+    "tired",
+    "tiring",
+    "boring",
+    "exciting"
+   ],
+   "ja": "長いハイキングの後とても疲れたので早く寝た。"
+  }
+ },
+ "traditional|adj": {
+  "ja": "伝統的な",
+  "note": "名詞tradition",
+  "ex": {
+   "en": "Kabuki is a ( ) Japanese art with a long history.",
+   "ans": "traditional",
+   "ch": [
+    "traditional",
+    "tired",
+    "crowded",
+    "worried"
+   ],
+   "ja": "歌舞伎は長い歴史を持つ日本の伝統芸能だ。"
+  }
+ },
+ "twice|adv": {
+  "ja": "2回・2倍",
+  "note": "twice as 〜 as …「…の2倍〜」",
+  "ex": {
+   "en": "Your room is ( ) as large as mine.",
+   "ans": "twice",
+   "ch": [
+    "twice",
+    "ever",
+    "ago",
+    "yet"
+   ],
+   "ja": "あなたの部屋は私の部屋の2倍の広さだ。"
+  }
+ },
+ "useful|adj": {
+  "ja": "役に立つ",
+  "note": "名詞use＋-ful",
+  "ex": {
+   "en": "This app is very ( ) for learning new words.",
+   "ans": "useful",
+   "ch": [
+    "useful",
+    "careful",
+    "crowded",
+    "angry"
+   ],
+   "ja": "このアプリは新しい単語を覚えるのにとても役に立つ。"
+  }
+ },
+ "usually|adv": {
+  "ja": "ふだんは",
+  "note": "頻度の副詞は一般動詞の前",
+  "ex": {
+   "en": "I ( ) walk to school, but today I took the bus.",
+   "ans": "usually",
+   "ch": [
+    "usually",
+    "already",
+    "yet",
+    "ever"
+   ],
+   "ja": "ふだんは歩いて学校に行くが、今日はバスに乗った。"
+  }
+ },
+ "wonderful|adj": {
+  "ja": "すばらしい",
+  "ex": {
+   "en": "We had a ( ) time at the beach.",
+   "ans": "wonderful",
+   "ch": [
+    "wonderful",
+    "asleep",
+    "afraid",
+    "alive"
+   ],
+   "ja": "私たちは浜辺ですばらしい時間を過ごした。"
+  }
+ },
+ "worried|adj": {
+  "ja": "心配して",
+  "note": "be worried about 〜",
+  "ex": {
+   "en": "My mother is ( ) about my health.",
+   "ans": "worried",
+   "ch": [
+    "worried",
+    "worrying",
+    "kind",
+    "glad"
+   ],
+   "ja": "母は私の健康を心配している。"
+  }
+ },
+ "wrong|adj": {
+  "ja": "間違った・調子が悪い",
+  "note": "What's wrong?「どうしたの？」",
+  "ex": {
+   "en": "Something is ( ) with my computer. It won't start.",
+   "ans": "wrong",
+   "ch": [
+    "wrong",
+    "crowded",
+    "asleep",
+    "angry"
+   ],
+   "ja": "パソコンの調子がおかしい。起動しない。"
+  }
+ },
+ "yet|adv": {
+  "ja": "（否定）まだ・（疑問）もう",
+  "note": "否定文・疑問文の文末で使う",
+  "ex": {
+   "en": "Have you finished your report ( )? It's due tomorrow.",
+   "ans": "yet",
+   "ch": [
+    "yet",
+    "still",
+    "ever",
+    "someday"
+   ],
+   "ja": "もうレポートを書き終えた？締め切りは明日だよ。"
+  }
+ },
+ "active|adj": {
+  "ja": "活動的な",
+  "note": "名詞activity",
+  "ex": {
+   "en": "My grandfather is still very ( ) and goes hiking every week.",
+   "ans": "active",
+   "ch": [
+    "active",
+    "weak",
+    "tired",
+    "asleep"
+   ],
+   "ja": "祖父は今でもとても活動的で毎週ハイキングに行く。"
+  }
+ },
+ "alive|adj": {
+  "ja": "生きている",
+  "note": "名詞の前には置かない（living / liveを使う）",
+  "ex": {
+   "en": "Doctors worked through the night to keep the injured hiker ( ).",
+   "ans": "alive",
+   "ch": [
+    "alive",
+    "angry",
+    "glad",
+    "lucky"
+   ],
+   "ja": "医師たちはけがをした登山者の命を救うために夜通し治療にあたった。"
+  }
+ },
+ "boring|adj": {
+  "ja": "退屈な",
+  "note": "物事が主語／人はbored",
+  "ex": {
+   "en": "The movie was so ( ) that I fell asleep.",
+   "ans": "boring",
+   "ch": [
+    "boring",
+    "bored",
+    "exciting",
+    "interested"
+   ],
+   "ja": "その映画はとても退屈だったので眠ってしまった。"
+  }
+ },
+ "carefully|adv": {
+  "ja": "注意深く",
+  "note": "形容詞careful",
+  "ex": {
+   "en": "Please listen ( ) to the instructions before you start.",
+   "ans": "carefully",
+   "ch": [
+    "carefully",
+    "careful",
+    "easy",
+    "safe"
+   ],
+   "ja": "始める前に指示を注意深く聞いてください。"
+  }
+ },
+ "fresh|adj": {
+  "ja": "新鮮な",
+  "note": "fresh air「新鮮な空気」",
+  "ex": {
+   "en": "These vegetables are ( ) from the farm this morning.",
+   "ans": "fresh",
+   "ch": [
+    "fresh",
+    "heavy",
+    "weak",
+    "round"
+   ],
+   "ja": "これらの野菜は今朝農場から届いたばかりで新鮮だ。"
+  }
+ },
+ "helpful|adj": {
+  "ja": "役に立つ",
+  "note": "be helpful to 〜",
+  "ex": {
+   "en": "Thank you for your advice. It was very ( ).",
+   "ans": "helpful",
+   "ch": [
+    "helpful",
+    "careful",
+    "thirsty",
+    "round"
+   ],
+   "ja": "アドバイスありがとう。とても役に立ちました。"
+  }
+ },
+ "light|adj": {
+  "ja": "軽い・明るい",
+  "note": "反意語heavy / dark",
+  "ex": {
+   "en": "This laptop is so ( ) that I can carry it everywhere.",
+   "ans": "light",
+   "ch": [
+    "light",
+    "heavy",
+    "round",
+    "thirsty"
+   ],
+   "ja": "このノートパソコンはとても軽いのでどこにでも持ち運べる。"
+  }
+ },
+ "round|adj": {
+  "ja": "丸い",
+  "note": "前置詞「〜の周りに」もある",
+  "ex": {
+   "en": "The Earth is ( ), not flat as some people once believed.",
+   "ans": "round",
+   "ch": [
+    "round",
+    "bright",
+    "weak",
+    "thirsty"
+   ],
+   "ja": "地球は、かつて一部の人が信じていたように平らなのではなく丸い。"
+  }
+ },
+ "simple|adj": {
+  "ja": "単純な・簡単な",
+  "note": "副詞simply",
+  "ex": {
+   "en": "The rules of this game are very ( ), so even children can play it.",
+   "ans": "simple",
+   "ch": [
+    "simple",
+    "weak",
+    "thirsty",
+    "round"
+   ],
+   "ja": "このゲームのルールはとても簡単なので子どもでも遊べる。"
+  }
+ },
+ "slowly|adv": {
+  "ja": "ゆっくりと",
+  "note": "形容詞slow",
+  "ex": {
+   "en": "Could you speak more ( ), please? I can't follow you.",
+   "ans": "slowly",
+   "ch": [
+    "slowly",
+    "slow",
+    "straight",
+    "upstairs"
+   ],
+   "ja": "もっとゆっくり話していただけますか。ついていけません。"
+  }
+ },
+ "straight|adv": {
+  "ja": "まっすぐに",
+  "note": "go straight「まっすぐ進む」",
+  "ex": {
+   "en": "Go ( ) along this street and turn left at the bank.",
+   "ans": "straight",
+   "ch": [
+    "straight",
+    "upstairs",
+    "abroad",
+    "ever"
+   ],
+   "ja": "この通りをまっすぐ行って銀行の角を左に曲がりなさい。"
+  }
+ },
+ "terrible|adj": {
+  "ja": "ひどい・恐ろしい",
+  "ex": {
+   "en": "There was a ( ) storm last night, and many trees fell down.",
+   "ans": "terrible",
+   "ch": [
+    "terrible",
+    "boring",
+    "thirsty",
+    "round"
+   ],
+   "ja": "昨夜ひどい嵐があり、多くの木が倒れた。"
+  }
+ },
+ "thirsty|adj": {
+  "ja": "のどの渇いた",
+  "note": "hungry「空腹の」",
+  "ex": {
+   "en": "After playing soccer in the hot sun, the boys were very ( ).",
+   "ans": "thirsty",
+   "ch": [
+    "thirsty",
+    "round",
+    "simple",
+    "delicious"
+   ],
+   "ja": "炎天下でサッカーをした後、少年たちはとてものどが渇いていた。"
+  }
+ },
+ "upstairs|adv": {
+  "ja": "2階へ・階上で",
+  "note": "反意語downstairs",
+  "ex": {
+   "en": "The kids ran ( ) to hide when the doorbell rang.",
+   "ans": "upstairs",
+   "ch": [
+    "upstairs",
+    "abroad",
+    "ever",
+    "yet"
+   ],
+   "ja": "玄関のチャイムが鳴ると、子どもたちは隠れようと2階へ駆け上がった。"
+  }
+ },
+ "weak|adj": {
+  "ja": "弱い",
+  "note": "反意語strong",
+  "ex": {
+   "en": "He felt ( ) after being sick for a week.",
+   "ans": "weak",
+   "ch": [
+    "weak",
+    "round",
+    "simple",
+    "fresh"
+   ],
+   "ja": "彼は1週間病気だった後、体が弱っていると感じた。"
+  }
+ },
+ "advertise|v": {
+  "ja": "宣伝する",
+  "note": "名詞advertisement（ad）",
+  "ex": {
+   "en": "The company ( ) its new drink on TV and social media.",
+   "ans": "advertises",
+   "ch": [
+    "advertises",
+    "celebrates",
+    "compares",
+    "decorates"
+   ],
+   "ja": "その会社は新しい飲み物をテレビやSNSで宣伝している。"
+  }
+ },
+ "announce|v": {
+  "ja": "発表する",
+  "note": "名詞announcement",
+  "ex": {
+   "en": "The principal ( ) that school would be closed because of the typhoon.",
+   "ans": "announced",
+   "ch": [
+    "announced",
+    "spoke",
+    "talked",
+    "celebrated"
+   ],
+   "ja": "校長は台風のため休校になると発表した。"
+  }
+ },
+ "beat|v": {
+  "ja": "打ち負かす・打つ",
+  "note": "beat＋相手／win＋試合",
+  "ex": {
+   "en": "My heart ( ) fast when I stood on the stage.",
+   "ans": "beat",
+   "ch": [
+    "beat",
+    "won",
+    "lost",
+    "hit"
+   ],
+   "ja": "舞台に立ったとき、心臓がどきどきした。"
+  }
+ },
+ "book|v": {
+  "ja": "予約する",
+  "note": "reserveとほぼ同意",
+  "ex": {
+   "en": "Let's ( ) our hotel early because it's a holiday weekend.",
+   "ans": "book",
+   "ch": [
+    "book",
+    "connect",
+    "describe",
+    "freeze"
+   ],
+   "ja": "連休の週末だから早めにホテルを予約しよう。"
+  }
+ },
+ "cancel|v": {
+  "ja": "取り消す・中止する",
+  "note": "過去形canceled（英cancelled）",
+  "ex": {
+   "en": "The game was ( ) because of heavy rain.",
+   "ans": "canceled",
+   "ch": [
+    "canceled",
+    "celebrated",
+    "decorated",
+    "described"
+   ],
+   "ja": "大雨のため試合は中止になった。"
+  }
+ },
+ "celebrate|v": {
+  "ja": "祝う",
+  "note": "celebrate＋行事（congratulate＋人）",
+  "ex": {
+   "en": "People all over the world ( ) the New Year in different ways.",
+   "ans": "celebrate",
+   "ch": [
+    "celebrate",
+    "connect",
+    "hire",
+    "freeze"
+   ],
+   "ja": "世界中の人々がさまざまな方法で新年を祝う。"
+  }
+ },
+ "cheer|v": {
+  "ja": "励ます・歓声を上げる",
+  "note": "cheer up「元気づける」",
+  "ex": {
+   "en": "The fans ( ) loudly when the team scored.",
+   "ans": "cheered",
+   "ch": [
+    "cheered",
+    "compared",
+    "connected",
+    "hired"
+   ],
+   "ja": "チームが得点するとファンは大きな歓声を上げた。"
+  }
+ },
+ "compare|v": {
+  "ja": "比較する",
+  "note": "compare A with B「AをBと比べる」",
+  "ex": {
+   "en": "If you ( ) these two pictures, you'll find five differences.",
+   "ans": "compare",
+   "ch": [
+    "compare",
+    "hire",
+    "donate",
+    "greet"
+   ],
+   "ja": "この2枚の絵を比べると、5つの違いが見つかります。"
+  }
+ },
+ "connect|v": {
+  "ja": "つなぐ",
+  "note": "connect A to / with B",
+  "ex": {
+   "en": "This bridge ( ) the island to the mainland.",
+   "ans": "connects",
+   "ch": [
+    "connects",
+    "hires",
+    "greets",
+    "hides"
+   ],
+   "ja": "この橋は島と本土をつないでいる。"
+  }
+ },
+ "contact|v": {
+  "ja": "連絡する",
+  "note": "contact＋人（前置詞不要）",
+  "ex": {
+   "en": "If you have any questions, please ( ) us by email.",
+   "ans": "contact",
+   "ch": [
+    "contact",
+    "hire",
+    "hide",
+    "freeze"
+   ],
+   "ja": "ご質問があればメールで私たちにご連絡ください。"
+  }
+ },
+ "create|v": {
+  "ja": "創造する・作り出す",
+  "note": "名詞creation／形creative",
+  "ex": {
+   "en": "The artist ( ) a huge sculpture out of recycled cans.",
+   "ans": "created",
+   "ch": [
+    "created",
+    "hired",
+    "greeted",
+    "hid"
+   ],
+   "ja": "その芸術家はリサイクルした缶で巨大な彫刻を作った。"
+  }
+ },
+ "decorate|v": {
+  "ja": "飾る",
+  "note": "decorate A with B「AをBで飾る」",
+  "ex": {
+   "en": "It took us all afternoon to ( ) the Christmas tree in the living room.",
+   "ans": "decorate",
+   "ch": [
+    "decorate",
+    "hire",
+    "greet",
+    "delay"
+   ],
+   "ja": "リビングのクリスマスツリーを飾りつけるのに午後いっぱいかかった。"
+  }
+ },
+ "delay|v": {
+  "ja": "遅らせる",
+  "note": "delay doing「〜するのを延ばす」",
+  "ex": {
+   "en": "Don't ( ) answering her email; she needs your reply today.",
+   "ans": "delay",
+   "ch": [
+    "delay",
+    "hire",
+    "greet",
+    "donate"
+   ],
+   "ja": "彼女のメールへの返信を遅らせないで。今日返事が必要なんだから。"
+  }
+ },
+ "describe|v": {
+  "ja": "描写する・説明する",
+  "note": "他動詞（describe about は不可）",
+  "ex": {
+   "en": "Can you ( ) the man you saw at the station?",
+   "ans": "describe",
+   "ch": [
+    "describe",
+    "donate",
+    "hire",
+    "freeze"
+   ],
+   "ja": "駅で見た男の人の特徴を説明できますか。"
+  }
+ },
+ "destroy|v": {
+  "ja": "破壊する",
+  "note": "名詞destruction",
+  "ex": {
+   "en": "The earthquake ( ) many houses in the town.",
+   "ans": "destroyed",
+   "ch": [
+    "destroyed",
+    "greeted",
+    "donated",
+    "hired"
+   ],
+   "ja": "その地震で町の多くの家が壊れた。"
+  }
+ },
+ "develop|v": {
+  "ja": "発達させる・開発する",
+  "note": "developing country「発展途上国」",
+  "ex": {
+   "en": "Scientists are working to ( ) a new vaccine.",
+   "ans": "develop",
+   "ch": [
+    "develop",
+    "greet",
+    "freeze",
+    "disagree"
+   ],
+   "ja": "科学者たちは新しいワクチンを開発しようと取り組んでいる。"
+  }
+ },
+ "disagree|v": {
+  "ja": "意見が異なる",
+  "note": "disagree with 人「〜と意見が合わない」",
+  "ex": {
+   "en": "I ( ) with you on this point.",
+   "ans": "disagree",
+   "ch": [
+    "disagree",
+    "discover",
+    "donate",
+    "delay"
+   ],
+   "ja": "この点ではあなたと意見が違います。"
+  }
+ },
+ "disappear|v": {
+  "ja": "消える",
+  "note": "反意語appear「現れる」",
+  "ex": {
+   "en": "The sun ( ) behind the clouds, and it got cold.",
+   "ans": "disappeared",
+   "ch": [
+    "disappeared",
+    "discovered",
+    "destroyed",
+    "developed"
+   ],
+   "ja": "太陽が雲の後ろに隠れて、寒くなった。"
+  }
+ },
+ "discover|v": {
+  "ja": "発見する",
+  "note": "名詞discovery",
+  "ex": {
+   "en": "Who ( ) that the earth goes around the sun?",
+   "ans": "discovered",
+   "ch": [
+    "discovered",
+    "donated",
+    "disappeared",
+    "delayed"
+   ],
+   "ja": "地球が太陽の周りを回っていることを発見したのは誰ですか。"
+  }
+ },
+ "donate|v": {
+  "ja": "寄付する",
+  "note": "donate A to B／名詞donation",
+  "ex": {
+   "en": "She ( ) her old clothes to a charity shop.",
+   "ans": "donated",
+   "ch": [
+    "donated",
+    "greeted",
+    "hired",
+    "decorated"
+   ],
+   "ja": "彼女は古着をチャリティーショップに寄付した。"
+  }
+ },
+ "exchange|v": {
+  "ja": "交換する",
+  "note": "exchange A for B「AをBと交換する」",
+  "ex": {
+   "en": "Can I ( ) this shirt for a larger size?",
+   "ans": "exchange",
+   "ch": [
+    "exchange",
+    "include",
+    "increase",
+    "notice"
+   ],
+   "ja": "このシャツをもっと大きいサイズと交換できますか。"
+  }
+ },
+ "freeze|v": {
+  "ja": "凍る",
+  "note": "freeze-froze-frozen／「冷凍する」の意味も",
+  "ex": {
+   "en": "Put the leftover soup in a container and ( ) it for next week.",
+   "ans": "freeze",
+   "ch": [
+    "freeze",
+    "hire",
+    "greet",
+    "disagree"
+   ],
+   "ja": "残ったスープを容器に入れて、来週のために冷凍しておいて。"
+  }
+ },
+ "greet|v": {
+  "ja": "あいさつする",
+  "note": "名詞greeting",
+  "ex": {
+   "en": "In Japan, people often ( ) each other by bowing.",
+   "ans": "greet",
+   "ch": [
+    "greet",
+    "hire",
+    "hide",
+    "improve"
+   ],
+   "ja": "日本では人々はよくおじぎをしてあいさつし合う。"
+  }
+ },
+ "hide|v": {
+  "ja": "隠す・隠れる",
+  "note": "hide-hid-hidden",
+  "ex": {
+   "en": "The cat ( ) under the bed when the visitors came.",
+   "ans": "hid",
+   "ch": [
+    "hid",
+    "hired",
+    "greeted",
+    "included"
+   ],
+   "ja": "お客さんが来ると、猫はベッドの下に隠れた。"
+  }
+ },
+ "hire|v": {
+  "ja": "雇う",
+  "note": "employとほぼ同意",
+  "ex": {
+   "en": "The restaurant plans to ( ) three new cooks.",
+   "ans": "hire",
+   "ch": [
+    "hire",
+    "include",
+    "increase",
+    "notice"
+   ],
+   "ja": "そのレストランは新しい料理人を3人雇う予定だ。"
+  }
+ },
+ "hurt|v": {
+  "ja": "傷つける・痛む",
+  "note": "hurt-hurt-hurt",
+  "ex": {
+   "en": "I fell off my bike and ( ) my knee.",
+   "ans": "hurt",
+   "ch": [
+    "hurt",
+    "hired",
+    "greeted",
+    "included"
+   ],
+   "ja": "自転車から落ちてひざをけがした。"
+  }
+ },
+ "improve|v": {
+  "ja": "改善する・向上させる",
+  "note": "名詞improvement",
+  "ex": {
+   "en": "Reading English books every day will ( ) your vocabulary.",
+   "ans": "improve",
+   "ch": [
+    "improve",
+    "include",
+    "notice",
+    "greet"
+   ],
+   "ja": "毎日英語の本を読むと語彙力が向上するだろう。"
+  }
+ },
+ "include|v": {
+  "ja": "含む",
+  "note": "前置詞including「〜を含めて」",
+  "ex": {
+   "en": "The price ( ) breakfast and dinner at the hotel.",
+   "ans": "includes",
+   "ch": [
+    "includes",
+    "improves",
+    "notices",
+    "realizes"
+   ],
+   "ja": "その料金にはホテルでの朝食と夕食が含まれている。"
+  }
+ },
+ "increase|v": {
+  "ja": "増える・増やす",
+  "note": "反意語decrease",
+  "ex": {
+   "en": "Our school wants to ( ) the time for reading in the morning.",
+   "ans": "increase",
+   "ch": [
+    "increase",
+    "notice",
+    "realize",
+    "greet"
+   ],
+   "ja": "私たちの学校は朝の読書の時間を増やしたいと考えている。"
+  }
+ },
+ "last|v": {
+  "ja": "続く",
+  "note": "形容詞「最後の」と区別",
+  "ex": {
+   "en": "The concert ( ) for three hours without a break.",
+   "ans": "lasted",
+   "ch": [
+    "lasted",
+    "included",
+    "owned",
+    "produced"
+   ],
+   "ja": "コンサートは休憩なしで3時間続いた。"
+  }
+ },
+ "notice|v": {
+  "ja": "気づく",
+  "note": "名詞「通知・掲示」",
+  "ex": {
+   "en": "Did you ( ) that Yuki changed her hairstyle?",
+   "ans": "notice",
+   "ch": [
+    "notice",
+    "include",
+    "own",
+    "produce"
+   ],
+   "ja": "ユキが髪型を変えたことに気づいた？"
+  }
+ },
+ "own|v": {
+  "ja": "所有する",
+  "note": "名詞owner「持ち主」",
+  "ex": {
+   "en": "My uncle ( ) two restaurants in Osaka.",
+   "ans": "owns",
+   "ch": [
+    "owns",
+    "notices",
+    "seems",
+    "greets"
+   ],
+   "ja": "おじは大阪にレストランを2軒所有している。"
+  }
+ },
+ "produce|v": {
+  "ja": "生産する",
+  "note": "名詞product「製品」・production",
+  "ex": {
+   "en": "Our school band ( ) its own music video for the festival.",
+   "ans": "produced",
+   "ch": [
+    "produced",
+    "repaired",
+    "seemed",
+    "realized"
+   ],
+   "ja": "私たちの学校のバンドは文化祭のために自分たちのミュージックビデオを制作した。"
+  }
+ },
+ "realize|v": {
+  "ja": "理解する・気づく・実現する",
+  "note": "realize one's dream「夢を実現する」",
+  "ex": {
+   "en": "I didn't ( ) how late it was until I looked at the clock.",
+   "ans": "realize",
+   "ch": [
+    "realize",
+    "repair",
+    "produce",
+    "own"
+   ],
+   "ja": "時計を見るまで、どれほど遅い時間か気づかなかった。"
+  }
+ },
+ "repair|v": {
+  "ja": "修理する",
+  "note": "fixとほぼ同意",
+  "ex": {
+   "en": "It took the workers three weeks to ( ) the old bridge after the storm.",
+   "ans": "repair",
+   "ch": [
+    "repair",
+    "seem",
+    "realize",
+    "greet"
+   ],
+   "ja": "嵐の後、作業員たちが古い橋を修理するのに3週間かかった。"
+  }
+ },
+ "seem|v": {
+  "ja": "〜のようだ",
+  "note": "seem＋形容詞／seem to do",
+  "ex": {
+   "en": "She ( ) happy today. Did something good happen?",
+   "ans": "seems",
+   "ch": [
+    "seems",
+    "owns",
+    "hires",
+    "realizes"
+   ],
+   "ja": "彼女は今日うれしそうだ。何かいいことがあったのかな。"
+  }
+ }
+}

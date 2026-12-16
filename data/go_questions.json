@@ -1,0 +1,6212 @@
+[
+ {
+  "id": "GO-K-001",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 1,
+  "card": "GO-01",
+  "type": "空所補充",
+  "stem": "Please ( ) me the way to the library.",
+  "choices": [
+   "say",
+   "speak",
+   "tell",
+   "talk"
+  ],
+  "answer": "tell",
+  "ja": "図書館への道を教えてください。",
+  "why": "人（me）と物（the way）の2つを目的語にとれるのは tell。",
+  "wrong": {
+   "say": "say は人を直接目的語にとらない。",
+   "speak": "speak は人を目的語にとらない。",
+   "talk": "talk は自動詞で、人の前に to / with が必要。"
+  }
+ },
+ {
+  "id": "GO-K-002",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 1,
+  "card": "GO-02",
+  "type": "空所補充",
+  "stem": "The doctor ( ) me that I should get more sleep.",
+  "choices": [
+   "said",
+   "spoke",
+   "told",
+   "talked"
+  ],
+  "answer": "told",
+  "ja": "医者は私にもっと睡眠をとるべきだと言った。",
+  "why": "「人＋that 節」の形をとれるのは tell。",
+  "wrong": {
+   "said": "say は人を直接目的語にとれない（said to me that）。",
+   "spoke": "speak は that 節をとらない。",
+   "talked": "talk は人も that 節も目的語にとらない。"
+  }
+ },
+ {
+  "id": "GO-K-003",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 1,
+  "card": "GO-09",
+  "type": "空所補充",
+  "stem": "Can I ( ) your pen for a minute?",
+  "choices": [
+   "lend",
+   "rent",
+   "owe",
+   "borrow"
+  ],
+  "answer": "borrow",
+  "ja": "少しの間ペンを借りてもいい？",
+  "why": "主語 I が無料で借りるので borrow。",
+  "wrong": {
+   "lend": "lend は「貸す」で、貸す側が主語になる。",
+   "rent": "rent はお金を払って借りる場合に使う。ペンを少し借りるのには合わない。",
+   "owe": "owe は「借りがある」という状態で、物を借りる行為を表さない。"
+  }
+ },
+ {
+  "id": "GO-K-004",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 1,
+  "card": "GO-10",
+  "type": "空所補充",
+  "stem": "It ( ) about thirty minutes to walk to the station.",
+  "choices": [
+   "costs",
+   "spends",
+   "takes",
+   "needs"
+  ],
+  "answer": "takes",
+  "ja": "駅まで歩いて約30分かかる。",
+  "why": "It ～ to do で「時間がかかる」は take。",
+  "wrong": {
+   "costs": "cost はお金がかかる場合。",
+   "spends": "spend は人が主語。It を主語にしない。",
+   "needs": "need はこの It ～ to do の形で時間を表さない。"
+  }
+ },
+ {
+  "id": "GO-K-005",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 1,
+  "card": "GO-12",
+  "type": "空所補充",
+  "stem": "We ( ) the plan for the school festival yesterday.",
+  "choices": [
+   "talked",
+   "discussed",
+   "spoke",
+   "complained"
+  ],
+  "answer": "discussed",
+  "ja": "昨日、私たちは文化祭の計画について話し合った。",
+  "why": "discuss は他動詞なので、前置詞なしで目的語をとる。",
+  "wrong": {
+   "talked": "talk は自動詞。talked about the plan なら可。",
+   "spoke": "speak は自動詞で、計画を直接目的語にとらない。",
+   "complained": "complain は自動詞。complained about なら可だが意味も合わない。"
+  }
+ },
+ {
+  "id": "GO-K-006",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 1,
+  "card": "GO-16",
+  "type": "空所補充",
+  "stem": "Could you help me ( ) my homework?",
+  "choices": [
+   "for",
+   "to",
+   "at",
+   "with"
+  ],
+  "answer": "with",
+  "ja": "宿題を手伝ってくれる？",
+  "why": "手伝う内容が名詞のときは help A with B。",
+  "wrong": {
+   "for": "help A for B の形はない。",
+   "to": "help A to B の形では「B（作業）を手伝う」の意味にならない。",
+   "at": "help A at B の形はない。"
+  }
+ },
+ {
+  "id": "GO-K-007",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 1,
+  "card": "GO-26",
+  "type": "空所補充",
+  "stem": "Everyone ( ) mistakes when learning something new.",
+  "choices": [
+   "makes",
+   "does",
+   "takes",
+   "gives"
+  ],
+  "answer": "makes",
+  "ja": "新しいことを学ぶときは誰でも間違える。",
+  "why": "「間違える」は make a mistake。",
+  "wrong": {
+   "does": "do a mistake とは言わない。",
+   "takes": "take a mistake とは言わない。",
+   "gives": "give a mistake とは言わない。"
+  }
+ },
+ {
+  "id": "GO-K-008",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 1,
+  "card": "GO-27",
+  "type": "空所補充",
+  "stem": "Everyone, please ( ) at the board.",
+  "choices": [
+   "look",
+   "see",
+   "watch",
+   "notice"
+  ],
+  "answer": "look",
+  "ja": "みなさん、黒板を見てください。",
+  "why": "at が続くので「目を向ける」の自動詞 look。",
+  "wrong": {
+   "see": "see は他動詞で at をとらない。",
+   "watch": "watch は他動詞で at をとらない。",
+   "notice": "notice は他動詞で at をとらない。"
+  }
+ },
+ {
+  "id": "GO-K-009",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 1,
+  "card": "GO-04",
+  "type": "空所補充",
+  "stem": "A man ( ) the old woman of her bag.",
+  "choices": [
+   "stole",
+   "took",
+   "picked",
+   "robbed"
+  ],
+  "answer": "robbed",
+  "ja": "男がその老婦人のバッグを奪った。",
+  "why": "「人＋of＋物」の形をとるのは rob。",
+  "wrong": {
+   "stole": "steal は物を目的語にとる。人＋of の形はない。",
+   "took": "take は人＋of＋物の形をとらない。",
+   "picked": "pick は人＋of＋物の形をとらない。"
+  }
+ },
+ {
+  "id": "GO-K-010",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 1,
+  "card": "GO-06",
+  "type": "空所補充",
+  "stem": "This photo reminds me ( ) my trip to Okinawa.",
+  "choices": [
+   "to",
+   "with",
+   "of",
+   "at"
+  ],
+  "answer": "of",
+  "ja": "この写真を見ると沖縄旅行を思い出す。",
+  "why": "remind A of B で「A に B を思い出させる」。",
+  "wrong": {
+   "to": "remind A to の後ろは動詞の原形。名詞は続かない。",
+   "with": "remind A with B の形はない。",
+   "at": "remind A at B の形はない。"
+  }
+ },
+ {
+  "id": "GO-K-011",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 2,
+  "card": "GO-07",
+  "type": "空所補充",
+  "stem": "I was so tired that I ( ) down on the bed as soon as I got home.",
+  "choices": [
+   "laid",
+   "lay",
+   "lied",
+   "lain"
+  ],
+  "answer": "lay",
+  "ja": "とても疲れていたので、帰宅するとすぐベッドに横になった。",
+  "why": "目的語がなく「横になった」は lie の過去形 lay。",
+  "wrong": {
+   "laid": "laid は他動詞 lay（横たえる）の過去形で、目的語が必要。",
+   "lied": "lied は「うそをついた」。",
+   "lain": "lain は lie の過去分詞で、had などがないと使えない。"
+  }
+ },
+ {
+  "id": "GO-K-012",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 2,
+  "card": "GO-11",
+  "type": "空所補充",
+  "stem": "These jeans don't ( ) me. They're too tight.",
+  "choices": [
+   "suit",
+   "fit",
+   "match",
+   "go with"
+  ],
+  "answer": "fit",
+  "ja": "このジーンズは私に合わない。きつすぎる。",
+  "why": "サイズが合う・合わないは fit。",
+  "wrong": {
+   "suit": "suit は色・デザインが似合うこと。サイズには使わない。",
+   "match": "match は物と物が調和すること。",
+   "go with": "go with は物と物が合うこと。"
+  }
+ },
+ {
+  "id": "GO-K-013",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 2,
+  "card": "GO-13",
+  "type": "空所補充",
+  "stem": "I must apologize ( ) you for my rude words.",
+  "choices": [
+   "for",
+   "to",
+   "with",
+   "at"
+  ],
+  "answer": "to",
+  "ja": "失礼なことを言ったことをあなたに謝らなければならない。",
+  "why": "apologize to 人 for 事。人の前は to。",
+  "wrong": {
+   "for": "for は謝る理由の前に置く。",
+   "with": "apologize with の形はない。",
+   "at": "apologize at の形はない。"
+  }
+ },
+ {
+  "id": "GO-K-014",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 2,
+  "card": "GO-14",
+  "type": "空所補充",
+  "stem": "The heavy rain ( ) us from going out.",
+  "choices": [
+   "let",
+   "made",
+   "kept",
+   "allowed"
+  ],
+  "answer": "kept",
+  "ja": "大雨のため私たちは外出できなかった。",
+  "why": "keep A from ～ing で「A が～するのを妨げる」。",
+  "wrong": {
+   "let": "let は A＋原形で、from をとらない。",
+   "made": "make は A＋原形で、from をとらない。",
+   "allowed": "allow は A to do で、from をとらない。"
+  }
+ },
+ {
+  "id": "GO-K-015",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 2,
+  "card": "GO-15",
+  "type": "空所補充",
+  "stem": "This app ( ) us to learn English on the train.",
+  "choices": [
+   "makes",
+   "enables",
+   "lets",
+   "has"
+  ],
+  "answer": "enables",
+  "ja": "このアプリのおかげで電車の中で英語を学べる。",
+  "why": "enable A to do で「A が～できるようにする」。",
+  "wrong": {
+   "makes": "make は A＋原形。to do をとらない。",
+   "lets": "let は A＋原形。to do をとらない。",
+   "has": "have は A＋原形。to do をとらない。"
+  }
+ },
+ {
+  "id": "GO-K-016",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 2,
+  "card": "GO-17",
+  "type": "空所補充",
+  "stem": "I asked my uncle ( ) some advice about my future.",
+  "choices": [
+   "to",
+   "of",
+   "at",
+   "for"
+  ],
+  "answer": "for",
+  "ja": "おじに将来について助言を求めた。",
+  "why": "ask A for B で「A に B を求める」。",
+  "wrong": {
+   "to": "ask A to の後ろは動詞の原形。",
+   "of": "ask A of B の形はない（ask B of A は別の形）。",
+   "at": "ask A at B の形はない。"
+  }
+ },
+ {
+  "id": "GO-K-017",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 2,
+  "card": "GO-18",
+  "type": "空所補充",
+  "stem": "Tom suggested ( ) to the zoo on Saturday.",
+  "choices": [
+   "to go",
+   "going",
+   "go",
+   "us to go"
+  ],
+  "answer": "going",
+  "ja": "トムは土曜日に動物園に行こうと提案した。",
+  "why": "suggest は ～ing を目的語にとる。",
+  "wrong": {
+   "to go": "suggest は to do をとらない。",
+   "go": "suggest の直後に原形は置けない。",
+   "us to go": "suggest A to do の形はない。"
+  }
+ },
+ {
+  "id": "GO-K-018",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 2,
+  "card": "GO-19",
+  "type": "空所補充",
+  "stem": "Thank you ( ) helping me with my homework.",
+  "choices": [
+   "about",
+   "to",
+   "for",
+   "of"
+  ],
+  "answer": "for",
+  "ja": "宿題を手伝ってくれてありがとう。",
+  "why": "thank A for B で感謝の理由を for で示す。",
+  "wrong": {
+   "about": "thank A about B とは言わない。",
+   "to": "to の後ろに helping は続かない。",
+   "of": "thank A of B とは言わない。"
+  }
+ },
+ {
+  "id": "GO-K-019",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 2,
+  "card": "GO-20",
+  "type": "空所補充",
+  "stem": "The hotel provides guests ( ) free Wi-Fi.",
+  "choices": [
+   "for",
+   "to",
+   "by",
+   "with"
+  ],
+  "answer": "with",
+  "ja": "そのホテルは宿泊客に無料 Wi-Fi を提供している。",
+  "why": "provide A（人）with B（物）。",
+  "wrong": {
+   "for": "for は provide B for A のように物が先のときに使う。",
+   "to": "人が先に来ているので to は使えない。",
+   "by": "provide A by B の形はない。"
+  }
+ },
+ {
+  "id": "GO-K-020",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 2,
+  "card": "GO-21",
+  "type": "空所補充",
+  "stem": "Many people regard Einstein ( ) a genius.",
+  "choices": [
+   "to",
+   "for",
+   "as",
+   "like"
+  ],
+  "answer": "as",
+  "ja": "多くの人がアインシュタインを天才とみなしている。",
+  "why": "regard A as B で「A を B とみなす」。",
+  "wrong": {
+   "to": "regard A to B の形はない。",
+   "for": "regard A for B の形はない。",
+   "like": "regard A like B の形はない。"
+  }
+ },
+ {
+  "id": "GO-K-021",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 3,
+  "card": "GO-24",
+  "type": "空所補充",
+  "stem": "I hope ( ) you again soon.",
+  "choices": [
+   "seeing",
+   "see",
+   "to see",
+   "for seeing"
+  ],
+  "answer": "to see",
+  "ja": "またすぐ会えるといいな。",
+  "why": "hope to do で「～したいと思う」。",
+  "wrong": {
+   "seeing": "hope は ～ing をとらない。",
+   "see": "hope の後ろに原形は置けない。",
+   "for seeing": "hope for の後ろは名詞。行為なら to do。"
+  }
+ },
+ {
+  "id": "GO-K-022",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 3,
+  "card": "GO-25",
+  "type": "空所補充",
+  "stem": "Our school ( ) the volleyball tournament.",
+  "choices": [
+   "beat",
+   "won",
+   "defeated",
+   "overcame"
+  ],
+  "answer": "won",
+  "ja": "私たちの学校がバレーボール大会で優勝した。",
+  "why": "大会・試合を目的語にとって「勝つ」のは win。",
+  "wrong": {
+   "beat": "beat は相手を目的語にとる。大会は負かす相手ではない。",
+   "defeated": "defeat は相手を目的語にとる。",
+   "overcame": "overcome は困難などを「乗り越える」で、大会には使わない。"
+  }
+ },
+ {
+  "id": "GO-K-023",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 3,
+  "card": "GO-29",
+  "type": "空所補充",
+  "stem": "We can't afford ( ) a new car this year.",
+  "choices": [
+   "buying",
+   "buy",
+   "to buy",
+   "for buying"
+  ],
+  "answer": "to buy",
+  "ja": "今年は新車を買う余裕がない。",
+  "why": "can afford to do で「～する余裕がある」。",
+  "wrong": {
+   "buying": "afford は ～ing をとらない。",
+   "buy": "afford の後ろに原形は置けない。",
+   "for buying": "afford for の形はない。"
+  }
+ },
+ {
+  "id": "GO-K-024",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 3,
+  "card": "GO-30",
+  "type": "空所補充",
+  "stem": "We ( ) the hotel just before dark.",
+  "choices": [
+   "arrived",
+   "got",
+   "reached",
+   "came"
+  ],
+  "answer": "reached",
+  "ja": "暗くなる直前にホテルに着いた。",
+  "why": "reach は他動詞で、前置詞なしで場所をとる。",
+  "wrong": {
+   "arrived": "arrive は自動詞。arrived at the hotel なら可。",
+   "got": "get は got to the hotel と to が必要。",
+   "came": "come は自動詞。came to the hotel なら可。"
+  }
+ },
+ {
+  "id": "GO-K-025",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 3,
+  "card": "GO-22",
+  "type": "空所補充",
+  "stem": "Can you tell a sheep ( ) a goat?",
+  "choices": [
+   "with",
+   "and",
+   "to",
+   "from"
+  ],
+  "answer": "from",
+  "ja": "ヒツジとヤギを見分けられますか。",
+  "why": "tell A from B で「A と B を見分ける」。",
+  "wrong": {
+   "with": "tell A with B とは言わない。",
+   "and": "tell A and B では「見分ける」にならない（tell the difference between A and B なら可）。",
+   "to": "tell A to B では「見分ける」にならない。"
+  }
+ },
+ {
+  "id": "GO-K-026",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 3,
+  "card": "GO-01",
+  "type": "空所補充",
+  "stem": "Our English teacher can ( ) four languages.",
+  "choices": [
+   "say",
+   "speak",
+   "tell",
+   "talk"
+  ],
+  "answer": "speak",
+  "ja": "私たちの英語の先生は4か国語を話せる。",
+  "why": "言語を目的語にとるのは speak。",
+  "wrong": {
+   "say": "say は発言内容を目的語にとり、言語はとらない。",
+   "tell": "tell は人や話・うそなどを目的語にとる。言語はとらない。",
+   "talk": "talk は自動詞中心で、言語を目的語にしない。"
+  }
+ },
+ {
+  "id": "GO-K-027",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 3,
+  "card": "GO-02",
+  "type": "空所補充",
+  "stem": "Mom ( ) me to clean my room before dinner.",
+  "choices": [
+   "said",
+   "spoke",
+   "talked",
+   "told"
+  ],
+  "answer": "told",
+  "ja": "母は夕食前に部屋を片付けるように私に言った。",
+  "why": "指示を伝える「人＋to do」の形は tell。",
+  "wrong": {
+   "said": "say A to do の形はない。",
+   "spoke": "speak は「人＋to do」をとらない。",
+   "talked": "talk は「人＋to do」をとらない。"
+  }
+ },
+ {
+  "id": "GO-K-028",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 3,
+  "card": "GO-09",
+  "type": "空所補充",
+  "stem": "Could you ( ) me some money until Friday?",
+  "choices": [
+   "lend",
+   "borrow",
+   "rent",
+   "use"
+  ],
+  "answer": "lend",
+  "ja": "金曜日までお金を貸してくれませんか。",
+  "why": "「人＋物」（me some money）の形で「貸す」のは lend。",
+  "wrong": {
+   "borrow": "borrow は「借りる」で、borrow me ～ の形はない。",
+   "rent": "rent は料金をとる貸し借り。友人どうしの頼みには合わない。",
+   "use": "use は「使う」で、人＋物の形をとらない。"
+  }
+ },
+ {
+  "id": "GO-K-029",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 3,
+  "card": "GO-10",
+  "type": "空所補充",
+  "stem": "How much did that bicycle ( ) you?",
+  "choices": [
+   "take",
+   "spend",
+   "pay",
+   "cost"
+  ],
+  "answer": "cost",
+  "ja": "あの自転車はいくらしたの？",
+  "why": "物が主語で「（人に）金額がかかる」は cost。",
+  "wrong": {
+   "take": "take は時間がかかる場合。",
+   "spend": "spend は人が主語。",
+   "pay": "pay は人がお金を払う動詞で、物は主語にならない。"
+  }
+ },
+ {
+  "id": "GO-K-030",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 3,
+  "card": "GO-12",
+  "type": "空所補充",
+  "stem": "Last year my aunt ( ) a doctor from Canada.",
+  "choices": [
+   "married with",
+   "married to",
+   "got married",
+   "married"
+  ],
+  "answer": "married",
+  "ja": "昨年、おばはカナダ出身の医師と結婚した。",
+  "why": "marry は他動詞なので「～と結婚する」は marry＋人。",
+  "wrong": {
+   "married with": "marry に with は不要。",
+   "married to": "be married to なら可だが、be 動詞がないので×。",
+   "got married": "get married は後ろに人を続けるとき to が必要（got married to）。"
+  }
+ },
+ {
+  "id": "GO-K-031",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 4,
+  "card": "GO-16",
+  "type": "空所補充",
+  "stem": "My brother helped me ( ) the heavy desk.",
+  "choices": [
+   "moving",
+   "moved",
+   "for moving",
+   "move"
+  ],
+  "answer": "move",
+  "ja": "兄は重い机を動かすのを手伝ってくれた。",
+  "why": "help A do（原形）で「A が～するのを手伝う」。",
+  "wrong": {
+   "moving": "help A ～ing の形はとらない。",
+   "moved": "過去分詞は続けない。",
+   "for moving": "help A for ～ing の形はない。"
+  }
+ },
+ {
+  "id": "GO-K-032",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 4,
+  "card": "GO-26",
+  "type": "空所補充",
+  "stem": "Could you ( ) me a favor?",
+  "choices": [
+   "do",
+   "make",
+   "give",
+   "take"
+  ],
+  "answer": "do",
+  "ja": "お願いを聞いてもらえませんか。",
+  "why": "do A a favor で「A の頼みを聞く」。",
+  "wrong": {
+   "make": "make A a favor とは言わない。",
+   "give": "give A a favor とは言わない。",
+   "take": "take A a favor とは言わない。"
+  }
+ },
+ {
+  "id": "GO-K-033",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 4,
+  "card": "GO-27",
+  "type": "空所補充",
+  "stem": "I like to ( ) to music while I study.",
+  "choices": [
+   "hear",
+   "watch",
+   "notice",
+   "listen"
+  ],
+  "answer": "listen",
+  "ja": "勉強中に音楽を聞くのが好きだ。",
+  "why": "to が続くので「耳を傾ける」の自動詞 listen。",
+  "wrong": {
+   "hear": "hear は他動詞で to をとらない。",
+   "watch": "watch は目で見る動詞で、to music とは続かない。",
+   "notice": "notice は他動詞で to をとらない。"
+  }
+ },
+ {
+  "id": "GO-K-034",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 4,
+  "card": "GO-01",
+  "type": "空所補充",
+  "stem": "What did she ( ) to you?",
+  "choices": [
+   "say",
+   "tell",
+   "speak",
+   "talk"
+  ],
+  "answer": "say",
+  "ja": "彼女はあなたに何と言ったの？",
+  "why": "発言内容（what）を目的語にとり、人を to you で示すのは say。",
+  "wrong": {
+   "tell": "tell は人を直接目的語にとる（What did she tell you?）。to you の形にはならない。",
+   "speak": "speak は what のような発言内容を目的語にとらない。",
+   "talk": "talk は自動詞で what を目的語にとれない。"
+  }
+ },
+ {
+  "id": "GO-K-035",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 4,
+  "card": "GO-02",
+  "type": "空所補充",
+  "stem": "He ( ) that the meeting had been canceled.",
+  "choices": [
+   "said",
+   "told",
+   "spoke",
+   "talked"
+  ],
+  "answer": "said",
+  "ja": "彼は会議は中止になったと言った。",
+  "why": "人をはさまずに直接 that 節を目的語にとるのは say。",
+  "wrong": {
+   "told": "tell は that 節の前に人が必要（told us that）。",
+   "spoke": "speak は that 節をとらない。",
+   "talked": "talk は that 節をとらない。"
+  }
+ },
+ {
+  "id": "GO-K-036",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 4,
+  "card": "GO-04",
+  "type": "空所補充",
+  "stem": "Someone ( ) my bike from the station parking lot.",
+  "choices": [
+   "robbed",
+   "deprived",
+   "stole",
+   "cleared"
+  ],
+  "answer": "stole",
+  "ja": "誰かが駅の駐輪場から私の自転車を盗んだ。",
+  "why": "物を目的語にとり from＋場所と結びつくのは steal。",
+  "wrong": {
+   "robbed": "rob は人・場所を目的語にとり、物は of で示す。",
+   "deprived": "deprive は A of B の形で、物を直接目的語にとらない。",
+   "cleared": "clear は「片づける」で意味が合わない。"
+  }
+ },
+ {
+  "id": "GO-K-037",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 4,
+  "card": "GO-06",
+  "type": "空所補充",
+  "stem": "Please ( ) me to call Grandma tonight.",
+  "choices": [
+   "remember",
+   "recall",
+   "remind",
+   "forget"
+  ],
+  "answer": "remind",
+  "ja": "今夜おばあちゃんに電話するよう私に念を押してね。",
+  "why": "「人＋to do」で「～するのを思い出させる」は remind。",
+  "wrong": {
+   "remember": "remember は「人＋to do」の形をとらない。",
+   "recall": "recall は「人＋to do」の形をとらない。",
+   "forget": "forget は「人＋to do」の形をとらない。"
+  }
+ },
+ {
+  "id": "GO-K-038",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 4,
+  "card": "GO-07",
+  "type": "空所補充",
+  "stem": "The sun ( ) in the east.",
+  "choices": [
+   "rises",
+   "raises",
+   "rising",
+   "risen"
+  ],
+  "answer": "rises",
+  "ja": "太陽は東から昇る。",
+  "why": "目的語がない「昇る」は自動詞 rise。一般的な事実なので現在形。",
+  "wrong": {
+   "raises": "raise は他動詞で目的語が必要。",
+   "rising": "rising だけでは文の動詞にならない。",
+   "risen": "risen は過去分詞で、has などがないと使えない。"
+  }
+ },
+ {
+  "id": "GO-K-039",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 4,
+  "card": "GO-09",
+  "type": "空所補充",
+  "stem": "May I ( ) the bathroom?",
+  "choices": [
+   "use",
+   "borrow",
+   "lend",
+   "rent"
+  ],
+  "answer": "use",
+  "ja": "トイレをお借りしてもいいですか。",
+  "why": "その場で使わせてもらうもの（トイレ）は use。",
+  "wrong": {
+   "borrow": "borrow は持ち出して使う物に使う。トイレは持ち出せない。",
+   "lend": "lend は「貸す」。",
+   "rent": "rent は料金を払って借りる場合。"
+  }
+ },
+ {
+  "id": "GO-K-040",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 4,
+  "card": "GO-10",
+  "type": "空所補充",
+  "stem": "My sister ( ) a lot of money on clothes.",
+  "choices": [
+   "costs",
+   "takes",
+   "pays",
+   "spends"
+  ],
+  "answer": "spends",
+  "ja": "姉は服に多くのお金を使う。",
+  "why": "人が主語で「お金を～に使う」は spend 金額 on ～。",
+  "wrong": {
+   "costs": "cost は物・行為が主語。",
+   "takes": "take は時間がかかる意味。",
+   "pays": "pay は「～の代金を払う」なら pay for で、on とは結びつかない。"
+  }
+ },
+ {
+  "id": "GO-K-041",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 5,
+  "card": "GO-11",
+  "type": "空所補充",
+  "stem": "Your red tie ( ) your gray suit well.",
+  "choices": [
+   "fits",
+   "goes",
+   "goes with",
+   "becomes"
+  ],
+  "answer": "goes with",
+  "ja": "赤いネクタイはグレーのスーツによく合っている。",
+  "why": "物と物が調和するのは go with。",
+  "wrong": {
+   "fits": "fit はサイズが合うこと。ネクタイとスーツの組み合わせには使わない。",
+   "goes": "go だけでは目的語をとれない（go with が必要）。",
+   "becomes": "become は「人に似合う」で、物と物の調和には使わない。"
+  }
+ },
+ {
+  "id": "GO-K-042",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 5,
+  "card": "GO-12",
+  "type": "空所補充",
+  "stem": "The students quietly ( ) the classroom.",
+  "choices": [
+   "entered into",
+   "entered",
+   "went",
+   "came"
+  ],
+  "answer": "entered",
+  "ja": "生徒たちは静かに教室に入った。",
+  "why": "enter は他動詞で「～に入る」。前置詞は不要。",
+  "wrong": {
+   "entered into": "enter into は「（議論・契約など）を始める」で、部屋に入る意味では使わない。",
+   "went": "go は自動詞。went into なら可。",
+   "came": "come は自動詞。came into なら可。"
+  }
+ },
+ {
+  "id": "GO-K-043",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 5,
+  "card": "GO-13",
+  "type": "空所補充",
+  "stem": "My sister graduated ( ) high school last March.",
+  "choices": [
+   "of",
+   "from",
+   "on",
+   "to"
+  ],
+  "answer": "from",
+  "ja": "姉はこの3月に高校を卒業した。",
+  "why": "graduate は自動詞で「～を卒業する」は graduate from。",
+  "wrong": {
+   "of": "graduate of の形はない（名詞 a graduate of は別）。",
+   "on": "graduate on の形はない。",
+   "to": "graduate to は「～に進む」の意味になる。"
+  }
+ },
+ {
+  "id": "GO-K-044",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 5,
+  "card": "GO-14",
+  "type": "空所補充",
+  "stem": "His parents ( ) him from playing video games after ten.",
+  "choices": [
+   "allow",
+   "prohibit",
+   "let",
+   "encourage"
+  ],
+  "answer": "prohibit",
+  "ja": "両親は10時以降テレビゲームをすることを彼に禁じている。",
+  "why": "prohibit A from ～ing で「A が～するのを禁じる」。",
+  "wrong": {
+   "allow": "allow は A to do で、from をとらない。",
+   "let": "let は A＋原形で、from をとらない。",
+   "encourage": "encourage は A to do で、from をとらない。"
+  }
+ },
+ {
+  "id": "GO-K-045",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 5,
+  "card": "GO-15",
+  "type": "空所補充",
+  "stem": "My parents won't ( ) me go to the concert alone.",
+  "choices": [
+   "let",
+   "allow",
+   "permit",
+   "enable"
+  ],
+  "answer": "let",
+  "ja": "両親は私が一人でコンサートに行くのを許してくれない。",
+  "why": "A＋原形（go）をとって「A に～させてやる」のは let。",
+  "wrong": {
+   "allow": "allow は A to do。原形は続けない。",
+   "permit": "permit は A to do。原形は続けない。",
+   "enable": "enable は A to do。原形は続けない。"
+  }
+ },
+ {
+  "id": "GO-K-046",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 5,
+  "card": "GO-16",
+  "type": "空所補充",
+  "stem": "Please help ( ) to anything on the table.",
+  "choices": [
+   "you",
+   "your",
+   "yourself",
+   "by yourself"
+  ],
+  "answer": "yourself",
+  "ja": "テーブルの上のものはどれでもご自由にどうぞ。",
+  "why": "help oneself to ～ で「～を自由に取って食べる」。",
+  "wrong": {
+   "you": "主語（命令文の you）と同じ人なので再帰代名詞にする。",
+   "your": "所有格は目的語にならない。",
+   "by yourself": "by yourself は「一人で」の意味で、help の目的語にならない。"
+  }
+ },
+ {
+  "id": "GO-K-047",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 5,
+  "card": "GO-17",
+  "type": "空所補充",
+  "stem": "She asked me ( ) the window.",
+  "choices": [
+   "to open",
+   "open",
+   "opening",
+   "for opening"
+  ],
+  "answer": "to open",
+  "ja": "彼女は私に窓を開けるよう頼んだ。",
+  "why": "ask A to do で「A に～するよう頼む」。",
+  "wrong": {
+   "open": "ask は「人＋原形」をとらない。",
+   "opening": "ask A ～ing の形はとらない。",
+   "for opening": "ask A for の後ろは名詞。行為を頼むなら to do。"
+  }
+ },
+ {
+  "id": "GO-K-048",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 5,
+  "card": "GO-18",
+  "type": "空所補充",
+  "stem": "My friend ( ) going to the new café.",
+  "choices": [
+   "wanted",
+   "hoped",
+   "decided",
+   "recommended"
+  ],
+  "answer": "recommended",
+  "ja": "友人は新しいカフェに行くことを勧めた。",
+  "why": "～ing を目的語にとって「～することを勧める」のは recommend。",
+  "wrong": {
+   "wanted": "want は to do をとる。～ing は続けない。",
+   "hoped": "hope は to do か that 節をとる。",
+   "decided": "decide は to do をとる。"
+  }
+ },
+ {
+  "id": "GO-K-049",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 5,
+  "card": "GO-19",
+  "type": "空所補充",
+  "stem": "The teacher praised Mika ( ) her excellent speech.",
+  "choices": [
+   "about",
+   "with",
+   "for",
+   "by"
+  ],
+  "answer": "for",
+  "ja": "先生はミカのすばらしいスピーチをほめた。",
+  "why": "praise A for B で「B のことで A をほめる」。",
+  "wrong": {
+   "about": "praise A about B とは言わない。",
+   "with": "praise A with B とは言わない。",
+   "by": "by は行為者や手段を表し、ほめる理由にならない。"
+  }
+ },
+ {
+  "id": "GO-K-050",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 5,
+  "card": "GO-20",
+  "type": "空所補充",
+  "stem": "Cows supply us ( ) milk.",
+  "choices": [
+   "with",
+   "for",
+   "by",
+   "of"
+  ],
+  "answer": "with",
+  "ja": "牛は私たちに牛乳を供給してくれる。",
+  "why": "supply A（人）with B（物）。",
+  "wrong": {
+   "for": "for は supply B for A のように物が先のとき。",
+   "by": "supply A by B の形はない。",
+   "of": "supply A of B の形はない。"
+  }
+ },
+ {
+  "id": "GO-K-051",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 6,
+  "card": "GO-21",
+  "type": "空所補充",
+  "stem": "We think ( ) him as our leader.",
+  "choices": [
+   "to",
+   "for",
+   "of",
+   "with"
+  ],
+  "answer": "of",
+  "ja": "私たちは彼をリーダーだと思っている。",
+  "why": "think of A as B で「A を B とみなす」。",
+  "wrong": {
+   "to": "think to A as B の形はない。",
+   "for": "think for A as B の形はない。",
+   "with": "think with A as B の形はない。"
+  }
+ },
+ {
+  "id": "GO-K-052",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 6,
+  "card": "GO-24",
+  "type": "空所補充",
+  "stem": "My parents want me ( ) a nurse.",
+  "choices": [
+   "become",
+   "to become",
+   "becoming",
+   "that I become"
+  ],
+  "answer": "to become",
+  "ja": "両親は私に看護師になってほしいと思っている。",
+  "why": "want A to do で「A に～してほしい」。",
+  "wrong": {
+   "become": "want は「人＋原形」をとらない。",
+   "becoming": "want A ～ing の形はとらない。",
+   "that I become": "want は that 節をとらない。"
+  }
+ },
+ {
+  "id": "GO-K-053",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 6,
+  "card": "GO-25",
+  "type": "空所補充",
+  "stem": "Japan ( ) Brazil 2-1 in the match.",
+  "choices": [
+   "won",
+   "beat",
+   "gained",
+   "got"
+  ],
+  "answer": "beat",
+  "ja": "その試合で日本がブラジルを2対1で破った。",
+  "why": "相手（Brazil）を目的語にとって「負かす」のは beat。",
+  "wrong": {
+   "won": "win は試合・賞を目的語にとり、相手はとらない。",
+   "gained": "gain は「得る」で、相手を負かす意味にならない。",
+   "got": "get は相手を負かす意味にならない。"
+  }
+ },
+ {
+  "id": "GO-K-054",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 6,
+  "card": "GO-26",
+  "type": "空所補充",
+  "stem": "Eating too much sugar can ( ) harm to your teeth.",
+  "choices": [
+   "make",
+   "do",
+   "give",
+   "take"
+  ],
+  "answer": "do",
+  "ja": "砂糖をとりすぎると歯に害を与えることがある。",
+  "why": "「害を与える」は do harm (to ～)。",
+  "wrong": {
+   "make": "make harm とは言わない。",
+   "give": "give harm とは言わない。",
+   "take": "take harm とは言わない。"
+  }
+ },
+ {
+  "id": "GO-K-055",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 6,
+  "card": "GO-27",
+  "type": "空所補充",
+  "stem": "Did you ( ) that strange noise last night?",
+  "choices": [
+   "listen",
+   "hear",
+   "look",
+   "watch"
+  ],
+  "answer": "hear",
+  "ja": "昨夜、あの変な音が聞こえた？",
+  "why": "音が自然に耳に入るのは hear。前置詞なしで目的語をとる。",
+  "wrong": {
+   "listen": "listen は自動詞で、目的語の前に to が必要。",
+   "look": "look は目で見る動詞で、自動詞なので at も必要。",
+   "watch": "watch は目で見る動詞で、音には使わない。"
+  }
+ },
+ {
+  "id": "GO-K-056",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 6,
+  "card": "GO-29",
+  "type": "空所補充",
+  "stem": "Although the test was hard, I ( ) to pass it.",
+  "choices": [
+   "managed",
+   "succeeded",
+   "achieved",
+   "made"
+  ],
+  "answer": "managed",
+  "ja": "試験は難しかったが、なんとか合格した。",
+  "why": "manage to do で「なんとか～する」。",
+  "wrong": {
+   "succeeded": "succeed は succeed in ～ing。to do はとらない。",
+   "achieved": "achieve は名詞を目的語にとり、to do はとらない。",
+   "made": "make to do の形はない。"
+  }
+ },
+ {
+  "id": "GO-K-057",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 6,
+  "card": "GO-30",
+  "type": "空所補充",
+  "stem": "What time did you arrive ( ) the airport?",
+  "choices": [
+   "at",
+   "to",
+   "on",
+   "for"
+  ],
+  "answer": "at",
+  "ja": "何時に空港に着いたの？",
+  "why": "空港のような地点に着くのは arrive at。",
+  "wrong": {
+   "to": "arrive to とは言わない。",
+   "on": "arrive on は「（日・時）に着く」のときで、場所には使わない。",
+   "for": "arrive for は「（行事）のために着く」で、場所には使わない。"
+  }
+ },
+ {
+  "id": "GO-K-058",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 6,
+  "card": "GO-01",
+  "type": "空所補充",
+  "stem": "Grandpa ( ) us a funny story every night.",
+  "choices": [
+   "says",
+   "tells",
+   "speaks",
+   "talks"
+  ],
+  "answer": "tells",
+  "ja": "祖父は毎晩私たちにおもしろい話をしてくれる。",
+  "why": "人＋物（us a story）の2つの目的語をとれるのは tell。",
+  "wrong": {
+   "says": "say は人を直接目的語にとらない。",
+   "speaks": "speak は「人に話を」の二重目的語をとらない。",
+   "talks": "talk は目的語を2つとらない。"
+  }
+ },
+ {
+  "id": "GO-K-059",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 6,
+  "card": "GO-02",
+  "type": "空所補充",
+  "stem": "Kenji ( ) to me that he wanted to be a pilot.",
+  "choices": [
+   "told",
+   "said",
+   "talked",
+   "spoke"
+  ],
+  "answer": "said",
+  "ja": "健二はパイロットになりたいと私に言った。",
+  "why": "to＋人のあとに that 節を続けられるのは say。",
+  "wrong": {
+   "told": "tell は人を直接目的語にとるので to は不要（told me that）。",
+   "talked": "talk は that 節をとらない。",
+   "spoke": "speak は that 節をとらない。"
+  }
+ },
+ {
+  "id": "GO-K-060",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 6,
+  "card": "GO-09",
+  "type": "空所補充",
+  "stem": "We ( ) a small boat by the hour at the lake.",
+  "choices": [
+   "borrowed",
+   "lent",
+   "owed",
+   "rented"
+  ],
+  "answer": "rented",
+  "ja": "湖で小さなボートを時間制で借りた。",
+  "why": "料金を払って（by the hour＝時間制で）借りるのは rent。",
+  "wrong": {
+   "borrowed": "borrow は無料で借りる場合。時間制の料金には合わない。",
+   "lent": "lent は「貸した」で意味が逆。",
+   "owed": "owe は「借りがある」で、借りる行為を表さない。"
+  }
+ },
+ {
+  "id": "GO-K-061",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 7,
+  "card": "GO-10",
+  "type": "空所補充",
+  "stem": "It will ( ) you a lot of money to fix the roof.",
+  "choices": [
+   "cost",
+   "spend",
+   "pay",
+   "owe"
+  ],
+  "answer": "cost",
+  "ja": "屋根を直すには多額のお金がかかるだろう。",
+  "why": "It costs 人 金額 to do で「～するのに（人に）金額がかかる」。",
+  "wrong": {
+   "spend": "spend は人が主語。It を主語にしない。",
+   "pay": "pay は人が払う動詞で、It costs の形をとらない。",
+   "owe": "owe は「借りがある」で意味が合わない。"
+  }
+ },
+ {
+  "id": "GO-K-062",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 7,
+  "card": "GO-12",
+  "type": "空所補充",
+  "stem": "Ms. Tanaka will ( ) the meeting tomorrow.",
+  "choices": [
+   "attend to",
+   "participate",
+   "take part",
+   "attend"
+  ],
+  "answer": "attend",
+  "ja": "田中先生は明日の会議に出席する。",
+  "why": "attend（出席する）は他動詞で前置詞は不要。",
+  "wrong": {
+   "attend to": "attend to は「～の世話をする・～に対処する」で意味が違う。",
+   "participate": "participate は自動詞。participate in が必要。",
+   "take part": "take part は take part in が必要。"
+  }
+ },
+ {
+  "id": "GO-K-063",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 7,
+  "card": "GO-16",
+  "type": "空所補充",
+  "stem": "Lucy ( ) her father wash the car.",
+  "choices": [
+   "helped",
+   "assisted",
+   "supported",
+   "encouraged"
+  ],
+  "answer": "helped",
+  "ja": "ルーシーは父親が洗車するのを手伝った。",
+  "why": "「O＋原形」をとって「O が～するのを手伝う」のは help。",
+  "wrong": {
+   "assisted": "assist は O＋原形をとらない（assist A in ～ing / with B）。",
+   "supported": "support は O＋原形をとらない。",
+   "encouraged": "encourage は O＋to do。原形は続けない。"
+  }
+ },
+ {
+  "id": "GO-K-064",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 7,
+  "card": "GO-26",
+  "type": "空所補充",
+  "stem": "She ( ) a big decision to study in Germany.",
+  "choices": [
+   "did",
+   "had",
+   "got",
+   "made"
+  ],
+  "answer": "made",
+  "ja": "彼女はドイツで学ぶという大きな決断をした。",
+  "why": "「決断する」は make a decision。",
+  "wrong": {
+   "did": "do a decision とは言わない。",
+   "had": "have a decision とは言わない。",
+   "got": "get a decision では「決断する」にならない。"
+  }
+ },
+ {
+  "id": "GO-K-065",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 7,
+  "card": "GO-27",
+  "type": "空所補充",
+  "stem": "We ( ) the soccer game on TV last night.",
+  "choices": [
+   "watched",
+   "looked",
+   "listened",
+   "heard"
+  ],
+  "answer": "watched",
+  "ja": "昨夜テレビでサッカーの試合を見た。",
+  "why": "動いているもの（試合・テレビ）をじっと見るのは watch。",
+  "wrong": {
+   "looked": "look は自動詞で at が必要。",
+   "listened": "listen は自動詞で to が必要。また耳で聞く動詞。",
+   "heard": "hear は耳で聞く動詞で、テレビの試合を「見る」にならない。"
+  }
+ },
+ {
+  "id": "GO-K-066",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 7,
+  "card": "GO-22",
+  "type": "空所補充",
+  "stem": "It's hard to distinguish ( ) the twins.",
+  "choices": [
+   "from",
+   "with",
+   "of",
+   "between"
+  ],
+  "answer": "between",
+  "ja": "その双子を見分けるのは難しい。",
+  "why": "二者の区別は distinguish between A and B。the twins は2人なので between。",
+  "wrong": {
+   "from": "from は distinguish A from B の形で、A が前に必要。",
+   "with": "distinguish with の形はない。",
+   "of": "distinguish of の形はない。"
+  }
+ },
+ {
+  "id": "GO-K-067",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 7,
+  "card": "GO-04",
+  "type": "空所補充",
+  "stem": "The thieves robbed the shop ( ) all its cash.",
+  "choices": [
+   "of",
+   "from",
+   "for",
+   "with"
+  ],
+  "answer": "of",
+  "ja": "泥棒たちはその店から現金をすべて奪った。",
+  "why": "rob A of B で「A から B を奪う」。",
+  "wrong": {
+   "from": "from は steal B from A の場合。",
+   "for": "rob A for B の形はない。",
+   "with": "rob A with B の形はない。"
+  }
+ },
+ {
+  "id": "GO-K-068",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 7,
+  "card": "GO-06",
+  "type": "空所補充",
+  "stem": "The airline informed passengers ( ) the delay.",
+  "choices": [
+   "at",
+   "of",
+   "for",
+   "on"
+  ],
+  "answer": "of",
+  "ja": "航空会社は乗客に遅延を知らせた。",
+  "why": "inform A of B で「A に B を知らせる」。",
+  "wrong": {
+   "at": "inform A at B の形はない。",
+   "for": "inform A for B の形はない。",
+   "on": "inform A on B は「人＋内容」の基本形としては使わない。正解は of。"
+  }
+ },
+ {
+  "id": "GO-K-069",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 7,
+  "card": "GO-07",
+  "type": "空所補充",
+  "stem": "Please ( ) your bags on the table.",
+  "choices": [
+   "lay",
+   "lie",
+   "lies",
+   "lying"
+  ],
+  "answer": "lay",
+  "ja": "かばんをテーブルの上に置いてください。",
+  "why": "目的語（your bags）があるので他動詞 lay（置く）の原形。",
+  "wrong": {
+   "lie": "lie は自動詞で目的語をとらない。",
+   "lies": "命令文なので原形。また lie は自動詞。",
+   "lying": "命令文に ～ing 形は使わない。"
+  }
+ },
+ {
+  "id": "GO-K-070",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 7,
+  "card": "GO-11",
+  "type": "空所補充",
+  "stem": "Short hair really ( ) you.",
+  "choices": [
+   "suits",
+   "fits",
+   "matches",
+   "goes with"
+  ],
+  "answer": "suits",
+  "ja": "短い髪は本当によく似合っているね。",
+  "why": "髪型・服装が人に似合うのは suit。",
+  "wrong": {
+   "fits": "fit はサイズが合うこと。",
+   "matches": "match は物と物が合うことで、人に似合う意味には使わない。",
+   "goes with": "go with は物と物が合うこと。"
+  }
+ },
+ {
+  "id": "GO-K-071",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 8,
+  "card": "GO-13",
+  "type": "空所補充",
+  "stem": "Did you reply ( ) her email?",
+  "choices": [
+   "for",
+   "at",
+   "to",
+   "of"
+  ],
+  "answer": "to",
+  "ja": "彼女のメールに返信した？",
+  "why": "reply は自動詞で「～に返事をする」は reply to。",
+  "wrong": {
+   "for": "reply for の形はない。",
+   "at": "reply at の形はない。",
+   "of": "reply of の形はない。"
+  }
+ },
+ {
+  "id": "GO-K-072",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 8,
+  "card": "GO-14",
+  "type": "空所補充",
+  "stem": "The noise stopped me ( ) sleeping well.",
+  "choices": [
+   "to",
+   "from",
+   "for",
+   "of"
+  ],
+  "answer": "from",
+  "ja": "騒音のせいでよく眠れなかった。",
+  "why": "stop A from ～ing で「A が～するのを妨げる」。",
+  "wrong": {
+   "to": "stop A to の形にはならない。",
+   "for": "stop A for ～ing の形はない。",
+   "of": "stop A of ～ing の形はない。"
+  }
+ },
+ {
+  "id": "GO-K-073",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 8,
+  "card": "GO-15",
+  "type": "空所補充",
+  "stem": "The teacher encouraged us ( ) more questions.",
+  "choices": [
+   "to ask",
+   "ask",
+   "asking",
+   "asked"
+  ],
+  "answer": "to ask",
+  "ja": "先生は私たちにもっと質問するよう励ました。",
+  "why": "encourage A to do で「A が～するよう励ます」。",
+  "wrong": {
+   "ask": "encourage は原形をとらない。",
+   "asking": "encourage A ～ing の形はとらない。",
+   "asked": "過去分詞は続かない。"
+  }
+ },
+ {
+  "id": "GO-K-074",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 8,
+  "card": "GO-17",
+  "type": "空所補充",
+  "stem": "May I ask a favor ( ) you?",
+  "choices": [
+   "to",
+   "for",
+   "with",
+   "of"
+  ],
+  "answer": "of",
+  "ja": "あなたにお願いがあるのですが。",
+  "why": "ask a favor of A で「A に頼みごとをする」。",
+  "wrong": {
+   "to": "ask a favor to A とは言わない。",
+   "for": "ask a favor for A とは言わない。",
+   "with": "ask a favor with A とは言わない。"
+  }
+ },
+ {
+  "id": "GO-K-075",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 8,
+  "card": "GO-18",
+  "type": "空所補充",
+  "stem": "He insisted ( ) paying for dinner.",
+  "choices": [
+   "to",
+   "in",
+   "on",
+   "at"
+  ],
+  "answer": "on",
+  "ja": "彼は夕食代を払うと言ってきかなかった。",
+  "why": "insist on ～ing で「～すると言い張る」。",
+  "wrong": {
+   "to": "insist to ～ing の形はない（insist to do も×）。",
+   "in": "insist in の形はない。",
+   "at": "insist at の形はない。"
+  }
+ },
+ {
+  "id": "GO-K-076",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 8,
+  "card": "GO-19",
+  "type": "空所補充",
+  "stem": "Don't blame me ( ) your mistake.",
+  "choices": [
+   "on",
+   "to",
+   "for",
+   "with"
+  ],
+  "answer": "for",
+  "ja": "自分の失敗を私のせいにしないで。",
+  "why": "blame A（人）for B（事）で「B を A のせいにする」。",
+  "wrong": {
+   "on": "on を使うなら blame your mistake on me の語順になる。",
+   "to": "blame A to B とは言わない。",
+   "with": "blame A with B とは言わない。"
+  }
+ },
+ {
+  "id": "GO-K-077",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 8,
+  "card": "GO-20",
+  "type": "空所補充",
+  "stem": "The city provides free meals ( ) elderly people.",
+  "choices": [
+   "with",
+   "of",
+   "for",
+   "by"
+  ],
+  "answer": "for",
+  "ja": "市はお年寄りに無料の食事を提供している。",
+  "why": "物が先に来る provide B for A の形。",
+  "wrong": {
+   "with": "with は provide A with B のように人が先のとき。",
+   "of": "provide B of A の形はない。",
+   "by": "by は提供する側を表すので意味が合わない。"
+  }
+ },
+ {
+  "id": "GO-K-078",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 8,
+  "card": "GO-21",
+  "type": "空所補充",
+  "stem": "Everyone ( ) her as the best player on the team.",
+  "choices": [
+   "regards",
+   "thinks",
+   "believes",
+   "finds"
+  ],
+  "answer": "regards",
+  "ja": "誰もが彼女をチームで一番の選手とみなしている。",
+  "why": "A as B を直接とって「みなす」のは regard。",
+  "wrong": {
+   "thinks": "think は think of A as B と of が必要。",
+   "believes": "believe は A as B の形をとらない。",
+   "finds": "find は find A (to be) B で、as はとらない。"
+  }
+ },
+ {
+  "id": "GO-K-079",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 8,
+  "card": "GO-24",
+  "type": "空所補充",
+  "stem": "We ( ) you good luck in the contest.",
+  "choices": [
+   "hope",
+   "want",
+   "wish",
+   "expect"
+  ],
+  "answer": "wish",
+  "ja": "コンテストでの幸運を祈っています。",
+  "why": "wish A B（SVOO）で「A に B を祈る」。",
+  "wrong": {
+   "hope": "hope は人と物の2つの目的語をとらない。",
+   "want": "want は人と物の2つの目的語をとらない。",
+   "expect": "expect は人と物の2つの目的語をとらない。"
+  }
+ },
+ {
+  "id": "GO-K-080",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 8,
+  "card": "GO-25",
+  "type": "空所補充",
+  "stem": "Who ( ) the first prize in the speech contest?",
+  "choices": [
+   "beat",
+   "defeated",
+   "won",
+   "gave"
+  ],
+  "answer": "won",
+  "ja": "スピーチコンテストで1等賞を取ったのは誰？",
+  "why": "賞を目的語にとって「勝ち取る」のは win。",
+  "wrong": {
+   "beat": "beat は相手を目的語にとる。賞はとらない。",
+   "defeated": "defeat は相手を目的語にとる。",
+   "gave": "give は「与える」で意味が逆。"
+  }
+ },
+ {
+  "id": "GO-K-081",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 9,
+  "card": "GO-29",
+  "type": "空所補充",
+  "stem": "He failed ( ) the last train.",
+  "choices": [
+   "to catch",
+   "catching",
+   "catch",
+   "caught"
+  ],
+  "answer": "to catch",
+  "ja": "彼は終電に乗り遅れた。",
+  "why": "fail to do で「～しない・できない」。",
+  "wrong": {
+   "catching": "fail は ～ing をとらない。",
+   "catch": "fail の後ろに原形は置けない。",
+   "caught": "過去分詞は続かない。"
+  }
+ },
+ {
+  "id": "GO-K-082",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 9,
+  "card": "GO-30",
+  "type": "空所補充",
+  "stem": "You should ( ) a doctor if the pain continues.",
+  "choices": [
+   "meet",
+   "see",
+   "look",
+   "watch"
+  ],
+  "answer": "see",
+  "ja": "痛みが続くなら医者に診てもらうべきだ。",
+  "why": "「医者に診てもらう」は see a doctor。",
+  "wrong": {
+   "meet": "meet a doctor は「医者と会う（知り合う）」で、診察の意味にならない。",
+   "look": "look は自動詞で目的語をとらない。",
+   "watch": "watch a doctor は「医者を見守る」で意味が合わない。"
+  }
+ },
+ {
+  "id": "GO-K-083",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 9,
+  "card": "GO-01",
+  "type": "空所補充",
+  "stem": "I need to ( ) with you about the school trip.",
+  "choices": [
+   "tell",
+   "say",
+   "discuss",
+   "talk"
+  ],
+  "answer": "talk",
+  "ja": "修学旅行のことであなたと話をする必要がある。",
+  "why": "with＋人、about＋話題と前置詞で続けられる自動詞は talk。",
+  "wrong": {
+   "tell": "tell は人を目的語にとるので with は不要（tell you about）。",
+   "say": "say は with＋人の形をとらない。",
+   "discuss": "discuss は他動詞なので about は不要（discuss the trip with you）。"
+  }
+ },
+ {
+  "id": "GO-K-084",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 9,
+  "card": "GO-02",
+  "type": "空所補充",
+  "stem": "Our coach ( ) us not to give up until the end.",
+  "choices": [
+   "told",
+   "said",
+   "talked",
+   "suggested"
+  ],
+  "answer": "told",
+  "ja": "コーチは私たちに最後まであきらめるなと言った。",
+  "why": "「人＋not to do」で指示を伝えるのは tell。",
+  "wrong": {
+   "said": "say A to do の形はない。",
+   "talked": "talk は「人＋to do」をとらない。",
+   "suggested": "suggest は「人＋to do」をとらない。"
+  }
+ },
+ {
+  "id": "GO-K-085",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 9,
+  "card": "GO-09",
+  "type": "空所補充",
+  "stem": "I ( ) this novel from the school library yesterday.",
+  "choices": [
+   "lent",
+   "rented",
+   "used",
+   "borrowed"
+  ],
+  "answer": "borrowed",
+  "ja": "昨日この小説を学校の図書館から借りた。",
+  "why": "無料で借りて持ち出すのは borrow。from＋貸し手と結びつく。",
+  "wrong": {
+   "lent": "lent は「貸した」で意味が逆。",
+   "rented": "学校の図書館は無料なので、料金を払う rent は合わない。",
+   "used": "use は「使う」で from the library と結びつかない。"
+  }
+ },
+ {
+  "id": "GO-K-086",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 9,
+  "card": "GO-10",
+  "type": "空所補充",
+  "stem": "We ( ) the whole weekend on the science project.",
+  "choices": [
+   "took",
+   "spent",
+   "cost",
+   "made"
+  ],
+  "answer": "spent",
+  "ja": "私たちは週末をまるごと理科の研究に費やした。",
+  "why": "人が主語で「時間を～に費やす」は spend 時間 on ～。",
+  "wrong": {
+   "took": "take は It ～ to do の形で使い、人主語で時間 on ～ とはしない。",
+   "cost": "cost は物・行為が主語。",
+   "made": "make は時間を「費やす」意味にならない。"
+  }
+ },
+ {
+  "id": "GO-K-087",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 9,
+  "card": "GO-12",
+  "type": "空所補充",
+  "stem": "Lisa ( ) her mother very closely.",
+  "choices": [
+   "resembles to",
+   "resembles",
+   "resembles with",
+   "looks"
+  ],
+  "answer": "resembles",
+  "ja": "リサは母親にとてもよく似ている。",
+  "why": "resemble は他動詞で「～に似ている」。前置詞は不要。",
+  "wrong": {
+   "resembles to": "resemble に to は不要。",
+   "resembles with": "resemble に with は不要。",
+   "looks": "look は look like her mother としないと「似ている」にならない。"
+  }
+ },
+ {
+  "id": "GO-K-088",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 9,
+  "card": "GO-16",
+  "type": "空所補充",
+  "stem": "Will you help ( ) with the dishes?",
+  "choices": [
+   "my",
+   "mine",
+   "for me",
+   "me"
+  ],
+  "answer": "me",
+  "ja": "皿洗いを手伝ってくれない？",
+  "why": "help の目的語は「人」。help A with B。",
+  "wrong": {
+   "my": "所有格 my の後ろには名詞が必要。",
+   "mine": "mine（私のもの）は人を表さない。",
+   "for me": "help for me の形はない。"
+  }
+ },
+ {
+  "id": "GO-K-089",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 9,
+  "card": "GO-26",
+  "type": "空所補充",
+  "stem": "Just ( ) your best, and don't worry about the result.",
+  "choices": [
+   "make",
+   "take",
+   "have",
+   "do"
+  ],
+  "answer": "do",
+  "ja": "ただ全力を尽くして、結果は気にしないで。",
+  "why": "「全力を尽くす」は do one's best。",
+  "wrong": {
+   "make": "make one's best とは言わない。",
+   "take": "take one's best とは言わない。",
+   "have": "have one's best とは言わない。"
+  }
+ },
+ {
+  "id": "GO-K-090",
+  "unit": "動詞の語法",
+  "level": "基礎",
+  "set": 9,
+  "card": "GO-27",
+  "type": "空所補充",
+  "stem": "Did you ( ) that Tom had cut his hair?",
+  "choices": [
+   "look",
+   "notice",
+   "listen",
+   "watch"
+  ],
+  "answer": "notice",
+  "ja": "トムが髪を切ったことに気づいた？",
+  "why": "that 節をとって「～に気づく」は notice。",
+  "wrong": {
+   "look": "look は that 節をとらない。",
+   "listen": "listen は that 節をとらない。",
+   "watch": "watch は that 節をとらない。"
+  }
+ },
+ {
+  "id": "GO-H-001",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 1,
+  "card": "GO-01",
+  "type": "空所補充",
+  "stem": "Could you ( ) a little louder? I can't hear you.",
+  "choices": [
+   "speak",
+   "say",
+   "tell",
+   "speech"
+  ],
+  "answer": "speak",
+  "ja": "もう少し大きな声で話してもらえますか。聞こえないのです。",
+  "why": "目的語なしで「話す・声を出す」の自動詞は speak。",
+  "wrong": {
+   "say": "say は発言内容を目的語にとる他動詞で、単独では使いにくい。",
+   "tell": "tell は人や内容を目的語にとる。",
+   "speech": "speech は名詞で、動詞の位置に置けない。"
+  }
+ },
+ {
+  "id": "GO-H-002",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 1,
+  "card": "GO-04",
+  "type": "空所補充",
+  "stem": "The man was arrested for ( ) jewels from the museum.",
+  "choices": [
+   "robbing",
+   "depriving",
+   "ridding",
+   "stealing"
+  ],
+  "answer": "stealing",
+  "ja": "その男は博物館から宝石を盗んだ罪で逮捕された。",
+  "why": "物（jewels）を目的語にとり from＋場所と続くのは steal。",
+  "wrong": {
+   "robbing": "rob は人・場所を目的語にとり、物は of で示す。",
+   "depriving": "deprive は A of B の形で、物を直接目的語にとらない。",
+   "ridding": "rid は A of B の形で「取り除く」。"
+  }
+ },
+ {
+  "id": "GO-H-003",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 1,
+  "card": "GO-06",
+  "type": "空所補充",
+  "stem": "The nurse ( ) me of the side effects of the medicine.",
+  "choices": [
+   "warned",
+   "said",
+   "spoke",
+   "explained"
+  ],
+  "answer": "warned",
+  "ja": "看護師は薬の副作用について私に注意した。",
+  "why": "warn A of B で「A に B を警告する」。",
+  "wrong": {
+   "said": "say は人を直接目的語にとらない。",
+   "spoke": "speak は人を直接目的語にとらない。",
+   "explained": "explain は人を直接目的語にとらない（explain B to A）。"
+  }
+ },
+ {
+  "id": "GO-H-004",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 1,
+  "card": "GO-09",
+  "type": "空所補充",
+  "stem": "We ( ) an apartment near the university for four years.",
+  "choices": [
+   "borrowed",
+   "lent",
+   "used",
+   "rented"
+  ],
+  "answer": "rented",
+  "ja": "私たちは大学の近くのアパートを4年間借りていた。",
+  "why": "家賃を払って部屋を借りるのは rent。",
+  "wrong": {
+   "borrowed": "borrow は無料で借りる場合。アパートには使わない。",
+   "lent": "lent は「貸した」で意味が逆。",
+   "used": "use は「使う」で、借りて住む意味にならない。"
+  }
+ },
+ {
+  "id": "GO-H-005",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 1,
+  "card": "GO-10",
+  "type": "空所補充",
+  "stem": "It ( ) me three days to read this book.",
+  "choices": [
+   "cost",
+   "took",
+   "spent",
+   "needed"
+  ],
+  "answer": "took",
+  "ja": "この本を読むのに3日かかった。",
+  "why": "It takes 人 時間 to do で「～するのに（人が）時間がかかる」。",
+  "wrong": {
+   "cost": "cost はお金がかかる場合。",
+   "spent": "spend は人が主語。",
+   "needed": "need はこの形で「時間がかかる」の意味にならない。"
+  }
+ },
+ {
+  "id": "GO-H-006",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 1,
+  "card": "GO-11",
+  "type": "空所補充",
+  "stem": "Will Thursday afternoon ( ) you for the meeting?",
+  "choices": [
+   "become",
+   "suit",
+   "match",
+   "go with"
+  ],
+  "answer": "suit",
+  "ja": "木曜の午後は会議の都合がよろしいですか。",
+  "why": "予定が人の都合に合うのは suit。",
+  "wrong": {
+   "become": "become は服装などが「似合う」で、予定には使わない。",
+   "match": "match は物と物が調和すること。",
+   "go with": "go with は物と物が合うこと。"
+  }
+ },
+ {
+  "id": "GO-H-007",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 1,
+  "card": "GO-12",
+  "type": "空所補充",
+  "stem": "As the train ( ) the station, it began to slow down.",
+  "choices": [
+   "approached",
+   "approached to",
+   "came",
+   "arrived"
+  ],
+  "answer": "approached",
+  "ja": "電車は駅に近づくと減速し始めた。",
+  "why": "approach は他動詞で「～に近づく」。前置詞は不要。",
+  "wrong": {
+   "approached to": "approach に to は不要。",
+   "came": "come は自動詞で、前置詞なしに場所をとらない。",
+   "arrived": "arrive は自動詞で at が必要。また「着いたので減速し始めた」は意味も合わない。"
+  }
+ },
+ {
+  "id": "GO-H-008",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 1,
+  "card": "GO-13",
+  "type": "空所補充",
+  "stem": "I don't agree ( ) you on this point.",
+  "choices": [
+   "with",
+   "to",
+   "on",
+   "for"
+  ],
+  "answer": "with",
+  "ja": "この点についてはあなたに賛成しない。",
+  "why": "人・意見に賛成するのは agree with。",
+  "wrong": {
+   "to": "agree to は提案・計画に同意するとき。人には使わない。",
+   "on": "agree on は話し合って決める事柄。人には使わない。",
+   "for": "agree for の形はない。"
+  }
+ },
+ {
+  "id": "GO-H-009",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 1,
+  "card": "GO-14",
+  "type": "空所補充",
+  "stem": "Bad weather ( ) the plane from taking off.",
+  "choices": [
+   "prevented",
+   "made",
+   "caused",
+   "forced"
+  ],
+  "answer": "prevented",
+  "ja": "悪天候のため飛行機は離陸できなかった。",
+  "why": "prevent A from ～ing で「A が～するのを妨げる」。",
+  "wrong": {
+   "made": "make は A＋原形で、from をとらない。",
+   "caused": "cause は A to do で、from をとらない。",
+   "forced": "force は A to do で、from をとらない。"
+  }
+ },
+ {
+  "id": "GO-H-010",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 1,
+  "card": "GO-18",
+  "type": "空所補充",
+  "stem": "She suggested ( ) a short break.",
+  "choices": [
+   "to take",
+   "taking",
+   "take",
+   "us to take"
+  ],
+  "answer": "taking",
+  "ja": "彼女は少し休憩を取ろうと提案した。",
+  "why": "suggest は ～ing を目的語にとる。",
+  "wrong": {
+   "to take": "suggest は to do をとらない。",
+   "take": "suggest の直後に原形は置けない。",
+   "us to take": "suggest A to do の形はない。"
+  }
+ },
+ {
+  "id": "GO-H-011",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 2,
+  "card": "GO-19",
+  "type": "空所補充",
+  "stem": "The coach scolded the players ( ) being late.",
+  "choices": [
+   "for",
+   "of",
+   "with",
+   "to"
+  ],
+  "answer": "for",
+  "ja": "コーチは遅刻した選手たちを叱った。",
+  "why": "scold A for B で「B のことで A を叱る」。",
+  "wrong": {
+   "of": "scold A of B の形はない。",
+   "with": "scold A with B の形はない。",
+   "to": "to の後ろに being late は続かない。"
+  }
+ },
+ {
+  "id": "GO-H-012",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 2,
+  "card": "GO-20",
+  "type": "空所補充",
+  "stem": "The company supplies the school ( ) computers.",
+  "choices": [
+   "with",
+   "for",
+   "to",
+   "of"
+  ],
+  "answer": "with",
+  "ja": "その会社は学校にコンピューターを供給している。",
+  "why": "supply A（受け取る側）with B（物）。",
+  "wrong": {
+   "for": "for は supply B for A のように物が先のとき。",
+   "to": "受け取る側が先に来ているので to は使えない。",
+   "of": "supply A of B の形はない。"
+  }
+ },
+ {
+  "id": "GO-H-013",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 2,
+  "card": "GO-21",
+  "type": "空所補充",
+  "stem": "Most people look ( ) him as a hero.",
+  "choices": [
+   "on",
+   "for",
+   "in",
+   "with"
+  ],
+  "answer": "on",
+  "ja": "ほとんどの人が彼を英雄とみなしている。",
+  "why": "look on A as B で「A を B とみなす」。",
+  "wrong": {
+   "for": "look for は「探す」で、as B とは結びつかない。",
+   "in": "look in は「のぞく・立ち寄る」で意味が合わない。",
+   "with": "look with A as B の形はない。"
+  }
+ },
+ {
+  "id": "GO-H-014",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 2,
+  "card": "GO-24",
+  "type": "空所補充",
+  "stem": "I hope ( ) the weather will be nice tomorrow.",
+  "choices": [
+   "that",
+   "for",
+   "to",
+   "if"
+  ],
+  "answer": "that",
+  "ja": "明日天気がよければいいな。",
+  "why": "hope that ～ で「～だといいと思う」。",
+  "wrong": {
+   "for": "hope for の後ろは名詞で、文は続かない。",
+   "to": "hope to の後ろは動詞の原形で、文は続かない。",
+   "if": "hope if の形はない。"
+  }
+ },
+ {
+  "id": "GO-H-015",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 2,
+  "card": "GO-07",
+  "type": "空所補充",
+  "stem": "The injured dog was ( ) on the ground.",
+  "choices": [
+   "laying",
+   "lying",
+   "lain",
+   "lied"
+  ],
+  "answer": "lying",
+  "ja": "けがをした犬が地面に横たわっていた。",
+  "why": "目的語がない「横たわる」は自動詞 lie。進行形で lying。",
+  "wrong": {
+   "laying": "laying は他動詞 lay（横たえる）の ～ing 形で、目的語が必要。",
+   "lain": "lain は過去分詞。was lain の形はない（lie は自動詞なので受動態にならない）。",
+   "lied": "lied は「うそをついた」の過去・過去分詞。"
+  }
+ },
+ {
+  "id": "GO-H-016",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 2,
+  "card": "GO-15",
+  "type": "空所補充",
+  "stem": "Lack of money ( ) him to give up his dream.",
+  "choices": [
+   "made",
+   "let",
+   "had",
+   "forced"
+  ],
+  "answer": "forced",
+  "ja": "お金がなくて彼は夢をあきらめざるをえなかった。",
+  "why": "force A to do で「A に～することを強いる」。",
+  "wrong": {
+   "made": "make は A＋原形。to do をとらない。",
+   "let": "let は A＋原形。to do をとらない。",
+   "had": "have は A＋原形。to do をとらない。"
+  }
+ },
+ {
+  "id": "GO-H-017",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 2,
+  "card": "GO-02",
+  "type": "空所補充",
+  "stem": "Please ( ) your sister that I called.",
+  "choices": [
+   "say",
+   "tell",
+   "speak",
+   "talk"
+  ],
+  "answer": "tell",
+  "ja": "私が電話したとお姉さんに伝えてください。",
+  "why": "「人＋that 節」の形をとるのは tell。",
+  "wrong": {
+   "say": "say は人を直接目的語にとらない（say to your sister that）。",
+   "speak": "speak は人も that 節も目的語にとらない。",
+   "talk": "talk は人も that 節も目的語にとらない。"
+  }
+ },
+ {
+  "id": "GO-H-018",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 2,
+  "card": "GO-03",
+  "type": "空所補充",
+  "stem": "My friends talked me ( ) going to the party.",
+  "choices": [
+   "to",
+   "on",
+   "into",
+   "at"
+  ],
+  "answer": "into",
+  "ja": "友人たちに説得されてパーティーに行くことにした。",
+  "why": "talk A into ～ing で「A を説得して～させる」。",
+  "wrong": {
+   "to": "talk A to ～ing の形はない。",
+   "on": "talk A on ～ing の形はない。",
+   "at": "talk A at ～ing の形はない。"
+  }
+ },
+ {
+  "id": "GO-H-019",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 2,
+  "card": "GO-05",
+  "type": "空所補充",
+  "stem": "The noise from the construction site deprived us ( ) sleep.",
+  "choices": [
+   "of",
+   "from",
+   "for",
+   "with"
+  ],
+  "answer": "of",
+  "ja": "工事現場の騒音で私たちは眠れなかった。",
+  "why": "deprive A of B で「A から B を奪う」。",
+  "wrong": {
+   "from": "deprive A from B の形はない。",
+   "for": "deprive A for B の形はない。",
+   "with": "deprive A with B の形はない。"
+  }
+ },
+ {
+  "id": "GO-H-020",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 2,
+  "card": "GO-08",
+  "type": "空所補充",
+  "stem": "This university was ( ) in 1877.",
+  "choices": [
+   "found",
+   "finding",
+   "find",
+   "founded"
+  ],
+  "answer": "founded",
+  "ja": "この大学は1877年に創立された。",
+  "why": "「設立する」は found-founded-founded。受け身なので founded。",
+  "wrong": {
+   "found": "found は find の過去分詞で、was found では「見つけられた」になる。",
+   "finding": "was finding では「見つけていた」になり、主語に合わない。",
+   "find": "was の後ろに原形は置けない。"
+  }
+ },
+ {
+  "id": "GO-H-021",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 3,
+  "card": "GO-16",
+  "type": "空所補充",
+  "stem": "This guidebook will help you ( ) the city.",
+  "choices": [
+   "exploring",
+   "explored",
+   "explore",
+   "for exploring"
+  ],
+  "answer": "explore",
+  "ja": "このガイドブックは街を見て回るのに役立つだろう。",
+  "why": "help A do（原形）で「A が～するのに役立つ」。",
+  "wrong": {
+   "exploring": "help A ～ing の形はとらない。",
+   "explored": "過去分詞は続かない。",
+   "for exploring": "help A for ～ing の形はない。"
+  }
+ },
+ {
+  "id": "GO-H-022",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 3,
+  "card": "GO-17",
+  "type": "空所補充",
+  "stem": "The angry customer demanded ( ) the manager.",
+  "choices": [
+   "to see",
+   "us to see",
+   "seeing",
+   "that see"
+  ],
+  "answer": "to see",
+  "ja": "怒った客は店長に会わせろと要求した。",
+  "why": "demand to do で「～することを要求する」。",
+  "wrong": {
+   "us to see": "demand は「人＋to do」をとらない。",
+   "seeing": "demand は ～ing をとらない。",
+   "that see": "that の後ろには主語のある節が必要。"
+  }
+ },
+ {
+  "id": "GO-H-023",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 3,
+  "card": "GO-22",
+  "type": "空所補充",
+  "stem": "Some animals cannot distinguish red ( ) green.",
+  "choices": [
+   "with",
+   "from",
+   "and",
+   "between"
+  ],
+  "answer": "from",
+  "ja": "赤と緑を区別できない動物もいる。",
+  "why": "distinguish A from B で「A と B を区別する」。",
+  "wrong": {
+   "with": "distinguish A with B の形はない。",
+   "and": "distinguish A and B は between が必要（distinguish between A and B）。",
+   "between": "between は A の前に置く。red の後ろには置けない。"
+  }
+ },
+ {
+  "id": "GO-H-024",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 3,
+  "card": "GO-23",
+  "type": "空所補充",
+  "stem": "I ( ) that he will keep his promise. He has broken it many times.",
+  "choices": [
+   "suspect",
+   "doubt",
+   "believe",
+   "expect"
+  ],
+  "answer": "doubt",
+  "ja": "彼が約束を守るとは思えない。これまで何度も破ってきたから。",
+  "why": "「守らないだろう」と内容を否定的に疑うのは doubt。",
+  "wrong": {
+   "suspect": "suspect that は「守るのではないかと思う」で、後ろの文と合わない。",
+   "believe": "believe that は「守ると信じる」で、後ろの文と合わない。",
+   "expect": "expect that は「守ると予想する」で、後ろの文と合わない。"
+  }
+ },
+ {
+  "id": "GO-H-025",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 3,
+  "card": "GO-25",
+  "type": "空所補充",
+  "stem": "Our team ( ) the champions in the first round.",
+  "choices": [
+   "beat",
+   "won",
+   "gained",
+   "earned"
+  ],
+  "answer": "beat",
+  "ja": "私たちのチームは1回戦で前回優勝チームを破った。",
+  "why": "相手（the champions）を負かすのは beat。",
+  "wrong": {
+   "won": "win は試合・賞を目的語にとり、相手はとらない。",
+   "gained": "gain は「得る」で相手を負かす意味にならない。",
+   "earned": "earn は「（報酬・評価を）得る」で相手を負かす意味にならない。"
+  }
+ },
+ {
+  "id": "GO-H-026",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 3,
+  "card": "GO-26",
+  "type": "空所補充",
+  "stem": "The storm ( ) serious damage to the town.",
+  "choices": [
+   "made",
+   "gave",
+   "did",
+   "took"
+  ],
+  "answer": "did",
+  "ja": "嵐は町に深刻な被害をもたらした。",
+  "why": "「被害を与える」は do damage (to ～)。",
+  "wrong": {
+   "made": "make damage とは言わない。",
+   "gave": "give damage とは言わない。",
+   "took": "take damage は「被害を受ける」で主語と意味が合わない。"
+  }
+ },
+ {
+  "id": "GO-H-027",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 3,
+  "card": "GO-27",
+  "type": "空所補充",
+  "stem": "I ( ) for my key everywhere, but I couldn't find it.",
+  "choices": [
+   "saw",
+   "looked",
+   "watched",
+   "noticed"
+  ],
+  "answer": "looked",
+  "ja": "あちこち鍵を探したが、見つからなかった。",
+  "why": "look for ～ で「～を探す」。",
+  "wrong": {
+   "saw": "see for の形はない。",
+   "watched": "watch for は「～を待ち構える」で、探す意味にならない。",
+   "noticed": "notice for の形はない。"
+  }
+ },
+ {
+  "id": "GO-H-028",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 3,
+  "card": "GO-28",
+  "type": "空所補充",
+  "stem": "I owe my success ( ) my teachers.",
+  "choices": [
+   "for",
+   "on",
+   "to",
+   "with"
+  ],
+  "answer": "to",
+  "ja": "私の成功は先生方のおかげだ。",
+  "why": "owe A to B で「A は B のおかげだ」。",
+  "wrong": {
+   "for": "owe A for B の形で「おかげ」の意味にはならない。",
+   "on": "owe A on B の形はない。",
+   "with": "owe A with B の形はない。"
+  }
+ },
+ {
+  "id": "GO-H-029",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 3,
+  "card": "GO-29",
+  "type": "空所補充",
+  "stem": "Few students can ( ) to buy such an expensive dictionary.",
+  "choices": [
+   "afford",
+   "allow",
+   "spend",
+   "pay"
+  ],
+  "answer": "afford",
+  "ja": "そんな高い辞書を買う余裕のある学生はほとんどいない。",
+  "why": "can afford to do で「～する余裕がある」。",
+  "wrong": {
+   "allow": "allow は A to do の形で、目的語なしに to do をとらない。",
+   "spend": "spend は to do をとらない。",
+   "pay": "pay to do は「～するためにお金を払う」で、余裕の意味にならない。"
+  }
+ },
+ {
+  "id": "GO-H-030",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 3,
+  "card": "GO-30",
+  "type": "空所補充",
+  "stem": "When we got ( ) the stadium, the game had already started.",
+  "choices": [
+   "to",
+   "at",
+   "for",
+   "on"
+  ],
+  "answer": "to",
+  "ja": "私たちがスタジアムに着いたとき、試合はもう始まっていた。",
+  "why": "get to ～ で「～に着く」。",
+  "wrong": {
+   "at": "get at は「～に手が届く・～をほのめかす」で、到着の意味にならない。",
+   "for": "get for の形で「着く」の意味はない。",
+   "on": "get on は「（乗り物）に乗る」。"
+  }
+ },
+ {
+  "id": "GO-H-031",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 4,
+  "card": "GO-01",
+  "type": "空所補充",
+  "stem": "Who ( ) you about the change in the schedule?",
+  "choices": [
+   "said",
+   "spoke",
+   "told",
+   "talked"
+  ],
+  "answer": "told",
+  "ja": "予定の変更について誰があなたに伝えたの？",
+  "why": "人（you）を直接目的語にとり、about で内容を続けられるのは tell。",
+  "wrong": {
+   "said": "say は人を直接目的語にとらない。",
+   "spoke": "speak は人を直接目的語にとらない（spoke to you）。",
+   "talked": "talk は人を直接目的語にとらない（talked to you）。"
+  }
+ },
+ {
+  "id": "GO-H-032",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 4,
+  "card": "GO-04",
+  "type": "空所補充",
+  "stem": "Two masked men ( ) the convenience store last night.",
+  "choices": [
+   "stole",
+   "deprived",
+   "took away",
+   "robbed"
+  ],
+  "answer": "robbed",
+  "ja": "昨夜、覆面の男2人がコンビニに強盗に入った。",
+  "why": "場所（店）を目的語にとって「襲って奪う」のは rob。",
+  "wrong": {
+   "stole": "steal は物を目的語にとる。店そのものを盗んだことになる。",
+   "deprived": "deprive は A of B の形で使い、単独では「強盗に入る」の意味にならない。",
+   "took away": "take away the store では店を持ち去る意味になる。"
+  }
+ },
+ {
+  "id": "GO-H-033",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 4,
+  "card": "GO-06",
+  "type": "空所補充",
+  "stem": "I'm writing to inform you ( ) your application has been accepted.",
+  "choices": [
+   "of",
+   "about",
+   "that",
+   "what"
+  ],
+  "answer": "that",
+  "ja": "あなたの申し込みが受理されたことをお知らせします。",
+  "why": "inform A that ～ で「A に～だと知らせる」。後ろが文なので that。",
+  "wrong": {
+   "of": "of の後ろには名詞が来る。文は続かない。",
+   "about": "about の後ろには名詞が来る。文は続かない。",
+   "what": "what の後ろは不完全な文になるが、この文は完全。"
+  }
+ },
+ {
+  "id": "GO-H-034",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 4,
+  "card": "GO-09",
+  "type": "空所補充",
+  "stem": "My cousin ( ) me his camera for the trip.",
+  "choices": [
+   "borrowed",
+   "lent",
+   "let",
+   "used"
+  ],
+  "answer": "lent",
+  "ja": "いとこが旅行のためにカメラを貸してくれた。",
+  "why": "lend A B で「A に B を貸す」。",
+  "wrong": {
+   "borrowed": "borrow は「借りる」で、borrow A B の形はない。",
+   "let": "let は「～させる」で、let A B の形はない。",
+   "used": "use は人と物の2つの目的語をとらない。"
+  }
+ },
+ {
+  "id": "GO-H-035",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 4,
+  "card": "GO-10",
+  "type": "空所補充",
+  "stem": "I ( ) two hours doing my homework last night.",
+  "choices": [
+   "took",
+   "cost",
+   "made",
+   "spent"
+  ],
+  "answer": "spent",
+  "ja": "昨夜は宿題をするのに2時間を費やした。",
+  "why": "人が主語で「時間を～して費やす」は spend 時間 ～ing。",
+  "wrong": {
+   "took": "take は It を主語にして It took me two hours to do とする。",
+   "cost": "cost は物・行為が主語。",
+   "made": "make は時間を「費やす」意味にならない。"
+  }
+ },
+ {
+  "id": "GO-H-036",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 4,
+  "card": "GO-11",
+  "type": "空所補充",
+  "stem": "This key doesn't ( ) the lock.",
+  "choices": [
+   "suit",
+   "become",
+   "fit",
+   "go with"
+  ],
+  "answer": "fit",
+  "ja": "この鍵はその錠前に合わない。",
+  "why": "形・寸法がぴったり合うのは fit。",
+  "wrong": {
+   "suit": "suit は似合う・都合に合う意味で、形の一致には使わない。",
+   "become": "become は人に「似合う」。",
+   "go with": "go with は見た目の調和で、鍵穴に合う意味にならない。"
+  }
+ },
+ {
+  "id": "GO-H-037",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 4,
+  "card": "GO-12",
+  "type": "空所補充",
+  "stem": "We will ( ) you by email as soon as possible.",
+  "choices": [
+   "contact to",
+   "contact with",
+   "contact",
+   "reply"
+  ],
+  "answer": "contact",
+  "ja": "できるだけ早くメールでご連絡します。",
+  "why": "contact は他動詞で「～に連絡する」。前置詞は不要。",
+  "wrong": {
+   "contact to": "contact に to は不要。",
+   "contact with": "動詞 contact に with は不要（名詞 be in contact with は別）。",
+   "reply": "reply は自動詞で reply to が必要。"
+  }
+ },
+ {
+  "id": "GO-H-038",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 4,
+  "card": "GO-13",
+  "type": "空所補充",
+  "stem": "The neighbors complained ( ) the noise from the party.",
+  "choices": [
+   "to",
+   "for",
+   "about",
+   "with"
+  ],
+  "answer": "about",
+  "ja": "隣人たちはパーティーの騒音について苦情を言った。",
+  "why": "complain about B で「B について苦情を言う」。",
+  "wrong": {
+   "to": "complain to の後ろには苦情を言う相手（人）が来る。",
+   "for": "complain for の形はない。",
+   "with": "complain with の形はない。"
+  }
+ },
+ {
+  "id": "GO-H-039",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 4,
+  "card": "GO-14",
+  "type": "空所補充",
+  "stem": "The new law ( ) people from smoking in restaurants.",
+  "choices": [
+   "allows",
+   "permits",
+   "bans",
+   "lets"
+  ],
+  "answer": "bans",
+  "ja": "新しい法律は飲食店での喫煙を禁じている。",
+  "why": "ban A from ～ing で「A が～するのを禁止する」。",
+  "wrong": {
+   "allows": "allow は A to do で、from をとらない。",
+   "permits": "permit は A to do で、from をとらない。",
+   "lets": "let は A＋原形で、from をとらない。"
+  }
+ },
+ {
+  "id": "GO-H-040",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 4,
+  "card": "GO-18",
+  "type": "空所補充",
+  "stem": "My teacher ( ) that I read more books.",
+  "choices": [
+   "suggested",
+   "wanted",
+   "told",
+   "made"
+  ],
+  "answer": "suggested",
+  "ja": "先生は私にもっと本を読むよう提案した。",
+  "why": "that 節をとって「提案する」のは suggest。",
+  "wrong": {
+   "wanted": "want は that 節をとらない。",
+   "told": "tell は that 節の前に人が必要（told me that）。",
+   "made": "make は that 節をとらない。"
+  }
+ },
+ {
+  "id": "GO-H-041",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 5,
+  "card": "GO-19",
+  "type": "空所補充",
+  "stem": "They blamed the accident ( ) the driver.",
+  "choices": [
+   "on",
+   "for",
+   "to",
+   "with"
+  ],
+  "answer": "on",
+  "ja": "彼らは事故を運転手のせいにした。",
+  "why": "blame B（事）on A（人）で「B を A のせいにする」。",
+  "wrong": {
+   "for": "for を使うなら blamed the driver for the accident の語順になる。",
+   "to": "blame B to A の形はない。",
+   "with": "blame B with A の形はない。"
+  }
+ },
+ {
+  "id": "GO-H-042",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 5,
+  "card": "GO-20",
+  "type": "空所補充",
+  "stem": "Every classroom is equipped ( ) an air conditioner.",
+  "choices": [
+   "by",
+   "of",
+   "with",
+   "for"
+  ],
+  "answer": "with",
+  "ja": "どの教室にもエアコンが備え付けてある。",
+  "why": "be equipped with B で「B が備え付けられている」。",
+  "wrong": {
+   "by": "by は行為者を表す。設備には with を使う。",
+   "of": "be equipped of の形はない。",
+   "for": "be equipped for は「～に対応できる装備がある」で、後ろに設備は来ない。"
+  }
+ },
+ {
+  "id": "GO-H-043",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 5,
+  "card": "GO-21",
+  "type": "空所補充",
+  "stem": "This castle is regarded ( ) one of the most beautiful in Japan.",
+  "choices": [
+   "for",
+   "like",
+   "with",
+   "as"
+  ],
+  "answer": "as",
+  "ja": "この城は日本で最も美しい城の一つとみなされている。",
+  "why": "regard A as B の受け身 be regarded as B。",
+  "wrong": {
+   "for": "be regarded for B では「B の点で評価される」となり、みなす意味にならない。",
+   "like": "be regarded like の形はない。",
+   "with": "be regarded with は「（感情）をもって見られる」で、後ろに one of ～ は来ない。"
+  }
+ },
+ {
+  "id": "GO-H-044",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 5,
+  "card": "GO-24",
+  "type": "空所補充",
+  "stem": "We ( ) her to arrive around noon.",
+  "choices": [
+   "hope",
+   "suggest",
+   "insist",
+   "expect"
+  ],
+  "answer": "expect",
+  "ja": "私たちは彼女が正午ごろに着くと思っている。",
+  "why": "expect A to do で「A が～すると予想する」。",
+  "wrong": {
+   "hope": "hope は「人＋to do」をとらない。",
+   "suggest": "suggest は「人＋to do」をとらない。",
+   "insist": "insist は「人＋to do」をとらない。"
+  }
+ },
+ {
+  "id": "GO-H-045",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 5,
+  "card": "GO-07",
+  "type": "空所補充",
+  "stem": "The government plans to ( ) taxes next year.",
+  "choices": [
+   "rise",
+   "raise",
+   "arise",
+   "risen"
+  ],
+  "answer": "raise",
+  "ja": "政府は来年増税する予定だ。",
+  "why": "目的語（taxes）があるので他動詞 raise（上げる）。",
+  "wrong": {
+   "rise": "rise は自動詞で目的語をとらない。",
+   "arise": "arise は自動詞で「生じる」。",
+   "risen": "risen は過去分詞で、to の後ろに置けない。"
+  }
+ },
+ {
+  "id": "GO-H-046",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 5,
+  "card": "GO-15",
+  "type": "空所補充",
+  "stem": "The teacher ( ) us leave school early because of the storm.",
+  "choices": [
+   "allowed",
+   "permitted",
+   "enabled",
+   "let"
+  ],
+  "answer": "let",
+  "ja": "嵐のため先生は私たちを早く下校させてくれた。",
+  "why": "A＋原形（leave）をとるのは使役の let。",
+  "wrong": {
+   "allowed": "allow は A to do。原形は続けない。",
+   "permitted": "permit は A to do。原形は続けない。",
+   "enabled": "enable は A to do。原形は続けない。"
+  }
+ },
+ {
+  "id": "GO-H-047",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 5,
+  "card": "GO-01",
+  "type": "空所補充",
+  "stem": "I'm sorry, but I can't ( ) the difference between these two colors.",
+  "choices": [
+   "say",
+   "speak",
+   "talk",
+   "tell"
+  ],
+  "answer": "tell",
+  "ja": "すみませんが、この2色の違いがわからない。",
+  "why": "tell the difference（違いがわかる・見分ける）は決まった言い方。",
+  "wrong": {
+   "say": "say the difference では「見分ける」にならない。",
+   "speak": "speak the difference とは言わない。",
+   "talk": "talk は自動詞で目的語をとらない。"
+  }
+ },
+ {
+  "id": "GO-H-048",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 5,
+  "card": "GO-04",
+  "type": "空所補充",
+  "stem": "Someone stole the wallet ( ) my pocket on the crowded train.",
+  "choices": [
+   "of",
+   "with",
+   "by",
+   "from"
+  ],
+  "answer": "from",
+  "ja": "混んだ電車で誰かが私のポケットから財布を盗んだ。",
+  "why": "steal B from A で「A から B を盗む」。",
+  "wrong": {
+   "of": "of は rob A of B の形で使う。",
+   "with": "steal B with A の形はない。",
+   "by": "by は行為者を表し、盗んだ場所にならない。"
+  }
+ },
+ {
+  "id": "GO-H-049",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 5,
+  "card": "GO-06",
+  "type": "空所補充",
+  "stem": "She convinced her parents ( ) the need for a new laptop.",
+  "choices": [
+   "for",
+   "at",
+   "of",
+   "to"
+  ],
+  "answer": "of",
+  "ja": "彼女は新しいパソコンが必要だと両親に納得させた。",
+  "why": "convince A of B で「A に B を納得させる」。",
+  "wrong": {
+   "for": "convince A for B の形はない。",
+   "at": "convince A at B の形はない。",
+   "to": "convince A to の後ろは動詞の原形で、名詞は続かない。"
+  }
+ },
+ {
+  "id": "GO-H-050",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 5,
+  "card": "GO-09",
+  "type": "空所補充",
+  "stem": "Can I borrow this book ( ) you until next week?",
+  "choices": [
+   "to",
+   "for",
+   "from",
+   "by"
+  ],
+  "answer": "from",
+  "ja": "来週までこの本をあなたから借りてもいい？",
+  "why": "borrow B from A で「A から B を借りる」。",
+  "wrong": {
+   "to": "to は lend B to A の場合。",
+   "for": "borrow B for A では「A のために借りる」になる。",
+   "by": "borrow B by A の形はない。"
+  }
+ },
+ {
+  "id": "GO-H-051",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 6,
+  "card": "GO-10",
+  "type": "空所補充",
+  "stem": "His carelessness ( ) him his job.",
+  "choices": [
+   "took",
+   "spent",
+   "paid",
+   "cost"
+  ],
+  "answer": "cost",
+  "ja": "不注意のせいで彼は職を失った。",
+  "why": "cost A B で「A に B を失わせる・犠牲にさせる」。",
+  "wrong": {
+   "took": "take A B の形で「失わせる」の意味にはならない。",
+   "spent": "spend は人が主語で、人＋物の二重目的語をとらない。",
+   "paid": "pay A B は「A に B を払う」で意味が合わない。"
+  }
+ },
+ {
+  "id": "GO-H-052",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 6,
+  "card": "GO-11",
+  "type": "空所補充",
+  "stem": "The curtains don't really ( ) the color of the walls.",
+  "choices": [
+   "fit",
+   "match",
+   "suit",
+   "become"
+  ],
+  "answer": "match",
+  "ja": "カーテンは壁の色とあまり合っていない。",
+  "why": "物と物（カーテンと壁の色）が調和するのは match。",
+  "wrong": {
+   "fit": "fit はサイズ・形が合うこと。",
+   "suit": "suit は人に似合う・人の都合に合う意味で使う。",
+   "become": "become は人に似合うこと。"
+  }
+ },
+ {
+  "id": "GO-H-053",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 6,
+  "card": "GO-12",
+  "type": "空所補充",
+  "stem": "Did he ( ) the accident when you talked with him?",
+  "choices": [
+   "mention about",
+   "mention",
+   "refer",
+   "speak"
+  ],
+  "answer": "mention",
+  "ja": "話したとき、彼はその事故のことに触れた？",
+  "why": "mention は他動詞で「～に言及する」。前置詞は不要。",
+  "wrong": {
+   "mention about": "mention に about は不要。",
+   "refer": "refer は自動詞で refer to が必要。",
+   "speak": "speak は自動詞で、事柄を直接目的語にとらない（speak about / of）。"
+  }
+ },
+ {
+  "id": "GO-H-054",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 6,
+  "card": "GO-13",
+  "type": "空所補充",
+  "stem": "Many residents objected ( ) the new airport.",
+  "choices": [
+   "to",
+   "against",
+   "for",
+   "with"
+  ],
+  "answer": "to",
+  "ja": "多くの住民が新空港に反対した。",
+  "why": "object to ～ で「～に反対する」。",
+  "wrong": {
+   "against": "object against の形はない。",
+   "for": "object for の形はない。",
+   "with": "object with の形はない。"
+  }
+ },
+ {
+  "id": "GO-H-055",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 6,
+  "card": "GO-14",
+  "type": "空所補充",
+  "stem": "My doctor ( ) me to eat salty food.",
+  "choices": [
+   "prevents",
+   "prohibits",
+   "bans",
+   "forbids"
+  ],
+  "answer": "forbids",
+  "ja": "医者は私に塩辛い物を食べるのを禁じている。",
+  "why": "A to do の形をとって「禁じる」のは forbid。",
+  "wrong": {
+   "prevents": "prevent は A from ～ing。to do はとらない。",
+   "prohibits": "prohibit は A from ～ing。to do はとらない。",
+   "bans": "ban は A from ～ing。to do はとらない。"
+  }
+ },
+ {
+  "id": "GO-H-056",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 6,
+  "card": "GO-18",
+  "type": "空所補充",
+  "stem": "He suggested ( ) that we meet at the station.",
+  "choices": [
+   "me",
+   "to me",
+   "for me",
+   "with me"
+  ],
+  "answer": "to me",
+  "ja": "彼は駅で会おうと私に提案した。",
+  "why": "人に提案するときは suggest to A that ～。",
+  "wrong": {
+   "me": "suggest は人を直接目的語にとらない。",
+   "for me": "suggest for A that の形はない。",
+   "with me": "suggest with A that の形はない。"
+  }
+ },
+ {
+  "id": "GO-H-057",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 6,
+  "card": "GO-19",
+  "type": "空所補充",
+  "stem": "Don't criticize him ( ) a small mistake.",
+  "choices": [
+   "by",
+   "for",
+   "of",
+   "on"
+  ],
+  "answer": "for",
+  "ja": "ささいなミスで彼を批判してはいけない。",
+  "why": "criticize A for B で「B のことで A を批判する」。",
+  "wrong": {
+   "by": "by は手段・行為者を表し、批判の理由にならない。",
+   "of": "criticize A of B の形はない。",
+   "on": "criticize A on B は理由を表す基本形ではない。正解は for。"
+  }
+ },
+ {
+  "id": "GO-H-058",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 6,
+  "card": "GO-20",
+  "type": "空所補充",
+  "stem": "The volunteers provided food and blankets ( ) the victims.",
+  "choices": [
+   "with",
+   "of",
+   "by",
+   "for"
+  ],
+  "answer": "for",
+  "ja": "ボランティアは被災者に食料と毛布を提供した。",
+  "why": "物が先に来る provide B for A。",
+  "wrong": {
+   "with": "with は provide A with B のように人が先のとき。",
+   "of": "provide B of A の形はない。",
+   "by": "by は提供した側を表すので意味が合わない。"
+  }
+ },
+ {
+  "id": "GO-H-059",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 6,
+  "card": "GO-21",
+  "type": "空所補充",
+  "stem": "I consider her ( ) an excellent teacher.",
+  "choices": [
+   "for",
+   "to be",
+   "like",
+   "with"
+  ],
+  "answer": "to be",
+  "ja": "私は彼女をすぐれた教師だと思っている。",
+  "why": "consider A (to be) B で「A を B だと思う」。",
+  "wrong": {
+   "for": "consider A for B は「A を B の候補として考える」で意味が合わない。",
+   "like": "consider A like B の形はない。",
+   "with": "consider A with B の形はない。"
+  }
+ },
+ {
+  "id": "GO-H-060",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 6,
+  "card": "GO-24",
+  "type": "空所補充",
+  "stem": "I want ( ) the truth.",
+  "choices": [
+   "that you tell me",
+   "you tell me",
+   "you telling me",
+   "you to tell me"
+  ],
+  "answer": "you to tell me",
+  "ja": "本当のことを言ってほしい。",
+  "why": "want A to do で「A に～してほしい」。",
+  "wrong": {
+   "that you tell me": "want は that 節をとらない。",
+   "you tell me": "want は「人＋原形」をとらない。",
+   "you telling me": "want A ～ing の形はとらない。"
+  }
+ },
+ {
+  "id": "GO-H-061",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 7,
+  "card": "GO-02",
+  "type": "空所補充",
+  "stem": "The manager ( ) to the staff that the store would close early.",
+  "choices": [
+   "said",
+   "told",
+   "spoke",
+   "talked"
+  ],
+  "answer": "said",
+  "ja": "店長はスタッフに店が早く閉まると言った。",
+  "why": "to＋人のあとに that 節を続けられるのは say。",
+  "wrong": {
+   "told": "tell は人を直接目的語にとるので to は不要。",
+   "spoke": "speak は that 節をとらない。",
+   "talked": "talk は that 節をとらない。"
+  }
+ },
+ {
+  "id": "GO-H-062",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 7,
+  "card": "GO-03",
+  "type": "空所補充",
+  "stem": "We tried to ( ) him to see a doctor, but he refused.",
+  "choices": [
+   "talk",
+   "persuade",
+   "say",
+   "speak"
+  ],
+  "answer": "persuade",
+  "ja": "医者に診てもらうよう彼を説得しようとしたが、彼は拒んだ。",
+  "why": "persuade A to do で「A を説得して～させようとする」。",
+  "wrong": {
+   "talk": "talk は A to do をとらない（talk A into ～ing）。",
+   "say": "say は A to do をとらない。",
+   "speak": "speak は A to do をとらない。"
+  }
+ },
+ {
+  "id": "GO-H-063",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 7,
+  "card": "GO-05",
+  "type": "空所補充",
+  "stem": "This medicine will ( ) you of your headache.",
+  "choices": [
+   "remove",
+   "relieve",
+   "take",
+   "prevent"
+  ],
+  "answer": "relieve",
+  "ja": "この薬で頭痛がやわらぐでしょう。",
+  "why": "relieve A of B で「A の B（苦痛）をやわらげる」。",
+  "wrong": {
+   "remove": "remove は remove B from A の形で、人＋of をとらない。",
+   "take": "take は人＋of＋物の形をとらない。",
+   "prevent": "prevent は A from ～ing の形で、of をとらない。"
+  }
+ },
+ {
+  "id": "GO-H-064",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 7,
+  "card": "GO-08",
+  "type": "空所補充",
+  "stem": "Yesterday I ( ) my lost key under the sofa.",
+  "choices": [
+   "founded",
+   "found",
+   "finded",
+   "founding"
+  ],
+  "answer": "found",
+  "ja": "昨日、なくした鍵をソファーの下で見つけた。",
+  "why": "「見つける」は find-found-found。過去なので found。",
+  "wrong": {
+   "founded": "founded は found（設立する）の過去形。",
+   "finded": "find の過去形は found。finded という形はない。",
+   "founding": "founding は found（設立する）の ～ing 形で、文の動詞にならない。"
+  }
+ },
+ {
+  "id": "GO-H-065",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 7,
+  "card": "GO-16",
+  "type": "空所補充",
+  "stem": "Would you help ( ) the report? I'm running out of time.",
+  "choices": [
+   "my",
+   "me for",
+   "me of",
+   "me with"
+  ],
+  "answer": "me with",
+  "ja": "レポートを手伝ってもらえる？時間がなくなってきたの。",
+  "why": "help A（人）with B（作業）。",
+  "wrong": {
+   "my": "help my report のように作業を直接目的語にしない（help の目的語は人）。",
+   "me for": "help A for B の形はない。",
+   "me of": "help A of B の形はない。"
+  }
+ },
+ {
+  "id": "GO-H-066",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 7,
+  "card": "GO-17",
+  "type": "空所補充",
+  "stem": "All visitors are required ( ) their names at the front desk.",
+  "choices": [
+   "writing",
+   "write",
+   "to write",
+   "for writing"
+  ],
+  "answer": "to write",
+  "ja": "来訪者は全員、受付で名前を書く必要がある。",
+  "why": "require A to do の受け身 be required to do。",
+  "wrong": {
+   "writing": "be required ～ing の形はない。",
+   "write": "be required の後ろに原形は置けない。",
+   "for writing": "be required for の後ろは名詞で、～ing を続けて義務を表す形ではない。"
+  }
+ },
+ {
+  "id": "GO-H-067",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 7,
+  "card": "GO-22",
+  "type": "空所補充",
+  "stem": "Japanese culture differs ( ) Western culture in many ways.",
+  "choices": [
+   "from",
+   "with",
+   "to",
+   "than"
+  ],
+  "answer": "from",
+  "ja": "日本の文化は多くの点で西洋の文化と異なる。",
+  "why": "differ from ～ で「～と異なる」。",
+  "wrong": {
+   "with": "differ with は「（人と）意見が合わない」の意味で、文化の違いには使わない。",
+   "to": "differ to の形はない。",
+   "than": "than は比較級の後ろで使う。"
+  }
+ },
+ {
+  "id": "GO-H-068",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 7,
+  "card": "GO-23",
+  "type": "空所補充",
+  "stem": "The detective ( ) that the butler was lying, so he checked his story carefully.",
+  "choices": [
+   "suspected",
+   "doubted",
+   "denied",
+   "refused"
+  ],
+  "answer": "suspected",
+  "ja": "刑事は執事がうそをついているのではないかと疑ったので、話を注意深く確かめた。",
+  "why": "「うそではないか」と内容を肯定的に怪しむのは suspect。",
+  "wrong": {
+   "doubted": "doubted that では「うそではないと思った」になり、話を確かめる理由に合わない。",
+   "denied": "denied that では「うそだということを否定した」になり、文脈に合わない。",
+   "refused": "refuse は that 節をとらない。"
+  }
+ },
+ {
+  "id": "GO-H-069",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 7,
+  "card": "GO-25",
+  "type": "空所補充",
+  "stem": "She ( ) the election by a large margin.",
+  "choices": [
+   "beat",
+   "won",
+   "defeated",
+   "overcame"
+  ],
+  "answer": "won",
+  "ja": "彼女は大差で選挙に勝った。",
+  "why": "選挙・試合を目的語にとって「勝つ」のは win。",
+  "wrong": {
+   "beat": "beat は相手を目的語にとる。選挙は相手ではない。",
+   "defeated": "defeat は相手を目的語にとる。",
+   "overcame": "overcome は困難を「乗り越える」で、選挙には使わない。"
+  }
+ },
+ {
+  "id": "GO-H-070",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 7,
+  "card": "GO-26",
+  "type": "空所補充",
+  "stem": "We need to ( ) an effort to reduce waste.",
+  "choices": [
+   "do",
+   "take",
+   "give",
+   "make"
+  ],
+  "answer": "make",
+  "ja": "ごみを減らす努力をする必要がある。",
+  "why": "「努力する」は make an effort。",
+  "wrong": {
+   "do": "do an effort とは言わない。",
+   "take": "take an effort とは言わない。",
+   "give": "give an effort とは言わない。"
+  }
+ },
+ {
+  "id": "GO-H-071",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 8,
+  "card": "GO-27",
+  "type": "空所補充",
+  "stem": "Be quiet and ( ) to what the guide is saying.",
+  "choices": [
+   "hear",
+   "listen",
+   "watch",
+   "notice"
+  ],
+  "answer": "listen",
+  "ja": "静かにしてガイドの話を聞きなさい。",
+  "why": "to が続くので、耳を傾ける自動詞 listen。",
+  "wrong": {
+   "hear": "hear は他動詞で to をとらない。",
+   "watch": "watch は目で見る動詞で to をとらない。",
+   "notice": "notice は他動詞で to をとらない。"
+  }
+ },
+ {
+  "id": "GO-H-072",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 8,
+  "card": "GO-28",
+  "type": "空所補充",
+  "stem": "I still ( ) my brother 3,000 yen.",
+  "choices": [
+   "borrow",
+   "lend",
+   "owe",
+   "rent"
+  ],
+  "answer": "owe",
+  "ja": "私はまだ兄に3,000円借りている。",
+  "why": "owe 人 金額 で「人に金額を借りている」。",
+  "wrong": {
+   "borrow": "borrow は人と金額の2つの目的語をとらない（borrow 3,000 yen from my brother）。",
+   "lend": "lend だと「兄に貸す」になり、still と合わず意味も逆。",
+   "rent": "rent は人と金額の2つの目的語の形で借金を表さない。"
+  }
+ },
+ {
+  "id": "GO-H-073",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 8,
+  "card": "GO-29",
+  "type": "空所補充",
+  "stem": "He never fails ( ) his grandmother on her birthday.",
+  "choices": [
+   "calling",
+   "call",
+   "to call",
+   "called"
+  ],
+  "answer": "to call",
+  "ja": "彼は祖母の誕生日には必ず電話する。",
+  "why": "never fail to do で「必ず～する」。",
+  "wrong": {
+   "calling": "fail は ～ing をとらない。",
+   "call": "fail の後ろに原形は置けない。",
+   "called": "過去分詞は続かない。"
+  }
+ },
+ {
+  "id": "GO-H-074",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 8,
+  "card": "GO-30",
+  "type": "空所補充",
+  "stem": "The letter finally ( ) me after two weeks.",
+  "choices": [
+   "arrived",
+   "got",
+   "came",
+   "reached"
+  ],
+  "answer": "reached",
+  "ja": "その手紙は2週間後にようやく私のもとに届いた。",
+  "why": "reach は他動詞で、前置詞なしで「～に届く」。",
+  "wrong": {
+   "arrived": "arrive は自動詞で、人を直接目的語にとらない。",
+   "got": "got me では「届く」の意味にならない（got to me なら可）。",
+   "came": "come は自動詞で目的語をとらない（came to me）。"
+  }
+ },
+ {
+  "id": "GO-H-075",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 8,
+  "card": "GO-07",
+  "type": "空所補充",
+  "stem": "She ( ) the baby gently on the bed.",
+  "choices": [
+   "lay",
+   "lied",
+   "laid",
+   "lain"
+  ],
+  "answer": "laid",
+  "ja": "彼女は赤ちゃんをそっとベッドに寝かせた。",
+  "why": "目的語（the baby）があるので他動詞 lay の過去形 laid。",
+  "wrong": {
+   "lay": "lay は自動詞 lie の過去形で目的語をとらない。原形 lay なら主語が she なので lays になる。",
+   "lied": "lied は「うそをついた」。",
+   "lain": "lain は自動詞 lie の過去分詞。"
+  }
+ },
+ {
+  "id": "GO-H-076",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 8,
+  "card": "GO-15",
+  "type": "空所補充",
+  "stem": "The new bridge will allow people ( ) the river more easily.",
+  "choices": [
+   "cross",
+   "crossing",
+   "to cross",
+   "crossed"
+  ],
+  "answer": "to cross",
+  "ja": "新しい橋で人々はもっと簡単に川を渡れるようになる。",
+  "why": "allow A to do で「A が～するのを可能にする」。",
+  "wrong": {
+   "cross": "allow は A＋原形をとらない。",
+   "crossing": "allow A ～ing の形はとらない。",
+   "crossed": "過去分詞は続かない。"
+  }
+ },
+ {
+  "id": "GO-H-077",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 8,
+  "card": "GO-01",
+  "type": "空所補充",
+  "stem": "She refused to ( ) to the reporters about the accident.",
+  "choices": [
+   "talk",
+   "tell",
+   "say",
+   "discuss"
+  ],
+  "answer": "talk",
+  "ja": "彼女は事故について記者に話すことを拒んだ。",
+  "why": "to＋人、about＋話題を続ける自動詞は talk。",
+  "wrong": {
+   "tell": "tell は人を直接目的語にとるので to は不要。",
+   "say": "say to A about B の形はとらない。say は発言内容が必要。",
+   "discuss": "discuss は他動詞で about をとらず、to the reporters とも続かない。"
+  }
+ },
+ {
+  "id": "GO-H-078",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 8,
+  "card": "GO-04",
+  "type": "空所補充",
+  "stem": "The thief robbed ( ).",
+  "choices": [
+   "the tourist of her passport",
+   "her passport of the tourist",
+   "her passport from the tourist",
+   "the tourist from her passport"
+  ],
+  "answer": "the tourist of her passport",
+  "ja": "泥棒は旅行者からパスポートを奪った。",
+  "why": "rob 人 of 物。人が先、of の後ろに奪われた物。",
+  "wrong": {
+   "her passport of the tourist": "人と物が逆。rob の目的語は人。",
+   "her passport from the tourist": "rob は物を目的語にとらず、from も使わない。",
+   "the tourist from her passport": "rob A from B の形はない。"
+  }
+ },
+ {
+  "id": "GO-H-079",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 8,
+  "card": "GO-06",
+  "type": "空所補充",
+  "stem": "That old song always reminds ( ).",
+  "choices": [
+   "my grandmother of me",
+   "me to my grandmother",
+   "me of my grandmother",
+   "my grandmother to me"
+  ],
+  "answer": "me of my grandmother",
+  "ja": "あの古い歌を聞くといつも祖母を思い出す。",
+  "why": "remind A（思い出す人）of B（思い出す内容）。",
+  "wrong": {
+   "my grandmother of me": "人と内容が逆で、「祖母に私を思い出させる」になる。",
+   "me to my grandmother": "remind A to の後ろは動詞の原形。",
+   "my grandmother to me": "remind A to の後ろは動詞の原形で、語順も逆。"
+  }
+ },
+ {
+  "id": "GO-H-080",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 8,
+  "card": "GO-09",
+  "type": "空所補充",
+  "stem": "The bank ( ) money to small companies at low interest.",
+  "choices": [
+   "borrows",
+   "rents",
+   "lends",
+   "owes"
+  ],
+  "answer": "lends",
+  "ja": "その銀行は中小企業に低金利でお金を貸している。",
+  "why": "lend B to A で「A に B を貸す」。",
+  "wrong": {
+   "borrows": "borrow は「借りる」で、to A とは結びつかない。",
+   "rents": "rent はお金そのものの貸し借りには使わない。",
+   "owes": "owe は「借りがある」で意味が合わない。"
+  }
+ },
+ {
+  "id": "GO-H-081",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 9,
+  "card": "GO-10",
+  "type": "空所補充",
+  "stem": "How long does it ( ) to get to the airport by bus?",
+  "choices": [
+   "cost",
+   "take",
+   "spend",
+   "pass"
+  ],
+  "answer": "take",
+  "ja": "バスで空港まで行くにはどのくらいかかりますか。",
+  "why": "How long does it take to do? で所要時間を尋ねる。",
+  "wrong": {
+   "cost": "cost はお金がかかる場合で、How long とは合わない。",
+   "spend": "spend は人が主語。",
+   "pass": "pass は「（時が）過ぎる」で、it ～ to do の形はとらない。"
+  }
+ },
+ {
+  "id": "GO-H-082",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 9,
+  "card": "GO-11",
+  "type": "空所補充",
+  "stem": "That hat really ( ) you. You should buy it.",
+  "choices": [
+   "matches",
+   "goes with",
+   "suits",
+   "agrees with"
+  ],
+  "answer": "suits",
+  "ja": "その帽子、本当によく似合ってるよ。買うべきだよ。",
+  "why": "服装・帽子が人に似合うのは suit。",
+  "wrong": {
+   "matches": "match は物と物が合うこと。人を目的語にしない。",
+   "goes with": "go with は物と物が合うこと。",
+   "agrees with": "agree with は「（食べ物・気候が）体に合う」や「賛成する」で、似合う意味にならない。"
+  }
+ },
+ {
+  "id": "GO-H-083",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 9,
+  "card": "GO-12",
+  "type": "空所補充",
+  "stem": "Please ( ) the following questions in English.",
+  "choices": [
+   "answer",
+   "answer to",
+   "reply",
+   "respond"
+  ],
+  "answer": "answer",
+  "ja": "次の質問に英語で答えなさい。",
+  "why": "answer は他動詞で「～に答える」。前置詞は不要。",
+  "wrong": {
+   "answer to": "動詞 answer に to は不要（名詞 an answer to は別）。",
+   "reply": "reply は自動詞で reply to が必要。",
+   "respond": "respond は自動詞で respond to が必要。"
+  }
+ },
+ {
+  "id": "GO-H-084",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 9,
+  "card": "GO-13",
+  "type": "空所補充",
+  "stem": "Did your parents agree ( ) your plan to study abroad?",
+  "choices": [
+   "at",
+   "for",
+   "by",
+   "to"
+  ],
+  "answer": "to",
+  "ja": "ご両親はあなたの留学計画に同意したの？",
+  "why": "提案・計画に同意するのは agree to。",
+  "wrong": {
+   "at": "agree at の形はない。",
+   "for": "agree for の形はない。",
+   "by": "agree by の形はない。"
+  }
+ },
+ {
+  "id": "GO-H-085",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 9,
+  "card": "GO-14",
+  "type": "空所補充",
+  "stem": "Her friends tried to discourage her ( ) quitting the team.",
+  "choices": [
+   "to",
+   "of",
+   "for",
+   "from"
+  ],
+  "answer": "from",
+  "ja": "友人たちは彼女がチームをやめるのを思いとどまらせようとした。",
+  "why": "discourage A from ～ing で「A に～するのを思いとどまらせる」。",
+  "wrong": {
+   "to": "to の後ろに quitting は続かない。",
+   "of": "discourage A of の形はない。",
+   "for": "discourage A for の形はない。"
+  }
+ },
+ {
+  "id": "GO-H-086",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 9,
+  "card": "GO-18",
+  "type": "空所補充",
+  "stem": "The guide insisted ( ) us all the sights.",
+  "choices": [
+   "to show",
+   "on showing",
+   "showing",
+   "on show"
+  ],
+  "answer": "on showing",
+  "ja": "ガイドは名所をすべて案内すると言ってきかなかった。",
+  "why": "insist on ～ing で「～すると言い張る」。",
+  "wrong": {
+   "to show": "insist は to do をとらない。",
+   "showing": "insist は ～ing を直接目的語にとらない（on が必要）。",
+   "on show": "on の後ろに原形 show は続かない（on show は「展示中」の意味）。"
+  }
+ },
+ {
+  "id": "GO-H-087",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 9,
+  "card": "GO-19",
+  "type": "空所補充",
+  "stem": "The boy was punished ( ) breaking the window.",
+  "choices": [
+   "of",
+   "by",
+   "for",
+   "with"
+  ],
+  "answer": "for",
+  "ja": "少年は窓を割ったことで罰を受けた。",
+  "why": "punish A for B の受け身。理由は for で示す。",
+  "wrong": {
+   "of": "punish A of B の形はない。",
+   "by": "by の後ろには罰した人が来る。breaking the window は理由。",
+   "with": "with は罰の手段を表す（punish A with a fine）。理由には使わない。"
+  }
+ },
+ {
+  "id": "GO-H-088",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 9,
+  "card": "GO-20",
+  "type": "空所補充",
+  "stem": "The principal presented each graduate ( ) a certificate.",
+  "choices": [
+   "to",
+   "for",
+   "by",
+   "with"
+  ],
+  "answer": "with",
+  "ja": "校長は卒業生一人ひとりに証書を授与した。",
+  "why": "present A（人）with B（物）で「A に B を贈る・授与する」。",
+  "wrong": {
+   "to": "人が先に来ているので to は使えない（present B to A なら可）。",
+   "for": "present A for B の形はない。",
+   "by": "present A by B の形はない。"
+  }
+ },
+ {
+  "id": "GO-H-089",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 9,
+  "card": "GO-21",
+  "type": "空所補充",
+  "stem": "The Internet is often referred ( ) as a \"global village.\"",
+  "choices": [
+   "for",
+   "with",
+   "at",
+   "to"
+  ],
+  "answer": "to",
+  "ja": "インターネットはしばしば「地球村」と呼ばれる。",
+  "why": "refer to A as B（A を B と呼ぶ）の受け身 be referred to as B。",
+  "wrong": {
+   "for": "refer for の形はない。",
+   "with": "refer with の形はない。",
+   "at": "refer at の形はない。"
+  }
+ },
+ {
+  "id": "GO-H-090",
+  "unit": "動詞の語法",
+  "level": "標準",
+  "set": 9,
+  "card": "GO-24",
+  "type": "空所補充",
+  "stem": "My grandparents ( ) me a happy birthday on the phone.",
+  "choices": [
+   "hoped",
+   "wished",
+   "wanted",
+   "expected"
+  ],
+  "answer": "wished",
+  "ja": "祖父母が電話で誕生日おめでとうと言ってくれた。",
+  "why": "wish A B（SVOO）で「A に B を祈る」。",
+  "wrong": {
+   "hoped": "hope は人と物の2つの目的語をとらない。",
+   "wanted": "want は人と物の2つの目的語をとらない。",
+   "expected": "expect は人と物の2つの目的語をとらない。"
+  }
+ },
+ {
+  "id": "GO-O-001",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 1,
+  "card": "GO-05",
+  "type": "空所補充",
+  "stem": "The doctors were unable to cure him ( ) his illness.",
+  "choices": [
+   "of",
+   "from",
+   "with",
+   "out"
+  ],
+  "answer": "of",
+  "ja": "医師たちは彼の病気を治すことができなかった。",
+  "why": "cure A of B で「A の B（病気）を治す」。",
+  "wrong": {
+   "from": "cure A from B とは言わない。",
+   "with": "cure A with B の with は治療の手段を表し、病気の前には置かない。",
+   "out": "cure A out B の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-002",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 1,
+  "card": "GO-06",
+  "type": "空所補充",
+  "stem": "I must remind you ( ) the deadline is next Friday.",
+  "choices": [
+   "of",
+   "that",
+   "about",
+   "what"
+  ],
+  "answer": "that",
+  "ja": "締め切りは来週の金曜日だということを念押ししておきます。",
+  "why": "remind A that ～ で「A に～ということを思い出させる」。後ろは完全な文。",
+  "wrong": {
+   "of": "of の後ろには名詞が来る。文は続かない。",
+   "about": "about の後ろには名詞が来る。文は続かない。",
+   "what": "what の後ろは不完全な文になるが、この文は完全。"
+  }
+ },
+ {
+  "id": "GO-O-003",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 1,
+  "card": "GO-07",
+  "type": "空所補充",
+  "stem": "The price of vegetables has ( ) sharply because of the bad weather.",
+  "choices": [
+   "risen",
+   "raised",
+   "rose",
+   "arisen"
+  ],
+  "answer": "risen",
+  "ja": "悪天候のため野菜の値段が急に上がった。",
+  "why": "目的語がない「上がる」は自動詞 rise。現在完了なので過去分詞 risen。",
+  "wrong": {
+   "raised": "raise は他動詞で目的語が必要。",
+   "rose": "rose は過去形で、has の後ろには置けない。",
+   "arisen": "arise は「（問題が）生じる」で、値段が上がる意味にならない。"
+  }
+ },
+ {
+  "id": "GO-O-004",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 1,
+  "card": "GO-13",
+  "type": "空所補充",
+  "stem": "We finally agreed ( ) a date for the next meeting.",
+  "choices": [
+   "on",
+   "with",
+   "at",
+   "for"
+  ],
+  "answer": "on",
+  "ja": "私たちは次の会議の日取りについてようやく合意した。",
+  "why": "話し合って決める事柄について合意するのは agree on。",
+  "wrong": {
+   "with": "agree with は人・意見に賛成するとき。",
+   "at": "agree at の形はない。",
+   "for": "agree for の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-005",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 1,
+  "card": "GO-14",
+  "type": "空所補充",
+  "stem": "The regulations ( ) employees from accepting gifts from customers.",
+  "choices": [
+   "allow",
+   "urge",
+   "force",
+   "prohibit"
+  ],
+  "answer": "prohibit",
+  "ja": "規則は従業員が顧客から贈り物を受け取ることを禁じている。",
+  "why": "prohibit A from ～ing で「A が～するのを禁じる」。",
+  "wrong": {
+   "allow": "allow は A to do で、from をとらない。",
+   "urge": "urge は A to do で、from をとらない。",
+   "force": "force は A to do で、from をとらない。"
+  }
+ },
+ {
+  "id": "GO-O-006",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 1,
+  "card": "GO-17",
+  "type": "空所補充",
+  "stem": "He demanded an apology ( ) the company.",
+  "choices": [
+   "to",
+   "for",
+   "at",
+   "from"
+  ],
+  "answer": "from",
+  "ja": "彼は会社に謝罪を要求した。",
+  "why": "demand B from A で「A に B を要求する」。",
+  "wrong": {
+   "to": "demand B to A の形はない。",
+   "for": "demand B for A では「A のために要求する」になる。",
+   "at": "demand B at A の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-007",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 1,
+  "card": "GO-18",
+  "type": "空所補充",
+  "stem": "The doctor recommended ( ) less salt.",
+  "choices": [
+   "to use",
+   "using",
+   "use",
+   "for using"
+  ],
+  "answer": "using",
+  "ja": "医者は塩分を控えるよう勧めた。",
+  "why": "recommend は ～ing を目的語にとる。",
+  "wrong": {
+   "to use": "recommend は to do を直接とらない。",
+   "use": "recommend の直後に原形は置けない。",
+   "for using": "recommend for ～ing の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-008",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 1,
+  "card": "GO-20",
+  "type": "空所補充",
+  "stem": "The organization ( ) refugees with food and shelter.",
+  "choices": [
+   "gives",
+   "provides",
+   "offers",
+   "donates"
+  ],
+  "answer": "provides",
+  "ja": "その団体は難民に食料と住まいを提供している。",
+  "why": "provide A with B で「A に B を提供する」。",
+  "wrong": {
+   "gives": "give は give A B / give B to A の形で、with をとらない。",
+   "offers": "offer は offer A B / offer B to A の形で、with をとらない。",
+   "donates": "donate は donate B to A の形で、with をとらない。"
+  }
+ },
+ {
+  "id": "GO-O-009",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 1,
+  "card": "GO-22",
+  "type": "空所補充",
+  "stem": "It is important to distinguish fact ( ) opinion.",
+  "choices": [
+   "to",
+   "and",
+   "from",
+   "with"
+  ],
+  "answer": "from",
+  "ja": "事実と意見を区別することが大切だ。",
+  "why": "distinguish A from B で「A と B を区別する」。",
+  "wrong": {
+   "to": "distinguish A to B の形はない。",
+   "and": "distinguish A and B は between が必要。",
+   "with": "distinguish A with B の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-010",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 1,
+  "card": "GO-23",
+  "type": "空所補充",
+  "stem": "Everyone says he's honest, but I ( ) that he took the money.",
+  "choices": [
+   "doubt",
+   "hope",
+   "suspect",
+   "wish"
+  ],
+  "answer": "suspect",
+  "ja": "みんな彼は正直だと言うが、私は彼がお金を取ったのではないかと思っている。",
+  "why": "but で「正直だ」と対立させているので、「取ったのではないか」と怪しむ suspect。",
+  "wrong": {
+   "doubt": "doubt that だと「取っていないと思う」になり、but の前と対立しない。",
+   "hope": "hope that だと「取ったことを望む」になり、意味が合わない。",
+   "wish": "wish は that 節に仮定法をとるので、直説法 took の文と合わず意味も合わない。"
+  }
+ },
+ {
+  "id": "GO-O-011",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 2,
+  "card": "GO-28",
+  "type": "空所補充",
+  "stem": "Scientists attribute the rise in temperature ( ) human activity.",
+  "choices": [
+   "on",
+   "for",
+   "with",
+   "to"
+  ],
+  "answer": "to",
+  "ja": "科学者は気温の上昇を人間の活動のせいだと考えている。",
+  "why": "attribute A to B で「A を B のせいと考える」。",
+  "wrong": {
+   "on": "attribute A on B とは言わない（blame A on B と混同しない）。",
+   "for": "attribute A for B の形はない。",
+   "with": "attribute A with B の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-012",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 2,
+  "card": "GO-01",
+  "type": "空所補充",
+  "stem": "Mary is so honest that she cannot ( ) a lie.",
+  "choices": [
+   "tell",
+   "say",
+   "speak",
+   "talk"
+  ],
+  "answer": "tell",
+  "ja": "メアリーはとても正直なのでうそがつけない。",
+  "why": "「うそをつく」は tell a lie。",
+  "wrong": {
+   "say": "say a lie とは言わない。",
+   "speak": "speak a lie とは言わない。",
+   "talk": "talk は自動詞で a lie を目的語にとらない。"
+  }
+ },
+ {
+  "id": "GO-O-013",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 2,
+  "card": "GO-04",
+  "type": "空所補充",
+  "stem": "The scandal robbed the politician ( ) his reputation.",
+  "choices": [
+   "of",
+   "from",
+   "out of",
+   "off"
+  ],
+  "answer": "of",
+  "ja": "そのスキャンダルで政治家は評判を失った。",
+  "why": "rob A of B で「A から B を奪う」。無生物主語でも同じ形。",
+  "wrong": {
+   "from": "from は steal B from A の場合。",
+   "out of": "rob A out of B の形はない。",
+   "off": "rob A off B の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-014",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 2,
+  "card": "GO-09",
+  "type": "空所補充",
+  "stem": "If you need an umbrella, I can ( ) you mine.",
+  "choices": [
+   "borrow",
+   "lend",
+   "rent",
+   "use"
+  ],
+  "answer": "lend",
+  "ja": "傘が必要なら私のを貸せるよ。",
+  "why": "lend A B で「A に B を貸す」。",
+  "wrong": {
+   "borrow": "borrow は「借りる」で、borrow A B の形はない。",
+   "rent": "rent は料金をとる貸し借り。友人に傘を貸す場面に合わない。",
+   "use": "use は人と物の2つの目的語をとらない。"
+  }
+ },
+ {
+  "id": "GO-O-015",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 2,
+  "card": "GO-10",
+  "type": "空所補充",
+  "stem": "It ( ) him a fortune to repair his old house.",
+  "choices": [
+   "cost",
+   "spent",
+   "paid",
+   "owed"
+  ],
+  "answer": "cost",
+  "ja": "古い家の修理に彼は大金を費やした。",
+  "why": "It costs 人 金額 to do で「～するのに（人に）金額がかかる」。",
+  "wrong": {
+   "spent": "spend は人が主語。It を主語にしない。",
+   "paid": "pay は人が払う動詞で、It ～ to do の形をとらない。",
+   "owed": "owe は「借りがある」で意味が合わない。"
+  }
+ },
+ {
+  "id": "GO-O-016",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 2,
+  "card": "GO-11",
+  "type": "空所補充",
+  "stem": "Choose a carpet that ( ) the furniture in the room.",
+  "choices": [
+   "fits",
+   "agrees",
+   "matches",
+   "becomes"
+  ],
+  "answer": "matches",
+  "ja": "部屋の家具に合うカーペットを選びなさい。",
+  "why": "物と物（カーペットと家具）が調和するのは match。",
+  "wrong": {
+   "fits": "fit は寸法・形が合うこと。家具との色やデザインの調和には使わない。",
+   "agrees": "agree は自動詞で目的語をとらない。",
+   "becomes": "become は人に似合うこと。"
+  }
+ },
+ {
+  "id": "GO-O-017",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 2,
+  "card": "GO-12",
+  "type": "空所補充",
+  "stem": "The issue ( ) at the meeting yesterday.",
+  "choices": [
+   "was discussed about",
+   "discussed",
+   "was discussed",
+   "discussed about"
+  ],
+  "answer": "was discussed",
+  "ja": "その問題は昨日の会議で話し合われた。",
+  "why": "discuss は他動詞なので受動態にでき、about は不要。",
+  "wrong": {
+   "was discussed about": "受動態でも discuss に about は不要。",
+   "discussed": "主語 the issue は「話し合われる」側なので受動態にする。",
+   "discussed about": "discuss に about は不要で、態も合わない。"
+  }
+ },
+ {
+  "id": "GO-O-018",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 2,
+  "card": "GO-15",
+  "type": "空所補充",
+  "stem": "The heavy traffic ( ) us to be late for the meeting.",
+  "choices": [
+   "caused",
+   "made",
+   "let",
+   "had"
+  ],
+  "answer": "caused",
+  "ja": "ひどい渋滞のせいで私たちは会議に遅れた。",
+  "why": "cause A to do で「A に～させる（原因となる）」。",
+  "wrong": {
+   "made": "make は A＋原形。to do をとらない。",
+   "let": "let は A＋原形。to do をとらない。",
+   "had": "have は A＋原形。to do をとらない。"
+  }
+ },
+ {
+  "id": "GO-O-019",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 2,
+  "card": "GO-21",
+  "type": "空所補充",
+  "stem": "We regard health ( ) more important than wealth.",
+  "choices": [
+   "for",
+   "as",
+   "with",
+   "by"
+  ],
+  "answer": "as",
+  "ja": "私たちは健康を富よりも大切だと考えている。",
+  "why": "regard A as B。B には形容詞も置ける。",
+  "wrong": {
+   "for": "regard A for B の形はない。",
+   "with": "regard A with B は「（感情）をもって見る」で、後ろに形容詞は来ない。",
+   "by": "regard A by B の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-020",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 2,
+  "card": "GO-24",
+  "type": "空所補充",
+  "stem": "I ( ) that you'll enjoy your stay in Kyoto.",
+  "choices": [
+   "want",
+   "ask",
+   "hope",
+   "let"
+  ],
+  "answer": "hope",
+  "ja": "京都での滞在を楽しまれますように。",
+  "why": "hope that ～ で「～だといいと思う」。",
+  "wrong": {
+   "want": "want は that 節をとらない。",
+   "ask": "ask that は「～するよう求める」で、will を含む文の内容と合わない。",
+   "let": "let は that 節をとらない。"
+  }
+ },
+ {
+  "id": "GO-O-021",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 3,
+  "card": "GO-02",
+  "type": "空所補充",
+  "stem": "I was told ( ) at the station at nine.",
+  "choices": [
+   "waiting",
+   "wait",
+   "that wait",
+   "to wait"
+  ],
+  "answer": "to wait",
+  "ja": "9時に駅で待つように言われた。",
+  "why": "tell A to do の受け身 be told to do。",
+  "wrong": {
+   "waiting": "be told ～ing の形はない。",
+   "wait": "be told の後ろに原形は置けない。",
+   "that wait": "that の後ろには主語のある節が必要。"
+  }
+ },
+ {
+  "id": "GO-O-022",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 3,
+  "card": "GO-03",
+  "type": "空所補充",
+  "stem": "Her friends talked her ( ) of quitting school.",
+  "choices": [
+   "out",
+   "into",
+   "from",
+   "away"
+  ],
+  "answer": "out",
+  "ja": "友人たちは彼女を説得して学校をやめるのを思いとどまらせた。",
+  "why": "talk A out of ～ing で「A を説得して～をやめさせる」。",
+  "wrong": {
+   "into": "into of の形はない。talk A into ～ing なら「させる」で意味が逆。",
+   "from": "talk A from of の形はない。",
+   "away": "talk A away of の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-023",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 3,
+  "card": "GO-08",
+  "type": "空所補充",
+  "stem": "The road ( ) through the forest to the village.",
+  "choices": [
+   "wounded",
+   "wound",
+   "winded",
+   "wounding"
+  ],
+  "answer": "wound",
+  "ja": "道は森の中を曲がりくねって村へ続いていた。",
+  "why": "「曲がりくねる」は wind-wound-wound。過去形 wound。",
+  "wrong": {
+   "wounded": "wounded は wound（傷つける）の過去形で意味が合わない。",
+   "winded": "wind（曲がりくねる）の過去形は wound。winded は「息切れした」の意味。",
+   "wounding": "wounding だけでは文の動詞にならない。"
+  }
+ },
+ {
+  "id": "GO-O-024",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 3,
+  "card": "GO-16",
+  "type": "空所補充",
+  "stem": "Will you help me ( ) these documents into English?",
+  "choices": [
+   "translating",
+   "translate",
+   "translated",
+   "for translating"
+  ],
+  "answer": "translate",
+  "ja": "この書類を英語に訳すのを手伝ってくれますか。",
+  "why": "help A do（原形）で「A が～するのを手伝う」。",
+  "wrong": {
+   "translating": "help A ～ing の形はとらない。",
+   "translated": "過去分詞は続かない。",
+   "for translating": "help A for ～ing の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-025",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 3,
+  "card": "GO-19",
+  "type": "空所補充",
+  "stem": "She thanked him ( ) her to the station.",
+  "choices": [
+   "to take",
+   "for take",
+   "for taking",
+   "about taking"
+  ],
+  "answer": "for taking",
+  "ja": "彼女は駅まで送ってくれたことを彼に感謝した。",
+  "why": "thank A for ～ing。for は前置詞なので後ろは動名詞。",
+  "wrong": {
+   "to take": "thank A to do の形はない。",
+   "for take": "前置詞 for の後ろに原形は続かない。",
+   "about taking": "thank A about B とは言わない。"
+  }
+ },
+ {
+  "id": "GO-O-026",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 3,
+  "card": "GO-25",
+  "type": "空所補充",
+  "stem": "The young player ( ) the world champion in straight sets.",
+  "choices": [
+   "won",
+   "gained",
+   "defeated",
+   "earned"
+  ],
+  "answer": "defeated",
+  "ja": "その若い選手は世界チャンピオンをストレートで破った。",
+  "why": "相手（the world champion）を負かすのは defeat。",
+  "wrong": {
+   "won": "win は試合・賞を目的語にとり、相手はとらない。",
+   "gained": "gain は「得る」で相手を負かす意味にならない。",
+   "earned": "earn は「（報酬・評価を）得る」で相手を負かす意味にならない。"
+  }
+ },
+ {
+  "id": "GO-O-027",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 3,
+  "card": "GO-26",
+  "type": "空所補充",
+  "stem": "A little exercise every day will ( ) you good.",
+  "choices": [
+   "make",
+   "do",
+   "give",
+   "take"
+  ],
+  "answer": "do",
+  "ja": "毎日少し運動すると体によい。",
+  "why": "do A good で「A のためになる」。",
+  "wrong": {
+   "make": "make A good は「A をよくする」で、この意味にならない。",
+   "give": "give A good とは言わない。",
+   "take": "take A good とは言わない。"
+  }
+ },
+ {
+  "id": "GO-O-028",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 3,
+  "card": "GO-29",
+  "type": "空所補充",
+  "stem": "Somehow he ( ) to escape from the burning building.",
+  "choices": [
+   "succeeded",
+   "achieved",
+   "managed",
+   "afforded"
+  ],
+  "answer": "managed",
+  "ja": "彼はなんとか燃えている建物から逃げ出した。",
+  "why": "manage to do で「なんとか～する」。",
+  "wrong": {
+   "succeeded": "succeed は succeed in ～ing で、to do はとらない。",
+   "achieved": "achieve は to do をとらない。",
+   "afforded": "afford は can afford の形で「余裕がある」の意味。逃げ出す場面に合わない。"
+  }
+ },
+ {
+  "id": "GO-O-029",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 3,
+  "card": "GO-30",
+  "type": "空所補充",
+  "stem": "After a long journey, they arrived ( ) Brazil.",
+  "choices": [
+   "to",
+   "on",
+   "in",
+   "for"
+  ],
+  "answer": "in",
+  "ja": "長旅の末、彼らはブラジルに着いた。",
+  "why": "国・都市など広い場所に着くのは arrive in。",
+  "wrong": {
+   "to": "arrive to とは言わない。",
+   "on": "arrive on は日・時のとき。場所には使わない。",
+   "for": "arrive for は「（行事）のために着く」で、国名には使わない。"
+  }
+ },
+ {
+  "id": "GO-O-030",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 3,
+  "card": "GO-05",
+  "type": "空所補充",
+  "stem": "The new law will deprive many people ( ) the right to vote.",
+  "choices": [
+   "from",
+   "out of",
+   "of",
+   "off"
+  ],
+  "answer": "of",
+  "ja": "新しい法律は多くの人から選挙権を奪うだろう。",
+  "why": "deprive A of B で「A から B を奪う」。",
+  "wrong": {
+   "from": "deprive A from B とは言わない。",
+   "out of": "deprive A out of B の形はない。",
+   "off": "deprive A off B の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-031",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 4,
+  "card": "GO-06",
+  "type": "空所補充",
+  "stem": "The pilot assured the passengers ( ) there was nothing to worry about.",
+  "choices": [
+   "that",
+   "of",
+   "for",
+   "what"
+  ],
+  "answer": "that",
+  "ja": "機長は乗客に心配することは何もないと請け合った。",
+  "why": "assure A that ～ で「A に～だと保証する」。",
+  "wrong": {
+   "of": "of の後ろには名詞が来る。文は続かない。",
+   "for": "assure A for の形はない。",
+   "what": "what の後ろは不完全な文になるが、there was nothing to worry about は完全な文。"
+  }
+ },
+ {
+  "id": "GO-O-032",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 4,
+  "card": "GO-07",
+  "type": "空所補充",
+  "stem": "He ( ) his glasses on the desk and fell asleep.",
+  "choices": [
+   "lay",
+   "lain",
+   "laid",
+   "lied"
+  ],
+  "answer": "laid",
+  "ja": "彼は眼鏡を机の上に置いて眠ってしまった。",
+  "why": "目的語（his glasses）があり過去の文なので、他動詞 lay の過去形 laid。",
+  "wrong": {
+   "lay": "lay は自動詞 lie の過去形で目的語をとらない。原形 lay なら fell と時制が合わない。",
+   "lain": "lain は自動詞 lie の過去分詞。",
+   "lied": "lied は「うそをついた」。"
+  }
+ },
+ {
+  "id": "GO-O-033",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 4,
+  "card": "GO-13",
+  "type": "空所補充",
+  "stem": "I object ( ) treated like a child.",
+  "choices": [
+   "to be",
+   "being",
+   "to being",
+   "for being"
+  ],
+  "answer": "to being",
+  "ja": "子ども扱いされるのはごめんだ。",
+  "why": "object to の to は前置詞なので、後ろは動名詞 being。",
+  "wrong": {
+   "to be": "to は前置詞なので、原形 be は続かない。",
+   "being": "object は自動詞で、～ing を直接目的語にとらない。",
+   "for being": "object for の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-034",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 4,
+  "card": "GO-14",
+  "type": "空所補充",
+  "stem": "Nothing will ( ) me from achieving my goal.",
+  "choices": [
+   "let",
+   "make",
+   "stop",
+   "cause"
+  ],
+  "answer": "stop",
+  "ja": "何があっても私は目標を達成してみせる。",
+  "why": "stop A from ～ing で「A が～するのを止める」。",
+  "wrong": {
+   "let": "let は A＋原形で、from をとらない。",
+   "make": "make は A＋原形で、from をとらない。",
+   "cause": "cause は A to do で、from をとらない。"
+  }
+ },
+ {
+  "id": "GO-O-035",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 4,
+  "card": "GO-17",
+  "type": "空所補充",
+  "stem": "Passengers are requested ( ) their seat belts fastened.",
+  "choices": [
+   "keeping",
+   "to keep",
+   "keep",
+   "kept"
+  ],
+  "answer": "to keep",
+  "ja": "乗客はシートベルトを締めたままにしておくよう求められている。",
+  "why": "request A to do の受け身 be requested to do。",
+  "wrong": {
+   "keeping": "be requested ～ing の形はない。",
+   "keep": "be requested の後ろに原形は置けない。",
+   "kept": "kept は過去分詞で、be requested に続かない。"
+  }
+ },
+ {
+  "id": "GO-O-036",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 4,
+  "card": "GO-18",
+  "type": "空所補充",
+  "stem": "Someone suggested ( ) the meeting until next week.",
+  "choices": [
+   "to postpone",
+   "us to postpone",
+   "postpone",
+   "postponing"
+  ],
+  "answer": "postponing",
+  "ja": "誰かが会議を来週まで延期しようと提案した。",
+  "why": "suggest は ～ing を目的語にとる。",
+  "wrong": {
+   "to postpone": "suggest は to do をとらない。",
+   "us to postpone": "suggest A to do の形はない。",
+   "postpone": "suggest の直後に原形は置けない。"
+  }
+ },
+ {
+  "id": "GO-O-037",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 4,
+  "card": "GO-20",
+  "type": "空所補充",
+  "stem": "The room was furnished ( ) antique chairs and a large table.",
+  "choices": [
+   "with",
+   "by",
+   "of",
+   "to"
+  ],
+  "answer": "with",
+  "ja": "その部屋にはアンティークの椅子と大きなテーブルが備えられていた。",
+  "why": "furnish A with B の受け身 be furnished with B。",
+  "wrong": {
+   "by": "by は行為者を表す。家具には with を使う。",
+   "of": "be furnished of の形はない。",
+   "to": "be furnished to の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-038",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 4,
+  "card": "GO-22",
+  "type": "空所補充",
+  "stem": "Even experts sometimes can't ( ) real diamonds from fake ones.",
+  "choices": [
+   "say",
+   "tell",
+   "talk",
+   "differ"
+  ],
+  "answer": "tell",
+  "ja": "専門家でさえ本物と偽物のダイヤを見分けられないことがある。",
+  "why": "tell A from B で「A と B を見分ける」。",
+  "wrong": {
+   "say": "say A from B の形はない。",
+   "talk": "talk は自動詞で目的語をとらない。",
+   "differ": "differ は自動詞で、目的語をとらない（differ from）。"
+  }
+ },
+ {
+  "id": "GO-O-039",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 4,
+  "card": "GO-23",
+  "type": "空所補充",
+  "stem": "The plan sounds good, but I ( ) whether it will work.",
+  "choices": [
+   "suspect",
+   "believe",
+   "doubt",
+   "think"
+  ],
+  "answer": "doubt",
+  "ja": "計画はよさそうだが、うまくいくかどうか疑わしい。",
+  "why": "doubt whether ～ で「～かどうか疑わしい」。",
+  "wrong": {
+   "suspect": "suspect は whether 節をとらない。",
+   "believe": "believe は whether 節をとらない。",
+   "think": "think は whether 節をとらない。"
+  }
+ },
+ {
+  "id": "GO-O-040",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 4,
+  "card": "GO-28",
+  "type": "空所補充",
+  "stem": "He devoted his whole life ( ) helping the poor.",
+  "choices": [
+   "for",
+   "on",
+   "at",
+   "to"
+  ],
+  "answer": "to",
+  "ja": "彼は生涯を貧しい人々を助けることにささげた。",
+  "why": "devote A to B で「A を B にささげる」。to は前置詞なので helping。",
+  "wrong": {
+   "for": "devote A for B の形はない。",
+   "on": "devote A on B の形はない。",
+   "at": "devote A at B の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-041",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 5,
+  "card": "GO-01",
+  "type": "空所補充",
+  "stem": "Nobody ( ) a word during the long meeting.",
+  "choices": [
+   "told",
+   "said",
+   "talked",
+   "discussed"
+  ],
+  "answer": "said",
+  "ja": "長い会議の間、誰も一言も発しなかった。",
+  "why": "say a word で「一言言う」。言葉を目的語にとるのは say。",
+  "wrong": {
+   "told": "tell は人や話を目的語にとり、tell a word とは言わない。",
+   "talked": "talk は自動詞で目的語をとらない。",
+   "discussed": "discuss a word では「一語について話し合う」になり意味が合わない。"
+  }
+ },
+ {
+  "id": "GO-O-042",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 5,
+  "card": "GO-04",
+  "type": "空所補充",
+  "stem": "Thieves broke into the museum and ( ) several famous paintings.",
+  "choices": [
+   "robbed",
+   "deprived",
+   "stole",
+   "cleared"
+  ],
+  "answer": "stole",
+  "ja": "泥棒が美術館に押し入り、有名な絵画を何点か盗んだ。",
+  "why": "物（paintings）を目的語にとるのは steal。",
+  "wrong": {
+   "robbed": "rob は人・場所を目的語にとる。絵画は奪われた物なので of で示す必要がある。",
+   "deprived": "deprive は A of B の形で、物を直接目的語にとらない。",
+   "cleared": "clear は「片づける」で意味が合わない。"
+  }
+ },
+ {
+  "id": "GO-O-043",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 5,
+  "card": "GO-09",
+  "type": "空所補充",
+  "stem": "They ( ) out their cottage to tourists in summer.",
+  "choices": [
+   "rent",
+   "borrow",
+   "use",
+   "owe"
+  ],
+  "answer": "rent",
+  "ja": "彼らは夏に別荘を観光客に貸し出している。",
+  "why": "rent out B to A で「A に B を（料金をとって）貸す」。",
+  "wrong": {
+   "borrow": "borrow は「借りる」で、out ～ to A と結びつかない。",
+   "use": "use out の形はない。",
+   "owe": "owe out の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-044",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 5,
+  "card": "GO-10",
+  "type": "空所補充",
+  "stem": "She ( ) her free time reading novels.",
+  "choices": [
+   "takes",
+   "costs",
+   "gives",
+   "spends"
+  ],
+  "answer": "spends",
+  "ja": "彼女は暇な時間を小説を読んで過ごす。",
+  "why": "spend 時間 ～ing で「～して時間を過ごす」。",
+  "wrong": {
+   "takes": "take は It takes 時間 to do の形で、人主語で時間 ～ing とはしない。",
+   "costs": "cost は物・行為が主語。",
+   "gives": "give は時間を「過ごす」意味にならない。"
+  }
+ },
+ {
+  "id": "GO-O-045",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 5,
+  "card": "GO-11",
+  "type": "空所補充",
+  "stem": "This jacket is the right size, but the color doesn't ( ) me.",
+  "choices": [
+   "fit",
+   "suit",
+   "match",
+   "go with"
+  ],
+  "answer": "suit",
+  "ja": "このジャケットはサイズは合っているが、色が私に似合わない。",
+  "why": "色・デザインが人に似合うのは suit。サイズは合っていると言っている。",
+  "wrong": {
+   "fit": "fit はサイズが合うこと。前半でサイズは合っていると述べている。",
+   "match": "match は物と物が合うこと。",
+   "go with": "go with は物と物が合うこと。"
+  }
+ },
+ {
+  "id": "GO-O-046",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 5,
+  "card": "GO-12",
+  "type": "空所補充",
+  "stem": "When she ( ) the age of twenty, she moved to Paris.",
+  "choices": [
+   "reached",
+   "arrived",
+   "got",
+   "came"
+  ],
+  "answer": "reached",
+  "ja": "20歳になったとき、彼女はパリに引っ越した。",
+  "why": "reach は他動詞で「（年齢・地点）に達する」。前置詞は不要。",
+  "wrong": {
+   "arrived": "arrive は自動詞で、前置詞が必要。",
+   "got": "get は get to が必要。",
+   "came": "come は自動詞で目的語をとらない。"
+  }
+ },
+ {
+  "id": "GO-O-047",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 5,
+  "card": "GO-15",
+  "type": "空所補充",
+  "stem": "Her parents urged her ( ) her studies.",
+  "choices": [
+   "continue",
+   "continuing",
+   "that continue",
+   "to continue"
+  ],
+  "answer": "to continue",
+  "ja": "両親は彼女に勉強を続けるよう強く勧めた。",
+  "why": "urge A to do で「A に～するよう強く勧める」。",
+  "wrong": {
+   "continue": "urge は「人＋原形」をとらない。",
+   "continuing": "urge A ～ing の形はとらない。",
+   "that continue": "that の後ろには主語のある節が必要。"
+  }
+ },
+ {
+  "id": "GO-O-048",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 5,
+  "card": "GO-21",
+  "type": "空所補充",
+  "stem": "He is looked ( ) as the leading expert in this field.",
+  "choices": [
+   "for",
+   "on",
+   "in",
+   "with"
+  ],
+  "answer": "on",
+  "ja": "彼はこの分野の第一人者とみなされている。",
+  "why": "look on A as B の受け身 be looked on as B。",
+  "wrong": {
+   "for": "be looked for は「探される」で、as B とは結びつかない。",
+   "in": "be looked in の形で「みなされる」意味はない。",
+   "with": "be looked with の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-049",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 5,
+  "card": "GO-24",
+  "type": "空所補充",
+  "stem": "Nobody ( ) him to win the race, but he did.",
+  "choices": [
+   "hoped",
+   "expected",
+   "suggested",
+   "insisted"
+  ],
+  "answer": "expected",
+  "ja": "誰も彼がレースに勝つとは思っていなかったが、彼は勝った。",
+  "why": "expect A to do で「A が～すると予想する」。",
+  "wrong": {
+   "hoped": "hope は「人＋to do」をとらない。",
+   "suggested": "suggest は「人＋to do」をとらない。",
+   "insisted": "insist は「人＋to do」をとらない。"
+  }
+ },
+ {
+  "id": "GO-O-050",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 5,
+  "card": "GO-27",
+  "type": "空所補充",
+  "stem": "Did you ( ) anything unusual about his behavior?",
+  "choices": [
+   "look",
+   "listen",
+   "notice",
+   "watch"
+  ],
+  "answer": "notice",
+  "ja": "彼の行動に何か変わったことに気づいた？",
+  "why": "「～に気づく」は notice＋目的語。",
+  "wrong": {
+   "look": "look は自動詞で目的語をとらない。",
+   "listen": "listen は自動詞で目的語をとらない。",
+   "watch": "watch anything unusual about ～ では「～について何か変わったことを見守る」になり、気づく意味にならない。"
+  }
+ },
+ {
+  "id": "GO-O-051",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 6,
+  "card": "GO-05",
+  "type": "空所補充",
+  "stem": "We must ( ) the town of the rats.",
+  "choices": [
+   "remove",
+   "take",
+   "eliminate",
+   "rid"
+  ],
+  "answer": "rid",
+  "ja": "町からネズミを駆除しなければならない。",
+  "why": "rid A of B で「A から B を取り除く」。",
+  "wrong": {
+   "remove": "remove は remove B from A の形で、場所＋of をとらない。",
+   "take": "take は場所＋of＋物の形をとらない。",
+   "eliminate": "eliminate は eliminate B (from A) の形で、場所＋of をとらない。"
+  }
+ },
+ {
+  "id": "GO-O-052",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 6,
+  "card": "GO-06",
+  "type": "空所補充",
+  "stem": "The teacher reminded the students ( ) their textbooks.",
+  "choices": [
+   "bringing",
+   "bring",
+   "that bring",
+   "to bring"
+  ],
+  "answer": "to bring",
+  "ja": "先生は生徒たちに教科書を持ってくるよう念を押した。",
+  "why": "remind A to do で「A に～するよう念を押す」。",
+  "wrong": {
+   "bringing": "remind A ～ing の形はとらない。",
+   "bring": "remind A の後ろに原形は置けない。",
+   "that bring": "that の後ろには主語のある節が必要。"
+  }
+ },
+ {
+  "id": "GO-O-053",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 6,
+  "card": "GO-07",
+  "type": "空所補充",
+  "stem": "Please ( ) yourselves; the ceremony will start soon.",
+  "choices": [
+   "seat",
+   "sit",
+   "sat",
+   "set"
+  ],
+  "answer": "seat",
+  "ja": "ご着席ください。式はまもなく始まります。",
+  "why": "seat oneself で「座る」。seat は他動詞なので再帰代名詞を目的語にとる。",
+  "wrong": {
+   "sit": "sit は自動詞で、yourselves を目的語にとらない。",
+   "sat": "sat は過去形で、命令文に使えない。",
+   "set": "set oneself は「（仕事に）取りかかる」などで「座る」の意味にならない。"
+  }
+ },
+ {
+  "id": "GO-O-054",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 6,
+  "card": "GO-13",
+  "type": "空所補充",
+  "stem": "She apologized ( ) for the trouble she had caused.",
+  "choices": [
+   "her neighbors",
+   "to her neighbors",
+   "for her neighbors",
+   "with her neighbors"
+  ],
+  "answer": "to her neighbors",
+  "ja": "彼女は自分がかけた迷惑について隣人に謝った。",
+  "why": "apologize to 人 for 事。人の前は to。",
+  "wrong": {
+   "her neighbors": "apologize は自動詞で、人を直接目的語にとらない。",
+   "for her neighbors": "for は謝る理由の前に置く。人の前には to。",
+   "with her neighbors": "apologize with の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-055",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 6,
+  "card": "GO-14",
+  "type": "空所補充",
+  "stem": "Her parents forbade her ( ) out after dark.",
+  "choices": [
+   "go",
+   "gone",
+   "to go",
+   "for going"
+  ],
+  "answer": "to go",
+  "ja": "両親は彼女に暗くなってから外出することを禁じた。",
+  "why": "forbid A to do で「A が～するのを禁じる」。",
+  "wrong": {
+   "go": "forbid は「人＋原形」をとらない。",
+   "gone": "過去分詞は続かない。",
+   "for going": "forbid A for ～ing の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-056",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 6,
+  "card": "GO-17",
+  "type": "空所補充",
+  "stem": "I have a favor to ask ( ) you.",
+  "choices": [
+   "of",
+   "to",
+   "for",
+   "with"
+  ],
+  "answer": "of",
+  "ja": "あなたにお願いしたいことがあります。",
+  "why": "ask a favor of A の a favor が前に出た形。of は残る。",
+  "wrong": {
+   "to": "ask a favor to A とは言わない。",
+   "for": "ask a favor for A とは言わない。",
+   "with": "ask a favor with A とは言わない。"
+  }
+ },
+ {
+  "id": "GO-O-057",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 6,
+  "card": "GO-18",
+  "type": "空所補充",
+  "stem": "Mr. Sato proposed ( ) a new committee.",
+  "choices": [
+   "us to set up",
+   "that set up",
+   "for setting up",
+   "setting up"
+  ],
+  "answer": "setting up",
+  "ja": "佐藤氏は新しい委員会を作ることを提案した。",
+  "why": "propose は ～ing を目的語にとれる。",
+  "wrong": {
+   "us to set up": "propose は「人＋to do」をとらない。",
+   "that set up": "that の後ろには主語のある節が必要。",
+   "for setting up": "propose for ～ing の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-058",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 6,
+  "card": "GO-20",
+  "type": "空所補充",
+  "stem": "The research team was supplied ( ) the necessary equipment by the university.",
+  "choices": [
+   "for",
+   "to",
+   "of",
+   "with"
+  ],
+  "answer": "with",
+  "ja": "研究チームは大学から必要な機材の供給を受けた。",
+  "why": "supply A with B の受け身 A be supplied with B。",
+  "wrong": {
+   "for": "be supplied for の形で受け取る物を示さない。",
+   "to": "主語が受け取る側なので to は使えない。",
+   "of": "be supplied of の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-059",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 6,
+  "card": "GO-22",
+  "type": "空所補充",
+  "stem": "Children should learn to distinguish ( ) right and wrong.",
+  "choices": [
+   "from",
+   "among",
+   "of",
+   "between"
+  ],
+  "answer": "between",
+  "ja": "子どもは善悪の区別を学ぶべきだ。",
+  "why": "distinguish between A and B で「A と B を区別する」。",
+  "wrong": {
+   "from": "from は distinguish A from B の形で、A の後ろに置く。",
+   "among": "among は3つ以上のとき。right と wrong の2つには between。",
+   "of": "distinguish of の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-060",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 6,
+  "card": "GO-23",
+  "type": "空所補充",
+  "stem": "The police suspected the man ( ) the crime.",
+  "choices": [
+   "for",
+   "with",
+   "about",
+   "of"
+  ],
+  "answer": "of",
+  "ja": "警察はその男に犯行の疑いをかけた。",
+  "why": "suspect A of B で「A に B の疑いをかける」。",
+  "wrong": {
+   "for": "suspect A for B の形はない。",
+   "with": "suspect A with B の形はない。",
+   "about": "suspect A about B の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-061",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 7,
+  "card": "GO-28",
+  "type": "空所補充",
+  "stem": "I owe it ( ) you that I was able to finish the marathon.",
+  "choices": [
+   "for",
+   "on",
+   "of",
+   "to"
+  ],
+  "answer": "to",
+  "ja": "マラソンを完走できたのはあなたのおかげです。",
+  "why": "owe it to A that ～ で「～は A のおかげだ」。",
+  "wrong": {
+   "for": "owe it for A の形はない。",
+   "on": "owe it on A の形はない。",
+   "of": "owe it of A の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-062",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 7,
+  "card": "GO-02",
+  "type": "空所補充",
+  "stem": "Can you ( ) me what time the store opens?",
+  "choices": [
+   "tell",
+   "say",
+   "speak",
+   "talk"
+  ],
+  "answer": "tell",
+  "ja": "店が何時に開くか教えてくれますか。",
+  "why": "人＋疑問詞節の形をとって「教える」のは tell。",
+  "wrong": {
+   "say": "say は人を直接目的語にとらない。",
+   "speak": "speak は人と節を目的語にとらない。",
+   "talk": "talk は人と節を目的語にとらない。"
+  }
+ },
+ {
+  "id": "GO-O-063",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 7,
+  "card": "GO-03",
+  "type": "空所補充",
+  "stem": "No one could persuade him ( ) his mind.",
+  "choices": [
+   "changing",
+   "change",
+   "into change",
+   "to change"
+  ],
+  "answer": "to change",
+  "ja": "誰も彼の考えを変えるよう説得できなかった。",
+  "why": "persuade A to do で「A を説得して～させる」。",
+  "wrong": {
+   "changing": "persuade A ～ing の形はとらない。",
+   "change": "persuade は「人＋原形」をとらない。",
+   "into change": "into の後ろは名詞・動名詞。原形は続かない。"
+  }
+ },
+ {
+  "id": "GO-O-064",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 7,
+  "card": "GO-08",
+  "type": "空所補充",
+  "stem": "The workers ( ) the old tree because it was dangerous.",
+  "choices": [
+   "felled",
+   "fell",
+   "fallen",
+   "falled"
+  ],
+  "answer": "felled",
+  "ja": "その古い木は危険だったので作業員が切り倒した。",
+  "why": "「切り倒す」は fell-felled-felled（他動詞）。過去形 felled。",
+  "wrong": {
+   "fell": "fell は自動詞 fall の過去形で目的語をとらない。",
+   "fallen": "fallen は fall の過去分詞で、目的語をとらない。",
+   "falled": "fall の過去形は fell。falled という形はない。"
+  }
+ },
+ {
+  "id": "GO-O-065",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 7,
+  "card": "GO-16",
+  "type": "空所補充",
+  "stem": "I helped ( ) with his science project.",
+  "choices": [
+   "my brother's",
+   "my brother",
+   "for my brother",
+   "to my brother"
+  ],
+  "answer": "my brother",
+  "ja": "弟の理科の課題を手伝った。",
+  "why": "help A（人）with B（作業）。help の目的語は人。",
+  "wrong": {
+   "my brother's": "所有格 my brother's は目的語にならない。",
+   "for my brother": "help for A の形はない。",
+   "to my brother": "help to A の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-066",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 7,
+  "card": "GO-19",
+  "type": "空所補充",
+  "stem": "The mayor blamed the traffic jams ( ) poor road design.",
+  "choices": [
+   "for",
+   "to",
+   "on",
+   "with"
+  ],
+  "answer": "on",
+  "ja": "市長は交通渋滞を道路設計の悪さのせいにした。",
+  "why": "blame B（結果）on A（原因）で「B を A のせいにする」。",
+  "wrong": {
+   "for": "for を使うなら blamed poor road design for the traffic jams の語順になる。",
+   "to": "blame B to A の形はない。",
+   "with": "blame B with A の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-067",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 7,
+  "card": "GO-25",
+  "type": "空所補充",
+  "stem": "He worked hard and ( ) the respect of his colleagues.",
+  "choices": [
+   "beat",
+   "defeated",
+   "won",
+   "overcame"
+  ],
+  "answer": "won",
+  "ja": "彼は懸命に働き、同僚たちの尊敬を勝ち得た。",
+  "why": "win は尊敬・信頼など「勝ち取るもの」を目的語にとる。",
+  "wrong": {
+   "beat": "beat は相手を目的語にとる。尊敬は負かす相手ではない。",
+   "defeated": "defeat は相手を目的語にとる。",
+   "overcame": "overcome は困難を「乗り越える」で、尊敬には使わない。"
+  }
+ },
+ {
+  "id": "GO-O-068",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 7,
+  "card": "GO-26",
+  "type": "空所補充",
+  "stem": "Thanks to the new teacher, the class ( ) rapid progress.",
+  "choices": [
+   "did",
+   "took",
+   "got",
+   "made"
+  ],
+  "answer": "made",
+  "ja": "新しい先生のおかげでクラスは急速に進歩した。",
+  "why": "「進歩する」は make progress。",
+  "wrong": {
+   "did": "do progress とは言わない。",
+   "took": "take progress とは言わない。",
+   "got": "get progress とは言わない。"
+  }
+ },
+ {
+  "id": "GO-O-069",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 7,
+  "card": "GO-29",
+  "type": "空所補充",
+  "stem": "I can't afford ( ) time on such a minor problem.",
+  "choices": [
+   "wasting",
+   "waste",
+   "to waste",
+   "wasted"
+  ],
+  "answer": "to waste",
+  "ja": "そんなささいな問題に時間をむだにする余裕はない。",
+  "why": "can afford to do で「～する余裕がある」。",
+  "wrong": {
+   "wasting": "afford は ～ing をとらない。",
+   "waste": "afford の後ろに原形は置けない。",
+   "wasted": "過去分詞は続かない。"
+  }
+ },
+ {
+  "id": "GO-O-070",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 7,
+  "card": "GO-30",
+  "type": "空所補充",
+  "stem": "I'll ( ) you at the station at six to show you around.",
+  "choices": [
+   "reach",
+   "arrive",
+   "come",
+   "meet"
+  ],
+  "answer": "meet",
+  "ja": "6時に駅で出迎えて、あちこち案内するよ。",
+  "why": "meet＋人 で「（人を）出迎える・人と会う」。",
+  "wrong": {
+   "reach": "reach は場所・人に「届く」で、出迎える意味にならない。",
+   "arrive": "arrive は自動詞で目的語をとらない。",
+   "come": "come は自動詞で目的語をとらない（come to see you なら可）。"
+  }
+ },
+ {
+  "id": "GO-O-071",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 8,
+  "card": "GO-01",
+  "type": "空所補充",
+  "stem": "Generally ( ), Japanese people are punctual.",
+  "choices": [
+   "speaking",
+   "saying",
+   "telling",
+   "talking"
+  ],
+  "answer": "speaking",
+  "ja": "一般的に言って、日本人は時間を守る。",
+  "why": "generally speaking（一般的に言えば）は決まった言い方。",
+  "wrong": {
+   "saying": "generally saying とは言わない。",
+   "telling": "generally telling とは言わない。",
+   "talking": "generally talking とは言わない。"
+  }
+ },
+ {
+  "id": "GO-O-072",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 8,
+  "card": "GO-04",
+  "type": "空所補充",
+  "stem": "They tried to rob ( ) on her way home.",
+  "choices": [
+   "the girl's bag",
+   "the bag of the girl",
+   "the girl of her bag",
+   "the bag from the girl"
+  ],
+  "answer": "the girl of her bag",
+  "ja": "彼らは帰宅途中の少女からバッグを奪おうとした。",
+  "why": "rob 人 of 物。人が目的語で、奪う物は of で示す。",
+  "wrong": {
+   "the girl's bag": "rob は物を目的語にとらない。",
+   "the bag of the girl": "人と物が逆。rob の目的語は人。",
+   "the bag from the girl": "rob は物を目的語にとらず、from も使わない。"
+  }
+ },
+ {
+  "id": "GO-O-073",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 8,
+  "card": "GO-09",
+  "type": "空所補充",
+  "stem": "The library ( ) books to anyone with a card.",
+  "choices": [
+   "borrows",
+   "lends",
+   "rents",
+   "owes"
+  ],
+  "answer": "lends",
+  "ja": "その図書館はカードを持っている人なら誰にでも本を貸し出す。",
+  "why": "無料で貸すのは lend。lend B to A。",
+  "wrong": {
+   "borrows": "borrow は「借りる」で、図書館が主語だと意味が逆。",
+   "rents": "rent は料金をとる場合。図書館の貸し出しには使わない。",
+   "owes": "owe は「借りがある」で意味が合わない。"
+  }
+ },
+ {
+  "id": "GO-O-074",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 8,
+  "card": "GO-10",
+  "type": "空所補充",
+  "stem": "How long did it ( ) you to get used to life in Tokyo?",
+  "choices": [
+   "take",
+   "cost",
+   "spend",
+   "need"
+  ],
+  "answer": "take",
+  "ja": "東京の生活に慣れるのにどのくらいかかった？",
+  "why": "It takes 人 時間 to do。How long で時間を尋ねている。",
+  "wrong": {
+   "cost": "cost はお金がかかる場合で、How long と合わない。",
+   "spend": "spend は人が主語。",
+   "need": "need は It ～ 人 to do の形で所要時間を表さない。"
+  }
+ },
+ {
+  "id": "GO-O-075",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 8,
+  "card": "GO-11",
+  "type": "空所補充",
+  "stem": "The new shoes ( ) perfectly, so I bought them.",
+  "choices": [
+   "fit",
+   "matched",
+   "became",
+   "went"
+  ],
+  "answer": "fit",
+  "ja": "新しい靴はサイズがぴったりだったので、買った。",
+  "why": "fit は自動詞としても使い「（サイズが）合う」。過去形も fit。",
+  "wrong": {
+   "matched": "match は「物と物が合う」で、目的語なしで「サイズが合う」の意味にならない。",
+   "became": "become は「～になる・似合う」で、補語・目的語なしでは意味をなさない。",
+   "went": "go だけでは「サイズが合う」の意味にならない。"
+  }
+ },
+ {
+  "id": "GO-O-076",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 8,
+  "card": "GO-12",
+  "type": "空所補充",
+  "stem": "Jane got married ( ) a Japanese man.",
+  "choices": [
+   "to",
+   "with",
+   "for",
+   "by"
+  ],
+  "answer": "to",
+  "ja": "ジェーンは日本人男性と結婚した。",
+  "why": "get married to＋人 で「～と結婚する」。",
+  "wrong": {
+   "with": "get married with とは言わない。",
+   "for": "get married for では「～のために結婚する」になる。",
+   "by": "get married by は式を行う人を表し、相手にはならない。"
+  }
+ },
+ {
+  "id": "GO-O-077",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 8,
+  "card": "GO-15",
+  "type": "空所補充",
+  "stem": "The scandal ( ) the minister to resign.",
+  "choices": [
+   "made",
+   "compelled",
+   "let",
+   "had"
+  ],
+  "answer": "compelled",
+  "ja": "スキャンダルによって大臣は辞任に追い込まれた。",
+  "why": "compel A to do で「A に～することを強いる」。",
+  "wrong": {
+   "made": "make は A＋原形。to do をとらない。",
+   "let": "let は A＋原形。to do をとらない。",
+   "had": "have は A＋原形。to do をとらない。"
+  }
+ },
+ {
+  "id": "GO-O-078",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 8,
+  "card": "GO-21",
+  "type": "空所補充",
+  "stem": "Few people ( ) the plan a success.",
+  "choices": [
+   "regarded",
+   "considered",
+   "saw",
+   "looked on"
+  ],
+  "answer": "considered",
+  "ja": "その計画を成功だと考える人はほとんどいなかった。",
+  "why": "as を使わず A B（the plan a success）の形をとれるのは consider。",
+  "wrong": {
+   "regarded": "regard は as が必要（regard A as B）。",
+   "saw": "see は see A as B の形で as が必要。",
+   "looked on": "look on は as が必要（look on A as B）。"
+  }
+ },
+ {
+  "id": "GO-O-079",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 8,
+  "card": "GO-24",
+  "type": "空所補充",
+  "stem": "I wish you ( ) in your new job.",
+  "choices": [
+   "every success",
+   "to success",
+   "for success",
+   "successful"
+  ],
+  "answer": "every success",
+  "ja": "新しい仕事でのご成功をお祈りします。",
+  "why": "wish A B（SVOO）で「A に B を祈る」。B は名詞。",
+  "wrong": {
+   "to success": "to の後ろに名詞 success を続けても wish A B の形にならない。",
+   "for success": "wish A for B の形はない。",
+   "successful": "wish A＋形容詞では「祈る」の意味にならない。"
+  }
+ },
+ {
+  "id": "GO-O-080",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 8,
+  "card": "GO-05",
+  "type": "空所補充",
+  "stem": "Workers cleared the road ( ) snow early in the morning.",
+  "choices": [
+   "from",
+   "out",
+   "of",
+   "off"
+  ],
+  "answer": "of",
+  "ja": "作業員たちは早朝、道路の雪を取り除いた。",
+  "why": "clear A（場所）of B（取り去る物）で「A から B を片づける」。",
+  "wrong": {
+   "from": "from は clear B from A のように物が先のとき。ここは場所が先。",
+   "out": "clear A out B の形はない。",
+   "off": "clear A off B の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-081",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 9,
+  "card": "GO-06",
+  "type": "空所補充",
+  "stem": "The manager notified all employees ( ) the change in working hours.",
+  "choices": [
+   "to",
+   "at",
+   "for",
+   "of"
+  ],
+  "answer": "of",
+  "ja": "部長は全社員に勤務時間の変更を通知した。",
+  "why": "notify A of B で「A に B を通知する」。",
+  "wrong": {
+   "to": "notify A to の後ろは動詞の原形で、名詞は続かない。",
+   "at": "notify A at B の形はない。",
+   "for": "notify A for B の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-082",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 9,
+  "card": "GO-07",
+  "type": "空所補充",
+  "stem": "The old letters had ( ) in the drawer for decades before I found them.",
+  "choices": [
+   "laid",
+   "lay",
+   "lied",
+   "lain"
+  ],
+  "answer": "lain",
+  "ja": "その古い手紙は私が見つけるまで何十年も引き出しの中にあった。",
+  "why": "目的語がない「置かれたままである」は自動詞 lie。過去完了なので過去分詞 lain。",
+  "wrong": {
+   "laid": "laid は他動詞 lay の過去分詞で目的語が必要。",
+   "lay": "lay は lie の過去形で、had の後ろには置けない。",
+   "lied": "lied は「うそをついた」。"
+  }
+ },
+ {
+  "id": "GO-O-083",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 9,
+  "card": "GO-13",
+  "type": "空所補充",
+  "stem": "Customers have complained ( ) the poor service at the restaurant.",
+  "choices": [
+   "about",
+   "for",
+   "with",
+   "at"
+  ],
+  "answer": "about",
+  "ja": "客たちはそのレストランのサービスの悪さに苦情を言っている。",
+  "why": "complain about B で「B について不平を言う」（complain of も可）。",
+  "wrong": {
+   "for": "complain for の形はない。",
+   "with": "complain with の形はない。",
+   "at": "complain at の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-084",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 9,
+  "card": "GO-14",
+  "type": "空所補充",
+  "stem": "High prices ( ) many young people from buying houses.",
+  "choices": [
+   "encourage",
+   "enable",
+   "allow",
+   "discourage"
+  ],
+  "answer": "discourage",
+  "ja": "価格が高いので、多くの若者は家を買う気になれない。",
+  "why": "discourage A from ～ing で「A に～する気をなくさせる」。",
+  "wrong": {
+   "encourage": "encourage は A to do で、from をとらない。意味も逆。",
+   "enable": "enable は A to do で、from をとらない。",
+   "allow": "allow は A to do で、from をとらない。"
+  }
+ },
+ {
+  "id": "GO-O-085",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 9,
+  "card": "GO-17",
+  "type": "空所補充",
+  "stem": "The union ( ) the company to raise wages.",
+  "choices": [
+   "demanded",
+   "asked",
+   "insisted",
+   "suggested"
+  ],
+  "answer": "asked",
+  "ja": "組合は会社に賃上げを求めた。",
+  "why": "ask A to do で「A に～するよう求める」。",
+  "wrong": {
+   "demanded": "demand は人を目的語にとらない（demand A to do は×）。",
+   "insisted": "insist は「人＋to do」をとらない。",
+   "suggested": "suggest は「人＋to do」をとらない。"
+  }
+ },
+ {
+  "id": "GO-O-086",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 9,
+  "card": "GO-18",
+  "type": "空所補充",
+  "stem": "Her mother insisted ( ) she was right.",
+  "choices": [
+   "on",
+   "to",
+   "for",
+   "that"
+  ],
+  "answer": "that",
+  "ja": "母親は自分が正しいと言い張った。",
+  "why": "insist that ～ で「～だと言い張る」。後ろは完全な文。",
+  "wrong": {
+   "on": "on の後ろには名詞・動名詞が来る。文は続かない。",
+   "to": "insist to の形はない。",
+   "for": "insist for の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-087",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 9,
+  "card": "GO-20",
+  "type": "空所補充",
+  "stem": "The factory ( ) electricity for the whole town.",
+  "choices": [
+   "equips",
+   "supplies",
+   "presents",
+   "furnishes"
+  ],
+  "answer": "supplies",
+  "ja": "その工場は町全体に電力を供給している。",
+  "why": "物が先に来る supply B for A の形をとれるのは supply。",
+  "wrong": {
+   "equips": "equip は equip A with B の形のみで、物を先に置かない。",
+   "presents": "present は present B to A で、for をとらない。",
+   "furnishes": "furnish は主に furnish A with B の形で使い、furnish B for A とはふつう言わない。"
+  }
+ },
+ {
+  "id": "GO-O-088",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 9,
+  "card": "GO-22",
+  "type": "空所補充",
+  "stem": "Our opinions differ ( ) theirs on this issue.",
+  "choices": [
+   "from",
+   "than",
+   "to",
+   "against"
+  ],
+  "answer": "from",
+  "ja": "この問題について私たちの意見は彼らのとは異なる。",
+  "why": "differ from ～ で「～と異なる」。",
+  "wrong": {
+   "than": "than は比較級の後ろで使う。",
+   "to": "differ to の形はない。",
+   "against": "differ against の形はない。"
+  }
+ },
+ {
+  "id": "GO-O-089",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 9,
+  "card": "GO-23",
+  "type": "空所補充",
+  "stem": "I don't ( ) his ability, but I'm worried about his health.",
+  "choices": [
+   "suspect",
+   "doubt",
+   "wonder",
+   "hope"
+  ],
+  "answer": "doubt",
+  "ja": "彼の能力を疑ってはいないが、健康が心配だ。",
+  "why": "doubt＋名詞で「～を疑わしく思う」。能力を疑う意味に合うのは doubt。",
+  "wrong": {
+   "suspect": "suspect＋名詞は「（悪いこと）があると感づく」で、能力には合わない。",
+   "wonder": "wonder は名詞を目的語にとらない（wonder about）。",
+   "hope": "hope は名詞を目的語にとらない（hope for）。"
+  }
+ },
+ {
+  "id": "GO-O-090",
+  "unit": "動詞の語法",
+  "level": "応用",
+  "set": 9,
+  "card": "GO-28",
+  "type": "空所補充",
+  "stem": "How much do I ( ) you for the concert ticket?",
+  "choices": [
+   "borrow",
+   "owe",
+   "lend",
+   "cost"
+  ],
+  "answer": "owe",
+  "ja": "コンサートのチケット代、あなたにいくら借りがあるかな。",
+  "why": "owe 人 金額 で「人に金額を借りている」。",
+  "wrong": {
+   "borrow": "borrow は人と金額の2つの目的語をとらない。",
+   "lend": "lend では「あなたに貸す」になり意味が逆。",
+   "cost": "cost は物が主語。人（I）を主語にしない。"
+  }
+ }
+]

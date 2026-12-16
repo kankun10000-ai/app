@@ -1,0 +1,4832 @@
+{
+ "fertilizer|n": {
+  "ja": "肥料",
+  "note": "fertile(形)肥沃な",
+  "ex": {
+   "en": "The farmer spread natural ( ) on the field to help the vegetables grow.",
+   "ans": "fertilizer",
+   "ch": [
+    "fertilizer",
+    "luggage",
+    "inflation",
+    "funeral"
+   ],
+   "ja": "その農家は野菜の成長を助けるため、畑に天然の肥料をまいた。"
+  }
+ },
+ "finance|n": {
+  "ja": "財政・金融",
+  "note": "financial(形)財政上の",
+  "ex": {
+   "en": "She studied ( ) at university and now works for a large bank in Tokyo.",
+   "ans": "finance",
+   "ch": [
+    "finance",
+    "fur",
+    "gravity",
+    "hunger"
+   ],
+   "ja": "彼女は大学で金融を学び、今は東京の大手銀行で働いている。"
+  }
+ },
+ "flame|n": {
+  "ja": "炎",
+  "note": "in flames「炎上して」",
+  "ex": {
+   "en": "The candle's small ( ) moved gently whenever someone opened the door.",
+   "ans": "flame",
+   "ch": [
+    "flame",
+    "grain",
+    "honor",
+    "guideline"
+   ],
+   "ja": "誰かがドアを開けるたびに、ろうそくの小さな炎がゆらゆらと揺れた。"
+  }
+ },
+ "fortune|n": {
+  "ja": "財産・幸運",
+  "note": "make a fortune「ひと財産築く」",
+  "ex": {
+   "en": "He made a ( ) by selling his homemade apps to people around the world.",
+   "ans": "fortune",
+   "ch": [
+    "fortune",
+    "funeral",
+    "frame",
+    "hunger"
+   ],
+   "ja": "彼は自作のアプリを世界中の人に売って財産を築いた。"
+  }
+ },
+ "frame|n": {
+  "ja": "枠・フレーム",
+  "ex": {
+   "en": "My glasses have a light plastic ( ) that doesn't hurt my nose.",
+   "ans": "frame",
+   "ch": [
+    "frame",
+    "flame",
+    "grain",
+    "fur"
+   ],
+   "ja": "私の眼鏡は鼻が痛くならない軽いプラスチックのフレームだ。"
+  }
+ },
+ "frustration|n": {
+  "ja": "欲求不満・挫折",
+  "note": "frustrated(形)いらいらした",
+  "ex": {
+   "en": "The students shouted in ( ) when the computer crashed before they saved their report.",
+   "ans": "frustration",
+   "ch": [
+    "frustration",
+    "gravity",
+    "heaven",
+    "fertilizer"
+   ],
+   "ja": "レポートを保存する前にパソコンが止まり、生徒たちはいら立って叫んだ。"
+  }
+ },
+ "funeral|n": {
+  "ja": "葬式",
+  "ex": {
+   "en": "Many villagers came to the ( ) to say goodbye to the kind old doctor.",
+   "ans": "funeral",
+   "ch": [
+    "funeral",
+    "greenhouse",
+    "fortune",
+    "genius"
+   ],
+   "ja": "多くの村人が、優しい老医師に別れを告げるために葬式に来た。"
+  }
+ },
+ "fur|n": {
+  "ja": "毛皮・毛",
+  "ex": {
+   "en": "Many fashion brands have stopped using real ( ) in their coats.",
+   "ans": "fur",
+   "ch": [
+    "fur",
+    "frame",
+    "flame",
+    "honor"
+   ],
+   "ja": "多くのファッションブランドがコートに本物の毛皮を使うのをやめた。"
+  }
+ },
+ "genius|n": {
+  "ja": "天才・天賦の才",
+  "note": "have a genius for ~「～の才がある」",
+  "ex": {
+   "en": "Mozart was a musical ( ) who wrote his first symphony as a child.",
+   "ans": "genius",
+   "ch": [
+    "genius",
+    "funeral",
+    "heaven",
+    "grain"
+   ],
+   "ja": "モーツァルトは子どものときに最初の交響曲を書いた音楽の天才だった。"
+  }
+ },
+ "grain|n": {
+  "ja": "穀物・粒",
+  "note": "a grain of sand「砂一粒」",
+  "ex": {
+   "en": "Rice and wheat are important kinds of ( ) eaten all over the world.",
+   "ans": "grain",
+   "ch": [
+    "grain",
+    "fur",
+    "flame",
+    "honor"
+   ],
+   "ja": "米と小麦は世界中で食べられている重要な穀物の種類だ。"
+  }
+ },
+ "gravity|n": {
+  "ja": "重力",
+  "ex": {
+   "en": "Without ( ), astronauts float freely inside the space station.",
+   "ans": "gravity",
+   "ch": [
+    "gravity",
+    "genius",
+    "frustration",
+    "housing"
+   ],
+   "ja": "重力がないので、宇宙飛行士は宇宙ステーションの中で自由に浮かぶ。"
+  }
+ },
+ "greenhouse|n": {
+  "ja": "温室",
+  "note": "greenhouse gas「温室効果ガス」",
+  "ex": {
+   "en": "Our school grows tomatoes in a ( ) so we can harvest them even in winter.",
+   "ans": "greenhouse",
+   "ch": [
+    "greenhouse",
+    "funeral",
+    "guideline",
+    "headquarters"
+   ],
+   "ja": "私たちの学校では冬でも収穫できるよう、温室でトマトを育てている。"
+  }
+ },
+ "guideline|n": {
+  "ja": "指針",
+  "note": "通例 複数形 guidelines",
+  "ex": {
+   "en": "The city published new ( ) for sorting plastic and paper waste.",
+   "ans": "guidelines",
+   "ch": [
+    "guidelines",
+    "funerals",
+    "flames",
+    "heavens"
+   ],
+   "ja": "市はプラスチックごみと紙ごみの分別について新しい指針を発表した。"
+  }
+ },
+ "headquarters|n": {
+  "ja": "本部・本社",
+  "note": "単複同形（-s が付いた形のまま）",
+  "ex": {
+   "en": "The company moved its ( ) from Osaka to a new building in Tokyo.",
+   "ans": "headquarters",
+   "ch": [
+    "headquarters",
+    "greenhouse",
+    "genius",
+    "fertilizer"
+   ],
+   "ja": "その会社は本社を大阪から東京の新しいビルへ移した。"
+  }
+ },
+ "heaven|n": {
+  "ja": "天国",
+  "note": "対義語 hell「地獄」",
+  "ex": {
+   "en": "The little boy believed his dog was happily playing in ( ) after it died.",
+   "ans": "heaven",
+   "ch": [
+    "heaven",
+    "gravity",
+    "housing",
+    "finance"
+   ],
+   "ja": "その少年は、死んだ愛犬が天国で楽しく遊んでいると信じていた。"
+  }
+ },
+ "honor|n": {
+  "ja": "名誉・光栄",
+  "note": "in honor of ~「～に敬意を表して」",
+  "ex": {
+   "en": "It was a great ( ) for our team to meet the famous Olympic swimmer.",
+   "ans": "honor",
+   "ch": [
+    "honor",
+    "hunger",
+    "fur",
+    "grain"
+   ],
+   "ja": "有名なオリンピック水泳選手に会えたことは、私たちのチームにとって大変な光栄だった。"
+  }
+ },
+ "housing|n": {
+  "ja": "住宅",
+  "note": "不可算名詞",
+  "ex": {
+   "en": "Rising rents have made it hard for young workers to find affordable ( ) in the city.",
+   "ans": "housing",
+   "ch": [
+    "housing",
+    "gravity",
+    "heaven",
+    "humanity"
+   ],
+   "ja": "家賃の上昇で、若い労働者が都市で手頃な住宅を見つけるのは難しくなった。"
+  }
+ },
+ "humanity|n": {
+  "ja": "人間性・人類",
+  "note": "「人類」の意では = mankind",
+  "ex": {
+   "en": "The doctor showed great ( ) by treating poor patients for free.",
+   "ans": "humanity",
+   "ch": [
+    "humanity",
+    "gravity",
+    "fertilizer",
+    "inflation"
+   ],
+   "ja": "その医師は貧しい患者を無料で治療し、深い人間愛を示した。"
+  }
+ },
+ "hunger|n": {
+  "ja": "空腹・飢え",
+  "note": "hungry(形)空腹の",
+  "ex": {
+   "en": "Babies often cry to show ( ) or discomfort.",
+   "ans": "hunger",
+   "ch": [
+    "hunger",
+    "honor",
+    "heaven",
+    "frame"
+   ],
+   "ja": "赤ちゃんはよく泣いて空腹や不快を知らせる。"
+  }
+ },
+ "imagination|n": {
+  "ja": "想像力",
+  "note": "imaginative(形)想像力豊かな",
+  "ex": {
+   "en": "Reading fantasy novels helps children develop a rich ( ).",
+   "ans": "imagination",
+   "ch": [
+    "imagination",
+    "inflation",
+    "immigration",
+    "infrastructure"
+   ],
+   "ja": "ファンタジー小説を読むことは、子どもが豊かな想像力を育てるのに役立つ。"
+  }
+ },
+ "immigration|n": {
+  "ja": "移住・入国管理",
+  "note": "immigrant 移民（入ってくる人）",
+  "ex": {
+   "en": "At the airport, we waited in a long line to pass through ( ).",
+   "ans": "immigration",
+   "ch": [
+    "immigration",
+    "imagination",
+    "humanity",
+    "hunger"
+   ],
+   "ja": "空港で、私たちは入国審査を通るために長い列に並んだ。"
+  }
+ },
+ "incident|n": {
+  "ja": "出来事・事件",
+  "ex": {
+   "en": "The police are investigating a strange ( ) that happened near the station last night.",
+   "ans": "incident",
+   "ch": [
+    "incident",
+    "infant",
+    "investor",
+    "institution"
+   ],
+   "ja": "警察は昨夜駅の近くで起きた奇妙な事件を捜査している。"
+  }
+ },
+ "infant|n": {
+  "ja": "幼児・乳児",
+  "note": "infancy(名)幼少期",
+  "ex": {
+   "en": "The nurse gently held the newborn ( ) while its mother rested.",
+   "ans": "infant",
+   "ch": [
+    "infant",
+    "incident",
+    "investor",
+    "inquiry"
+   ],
+   "ja": "母親が休んでいる間、看護師は生まれたばかりの赤ちゃんを優しく抱いた。"
+  }
+ },
+ "inflation|n": {
+  "ja": "物価上昇",
+  "note": "対義語 deflation",
+  "ex": {
+   "en": "Because of ( ), the price of bread has risen sharply this year.",
+   "ans": "inflation",
+   "ch": [
+    "inflation",
+    "imagination",
+    "humanity",
+    "gravity"
+   ],
+   "ja": "インフレのせいで、今年はパンの値段が急に上がった。"
+  }
+ },
+ "infrastructure|n": {
+  "ja": "社会基盤",
+  "ex": {
+   "en": "After the earthquake, the government spent billions repairing roads, bridges, and other ( ).",
+   "ans": "infrastructure",
+   "ch": [
+    "infrastructure",
+    "imagination",
+    "hunger",
+    "humanity"
+   ],
+   "ja": "地震の後、政府は道路や橋などの社会基盤の修理に数十億を費やした。"
+  }
+ },
+ "innovation|n": {
+  "ja": "革新",
+  "note": "innovative(形)革新的な",
+  "ex": {
+   "en": "The company encourages ( ) by letting employees spend one day a week on their own ideas.",
+   "ans": "innovation",
+   "ch": [
+    "innovation",
+    "infant",
+    "incident",
+    "investor"
+   ],
+   "ja": "その会社は社員が週1日自分のアイデアに取り組めるようにして、革新を促している。"
+  }
+ },
+ "inquiry|n": {
+  "ja": "問い合わせ",
+  "note": "inquire(動)尋ねる",
+  "ex": {
+   "en": "If you have any ( ) about the tour, please call our office.",
+   "ans": "inquiries",
+   "ch": [
+    "inquiries",
+    "infants",
+    "funerals",
+    "flames"
+   ],
+   "ja": "ツアーについてお問い合わせがあれば、当事務所にお電話ください。"
+  }
+ },
+ "institution|n": {
+  "ja": "機関・施設",
+  "note": "institute(名)研究所",
+  "ex": {
+   "en": "Universities and hospitals are important public ( ) in every community.",
+   "ans": "institutions",
+   "ch": [
+    "institutions",
+    "infants",
+    "incidents",
+    "flames"
+   ],
+   "ja": "大学や病院はどの地域社会でも重要な公共機関だ。"
+  }
+ },
+ "interaction|n": {
+  "ja": "相互作用・交流",
+  "note": "interact with ~「～と交流する」",
+  "ex": {
+   "en": "Online classes reduce face-to-face ( ) between teachers and students.",
+   "ans": "interaction",
+   "ch": [
+    "interaction",
+    "inflation",
+    "gravity",
+    "hunger"
+   ],
+   "ja": "オンライン授業は教師と生徒の対面での交流を減らす。"
+  }
+ },
+ "investor|n": {
+  "ja": "投資家",
+  "note": "invest in ~「～に投資する」",
+  "ex": {
+   "en": "The young company attracted several ( ) who believed in its new idea.",
+   "ans": "investors",
+   "ch": [
+    "investors",
+    "infants",
+    "funerals",
+    "greenhouses"
+   ],
+   "ja": "その若い会社は、新しいアイデアを信じる数人の投資家を引きつけた。"
+  }
+ },
+ "journalist|n": {
+  "ja": "記者",
+  "note": "journalism(名)報道",
+  "ex": {
+   "en": "The ( ) interviewed local farmers for her article about the drought.",
+   "ans": "journalist",
+   "ch": [
+    "journalist",
+    "landfill",
+    "laboratory",
+    "layer"
+   ],
+   "ja": "その記者は干ばつについての記事のため、地元の農家に取材した。"
+  }
+ },
+ "laboratory|n": {
+  "ja": "実験室・研究所",
+  "note": "略して lab",
+  "ex": {
+   "en": "The company opened a new research ( ) to develop cleaner batteries.",
+   "ans": "laboratory",
+   "ch": [
+    "laboratory",
+    "landfill",
+    "leisure",
+    "literacy"
+   ],
+   "ja": "その会社はよりクリーンな電池を開発するため新しい研究所を開いた。"
+  }
+ },
+ "landfill|n": {
+  "ja": "ごみ埋め立て地",
+  "ex": {
+   "en": "Most of the town's garbage ends up buried in a huge ( ) outside the city.",
+   "ans": "landfill",
+   "ch": [
+    "landfill",
+    "lecture",
+    "literature",
+    "journalist"
+   ],
+   "ja": "町のごみのほとんどは、最終的に市外の巨大な埋め立て地に埋められる。"
+  }
+ },
+ "layer|n": {
+  "ja": "層",
+  "note": "the ozone layer「オゾン層」",
+  "ex": {
+   "en": "A thin ( ) of ice covered the pond on the cold morning.",
+   "ans": "layer",
+   "ch": [
+    "layer",
+    "lecture",
+    "loan",
+    "journalist"
+   ],
+   "ja": "寒い朝、薄い氷の層が池を覆っていた。"
+  }
+ },
+ "lecture|n": {
+  "ja": "講義",
+  "note": "give a lecture on ~「～について講義する」",
+  "ex": {
+   "en": "Professor Kim gave a ( ) on climate change to over two hundred students.",
+   "ans": "lecture",
+   "ch": [
+    "lecture",
+    "layer",
+    "landfill",
+    "luggage"
+   ],
+   "ja": "キム教授は200人を超える学生に気候変動についての講義をした。"
+  }
+ },
+ "leisure|n": {
+  "ja": "余暇",
+  "note": "at leisure「ゆっくりと」",
+  "ex": {
+   "en": "The city built a new ( ) center with a pool, a gym, and a library.",
+   "ans": "leisure",
+   "ch": [
+    "leisure",
+    "luggage",
+    "literacy",
+    "livestock"
+   ],
+   "ja": "市はプール、ジム、図書館を備えた新しいレジャーセンターを建てた。"
+  }
+ },
+ "liquid|n": {
+  "ja": "液体",
+  "note": "solid 固体／gas 気体",
+  "ex": {
+   "en": "Water turns from a ( ) into a solid when it freezes.",
+   "ans": "liquid",
+   "ch": [
+    "liquid",
+    "layer",
+    "lecture",
+    "loan"
+   ],
+   "ja": "水は凍ると液体から固体に変わる。"
+  }
+ },
+ "literacy|n": {
+  "ja": "読み書き能力",
+  "note": "「活用能力」の意も（computer literacy）",
+  "ex": {
+   "en": "The charity runs classes to improve ( ) among adults who never attended school.",
+   "ans": "literacy",
+   "ch": [
+    "literacy",
+    "luggage",
+    "leisure",
+    "livestock"
+   ],
+   "ja": "その慈善団体は、学校に通えなかった大人の読み書き能力を高める教室を開いている。"
+  }
+ },
+ "literature|n": {
+  "ja": "文学",
+  "note": "literary(形)文学の",
+  "ex": {
+   "en": "She loves Japanese ( ), especially novels written in the Meiji era.",
+   "ans": "literature",
+   "ch": [
+    "literature",
+    "literacy",
+    "livestock",
+    "luggage"
+   ],
+   "ja": "彼女は日本文学、特に明治時代に書かれた小説が大好きだ。"
+  }
+ },
+ "livestock|n": {
+  "ja": "家畜",
+  "note": "集合名詞で複数扱い",
+  "ex": {
+   "en": "The farmers moved their ( ) to higher ground before the flood arrived.",
+   "ans": "livestock",
+   "ch": [
+    "livestock",
+    "literacy",
+    "leisure",
+    "lecture"
+   ],
+   "ja": "洪水が来る前に、農家たちは家畜を高台へ移した。"
+  }
+ },
+ "load|n": {
+  "ja": "荷・負担",
+  "note": "動詞「積む」も",
+  "ex": {
+   "en": "Teachers complain that their work ( ) has increased every year.",
+   "ans": "load",
+   "ch": [
+    "load",
+    "loan",
+    "lecture",
+    "liquid"
+   ],
+   "ja": "教師たちは仕事の負担が毎年増えていると不満を言っている。"
+  }
+ },
+ "loan|n": {
+  "ja": "貸付・ローン",
+  "note": "take out a loan「ローンを組む」",
+  "ex": {
+   "en": "My brother took out a ( ) from the bank to buy his first car.",
+   "ans": "loan",
+   "ch": [
+    "loan",
+    "load",
+    "layer",
+    "lecture"
+   ],
+   "ja": "兄は初めての車を買うために銀行でローンを組んだ。"
+  }
+ },
+ "luggage|n": {
+  "ja": "手荷物",
+  "note": "不可算：a piece of luggage",
+  "ex": {
+   "en": "The airline lost my ( ), so I had no clean clothes for two days.",
+   "ans": "luggage",
+   "ch": [
+    "luggage",
+    "literacy",
+    "leisure",
+    "livestock"
+   ],
+   "ja": "航空会社に手荷物をなくされ、2日間着替えがなかった。"
+  }
+ },
+ "luxury|n": {
+  "ja": "ぜいたく（品）",
+  "note": "luxurious(形)ぜいたくな",
+  "ex": {
+   "en": "Staying in a five-star hotel was a rare ( ) for our family.",
+   "ans": "luxury",
+   "ch": [
+    "luxury",
+    "landfill",
+    "layer",
+    "liquid"
+   ],
+   "ja": "5つ星ホテルに泊まるのは、私たち家族にとってめったにないぜいたくだった。"
+  }
+ },
+ "mammal|n": {
+  "ja": "哺乳動物",
+  "ex": {
+   "en": "Whales look like fish, but they are actually ( ) that breathe air.",
+   "ans": "mammals",
+   "ch": [
+    "mammals",
+    "missions",
+    "muscles",
+    "negotiations"
+   ],
+   "ja": "クジラは魚のように見えるが、実は空気を吸う哺乳類だ。"
+  }
+ },
+ "measure|n": {
+  "ja": "対策・寸法",
+  "note": "take measures「対策を講じる」",
+  "ex": {
+   "en": "Schools have introduced safety ( ) such as locked gates and visitor badges.",
+   "ans": "measures",
+   "ch": [
+    "measures",
+    "mammals",
+    "occasions",
+    "opponents"
+   ],
+   "ja": "学校は門の施錠や来訪者バッジなどの安全対策を導入した。"
+  }
+ },
+ "medication|n": {
+  "ja": "薬・薬物治療",
+  "ex": {
+   "en": "The doctor told him to take his ( ) twice a day after meals.",
+   "ans": "medication",
+   "ch": [
+    "medication",
+    "military",
+    "mission",
+    "negotiation"
+   ],
+   "ja": "医者は彼に、1日2回食後に薬を飲むように言った。"
+  }
+ },
+ "military|n": {
+  "ja": "軍隊・軍",
+  "note": "形容詞「軍の」も",
+  "ex": {
+   "en": "He joined the ( ) after high school and served for ten years.",
+   "ans": "military",
+   "ch": [
+    "military",
+    "occasion",
+    "medication",
+    "muscle"
+   ],
+   "ja": "彼は高校卒業後に軍に入り、10年間勤めた。"
+  }
+ },
+ "mission|n": {
+  "ja": "使命・任務・使節団",
+  "note": "missionary(名)宣教師",
+  "ex": {
+   "en": "The space agency's ( ) is to send a robot to Mars by 2030.",
+   "ans": "mission",
+   "ch": [
+    "mission",
+    "muscle",
+    "mammal",
+    "origin"
+   ],
+   "ja": "その宇宙機関の使命は、2030年までに火星へロボットを送ることだ。"
+  }
+ },
+ "muscle|n": {
+  "ja": "筋肉",
+  "note": "muscular(形)筋肉の",
+  "ex": {
+   "en": "Lifting weights regularly helps build ( ) and keeps your bones strong.",
+   "ans": "muscle",
+   "ch": [
+    "muscle",
+    "mission",
+    "negotiation",
+    "occasion"
+   ],
+   "ja": "定期的にウエイトを持ち上げると筋肉がつき、骨も丈夫に保たれる。"
+  }
+ },
+ "negotiation|n": {
+  "ja": "交渉",
+  "note": "negotiate with ~「～と交渉する」",
+  "ex": {
+   "en": "After long ( ), the two companies finally agreed on a price.",
+   "ans": "negotiations",
+   "ch": [
+    "negotiations",
+    "muscles",
+    "mammals",
+    "organs"
+   ],
+   "ja": "長い交渉の末、2社はついに価格で合意した。"
+  }
+ },
+ "object|n": {
+  "ja": "物体",
+  "note": "動詞 object to ~「～に反対する」",
+  "ex": {
+   "en": "Astronomers spotted a bright ( ) moving slowly across the night sky.",
+   "ans": "object",
+   "ch": [
+    "object",
+    "opponent",
+    "occupation",
+    "organ"
+   ],
+   "ja": "天文学者たちは、夜空をゆっくり横切る明るい物体を見つけた。"
+  }
+ },
+ "occasion|n": {
+  "ja": "場合・行事",
+  "note": "on occasion「時々」",
+  "ex": {
+   "en": "My mother only wears her pearl necklace on special ( ).",
+   "ans": "occasions",
+   "ch": [
+    "occasions",
+    "opponents",
+    "organs",
+    "origins"
+   ],
+   "ja": "母は特別な場合にしか真珠のネックレスをつけない。"
+  }
+ },
+ "occupation|n": {
+  "ja": "職業・占領",
+  "note": "= job / profession",
+  "ex": {
+   "en": "Please write your name, age, and ( ) on this form.",
+   "ans": "occupation",
+   "ch": [
+    "occupation",
+    "opponent",
+    "origin",
+    "oxygen"
+   ],
+   "ja": "この用紙に氏名、年齢、職業を書いてください。"
+  }
+ },
+ "opponent|n": {
+  "ja": "相手・反対者",
+  "ex": {
+   "en": "In the election, the mayor easily defeated her ( ) by over 5,000 votes.",
+   "ans": "opponent",
+   "ch": [
+    "opponent",
+    "occupation",
+    "origin",
+    "organ"
+   ],
+   "ja": "選挙で、市長は対立候補に5000票以上の差で楽勝した。"
+  }
+ },
+ "organ|n": {
+  "ja": "器官・臓器",
+  "note": "organ donation「臓器提供」",
+  "ex": {
+   "en": "Smoking can seriously damage the lungs and other ( ) of the body.",
+   "ans": "organs",
+   "ch": [
+    "organs",
+    "origins",
+    "opponents",
+    "occasions"
+   ],
+   "ja": "喫煙は肺など体の器官に深刻な害を与えうる。"
+  }
+ },
+ "origin|n": {
+  "ja": "起源",
+  "note": "original(形)最初の・独創的な",
+  "ex": {
+   "en": "Many English words have their ( ) in Latin or Greek.",
+   "ans": "origin",
+   "ch": [
+    "origin",
+    "organ",
+    "oxygen",
+    "occasion"
+   ],
+   "ja": "多くの英単語はラテン語やギリシャ語に起源がある。"
+  }
+ },
+ "oxygen|n": {
+  "ja": "酸素",
+  "note": "carbon dioxide 二酸化炭素",
+  "ex": {
+   "en": "Plants release ( ) into the air during photosynthesis.",
+   "ans": "oxygen",
+   "ch": [
+    "oxygen",
+    "passion",
+    "patience",
+    "politics"
+   ],
+   "ja": "植物は光合成の間に酸素を空気中に放出する。"
+  }
+ },
+ "passion|n": {
+  "ja": "情熱",
+  "note": "passionate(形)情熱的な",
+  "ex": {
+   "en": "Her ( ) for music led her to practice the piano for hours every day.",
+   "ans": "passion",
+   "ch": [
+    "passion",
+    "patience",
+    "poverty",
+    "portion"
+   ],
+   "ja": "音楽への情熱から、彼女は毎日何時間もピアノを練習した。"
+  }
+ },
+ "path|n": {
+  "ja": "小道",
+  "ex": {
+   "en": "The gardener laid flat stones to make a ( ) from the gate to the front door.",
+   "ans": "path",
+   "ch": [
+    "path",
+    "period",
+    "poison",
+    "portion"
+   ],
+   "ja": "庭師は門から玄関まで平らな石を敷いて小道を作った。"
+  }
+ },
+ "patience|n": {
+  "ja": "忍耐",
+  "note": "patient 形「辛抱強い」／名「患者」",
+  "ex": {
+   "en": "Teaching small children requires a lot of ( ).",
+   "ans": "patience",
+   "ch": [
+    "patience",
+    "poison",
+    "pollutant",
+    "poverty"
+   ],
+   "ja": "小さな子どもに教えるには大いに忍耐が必要だ。"
+  }
+ },
+ "period|n": {
+  "ja": "期間・時代",
+  "ex": {
+   "en": "The Edo ( ) lasted for more than 260 years.",
+   "ans": "period",
+   "ch": [
+    "period",
+    "path",
+    "portion",
+    "prison"
+   ],
+   "ja": "江戸時代は260年以上続いた。"
+  }
+ },
+ "personality|n": {
+  "ja": "個性・性格",
+  "ex": {
+   "en": "Her cheerful ( ) makes her popular with everyone in the office.",
+   "ans": "personality",
+   "ch": [
+    "personality",
+    "pesticide",
+    "pharmacy",
+    "pollutant"
+   ],
+   "ja": "明るい性格のおかげで、彼女は職場のみんなに好かれている。"
+  }
+ },
+ "pesticide|n": {
+  "ja": "殺虫剤・農薬",
+  "ex": {
+   "en": "Organic farmers grow vegetables without using chemical ( ).",
+   "ans": "pesticides",
+   "ch": [
+    "pesticides",
+    "personalities",
+    "pharmacies",
+    "prisons"
+   ],
+   "ja": "有機農家は化学農薬を使わずに野菜を育てる。"
+  }
+ },
+ "pharmacy|n": {
+  "ja": "薬局",
+  "note": "pharmacist(名)薬剤師",
+  "ex": {
+   "en": "You can pick up your medicine at the ( ) next to the hospital.",
+   "ans": "pharmacy",
+   "ch": [
+    "pharmacy",
+    "poverty",
+    "politics",
+    "preference"
+   ],
+   "ja": "薬は病院の隣の薬局で受け取れます。"
+  }
+ },
+ "poison|n": {
+  "ja": "毒",
+  "note": "poisonous(形)有毒な",
+  "ex": {
+   "en": "The snake's bite contains a deadly ( ) that can kill a small animal.",
+   "ans": "poison",
+   "ch": [
+    "poison",
+    "portion",
+    "preference",
+    "profession"
+   ],
+   "ja": "そのヘビのかみ傷には、小動物を殺せるほどの猛毒が含まれている。"
+  }
+ },
+ "politics|n": {
+  "ja": "政治",
+  "note": "politician(名)政治家",
+  "ex": {
+   "en": "My uncle is very interested in ( ) and always watches the election news.",
+   "ans": "politics",
+   "ch": [
+    "politics",
+    "poverty",
+    "protein",
+    "patience"
+   ],
+   "ja": "おじは政治にとても関心があり、いつも選挙のニュースを見ている。"
+  }
+ },
+ "pollutant|n": {
+  "ja": "汚染物質",
+  "note": "pollute(動)汚染する",
+  "ex": {
+   "en": "Factories must reduce the amount of ( ) they release into rivers.",
+   "ans": "pollutants",
+   "ch": [
+    "pollutants",
+    "preferences",
+    "professions",
+    "portions"
+   ],
+   "ja": "工場は川に排出する汚染物質の量を減らさなければならない。"
+  }
+ },
+ "portion|n": {
+  "ja": "部分・1人前",
+  "ex": {
+   "en": "The restaurant serves generous ( ), so one plate is enough for two people.",
+   "ans": "portions",
+   "ch": [
+    "portions",
+    "poisons",
+    "paths",
+    "prisons"
+   ],
+   "ja": "その店は1人前の量が多いので、1皿で2人分に十分だ。"
+  }
+ },
+ "poverty|n": {
+  "ja": "貧困",
+  "note": "live in poverty「貧しい暮らしをする」",
+  "ex": {
+   "en": "Many families in the region live in ( ) because there are few jobs.",
+   "ans": "poverty",
+   "ch": [
+    "poverty",
+    "progress",
+    "protein",
+    "purpose"
+   ],
+   "ja": "仕事が少ないため、その地域の多くの家庭が貧困の中で暮らしている。"
+  }
+ },
+ "preference|n": {
+  "ja": "好み",
+  "note": "prefer A to B「BよりAを好む」",
+  "ex": {
+   "en": "Do you have a ( ) for window or aisle seats on the flight?",
+   "ans": "preference",
+   "ch": [
+    "preference",
+    "profession",
+    "progress",
+    "protest"
+   ],
+   "ja": "飛行機の座席は窓側と通路側のどちらがお好みですか。"
+  }
+ },
+ "prison|n": {
+  "ja": "刑務所",
+  "note": "prisoner(名)囚人",
+  "ex": {
+   "en": "The thief was sent to ( ) for three years.",
+   "ans": "prison",
+   "ch": [
+    "prison",
+    "protein",
+    "purpose",
+    "progress"
+   ],
+   "ja": "その泥棒は3年間刑務所に送られた。"
+  }
+ },
+ "profession|n": {
+  "ja": "職業・専門職",
+  "note": "professional(形)専門的な",
+  "ex": {
+   "en": "Nursing is a demanding ( ) that requires both skill and kindness.",
+   "ans": "profession",
+   "ch": [
+    "profession",
+    "prison",
+    "protein",
+    "poison"
+   ],
+   "ja": "看護は技術と優しさの両方が求められる、きつい職業だ。"
+  }
+ },
+ "progress|n": {
+  "ja": "進歩",
+  "note": "不可算：make progress「進歩する」",
+  "ex": {
+   "en": "The coach was pleased with the team's ( ) during the season.",
+   "ans": "progress",
+   "ch": [
+    "progress",
+    "protest",
+    "protein",
+    "property"
+   ],
+   "ja": "コーチはシーズン中のチームの進歩に満足していた。"
+  }
+ },
+ "property|n": {
+  "ja": "財産・所有物",
+  "note": "「特性」の意も",
+  "ex": {
+   "en": "The hotel is not responsible for guests' lost personal ( ).",
+   "ans": "property",
+   "ch": [
+    "property",
+    "progress",
+    "poverty",
+    "protein"
+   ],
+   "ja": "ホテルは宿泊客の私物の紛失について責任を負わない。"
+  }
+ },
+ "protein|n": {
+  "ja": "たんぱく質",
+  "ex": {
+   "en": "Eggs, beans, and fish are good sources of ( ).",
+   "ans": "protein",
+   "ch": [
+    "protein",
+    "protest",
+    "prison",
+    "poverty"
+   ],
+   "ja": "卵、豆、魚はたんぱく質の良い供給源だ。"
+  }
+ },
+ "protest|n": {
+  "ja": "抗議",
+  "note": "in protest against ~「～に抗議して」",
+  "ex": {
+   "en": "Thousands of citizens marched in ( ) against the new tax.",
+   "ans": "protest",
+   "ch": [
+    "protest",
+    "protein",
+    "property",
+    "purpose"
+   ],
+   "ja": "何千人もの市民が新税に抗議してデモ行進した。"
+  }
+ },
+ "purpose|n": {
+  "ja": "目的",
+  "note": "on purpose「わざと」",
+  "ex": {
+   "en": "The main ( ) of this trip is to learn about local farming.",
+   "ans": "purpose",
+   "ch": [
+    "purpose",
+    "quantity",
+    "recession",
+    "refund"
+   ],
+   "ja": "この旅行の主な目的は地元の農業について学ぶことだ。"
+  }
+ },
+ "quantity|n": {
+  "ja": "量",
+  "note": "対義語的に quality「質」",
+  "ex": {
+   "en": "The restaurant buys a large ( ) of rice every week.",
+   "ans": "quantity",
+   "ch": [
+    "quantity",
+    "purpose",
+    "recession",
+    "residence"
+   ],
+   "ja": "そのレストランは毎週大量の米を買う。"
+  }
+ },
+ "recession|n": {
+  "ja": "景気後退",
+  "ex": {
+   "en": "Many people lost their jobs during the economic ( ).",
+   "ans": "recession",
+   "ch": [
+    "recession",
+    "refund",
+    "residence",
+    "religion"
+   ],
+   "ja": "景気後退の間に多くの人が職を失った。"
+  }
+ },
+ "refund|n": {
+  "ja": "払い戻し",
+  "note": "動詞「払い戻す」も",
+  "ex": {
+   "en": "The shoes were damaged, so the store gave me a full ( ).",
+   "ans": "refund",
+   "ch": [
+    "refund",
+    "religion",
+    "retirement",
+    "revolution"
+   ],
+   "ja": "靴が傷んでいたので、店は全額を払い戻してくれた。"
+  }
+ },
+ "religion|n": {
+  "ja": "宗教",
+  "note": "religious(形)宗教の",
+  "ex": {
+   "en": "Buddhism is a ( ) that spread from India to many Asian countries.",
+   "ans": "religion",
+   "ch": [
+    "religion",
+    "refund",
+    "residence",
+    "robot"
+   ],
+   "ja": "仏教はインドから多くのアジアの国々へ広まった宗教だ。"
+  }
+ },
+ "representative|n": {
+  "ja": "代表者",
+  "note": "represent(動)代表する",
+  "ex": {
+   "en": "Each class chose a ( ) to attend the student council meeting.",
+   "ans": "representative",
+   "ch": [
+    "representative",
+    "residence",
+    "recession",
+    "religion"
+   ],
+   "ja": "各クラスは生徒会の会議に出席する代表者を選んだ。"
+  }
+ },
+ "residence|n": {
+  "ja": "住居・居住",
+  "note": "resident(名)住民",
+  "ex": {
+   "en": "The prime minister's official ( ) is guarded day and night.",
+   "ans": "residence",
+   "ch": [
+    "residence",
+    "retirement",
+    "recession",
+    "religion"
+   ],
+   "ja": "首相の公邸は昼も夜も警備されている。"
+  }
+ },
+ "retailer|n": {
+  "ja": "小売業者",
+  "note": "retail(名)小売り",
+  "ex": {
+   "en": "The large online ( ) sells everything from books to furniture.",
+   "ans": "retailer",
+   "ch": [
+    "retailer",
+    "residence",
+    "retirement",
+    "satellite"
+   ],
+   "ja": "その大手ネット小売業者は本から家具まで何でも売っている。"
+  }
+ },
+ "retirement|n": {
+  "ja": "退職・引退",
+  "note": "retire from ~「～を退職する」",
+  "ex": {
+   "en": "After his ( ), my grandfather started growing vegetables in the garden.",
+   "ans": "retirement",
+   "ch": [
+    "retirement",
+    "residence",
+    "revolution",
+    "religion"
+   ],
+   "ja": "退職後、祖父は庭で野菜を育て始めた。"
+  }
+ },
+ "revolution|n": {
+  "ja": "革命",
+  "note": "revolutionary(形)革命的な",
+  "ex": {
+   "en": "The invention of the internet caused a ( ) in the way people share information.",
+   "ans": "revolution",
+   "ch": [
+    "revolution",
+    "retirement",
+    "residence",
+    "signature"
+   ],
+   "ja": "インターネットの発明は人々の情報共有の仕方に革命を起こした。"
+  }
+ },
+ "reward|n": {
+  "ja": "報酬・謝礼",
+  "note": "in reward for ~「～の報酬として」",
+  "ex": {
+   "en": "The owner offered a ( ) to anyone who found her lost cat.",
+   "ans": "reward",
+   "ch": [
+    "reward",
+    "refund",
+    "residence",
+    "religion"
+   ],
+   "ja": "飼い主は、いなくなった猫を見つけた人に謝礼を出すと申し出た。"
+  }
+ },
+ "robot|n": {
+  "ja": "ロボット",
+  "ex": {
+   "en": "In some hospitals, a ( ) delivers medicine to patients' rooms.",
+   "ans": "robot",
+   "ch": [
+    "robot",
+    "residence",
+    "religion",
+    "recession"
+   ],
+   "ja": "一部の病院では、ロボットが患者の部屋に薬を届けている。"
+  }
+ },
+ "satellite|n": {
+  "ja": "衛星",
+  "ex": {
+   "en": "Weather ( ) send images of clouds back to Earth every hour.",
+   "ans": "satellites",
+   "ch": [
+    "satellites",
+    "signatures",
+    "shelters",
+    "screens"
+   ],
+   "ja": "気象衛星は1時間ごとに雲の画像を地球に送ってくる。"
+  }
+ },
+ "screen|n": {
+  "ja": "画面",
+  "ex": {
+   "en": "Looking at a computer ( ) for too long can make your eyes tired.",
+   "ans": "screen",
+   "ch": [
+    "screen",
+    "shelter",
+    "sight",
+    "soil"
+   ],
+   "ja": "パソコンの画面を長く見すぎると目が疲れることがある。"
+  }
+ },
+ "shelter|n": {
+  "ja": "避難所・住まい",
+  "note": "food, clothing, shelter「衣食住」",
+  "ex": {
+   "en": "The volunteers built a simple wooden ( ) for the homeless cats in the park.",
+   "ans": "shelter",
+   "ch": [
+    "shelter",
+    "signature",
+    "statistic",
+    "summary"
+   ],
+   "ja": "ボランティアたちは公園の野良猫のために簡単な木の小屋を作った。"
+  }
+ },
+ "sight|n": {
+  "ja": "視力・光景",
+  "note": "at first sight「一目で」",
+  "ex": {
+   "en": "My grandfather's ( ) has gotten worse, so he needs glasses to read.",
+   "ans": "sight",
+   "ch": [
+    "sight",
+    "soil",
+    "spot",
+    "stock"
+   ],
+   "ja": "祖父は視力が落ちたので、読書には眼鏡が必要だ。"
+  }
+ },
+ "signature|n": {
+  "ja": "署名",
+  "note": "sign(動)署名する",
+  "ex": {
+   "en": "Please put your ( ) at the bottom of the contract.",
+   "ans": "signature",
+   "ch": [
+    "signature",
+    "satellite",
+    "shelter",
+    "statistic"
+   ],
+   "ja": "契約書の一番下に署名してください。"
+  }
+ },
+ "software|n": {
+  "ja": "ソフトウェア",
+  "note": "不可算名詞",
+  "ex": {
+   "en": "The teacher installed new learning ( ) on every tablet in the classroom.",
+   "ans": "software",
+   "ch": [
+    "software",
+    "soil",
+    "sight",
+    "status"
+   ],
+   "ja": "先生は教室のすべてのタブレットに新しい学習ソフトを入れた。"
+  }
+ },
+ "soil|n": {
+  "ja": "土",
+  "ex": {
+   "en": "Rich ( ) helps carrots and potatoes grow big.",
+   "ans": "soil",
+   "ch": [
+    "soil",
+    "screen",
+    "software",
+    "status"
+   ],
+   "ja": "肥えた土はニンジンやジャガイモを大きく育てる。"
+  }
+ },
+ "spot|n": {
+  "ja": "地点・場所",
+  "note": "on the spot「その場で」",
+  "ex": {
+   "en": "This hill is a popular ( ) for watching the sunset.",
+   "ans": "spot",
+   "ch": [
+    "spot",
+    "stock",
+    "state",
+    "sum"
+   ],
+   "ja": "この丘は夕日を見る人気の場所だ。"
+  }
+ },
+ "state|n": {
+  "ja": "状態・国家・州",
+  "ex": {
+   "en": "The old temple was in a poor ( ) before it was restored.",
+   "ans": "state",
+   "ch": [
+    "state",
+    "spot",
+    "stock",
+    "sum"
+   ],
+   "ja": "その古い寺は修復される前、ひどい状態だった。"
+  }
+ },
+ "statistic|n": {
+  "ja": "統計値",
+  "note": "statistics で「統計（学）」",
+  "ex": {
+   "en": "According to government ( ), the number of foreign tourists doubled last year.",
+   "ans": "statistics",
+   "ch": [
+    "statistics",
+    "suburbs",
+    "suppliers",
+    "surfaces"
+   ],
+   "ja": "政府の統計によると、昨年外国人観光客の数は倍増した。"
+  }
+ },
+ "status|n": {
+  "ja": "地位",
+  "ex": {
+   "en": "In ancient times, owning many horses showed a person's high social ( ).",
+   "ans": "status",
+   "ch": [
+    "status",
+    "storage",
+    "strength",
+    "stock"
+   ],
+   "ja": "古代には、多くの馬を持つことはその人の高い社会的地位を示した。"
+  }
+ },
+ "stock|n": {
+  "ja": "在庫・蓄え",
+  "note": "out of stock「在庫切れで」",
+  "ex": {
+   "en": "Sorry, that size is out of ( ) right now, but we'll get more next week.",
+   "ans": "stock",
+   "ch": [
+    "stock",
+    "storage",
+    "status",
+    "state"
+   ],
+   "ja": "申し訳ありません、そのサイズは今在庫切れですが、来週入荷します。"
+  }
+ },
+ "storage|n": {
+  "ja": "保管・貯蔵",
+  "note": "store(動)保管する",
+  "ex": {
+   "en": "We keep our winter clothes in ( ) during the summer months.",
+   "ans": "storage",
+   "ch": [
+    "storage",
+    "summary",
+    "strength",
+    "status"
+   ],
+   "ja": "夏の間、冬服はしまって保管している。"
+  }
+ },
+ "strength|n": {
+  "ja": "強さ・力",
+  "note": "strengthen(動)強化する",
+  "ex": {
+   "en": "The storm gained ( ) as it moved across the warm ocean.",
+   "ans": "strength",
+   "ch": [
+    "strength",
+    "storage",
+    "status",
+    "summary"
+   ],
+   "ja": "嵐は暖かい海上を進むにつれて勢力を強めた。"
+  }
+ },
+ "subscription|n": {
+  "ja": "定期購読・会費",
+  "note": "subscribe to ~「～を定期購読する」",
+  "ex": {
+   "en": "I canceled my ( ) to the music streaming service because I rarely used it.",
+   "ans": "subscription",
+   "ch": [
+    "subscription",
+    "suburb",
+    "summary",
+    "supplier"
+   ],
+   "ja": "ほとんど使わなかったので、音楽配信サービスの定額契約を解約した。"
+  }
+ },
+ "suburb|n": {
+  "ja": "郊外",
+  "note": "suburban(形)郊外の",
+  "ex": {
+   "en": "Many people commute by train from the ( ) to offices in the city center.",
+   "ans": "suburbs",
+   "ch": [
+    "suburbs",
+    "suppliers",
+    "summaries",
+    "surfaces"
+   ],
+   "ja": "多くの人が郊外から都心の会社へ電車で通勤している。"
+  }
+ },
+ "summary|n": {
+  "ja": "要約",
+  "note": "summarize(動)要約する",
+  "ex": {
+   "en": "Write a short ( ) of the story in less than 100 words.",
+   "ans": "summary",
+   "ch": [
+    "summary",
+    "suburb",
+    "surface",
+    "supplier"
+   ],
+   "ja": "その物語の短い要約を100語未満で書きなさい。"
+  }
+ },
+ "supplier|n": {
+  "ja": "供給業者",
+  "note": "supply(動)供給する",
+  "ex": {
+   "en": "The bakery changed its flour ( ) to cut costs.",
+   "ans": "supplier",
+   "ch": [
+    "supplier",
+    "surface",
+    "summary",
+    "suburb"
+   ],
+   "ja": "そのパン屋は経費削減のため小麦粉の仕入れ先を変えた。"
+  }
+ },
+ "surface|n": {
+  "ja": "表面",
+  "ex": {
+   "en": "About 70 percent of the Earth's ( ) is covered by water.",
+   "ans": "surface",
+   "ch": [
+    "surface",
+    "supplier",
+    "summary",
+    "task"
+   ],
+   "ja": "地球の表面の約70％は水に覆われている。"
+  }
+ },
+ "task|n": {
+  "ja": "仕事・課題",
+  "ex": {
+   "en": "Cleaning the classroom is a daily ( ) for all students.",
+   "ans": "task",
+   "ch": [
+    "task",
+    "term",
+    "theme",
+    "therapy"
+   ],
+   "ja": "教室の掃除はすべての生徒の毎日の仕事だ。"
+  }
+ },
+ "term|n": {
+  "ja": "学期・期間・用語",
+  "note": "in terms of ~「～の観点から」",
+  "ex": {
+   "en": "Our school's second ( ) starts in September and ends in December.",
+   "ans": "term",
+   "ch": [
+    "term",
+    "task",
+    "theme",
+    "trial"
+   ],
+   "ja": "私たちの学校の2学期は9月に始まり12月に終わる。"
+  }
+ },
+ "theme|n": {
+  "ja": "主題・テーマ",
+  "ex": {
+   "en": "The art teacher asked us to draw a picture on the ( ) of friendship.",
+   "ans": "theme",
+   "ch": [
+    "theme",
+    "trash",
+    "therapy",
+    "transport"
+   ],
+   "ja": "美術の先生は私たちに友情をテーマにした絵を描くように言った。"
+  }
+ },
+ "therapy|n": {
+  "ja": "療法",
+  "note": "therapist(名)療法士",
+  "ex": {
+   "en": "After the accident, she needed months of physical ( ) to walk again.",
+   "ans": "therapy",
+   "ch": [
+    "therapy",
+    "trash",
+    "theme",
+    "transport"
+   ],
+   "ja": "事故の後、彼女は再び歩けるようになるまで何か月も理学療法を必要とした。"
+  }
+ },
+ "transport|n": {
+  "ja": "輸送・交通機関",
+  "note": "米では transportation が普通",
+  "ex": {
+   "en": "Buses and trains are the main forms of public ( ) in this city.",
+   "ans": "transport",
+   "ch": [
+    "transport",
+    "trash",
+    "therapy",
+    "trial"
+   ],
+   "ja": "この市ではバスと電車が主な公共交通機関だ。"
+  }
+ },
+ "trash|n": {
+  "ja": "ごみ",
+  "note": "= garbage / rubbish",
+  "ex": {
+   "en": "Volunteers picked up plastic bottles and other ( ) along the beach.",
+   "ans": "trash",
+   "ch": [
+    "trash",
+    "trial",
+    "unit",
+    "theme"
+   ],
+   "ja": "ボランティアが浜辺でペットボトルなどのごみを拾った。"
+  }
+ },
+ "trial|n": {
+  "ja": "試み・裁判",
+  "note": "by trial and error「試行錯誤で」",
+  "ex": {
+   "en": "Learning to ride a bike is a process of ( ) and error.",
+   "ans": "trial",
+   "ch": [
+    "trial",
+    "unit",
+    "task",
+    "term"
+   ],
+   "ja": "自転車の乗り方を覚えるのは試行錯誤の過程だ。"
+  }
+ },
+ "unit|n": {
+  "ja": "単位・まとまり",
+  "ex": {
+   "en": "The meter is the basic ( ) of length in science.",
+   "ans": "unit",
+   "ch": [
+    "unit",
+    "trial",
+    "theme",
+    "trash"
+   ],
+   "ja": "メートルは科学における長さの基本単位だ。"
+  }
+ },
+ "vegetarian|n": {
+  "ja": "菜食主義者",
+  "ex": {
+   "en": "My sister became a ( ) and stopped eating meat and fish.",
+   "ans": "vegetarian",
+   "ch": [
+    "vegetarian",
+    "victim",
+    "vocabulary",
+    "wage"
+   ],
+   "ja": "姉は菜食主義者になり、肉と魚を食べるのをやめた。"
+  }
+ },
+ "victim|n": {
+  "ja": "犠牲者・被害者",
+  "note": "fall victim to ~「～の犠牲になる」",
+  "ex": {
+   "en": "Volunteers delivered food and water to the ( ) of the flood.",
+   "ans": "victims",
+   "ch": [
+    "victims",
+    "weapons",
+    "wages",
+    "workshops"
+   ],
+   "ja": "ボランティアが洪水の被災者に食料と水を届けた。"
+  }
+ },
+ "violence|n": {
+  "ja": "暴力",
+  "note": "violent(形)乱暴な",
+  "ex": {
+   "en": "Our school has strict rules against bullying and any form of ( ).",
+   "ans": "violence",
+   "ch": [
+    "violence",
+    "vocabulary",
+    "workforce",
+    "storage"
+   ],
+   "ja": "私たちの学校には、いじめやあらゆる形の暴力を禁じる厳しい規則がある。"
+  }
+ },
+ "vocabulary|n": {
+  "ja": "語彙",
+  "note": "a large vocabulary「豊富な語彙」",
+  "ex": {
+   "en": "Children's ( ) grows very quickly between the ages of two and six.",
+   "ans": "vocabulary",
+   "ch": [
+    "vocabulary",
+    "wage",
+    "weapon",
+    "workforce"
+   ],
+   "ja": "子どもの語彙は2歳から6歳の間にとても速く増える。"
+  }
+ },
+ "wage|n": {
+  "ja": "賃金",
+  "note": "時間・日単位の給料。月給は salary",
+  "ex": {
+   "en": "The workers asked for higher ( ) because living costs had increased.",
+   "ans": "wages",
+   "ch": [
+    "wages",
+    "weapons",
+    "victims",
+    "workshops"
+   ],
+   "ja": "生活費が上がったので、労働者たちは賃上げを求めた。"
+  }
+ },
+ "weapon|n": {
+  "ja": "武器",
+  "note": "nuclear weapons「核兵器」",
+  "ex": {
+   "en": "Guards at the airport check bags to make sure no one carries a ( ) onto the plane.",
+   "ans": "weapon",
+   "ch": [
+    "weapon",
+    "wage",
+    "workforce",
+    "vegetarian"
+   ],
+   "ja": "空港の警備員は、誰も機内に武器を持ち込まないよう手荷物を検査する。"
+  }
+ },
+ "wildfire|n": {
+  "ja": "山火事",
+  "ex": {
+   "en": "Hot, dry winds caused a ( ) that burned thousands of acres of forest.",
+   "ans": "wildfire",
+   "ch": [
+    "wildfire",
+    "workshop",
+    "workforce",
+    "vocabulary"
+   ],
+   "ja": "熱く乾いた風が、何千エーカーもの森を焼く山火事を引き起こした。"
+  }
+ },
+ "workforce|n": {
+  "ja": "労働力・全従業員",
+  "ex": {
+   "en": "Women now make up nearly half of the country's ( ).",
+   "ans": "workforce",
+   "ch": [
+    "workforce",
+    "wildfire",
+    "workshop",
+    "vocabulary"
+   ],
+   "ja": "今では女性がその国の労働力のほぼ半分を占めている。"
+  }
+ },
+ "workshop|n": {
+  "ja": "講習会・作業場",
+  "ex": {
+   "en": "Our library holds a free ( ) on making traditional paper lanterns.",
+   "ans": "workshop",
+   "ch": [
+    "workshop",
+    "wildfire",
+    "workforce",
+    "weapon"
+   ],
+   "ja": "私たちの図書館では伝統的な提灯作りの無料講習会を開いている。"
+  }
+ },
+ "ambassador|n": {
+  "ja": "大使",
+  "note": "embassy 大使館",
+  "ex": {
+   "en": "The Japanese ( ) to France gave a speech at the cultural festival.",
+   "ans": "ambassador",
+   "ch": [
+    "ambassador",
+    "ape",
+    "atlas",
+    "attic"
+   ],
+   "ja": "駐フランス日本大使が文化祭でスピーチをした。"
+  }
+ },
+ "ape|n": {
+  "ja": "類人猿",
+  "note": "monkey は尾のあるサル",
+  "ex": {
+   "en": "Gorillas and chimpanzees are ( ) closely related to humans.",
+   "ans": "apes",
+   "ch": [
+    "apes",
+    "atlases",
+    "attics",
+    "bandages"
+   ],
+   "ja": "ゴリラやチンパンジーは人間に近い類人猿だ。"
+  }
+ },
+ "applause|n": {
+  "ja": "拍手",
+  "note": "applaud(動)拍手する",
+  "ex": {
+   "en": "The winner of the speech contest received warm ( ) from her classmates.",
+   "ans": "applause",
+   "ch": [
+    "applause",
+    "astronomy",
+    "artwork",
+    "barn"
+   ],
+   "ja": "スピーチコンテストの優勝者はクラスメートから温かい拍手を受けた。"
+  }
+ },
+ "artwork|n": {
+  "ja": "芸術作品",
+  "ex": {
+   "en": "The museum displays ( ) created by local high school students.",
+   "ans": "artwork",
+   "ch": [
+    "artwork",
+    "applause",
+    "astronomy",
+    "atlas"
+   ],
+   "ja": "その美術館は地元の高校生が制作した作品を展示している。"
+  }
+ },
+ "astronomy|n": {
+  "ja": "天文学",
+  "note": "astrology「占星術」と区別",
+  "ex": {
+   "en": "Ancient sailors used their knowledge of ( ) to find their way across the sea at night.",
+   "ans": "astronomy",
+   "ch": [
+    "astronomy",
+    "applause",
+    "artwork",
+    "brochure"
+   ],
+   "ja": "古代の船乗りは天文学の知識を使って夜の海で進路を見つけた。"
+  }
+ },
+ "atlas|n": {
+  "ja": "地図帳",
+  "ex": {
+   "en": "My grandfather gave me an old world ( ) full of colorful maps.",
+   "ans": "atlas",
+   "ch": [
+    "atlas",
+    "attic",
+    "ape",
+    "applause"
+   ],
+   "ja": "祖父はカラフルな地図がたくさん載った古い世界地図帳をくれた。"
+  }
+ },
+ "attic|n": {
+  "ja": "屋根裏部屋",
+  "ex": {
+   "en": "We found boxes of old letters in the dusty ( ) of our house.",
+   "ans": "attic",
+   "ch": [
+    "attic",
+    "bullet",
+    "canal",
+    "comet"
+   ],
+   "ja": "私たちは家のほこりっぽい屋根裏部屋で古い手紙の箱を見つけた。"
+  }
+ },
+ "bandage|n": {
+  "ja": "包帯",
+  "ex": {
+   "en": "Make sure the first-aid kit has enough ( ) and medicine for the camping trip.",
+   "ans": "bandages",
+   "ch": [
+    "bandages",
+    "barns",
+    "brochures",
+    "bullets"
+   ],
+   "ja": "キャンプ旅行に向けて、救急箱に十分な包帯と薬があるか確かめなさい。"
+  }
+ },
+ "barn|n": {
+  "ja": "納屋",
+  "ex": {
+   "en": "The farmer keeps hay and tools in a large red ( ) behind the house.",
+   "ans": "barn",
+   "ch": [
+    "barn",
+    "bandage",
+    "bullet",
+    "comet"
+   ],
+   "ja": "その農家は家の裏の大きな赤い納屋に干し草と道具をしまっている。"
+  }
+ },
+ "brochure|n": {
+  "ja": "パンフレット",
+  "note": "= pamphlet",
+  "ex": {
+   "en": "The museum's free ( ) explains the history of each painting in five languages.",
+   "ans": "brochure",
+   "ch": [
+    "brochure",
+    "bullet",
+    "canal",
+    "clay"
+   ],
+   "ja": "その美術館の無料パンフレットは、それぞれの絵の歴史を5か国語で説明している。"
+  }
+ },
+ "bullet|n": {
+  "ja": "弾丸",
+  "note": "bullet train「新幹線」",
+  "ex": {
+   "en": "The police officer's vest stopped the ( ) and saved his life.",
+   "ans": "bullet",
+   "ch": [
+    "bullet",
+    "brochure",
+    "cliff",
+    "clay"
+   ],
+   "ja": "警察官の防弾ベストが弾丸を止め、彼の命を救った。"
+  }
+ },
+ "canal|n": {
+  "ja": "運河",
+  "ex": {
+   "en": "The ( ) connects the two seas, so ships don't have to sail around the continent.",
+   "ans": "canal",
+   "ch": [
+    "canal",
+    "cliff",
+    "comet",
+    "carriage"
+   ],
+   "ja": "その運河は2つの海をつないでいるので、船は大陸を回って航行しなくてよい。"
+  }
+ },
+ "carriage|n": {
+  "ja": "馬車・車両",
+  "ex": {
+   "en": "The queen rode through the city in a golden ( ) pulled by horses.",
+   "ans": "carriage",
+   "ch": [
+    "carriage",
+    "canal",
+    "cliff",
+    "comet"
+   ],
+   "ja": "女王は馬に引かれた金色の馬車で街を進んだ。"
+  }
+ },
+ "clay|n": {
+  "ja": "粘土",
+  "ex": {
+   "en": "After the rain, the ( ) on the farm road became sticky and slippery.",
+   "ans": "clay",
+   "ch": [
+    "clay",
+    "coral",
+    "dawn",
+    "frost"
+   ],
+   "ja": "雨の後、農道の粘土はべたべたして滑りやすくなった。"
+  }
+ },
+ "cliff|n": {
+  "ja": "がけ",
+  "ex": {
+   "en": "Seabirds build their nests on the steep ( ) along the coast.",
+   "ans": "cliffs",
+   "ch": [
+    "cliffs",
+    "comets",
+    "canals",
+    "carriages"
+   ],
+   "ja": "海鳥は海岸沿いの険しいがけに巣を作る。"
+  }
+ },
+ "comet|n": {
+  "ja": "彗星",
+  "ex": {
+   "en": "A bright ( ) with a long glowing tail was seen in the sky last spring.",
+   "ans": "comet",
+   "ch": [
+    "comet",
+    "canal",
+    "carriage",
+    "cliff"
+   ],
+   "ja": "昨年の春、長く光る尾を持つ明るい彗星が空に見えた。"
+  }
+ },
+ "congress|n": {
+  "ja": "会議・議会",
+  "note": "大文字 Congress で「米国議会」",
+  "ex": {
+   "en": "An international ( ) on ocean pollution was held in Kyoto last month.",
+   "ans": "congress",
+   "ch": [
+    "congress",
+    "carriage",
+    "cliff",
+    "canal"
+   ],
+   "ja": "先月、海洋汚染に関する国際会議が京都で開かれた。"
+  }
+ },
+ "coral|n": {
+  "ja": "サンゴ",
+  "note": "coral reef「サンゴ礁」",
+  "ex": {
+   "en": "Rising sea temperatures are damaging the ( ) reefs of Okinawa.",
+   "ans": "coral",
+   "ch": [
+    "coral",
+    "clay",
+    "frost",
+    "dawn"
+   ],
+   "ja": "海水温の上昇が沖縄のサンゴ礁を傷つけている。"
+  }
+ },
+ "dawn|n": {
+  "ja": "夜明け",
+  "note": "from dawn till dusk「一日中」",
+  "ex": {
+   "en": "We woke up at ( ) to watch the first sunrise of the new year from the mountaintop.",
+   "ans": "dawn",
+   "ch": [
+    "dawn",
+    "frost",
+    "mist",
+    "feast"
+   ],
+   "ja": "私たちは山頂から初日の出を見るため夜明けに起きた。"
+  }
+ },
+ "dialogue|n": {
+  "ja": "対話",
+  "note": "米では dialog とも",
+  "ex": {
+   "en": "The two countries started a ( ) to solve the border problem peacefully.",
+   "ans": "dialogue",
+   "ch": [
+    "dialogue",
+    "dictator",
+    "diploma",
+    "embassy"
+   ],
+   "ja": "両国は国境問題を平和的に解決するため対話を始めた。"
+  }
+ },
+ "dictator|n": {
+  "ja": "独裁者",
+  "note": "dictatorship(名)独裁政治",
+  "ex": {
+   "en": "After the ( ) died, the country held its first free election in forty years.",
+   "ans": "dictator",
+   "ch": [
+    "dictator",
+    "diploma",
+    "dialogue",
+    "embassy"
+   ],
+   "ja": "独裁者の死後、その国は40年ぶりに自由選挙を行った。"
+  }
+ },
+ "diploma|n": {
+  "ja": "卒業証書",
+  "ex": {
+   "en": "Each graduate received a ( ) from the principal at the ceremony.",
+   "ans": "diploma",
+   "ch": [
+    "diploma",
+    "dictator",
+    "dialogue",
+    "encyclopedia"
+   ],
+   "ja": "式で卒業生一人一人が校長から卒業証書を受け取った。"
+  }
+ },
+ "embassy|n": {
+  "ja": "大使館",
+  "note": "ambassador 大使",
+  "ex": {
+   "en": "The ( ) held a party to introduce traditional Japanese food to local people.",
+   "ans": "embassy",
+   "ch": [
+    "embassy",
+    "encyclopedia",
+    "feast",
+    "folk"
+   ],
+   "ja": "大使館は地元の人々に伝統的な日本料理を紹介するパーティーを開いた。"
+  }
+ },
+ "encyclopedia|n": {
+  "ja": "百科事典",
+  "ex": {
+   "en": "I looked up the history of the pyramids in an online ( ).",
+   "ans": "encyclopedia",
+   "ch": [
+    "encyclopedia",
+    "embassy",
+    "injection",
+    "isolation"
+   ],
+   "ja": "私はオンライン百科事典でピラミッドの歴史を調べた。"
+  }
+ },
+ "feast|n": {
+  "ja": "祝宴・ごちそう",
+  "ex": {
+   "en": "The whole village prepared a great ( ) to celebrate the rice harvest.",
+   "ans": "feast",
+   "ch": [
+    "feast",
+    "folk",
+    "frost",
+    "germ"
+   ],
+   "ja": "村全体で米の収穫を祝う盛大な宴を用意した。"
+  }
+ },
+ "folk|n": {
+  "ja": "人々",
+  "note": "口語では folks。folk song「民謡」",
+  "ex": {
+   "en": "My grandparents are friendly country ( ) who love having visitors.",
+   "ans": "folks",
+   "ch": [
+    "folks",
+    "germs",
+    "globes",
+    "gadgets"
+   ],
+   "ja": "祖父母は客が来るのが大好きな、気さくな田舎の人たちだ。"
+  }
+ },
+ "frost|n": {
+  "ja": "霜",
+  "ex": {
+   "en": "The car windows were covered with ( ), so I had to scrape it off.",
+   "ans": "frost",
+   "ch": [
+    "frost",
+    "feast",
+    "folk",
+    "germ"
+   ],
+   "ja": "車の窓が霜で覆われていたので、こすり落とさなければならなかった。"
+  }
+ },
+ "fundraiser|n": {
+  "ja": "募金活動",
+  "note": "raise funds「資金を集める」",
+  "ex": {
+   "en": "Our club held a bake sale as a ( ) for the local animal shelter.",
+   "ans": "fundraiser",
+   "ch": [
+    "fundraiser",
+    "gadget",
+    "germ",
+    "globe"
+   ],
+   "ja": "私たちの部は地元の動物保護施設のための募金活動として焼き菓子を販売した。"
+  }
+ },
+ "gadget|n": {
+  "ja": "小型機器",
+  "ex": {
+   "en": "My uncle loves the latest ( ), like smart watches and wireless earphones.",
+   "ans": "gadgets",
+   "ch": [
+    "gadgets",
+    "germs",
+    "globes",
+    "feasts"
+   ],
+   "ja": "おじはスマートウォッチやワイヤレスイヤホンのような最新の小型機器が大好きだ。"
+  }
+ },
+ "germ|n": {
+  "ja": "細菌",
+  "ex": {
+   "en": "Wash your hands with soap to remove ( ) before eating.",
+   "ans": "germs",
+   "ch": [
+    "germs",
+    "gadgets",
+    "globes",
+    "folks"
+   ],
+   "ja": "食事の前に石けんで手を洗って細菌を落としなさい。"
+  }
+ },
+ "globe|n": {
+  "ja": "地球・地球儀",
+  "note": "global(形)世界的な",
+  "ex": {
+   "en": "The teacher spun the ( ) and pointed to Australia.",
+   "ans": "globe",
+   "ch": [
+    "globe",
+    "germ",
+    "gadget",
+    "feast"
+   ],
+   "ja": "先生は地球儀を回してオーストラリアを指さした。"
+  }
+ },
+ "hydrogen|n": {
+  "ja": "水素",
+  "ex": {
+   "en": "Every water molecule is made of ( ) and oxygen atoms.",
+   "ans": "hydrogen",
+   "ch": [
+    "hydrogen",
+    "injection",
+    "isolation",
+    "justice"
+   ],
+   "ja": "すべての水分子は水素原子と酸素原子でできている。"
+  }
+ },
+ "injection|n": {
+  "ja": "注射・注入",
+  "note": "inject(動)注射する",
+  "ex": {
+   "en": "Some patients with diabetes need a daily ( ) of insulin.",
+   "ans": "injection",
+   "ch": [
+    "injection",
+    "interpreter",
+    "isolation",
+    "encyclopedia"
+   ],
+   "ja": "糖尿病の患者の中には毎日インスリン注射が必要な人もいる。"
+  }
+ },
+ "interpreter|n": {
+  "ja": "通訳者",
+  "note": "interpret(動)通訳する・解釈する",
+  "ex": {
+   "en": "She works as an ( ) at international sports events, translating between Japanese and English.",
+   "ans": "interpreter",
+   "ch": [
+    "interpreter",
+    "injection",
+    "isolation",
+    "encyclopedia"
+   ],
+   "ja": "彼女は国際スポーツ大会で日本語と英語の通訳として働いている。"
+  }
+ },
+ "isolation|n": {
+  "ja": "孤立・隔離",
+  "note": "isolate(動)孤立させる",
+  "ex": {
+   "en": "Patients with the infectious disease were kept in ( ) for two weeks.",
+   "ans": "isolation",
+   "ch": [
+    "isolation",
+    "justice",
+    "lightning",
+    "hydrogen"
+   ],
+   "ja": "その感染症の患者は2週間隔離された。"
+  }
+ },
+ "justice|n": {
+  "ja": "正義・公正",
+  "note": "injustice(名)不正",
+  "ex": {
+   "en": "Martin Luther King Jr. fought for ( ) and equal rights for all people.",
+   "ans": "justice",
+   "ch": [
+    "justice",
+    "ladder",
+    "lightning",
+    "mankind"
+   ],
+   "ja": "キング牧師はすべての人々の正義と平等な権利のために闘った。"
+  }
+ },
+ "ladder|n": {
+  "ja": "はしご",
+  "ex": {
+   "en": "Dad climbed a ( ) to clean the leaves out of the roof gutter.",
+   "ans": "ladder",
+   "ch": [
+    "ladder",
+    "lightning",
+    "manner",
+    "mass"
+   ],
+   "ja": "父ははしごに登って屋根の雨どいから落ち葉を取り除いた。"
+  }
+ },
+ "lightning|n": {
+  "ja": "稲妻",
+  "note": "thunder は「雷鳴」",
+  "ex": {
+   "en": "The tall tree was struck by ( ) during the storm.",
+   "ans": "lightning",
+   "ch": [
+    "lightning",
+    "ladder",
+    "justice",
+    "mankind"
+   ],
+   "ja": "嵐の間にその高い木に雷が落ちた。"
+  }
+ },
+ "mankind|n": {
+  "ja": "人類",
+  "note": "= humankind",
+  "ex": {
+   "en": "Since ancient times, ( ) has dreamed of flying like a bird.",
+   "ans": "mankind",
+   "ch": [
+    "mankind",
+    "manner",
+    "mass",
+    "medium"
+   ],
+   "ja": "古代から人類は鳥のように飛ぶことを夢見てきた。"
+  }
+ },
+ "manner|n": {
+  "ja": "方法・態度",
+  "note": "複数形 manners は「行儀」",
+  "ex": {
+   "en": "The teacher explained the problem in a clear and simple ( ).",
+   "ans": "manner",
+   "ch": [
+    "manner",
+    "mass",
+    "mankind",
+    "mine"
+   ],
+   "ja": "先生はその問題をわかりやすく簡単なやり方で説明した。"
+  }
+ },
+ "mass|n": {
+  "ja": "大衆・かたまり",
+  "note": "mass media「マスメディア」",
+  "ex": {
+   "en": "A ( ) of excited fans pushed toward the stadium gates after the game.",
+   "ans": "mass",
+   "ch": [
+    "mass",
+    "mine",
+    "mist",
+    "medium"
+   ],
+   "ja": "試合後、興奮したファンの大群がスタジアムの門へ押し寄せた。"
+  }
+ },
+ "masterpiece|n": {
+  "ja": "傑作",
+  "ex": {
+   "en": "The museum spent millions of dollars to buy the famous ( ) by Van Gogh.",
+   "ans": "masterpiece",
+   "ch": [
+    "masterpiece",
+    "microscope",
+    "mineral",
+    "myth"
+   ],
+   "ja": "その美術館はゴッホの有名な傑作を買うために数百万ドルを費やした。"
+  }
+ },
+ "medium|n": {
+  "ja": "媒体・手段",
+  "note": "複数形 media",
+  "ex": {
+   "en": "Television is still an important ( ) for sharing news with older people.",
+   "ans": "medium",
+   "ch": [
+    "medium",
+    "mineral",
+    "monument",
+    "mixture"
+   ],
+   "ja": "テレビは今でも高齢者にニュースを伝える重要な媒体だ。"
+  }
+ },
+ "microplastic|n": {
+  "ja": "マイクロプラスチック",
+  "note": "通例 複数形",
+  "ex": {
+   "en": "Scientists found tiny ( ) in the stomachs of many sea birds.",
+   "ans": "microplastics",
+   "ch": [
+    "microplastics",
+    "microscopes",
+    "monuments",
+    "ministers"
+   ],
+   "ja": "科学者たちは多くの海鳥の胃の中に微細なマイクロプラスチックを見つけた。"
+  }
+ },
+ "microscope|n": {
+  "ja": "顕微鏡",
+  "note": "telescope 望遠鏡",
+  "ex": {
+   "en": "Through the ( ), we could see the cells of an onion skin.",
+   "ans": "microscope",
+   "ch": [
+    "microscope",
+    "monument",
+    "mineral",
+    "minister"
+   ],
+   "ja": "顕微鏡を通して、タマネギの皮の細胞が見えた。"
+  }
+ },
+ "mine|n": {
+  "ja": "鉱山",
+  "note": "miner(名)鉱員",
+  "ex": {
+   "en": "The old copper ( ) is now a museum where visitors can explore the tunnels.",
+   "ans": "mine",
+   "ch": [
+    "mine",
+    "mist",
+    "myth",
+    "nest"
+   ],
+   "ja": "その古い銅山は今では、訪問者が坑道を探検できる博物館になっている。"
+  }
+ },
+ "mineral|n": {
+  "ja": "鉱物・ミネラル",
+  "ex": {
+   "en": "Milk is rich in calcium, an important ( ) for healthy bones.",
+   "ans": "mineral",
+   "ch": [
+    "mineral",
+    "minister",
+    "monument",
+    "myth"
+   ],
+   "ja": "牛乳は健康な骨に大切なミネラルであるカルシウムを豊富に含む。"
+  }
+ },
+ "minister|n": {
+  "ja": "大臣",
+  "note": "prime minister「首相」",
+  "ex": {
+   "en": "The education ( ) announced a plan to reduce class sizes.",
+   "ans": "minister",
+   "ch": [
+    "minister",
+    "mineral",
+    "monument",
+    "mixture"
+   ],
+   "ja": "文部大臣は学級規模を縮小する計画を発表した。"
+  }
+ },
+ "mist|n": {
+  "ja": "霧",
+  "note": "fog より薄い霧",
+  "ex": {
+   "en": "A light ( ) covered the lake, so we couldn't see the other side.",
+   "ans": "mist",
+   "ch": [
+    "mist",
+    "mine",
+    "myth",
+    "nest"
+   ],
+   "ja": "薄い霧が湖を覆っていて、向こう岸が見えなかった。"
+  }
+ },
+ "mixture|n": {
+  "ja": "混合物",
+  "note": "mix(動)混ぜる",
+  "ex": {
+   "en": "Pour the ( ) of flour, eggs, and milk into the pan.",
+   "ans": "mixture",
+   "ch": [
+    "mixture",
+    "mist",
+    "myth",
+    "monument"
+   ],
+   "ja": "小麦粉、卵、牛乳を混ぜたものをフライパンに流し入れなさい。"
+  }
+ },
+ "monument|n": {
+  "ja": "記念碑",
+  "ex": {
+   "en": "A ( ) was built in the park to remember those who died in the war.",
+   "ans": "monument",
+   "ch": [
+    "monument",
+    "mixture",
+    "murder",
+    "nephew"
+   ],
+   "ja": "戦争で亡くなった人々をしのぶため、公園に記念碑が建てられた。"
+  }
+ },
+ "murder|n": {
+  "ja": "殺人",
+  "note": "murderer(名)殺人犯",
+  "ex": {
+   "en": "The detective solved the ( ) by finding a tiny clue on the window.",
+   "ans": "murder",
+   "ch": [
+    "murder",
+    "monument",
+    "mixture",
+    "nest"
+   ],
+   "ja": "その探偵は窓に残された小さな手がかりを見つけて殺人事件を解決した。"
+  }
+ },
+ "myth|n": {
+  "ja": "神話・俗説",
+  "note": "mythology(名)神話（体系）",
+  "ex": {
+   "en": "According to an ancient Greek ( ), Zeus ruled the gods from Mount Olympus.",
+   "ans": "myth",
+   "ch": [
+    "myth",
+    "murder",
+    "nest",
+    "orbit"
+   ],
+   "ja": "古代ギリシャの神話によると、ゼウスはオリンポス山から神々を支配した。"
+  }
+ },
+ "nephew|n": {
+  "ja": "おい",
+  "note": "niece「めい」",
+  "ex": {
+   "en": "My uncle took his young ( ) to the zoo for his birthday.",
+   "ans": "nephew",
+   "ch": [
+    "nephew",
+    "nest",
+    "nightmare",
+    "nursery"
+   ],
+   "ja": "おじは幼いおいの誕生日に、彼を動物園へ連れて行った。"
+  }
+ },
+ "nest|n": {
+  "ja": "巣",
+  "ex": {
+   "en": "A pair of swallows built a ( ) under the roof of our shop.",
+   "ans": "nest",
+   "ch": [
+    "nest",
+    "nephew",
+    "nightmare",
+    "nursery"
+   ],
+   "ja": "つがいのツバメが私たちの店の屋根の下に巣を作った。"
+  }
+ },
+ "nightmare|n": {
+  "ja": "悪夢",
+  "ex": {
+   "en": "Getting lost in a foreign city without a phone was a real ( ).",
+   "ans": "nightmare",
+   "ch": [
+    "nightmare",
+    "nursery",
+    "nest",
+    "orbit"
+   ],
+   "ja": "電話を持たずに外国の街で迷子になったのは、まさに悪夢だった。"
+  }
+ },
+ "nursery|n": {
+  "ja": "保育所",
+  "note": "nursery school「保育園」",
+  "ex": {
+   "en": "She drops her two-year-old son off at the ( ) before going to work.",
+   "ans": "nursery",
+   "ch": [
+    "nursery",
+    "nightmare",
+    "nest",
+    "orbit"
+   ],
+   "ja": "彼女は出勤前に2歳の息子を保育所に預ける。"
+  }
+ },
+ "orbit|n": {
+  "ja": "軌道",
+  "note": "動詞「周回する」も",
+  "ex": {
+   "en": "The Moon takes about 27 days to complete one ( ) around the Earth.",
+   "ans": "orbit",
+   "ch": [
+    "orbit",
+    "passage",
+    "pastime",
+    "pile"
+   ],
+   "ja": "月は約27日かけて地球の周りを1周する。"
+  }
+ },
+ "passage|n": {
+  "ja": "通路・一節",
+  "ex": {
+   "en": "A narrow ( ) led from the kitchen to the garden behind the house.",
+   "ans": "passage",
+   "ch": [
+    "passage",
+    "pastime",
+    "pedestrian",
+    "pile"
+   ],
+   "ja": "台所から家の裏庭へと細い通路が続いていた。"
+  }
+ },
+ "passer-by|n": {
+  "ja": "通行人",
+  "note": "複数形は passers-by",
+  "ex": {
+   "en": "A kind ( ) helped the old woman pick up the oranges she had dropped.",
+   "ans": "passer-by",
+   "ch": [
+    "passer-by",
+    "pastime",
+    "passage",
+    "pile"
+   ],
+   "ja": "親切な通行人が、おばあさんが落としたオレンジを拾うのを手伝った。"
+  }
+ },
+ "pastime|n": {
+  "ja": "気晴らし・娯楽",
+  "note": "= hobby",
+  "ex": {
+   "en": "Fishing is my grandfather's favorite ( ) on weekends.",
+   "ans": "pastime",
+   "ch": [
+    "pastime",
+    "passage",
+    "pedestrian",
+    "pole"
+   ],
+   "ja": "釣りは祖父のお気に入りの週末の楽しみだ。"
+  }
+ },
+ "pedestrian|n": {
+  "ja": "歩行者",
+  "ex": {
+   "en": "This shopping street is closed to cars on Sundays, so only ( ) can use it.",
+   "ans": "pedestrians",
+   "ch": [
+    "pedestrians",
+    "pastimes",
+    "passages",
+    "piles"
+   ],
+   "ja": "この商店街は日曜日は車両通行止めなので、歩行者しか通れない。"
+  }
+ },
+ "pile|n": {
+  "ja": "積み重ね・山",
+  "note": "a pile of ~「山積みの～」",
+  "ex": {
+   "en": "There was a ( ) of dirty dishes in the kitchen sink.",
+   "ans": "pile",
+   "ch": [
+    "pile",
+    "pity",
+    "pole",
+    "poetry"
+   ],
+   "ja": "台所の流しには汚れた皿が山積みになっていた。"
+  }
+ },
+ "pity|n": {
+  "ja": "哀れみ・残念なこと",
+  "note": "It's a pity that ~「～は残念だ」",
+  "ex": {
+   "en": "I felt ( ) for the puppy left alone in the cold rain.",
+   "ans": "pity",
+   "ch": [
+    "pity",
+    "poetry",
+    "pole",
+    "pile"
+   ],
+   "ja": "冷たい雨の中ひとり置き去りにされた子犬をかわいそうに思った。"
+  }
+ },
+ "poetry|n": {
+  "ja": "詩",
+  "note": "poem 個々の詩／poet 詩人",
+  "ex": {
+   "en": "She writes ( ) about nature and the changing seasons.",
+   "ans": "poetry",
+   "ch": [
+    "poetry",
+    "pity",
+    "pole",
+    "reptile"
+   ],
+   "ja": "彼女は自然や移り変わる季節についての詩を書く。"
+  }
+ },
+ "pole|n": {
+  "ja": "棒・極",
+  "note": "the North Pole「北極」",
+  "ex": {
+   "en": "The workers put up a tall ( ) to hang the national flag.",
+   "ans": "pole",
+   "ch": [
+    "pole",
+    "pile",
+    "pity",
+    "poetry"
+   ],
+   "ja": "作業員たちは国旗を掲げるための高いポールを立てた。"
+  }
+ },
+ "psychology|n": {
+  "ja": "心理学",
+  "note": "psychologist(名)心理学者",
+  "ex": {
+   "en": "He studied child ( ) to understand how young people learn and grow.",
+   "ans": "psychology",
+   "ch": [
+    "psychology",
+    "poetry",
+    "republic",
+    "reunion"
+   ],
+   "ja": "彼は若者がどう学び成長するかを理解するため児童心理学を学んだ。"
+  }
+ },
+ "reptile|n": {
+  "ja": "爬虫類",
+  "ex": {
+   "en": "Snakes, lizards, and turtles are all ( ) with dry, scaly skin.",
+   "ans": "reptiles",
+   "ch": [
+    "reptiles",
+    "republics",
+    "reunions",
+    "rows"
+   ],
+   "ja": "ヘビ、トカゲ、カメはみな乾いたうろこ状の皮膚を持つ爬虫類だ。"
+  }
+ },
+ "republic|n": {
+  "ja": "共和国",
+  "ex": {
+   "en": "France became a ( ) after the king lost his power.",
+   "ans": "republic",
+   "ch": [
+    "republic",
+    "reptile",
+    "reunion",
+    "rumor"
+   ],
+   "ja": "国王が権力を失った後、フランスは共和国になった。"
+  }
+ },
+ "reunion|n": {
+  "ja": "同窓会・再会",
+  "ex": {
+   "en": "The two brothers had an emotional ( ) at the airport after twenty years apart.",
+   "ans": "reunion",
+   "ch": [
+    "reunion",
+    "republic",
+    "rumor",
+    "row"
+   ],
+   "ja": "20年間離れていた兄弟は空港で感動の再会を果たした。"
+  }
+ },
+ "row|n": {
+  "ja": "列",
+  "note": "in a row「連続して」",
+  "ex": {
+   "en": "We planted a ( ) of sunflowers along the fence in our school garden.",
+   "ans": "row",
+   "ch": [
+    "row",
+    "rumor",
+    "reunion",
+    "republic"
+   ],
+   "ja": "私たちは学校の庭のフェンス沿いにヒマワリを1列に植えた。"
+  }
+ },
+ "rumor|n": {
+  "ja": "うわさ",
+  "note": "Rumor has it that ~「うわさでは～」",
+  "ex": {
+   "en": "There is a ( ) that our math teacher is getting married.",
+   "ans": "rumor",
+   "ch": [
+    "rumor",
+    "row",
+    "reunion",
+    "scholar"
+   ],
+   "ja": "数学の先生が結婚するといううわさがある。"
+  }
+ },
+ "scenery|n": {
+  "ja": "風景",
+  "note": "不可算。scene は可算",
+  "ex": {
+   "en": "We enjoyed the beautiful mountain ( ) from the train window.",
+   "ans": "scenery",
+   "ch": [
+    "scenery",
+    "scholar",
+    "scissors",
+    "sculpture"
+   ],
+   "ja": "私たちは電車の窓から美しい山の景色を楽しんだ。"
+  }
+ },
+ "scholar|n": {
+  "ja": "学者",
+  "note": "scholarship(名)奨学金",
+  "ex": {
+   "en": "The famous ( ) spent forty years studying ancient Chinese texts.",
+   "ans": "scholar",
+   "ch": [
+    "scholar",
+    "scenery",
+    "sculpture",
+    "semester"
+   ],
+   "ja": "その有名な学者は古代中国の文献の研究に40年を費やした。"
+  }
+ },
+ "scissors|n": {
+  "ja": "はさみ",
+  "note": "a pair of scissors「はさみ1丁」",
+  "ex": {
+   "en": "Could you pass me the ( )? I need to cut this paper.",
+   "ans": "scissors",
+   "ch": [
+    "scissors",
+    "shades",
+    "shadows",
+    "statues"
+   ],
+   "ja": "はさみを取ってくれる？この紙を切りたいんだ。"
+  }
+ },
+ "sculpture|n": {
+  "ja": "彫刻",
+  "note": "sculptor(名)彫刻家",
+  "ex": {
+   "en": "The artist created a huge ( ) out of recycled bicycle parts.",
+   "ans": "sculpture",
+   "ch": [
+    "sculpture",
+    "scholar",
+    "semester",
+    "session"
+   ],
+   "ja": "その芸術家はリサイクルした自転車の部品で巨大な彫刻を作った。"
+  }
+ },
+ "semester|n": {
+  "ja": "学期",
+  "note": "2学期制の学期",
+  "ex": {
+   "en": "Exchange students usually stay for one ( ) and then return home.",
+   "ans": "semester",
+   "ch": [
+    "semester",
+    "session",
+    "shade",
+    "soul"
+   ],
+   "ja": "交換留学生はたいてい1学期滞在してから帰国する。"
+  }
+ },
+ "session|n": {
+  "ja": "会合・集まり・会期",
+  "note": "in session「開会中で」",
+  "ex": {
+   "en": "The training ( ) lasts two hours and includes a short break.",
+   "ans": "session",
+   "ch": [
+    "session",
+    "shade",
+    "shame",
+    "soul"
+   ],
+   "ja": "その研修会は2時間で、短い休憩が含まれる。"
+  }
+ },
+ "shade|n": {
+  "ja": "日陰",
+  "note": "shadow は形のある「影」",
+  "ex": {
+   "en": "These plants grow well in ( ), so put them on the north side of the house.",
+   "ans": "shade",
+   "ch": [
+    "shade",
+    "shame",
+    "slave",
+    "sweat"
+   ],
+   "ja": "これらの植物は日陰でよく育つので、家の北側に置きなさい。"
+  }
+ },
+ "shadow|n": {
+  "ja": "影",
+  "note": "shade は「日陰」",
+  "ex": {
+   "en": "The little girl was scared of her own ( ) on the wall at night.",
+   "ans": "shadow",
+   "ch": [
+    "shadow",
+    "statue",
+    "stem",
+    "stream"
+   ],
+   "ja": "その小さな女の子は、夜、壁に映る自分の影を怖がった。"
+  }
+ },
+ "shame|n": {
+  "ja": "恥・残念なこと",
+  "note": "What a shame!「なんて残念な」",
+  "ex": {
+   "en": "It is no ( ) to ask for help when you don't understand something.",
+   "ans": "shame",
+   "ch": [
+    "shame",
+    "shade",
+    "sweat",
+    "sum"
+   ],
+   "ja": "わからないことがあるときに助けを求めるのは少しも恥ではない。"
+  }
+ },
+ "skyscraper|n": {
+  "ja": "超高層ビル",
+  "ex": {
+   "en": "From the top of the ( ), we could see the whole city.",
+   "ans": "skyscraper",
+   "ch": [
+    "skyscraper",
+    "slave",
+    "stem",
+    "stream"
+   ],
+   "ja": "超高層ビルの最上階から、街全体が見渡せた。"
+  }
+ },
+ "slave|n": {
+  "ja": "奴隷",
+  "note": "slavery(名)奴隷制度",
+  "ex": {
+   "en": "Abraham Lincoln worked to free the ( ) in the United States.",
+   "ans": "slaves",
+   "ch": [
+    "slaves",
+    "statues",
+    "stems",
+    "streams"
+   ],
+   "ja": "エイブラハム・リンカーンはアメリカの奴隷を解放するために尽力した。"
+  }
+ },
+ "soul|n": {
+  "ja": "魂",
+  "note": "heart and soul「全身全霊で」",
+  "ex": {
+   "en": "The singer put her heart and ( ) into every song she performed.",
+   "ans": "soul",
+   "ch": [
+    "soul",
+    "sum",
+    "stem",
+    "sword"
+   ],
+   "ja": "その歌手は歌うすべての曲に全身全霊を込めた。"
+  }
+ },
+ "spirit|n": {
+  "ja": "精神・気力",
+  "note": "in high spirits「上機嫌で」",
+  "ex": {
+   "en": "The team showed a strong fighting ( ) even when they were losing.",
+   "ans": "spirit",
+   "ch": [
+    "spirit",
+    "square",
+    "stem",
+    "sum"
+   ],
+   "ja": "そのチームは負けているときでも強い闘志を見せた。"
+  }
+ },
+ "square|n": {
+  "ja": "広場",
+  "note": "「正方形」の意も",
+  "ex": {
+   "en": "Every Sunday, farmers sell fresh vegetables at a market in the main ( ).",
+   "ans": "square",
+   "ch": [
+    "square",
+    "spirit",
+    "stem",
+    "sum"
+   ],
+   "ja": "毎週日曜日、農家の人たちが中央広場の市場で新鮮な野菜を売っている。"
+  }
+ },
+ "stationery|n": {
+  "ja": "文房具",
+  "note": "stationary「静止した」と区別",
+  "ex": {
+   "en": "Please keep your ( ) neatly in your desk drawer.",
+   "ans": "stationery",
+   "ch": [
+    "stationery",
+    "statue",
+    "stem",
+    "sweat"
+   ],
+   "ja": "文房具は机の引き出しにきちんとしまっておいてください。"
+  }
+ },
+ "statue|n": {
+  "ja": "像",
+  "note": "the Statue of Liberty「自由の女神像」",
+  "ex": {
+   "en": "People often take photos in front of the ( ) of the loyal dog Hachiko in Shibuya.",
+   "ans": "statue",
+   "ch": [
+    "statue",
+    "stationery",
+    "stem",
+    "sweat"
+   ],
+   "ja": "渋谷の忠犬ハチ公の像の前では、よく人々が写真を撮っている。"
+  }
+ },
+ "stem|n": {
+  "ja": "茎",
+  "note": "stem from ~「～から生じる」",
+  "ex": {
+   "en": "Water travels up through the ( ) from the roots to the leaves.",
+   "ans": "stem",
+   "ch": [
+    "stem",
+    "stream",
+    "sum",
+    "sword"
+   ],
+   "ja": "水は茎を通って根から葉へと上っていく。"
+  }
+ },
+ "stream|n": {
+  "ja": "小川・流れ",
+  "ex": {
+   "en": "The children caught small fish in the clear ( ) behind the school.",
+   "ans": "stream",
+   "ch": [
+    "stream",
+    "stem",
+    "sword",
+    "sum"
+   ],
+   "ja": "子どもたちは学校の裏の澄んだ小川で小魚を捕まえた。"
+  }
+ },
+ "sum|n": {
+  "ja": "合計・金額",
+  "note": "sum up「要約する」",
+  "ex": {
+   "en": "In math class, we learned that the ( ) of 25 and 17 is 42.",
+   "ans": "sum",
+   "ch": [
+    "sum",
+    "sword",
+    "thumb",
+    "tale"
+   ],
+   "ja": "算数の授業で、25と17の和は42だと習った。"
+  }
+ },
+ "surgeon|n": {
+  "ja": "外科医",
+  "note": "surgery(名)手術",
+  "ex": {
+   "en": "The ( ) performed a five-hour operation on the patient's heart.",
+   "ans": "surgeon",
+   "ch": [
+    "surgeon",
+    "thief",
+    "sword",
+    "tale"
+   ],
+   "ja": "その外科医は患者の心臓に5時間の手術を行った。"
+  }
+ },
+ "sweat|n": {
+  "ja": "汗",
+  "note": "動詞「汗をかく」も",
+  "ex": {
+   "en": "Humans cool their bodies by producing ( ) on hot days.",
+   "ans": "sweat",
+   "ch": [
+    "sweat",
+    "shame",
+    "soul",
+    "stem"
+   ],
+   "ja": "人間は暑い日に汗を出して体を冷やす。"
+  }
+ },
+ "sword|n": {
+  "ja": "剣",
+  "ex": {
+   "en": "In the play, the hero raised his ( ) and fought the dragon.",
+   "ans": "sword",
+   "ch": [
+    "sword",
+    "stem",
+    "thumb",
+    "tale"
+   ],
+   "ja": "劇の中で、主人公は剣を振り上げて竜と戦った。"
+  }
+ },
+ "tale|n": {
+  "ja": "物語",
+  "note": "fairy tale「おとぎ話」",
+  "ex": {
+   "en": "Many children around the world know the ( ) of Cinderella.",
+   "ans": "tale",
+   "ch": [
+    "tale",
+    "thief",
+    "thumb",
+    "track"
+   ],
+   "ja": "世界中の多くの子どもがシンデレラの物語を知っている。"
+  }
+ },
+ "thief|n": {
+  "ja": "泥棒",
+  "note": "複数形 thieves／theft「窃盗」",
+  "ex": {
+   "en": "The security camera caught the ( ) as he climbed over the fence at midnight.",
+   "ans": "thief",
+   "ch": [
+    "thief",
+    "thumb",
+    "tale",
+    "tune"
+   ],
+   "ja": "真夜中にフェンスを乗り越える泥棒の姿を防犯カメラがとらえた。"
+  }
+ },
+ "thumb|n": {
+  "ja": "親指",
+  "ex": {
+   "en": "I accidentally hit my ( ) with a hammer while fixing the chair.",
+   "ans": "thumb",
+   "ch": [
+    "thumb",
+    "tale",
+    "thief",
+    "tune"
+   ],
+   "ja": "いすを直しているとき、うっかり金づちで親指を打ってしまった。"
+  }
+ },
+ "track|n": {
+  "ja": "足跡・小道",
+  "note": "keep track of ~「～を把握しておく」",
+  "ex": {
+   "en": "We followed the deer's ( ) in the snow.",
+   "ans": "tracks",
+   "ch": [
+    "tracks",
+    "tunes",
+    "tales",
+    "thieves"
+   ],
+   "ja": "私たちは雪の上のシカの足跡をたどった。"
+  }
+ },
+ "tragedy|n": {
+  "ja": "悲劇",
+  "note": "tragic(形)悲劇的な",
+  "ex": {
+   "en": "Romeo and Juliet is a famous ( ) written by Shakespeare.",
+   "ans": "tragedy",
+   "ch": [
+    "tragedy",
+    "treasure",
+    "trousers",
+    "union"
+   ],
+   "ja": "『ロミオとジュリエット』はシェークスピアが書いた有名な悲劇だ。"
+  }
+ },
+ "treasure|n": {
+  "ja": "宝物",
+  "ex": {
+   "en": "The pirates buried their ( ) on a small island.",
+   "ans": "treasure",
+   "ch": [
+    "treasure",
+    "tragedy",
+    "tune",
+    "union"
+   ],
+   "ja": "海賊たちは小さな島に宝を埋めた。"
+  }
+ },
+ "trousers|n": {
+  "ja": "ズボン",
+  "note": "a pair of trousers「ズボン1本」",
+  "ex": {
+   "en": "He spilled coffee on his new ( ) on the way to work.",
+   "ans": "trousers",
+   "ch": [
+    "trousers",
+    "scissors",
+    "tracks",
+    "tunes"
+   ],
+   "ja": "彼は通勤途中に新しいズボンにコーヒーをこぼした。"
+  }
+ },
+ "tune|n": {
+  "ja": "曲・旋律",
+  "note": "in tune「音程が合って」",
+  "ex": {
+   "en": "She hummed a cheerful ( ) while cooking dinner.",
+   "ans": "tune",
+   "ch": [
+    "tune",
+    "union",
+    "vision",
+    "wheel"
+   ],
+   "ja": "彼女は夕食を作りながら陽気な曲を口ずさんだ。"
+  }
+ },
+ "union|n": {
+  "ja": "結合・組合",
+  "note": "labor union「労働組合」",
+  "ex": {
+   "en": "Their marriage was a happy ( ) of two very different families.",
+   "ans": "union",
+   "ch": [
+    "union",
+    "vision",
+    "tune",
+    "voyage"
+   ],
+   "ja": "彼らの結婚は、まったく異なる2つの家族の幸せな結びつきだった。"
+  }
+ },
+ "viewpoint|n": {
+  "ja": "観点",
+  "note": "= point of view",
+  "ex": {
+   "en": "Traveling abroad gave me a completely new ( ) on my own culture.",
+   "ans": "viewpoint",
+   "ch": [
+    "viewpoint",
+    "voyage",
+    "volcano",
+    "warehouse"
+   ],
+   "ja": "海外旅行によって、自国の文化をまったく新しい観点から見られるようになった。"
+  }
+ },
+ "vision|n": {
+  "ja": "視力・展望",
+  "ex": {
+   "en": "The eye doctor tested my ( ) and said I need glasses.",
+   "ans": "vision",
+   "ch": [
+    "vision",
+    "volcano",
+    "voyage",
+    "wheel"
+   ],
+   "ja": "眼科医は私の視力を検査し、眼鏡が必要だと言った。"
+  }
+ },
+ "volcano|n": {
+  "ja": "火山",
+  "note": "volcanic(形)火山の",
+  "ex": {
+   "en": "The ( ) erupted, sending ash high into the sky.",
+   "ans": "volcano",
+   "ch": [
+    "volcano",
+    "voyage",
+    "warehouse",
+    "wheel"
+   ],
+   "ja": "火山が噴火し、灰を空高く噴き上げた。"
+  }
+ },
+ "voyage|n": {
+  "ja": "航海",
+  "ex": {
+   "en": "The ship's first ( ) across the Pacific took three weeks.",
+   "ans": "voyage",
+   "ch": [
+    "voyage",
+    "volcano",
+    "wheat",
+    "wisdom"
+   ],
+   "ja": "その船の最初の太平洋横断の航海は3週間かかった。"
+  }
+ },
+ "warehouse|n": {
+  "ja": "倉庫",
+  "ex": {
+   "en": "The online store keeps its products in a huge ( ) near the port.",
+   "ans": "warehouse",
+   "ch": [
+    "warehouse",
+    "wheat",
+    "wheel",
+    "wisdom"
+   ],
+   "ja": "そのネット通販店は港近くの巨大な倉庫に商品を保管している。"
+  }
+ },
+ "wheat|n": {
+  "ja": "小麦",
+  "ex": {
+   "en": "Flour for bread is made by grinding ( ).",
+   "ans": "wheat",
+   "ch": [
+    "wheat",
+    "wheel",
+    "wisdom",
+    "voyage"
+   ],
+   "ja": "パン用の小麦粉は小麦をひいて作られる。"
+  }
+ },
+ "wheel|n": {
+  "ja": "車輪",
+  "ex": {
+   "en": "The bicycle's front ( ) was bent after the accident.",
+   "ans": "wheel",
+   "ch": [
+    "wheel",
+    "wheat",
+    "wisdom",
+    "volcano"
+   ],
+   "ja": "事故の後、自転車の前輪が曲がっていた。"
+  }
+ },
+ "wisdom|n": {
+  "ja": "知恵",
+  "note": "wise(形)賢い",
+  "ex": {
+   "en": "My grandmother's ( ) comes from many years of hard experience.",
+   "ans": "wisdom",
+   "ch": [
+    "wisdom",
+    "wheat",
+    "wheel",
+    "warehouse"
+   ],
+   "ja": "祖母の知恵は長年の苦労の経験から来ている。"
+  }
+ },
+ "academic|adj": {
+  "ja": "学問の・学業の",
+  "note": "academy(名)学院",
+  "ex": {
+   "en": "Her ( ) performance improved after she joined the study group.",
+   "ans": "academic",
+   "ch": [
+    "academic",
+    "accessible",
+    "affordable",
+    "agricultural"
+   ],
+   "ja": "勉強会に参加してから、彼女の学業成績は上がった。"
+  }
+ },
+ "accessible|adj": {
+  "ja": "利用しやすい",
+  "note": "be accessible to ~「～が利用できる」",
+  "ex": {
+   "en": "The new museum is fully ( ) to people who use wheelchairs.",
+   "ans": "accessible",
+   "ch": [
+    "accessible",
+    "agricultural",
+    "annual",
+    "artificial"
+   ],
+   "ja": "新しい博物館は車いすの人でも完全に利用できる。"
+  }
+ },
+ "accurate|adj": {
+  "ja": "正確な",
+  "note": "accuracy(名)正確さ",
+  "ex": {
+   "en": "Weather forecasts have become more ( ) thanks to better computers.",
+   "ans": "accurate",
+   "ch": [
+    "accurate",
+    "aware",
+    "brief",
+    "capable"
+   ],
+   "ja": "性能の良いコンピューターのおかげで天気予報はより正確になった。"
+  }
+ },
+ "additional|adj": {
+  "ja": "追加の",
+  "note": "addition(名)追加",
+  "ex": {
+   "en": "Passengers must pay an ( ) fee for heavy luggage.",
+   "ans": "additional",
+   "ch": [
+    "additional",
+    "artificial",
+    "agricultural",
+    "accurate"
+   ],
+   "ja": "乗客は重い荷物に対して追加料金を払わなければならない。"
+  }
+ },
+ "affordable|adj": {
+  "ja": "手頃な価格の",
+  "note": "afford to do「～する余裕がある」",
+  "ex": {
+   "en": "The shop sells stylish clothes at ( ) prices for students.",
+   "ans": "affordable",
+   "ch": [
+    "affordable",
+    "agricultural",
+    "artificial",
+    "aware"
+   ],
+   "ja": "その店はおしゃれな服を学生向けの手頃な値段で売っている。"
+  }
+ },
+ "agricultural|adj": {
+  "ja": "農業の",
+  "note": "agriculture(名)農業",
+  "ex": {
+   "en": "Japan imports many ( ) products such as wheat and soybeans.",
+   "ans": "agricultural",
+   "ch": [
+    "agricultural",
+    "academic",
+    "accessible",
+    "aware"
+   ],
+   "ja": "日本は小麦や大豆など多くの農産物を輸入している。"
+  }
+ },
+ "alternative|adj": {
+  "ja": "代わりの",
+  "note": "名詞「代案・選択肢」も",
+  "ex": {
+   "en": "Solar and wind power are ( ) energy sources to oil and coal.",
+   "ans": "alternative",
+   "ch": [
+    "alternative",
+    "annual",
+    "aware",
+    "brief"
+   ],
+   "ja": "太陽光と風力は石油や石炭に代わるエネルギー源だ。"
+  }
+ },
+ "annual|adj": {
+  "ja": "年1回の・毎年の",
+  "note": "annually(副)毎年",
+  "ex": {
+   "en": "The school holds its ( ) sports festival every October.",
+   "ans": "annual",
+   "ch": [
+    "annual",
+    "aware",
+    "capable",
+    "complex"
+   ],
+   "ja": "その学校は毎年10月に恒例の体育祭を開く。"
+  }
+ },
+ "apparently|adv": {
+  "ja": "どうやら～らしい",
+  "note": "apparent(形)明らかな",
+  "ex": {
+   "en": "The concert was ( ) canceled because the singer caught a cold.",
+   "ans": "apparently",
+   "ch": [
+    "apparently",
+    "approximately",
+    "consequently",
+    "furthermore"
+   ],
+   "ja": "歌手が風邪をひいたため、どうやらコンサートは中止になったらしい。"
+  }
+ },
+ "appropriate|adj": {
+  "ja": "適切な",
+  "note": "be appropriate for ~「～にふさわしい」",
+  "ex": {
+   "en": "Jeans are not ( ) clothing for a job interview.",
+   "ans": "appropriate",
+   "ch": [
+    "appropriate",
+    "artificial",
+    "annual",
+    "agricultural"
+   ],
+   "ja": "ジーンズは就職面接にふさわしい服装ではない。"
+  }
+ },
+ "approximately|adv": {
+  "ja": "およそ",
+  "note": "= about / roughly",
+  "ex": {
+   "en": "The new bridge over the river is ( ) two kilometers long.",
+   "ans": "approximately",
+   "ch": [
+    "approximately",
+    "apparently",
+    "currently",
+    "dramatically"
+   ],
+   "ja": "川に架かる新しい橋はおよそ2キロメートルの長さだ。"
+  }
+ },
+ "artificial|adj": {
+  "ja": "人工の",
+  "note": "artificial intelligence「人工知能」",
+  "ex": {
+   "en": "This lake is not natural; it is an ( ) lake made for storing water.",
+   "ans": "artificial",
+   "ch": [
+    "artificial",
+    "additional",
+    "annual",
+    "aware"
+   ],
+   "ja": "この湖は天然ではなく、水をためるために造られた人工湖だ。"
+  }
+ },
+ "aware|adj": {
+  "ja": "気づいて",
+  "note": "be aware of ~「～に気づいている」",
+  "ex": {
+   "en": "Many people are not ( ) of how much sugar is in soft drinks.",
+   "ans": "aware",
+   "ch": [
+    "aware",
+    "capable",
+    "brief",
+    "beneficial"
+   ],
+   "ja": "多くの人は清涼飲料水にどれほど砂糖が入っているか気づいていない。"
+  }
+ },
+ "beneficial|adj": {
+  "ja": "有益な",
+  "note": "benefit(名)利益(動)利益を得る",
+  "ex": {
+   "en": "Regular exercise is ( ) to both your body and mind.",
+   "ans": "beneficial",
+   "ch": [
+    "beneficial",
+    "brief",
+    "challenging",
+    "commercial"
+   ],
+   "ja": "定期的な運動は心身の両方に有益だ。"
+  }
+ },
+ "brief|adj": {
+  "ja": "短い・簡潔な",
+  "note": "in brief「要するに」",
+  "ex": {
+   "en": "The principal gave a ( ) speech, so the ceremony ended early.",
+   "ans": "brief",
+   "ch": [
+    "brief",
+    "complex",
+    "constant",
+    "critical"
+   ],
+   "ja": "校長の話が短かったので、式は早く終わった。"
+  }
+ },
+ "capable|adj": {
+  "ja": "能力がある",
+  "note": "be capable of ~ing「～する能力がある」",
+  "ex": {
+   "en": "Young children are ( ) of learning two languages at the same time.",
+   "ans": "capable",
+   "ch": [
+    "capable",
+    "aware",
+    "competitive",
+    "current"
+   ],
+   "ja": "幼い子どもは2つの言語を同時に習得することができる。"
+  }
+ },
+ "challenging|adj": {
+  "ja": "やりがいのある・難しい",
+  "ex": {
+   "en": "Climbing Mt. Fuji was ( ) but worth the effort.",
+   "ans": "challenging",
+   "ch": [
+    "challenging",
+    "commercial",
+    "constant",
+    "current"
+   ],
+   "ja": "富士山に登るのは大変だったが、努力するだけの価値があった。"
+  }
+ },
+ "commercial|adj": {
+  "ja": "商業の",
+  "note": "名詞「（テレビの）CM」も",
+  "ex": {
+   "en": "This area used to be farmland, but now it is a busy ( ) district.",
+   "ans": "commercial",
+   "ch": [
+    "commercial",
+    "challenging",
+    "complicated",
+    "constant"
+   ],
+   "ja": "この地域はかつて農地だったが、今はにぎやかな商業地区だ。"
+  }
+ },
+ "competitive|adj": {
+  "ja": "競争の激しい",
+  "note": "competition(名)競争",
+  "ex": {
+   "en": "It is very ( ) to get into that popular university.",
+   "ans": "competitive",
+   "ch": [
+    "competitive",
+    "commercial",
+    "current",
+    "domestic"
+   ],
+   "ja": "あの人気大学に入るのはとても競争が激しい。"
+  }
+ },
+ "complex|adj": {
+  "ja": "複雑な",
+  "note": "名詞「複合施設」も",
+  "ex": {
+   "en": "The human brain is an extremely ( ) organ.",
+   "ans": "complex",
+   "ch": [
+    "complex",
+    "current",
+    "due",
+    "domestic"
+   ],
+   "ja": "人間の脳は非常に複雑な器官だ。"
+  }
+ },
+ "complicated|adj": {
+  "ja": "複雑な・ややこしい",
+  "ex": {
+   "en": "The instructions for this game are so ( ) that nobody understands them.",
+   "ans": "complicated",
+   "ch": [
+    "complicated",
+    "disabled",
+    "domestic",
+    "economic"
+   ],
+   "ja": "このゲームの説明はとても複雑で、誰も理解できない。"
+  }
+ },
+ "consequently|adv": {
+  "ja": "その結果",
+  "note": "= as a result",
+  "ex": {
+   "en": "He missed the last train; ( ), he had to take a taxi home.",
+   "ans": "consequently",
+   "ch": [
+    "consequently",
+    "approximately",
+    "currently",
+    "dramatically"
+   ],
+   "ja": "彼は終電に乗り遅れ、その結果タクシーで帰宅しなければならなかった。"
+  }
+ },
+ "constant|adj": {
+  "ja": "絶え間ない",
+  "note": "constantly(副)絶えず",
+  "ex": {
+   "en": "The patient needs ( ) care, so a nurse stays with him all day.",
+   "ans": "constant",
+   "ch": [
+    "constant",
+    "current",
+    "due",
+    "brief"
+   ],
+   "ja": "その患者は絶え間ない看護を必要とするので、看護師が一日中付き添っている。"
+  }
+ },
+ "critical|adj": {
+  "ja": "重大な・批判的な",
+  "note": "criticize(動)批判する",
+  "ex": {
+   "en": "Getting enough sleep is ( ) for students preparing for exams.",
+   "ans": "critical",
+   "ch": [
+    "critical",
+    "current",
+    "domestic",
+    "due"
+   ],
+   "ja": "試験準備中の生徒にとって十分な睡眠をとることは極めて重要だ。"
+  }
+ },
+ "current|adj": {
+  "ja": "現在の",
+  "note": "名詞「流れ・海流」も",
+  "ex": {
+   "en": "Could you tell me the ( ) population of Tokyo?",
+   "ans": "current",
+   "ch": [
+    "current",
+    "eco-friendly",
+    "elderly",
+    "disabled"
+   ],
+   "ja": "東京の現在の人口を教えていただけますか。"
+  }
+ },
+ "currently|adv": {
+  "ja": "現在",
+  "ex": {
+   "en": "My brother is ( ) studying abroad in Canada.",
+   "ans": "currently",
+   "ch": [
+    "currently",
+    "consequently",
+    "approximately",
+    "furthermore"
+   ],
+   "ja": "兄は現在カナダに留学中だ。"
+  }
+ },
+ "disabled|adj": {
+  "ja": "障害のある",
+  "note": "disability(名)障害",
+  "ex": {
+   "en": "The athlete became ( ) after a car accident but later won a Paralympic medal.",
+   "ans": "disabled",
+   "ch": [
+    "disabled",
+    "domestic",
+    "economic",
+    "extinct"
+   ],
+   "ja": "その選手は交通事故で障害を負ったが、後にパラリンピックでメダルを獲得した。"
+  }
+ },
+ "domestic|adj": {
+  "ja": "家庭の・国内の",
+  "note": "対義語 foreign / international",
+  "ex": {
+   "en": "The airline offers both ( ) and international flights.",
+   "ans": "domestic",
+   "ch": [
+    "domestic",
+    "disabled",
+    "eco-friendly",
+    "extinct"
+   ],
+   "ja": "その航空会社は国内線と国際線の両方を運航している。"
+  }
+ },
+ "dramatically|adv": {
+  "ja": "劇的に",
+  "note": "dramatic(形)劇的な",
+  "ex": {
+   "en": "The number of foreign visitors has increased ( ) over the past ten years.",
+   "ans": "dramatically",
+   "ch": [
+    "dramatically",
+    "currently",
+    "apparently",
+    "consequently"
+   ],
+   "ja": "過去10年で外国人訪問者の数は劇的に増えた。"
+  }
+ },
+ "due|adj": {
+  "ja": "期限の・予定の",
+  "note": "due to ~「～が原因で」",
+  "ex": {
+   "en": "The library book is ( ) next Monday, so don't forget to return it.",
+   "ans": "due",
+   "ch": [
+    "due",
+    "extinct",
+    "female",
+    "firm"
+   ],
+   "ja": "図書館の本は来週月曜日が返却期限なので、返すのを忘れないで。"
+  }
+ },
+ "eco-friendly|adj": {
+  "ja": "環境に優しい",
+  "note": "= environmentally friendly",
+  "ex": {
+   "en": "Many shoppers now choose ( ) bags made from recycled materials.",
+   "ans": "eco-friendly",
+   "ch": [
+    "eco-friendly",
+    "elderly",
+    "disabled",
+    "extinct"
+   ],
+   "ja": "今では多くの買い物客がリサイクル素材で作られた環境に優しい袋を選ぶ。"
+  }
+ },
+ "economic|adj": {
+  "ja": "経済の",
+  "note": "economical は「節約になる」",
+  "ex": {
+   "en": "The country is facing serious ( ) problems because of falling exports.",
+   "ans": "economic",
+   "ch": [
+    "economic",
+    "emotional",
+    "electronic",
+    "endangered"
+   ],
+   "ja": "輸出の減少により、その国は深刻な経済問題に直面している。"
+  }
+ },
+ "effective|adj": {
+  "ja": "効果的な",
+  "note": "effect(名)効果",
+  "ex": {
+   "en": "Wearing a mask is an ( ) way to prevent catching a cold.",
+   "ans": "effective",
+   "ch": [
+    "effective",
+    "elderly",
+    "extinct",
+    "emotional"
+   ],
+   "ja": "マスクの着用は風邪の予防に効果的な方法だ。"
+  }
+ },
+ "effectively|adv": {
+  "ja": "効果的に",
+  "ex": {
+   "en": "She used her time ( ) and finished all her homework before dinner.",
+   "ans": "effectively",
+   "ch": [
+    "effectively",
+    "approximately",
+    "currently",
+    "apparently"
+   ],
+   "ja": "彼女は時間を有効に使い、夕食前に宿題をすべて終えた。"
+  }
+ },
+ "efficient|adj": {
+  "ja": "効率的な",
+  "note": "efficiency(名)効率",
+  "ex": {
+   "en": "LED lights are more ( ) than old light bulbs because they use less electricity.",
+   "ans": "efficient",
+   "ch": [
+    "efficient",
+    "elderly",
+    "extinct",
+    "female"
+   ],
+   "ja": "LED照明は電気をあまり使わないので、古い電球より効率的だ。"
+  }
+ },
+ "elderly|adj": {
+  "ja": "年配の",
+  "note": "the elderly「高齢者」",
+  "ex": {
+   "en": "Young volunteers visit ( ) people living alone in the neighborhood.",
+   "ans": "elderly",
+   "ch": [
+    "elderly",
+    "extinct",
+    "female",
+    "eco-friendly"
+   ],
+   "ja": "若いボランティアが近所で1人暮らしをするお年寄りを訪問している。"
+  }
+ },
+ "electronic|adj": {
+  "ja": "電子の",
+  "note": "electric「電気で動く」と区別",
+  "ex": {
+   "en": "Please turn off all ( ) devices during the flight.",
+   "ans": "electronic",
+   "ch": [
+    "electronic",
+    "emotional",
+    "endangered",
+    "extinct"
+   ],
+   "ja": "飛行中はすべての電子機器の電源を切ってください。"
+  }
+ },
+ "emotional|adj": {
+  "ja": "感情の・感情的な",
+  "note": "emotion(名)感情",
+  "ex": {
+   "en": "She became very ( ) when she said goodbye to her classmates.",
+   "ans": "emotional",
+   "ch": [
+    "emotional",
+    "electronic",
+    "endangered",
+    "enormous"
+   ],
+   "ja": "クラスメートに別れを告げるとき、彼女はとても感情が高ぶった。"
+  }
+ },
+ "endangered|adj": {
+  "ja": "絶滅寸前の",
+  "note": "endangered species「絶滅危惧種」",
+  "ex": {
+   "en": "The giant panda was once listed as an ( ) species.",
+   "ans": "endangered",
+   "ch": [
+    "endangered",
+    "elderly",
+    "electronic",
+    "emotional"
+   ],
+   "ja": "ジャイアントパンダはかつて絶滅危惧種に指定されていた。"
+  }
+ },
+ "enormous|adj": {
+  "ja": "巨大な",
+  "note": "= huge",
+  "ex": {
+   "en": "An ( ) whale suddenly jumped out of the water next to our boat.",
+   "ans": "enormous",
+   "ch": [
+    "enormous",
+    "essential",
+    "economic",
+    "electronic"
+   ],
+   "ja": "巨大なクジラが突然私たちのボートのそばで水面から跳び上がった。"
+  }
+ },
+ "essential|adj": {
+  "ja": "不可欠な",
+  "note": "be essential for/to ~",
+  "ex": {
+   "en": "Clean water is ( ) for all living things on Earth.",
+   "ans": "essential",
+   "ch": [
+    "essential",
+    "extinct",
+    "enormous",
+    "extreme"
+   ],
+   "ja": "きれいな水は地球上のすべての生き物にとって不可欠だ。"
+  }
+ },
+ "extinct|adj": {
+  "ja": "絶滅した",
+  "note": "extinction(名)絶滅",
+  "ex": {
+   "en": "The dodo is an ( ) bird that once lived on an island in the Indian Ocean.",
+   "ans": "extinct",
+   "ch": [
+    "extinct",
+    "extreme",
+    "elderly",
+    "emotional"
+   ],
+   "ja": "ドードーはかつてインド洋の島に生息していた絶滅した鳥だ。"
+  }
+ },
+ "extreme|adj": {
+  "ja": "極端な",
+  "note": "extremely(副)極めて",
+  "ex": {
+   "en": "The desert has ( ) temperatures, hot in the day and freezing at night.",
+   "ans": "extreme",
+   "ch": [
+    "extreme",
+    "extinct",
+    "female",
+    "fit"
+   ],
+   "ja": "砂漠の気温は極端で、昼は暑く夜は凍えるほど寒い。"
+  }
+ },
+ "fairly|adv": {
+  "ja": "かなり・公平に",
+  "note": "fair(形)公平な",
+  "ex": {
+   "en": "The test was ( ) easy, so most students passed.",
+   "ans": "fairly",
+   "ch": [
+    "fairly",
+    "frequently",
+    "furthermore",
+    "gradually"
+   ],
+   "ja": "テストはかなり易しかったので、ほとんどの生徒が合格した。"
+  }
+ },
+ "female|adj": {
+  "ja": "女性の・雌の",
+  "note": "対義語 male",
+  "ex": {
+   "en": "Only ( ) mosquitoes bite people and drink blood.",
+   "ans": "female",
+   "ch": [
+    "female",
+    "firm",
+    "fit",
+    "flexible"
+   ],
+   "ja": "人を刺して血を吸うのは雌の蚊だけだ。"
+  }
+ },
+ "financial|adj": {
+  "ja": "財政上の",
+  "note": "finance(名)財政",
+  "ex": {
+   "en": "The company is in ( ) trouble and may close next year.",
+   "ans": "financial",
+   "ch": [
+    "financial",
+    "flexible",
+    "former",
+    "frequent"
+   ],
+   "ja": "その会社は財政難に陥っていて、来年閉鎖するかもしれない。"
+  }
+ },
+ "firm|adj": {
+  "ja": "堅い・断固とした",
+  "note": "名詞「会社」も",
+  "ex": {
+   "en": "The bed was too ( ), so I couldn't sleep well.",
+   "ans": "firm",
+   "ch": [
+    "firm",
+    "female",
+    "former",
+    "frequent"
+   ],
+   "ja": "ベッドが硬すぎて、よく眠れなかった。"
+  }
+ },
+ "fit|adj": {
+  "ja": "ふさわしい・健康な",
+  "note": "be fit for ~「～に適している」／keep fit",
+  "ex": {
+   "en": "This old house is no longer ( ) for people to live in.",
+   "ans": "fit",
+   "ch": [
+    "fit",
+    "former",
+    "frequent",
+    "global"
+   ],
+   "ja": "この古い家はもう人が住むのに適していない。"
+  }
+ },
+ "flexible|adj": {
+  "ja": "柔軟な",
+  "note": "flexibility(名)柔軟性",
+  "ex": {
+   "en": "Our company has ( ) working hours, so I can start at ten.",
+   "ans": "flexible",
+   "ch": [
+    "flexible",
+    "former",
+    "generous",
+    "global"
+   ],
+   "ja": "うちの会社は勤務時間が柔軟なので、10時に始業できる。"
+  }
+ },
+ "former|adj": {
+  "ja": "前の・元の",
+  "note": "the former「前者」⇔ the latter",
+  "ex": {
+   "en": "The ( ) mayor still lives in our town and often visits schools.",
+   "ans": "former",
+   "ch": [
+    "former",
+    "frequent",
+    "grateful",
+    "guilty"
+   ],
+   "ja": "前市長は今も私たちの町に住み、よく学校を訪れる。"
+  }
+ },
+ "frequent|adj": {
+  "ja": "頻繁な",
+  "note": "frequency(名)頻度",
+  "ex": {
+   "en": "There are ( ) buses between the station and the airport.",
+   "ans": "frequent",
+   "ch": [
+    "frequent",
+    "former",
+    "generous",
+    "grateful"
+   ],
+   "ja": "駅と空港の間には頻繁にバスが出ている。"
+  }
+ },
+ "frequently|adv": {
+  "ja": "しばしば",
+  "note": "= often",
+  "ex": {
+   "en": "This word is used ( ) in daily conversation.",
+   "ans": "frequently",
+   "ch": [
+    "frequently",
+    "gradually",
+    "fairly",
+    "furthermore"
+   ],
+   "ja": "この単語は日常会話でしばしば使われる。"
+  }
+ },
+ "furthermore|adv": {
+  "ja": "その上",
+  "note": "= moreover / in addition",
+  "ex": {
+   "en": "The hotel was clean; ( ), the staff were very kind and helpful.",
+   "ans": "furthermore",
+   "ch": [
+    "furthermore",
+    "gradually",
+    "frequently",
+    "immediately"
+   ],
+   "ja": "そのホテルは清潔で、その上スタッフがとても親切で頼りになった。"
+  }
+ },
+ "generous|adj": {
+  "ja": "気前のよい",
+  "note": "generosity(名)気前のよさ",
+  "ex": {
+   "en": "It was very ( ) of you to share your lunch with me.",
+   "ans": "generous",
+   "ch": [
+    "generous",
+    "global",
+    "guilty",
+    "harmful"
+   ],
+   "ja": "昼食を分けてくれるなんて、君は本当に気前がいいね。"
+  }
+ },
+ "global|adj": {
+  "ja": "世界的な",
+  "note": "global warming「地球温暖化」",
+  "ex": {
+   "en": "Climate change is a ( ) problem that every country must address.",
+   "ans": "global",
+   "ch": [
+    "global",
+    "guilty",
+    "grateful",
+    "generous"
+   ],
+   "ja": "気候変動はすべての国が取り組むべき世界的な問題だ。"
+  }
+ },
+ "gradually|adv": {
+  "ja": "徐々に",
+  "note": "gradual(形)徐々の",
+  "ex": {
+   "en": "The snow on the mountains ( ) melted as spring came.",
+   "ans": "gradually",
+   "ch": [
+    "gradually",
+    "fairly",
+    "furthermore",
+    "frequently"
+   ],
+   "ja": "春が来るにつれて山の雪は徐々に解けた。"
+  }
+ },
+ "grateful|adj": {
+  "ja": "感謝している",
+  "note": "be grateful to 人 for 事",
+  "ex": {
+   "en": "I am ( ) to my host family for their kindness during my stay.",
+   "ans": "grateful",
+   "ch": [
+    "grateful",
+    "guilty",
+    "harmful",
+    "illegal"
+   ],
+   "ja": "滞在中の親切に対して、ホストファミリーに感謝している。"
+  }
+ },
+ "guilty|adj": {
+  "ja": "有罪の",
+  "note": "対義語 innocent",
+  "ex": {
+   "en": "The jury found the man ( ) of stealing the car.",
+   "ans": "guilty",
+   "ch": [
+    "guilty",
+    "grateful",
+    "global",
+    "harmful"
+   ],
+   "ja": "陪審はその男に車を盗んだ罪で有罪の評決を下した。"
+  }
+ },
+ "harmful|adj": {
+  "ja": "有害な",
+  "note": "be harmful to ~「～に有害だ」",
+  "ex": {
+   "en": "Some cleaning products contain ( ) chemicals, so keep them away from children.",
+   "ans": "harmful",
+   "ch": [
+    "harmful",
+    "illegal",
+    "impressive",
+    "independent"
+   ],
+   "ja": "洗剤の中には有害な化学物質を含むものがあるので、子どもから遠ざけなさい。"
+  }
+ },
+ "illegal|adj": {
+  "ja": "違法の",
+  "note": "対義語 legal",
+  "ex": {
+   "en": "It is ( ) to drive without a license.",
+   "ans": "illegal",
+   "ch": [
+    "illegal",
+    "impressive",
+    "independent",
+    "industrial"
+   ],
+   "ja": "免許なしで運転するのは違法だ。"
+  }
+ },
+ "immediately|adv": {
+  "ja": "すぐに",
+  "note": "= at once / right away",
+  "ex": {
+   "en": "When the fire alarm rang, everyone left the building ( ).",
+   "ans": "immediately",
+   "ch": [
+    "immediately",
+    "increasingly",
+    "largely",
+    "nevertheless"
+   ],
+   "ja": "火災報知器が鳴ると、全員がすぐに建物から出た。"
+  }
+ },
+ "impressive|adj": {
+  "ja": "印象的な",
+  "note": "impress(動)感銘を与える",
+  "ex": {
+   "en": "The young pianist gave an ( ) performance at the contest.",
+   "ans": "impressive",
+   "ch": [
+    "impressive",
+    "illegal",
+    "industrial",
+    "innocent"
+   ],
+   "ja": "その若いピアニストはコンクールで見事な演奏をした。"
+  }
+ },
+ "increasingly|adv": {
+  "ja": "ますます",
+  "ex": {
+   "en": "Online shopping is becoming ( ) popular among elderly people.",
+   "ans": "increasingly",
+   "ch": [
+    "increasingly",
+    "immediately",
+    "meanwhile",
+    "moreover"
+   ],
+   "ja": "ネットショッピングは高齢者の間でますます人気になっている。"
+  }
+ },
+ "independent|adj": {
+  "ja": "独立した",
+  "note": "be independent of ~「～から独立している」",
+  "ex": {
+   "en": "She moved out to become more ( ) from her parents.",
+   "ans": "independent",
+   "ch": [
+    "independent",
+    "industrial",
+    "initial",
+    "innocent"
+   ],
+   "ja": "彼女は親からもっと自立するために家を出た。"
+  }
+ },
+ "industrial|adj": {
+  "ja": "産業の・工業の",
+  "note": "industrious「勤勉な」と区別",
+  "ex": {
+   "en": "Smoke from ( ) areas polluted the air in the 1960s.",
+   "ans": "industrial",
+   "ch": [
+    "industrial",
+    "innocent",
+    "legal",
+    "likely"
+   ],
+   "ja": "1960年代、工業地帯からの煙が大気を汚染した。"
+  }
+ },
+ "initial|adj": {
+  "ja": "最初の",
+  "note": "initially(副)最初は",
+  "ex": {
+   "en": "My ( ) plan was to study medicine, but I changed my mind.",
+   "ans": "initial",
+   "ch": [
+    "initial",
+    "innocent",
+    "industrial",
+    "legal"
+   ],
+   "ja": "最初の計画は医学を学ぶことだったが、考えを変えた。"
+  }
+ },
+ "innocent|adj": {
+  "ja": "無罪の・無邪気な",
+  "note": "対義語 guilty",
+  "ex": {
+   "en": "The court finally decided that the man was ( ) and set him free.",
+   "ans": "innocent",
+   "ch": [
+    "innocent",
+    "initial",
+    "innovative",
+    "industrial"
+   ],
+   "ja": "裁判所は最終的にその男は無罪だと判断し、釈放した。"
+  }
+ },
+ "innovative|adj": {
+  "ja": "革新的な",
+  "note": "innovation(名)革新",
+  "ex": {
+   "en": "The engineer came up with an ( ) design for a solar-powered car.",
+   "ans": "innovative",
+   "ch": [
+    "innovative",
+    "innocent",
+    "elderly",
+    "extinct"
+   ],
+   "ja": "その技術者は太陽光で走る車の革新的な設計を思いついた。"
+  }
+ },
+ "largely|adv": {
+  "ja": "主に・大部分は",
+  "note": "= mainly",
+  "ex": {
+   "en": "The success of the event was ( ) due to the hard work of volunteers.",
+   "ans": "largely",
+   "ch": [
+    "largely",
+    "meanwhile",
+    "moreover",
+    "nevertheless"
+   ],
+   "ja": "そのイベントの成功は主にボランティアの懸命な働きのおかげだった。"
+  }
+ },
+ "legal|adj": {
+  "ja": "法律の・合法の",
+  "note": "対義語 illegal",
+  "ex": {
+   "en": "You need ( ) advice before signing such an important contract.",
+   "ans": "legal",
+   "ch": [
+    "legal",
+    "likely",
+    "mental",
+    "multiple"
+   ],
+   "ja": "そんな重要な契約に署名する前に、法律の助言が必要だ。"
+  }
+ },
+ "likely|adj": {
+  "ja": "～しそうである",
+  "note": "be likely to do「～しそうだ」",
+  "ex": {
+   "en": "It is ( ) to rain this afternoon, so take an umbrella.",
+   "ans": "likely",
+   "ch": [
+    "likely",
+    "legal",
+    "mental",
+    "negative"
+   ],
+   "ja": "今日の午後は雨が降りそうなので、傘を持って行きなさい。"
+  }
+ },
+ "meanwhile|adv": {
+  "ja": "その間に・一方",
+  "note": "= in the meantime",
+  "ex": {
+   "en": "Mom was cooking dinner; ( ), Dad was setting the table.",
+   "ans": "meanwhile",
+   "ch": [
+    "meanwhile",
+    "largely",
+    "increasingly",
+    "relatively"
+   ],
+   "ja": "母が夕食を作っていて、その間に父は食卓の準備をしていた。"
+  }
+ },
+ "mental|adj": {
+  "ja": "精神の",
+  "note": "対義語 physical",
+  "ex": {
+   "en": "Chess is a game that requires a lot of ( ) energy and focus.",
+   "ans": "mental",
+   "ch": [
+    "mental",
+    "legal",
+    "multiple",
+    "negative"
+   ],
+   "ja": "チェスは多くの精神力と集中力を必要とするゲームだ。"
+  }
+ },
+ "moreover|adv": {
+  "ja": "さらに",
+  "note": "= furthermore / besides",
+  "ex": {
+   "en": "This smartphone is cheap; ( ), its battery lasts for two days.",
+   "ans": "moreover",
+   "ch": [
+    "moreover",
+    "largely",
+    "relatively",
+    "primarily"
+   ],
+   "ja": "このスマートフォンは安く、さらにバッテリーが2日間もつ。"
+  }
+ },
+ "multiple|adj": {
+  "ja": "多数の",
+  "note": "multiply(動)掛ける・増やす",
+  "ex": {
+   "en": "The movie star has won ( ) awards for his acting.",
+   "ans": "multiple",
+   "ch": [
+    "multiple",
+    "mental",
+    "legal",
+    "physical"
+   ],
+   "ja": "その映画スターは演技で数多くの賞を受賞している。"
+  }
+ },
+ "negative|adj": {
+  "ja": "否定的な・悪い",
+  "note": "対義語 positive",
+  "ex": {
+   "en": "Too much screen time can have a ( ) effect on children's sleep.",
+   "ans": "negative",
+   "ch": [
+    "negative",
+    "political",
+    "legal",
+    "previous"
+   ],
+   "ja": "画面を長時間見すぎると子どもの睡眠に悪影響を及ぼすことがある。"
+  }
+ },
+ "nevertheless|adv": {
+  "ja": "それにもかかわらず",
+  "note": "= nonetheless / however",
+  "ex": {
+   "en": "The road was icy; ( ), the bus arrived on time.",
+   "ans": "nevertheless",
+   "ch": [
+    "nevertheless",
+    "moreover",
+    "largely",
+    "primarily"
+   ],
+   "ja": "道は凍っていたが、それでもバスは時間どおりに着いた。"
+  }
+ },
+ "obviously|adv": {
+  "ja": "明らかに",
+  "note": "obvious(形)明らかな",
+  "ex": {
+   "en": "She was ( ) tired after running the marathon.",
+   "ans": "obviously",
+   "ch": [
+    "obviously",
+    "previously",
+    "primarily",
+    "largely"
+   ],
+   "ja": "マラソンを走った後、彼女は明らかに疲れていた。"
+  }
+ },
+ "official|adj": {
+  "ja": "公式の",
+  "note": "officially(副)公式に",
+  "ex": {
+   "en": "English is the ( ) language of Kenya along with Swahili.",
+   "ans": "official",
+   "ch": [
+    "official",
+    "overall",
+    "particular",
+    "physical"
+   ],
+   "ja": "英語はスワヒリ語とともにケニアの公用語だ。"
+  }
+ },
+ "overall|adj": {
+  "ja": "全体の",
+  "note": "副詞「全体として」も",
+  "ex": {
+   "en": "The ( ) cost of the trip, including hotels and meals, was 80,000 yen.",
+   "ans": "overall",
+   "ch": [
+    "overall",
+    "physical",
+    "political",
+    "mental"
+   ],
+   "ja": "ホテルと食事を含めた旅行の総費用は8万円だった。"
+  }
+ },
+ "particular|adj": {
+  "ja": "特定の",
+  "note": "in particular「特に」",
+  "ex": {
+   "en": "Is there any ( ) reason why you chose this university?",
+   "ans": "particular",
+   "ch": [
+    "particular",
+    "physical",
+    "productive",
+    "mental"
+   ],
+   "ja": "この大学を選んだ特別な理由はありますか。"
+  }
+ },
+ "physical|adj": {
+  "ja": "身体の",
+  "note": "対義語 mental",
+  "ex": {
+   "en": "Swimming is a good ( ) exercise for people of all ages.",
+   "ans": "physical",
+   "ch": [
+    "physical",
+    "political",
+    "previous",
+    "potential"
+   ],
+   "ja": "水泳はあらゆる年齢の人にとって良い運動だ。"
+  }
+ },
+ "political|adj": {
+  "ja": "政治の",
+  "note": "politics(名)政治",
+  "ex": {
+   "en": "The two ( ) parties disagree about the new tax.",
+   "ans": "political",
+   "ch": [
+    "political",
+    "physical",
+    "productive",
+    "accurate"
+   ],
+   "ja": "その2つの政党は新しい税について意見が一致しない。"
+  }
+ },
+ "positive|adj": {
+  "ja": "肯定的な・前向きな",
+  "note": "対義語 negative",
+  "ex": {
+   "en": "The new teacher received ( ) feedback from both students and parents.",
+   "ans": "positive",
+   "ch": [
+    "positive",
+    "previous",
+    "physical",
+    "political"
+   ],
+   "ja": "新任の先生は生徒と保護者の両方から好意的な評価を受けた。"
+  }
+ },
+ "potential|adj": {
+  "ja": "潜在的な",
+  "note": "名詞「可能性」も",
+  "ex": {
+   "en": "The company sees China as a ( ) market for its new product.",
+   "ans": "potential",
+   "ch": [
+    "potential",
+    "physical",
+    "mental",
+    "legal"
+   ],
+   "ja": "その会社は中国を新製品の潜在的な市場と見ている。"
+  }
+ },
+ "previous|adj": {
+  "ja": "以前の・前の",
+  "note": "previous to ~「～より前に」",
+  "ex": {
+   "en": "The new phone is much lighter than the ( ) model.",
+   "ans": "previous",
+   "ch": [
+    "previous",
+    "physical",
+    "political",
+    "mental"
+   ],
+   "ja": "新しい電話は前のモデルよりずっと軽い。"
+  }
+ },
+ "previously|adv": {
+  "ja": "以前に",
+  "ex": {
+   "en": "The building, which ( ) served as a hospital, is now a museum.",
+   "ans": "previously",
+   "ch": [
+    "previously",
+    "relatively",
+    "obviously",
+    "furthermore"
+   ],
+   "ja": "以前病院として使われていたその建物は、今は博物館になっている。"
+  }
+ },
+ "primarily|adv": {
+  "ja": "主として",
+  "note": "primary(形)主要な",
+  "ex": {
+   "en": "This dictionary is designed ( ) for high school students.",
+   "ans": "primarily",
+   "ch": [
+    "primarily",
+    "relatively",
+    "furthermore",
+    "meanwhile"
+   ],
+   "ja": "この辞書は主に高校生向けに作られている。"
+  }
+ },
+ "productive|adj": {
+  "ja": "生産的な",
+  "note": "produce(動)生産する",
+  "ex": {
+   "en": "I feel more ( ) when I study in the morning.",
+   "ans": "productive",
+   "ch": [
+    "productive",
+    "political",
+    "previous",
+    "legal"
+   ],
+   "ja": "朝に勉強すると、よりはかどる気がする。"
+  }
+ },
+ "professional|adj": {
+  "ja": "専門的な・プロの",
+  "note": "名詞「専門家・プロ」も",
+  "ex": {
+   "en": "He gave up his job to become a ( ) soccer player.",
+   "ans": "professional",
+   "ch": [
+    "professional",
+    "political",
+    "mental",
+    "legal"
+   ],
+   "ja": "彼はプロのサッカー選手になるために仕事を辞めた。"
+  }
+ },
+ "relatively|adv": {
+  "ja": "比較的",
+  "note": "relative(形)相対的な",
+  "ex": {
+   "en": "This apartment is ( ) cheap for such a convenient location.",
+   "ans": "relatively",
+   "ch": [
+    "relatively",
+    "previously",
+    "meanwhile",
+    "furthermore"
+   ],
+   "ja": "このアパートはこんなに便利な場所にしては比較的安い。"
+  }
+ }
+}

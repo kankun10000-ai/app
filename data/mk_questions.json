@@ -1,0 +1,4142 @@
+[
+ {
+  "id": "MK-K-001",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "MK-15",
+  "type": "空所補充",
+  "stem": "I usually go to work ( ) my car.",
+  "choices": [
+   "by",
+   "in",
+   "with",
+   "on"
+  ],
+  "answer": "in",
+  "ja": "私はふだん自分の車で仕事に行く。",
+  "why": "所有格 my がつくと by は使えない。車に乗っているので in を使う。",
+  "wrong": {
+   "by": "by の後は無冠詞（by car）。my がつくと by は使えない。",
+   "with": "with my car では「車を使って何かをする」意味で、乗って行く意味にならない。",
+   "on": "車・タクシーには in を使う（on はバス・電車など）。"
+  }
+ },
+ {
+  "id": "MK-K-002",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "MK-10",
+  "type": "空所補充",
+  "stem": "I practice the piano three times ( ) week.",
+  "choices": [
+   "the",
+   "in",
+   "for",
+   "a"
+  ],
+  "answer": "a",
+  "ja": "私は週に3回ピアノを練習する。",
+  "why": "回数の後の a は「～につき」の意味。three times a week で「週に3回」。",
+  "wrong": {
+   "the": "three times the week とは言わない。「～につき」は a。",
+   "in": "前置詞を入れるなら in a week だが、week の前に冠詞が必要。in week は誤り。",
+   "for": "for week も冠詞がなく誤り。「週に～回」は a week。"
+  }
+ },
+ {
+  "id": "MK-K-003",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "MK-11",
+  "type": "空所補充",
+  "stem": "Look at ( ) moon! It's so bright tonight.",
+  "choices": [
+   "the",
+   "a",
+   "an",
+   "some"
+  ],
+  "answer": "the",
+  "ja": "月を見て！今夜はとても明るいね。",
+  "why": "地球から見える月は1つしかないので the をつける。",
+  "wrong": {
+   "a": "1つしかないものには a ではなく the。",
+   "an": "moon は子音の音で始まり、また唯一のものなので the。",
+   "some": "some moon では「どれかの月」になり意味が通らない。"
+  }
+ },
+ {
+  "id": "MK-K-004",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "MK-13",
+  "type": "空所補充",
+  "stem": "The man suddenly caught me by ( ) arm.",
+  "choices": [
+   "my",
+   "a",
+   "the",
+   "his"
+  ],
+  "answer": "the",
+  "ja": "その男は突然私の腕をつかんだ。",
+  "why": "「人の～をつかむ」は catch＋人＋by the＋身体部位。所有格ではなく the を使う。",
+  "wrong": {
+   "my": "人はすでに me で示されているので、身体部位の前は所有格ではなく the。",
+   "a": "どの腕かは me でわかるので a ではなく the。",
+   "his": "his では「男自身の腕で」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "MK-K-005",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "MK-04",
+  "type": "空所補充",
+  "stem": "You have to change ( ) at the next station to get to the airport.",
+  "choices": [
+   "trains",
+   "train",
+   "a train",
+   "the train"
+  ],
+  "answer": "trains",
+  "ja": "空港に行くには次の駅で電車を乗り換えなければならない。",
+  "why": "乗り換えは降りる電車と乗る電車の2本が関わるので change trains と複数形にする。",
+  "wrong": {
+   "train": "change trains は複数形で使う。単数の train に冠詞もない形は誤り。",
+   "a train": "乗り換えでは2本の電車が関わるので複数形にする。",
+   "the train": "the train では「その電車を取り替える」の意味になってしまう。"
+  }
+ },
+ {
+  "id": "MK-K-006",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "MK-22",
+  "type": "空所補充",
+  "stem": "I stayed at my ( ) last weekend.",
+  "choices": [
+   "aunt",
+   "aunts",
+   "aunt of",
+   "aunt's"
+  ],
+  "answer": "aunt's",
+  "ja": "先週末はおばの家に泊まった。",
+  "why": "my aunt's で my aunt's house（おばの家）の意味。後ろの house が省略されている。",
+  "wrong": {
+   "aunt": "at my aunt では「おばのそばに」の意味で、泊まる場所にならない。",
+   "aunts": "aunts は複数形で、家の意味を表さない。",
+   "aunt of": "aunt of の後に名詞がなく文が成り立たない。"
+  }
+ },
+ {
+  "id": "MK-K-007",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "MK-06",
+  "type": "空所補充",
+  "stem": "It's a ( ) walk from my house to the station.",
+  "choices": [
+   "ten-minutes",
+   "ten-minute",
+   "ten minutes",
+   "ten-minute's"
+  ],
+  "answer": "ten-minute",
+  "ja": "家から駅までは歩いて10分だ。",
+  "why": "名詞 walk の前で「10分の」と形容詞にするときは、ハイフンで結んで minute を単数形にする。",
+  "wrong": {
+   "ten-minutes": "ハイフンで結んで名詞の前に置くときは単数形 minute にする。",
+   "ten minutes": "a の後に複数形の minutes を置くと a と数が合わない。",
+   "ten-minute's": "minute's という所有格は使わない。"
+  }
+ },
+ {
+  "id": "MK-K-008",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "MK-18",
+  "type": "空所補充",
+  "stem": "We went swimming in ( ) Pacific Ocean last summer.",
+  "choices": [
+   "the",
+   "a",
+   "an",
+   "some"
+  ],
+  "answer": "the",
+  "ja": "私たちは去年の夏、太平洋で泳いだ。",
+  "why": "海の名前には the をつける。the Pacific Ocean。",
+  "wrong": {
+   "a": "固有名詞の海の名前に a はつけない。",
+   "an": "海の名前には the をつける。an はつかない。",
+   "some": "some は固有名詞の前に置かない。"
+  }
+ },
+ {
+  "id": "MK-K-009",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "MK-02",
+  "type": "空所補充",
+  "stem": "Could you give me a ( ) of paper? I want to write a note.",
+  "choices": [
+   "loaf",
+   "pair",
+   "sheet",
+   "glass"
+  ],
+  "answer": "sheet",
+  "ja": "紙を1枚もらえますか。メモを書きたいのです。",
+  "why": "紙は不可算名詞で、1枚、2枚は a sheet of paper で数える。",
+  "wrong": {
+   "loaf": "loaf はパンのかたまりを数える語。",
+   "pair": "a pair of は対になった物（靴・はさみなど）に使う。",
+   "glass": "a glass of は飲み物を数える語。"
+  }
+ },
+ {
+  "id": "MK-K-010",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "MK-01",
+  "type": "空所補充",
+  "stem": "Could you give me some ( ) about choosing a university?",
+  "choices": [
+   "advices",
+   "an advice",
+   "advice",
+   "many advice"
+  ],
+  "answer": "advice",
+  "ja": "大学選びについて何か助言をいただけますか。",
+  "why": "advice は不可算名詞なので a も複数形の -s もつかない。some advice の形で使う。",
+  "wrong": {
+   "advices": "advice は不可算名詞なので複数形にしない。",
+   "an advice": "不可算名詞に an はつかない。some の後に an を置くこともできない。",
+   "many advice": "many は数えられる名詞の複数形につく。不可算の advice には使えない。"
+  }
+ },
+ {
+  "id": "MK-K-011",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "MK-04",
+  "type": "空所補充",
+  "stem": "Where did you put the ( )? I need to cut this paper.",
+  "choices": [
+   "scissor",
+   "scissors",
+   "scissors's",
+   "scissores"
+  ],
+  "answer": "scissors",
+  "ja": "はさみをどこに置いたの？この紙を切りたいんだ。",
+  "why": "はさみは2枚の刃が対になった道具なので常に複数形 scissors で表す。",
+  "wrong": {
+   "scissor": "はさみは常に複数形 scissors で使う。",
+   "scissors's": "scissors's という所有格の形はここでは意味をなさない。",
+   "scissores": "scissores というつづりはない。"
+  }
+ },
+ {
+  "id": "MK-K-012",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "MK-13",
+  "type": "空所補充",
+  "stem": "Someone tapped me on ( ) shoulder from behind.",
+  "choices": [
+   "my",
+   "the",
+   "a",
+   "his"
+  ],
+  "answer": "the",
+  "ja": "誰かが後ろから私の肩をたたいた。",
+  "why": "「人の～をたたく」は tap＋人＋on the＋身体部位。the を使う。",
+  "wrong": {
+   "my": "人は me で示されているので、身体部位の前は所有格ではなく the。",
+   "a": "me の肩とわかっているので a ではなく the。",
+   "his": "his では誰の肩かがずれてしまう。"
+  }
+ },
+ {
+  "id": "MK-K-013",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "MK-02",
+  "type": "空所補充",
+  "stem": "My grandfather gave me a useful ( ) of advice before I left home.",
+  "choices": [
+   "sheet",
+   "loaf",
+   "piece",
+   "pair"
+  ],
+  "answer": "piece",
+  "ja": "私が家を出る前、祖父は役に立つ助言を1つくれた。",
+  "why": "不可算名詞の advice は a piece of advice で「1つの助言」と数える。",
+  "wrong": {
+   "sheet": "sheet は紙などの薄い物を数える語。",
+   "loaf": "loaf はパンのかたまりを数える語。",
+   "pair": "pair は対になった物を数える語。"
+  }
+ },
+ {
+  "id": "MK-K-014",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "MK-10",
+  "type": "空所補充",
+  "stem": "I'll be back in ( ) hour or two.",
+  "choices": [
+   "a",
+   "the",
+   "an",
+   "some"
+  ],
+  "answer": "an",
+  "ja": "1、2時間で戻ります。",
+  "why": "hour は h を発音せず母音の音で始まるので an。an は「1つの」の意味。",
+  "wrong": {
+   "a": "hour は母音の音で始まるので a ではなく an。",
+   "the": "the hour では「その時間」になり、「1、2時間」の意味にならない。",
+   "some": "some hour or two という言い方はない。"
+  }
+ },
+ {
+  "id": "MK-K-015",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "MK-11",
+  "type": "空所補充",
+  "stem": "Tokyo is ( ) capital of Japan.",
+  "choices": [
+   "a",
+   "the",
+   "an",
+   "some"
+  ],
+  "answer": "the",
+  "ja": "東京は日本の首都だ。",
+  "why": "of Japan で「どの首都か」が1つに決まるので the。",
+  "wrong": {
+   "a": "日本の首都は1つしかないので a ではなく the。",
+   "an": "capital は子音の音で始まり、また限定されているので the。",
+   "some": "some capital では「どこかの首都」になり意味が通らない。"
+  }
+ },
+ {
+  "id": "MK-K-016",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "MK-15",
+  "type": "空所補充",
+  "stem": "We traveled around Hokkaido ( ) train.",
+  "choices": [
+   "on",
+   "in",
+   "with",
+   "by"
+  ],
+  "answer": "by",
+  "ja": "私たちは電車で北海道を旅行した。",
+  "why": "train に冠詞がないので交通手段の by を使う。",
+  "wrong": {
+   "on": "on を使うなら on the train のように冠詞が必要。",
+   "in": "in を使うなら冠詞が必要で、電車にはふつう on を使う。",
+   "with": "with train という言い方はない。"
+  }
+ },
+ {
+  "id": "MK-K-017",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "MK-22",
+  "type": "空所補充",
+  "stem": "The ( ) was closed, so I couldn't buy any bread.",
+  "choices": [
+   "baker",
+   "bakers",
+   "baker's",
+   "baker of"
+  ],
+  "answer": "baker's",
+  "ja": "パン屋が閉まっていたので、パンを買えなかった。",
+  "why": "the baker's で the baker's shop（パン屋）の意味。後ろの shop が省略されている。",
+  "wrong": {
+   "baker": "the baker は「パン職人」という人で、閉まっていたとは言えない。",
+   "bakers": "bakers は複数のパン職人で、店の意味にならず was とも合わない。",
+   "baker of": "baker of の後に名詞がなく文が成り立たない。"
+  }
+ },
+ {
+  "id": "MK-K-018",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "MK-19",
+  "type": "空所補充",
+  "stem": "My brother swims very well. He is a very good ( ).",
+  "choices": [
+   "swim",
+   "swimming",
+   "swims",
+   "swimmer"
+  ],
+  "answer": "swimmer",
+  "ja": "兄はとても上手に泳ぐ。彼はとても上手な泳ぎ手だ。",
+  "why": "swims well は a good swimmer（上手な泳ぎ手）と言いかえられる。a good の後には人を表す名詞 swimmer。",
+  "wrong": {
+   "swim": "swim は「ひと泳ぎ」の意味で、a good swim では人を表せない。",
+   "swimming": "swimming は「水泳」という行為で、He is a good swimming とは言わない。",
+   "swims": "swims は動詞の形で、a very good の後に置けない。"
+  }
+ },
+ {
+  "id": "MK-K-019",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "MK-06",
+  "type": "空所補充",
+  "stem": "Mr. Hill has a ( ) son.",
+  "choices": [
+   "five-year-old",
+   "five-years-old",
+   "five-year-olds",
+   "five years old"
+  ],
+  "answer": "five-year-old",
+  "ja": "ヒル先生には5歳の息子がいる。",
+  "why": "名詞 son の前に置く形容詞なので、ハイフンで結び year を単数形にする。",
+  "wrong": {
+   "five-years-old": "名詞の前に置くときは year を単数形にする。",
+   "five-year-olds": "five-year-olds は「5歳児たち」という名詞の複数形で、son の前に置けない。",
+   "five years old": "five years old は補語（My son is five years old.）の形で、名詞の前には置かない。"
+  }
+ },
+ {
+  "id": "MK-K-020",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "MK-01",
+  "type": "空所補充",
+  "stem": "We need to buy some new ( ) for the living room.",
+  "choices": [
+   "furnitures",
+   "a furniture",
+   "the furnitures",
+   "furniture"
+  ],
+  "answer": "furniture",
+  "ja": "居間用に新しい家具をいくつか買う必要がある。",
+  "why": "furniture は「家具類」全体を表す不可算名詞。複数形にも a にもしない。",
+  "wrong": {
+   "furnitures": "furniture は不可算名詞なので -s をつけない。",
+   "a furniture": "不可算名詞に a はつかない。",
+   "the furnitures": "不可算名詞は複数形にならず、some の後に the も置けない。"
+  }
+ },
+ {
+  "id": "MK-K-021",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "MK-21",
+  "type": "空所補充",
+  "stem": "Ken is a friend of ( ).",
+  "choices": [
+   "me",
+   "my",
+   "mine",
+   "I"
+  ],
+  "answer": "mine",
+  "ja": "ケンは私の友達の一人だ。",
+  "why": "a friend of の後は所有代名詞 mine を使う（二重所有）。",
+  "wrong": {
+   "me": "a friend of me とは言わない。of の後は所有代名詞。",
+   "my": "my の後には名詞が必要。",
+   "I": "of の後に主格の I は置けない。"
+  }
+ },
+ {
+  "id": "MK-K-022",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "MK-02",
+  "type": "空所補充",
+  "stem": "We moved three ( ) of furniture into the new classroom.",
+  "choices": [
+   "piece",
+   "furnitures",
+   "sheets",
+   "pieces"
+  ],
+  "answer": "pieces",
+  "ja": "私たちは新しい教室に家具を3点運び込んだ。",
+  "why": "furniture は a piece of で数える。3つなので単位の piece を複数形の pieces にする。",
+  "wrong": {
+   "piece": "three の後なので piece は複数形にする。",
+   "furnitures": "furniture は不可算名詞で複数形にならない。また furnitures of furniture という形もない。",
+   "sheets": "sheet は紙などに使う語で、家具には使わない。"
+  }
+ },
+ {
+  "id": "MK-K-023",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "MK-11",
+  "type": "空所補充",
+  "stem": "( ) water in this bottle is not safe to drink.",
+  "choices": [
+   "A",
+   "The",
+   "An",
+   "Many"
+  ],
+  "answer": "The",
+  "ja": "このボトルの水は飲んでも安全ではない。",
+  "why": "in this bottle で「どの水か」が限定されているので the。",
+  "wrong": {
+   "A": "water は不可算名詞なので a はつかない。",
+   "An": "water は不可算名詞で an もつかない。",
+   "Many": "many は数えられる名詞の複数形につく。water には使えない。"
+  }
+ },
+ {
+  "id": "MK-K-024",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "MK-15",
+  "type": "空所補充",
+  "stem": "He went to the station ( ) the first bus.",
+  "choices": [
+   "of",
+   "with",
+   "on",
+   "at"
+  ],
+  "answer": "on",
+  "ja": "彼は始発のバスで駅へ行った。",
+  "why": "特定のバス（the first bus）に乗って行くことを表すので、乗り物の手段を表す on を使う。",
+  "wrong": {
+   "of": "of the first bus では乗り物の手段を表せない。",
+   "with": "with the first bus では「乗って行く」意味にならない。",
+   "at": "at the first bus は場所・時を表し、乗り物の手段にならない。"
+  }
+ },
+ {
+  "id": "MK-K-025",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "MK-14",
+  "type": "空所補充",
+  "stem": "The young ( ) often interested in new technology.",
+  "choices": [
+   "are",
+   "is",
+   "was",
+   "has"
+  ],
+  "answer": "are",
+  "ja": "若者は新しい技術に興味を持つことが多い。",
+  "why": "the＋形容詞は「～な人々」の意味で複数扱い。The young ＝ young people なので are。",
+  "wrong": {
+   "is": "The young は複数扱いなので is は使えない。",
+   "was": "複数扱いで、often を使った一般的な内容なので現在形 are。",
+   "has": "has interested では「興味を持たせた」の意味になり文が成り立たない。"
+  }
+ },
+ {
+  "id": "MK-K-026",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "MK-01",
+  "type": "空所補充",
+  "stem": "I have a lot of ( ) to do tonight, so I can't go out.",
+  "choices": [
+   "homework",
+   "homeworks",
+   "a homework",
+   "the homeworks"
+  ],
+  "answer": "homework",
+  "ja": "今夜はやらなければならない宿題がたくさんあるので、出かけられない。",
+  "why": "homework は不可算名詞。a lot of の後でも -s はつかない。",
+  "wrong": {
+   "homeworks": "homework は不可算名詞なので複数形にしない。",
+   "a homework": "a lot of の後に a は置けず、homework に a もつかない。",
+   "the homeworks": "a lot of の後に the は置けない。homework を複数形にもしない。"
+  }
+ },
+ {
+  "id": "MK-K-027",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "MK-04",
+  "type": "空所補充",
+  "stem": "The two leaders shook ( ) at the start of the meeting.",
+  "choices": [
+   "hand",
+   "a hand",
+   "the hand",
+   "hands"
+  ],
+  "answer": "hands",
+  "ja": "2人の指導者は会議の初めに握手した。",
+  "why": "握手は2人の手が関わるので shake hands と複数形にする。",
+  "wrong": {
+   "hand": "shake hands は複数形で使う。",
+   "a hand": "握手は2人の手で行うので a hand ではない。",
+   "the hand": "the hand では「その手を振った」の意味になる。"
+  }
+ },
+ {
+  "id": "MK-K-028",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "MK-10",
+  "type": "空所補充",
+  "stem": "( ) Mr. Brown came to see you this morning.",
+  "choices": [
+   "An",
+   "The",
+   "Any",
+   "A"
+  ],
+  "answer": "A",
+  "ja": "今朝、ブラウンさんという方があなたに会いに来ました。",
+  "why": "a＋人名で「～という人」の意味になる。Mr. は子音の音で始まるので a。",
+  "wrong": {
+   "An": "Mr. は子音の音で始まるので an ではない。",
+   "The": "The Mr. Brown とはふつう言わない。「～という人」は a。",
+   "Any": "any は「どの～でも」の意味で、この文に合わない。"
+  }
+ },
+ {
+  "id": "MK-K-029",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "MK-07",
+  "type": "空所補充",
+  "stem": "There is no ( ) for another desk in this small classroom.",
+  "choices": [
+   "room",
+   "rooms",
+   "a room",
+   "the rooms"
+  ],
+  "answer": "room",
+  "ja": "この小さな教室にはもう1つ机を置く余地はない。",
+  "why": "「余地・空間」の意味の room は不可算名詞なので、a も -s もつけない。no room for ～ の形。",
+  "wrong": {
+   "rooms": "「余地」の room は不可算名詞なので複数形にしない。",
+   "a room": "no の後に a は置けない。「余地」の意味では a もつかない。",
+   "the rooms": "no の後に the は置けない。"
+  }
+ },
+ {
+  "id": "MK-K-030",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "MK-23",
+  "type": "空所補充",
+  "stem": "( ) my surprise, he passed the difficult exam.",
+  "choices": [
+   "For",
+   "To",
+   "In",
+   "With"
+  ],
+  "answer": "To",
+  "ja": "驚いたことに、彼はその難しい試験に合格した。",
+  "why": "「～したことに」は to＋所有格＋感情名詞。to my surprise。",
+  "wrong": {
+   "For": "for my surprise という言い方はない。",
+   "In": "in my surprise は「驚いて」の意味で、決まった言い方ではない。",
+   "With": "with surprise は「驚いて」の意味で、my をつけた形では使わない。"
+  }
+ },
+ {
+  "id": "MK-K-031",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "MK-16",
+  "type": "空所補充",
+  "stem": "It's late. You should go to ( ) now.",
+  "choices": [
+   "the bed",
+   "bed",
+   "a bed",
+   "beds"
+  ],
+  "answer": "bed",
+  "ja": "もう遅いよ。もう寝たほうがいい。",
+  "why": "「寝る」の意味の go to bed では、ベッドを本来の目的に使うので無冠詞。",
+  "wrong": {
+   "the bed": "go to the bed では「ベッドのところへ行く」の意味で「寝る」にならない。",
+   "a bed": "go to a bed は「どこかのベッドへ行く」意味で「寝る」にならない。",
+   "beds": "go to beds という言い方はない。"
+  }
+ },
+ {
+  "id": "MK-K-032",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "MK-21",
+  "type": "空所補充",
+  "stem": "I met ( ) at the shopping mall yesterday.",
+  "choices": [
+   "an old my friend",
+   "my an old friend",
+   "an old friend of me",
+   "an old friend of mine"
+  ],
+  "answer": "an old friend of mine",
+  "ja": "昨日ショッピングモールで昔の友達に会った。",
+  "why": "a / an と所有格は並べられないので、an old friend of mine の形にする。",
+  "wrong": {
+   "an old my friend": "an と my を並べることはできない。",
+   "my an old friend": "my と an を並べることはできない。",
+   "an old friend of me": "of の後は所有代名詞 mine。me は使わない。"
+  }
+ },
+ {
+  "id": "MK-K-033",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "MK-23",
+  "type": "空所補充",
+  "stem": "To our ( ), everyone came home safely.",
+  "choices": [
+   "relief",
+   "relieve",
+   "relieved",
+   "relieving"
+  ],
+  "answer": "relief",
+  "ja": "ほっとしたことに、全員が無事に帰宅した。",
+  "why": "to our の後には感情を表す名詞が来る。relief（安心）を使う。",
+  "wrong": {
+   "relieve": "relieve は動詞で、所有格の後に置けない。",
+   "relieved": "relieved は形容詞（分詞）で、所有格の後に置けない。",
+   "relieving": "relieving は「安心させるような」の意味で、名詞として使えない。"
+  }
+ },
+ {
+  "id": "MK-K-034",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "MK-10",
+  "type": "空所補充",
+  "stem": "He earns 1,000 yen ( ) hour at the convenience store.",
+  "choices": [
+   "a",
+   "an",
+   "the",
+   "by"
+  ],
+  "answer": "an",
+  "ja": "彼はコンビニで1時間に1,000円稼ぐ。",
+  "why": "金額の後の a / an は「～につき」。hour は母音の音で始まるので an。",
+  "wrong": {
+   "a": "hour は母音の音で始まるので an にする。",
+   "the": "1,000 yen the hour とは言わない。「～につき」は an。",
+   "by": "by を使うなら by the hour（時間単位で）で、the が必要。"
+  }
+ },
+ {
+  "id": "MK-K-035",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "MK-14",
+  "type": "空所補充",
+  "stem": "We collected money to help ( ) poor.",
+  "choices": [
+   "the",
+   "a",
+   "an",
+   "some"
+  ],
+  "answer": "the",
+  "ja": "私たちは貧しい人々を助けるためにお金を集めた。",
+  "why": "the＋形容詞で「～な人々」。the poor ＝ poor people。",
+  "wrong": {
+   "a": "a poor では後に名詞がなく文が成り立たない。",
+   "an": "poor は子音の音で始まり、an poor という形もない。",
+   "some": "some poor では後に名詞がなく文が成り立たない。"
+  }
+ },
+ {
+  "id": "MK-K-036",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "MK-01",
+  "type": "空所補充",
+  "stem": "This website gives us useful ( ) about local events.",
+  "choices": [
+   "informations",
+   "an information",
+   "information",
+   "a lot information"
+  ],
+  "answer": "information",
+  "ja": "このウェブサイトは地域の行事について役に立つ情報を教えてくれる。",
+  "why": "information は不可算名詞なので a も -s もつかない。useful information の形になる。",
+  "wrong": {
+   "informations": "information は不可算名詞なので -s をつけない。",
+   "an information": "不可算名詞に an はつかない。",
+   "a lot information": "「たくさんの」なら a lot of information。of が抜けている。"
+  }
+ },
+ {
+  "id": "MK-K-037",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "MK-11",
+  "type": "空所補充",
+  "stem": "My father is ( ) only person in my family who can drive.",
+  "choices": [
+   "the",
+   "a",
+   "an",
+   "one"
+  ],
+  "answer": "the",
+  "ja": "家族で車を運転できるのは父だけだ。",
+  "why": "only（ただ1人の）がつく名詞には the をつける。",
+  "wrong": {
+   "a": "only がつく名詞には a ではなく the。",
+   "an": "an only は「1人っ子」（an only child）などの形で、ここには合わない。",
+   "one": "one only person という語順はない。"
+  }
+ },
+ {
+  "id": "MK-K-038",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "MK-08",
+  "type": "空所補充",
+  "stem": "The shop was full of ( ) looking for presents.",
+  "choices": [
+   "guests",
+   "customers",
+   "passengers",
+   "clients"
+  ],
+  "answer": "customers",
+  "ja": "その店はプレゼントを探す客でいっぱいだった。",
+  "why": "店で買い物をする客は customer。",
+  "wrong": {
+   "guests": "guest は招待された客やホテルの宿泊客。",
+   "passengers": "passenger は乗り物の乗客。",
+   "clients": "client は弁護士などの依頼人。"
+  }
+ },
+ {
+  "id": "MK-K-039",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "MK-04",
+  "type": "空所補充",
+  "stem": "She needs a new ( ) of jeans for the school trip.",
+  "choices": [
+   "piece",
+   "sheet",
+   "pair",
+   "loaf"
+  ],
+  "answer": "pair",
+  "ja": "彼女は修学旅行のために新しいジーンズが1本必要だ。",
+  "why": "jeans は2本の脚の部分が対になった衣類なので a pair of jeans で数える。",
+  "wrong": {
+   "piece": "piece は家具・助言などを数える語で、ジーンズには使わない。",
+   "sheet": "sheet は紙などの薄い物を数える語。",
+   "loaf": "loaf はパンのかたまりを数える語。"
+  }
+ },
+ {
+  "id": "MK-K-040",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "MK-03",
+  "type": "空所補充",
+  "stem": "The police ( ) looking for the missing boy now.",
+  "choices": [
+   "is",
+   "was",
+   "are",
+   "has"
+  ],
+  "answer": "are",
+  "ja": "警察は今、行方不明の少年を捜している。",
+  "why": "police は常に複数扱いの名詞。now があるので現在の複数形 are を使う。",
+  "wrong": {
+   "is": "police は複数扱いなので is は使えない。",
+   "was": "police は複数扱いで、now とも合わない。",
+   "has": "has looking という形はない（現在完了進行形なら have been looking）。"
+  }
+ },
+ {
+  "id": "MK-K-041",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "MK-01",
+  "type": "空所補充",
+  "stem": "How ( ) baggage are you taking on the trip?",
+  "choices": [
+   "many",
+   "a few",
+   "much",
+   "few"
+  ],
+  "answer": "much",
+  "ja": "旅行にはどのくらいの荷物を持っていくのですか。",
+  "why": "baggage は不可算名詞なので、量をたずねるときは how much を使う。",
+  "wrong": {
+   "many": "many は数えられる名詞の複数形に使う。baggage は数えられない。",
+   "a few": "a few は数えられる名詞に使い、How a few という形もない。",
+   "few": "few は数えられる名詞に使い、How few で量はたずねない。"
+  }
+ },
+ {
+  "id": "MK-K-042",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "MK-24",
+  "type": "空所補充",
+  "stem": "A number of students ( ) absent from school today.",
+  "choices": [
+   "is",
+   "are",
+   "was",
+   "has been"
+  ],
+  "answer": "are",
+  "ja": "今日は多くの生徒が学校を休んでいる。",
+  "why": "a number of ～ は「多くの～」で複数扱い。today なので現在の are。",
+  "wrong": {
+   "is": "a number of ～ は複数扱いなので is は使えない。",
+   "was": "複数扱いで、today なので過去の was は合わない。",
+   "has been": "has は単数の主語に使う形。"
+  }
+ },
+ {
+  "id": "MK-K-043",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "MK-15",
+  "type": "空所補充",
+  "stem": "My sister goes to school by ( ).",
+  "choices": [
+   "a bike",
+   "bike",
+   "the bike",
+   "her bike"
+  ],
+  "answer": "bike",
+  "ja": "姉は自転車で通学している。",
+  "why": "交通手段を表す by の後の名詞は無冠詞。by bike の形。",
+  "wrong": {
+   "a bike": "by の後の交通手段には a をつけない。",
+   "the bike": "by の後の交通手段には the をつけない。",
+   "her bike": "所有格がつくなら on her bike にする。by の後には置かない。"
+  }
+ },
+ {
+  "id": "MK-K-044",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "MK-12",
+  "type": "空所補充",
+  "stem": "In this job, workers are paid by ( ) hour.",
+  "choices": [
+   "an",
+   "a",
+   "their",
+   "the"
+  ],
+  "answer": "the",
+  "ja": "この仕事では、働く人は時間単位で給料をもらう。",
+  "why": "「～単位で」は by the＋単位。by the hour で「時間単位で」。",
+  "wrong": {
+   "an": "by の後の単位には the をつける。",
+   "a": "by の後の単位には a ではなく the をつける。",
+   "their": "by their hour とは言わない。単位の前は the。"
+  }
+ },
+ {
+  "id": "MK-K-045",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "MK-03",
+  "type": "空所補充",
+  "stem": "The farmer's cattle ( ) eating grass in the field.",
+  "choices": [
+   "are",
+   "is",
+   "was",
+   "does"
+  ],
+  "answer": "are",
+  "ja": "その農家の牛たちは畑で草を食べている。",
+  "why": "cattle（牛）は -s がつかなくても常に複数扱い。複数の be 動詞 are を選ぶ。",
+  "wrong": {
+   "is": "cattle は複数扱いなので is は使えない。",
+   "was": "cattle は複数扱いなので単数の was は使えない。",
+   "does": "does eating という形はない。進行形は be＋～ing。"
+  }
+ },
+ {
+  "id": "MK-K-046",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "MK-10",
+  "type": "空所補充",
+  "stem": "Wait ( ) minute, please. I'll get my coat.",
+  "choices": [
+   "an",
+   "the",
+   "a",
+   "any"
+  ],
+  "answer": "a",
+  "ja": "ちょっと待ってください。コートを取ってきます。",
+  "why": "Wait a minute. の a は「1つの」の意味。minute は子音の音で始まるので a。",
+  "wrong": {
+   "an": "minute は子音の音で始まるので an ではない。",
+   "the": "Wait the minute とは言わない。",
+   "any": "any minute は「今にも」の意味で、命令文の Wait とは合わない。"
+  }
+ },
+ {
+  "id": "MK-K-047",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "MK-16",
+  "type": "空所補充",
+  "stem": "We have ( ) at seven every morning.",
+  "choices": [
+   "a breakfast",
+   "the breakfast",
+   "breakfasts",
+   "breakfast"
+  ],
+  "answer": "breakfast",
+  "ja": "私たちは毎朝7時に朝食をとる。",
+  "why": "食事の名前（breakfast / lunch / dinner）にはふつう冠詞をつけない。",
+  "wrong": {
+   "a breakfast": "形容詞がつかない食事名には a をつけない。",
+   "the breakfast": "毎朝の朝食を一般的に言うので the はつけない。",
+   "breakfasts": "食事名は複数形にしない。"
+  }
+ },
+ {
+  "id": "MK-K-048",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "MK-08",
+  "type": "空所補充",
+  "stem": "All the ( ) on the bus were asked to wear seat belts.",
+  "choices": [
+   "customers",
+   "guests",
+   "clients",
+   "passengers"
+  ],
+  "answer": "passengers",
+  "ja": "バスの乗客は全員シートベルトを締めるよう求められた。",
+  "why": "バスなどの乗り物の乗客は passenger。",
+  "wrong": {
+   "customers": "customer は店の客。",
+   "guests": "guest は招待客や宿泊客。",
+   "clients": "client は弁護士などの依頼人。"
+  }
+ },
+ {
+  "id": "MK-K-049",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "MK-21",
+  "type": "空所補充",
+  "stem": "( ) is covered with snow.",
+  "choices": [
+   "The roof of the house",
+   "The house of the roof",
+   "Roof of the house",
+   "The house's of roof"
+  ],
+  "answer": "The roof of the house",
+  "ja": "その家の屋根は雪で覆われている。",
+  "why": "無生物の所有は of ～ で表す。「家の屋根」は the roof of the house。",
+  "wrong": {
+   "The house of the roof": "The house of the roof では「屋根の家」になり意味が逆。",
+   "Roof of the house": "roof は数えられる名詞なので the が必要。",
+   "The house's of roof": "所有格の後に of を置く形はない。"
+  }
+ },
+ {
+  "id": "MK-K-050",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "MK-05",
+  "type": "空所補充",
+  "stem": "No news ( ) good news.",
+  "choices": [
+   "are",
+   "were",
+   "is",
+   "have"
+  ],
+  "answer": "is",
+  "ja": "便りのないのはよい便り。",
+  "why": "news は -s で終わるが単数扱いの不可算名詞。動詞は is で受ける。",
+  "wrong": {
+   "are": "news は単数扱いなので are は使えない。",
+   "were": "news は単数扱いで、ことわざなので現在形を使う。",
+   "have": "have では文が成り立たない（be 動詞が必要）。"
+  }
+ },
+ {
+  "id": "MK-K-051",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "MK-17",
+  "type": "空所補充",
+  "stem": "I waited for half ( ) hour in front of the theater.",
+  "choices": [
+   "a",
+   "one",
+   "an",
+   "of"
+  ],
+  "answer": "an",
+  "ja": "劇場の前で30分待った。",
+  "why": "「30分」は half an hour。half は冠詞の前に置き、hour は母音の音で始まるので an。",
+  "wrong": {
+   "a": "hour は母音の音で始まるので a ではなく an。",
+   "one": "half one hour という言い方はない。",
+   "of": "half of hour とは言わない。half の後には an が必要。"
+  }
+ },
+ {
+  "id": "MK-K-052",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "MK-09",
+  "type": "空所補充",
+  "stem": "How much is the bus ( ) to the city hall?",
+  "choices": [
+   "fee",
+   "fine",
+   "salary",
+   "fare"
+  ],
+  "answer": "fare",
+  "ja": "市役所までのバス代はいくらですか。",
+  "why": "バス・電車・タクシーなどの運賃は fare。",
+  "wrong": {
+   "fee": "fee は入場料や専門職への謝礼。",
+   "fine": "fine は罰金。",
+   "salary": "salary は給料。"
+  }
+ },
+ {
+  "id": "MK-K-053",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "MK-12",
+  "type": "空所補充",
+  "stem": "This shop sells rice by ( ) kilo.",
+  "choices": [
+   "the",
+   "a",
+   "an",
+   "one"
+  ],
+  "answer": "the",
+  "ja": "この店は米をキロ単位で売っている。",
+  "why": "「～単位で」は by the＋単位。by the kilo で「キロ単位で」。",
+  "wrong": {
+   "a": "by の後の単位には a ではなく the をつける。",
+   "an": "by の後の単位には the をつけ、kilo は子音の音で始まるので an にもならない。",
+   "one": "by one kilo では「1キロの差で」の意味になる。"
+  }
+ },
+ {
+  "id": "MK-K-054",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "MK-11",
+  "type": "空所補充",
+  "stem": "I bought a book and a magazine. ( ) book was very interesting.",
+  "choices": [
+   "A",
+   "The",
+   "An",
+   "Some"
+  ],
+  "answer": "The",
+  "ja": "本と雑誌を買った。その本はとてもおもしろかった。",
+  "why": "前の文に出た「本」をもう一度言うので the。",
+  "wrong": {
+   "A": "一度話に出た名詞をくり返すときは a ではなく the。",
+   "An": "book は子音の音で始まり、また前に出た名詞なので the。",
+   "Some": "some book では「どれかの本」になり、前に出た本を指せない。"
+  }
+ },
+ {
+  "id": "MK-K-055",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "MK-05",
+  "type": "空所補充",
+  "stem": "There are many ( ) in the field near my uncle's farm.",
+  "choices": [
+   "sheep",
+   "sheeps",
+   "sheepes",
+   "a sheep"
+  ],
+  "answer": "sheep",
+  "ja": "おじの農場の近くの野原にはたくさんの羊がいる。",
+  "why": "sheep は単数と複数が同じ形の名詞。many の後でも sheep のまま。",
+  "wrong": {
+   "sheeps": "sheep は単複同形で -s をつけない。",
+   "sheepes": "sheepes というつづりはない。",
+   "a sheep": "many の後に a は置けない。"
+  }
+ },
+ {
+  "id": "MK-K-056",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "MK-02",
+  "type": "空所補充",
+  "stem": "She bought two ( ) of bread at the bakery.",
+  "choices": [
+   "loaves",
+   "loafs",
+   "loaf",
+   "breads"
+  ],
+  "answer": "loaves",
+  "ja": "彼女はパン屋でパンを2斤買った。",
+  "why": "bread は不可算名詞なので単位の loaf を使う。2つなので loaf の複数形 loaves にする。",
+  "wrong": {
+   "loafs": "loaf の複数形は loaves。loafs というつづりはない。",
+   "loaf": "two の後なので単位の名詞も複数形にする。",
+   "breads": "bread は不可算名詞で、two breads of bread という形はない。"
+  }
+ },
+ {
+  "id": "MK-K-057",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "MK-24",
+  "type": "空所補充",
+  "stem": "The number of cars in this city ( ) increasing.",
+  "choices": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "answer": "is",
+  "ja": "この市の車の数は増えている。",
+  "why": "the number of ～ は「～の数」で、主語の中心は number なので単数扱い。",
+  "wrong": {
+   "are": "the number of ～ は単数扱いなので are は使えない。",
+   "were": "単数扱いなので were は使えない。",
+   "have been": "単数扱いなので have は使えない。"
+  }
+ },
+ {
+  "id": "MK-K-058",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "MK-21",
+  "type": "空所補充",
+  "stem": "That is ( ) car. He bought it last year.",
+  "choices": [
+   "my father",
+   "my father's",
+   "my fathers",
+   "of my father"
+  ],
+  "answer": "my father's",
+  "ja": "あれは父の車だ。父は去年それを買った。",
+  "why": "人の所有は名詞に 's をつける。my father's car で「父の車」。",
+  "wrong": {
+   "my father": "my father car では「父」と「車」が並ぶだけで所有の意味にならない。",
+   "my fathers": "fathers は複数形で、所有の意味にならない。",
+   "of my father": "of my father は名詞の後に置く形で、car の前には置けない。"
+  }
+ },
+ {
+  "id": "MK-K-059",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "MK-15",
+  "type": "空所補充",
+  "stem": "Please send me the report by ( ).",
+  "choices": [
+   "an e-mail",
+   "e-mail",
+   "the e-mail",
+   "e-mails"
+  ],
+  "answer": "e-mail",
+  "ja": "報告書をメールで送ってください。",
+  "why": "通信手段を表す by の後の名詞は無冠詞・単数。by e-mail の形。",
+  "wrong": {
+   "an e-mail": "by の後の通信手段には an をつけない。",
+   "the e-mail": "by の後の通信手段には the をつけない。",
+   "e-mails": "手段を表すときは複数形にしない。"
+  }
+ },
+ {
+  "id": "MK-K-060",
+  "unit": "名詞・冠詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "MK-04",
+  "type": "空所補充",
+  "stem": "I want to make ( ) with students from other countries.",
+  "choices": [
+   "friend",
+   "a friend",
+   "the friend",
+   "friends"
+  ],
+  "answer": "friends",
+  "ja": "外国の生徒たちと友達になりたい。",
+  "why": "make friends with ～（～と友達になる）は、自分と相手の2人以上がいるので friends と複数形にする。",
+  "wrong": {
+   "friend": "make friends with は複数形で使う。",
+   "a friend": "相手と互いに友達になるので複数形 friends にする。a friend では成り立たない。",
+   "the friend": "the friend では「その友達」になり、決まった言い方にならない。"
+  }
+ },
+ {
+  "id": "MK-H-001",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 1,
+  "card": "MK-20",
+  "type": "空所補充",
+  "stem": "This bus will ( ) you to the city museum.",
+  "choices": [
+   "take",
+   "go",
+   "come",
+   "arrive"
+  ],
+  "answer": "take",
+  "ja": "このバスに乗れば市立博物館に行けます。",
+  "why": "物を主語にして「人を～へ連れていく」は take＋人＋to ～。",
+  "wrong": {
+   "go": "go は自動詞で、目的語 you をとれない。",
+   "come": "come は自動詞で、目的語 you をとれない。",
+   "arrive": "arrive は自動詞で、目的語 you をとれない。"
+  }
+ },
+ {
+  "id": "MK-H-002",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 1,
+  "card": "MK-03",
+  "type": "空所補充",
+  "stem": "The police ( ) arrived at the scene within five minutes.",
+  "choices": [
+   "has",
+   "is",
+   "was",
+   "have"
+  ],
+  "answer": "have",
+  "ja": "警察は5分以内に現場に到着した。",
+  "why": "police は常に複数扱いなので、現在完了は have arrived。",
+  "wrong": {
+   "has": "police は複数扱いなので has は使えない。",
+   "is": "arrive は自動詞なので is arrived という受動態にはならない。",
+   "was": "was arrived という形はなく、police は複数扱い。"
+  }
+ },
+ {
+  "id": "MK-H-003",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 1,
+  "card": "MK-05",
+  "type": "空所補充",
+  "stem": "Mathematics ( ) my favorite subject.",
+  "choices": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "answer": "is",
+  "ja": "数学は私の一番好きな科目だ。",
+  "why": "学問名の mathematics は -s で終わるが単数扱い。",
+  "wrong": {
+   "are": "mathematics は単数扱いなので are は使えない。",
+   "were": "単数扱いなので were は使えない。",
+   "have been": "単数扱いなので have been は使えない。"
+  }
+ },
+ {
+  "id": "MK-H-004",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 1,
+  "card": "MK-07",
+  "type": "空所補充",
+  "stem": "Ms. Ono has a lot of ( ) in teaching math.",
+  "choices": [
+   "experiences",
+   "an experience",
+   "experience",
+   "the experiences"
+  ],
+  "answer": "experience",
+  "ja": "小野先生は数学を教える経験が豊富だ。",
+  "why": "積み重ねた「経験・知識」の意味の experience は不可算名詞。a lot of experience の形。",
+  "wrong": {
+   "experiences": "experiences は1回1回の「体験」の意味で、教える経験の豊富さを表さない。",
+   "an experience": "a lot of の後に an は置けない。",
+   "the experiences": "a lot of の後に the は置けない。"
+  }
+ },
+ {
+  "id": "MK-H-005",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 1,
+  "card": "MK-12",
+  "type": "空所補充",
+  "stem": "You can rent a bike by ( ) hour or by the day.",
+  "choices": [
+   "an",
+   "a",
+   "the",
+   "one"
+  ],
+  "answer": "the",
+  "ja": "自転車は時間単位でも日単位でも借りられる。",
+  "why": "by the day と並んでいるとおり、「～単位で」は by the＋単位。",
+  "wrong": {
+   "an": "by の後の単位には an ではなく the をつける。",
+   "a": "by の後の単位には the をつける。hour は母音の音で始まる。",
+   "one": "by one hour では「1時間の差で」の意味になる。"
+  }
+ },
+ {
+  "id": "MK-H-006",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 1,
+  "card": "MK-23",
+  "type": "空所補充",
+  "stem": "Much to my ( ), the concert was canceled.",
+  "choices": [
+   "disappointment",
+   "disappointed",
+   "disappointing",
+   "disappoint"
+  ],
+  "answer": "disappointment",
+  "ja": "とてもがっかりしたことに、コンサートは中止になった。",
+  "why": "to＋所有格の後には感情を表す名詞が来る。disappointment（失望）。",
+  "wrong": {
+   "disappointed": "disappointed は形容詞（分詞）で、所有格の後に置けない。",
+   "disappointing": "disappointing は「がっかりさせる」の意味の形容詞で、所有格の後に置けない。",
+   "disappoint": "disappoint は動詞で、所有格の後に置けない。"
+  }
+ },
+ {
+  "id": "MK-H-007",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 1,
+  "card": "MK-16",
+  "type": "空所補充",
+  "stem": "My father taught me how to play ( ).",
+  "choices": [
+   "the chess",
+   "a chess",
+   "chesses",
+   "chess"
+  ],
+  "answer": "chess",
+  "ja": "父は私にチェスのやり方を教えてくれた。",
+  "why": "スポーツやゲームの名前は play の後で無冠詞。",
+  "wrong": {
+   "the chess": "ゲーム名には the をつけない（楽器なら the を使う）。",
+   "a chess": "ゲーム名には a をつけない。",
+   "chesses": "chess は複数形にしない。"
+  }
+ },
+ {
+  "id": "MK-H-008",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 1,
+  "card": "MK-10",
+  "type": "空所補充",
+  "stem": "Birds of ( ) feather flock together.",
+  "choices": [
+   "the",
+   "a",
+   "an",
+   "one"
+  ],
+  "answer": "a",
+  "ja": "類は友を呼ぶ（同じ羽の鳥は群れる）。",
+  "why": "of a ～ で「同じ～の」。of a feather は「同じ羽の」。",
+  "wrong": {
+   "the": "of the feather では「その羽の」になり、「同じ」の意味にならない。",
+   "an": "feather は子音の音で始まるので an ではない。",
+   "one": "of one feather という言い方はしない。"
+  }
+ },
+ {
+  "id": "MK-H-009",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 1,
+  "card": "MK-01",
+  "type": "空所補充",
+  "stem": "There ( ) a lot of new equipment in the science lab.",
+  "choices": [
+   "are",
+   "were",
+   "is",
+   "have"
+  ],
+  "answer": "is",
+  "ja": "理科室には新しい実験器具がたくさんある。",
+  "why": "equipment は不可算名詞なので、a lot of がついても単数扱い。現在の話なので is。",
+  "wrong": {
+   "are": "equipment は不可算名詞で単数扱いなので are は使えない。",
+   "were": "単数扱いなので were は使えない。",
+   "have": "There have という形では文が成り立たない。"
+  }
+ },
+ {
+  "id": "MK-H-010",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 1,
+  "card": "MK-14",
+  "type": "空所補充",
+  "stem": "This hospital takes care of ( ) injured from the accident.",
+  "choices": [
+   "an",
+   "the",
+   "a",
+   "some"
+  ],
+  "answer": "the",
+  "ja": "この病院はその事故のけが人の手当てをしている。",
+  "why": "the＋過去分詞でも「～な人々」を表す。the injured ＝ injured people。",
+  "wrong": {
+   "an": "an injured では後に名詞がなく文が成り立たない。",
+   "a": "a injured では後に名詞がなく、an にもなっていない。",
+   "some": "some injured では後に名詞がなく文が成り立たない。"
+  }
+ },
+ {
+  "id": "MK-H-011",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 2,
+  "card": "MK-20",
+  "type": "空所補充",
+  "stem": "What ( ) you to Japan?",
+  "choices": [
+   "came",
+   "went",
+   "brought",
+   "arrived"
+  ],
+  "answer": "brought",
+  "ja": "どうして日本に来たのですか。",
+  "why": "What brought you to ～? は「何があなたを～へ連れてきたか」→「なぜ～に来たのか」。",
+  "wrong": {
+   "came": "come は自動詞で、目的語 you をとれない。",
+   "went": "go は自動詞で、目的語 you をとれない。",
+   "arrived": "arrive は自動詞で、目的語 you をとれない。"
+  }
+ },
+ {
+  "id": "MK-H-012",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 2,
+  "card": "MK-15",
+  "type": "空所補充",
+  "stem": "I'll go to the airport ( ) taxi.",
+  "choices": [
+   "in",
+   "on",
+   "by",
+   "with"
+  ],
+  "answer": "by",
+  "ja": "空港へはタクシーで行きます。",
+  "why": "taxi に冠詞がないので交通手段の by を使う。",
+  "wrong": {
+   "in": "in を使うなら in a taxi のように冠詞が必要。",
+   "on": "タクシーに on は使わず、冠詞もない。",
+   "with": "with taxi という言い方はない。"
+  }
+ },
+ {
+  "id": "MK-H-013",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 2,
+  "card": "MK-13",
+  "type": "空所補充",
+  "stem": "The coach looked me in ( ) eye and said, \"Don't give up.\"",
+  "choices": [
+   "the",
+   "my",
+   "an",
+   "his"
+  ],
+  "answer": "the",
+  "ja": "コーチは私の目をじっと見て「あきらめるな」と言った。",
+  "why": "look＋人＋in the eye で「人の目をじっと見る」。身体部位の前は the。",
+  "wrong": {
+   "my": "人は me で示されているので、身体部位の前は所有格ではなく the。",
+   "an": "どの目かは決まっているので an ではない。",
+   "his": "his ではコーチ自身の目になり意味が通らない。"
+  }
+ },
+ {
+  "id": "MK-H-014",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 2,
+  "card": "MK-10",
+  "type": "空所補充",
+  "stem": "Take this medicine three times ( ) day after meals.",
+  "choices": [
+   "the",
+   "in",
+   "a",
+   "for"
+  ],
+  "answer": "a",
+  "ja": "この薬を1日3回、食後に飲みなさい。",
+  "why": "回数の後の a は「～につき」。three times a day で「1日3回」。",
+  "wrong": {
+   "the": "three times the day とは言わない。",
+   "in": "in day とは言わない。前置詞は不要で a を使う。",
+   "for": "for day とは言わない。「～につき」は a。"
+  }
+ },
+ {
+  "id": "MK-H-015",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 2,
+  "card": "MK-08",
+  "type": "空所補充",
+  "stem": "We invited fifty ( ) to our wedding party.",
+  "choices": [
+   "customers",
+   "guests",
+   "passengers",
+   "clients"
+  ],
+  "answer": "guests",
+  "ja": "私たちは結婚披露宴に50人の客を招待した。",
+  "why": "招待した客は guest。",
+  "wrong": {
+   "customers": "customer は店の客。",
+   "passengers": "passenger は乗り物の乗客。",
+   "clients": "client は弁護士などの依頼人。"
+  }
+ },
+ {
+  "id": "MK-H-016",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 2,
+  "card": "MK-01",
+  "type": "空所補充",
+  "stem": "The scenery from the top of the hill ( ) beautiful.",
+  "choices": [
+   "was",
+   "were",
+   "are",
+   "have been"
+  ],
+  "answer": "was",
+  "ja": "丘の頂上からの景色は美しかった。",
+  "why": "scenery（景色）は不可算名詞で単数扱い。選択肢で単数の動詞は was だけ。",
+  "wrong": {
+   "were": "scenery は不可算名詞で単数扱いなので were は使えない。",
+   "are": "単数扱いなので are は使えない。",
+   "have been": "単数扱いなので have been は使えない。"
+  }
+ },
+ {
+  "id": "MK-H-017",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 2,
+  "card": "MK-05",
+  "type": "空所補充",
+  "stem": "There are many ( ) of birds in this forest.",
+  "choices": [
+   "specie",
+   "species",
+   "specieses",
+   "speciess"
+  ],
+  "answer": "species",
+  "ja": "この森にはたくさんの種類の鳥がいる。",
+  "why": "species（種）は単数と複数が同じ形の名詞。many の後でも species。",
+  "wrong": {
+   "specie": "species は単数でも -s がついた形。specie という形は「硬貨」の意味の別の語。",
+   "specieses": "species は単複同形で、さらに -es はつけない。",
+   "speciess": "speciess というつづりはない。"
+  }
+ },
+ {
+  "id": "MK-H-018",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 2,
+  "card": "MK-17",
+  "type": "空所補充",
+  "stem": "It was ( ) day that we went to the beach.",
+  "choices": [
+   "a such hot",
+   "such a hot",
+   "such hot a",
+   "such the hot"
+  ],
+  "answer": "such a hot",
+  "ja": "とても暑い日だったので、私たちは海に行った。",
+  "why": "such は a の前に置く。such a＋形容詞＋名詞の語順。",
+  "wrong": {
+   "a such hot": "a は such の後に置く。",
+   "such hot a": "a は形容詞の前に置く。",
+   "such the hot": "such の後に the は置けない。"
+  }
+ },
+ {
+  "id": "MK-H-019",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 2,
+  "card": "MK-23",
+  "type": "空所補充",
+  "stem": "( ) everyone's surprise, the shy boy sang in front of the whole school.",
+  "choices": [
+   "For",
+   "By",
+   "With",
+   "To"
+  ],
+  "answer": "To",
+  "ja": "みんなが驚いたことに、その内気な少年は全校生徒の前で歌った。",
+  "why": "「～が驚いたことに」は to＋所有格＋surprise。",
+  "wrong": {
+   "For": "for everyone's surprise という言い方はない。",
+   "By": "by everyone's surprise という言い方はない。",
+   "With": "with everyone's surprise という言い方はない。"
+  }
+ },
+ {
+  "id": "MK-H-020",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 2,
+  "card": "MK-03",
+  "type": "空所補充",
+  "stem": "Cattle ( ) raised on this farm for their milk.",
+  "choices": [
+   "is",
+   "are",
+   "has been",
+   "was"
+  ],
+  "answer": "are",
+  "ja": "この農場では牛乳をとるために牛が飼育されている。",
+  "why": "cattle は常に複数扱い。受動態の be は are になる。",
+  "wrong": {
+   "is": "cattle は複数扱いなので is は使えない。",
+   "has been": "cattle は複数扱いなので has been は使えない。",
+   "was": "cattle は複数扱いなので was は使えない。"
+  }
+ },
+ {
+  "id": "MK-H-021",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 3,
+  "card": "MK-11",
+  "type": "空所補充",
+  "stem": "Do you know ( ) name of the man who lives next door?",
+  "choices": [
+   "the",
+   "a",
+   "an",
+   "some"
+  ],
+  "answer": "the",
+  "ja": "隣に住んでいる男の人の名前を知っていますか。",
+  "why": "of the man ～ で「どの名前か」が1つに決まるので the。",
+  "wrong": {
+   "a": "その男の名前は1つに決まるので a ではなく the。",
+   "an": "name は子音の音で始まり、また限定されているので the。",
+   "some": "some name では「何かの名前」になり意味が通らない。"
+  }
+ },
+ {
+  "id": "MK-H-022",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 3,
+  "card": "MK-06",
+  "type": "空所補充",
+  "stem": "The museum is a ( ) drive from here.",
+  "choices": [
+   "twenty-minutes",
+   "twenty minute",
+   "twenty-minute",
+   "twenty-minute's"
+  ],
+  "answer": "twenty-minute",
+  "ja": "博物館はここから車で20分だ。",
+  "why": "名詞 drive の前で「20分の」と形容詞にするので、ハイフンで結び minute を単数形にする。",
+  "wrong": {
+   "twenty-minutes": "ハイフンで結んで名詞の前に置くときは単数形にする。",
+   "twenty minute": "名詞の前で形容詞にするときはハイフンで結ぶ。",
+   "twenty-minute's": "所有格の minute's にはしない。"
+  }
+ },
+ {
+  "id": "MK-H-023",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 3,
+  "card": "MK-13",
+  "type": "空所補充",
+  "stem": "The grandmother patted the boy ( ) the head.",
+  "choices": [
+   "in",
+   "at",
+   "by",
+   "on"
+  ],
+  "answer": "on",
+  "ja": "祖母は男の子の頭をなでた。",
+  "why": "pat＋人＋on the head（頭を軽くたたく）。表面に触れる動作なので on。",
+  "wrong": {
+   "in": "in は目・顔・腹など内側に入る感じの部位に使う。",
+   "at": "at the head では「頭をめがけて」の意味になり、なでる動作に合わない。",
+   "by": "by はつかむ動作（catch / take A by ～）に使う。"
+  }
+ },
+ {
+  "id": "MK-H-024",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 3,
+  "card": "MK-03",
+  "type": "空所補充",
+  "stem": "We called ( ) as soon as we found the window broken.",
+  "choices": [
+   "a police",
+   "the police",
+   "the polices",
+   "polices"
+  ],
+  "answer": "the police",
+  "ja": "窓が割られているのを見つけてすぐに、私たちは警察に電話した。",
+  "why": "police（警察）は the police の形で使い、a も -s もつけない。",
+  "wrong": {
+   "a police": "police に a はつけない。警官1人なら a police officer。",
+   "the polices": "police は複数形にしない。",
+   "polices": "police は複数形にしない。"
+  }
+ },
+ {
+  "id": "MK-H-025",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 3,
+  "card": "MK-24",
+  "type": "空所補充",
+  "stem": "The number of foreign tourists ( ) increased sharply.",
+  "choices": [
+   "have",
+   "are",
+   "has",
+   "were"
+  ],
+  "answer": "has",
+  "ja": "外国人旅行者の数は急に増えた。",
+  "why": "the number of ～ は単数扱いなので has increased。",
+  "wrong": {
+   "have": "the number of ～ は単数扱いなので have は使えない。",
+   "are": "単数扱いで、are increased という受動態にもならない。",
+   "were": "単数扱いで、were increased という受動態にもならない。"
+  }
+ },
+ {
+  "id": "MK-H-026",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 3,
+  "card": "MK-17",
+  "type": "空所補充",
+  "stem": "( ) students in the class passed the test.",
+  "choices": [
+   "The all",
+   "All of",
+   "The whole",
+   "All the"
+  ],
+  "answer": "All the",
+  "ja": "クラスの生徒は全員そのテストに合格した。",
+  "why": "all は the の前に置く。all the＋複数名詞の語順。",
+  "wrong": {
+   "The all": "the は all の後に置く。",
+   "All of": "all of の後には the が必要（all of the students）。",
+   "The whole": "whole は数えられる名詞の複数形には使わない。"
+  }
+ },
+ {
+  "id": "MK-H-027",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 3,
+  "card": "MK-01",
+  "type": "空所補充",
+  "stem": "We didn't get ( ) information about the accident.",
+  "choices": [
+   "much",
+   "many",
+   "an",
+   "few"
+  ],
+  "answer": "much",
+  "ja": "その事故についてはあまり情報が得られなかった。",
+  "why": "information は不可算名詞なので量を表す much を使う。not much で「あまり～ない」。",
+  "wrong": {
+   "many": "many は数えられる名詞の複数形に使う。",
+   "an": "information は不可算名詞なので an はつかない。",
+   "few": "few は数えられる名詞の複数形に使う。"
+  }
+ },
+ {
+  "id": "MK-H-028",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 3,
+  "card": "MK-15",
+  "type": "空所補充",
+  "stem": "He came to school ( ) his father's car.",
+  "choices": [
+   "by",
+   "in",
+   "on",
+   "with"
+  ],
+  "answer": "in",
+  "ja": "彼は父親の車で学校に来た。",
+  "why": "所有格 his father's がつくので by は使えない。車には in を使う。",
+  "wrong": {
+   "by": "所有格がつくと by は使えない（by car なら可）。",
+   "on": "車・タクシーには in を使う。on はバス・電車など。",
+   "with": "with では「車を使って」の意味にならない。"
+  }
+ },
+ {
+  "id": "MK-H-029",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 3,
+  "card": "MK-08",
+  "type": "空所補充",
+  "stem": "The lawyer has many ( ) from big companies.",
+  "choices": [
+   "clients",
+   "guests",
+   "passengers",
+   "audiences"
+  ],
+  "answer": "clients",
+  "ja": "その弁護士は大企業の依頼人を多く抱えている。",
+  "why": "弁護士などの専門職に仕事を頼む客は client。",
+  "wrong": {
+   "guests": "guest は招待客や宿泊客。",
+   "passengers": "passenger は乗り物の乗客。",
+   "audiences": "audience は聴衆（集団）で、弁護士の依頼人の意味にならない。"
+  }
+ },
+ {
+  "id": "MK-H-030",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 3,
+  "card": "MK-21",
+  "type": "空所補充",
+  "stem": "This old car ( ) is still running well.",
+  "choices": [
+   "of my father",
+   "my father's",
+   "of my father's",
+   "of my fathers"
+  ],
+  "answer": "of my father's",
+  "ja": "父のこの古い車はまだよく走る。",
+  "why": "this と所有格は並べられないので、名詞の後に of＋所有格を置く（二重所有）。",
+  "wrong": {
+   "of my father": "二重所有では of の後を所有格にする（of my father's）。",
+   "my father's": "名詞の後に所有格だけを置くことはできない。",
+   "of my fathers": "fathers は複数形で、所有格になっていない。"
+  }
+ },
+ {
+  "id": "MK-H-031",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 4,
+  "card": "MK-11",
+  "type": "空所補充",
+  "stem": "( ) earth goes around the sun once a year.",
+  "choices": [
+   "An",
+   "The",
+   "A",
+   "Some"
+  ],
+  "answer": "The",
+  "ja": "地球は1年に1回太陽のまわりを回る。",
+  "why": "地球は1つしかないので the earth。",
+  "wrong": {
+   "An": "唯一のものには an ではなく the。",
+   "A": "唯一のものには a ではなく the。",
+   "Some": "some earth では「いくらかの土」の意味になる。"
+  }
+ },
+ {
+  "id": "MK-H-032",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 4,
+  "card": "MK-01",
+  "type": "空所補充",
+  "stem": "Thank you for ( ). It helped me a lot.",
+  "choices": [
+   "an advice",
+   "your advices",
+   "your advice",
+   "advices"
+  ],
+  "answer": "your advice",
+  "ja": "助言をありがとう。とても助かりました。",
+  "why": "advice は不可算名詞なので a も -s もつかない。your advice の形にする。",
+  "wrong": {
+   "an advice": "advice は不可算名詞なので an はつかない。",
+   "your advices": "advice は不可算名詞なので複数形にしない。",
+   "advices": "advice は複数形にならない。"
+  }
+ },
+ {
+  "id": "MK-H-033",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 4,
+  "card": "MK-08",
+  "type": "空所補充",
+  "stem": "There was a large ( ) at the concert last night.",
+  "choices": [
+   "audience",
+   "audiences",
+   "customer",
+   "passenger"
+  ],
+  "answer": "audience",
+  "ja": "昨夜のコンサートには大勢の聴衆がいた。",
+  "why": "コンサートの聴衆は audience。集合名詞なので、多いことは a large audience で表す。",
+  "wrong": {
+   "audiences": "a large の後なので単数形。audience は集合名詞で、多いことは large で表す。",
+   "customer": "customer は店の客で、a large customer では「大柄な客1人」になる。",
+   "passenger": "passenger は乗り物の乗客。"
+  }
+ },
+ {
+  "id": "MK-H-034",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 4,
+  "card": "MK-24",
+  "type": "空所補充",
+  "stem": "( ) of people visit the temple every year.",
+  "choices": [
+   "The large number",
+   "A large number",
+   "A large amount",
+   "A great deal"
+  ],
+  "answer": "A large number",
+  "ja": "毎年多くの人がその寺を訪れる。",
+  "why": "people は数えられる名詞の複数扱い。「多くの～」は a large number of。",
+  "wrong": {
+   "The large number": "the number of ～ は「～の数」で、動詞 visit の主語にならない。",
+   "A large amount": "a large amount of は不可算名詞に使う。",
+   "A great deal": "a great deal of は不可算名詞に使う。"
+  }
+ },
+ {
+  "id": "MK-H-035",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 4,
+  "card": "MK-18",
+  "type": "空所補充",
+  "stem": "The tour boat sailed slowly down ( ) Thames.",
+  "choices": [
+   "the",
+   "a",
+   "an",
+   "its"
+  ],
+  "answer": "the",
+  "ja": "遊覧船はゆっくりとテムズ川を下った。",
+  "why": "川の名前には the をつける。the Thames。",
+  "wrong": {
+   "a": "固有名詞の川の名前に a はつけない。",
+   "an": "川の名前には the をつける。",
+   "its": "its Thames とは言わない。"
+  }
+ },
+ {
+  "id": "MK-H-036",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 4,
+  "card": "MK-06",
+  "type": "空所補充",
+  "stem": "Professor Kato wrote a ( ) report about climate change.",
+  "choices": [
+   "300-pages",
+   "300 pages",
+   "300-page",
+   "300-page's"
+  ],
+  "answer": "300-page",
+  "ja": "加藤教授は気候変動について300ページの報告書を書いた。",
+  "why": "名詞 report の前に置く「数詞-名詞」はハイフンで結び、名詞を単数形にする。",
+  "wrong": {
+   "300-pages": "名詞の前に置くときは page を単数形にする。",
+   "300 pages": "a の後に複数形の pages を置くと数が合わない。名詞の前ではハイフンで結ぶ。",
+   "300-page's": "所有格の page's にはしない。"
+  }
+ },
+ {
+  "id": "MK-H-037",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 4,
+  "card": "MK-04",
+  "type": "空所補充",
+  "stem": "I made ( ) with a girl from Canada at summer camp.",
+  "choices": [
+   "a friend",
+   "friend",
+   "the friends",
+   "friends"
+  ],
+  "answer": "friends",
+  "ja": "サマーキャンプでカナダから来た女の子と友達になった。",
+  "why": "make friends with ～ は相手と自分の2人以上が関わるので friends と複数形にする。",
+  "wrong": {
+   "a friend": "make a friend with とは言わない。with ～ と組むときは複数形。",
+   "friend": "make friend with と単数にはしない。",
+   "the friends": "the friends では「その友人たち」になり、決まった言い方にならない。"
+  }
+ },
+ {
+  "id": "MK-H-038",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 4,
+  "card": "MK-13",
+  "type": "空所補充",
+  "stem": "A child pulled me ( ) the sleeve and asked for help.",
+  "choices": [
+   "by",
+   "on",
+   "in",
+   "at"
+  ],
+  "answer": "by",
+  "ja": "子どもが私の袖を引っぱって助けを求めた。",
+  "why": "つかんで引く動作は pull＋人＋by the＋部分。by で「つかむ場所」を示す。",
+  "wrong": {
+   "on": "on は表面に触れる動作（tap / pat）に使う。",
+   "in": "in は目・顔などに使い、袖をつかむ動作には合わない。",
+   "at": "pull A at the sleeve という形はない。"
+  }
+ },
+ {
+  "id": "MK-H-039",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 4,
+  "card": "MK-16",
+  "type": "空所補充",
+  "stem": "Mr. Ito was appointed ( ) of the new committee.",
+  "choices": [
+   "a chairperson",
+   "chairperson",
+   "chairpersons",
+   "chairperson's"
+  ],
+  "answer": "chairperson",
+  "ja": "伊藤氏は新しい委員会の委員長に任命された。",
+  "why": "1人しかいない役職が補語になるときは無冠詞。be appointed chairperson。",
+  "wrong": {
+   "a chairperson": "1人だけの役職が補語になるときは a をつけない。",
+   "chairpersons": "伊藤氏1人の役職なので複数形にしない。",
+   "chairperson's": "所有格の形は補語にならない。"
+  }
+ },
+ {
+  "id": "MK-H-040",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 4,
+  "card": "MK-21",
+  "type": "空所補充",
+  "stem": "Mary is ( ).",
+  "choices": [
+   "a my classmate",
+   "a classmate of mine",
+   "my a classmate",
+   "a classmate of me"
+  ],
+  "answer": "a classmate of mine",
+  "ja": "メアリーは私のクラスメートの一人だ。",
+  "why": "a と my は並べられないので、a classmate of mine の形にする。",
+  "wrong": {
+   "a my classmate": "a と my を並べることはできない。",
+   "my a classmate": "my と a を並べることはできない。",
+   "a classmate of me": "of の後は所有代名詞 mine。me は使わない。"
+  }
+ },
+ {
+  "id": "MK-H-041",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 5,
+  "card": "MK-12",
+  "type": "空所補充",
+  "stem": "In this country, gasoline is sold by ( ) liter.",
+  "choices": [
+   "the",
+   "a",
+   "an",
+   "its"
+  ],
+  "answer": "the",
+  "ja": "この国ではガソリンはリットル単位で売られている。",
+  "why": "「～単位で」は by the＋単位。by the liter。",
+  "wrong": {
+   "a": "by の後の単位には a ではなく the をつける。",
+   "an": "by の後の単位には the をつける。liter は子音の音で始まる。",
+   "its": "by its liter とは言わない。"
+  }
+ },
+ {
+  "id": "MK-H-042",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 5,
+  "card": "MK-19",
+  "type": "空所補充",
+  "stem": "Kenji won every race this year. He is a very ( ) runner.",
+  "choices": [
+   "fast",
+   "fastly",
+   "speedily",
+   "fastest"
+  ],
+  "answer": "fast",
+  "ja": "ケンジは今年すべてのレースで勝った。彼はとても足が速い。",
+  "why": "名詞 runner を修飾するのは形容詞 fast。a fast runner ＝ runs fast。",
+  "wrong": {
+   "fastly": "fast は形容詞と副詞が同じ形で、fastly という語はない。",
+   "speedily": "speedily は副詞なので名詞の前に置けない。",
+   "fastest": "最上級 fastest には the が必要で、very もつけられない。"
+  }
+ },
+ {
+  "id": "MK-H-043",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 5,
+  "card": "MK-09",
+  "type": "空所補充",
+  "stem": "He had to pay a ( ) for driving too fast.",
+  "choices": [
+   "fare",
+   "fee",
+   "tip",
+   "fine"
+  ],
+  "answer": "fine",
+  "ja": "彼はスピード違反で罰金を払わなければならなかった。",
+  "why": "違反に対して払うお金は fine（罰金）。",
+  "wrong": {
+   "fare": "fare は乗り物の運賃。",
+   "fee": "fee は入場料や専門職への謝礼で、違反の罰としてのお金ではない。",
+   "tip": "tip はサービスへの心づけ。"
+  }
+ },
+ {
+  "id": "MK-H-044",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 5,
+  "card": "MK-02",
+  "type": "空所補充",
+  "stem": "How many ( ) do you have?",
+  "choices": [
+   "baggages",
+   "baggage",
+   "piece of baggages",
+   "pieces of baggage"
+  ],
+  "answer": "pieces of baggage",
+  "ja": "荷物は何個お持ちですか。",
+  "why": "baggage は不可算名詞なので、数をたずねるときは pieces of baggage を使う。How many の後なので pieces と複数形。",
+  "wrong": {
+   "baggages": "baggage は不可算名詞なので複数形にしない。",
+   "baggage": "How many の後には数えられる名詞の複数形が必要。baggage は数えられない。",
+   "piece of baggages": "数えるのは piece なので pieces と複数形にし、baggage には -s をつけない。"
+  }
+ },
+ {
+  "id": "MK-H-045",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 5,
+  "card": "MK-24",
+  "type": "空所補充",
+  "stem": "She spent ( ) money on clothes last month.",
+  "choices": [
+   "a great many",
+   "a large number of",
+   "many",
+   "a great deal of"
+  ],
+  "answer": "a great deal of",
+  "ja": "彼女は先月、服に大金を使った。",
+  "why": "money は不可算名詞なので、量が多いことは a great deal of で表す。",
+  "wrong": {
+   "a great many": "a great many は数えられる名詞の複数形に使う。",
+   "a large number of": "a large number of は数えられる名詞の複数形に使う。",
+   "many": "many は数えられる名詞の複数形に使う。"
+  }
+ },
+ {
+  "id": "MK-H-046",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 5,
+  "card": "MK-13",
+  "type": "空所補充",
+  "stem": "He was hit in ( ) face by a ball during the game.",
+  "choices": [
+   "his",
+   "a",
+   "the",
+   "her"
+  ],
+  "answer": "the",
+  "ja": "彼は試合中にボールが顔に当たった。",
+  "why": "受動態でも「前置詞＋the＋身体部位」の形は変わらない。in the face。",
+  "wrong": {
+   "his": "身体部位の前は所有格ではなく the。",
+   "a": "どの顔かは決まっているので a ではない。",
+   "her": "her では別の人の顔になり意味が通らない。"
+  }
+ },
+ {
+  "id": "MK-H-047",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 5,
+  "card": "MK-16",
+  "type": "空所補充",
+  "stem": "My father went to ( ) to talk with my teacher.",
+  "choices": [
+   "school",
+   "a school",
+   "the school",
+   "schools"
+  ],
+  "answer": "the school",
+  "ja": "父は私の担任と話すために学校へ行った。",
+  "why": "父は勉強しに行くのではなく建物を訪ねるので、the school と冠詞をつける。",
+  "wrong": {
+   "school": "go to school は「通学する・授業を受けに行く」の意味で、父が先生を訪ねる場合には合わない。",
+   "a school": "a school では「どこかの学校」になり、私の学校を指せない。",
+   "schools": "schools では複数の学校になってしまう。"
+  }
+ },
+ {
+  "id": "MK-H-048",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 5,
+  "card": "MK-06",
+  "type": "空所補充",
+  "stem": "My daughter is ( ), so she can't ride this roller coaster.",
+  "choices": [
+   "five years old",
+   "five-year-old",
+   "five-years-old",
+   "five year old"
+  ],
+  "answer": "five years old",
+  "ja": "娘は5歳なので、このジェットコースターには乗れない。",
+  "why": "be 動詞の後の補語で年齢を言うときは five years old（ハイフンなし・複数形）。",
+  "wrong": {
+   "five-year-old": "five-year-old は名詞の前に置く形容詞。補語なら five years old（名詞として使うなら a が必要）。",
+   "five-years-old": "ハイフンで結んだ形で years と複数にすることはない。",
+   "five year old": "five の後なので year は複数形 years にする。"
+  }
+ },
+ {
+  "id": "MK-H-049",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 5,
+  "card": "MK-22",
+  "type": "空所補充",
+  "stem": "We had dinner at ( ) last night.",
+  "choices": [
+   "Kate",
+   "Kates",
+   "Kate of",
+   "Kate's"
+  ],
+  "answer": "Kate's",
+  "ja": "昨夜はケイトの家で夕食をとった。",
+  "why": "Kate's で Kate's house（ケイトの家）の意味。house が省略されている。",
+  "wrong": {
+   "Kate": "at Kate では場所を表せない。",
+   "Kates": "Kates は所有格ではなく、場所を表さない。",
+   "Kate of": "Kate of の後に名詞がなく文が成り立たない。"
+  }
+ },
+ {
+  "id": "MK-H-050",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 5,
+  "card": "MK-04",
+  "type": "空所補充",
+  "stem": "These scissors ( ) not sharp enough to cut cardboard.",
+  "choices": [
+   "is",
+   "was",
+   "has",
+   "are"
+  ],
+  "answer": "are",
+  "ja": "このはさみは段ボールを切るほど鋭くない。",
+  "why": "scissors は常に複数形の名詞なので、動詞も複数で受ける。",
+  "wrong": {
+   "is": "scissors は複数扱いなので is は使えない。",
+   "was": "scissors は複数扱いなので was は使えない。",
+   "has": "has not sharp という形はない。"
+  }
+ },
+ {
+  "id": "MK-H-051",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 6,
+  "card": "MK-19",
+  "type": "空所補充",
+  "stem": "She is a ( ) speaker of English.",
+  "choices": [
+   "well",
+   "goodly",
+   "good",
+   "best"
+  ],
+  "answer": "good",
+  "ja": "彼女は英語を話すのが上手だ。",
+  "why": "名詞 speaker を修飾するのは形容詞 good。a good speaker ＝ speaks well。",
+  "wrong": {
+   "well": "well は副詞なので名詞の前に置けない。",
+   "goodly": "goodly は「かなりの」という古い言い方で、「上手な」の意味にならない。",
+   "best": "best は最上級で the が必要。"
+  }
+ },
+ {
+  "id": "MK-H-052",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 6,
+  "card": "MK-14",
+  "type": "空所補充",
+  "stem": "The rich ( ) not always happy.",
+  "choices": [
+   "is",
+   "are",
+   "was",
+   "has"
+  ],
+  "answer": "are",
+  "ja": "金持ちが必ずしも幸せだとは限らない。",
+  "why": "the rich は「金持ちの人々」で複数扱い。一般的な内容なので現在の are。",
+  "wrong": {
+   "is": "the rich は複数扱いなので is は使えない。",
+   "was": "複数扱いなので was は使えない。",
+   "has": "has not happy という形はない。"
+  }
+ },
+ {
+  "id": "MK-H-053",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 6,
+  "card": "MK-22",
+  "type": "空所補充",
+  "stem": "I need to go to the ( ) to buy some medicine.",
+  "choices": [
+   "chemist",
+   "chemistry",
+   "chemist's",
+   "chemists of"
+  ],
+  "answer": "chemist's",
+  "ja": "薬を買いに薬局へ行かなければならない。",
+  "why": "the chemist's で the chemist's shop（薬局）の意味。shop が省略されている。",
+  "wrong": {
+   "chemist": "the chemist は「薬剤師」という人で、店の意味にならない。",
+   "chemistry": "chemistry は「化学」で、場所を表さない。",
+   "chemists of": "chemists of の後に名詞がなく文が成り立たない。"
+  }
+ },
+ {
+  "id": "MK-H-054",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 6,
+  "card": "MK-24",
+  "type": "空所補充",
+  "stem": "A number of problems ( ) to be solved.",
+  "choices": [
+   "remains",
+   "has remained",
+   "remain",
+   "is"
+  ],
+  "answer": "remain",
+  "ja": "多くの問題が未解決のままだ。",
+  "why": "a number of ～ は「多くの～」で複数扱い。現在形の複数 remain。",
+  "wrong": {
+   "remains": "a number of ～ は複数扱いなので、-s のついた remains は使えない。",
+   "has remained": "複数扱いなので has は使えない。",
+   "is": "複数扱いなので is は使えない。"
+  }
+ },
+ {
+  "id": "MK-H-055",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 6,
+  "card": "MK-02",
+  "type": "空所補充",
+  "stem": "She drank two ( ) of milk at breakfast.",
+  "choices": [
+   "glass",
+   "glasses",
+   "milks",
+   "pieces"
+  ],
+  "answer": "glasses",
+  "ja": "彼女は朝食に牛乳をコップ2杯飲んだ。",
+  "why": "飲み物は a glass of で数える。two の後なので glasses と複数形にする。",
+  "wrong": {
+   "glass": "two の後なので glass を複数形にする。",
+   "milks": "milk は不可算名詞で複数形にならない。",
+   "pieces": "piece は助言や家具などに使い、飲み物の量には使わない。"
+  }
+ },
+ {
+  "id": "MK-H-056",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 6,
+  "card": "MK-09",
+  "type": "空所補充",
+  "stem": "I have a lot of ( ) to do this weekend.",
+  "choices": [
+   "works",
+   "a work",
+   "job",
+   "work"
+  ],
+  "answer": "work",
+  "ja": "今週末はやらなければならない仕事がたくさんある。",
+  "why": "「仕事・作業」の意味の work は不可算名詞なので、a lot of work の形。",
+  "wrong": {
+   "works": "works は「作品」の意味になる。",
+   "a work": "a lot of の後に a は置けない。work は不可算。",
+   "job": "job は可算名詞なので、a lot of の後なら jobs にする必要がある。"
+  }
+ },
+ {
+  "id": "MK-H-057",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 6,
+  "card": "MK-12",
+  "type": "空所補充",
+  "stem": "Those construction workers are paid by ( ).",
+  "choices": [
+   "a week",
+   "weeks",
+   "week's",
+   "the week"
+  ],
+  "answer": "the week",
+  "ja": "あの建設作業員たちは週単位で給料をもらっている。",
+  "why": "「週単位で」は by the week。by の後の単位には the＋単数。",
+  "wrong": {
+   "a week": "by の後は the＋単位。a は数字の後で「～につき」に使う。",
+   "weeks": "by の後の単位は単数にし、the をつける。",
+   "week's": "所有格 week's は名詞の前で使う形。"
+  }
+ },
+ {
+  "id": "MK-H-058",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 6,
+  "card": "MK-07",
+  "type": "空所補充",
+  "stem": "I need some ( ) to write a letter on.",
+  "choices": [
+   "paper",
+   "papers",
+   "a paper",
+   "the papers"
+  ],
+  "answer": "paper",
+  "ja": "手紙を書く紙が少し必要だ。",
+  "why": "素材としての「紙」は不可算名詞。some paper の形。",
+  "wrong": {
+   "papers": "papers は「新聞・書類・論文」の意味になり、手紙を書く紙ではない。",
+   "a paper": "some の後に a は置けない。a paper は「新聞・論文」の意味。",
+   "the papers": "some の後に the は置けない。"
+  }
+ },
+ {
+  "id": "MK-H-059",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 6,
+  "card": "MK-04",
+  "type": "空所補充",
+  "stem": "I'm on good ( ) with my neighbors.",
+  "choices": [
+   "term",
+   "a term",
+   "the term",
+   "terms"
+  ],
+  "answer": "terms",
+  "ja": "私は近所の人たちと仲がよい。",
+  "why": "be on good terms with ～（～と仲がよい）は、相手との関係を表すので terms と複数形にする。",
+  "wrong": {
+   "term": "be on good terms with は複数形で使う。",
+   "a term": "good の前に a を置く形はなく、単数にもしない。",
+   "the term": "good の後に the は置けない。"
+  }
+ },
+ {
+  "id": "MK-H-060",
+  "unit": "名詞・冠詞",
+  "level": "標準",
+  "set": 6,
+  "card": "MK-16",
+  "type": "空所補充",
+  "stem": "We study ( ) in the third period on Mondays.",
+  "choices": [
+   "history",
+   "the history",
+   "a history",
+   "histories"
+  ],
+  "answer": "history",
+  "ja": "月曜日の3時間目には歴史を勉強する。",
+  "why": "教科名にはふつう冠詞をつけない。",
+  "wrong": {
+   "the history": "教科名には the をつけない。the history of ～ なら「～の歴史」の意味になる。",
+   "a history": "教科名には a をつけない。",
+   "histories": "教科名は複数形にしない。"
+  }
+ },
+ {
+  "id": "MK-O-001",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 1,
+  "card": "MK-08",
+  "type": "空所補充",
+  "stem": "The taxi driver helped the ( ) carry her bags.",
+  "choices": [
+   "passenger",
+   "guest",
+   "client",
+   "audience"
+  ],
+  "answer": "passenger",
+  "ja": "タクシーの運転手は乗客がかばんを運ぶのを手伝った。",
+  "why": "タクシーなど乗り物の乗客は passenger。",
+  "wrong": {
+   "guest": "guest は招待客や宿泊客。",
+   "client": "client は専門職への依頼人。",
+   "audience": "audience は聴衆の集団で、her とも合わない。"
+  }
+ },
+ {
+  "id": "MK-O-002",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 1,
+  "card": "MK-13",
+  "type": "空所補充",
+  "stem": "She looked him straight ( ) the eye and told the truth.",
+  "choices": [
+   "at",
+   "on",
+   "to",
+   "in"
+  ],
+  "answer": "in",
+  "ja": "彼女は彼の目をまっすぐに見て真実を話した。",
+  "why": "「人の目をじっと見る」は look＋人＋in the eye。",
+  "wrong": {
+   "at": "look＋人＋at the eye とは言わない。人を目的語にしたら in。",
+   "on": "on は表面に触れる動作に使う。",
+   "to": "to the eye では「目に対して」の意味になる。"
+  }
+ },
+ {
+  "id": "MK-O-003",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 1,
+  "card": "MK-18",
+  "type": "空所補充",
+  "stem": "( ) Alps attract many skiers every winter.",
+  "choices": [
+   "The",
+   "A",
+   "An",
+   "Some"
+  ],
+  "answer": "The",
+  "ja": "アルプス山脈には毎年冬に多くのスキーヤーが訪れる。",
+  "why": "山脈の名前には the をつける。the Alps。",
+  "wrong": {
+   "A": "固有名詞の山脈の名前に a はつけない。",
+   "An": "山脈の名前には the をつける。",
+   "Some": "some は固有名詞の前に置かない。"
+  }
+ },
+ {
+  "id": "MK-O-004",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 1,
+  "card": "MK-09",
+  "type": "空所補充",
+  "stem": "She is looking for ( ) as a nurse.",
+  "choices": [
+   "a work",
+   "works",
+   "a job",
+   "job"
+  ],
+  "answer": "a job",
+  "ja": "彼女は看護師としての仕事を探している。",
+  "why": "「職・勤め口」の意味の job は可算名詞なので a job。",
+  "wrong": {
+   "a work": "work は不可算名詞なので a はつかない。",
+   "works": "works は「作品」や「工場」の意味になる。",
+   "job": "job は可算名詞なので a が必要。"
+  }
+ },
+ {
+  "id": "MK-O-005",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 1,
+  "card": "MK-16",
+  "type": "空所補充",
+  "stem": "He was appointed ( ) of the company at the age of forty.",
+  "choices": [
+   "a president",
+   "president",
+   "presidents",
+   "president's"
+  ],
+  "answer": "president",
+  "ja": "彼は40歳で会社の社長に任命された。",
+  "why": "1人しかいない役職が補語になるときは無冠詞。be appointed president。",
+  "wrong": {
+   "a president": "1人だけの役職が補語になるときは a をつけない。",
+   "presidents": "彼1人の役職なので複数形にしない。",
+   "president's": "所有格の形は補語にならない。"
+  }
+ },
+ {
+  "id": "MK-O-006",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 1,
+  "card": "MK-20",
+  "type": "空所補充",
+  "stem": "A ten-minute walk will ( ) you to the beach.",
+  "choices": [
+   "come",
+   "bring",
+   "arrive",
+   "reach"
+  ],
+  "answer": "bring",
+  "ja": "10分歩けば海岸に着きます。",
+  "why": "物を主語にして「人を～へ連れてくる」は bring＋人＋to ～。",
+  "wrong": {
+   "come": "come は自動詞で、目的語 you をとれない。",
+   "arrive": "arrive は自動詞で、目的語 you をとれない。",
+   "reach": "reach は「～に着く」で場所を目的語にとり、reach＋人＋to ～ の形はない。"
+  }
+ },
+ {
+  "id": "MK-O-007",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 1,
+  "card": "MK-01",
+  "type": "空所補充",
+  "stem": "The museum doesn't have ( ) to show the new exhibits properly.",
+  "choices": [
+   "enough equipments",
+   "enough equipment",
+   "an enough equipment",
+   "equipments enough"
+  ],
+  "answer": "enough equipment",
+  "ja": "その博物館には新しい展示品をきちんと見せるのに十分な設備がない。",
+  "why": "equipment は不可算名詞なので -s も an もつかない。enough＋名詞の語順で enough equipment。",
+  "wrong": {
+   "enough equipments": "equipment は不可算名詞なので複数形にしない。",
+   "an enough equipment": "不可算名詞に an はつかず、enough の前に冠詞も置かない。",
+   "equipments enough": "equipment は複数形にならない。"
+  }
+ },
+ {
+  "id": "MK-O-008",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 1,
+  "card": "MK-21",
+  "type": "空所補充",
+  "stem": "Yesterday I ran into ( ) on the train.",
+  "choices": [
+   "a my brother's friend",
+   "my brother's a friend",
+   "a friend my brother's",
+   "a friend of my brother's"
+  ],
+  "answer": "a friend of my brother's",
+  "ja": "昨日電車で兄の友人の一人に偶然会った。",
+  "why": "a と所有格は並べられないので、a friend of my brother's の形にする。",
+  "wrong": {
+   "a my brother's friend": "a と所有格を並べることはできない。",
+   "my brother's a friend": "所有格と a を並べることはできない。",
+   "a friend my brother's": "friend と所有格の間に of が必要。"
+  }
+ },
+ {
+  "id": "MK-O-009",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 1,
+  "card": "MK-07",
+  "type": "空所補充",
+  "stem": "Learning to dive was ( ) I will never forget.",
+  "choices": [
+   "experience",
+   "an experience",
+   "experiences",
+   "the experiences"
+  ],
+  "answer": "an experience",
+  "ja": "ダイビングを習ったのは決して忘れない体験だった。",
+  "why": "1回の具体的な「体験」の意味の experience は可算名詞。主語が単数なので an experience。",
+  "wrong": {
+   "experience": "具体的な1回の体験なので可算名詞として an をつける。",
+   "experiences": "主語は Learning to dive（単数）なので複数形は合わない。",
+   "the experiences": "主語は単数なので複数形は合わない。"
+  }
+ },
+ {
+  "id": "MK-O-010",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 1,
+  "card": "MK-04",
+  "type": "空所補充",
+  "stem": "Would you mind changing ( ) with me? I'd like to sit by the window.",
+  "choices": [
+   "seats",
+   "seat",
+   "a seat",
+   "the seat"
+  ],
+  "answer": "seats",
+  "ja": "席を替わっていただけませんか。窓際に座りたいのです。",
+  "why": "change seats with ～（～と席を替わる）は2つの席が関わるので複数形にする。",
+  "wrong": {
+   "seat": "change seats with は複数形で使う。",
+   "a seat": "席の交換は2つの席が関わるので a seat ではない。",
+   "the seat": "the seat では「その席を取り替える」の意味になる。"
+  }
+ },
+ {
+  "id": "MK-O-011",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 2,
+  "card": "MK-01",
+  "type": "空所補充",
+  "stem": "Not a single ( ) was given to the new staff about the fire drill.",
+  "choices": [
+   "piece of information",
+   "information",
+   "informations",
+   "piece of informations"
+  ],
+  "answer": "piece of information",
+  "ja": "新しいスタッフには避難訓練について情報が1つも与えられなかった。",
+  "why": "information は不可算名詞なので、a single の後では a piece of information の形で数える。",
+  "wrong": {
+   "information": "information は不可算名詞なので a single を直接つけられない。",
+   "informations": "information は複数形にならず、a single とも合わない。",
+   "piece of informations": "piece of の後の information に -s はつけない。"
+  }
+ },
+ {
+  "id": "MK-O-012",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 2,
+  "card": "MK-05",
+  "type": "空所補充",
+  "stem": "Every possible ( ) has been tried to save the old temple.",
+  "choices": [
+   "means",
+   "mean",
+   "meaning",
+   "meanses"
+  ],
+  "answer": "means",
+  "ja": "その古い寺を守るためにあらゆる手段が試みられた。",
+  "why": "「手段」の means は単数・複数が同じ形。every の後でも means で、単数扱い（has）。",
+  "wrong": {
+   "mean": "mean は「平均」などの意味で、「手段」にならない。",
+   "meaning": "meaning は「意味」で、文の内容に合わない。",
+   "meanses": "means は単複同形で、meanses という形はない。"
+  }
+ },
+ {
+  "id": "MK-O-013",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 2,
+  "card": "MK-07",
+  "type": "空所補充",
+  "stem": "Most windows are made of ( ).",
+  "choices": [
+   "a glass",
+   "glass",
+   "glasses",
+   "the glasses"
+  ],
+  "answer": "glass",
+  "ja": "たいていの窓はガラスでできている。",
+  "why": "素材としての「ガラス」は不可算名詞なので無冠詞・単数形。",
+  "wrong": {
+   "a glass": "a glass は「コップ1つ」の意味になる。",
+   "glasses": "glasses は「コップ」や「めがね」の意味になる。",
+   "the glasses": "the glasses は「そのめがね・そのコップ」の意味になる。"
+  }
+ },
+ {
+  "id": "MK-O-014",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 2,
+  "card": "MK-10",
+  "type": "空所補充",
+  "stem": "The rent for this apartment is 80,000 yen ( ) month.",
+  "choices": [
+   "the",
+   "a",
+   "per a",
+   "by a"
+  ],
+  "answer": "a",
+  "ja": "このアパートの家賃は月8万円だ。",
+  "why": "金額の後の a は「～につき」。80,000 yen a month で「月8万円」。",
+  "wrong": {
+   "the": "80,000 yen the month とは言わない。",
+   "per a": "per を使うなら per month（冠詞なし）。per a とは言わない。",
+   "by a": "by を使うなら by the month（月単位で）で、by a とは言わない。"
+  }
+ },
+ {
+  "id": "MK-O-015",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 2,
+  "card": "MK-18",
+  "type": "空所補充",
+  "stem": "We climbed ( ) last summer.",
+  "choices": [
+   "Mt. Fuji",
+   "the Mt. Fuji",
+   "a Mt. Fuji",
+   "the Fuji Mt."
+  ],
+  "answer": "Mt. Fuji",
+  "ja": "私たちは去年の夏に富士山に登った。",
+  "why": "単独の山の名前（Mt. ～）には冠詞をつけない。",
+  "wrong": {
+   "the Mt. Fuji": "Mt. のつく単独の山には the をつけない。",
+   "a Mt. Fuji": "固有名詞の山の名前に a はつけない。",
+   "the Fuji Mt.": "Mt. は名前の前に置き、the もつけない。"
+  }
+ },
+ {
+  "id": "MK-O-016",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 2,
+  "card": "MK-16",
+  "type": "空所補充",
+  "stem": "Tourists visited ( ) to look at its famous stained glass windows.",
+  "choices": [
+   "church",
+   "churches",
+   "the church",
+   "a churches"
+  ],
+  "answer": "the church",
+  "ja": "観光客はその教会の有名なステンドグラスを見るために教会を訪れた。",
+  "why": "礼拝ではなく建物を見物するので冠詞が必要。its で1つの教会を指しているので the church。",
+  "wrong": {
+   "church": "無冠詞の church は「礼拝」の意味で、見物に訪れる建物には使わない。",
+   "churches": "its（単数）で受けているので複数形は合わない。",
+   "a churches": "a と複数形は並べられない。"
+  }
+ },
+ {
+  "id": "MK-O-017",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 2,
+  "card": "MK-22",
+  "type": "空所補充",
+  "stem": "This umbrella isn't mine. I think it's my ( ).",
+  "choices": [
+   "sister's",
+   "sister",
+   "sisters",
+   "sister of"
+  ],
+  "answer": "sister's",
+  "ja": "この傘は私のではない。姉のだと思う。",
+  "why": "my sister's で my sister's umbrella の意味。くり返しを避けて umbrella を省略している。",
+  "wrong": {
+   "sister": "it's my sister では「それは私の姉だ」になり、傘の話にならない。",
+   "sisters": "sisters は複数形で、所有の意味にならない。",
+   "sister of": "sister of の後に名詞がなく文が成り立たない。"
+  }
+ },
+ {
+  "id": "MK-O-018",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 2,
+  "card": "MK-20",
+  "type": "空所補充",
+  "stem": "The heavy snow ( ) us from going out all weekend.",
+  "choices": [
+   "kept",
+   "made",
+   "let",
+   "had"
+  ],
+  "answer": "kept",
+  "ja": "大雪のせいで、私たちは週末ずっと外出できなかった。",
+  "why": "keep＋人＋from ～ing で「人が～するのを妨げる」。物を主語にした構文。",
+  "wrong": {
+   "made": "make＋人＋from ～ing という形はない。",
+   "let": "let＋人＋from ～ing という形はない。",
+   "had": "have＋人＋from ～ing という形はない。"
+  }
+ },
+ {
+  "id": "MK-O-019",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 2,
+  "card": "MK-08",
+  "type": "空所補充",
+  "stem": "The new supermarket attracts many ( ) from nearby towns.",
+  "choices": [
+   "guests",
+   "clients",
+   "passengers",
+   "customers"
+  ],
+  "answer": "customers",
+  "ja": "新しいスーパーは近隣の町から多くの客を集めている。",
+  "why": "店で買い物をする客は customer。",
+  "wrong": {
+   "guests": "guest は招待客や宿泊客。",
+   "clients": "client は弁護士などの依頼人。",
+   "passengers": "passenger は乗り物の乗客。"
+  }
+ },
+ {
+  "id": "MK-O-020",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 2,
+  "card": "MK-13",
+  "type": "空所補充",
+  "stem": "The police officer seized the thief ( ) the collar.",
+  "choices": [
+   "on",
+   "by",
+   "in",
+   "at"
+  ],
+  "answer": "by",
+  "ja": "警察官は泥棒の襟首をつかんだ。",
+  "why": "seize（つかむ）＋人＋by the＋部分。つかむ場所は by で示す。",
+  "wrong": {
+   "on": "on は表面に触れる動作（tap / pat）に使う。",
+   "in": "in は目・顔・腹など内側に入る感じの部位に使う。",
+   "at": "at the collar では「襟首をめがけて」の意味になる。"
+  }
+ },
+ {
+  "id": "MK-O-021",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 3,
+  "card": "MK-23",
+  "type": "空所補充",
+  "stem": "( ) our great relief, the missing child was found safe.",
+  "choices": [
+   "For",
+   "With",
+   "To",
+   "By"
+  ],
+  "answer": "To",
+  "ja": "本当にほっとしたことに、行方不明の子どもは無事に見つかった。",
+  "why": "「～したことに」は to＋所有格＋感情名詞。great で強めても to は変わらない。",
+  "wrong": {
+   "For": "for our relief という言い方はない。",
+   "With": "with relief は「ほっとして」の意味で、所有格をつけた形では使わない。",
+   "By": "by our relief という言い方はない。"
+  }
+ },
+ {
+  "id": "MK-O-022",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 3,
+  "card": "MK-06",
+  "type": "空所補充",
+  "stem": "He paid for the book with a ( ) bill.",
+  "choices": [
+   "twenty-dollars",
+   "twenty dollar's",
+   "twenty-dollar",
+   "twenty-dollars'"
+  ],
+  "answer": "twenty-dollar",
+  "ja": "彼は20ドル札で本の代金を払った。",
+  "why": "名詞 bill の前で「20ドルの」と形容詞にするので、ハイフンで結び dollar を単数形にする。",
+  "wrong": {
+   "twenty-dollars": "ハイフンで結んで名詞の前に置くときは単数形にする。",
+   "twenty dollar's": "名詞の前に置くときは所有格ではなくハイフンで結ぶ。",
+   "twenty-dollars'": "ハイフンで結んだ形に所有格の -s' はつけない。"
+  }
+ },
+ {
+  "id": "MK-O-023",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 3,
+  "card": "MK-11",
+  "type": "空所補充",
+  "stem": "( ) dinner we had at that restaurant was the best I've ever eaten.",
+  "choices": [
+   "Much",
+   "Each",
+   "Any",
+   "The"
+  ],
+  "answer": "The",
+  "ja": "あのレストランで食べた夕食は今まででいちばんおいしかった。",
+  "why": "食事名はふつう無冠詞だが、we had at that restaurant で限定されているので the をつける。",
+  "wrong": {
+   "Each": "each dinner では「どの夕食も」になり、was the best と合わない。",
+   "Any": "any dinner では「どんな夕食でも」になり意味が通らない。",
+   "Much": "much は量を表し、可算の「1回の夕食」には使えない。関係詞節で限定された特定の夕食なので the。"
+  }
+ },
+ {
+  "id": "MK-O-024",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 3,
+  "card": "MK-02",
+  "type": "空所補充",
+  "stem": "Each student received ( ) of chalk for the art project.",
+  "choices": [
+   "a loaf",
+   "a sheet",
+   "a pair",
+   "a piece"
+  ],
+  "answer": "a piece",
+  "ja": "生徒はそれぞれ美術の課題用にチョークを1本受け取った。",
+  "why": "chalk は不可算名詞で、1本は a piece of chalk で数える。",
+  "wrong": {
+   "a loaf": "a loaf はパンのかたまりを数える語。",
+   "a sheet": "a sheet は紙などの薄い物を数える語。",
+   "a pair": "a pair は対になった物を数える語。"
+  }
+ },
+ {
+  "id": "MK-O-025",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 3,
+  "card": "MK-09",
+  "type": "空所補充",
+  "stem": "The admission ( ) for the museum is 500 yen for adults.",
+  "choices": [
+   "fare",
+   "fine",
+   "fee",
+   "toll"
+  ],
+  "answer": "fee",
+  "ja": "その博物館の入館料は大人500円だ。",
+  "why": "入場料・入館料は admission fee。",
+  "wrong": {
+   "fare": "fare は乗り物の運賃。",
+   "fine": "fine は罰金。",
+   "toll": "toll は有料道路・橋の通行料。"
+  }
+ },
+ {
+  "id": "MK-O-026",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 3,
+  "card": "MK-07",
+  "type": "空所補充",
+  "stem": "I've been to Kyoto three ( ).",
+  "choices": [
+   "time",
+   "timeses",
+   "times",
+   "the time"
+  ],
+  "answer": "times",
+  "ja": "私は京都に3回行ったことがある。",
+  "why": "「～回」の意味の time は可算名詞。three の後なので times。",
+  "wrong": {
+   "time": "three の後には複数形が必要。time のままでは「時間」の意味になる。",
+   "timeses": "timeses という形はない。",
+   "the time": "three the time という言い方はない。"
+  }
+ },
+ {
+  "id": "MK-O-027",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 3,
+  "card": "MK-17",
+  "type": "空所補充",
+  "stem": "It took us ( ) hour to get to the top of the mountain.",
+  "choices": [
+   "an half",
+   "half an",
+   "half",
+   "a half an"
+  ],
+  "answer": "half an",
+  "ja": "山頂に着くのに30分かかった。",
+  "why": "「30分」は half an hour。half は冠詞の前に置く。",
+  "wrong": {
+   "an half": "an は half の後に置く。",
+   "half": "half hour のように冠詞を落とすことはできない。",
+   "a half an": "half の前に a を置き、さらに an を重ねることはできない。"
+  }
+ },
+ {
+  "id": "MK-O-028",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 3,
+  "card": "MK-19",
+  "type": "空所補充",
+  "stem": "His ( ) arrival surprised everyone at the party.",
+  "choices": [
+   "suddenly",
+   "suddenness",
+   "sudden",
+   "sudden's"
+  ],
+  "answer": "sudden",
+  "ja": "彼が突然やって来たので、パーティーの皆が驚いた。",
+  "why": "名詞 arrival を修飾するのは形容詞 sudden。his sudden arrival ＝ he arrived suddenly。",
+  "wrong": {
+   "suddenly": "suddenly は副詞なので名詞の前に置けない。",
+   "suddenness": "suddenness は名詞で、名詞 arrival の前で修飾語にならない。",
+   "sudden's": "所有格の形にはしない。"
+  }
+ },
+ {
+  "id": "MK-O-029",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 3,
+  "card": "MK-20",
+  "type": "空所補充",
+  "stem": "The loud music next door ( ) me awake all night.",
+  "choices": [
+   "remained",
+   "kept",
+   "stayed",
+   "was"
+  ],
+  "answer": "kept",
+  "ja": "隣の大きな音楽のせいで一晩中眠れなかった。",
+  "why": "keep＋人＋形容詞で「人を～の状態にしておく」。me という目的語をとれるのは keep。",
+  "wrong": {
+   "remained": "remain は自動詞で、目的語 me をとれない。",
+   "stayed": "stay は自動詞で、目的語 me をとれない。",
+   "was": "was は目的語をとれない。"
+  }
+ },
+ {
+  "id": "MK-O-030",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 3,
+  "card": "MK-13",
+  "type": "空所補充",
+  "stem": "Someone patted me ( ) the back and said, \"Well done!\"",
+  "choices": [
+   "in",
+   "by",
+   "at",
+   "on"
+  ],
+  "answer": "on",
+  "ja": "誰かが私の背中を軽くたたいて「よくやった！」と言った。",
+  "why": "pat＋人＋on the back（背中を軽くたたく）。表面に触れる動作は on。",
+  "wrong": {
+   "in": "in は目・顔・腹など内側に入る感じの部位に使う。",
+   "by": "by はつかむ動作に使う。",
+   "at": "at the back では「後ろで」の意味になる。"
+  }
+ },
+ {
+  "id": "MK-O-031",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 4,
+  "card": "MK-09",
+  "type": "空所補充",
+  "stem": "Taxi ( ) have gone up again this year.",
+  "choices": [
+   "fees",
+   "fines",
+   "salaries",
+   "fares"
+  ],
+  "answer": "fares",
+  "ja": "今年またタクシー料金が上がった。",
+  "why": "タクシーなど乗り物の運賃は fare。主語なので複数形 fares（have と一致）。",
+  "wrong": {
+   "fees": "fee は入場料や専門職への謝礼。",
+   "fines": "fine は罰金。",
+   "salaries": "salary は給料で、タクシーと結びつかない。"
+  }
+ },
+ {
+  "id": "MK-O-032",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 4,
+  "card": "MK-12",
+  "type": "空所補充",
+  "stem": "In this country, eggs are usually sold by ( ) dozen.",
+  "choices": [
+   "a",
+   "an",
+   "its",
+   "the"
+  ],
+  "answer": "the",
+  "ja": "この国では卵はふつうダース単位で売られている。",
+  "why": "「～単位で」は by the＋単位。by the dozen。",
+  "wrong": {
+   "a": "by の後の単位には a ではなく the をつける。",
+   "an": "by の後の単位には the をつける。",
+   "its": "by its dozen とは言わない。"
+  }
+ },
+ {
+  "id": "MK-O-033",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 4,
+  "card": "MK-08",
+  "type": "空所補充",
+  "stem": "The hotel staff welcomed each ( ) at the front desk.",
+  "choices": [
+   "client",
+   "guest",
+   "passenger",
+   "audience"
+  ],
+  "answer": "guest",
+  "ja": "ホテルの従業員はフロントで宿泊客一人ひとりを出迎えた。",
+  "why": "ホテルの宿泊客は guest。",
+  "wrong": {
+   "client": "client は弁護士などの依頼人。",
+   "passenger": "passenger は乗り物の乗客。",
+   "audience": "audience は聴衆の集団で、each の後に置いて1人を表せない。"
+  }
+ },
+ {
+  "id": "MK-O-034",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 4,
+  "card": "MK-20",
+  "type": "空所補充",
+  "stem": "What ( ) you change your mind?",
+  "choices": [
+   "caused",
+   "got",
+   "made",
+   "brought"
+  ],
+  "answer": "made",
+  "ja": "どうして考えを変えたのですか。",
+  "why": "make＋人＋原形で「人に～させる」。原形 change が続くのは make。",
+  "wrong": {
+   "caused": "cause＋人＋to do の形なので、to change が必要。",
+   "got": "get＋人＋to do の形なので、to change が必要。",
+   "brought": "bring＋人＋to do の形なので、原形 change だけは続かない。"
+  }
+ },
+ {
+  "id": "MK-O-035",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 4,
+  "card": "MK-06",
+  "type": "空所補充",
+  "stem": "The ( ) boy won the national chess tournament.",
+  "choices": [
+   "twelve-years-old",
+   "twelve years old",
+   "twelve-year-olds",
+   "twelve-year-old"
+  ],
+  "answer": "twelve-year-old",
+  "ja": "その12歳の少年は全国チェス大会で優勝した。",
+  "why": "名詞 boy の前に置く形容詞なので、ハイフンで結び year を単数形にする。",
+  "wrong": {
+   "twelve-years-old": "名詞の前に置くときは year を単数形にする。",
+   "twelve years old": "twelve years old は補語の形で、名詞の前には置かない。",
+   "twelve-year-olds": "twelve-year-olds は名詞の複数形で、boy の前に置けない。"
+  }
+ },
+ {
+  "id": "MK-O-036",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 4,
+  "card": "MK-19",
+  "type": "空所補充",
+  "stem": "She is a ( ) driver; she has never had an accident.",
+  "choices": [
+   "carefully",
+   "care",
+   "carefulness",
+   "careful"
+  ],
+  "answer": "careful",
+  "ja": "彼女は慎重に運転する。一度も事故を起こしたことがない。",
+  "why": "名詞 driver を修飾するのは形容詞 careful。a careful driver ＝ drives carefully。",
+  "wrong": {
+   "carefully": "carefully は副詞なので名詞の前に置けない。",
+   "care": "care は名詞・動詞で、a care driver とは言わない。",
+   "carefulness": "carefulness は名詞で、名詞 driver の前で修飾語にならない。"
+  }
+ },
+ {
+  "id": "MK-O-037",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 4,
+  "card": "MK-03",
+  "type": "空所補充",
+  "stem": "The police ( ) investigating the case, but no one has been arrested yet.",
+  "choices": [
+   "has been",
+   "is",
+   "was",
+   "have been"
+  ],
+  "answer": "have been",
+  "ja": "警察はその事件を捜査しているが、まだ誰も逮捕されていない。",
+  "why": "police は常に複数扱い。現在完了進行形は have been ～ing。",
+  "wrong": {
+   "has been": "police は複数扱いなので has は使えない。",
+   "is": "police は複数扱いなので is は使えない。",
+   "was": "police は複数扱いで、後半の現在完了とも合わない。"
+  }
+ },
+ {
+  "id": "MK-O-038",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 4,
+  "card": "MK-14",
+  "type": "空所補充",
+  "stem": "The rich are not always happier than ( ).",
+  "choices": [
+   "the poors",
+   "a poor",
+   "poor ones",
+   "the poor"
+  ],
+  "answer": "the poor",
+  "ja": "金持ちが貧しい人よりも必ず幸せだとは限らない。",
+  "why": "the＋形容詞で「～な人々」。the rich と対になる「貧しい人々」は the poor。",
+  "wrong": {
+   "the poors": "the＋形容詞には -s をつけない。",
+   "a poor": "a poor では後に名詞がなく文が成り立たない。",
+   "poor ones": "poor ones には the がなく、「貧しい人々」の言い方としても使わない。"
+  }
+ },
+ {
+  "id": "MK-O-039",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 4,
+  "card": "MK-23",
+  "type": "空所補充",
+  "stem": "To the ( ) of his parents, he decided to quit college.",
+  "choices": [
+   "disappointed",
+   "disappointing",
+   "disappointment",
+   "disappoint"
+  ],
+  "answer": "disappointment",
+  "ja": "両親が失望したことに、彼は大学をやめると決めた。",
+  "why": "to the＋感情名詞＋of 人 の形。the の後には名詞 disappointment が来る。",
+  "wrong": {
+   "disappointed": "disappointed は形容詞で、the ～ of の形の中心にならない。",
+   "disappointing": "disappointing は形容詞で、the ～ of の形の中心にならない。",
+   "disappoint": "disappoint は動詞で、the の後に置けない。"
+  }
+ },
+ {
+  "id": "MK-O-040",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 4,
+  "card": "MK-17",
+  "type": "空所補充",
+  "stem": "She is ( ) speaker that everyone listens to her carefully.",
+  "choices": [
+   "a such good",
+   "such good a",
+   "such a good",
+   "so good"
+  ],
+  "answer": "such a good",
+  "ja": "彼女はとても話が上手なので、皆が注意深く耳を傾ける。",
+  "why": "such a＋形容詞＋名詞 that ～ で「とても～なので」。such は a の前。",
+  "wrong": {
+   "a such good": "a は such の後に置く。",
+   "such good a": "a は形容詞の前に置く。",
+   "so good": "so good の後に名詞を続けるには a が必要（so good a speaker）。"
+  }
+ },
+ {
+  "id": "MK-O-041",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 5,
+  "card": "MK-07",
+  "type": "空所補充",
+  "stem": "Your essay is good, but there is still ( ) for improvement.",
+  "choices": [
+   "a room",
+   "rooms",
+   "the rooms",
+   "room"
+  ],
+  "answer": "room",
+  "ja": "君の作文はよいが、まだ改善の余地がある。",
+  "why": "「余地」の意味の room は不可算名詞。room for improvement で「改善の余地」。",
+  "wrong": {
+   "a room": "a room は「部屋」の意味になる。",
+   "rooms": "rooms は「部屋」の複数で、「余地」の意味にならない。",
+   "the rooms": "the rooms は「それらの部屋」で、意味が通らない。"
+  }
+ },
+ {
+  "id": "MK-O-042",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 5,
+  "card": "MK-17",
+  "type": "空所補充",
+  "stem": "( ) sisters are teachers.",
+  "choices": [
+   "Both my",
+   "My both",
+   "The both my",
+   "Both of"
+  ],
+  "answer": "Both my",
+  "ja": "私の姉妹は2人とも教師だ。",
+  "why": "both は所有格の前に置く。both my＋複数名詞の語順。",
+  "wrong": {
+   "My both": "所有格は both の後に置く。",
+   "The both my": "both の前に the は置けない。",
+   "Both of": "both of の後には所有格や the が必要（both of my sisters）。"
+  }
+ },
+ {
+  "id": "MK-O-043",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 5,
+  "card": "MK-20",
+  "type": "空所補充",
+  "stem": "A glance at the map ( ) me that I was lost.",
+  "choices": [
+   "said",
+   "spoke",
+   "told",
+   "talked"
+  ],
+  "answer": "told",
+  "ja": "地図をちらっと見て、道に迷ったとわかった。",
+  "why": "tell＋人＋that ～ で「人に～ということを教える」。物が主語で「～でわかる」と訳す。",
+  "wrong": {
+   "said": "say は人を直接目的語にとれない（say to 人）。",
+   "spoke": "speak は that 節を目的語にとらない。",
+   "talked": "talk は人を直接目的語にとれず、that 節も続かない。"
+  }
+ },
+ {
+  "id": "MK-O-044",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 5,
+  "card": "MK-03",
+  "type": "空所補充",
+  "stem": "Twenty ( ) were sent to guard the building.",
+  "choices": [
+   "police officers",
+   "polices",
+   "police officer",
+   "policemans"
+  ],
+  "answer": "police officers",
+  "ja": "そのビルの警備に20人の警察官が送られた。",
+  "why": "警察官を数えるときは police officer を使い、twenty の後なので複数形 police officers。",
+  "wrong": {
+   "polices": "police は複数形にしない。",
+   "police officer": "twenty の後なので単数形は使えない。",
+   "policemans": "policeman の複数形は policemen。"
+  }
+ },
+ {
+  "id": "MK-O-045",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 5,
+  "card": "MK-09",
+  "type": "空所補充",
+  "stem": "There is no ( ) for delivery if you spend over 5,000 yen.",
+  "choices": [
+   "fare",
+   "fine",
+   "charge",
+   "wage"
+  ],
+  "answer": "charge",
+  "ja": "5,000円以上お買い上げの場合、配達料はかかりません。",
+  "why": "配達などのサービスに対する料金は charge。",
+  "wrong": {
+   "fare": "fare は乗り物の運賃。",
+   "fine": "fine は罰金。",
+   "wage": "wage は時間給などの賃金。"
+  }
+ },
+ {
+  "id": "MK-O-046",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 5,
+  "card": "MK-12",
+  "type": "空所補充",
+  "stem": "Part-time workers at this store are paid ( ).",
+  "choices": [
+   "by the hour",
+   "by an hour",
+   "by hours",
+   "for the hours"
+  ],
+  "answer": "by the hour",
+  "ja": "この店のアルバイトは時給で支払われる。",
+  "why": "「時間単位で」は by the hour。",
+  "wrong": {
+   "by an hour": "by の後の単位には the をつける。",
+   "by hours": "by の後の単位は the＋単数。",
+   "for the hours": "for the hours では「その時間に対して」の意味になり、単位を表さない。"
+  }
+ },
+ {
+  "id": "MK-O-047",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 5,
+  "card": "MK-24",
+  "type": "空所補充",
+  "stem": "The number of students who study abroad ( ) decreasing in recent years.",
+  "choices": [
+   "have been",
+   "has been",
+   "are",
+   "were"
+  ],
+  "answer": "has been",
+  "ja": "近年、留学する生徒の数は減ってきている。",
+  "why": "the number of ～ は単数扱い。in recent years があるので現在完了進行形 has been ～ing。",
+  "wrong": {
+   "have been": "the number of ～ は単数扱いなので have は使えない。",
+   "are": "単数扱いなので are は使えない。",
+   "were": "単数扱いで、in recent years とも合わない。"
+  }
+ },
+ {
+  "id": "MK-O-048",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 5,
+  "card": "MK-19",
+  "type": "空所補充",
+  "stem": "My grandfather is an early ( ); he gets up at five every day.",
+  "choices": [
+   "rise",
+   "rising",
+   "riser",
+   "rose"
+  ],
+  "answer": "riser",
+  "ja": "祖父は早起きだ。毎日5時に起きる。",
+  "why": "an early riser（早起きの人）＝ rises early。early の後には人を表す名詞が必要。",
+  "wrong": {
+   "rise": "rise は「上昇」の意味の名詞で、人を表さない。",
+   "rising": "rising は「上昇・起床」という行為で、人を表さない。",
+   "rose": "rose は rise の過去形（または「バラ」）で、意味が通らない。"
+  }
+ },
+ {
+  "id": "MK-O-049",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 5,
+  "card": "MK-08",
+  "type": "空所補充",
+  "stem": "The ( ) at the concert hall gave the pianist a standing ovation.",
+  "choices": [
+   "passengers",
+   "clients",
+   "customers",
+   "audience"
+  ],
+  "answer": "audience",
+  "ja": "コンサートホールの聴衆はピアニストに総立ちで拍手を送った。",
+  "why": "コンサートの聴衆は audience。",
+  "wrong": {
+   "passengers": "passengers は乗り物の乗客。",
+   "clients": "clients は専門職への依頼人。",
+   "customers": "customers は店の客。"
+  }
+ },
+ {
+  "id": "MK-O-050",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 5,
+  "card": "MK-15",
+  "type": "空所補充",
+  "stem": "We crossed the river ( ) a small boat.",
+  "choices": [
+   "in",
+   "by",
+   "with",
+   "through"
+  ],
+  "answer": "in",
+  "ja": "私たちは小さなボートで川を渡った。",
+  "why": "a small boat と冠詞がついているので by は使えない。小さな舟には in を使う。",
+  "wrong": {
+   "by": "by の後は無冠詞（by boat）。a がつくと by は使えない。",
+   "with": "with a small boat では「ボートを持って」の意味になる。",
+   "through": "through a small boat では「ボートを通り抜けて」の意味になる。"
+  }
+ },
+ {
+  "id": "MK-O-051",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 6,
+  "card": "MK-04",
+  "type": "空所補充",
+  "stem": "I shook ( ) with the mayor at the ceremony.",
+  "choices": [
+   "hands",
+   "hand",
+   "a hand",
+   "the hand"
+  ],
+  "answer": "hands",
+  "ja": "式典で市長と握手した。",
+  "why": "shake hands with ～ は相手と自分の手が関わるので hands と複数形にする。",
+  "wrong": {
+   "hand": "shake hands with は複数形で使う。",
+   "a hand": "握手は2人の手で行うので a hand ではない。",
+   "the hand": "the hand では「その手を振った」の意味になる。"
+  }
+ },
+ {
+  "id": "MK-O-052",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 6,
+  "card": "MK-17",
+  "type": "空所補充",
+  "stem": "( ) money in the safe was stolen.",
+  "choices": [
+   "The all",
+   "All of",
+   "Whole the",
+   "All the"
+  ],
+  "answer": "All the",
+  "ja": "金庫の中のお金はすべて盗まれた。",
+  "why": "all は the の前に置く。all the＋名詞の語順。",
+  "wrong": {
+   "The all": "the は all の後に置く。",
+   "All of": "all of の後には the が必要（all of the money）。",
+   "Whole the": "whole は the の後に置き（the whole）、不可算の money には使わない。"
+  }
+ },
+ {
+  "id": "MK-O-053",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 6,
+  "card": "MK-07",
+  "type": "空所補充",
+  "stem": "The scientist has published several ( ) on climate change.",
+  "choices": [
+   "papers",
+   "paper",
+   "pieces of papers",
+   "paper's"
+  ],
+  "answer": "papers",
+  "ja": "その科学者は気候変動に関する論文をいくつか発表した。",
+  "why": "「論文」の意味の paper は可算名詞。several の後なので papers。",
+  "wrong": {
+   "paper": "several の後には数えられる名詞の複数形が必要。paper のままでは「紙」の意味になる。",
+   "pieces of papers": "pieces of の後の paper に -s はつけず、それでも「紙」の意味になる。",
+   "paper's": "所有格の paper's では文が成り立たない。"
+  }
+ },
+ {
+  "id": "MK-O-054",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 6,
+  "card": "MK-15",
+  "type": "空所補充",
+  "stem": "Please contact me ( ) phone or by e-mail.",
+  "choices": [
+   "with",
+   "on",
+   "through",
+   "by"
+  ],
+  "answer": "by",
+  "ja": "電話かメールで連絡してください。",
+  "why": "phone に冠詞がないので通信手段の by を使う。or by e-mail とも並ぶ。",
+  "wrong": {
+   "with": "with phone という言い方はない。",
+   "on": "on を使うなら on the phone のように the が必要。",
+   "through": "through phone という言い方はない。"
+  }
+ },
+ {
+  "id": "MK-O-055",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 6,
+  "card": "MK-21",
+  "type": "空所補充",
+  "stem": "That dog ( ) barks all night.",
+  "choices": [
+   "of Jim",
+   "of Jim's",
+   "Jim's",
+   "of Jims"
+  ],
+  "answer": "of Jim's",
+  "ja": "ジムのあの犬は一晩中ほえる。",
+  "why": "that と所有格は並べられないので、名詞の後に of＋所有格を置く（二重所有）。",
+  "wrong": {
+   "of Jim": "二重所有では of の後を所有格にする（of Jim's）。",
+   "Jim's": "名詞の後に所有格だけを置くことはできない。",
+   "of Jims": "Jims は複数形で、所有格になっていない。"
+  }
+ },
+ {
+  "id": "MK-O-056",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 6,
+  "card": "MK-09",
+  "type": "空所補充",
+  "stem": "The lawyer's ( ) was much higher than I had expected.",
+  "choices": [
+   "fare",
+   "fine",
+   "fee",
+   "wage"
+  ],
+  "answer": "fee",
+  "ja": "弁護士の報酬は予想よりずっと高かった。",
+  "why": "弁護士・医師など専門職への謝礼は fee。",
+  "wrong": {
+   "fare": "fare は乗り物の運賃。",
+   "fine": "fine は罰金。",
+   "wage": "wage は労働者の賃金で、依頼人が払う謝礼ではない。"
+  }
+ },
+ {
+  "id": "MK-O-057",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 6,
+  "card": "MK-08",
+  "type": "空所補充",
+  "stem": "The professor gave her speech before ( ).",
+  "choices": [
+   "many audiences",
+   "a large audience",
+   "a lot of audience",
+   "many audience"
+  ],
+  "answer": "a large audience",
+  "ja": "教授は大勢の聴衆を前に講演した。",
+  "why": "audience は集合名詞なので、多いことは a large audience で表す。",
+  "wrong": {
+   "many audiences": "1つの会場の聴衆は1つのまとまりなので many audiences とは言わない。",
+   "a lot of audience": "audience の多さは large で表す。a lot of audience とは言わない。",
+   "many audience": "many の後に単数形は置けない。"
+  }
+ },
+ {
+  "id": "MK-O-058",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 6,
+  "card": "MK-19",
+  "type": "空所補充",
+  "stem": "Her ( ) knowledge of history impressed the students.",
+  "choices": [
+   "deeply",
+   "depth",
+   "deep",
+   "deepen"
+  ],
+  "answer": "deep",
+  "ja": "彼女の歴史についての深い知識に生徒たちは感心した。",
+  "why": "名詞 knowledge を修飾するのは形容詞 deep。her deep knowledge ＝ she knows deeply。",
+  "wrong": {
+   "deeply": "deeply は副詞なので名詞の前に置けない。",
+   "depth": "depth は名詞で、名詞 knowledge の前で修飾語にならない。",
+   "deepen": "deepen は動詞で、名詞の前に置けない。"
+  }
+ },
+ {
+  "id": "MK-O-059",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 6,
+  "card": "MK-13",
+  "type": "空所補充",
+  "stem": "The old woman took her grandson ( ) the hand and crossed the street.",
+  "choices": [
+   "in",
+   "by",
+   "on",
+   "at"
+  ],
+  "answer": "by",
+  "ja": "おばあさんは孫の手を取って通りを渡った。",
+  "why": "「人の手を取る（つかむ）」は take＋人＋by the hand。",
+  "wrong": {
+   "in": "in はつかむ動作には使わない。",
+   "on": "on は表面に触れる動作（tap / pat）に使う。",
+   "at": "at the hand では「手をめがけて」の意味になる。"
+  }
+ },
+ {
+  "id": "MK-O-060",
+  "unit": "名詞・冠詞",
+  "level": "応用",
+  "set": 6,
+  "card": "MK-24",
+  "type": "空所補充",
+  "stem": "The company received ( ) complaints about the new service.",
+  "choices": [
+   "a great deal of",
+   "a large number of",
+   "a large amount of",
+   "much"
+  ],
+  "answer": "a large number of",
+  "ja": "その会社は新しいサービスについて多くの苦情を受けた。",
+  "why": "complaints は数えられる名詞の複数形なので、a large number of を使う。",
+  "wrong": {
+   "a great deal of": "a great deal of は不可算名詞に使う。",
+   "a large amount of": "a large amount of は不可算名詞に使う。",
+   "much": "much は不可算名詞に使う。"
+  }
+ }
+]

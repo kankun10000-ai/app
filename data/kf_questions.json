@@ -1,0 +1,4142 @@
+[
+ {
+  "id": "KF-K-001",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "KF-01",
+  "type": "空所補充",
+  "stem": "There is ( ) milk in the fridge, so we need to buy some.",
+  "choices": [
+   "little",
+   "many",
+   "few",
+   "a few"
+  ],
+  "answer": "little",
+  "ja": "冷蔵庫に牛乳がほとんどないので、買う必要がある。",
+  "why": "milk は不可算名詞で、「買う必要がある」から「ほとんどない」の little。",
+  "wrong": {
+   "few": "few は数えられる名詞に使う。milk は数えられない。",
+   "a few": "a few も数えられる名詞用。",
+   "many": "many は数えられる名詞用で、「買う必要がある」とも合わない。"
+  }
+ },
+ {
+  "id": "KF-K-002",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "KF-14",
+  "type": "空所補充",
+  "stem": "He studied ( ) and passed the exam.",
+  "choices": [
+   "hardly",
+   "harden",
+   "hard",
+   "hardness"
+  ],
+  "answer": "hard",
+  "ja": "彼は一生懸命勉強して試験に合格した。",
+  "why": "「一生懸命に」は副詞の hard。",
+  "wrong": {
+   "hardly": "hardly は「ほとんど～ない」で、合格と合わない。",
+   "hardness": "hardness は名詞（硬さ）。",
+   "harden": "harden は動詞（固める）。"
+  }
+ },
+ {
+  "id": "KF-K-003",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "KF-21",
+  "type": "空所補充",
+  "stem": "I want to go ( ) someday.",
+  "choices": [
+   "to foreign",
+   "abroad",
+   "to abroad",
+   "foreign"
+  ],
+  "answer": "abroad",
+  "ja": "いつか海外に行きたい。",
+  "why": "abroad は副詞なので前置詞をつけずに go abroad。",
+  "wrong": {
+   "to abroad": "abroad は副詞なので to は不要。",
+   "to foreign": "foreign は形容詞で、to foreign とは言わない。",
+   "foreign": "foreign は形容詞で、go の後ろに単独で置けない。"
+  }
+ },
+ {
+  "id": "KF-K-004",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "KF-03",
+  "type": "空所補充",
+  "stem": "How ( ) money did you spend on the trip?",
+  "choices": [
+   "many",
+   "few",
+   "lot",
+   "much"
+  ],
+  "answer": "much",
+  "ja": "旅行にいくらお金を使いましたか。",
+  "why": "money は不可算名詞なので、量をたずねる How much。",
+  "wrong": {
+   "many": "many は数えられる名詞に使う。",
+   "few": "How few とは量をたずねない。また few は可算名詞用。",
+   "lot": "How lot という形はない。"
+  }
+ },
+ {
+  "id": "KF-K-005",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "KF-06",
+  "type": "空所補充",
+  "stem": "Be quiet. There is a ( ) baby in the next room.",
+  "choices": [
+   "asleep",
+   "slept",
+   "sleep",
+   "sleeping"
+  ],
+  "answer": "sleeping",
+  "ja": "静かに。隣の部屋で赤ちゃんが眠っているから。",
+  "why": "名詞の前に置いて「眠っている」を表すのは sleeping。asleep は補語でしか使えない。",
+  "wrong": {
+   "asleep": "asleep は名詞の前に置けない（The baby is asleep. の形で使う）。",
+   "sleep": "sleep は名詞・動詞で、ここでは使えない。",
+   "slept": "slept は過去分詞で「眠られた」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "KF-K-006",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "KF-13",
+  "type": "空所補充",
+  "stem": "You look ( ) today. Did something good happen?",
+  "choices": [
+   "happily",
+   "happiness",
+   "happy",
+   "happen"
+  ],
+  "answer": "happy",
+  "ja": "今日はうれしそうだね。何かいいことがあったの？",
+  "why": "look の後ろは補語なので形容詞 happy。",
+  "wrong": {
+   "happily": "happily は副詞で、補語にならない。",
+   "happiness": "happiness は名詞で「あなた＝幸福」となりおかしい。",
+   "happen": "happen は動詞。"
+  }
+ },
+ {
+  "id": "KF-K-007",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "KF-16",
+  "type": "空所補充",
+  "stem": "He is old ( ) to drive a car.",
+  "choices": [
+   "enough",
+   "too",
+   "so",
+   "very"
+  ],
+  "answer": "enough",
+  "ja": "彼は車を運転できる年齢だ。",
+  "why": "形容詞＋enough＋to do＝～できるほど…。",
+  "wrong": {
+   "too": "too old to drive は「年をとりすぎて運転できない」で、old too の語順もない。",
+   "so": "so は形容詞の前に置き、後ろに to do を続けない。",
+   "very": "very は形容詞の前に置く。"
+  }
+ },
+ {
+  "id": "KF-K-008",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "KF-18",
+  "type": "空所補充",
+  "stem": "Have you finished your homework ( )?",
+  "choices": [
+   "still",
+   "ago",
+   "since",
+   "yet"
+  ],
+  "answer": "yet",
+  "ja": "もう宿題は終わったの？",
+  "why": "疑問文で「もう」は yet。",
+  "wrong": {
+   "still": "still は「まだ（続いている）」で、ここでは合わない。",
+   "since": "since は単独なら「それ以来」で意味が通らない。",
+   "ago": "ago は期間の後ろに置き、現在完了とは使わない。"
+  }
+ },
+ {
+  "id": "KF-K-009",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "KF-19",
+  "type": "空所補充",
+  "stem": "A: I like cats. B: I like them, ( ).",
+  "choices": [
+   "either",
+   "neither",
+   "so",
+   "too"
+  ],
+  "answer": "too",
+  "ja": "A：私は猫が好きです。B：私も好きです。",
+  "why": "肯定文の「～も」は too。",
+  "wrong": {
+   "either": "either は否定文で使う。",
+   "neither": "neither は否定の意味になり、肯定文と合わない。",
+   "so": "文末に , so で「～も」の意味にはならない。"
+  }
+ },
+ {
+  "id": "KF-K-010",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "KF-02",
+  "type": "空所補充",
+  "stem": "( ) people came to the festival, so the streets were crowded all day.",
+  "choices": [
+   "Quite little",
+   "Only a few",
+   "Quite a few",
+   "Quite few"
+  ],
+  "answer": "Quite a few",
+  "ja": "かなり多くの人が祭りに来たので、通りは一日中混雑していた。",
+  "why": "「通りが混雑」から「かなり多くの」。quite a few は a を落とさない。",
+  "wrong": {
+   "Quite few": "quite few という形は使わない。a が必要。",
+   "Only a few": "only a few は「ほんの少し」で、混雑と合わない。",
+   "Quite little": "little は不可算名詞用で、people には使えない。"
+  }
+ },
+ {
+  "id": "KF-K-011",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "KF-04",
+  "type": "空所補充",
+  "stem": "Tokyo has a very ( ) population.",
+  "choices": [
+   "many",
+   "large",
+   "much",
+   "wide"
+  ],
+  "answer": "large",
+  "ja": "東京は人口がとても多い。",
+  "why": "population（人口）の多い・少ないは large / small で表す。",
+  "wrong": {
+   "many": "population に many は使わない。",
+   "much": "much も population には使わない。",
+   "wide": "wide は「幅が広い」で、人口には使わない。"
+  }
+ },
+ {
+  "id": "KF-K-012",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "KF-05",
+  "type": "空所補充",
+  "stem": "( ) all the students in my class have smartphones.",
+  "choices": [
+   "Most",
+   "Much",
+   "Mostly",
+   "Almost"
+  ],
+  "answer": "Almost",
+  "ja": "私のクラスのほとんどすべての生徒がスマートフォンを持っている。",
+  "why": "all を修飾できるのは副詞の almost。almost all＝ほとんどすべて。",
+  "wrong": {
+   "Most": "most all という形はない。",
+   "Mostly": "mostly は「主に」の意味で、all の前に置かない。",
+   "Much": "much all という形はない。"
+  }
+ },
+ {
+  "id": "KF-K-013",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "KF-08",
+  "type": "空所補充",
+  "stem": "Please visit us when ( ) convenient for you.",
+  "choices": [
+   "it will be",
+   "you are",
+   "you will be",
+   "it is"
+  ],
+  "answer": "it is",
+  "ja": "都合のよいときに私たちを訪ねてください。",
+  "why": "convenient は人を主語にしない。また時を表す when 節なので現在形。",
+  "wrong": {
+   "you are": "convenient は人を主語にとらない。",
+   "it will be": "時を表す副詞節の中では未来のことでも現在形を使う。",
+   "you will be": "人主語の誤りと、時の副詞節の will の誤りが重なっている。"
+  }
+ },
+ {
+  "id": "KF-K-014",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "KF-09",
+  "type": "空所補充",
+  "stem": "It was ( ) of you to wear a coat on such a cold day.",
+  "choices": [
+   "sensitive",
+   "sensible",
+   "sensation",
+   "sense"
+  ],
+  "answer": "sensible",
+  "ja": "こんなに寒い日にコートを着たのは賢明だった。",
+  "why": "「賢明な」は sensible。It is ～ of 人 to do で人の性質を評価する。",
+  "wrong": {
+   "sensitive": "sensitive は「敏感な」で意味が合わない。",
+   "sensation": "sensation は名詞（感覚・大評判）。",
+   "sense": "sense は名詞・動詞で、補語の形容詞にならない。"
+  }
+ },
+ {
+  "id": "KF-K-015",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "KF-11",
+  "type": "空所補充",
+  "stem": "Mr. Brown greeted us in a ( ) way.",
+  "choices": [
+   "friend",
+   "friendly",
+   "friends",
+   "friendship"
+  ],
+  "answer": "friendly",
+  "ja": "ブラウン先生は私たちに親しみをこめてあいさつした。",
+  "why": "friendly は -ly で終わるが形容詞。名詞 way を修飾して in a friendly way。",
+  "wrong": {
+   "friend": "friend は名詞で、ここでは意味が通らない。",
+   "friendship": "friendship は名詞（友情）。",
+   "friends": "friends は複数名詞で、a と合わない。"
+  }
+ },
+ {
+  "id": "KF-K-016",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "KF-15",
+  "type": "空所補充",
+  "stem": "My grandfather ( ) watches TV; he prefers reading.",
+  "choices": [
+   "seldom",
+   "usually",
+   "often",
+   "always"
+  ],
+  "answer": "seldom",
+  "ja": "祖父はめったにテレビを見ない。読書のほうが好きだ。",
+  "why": "「読書のほうが好き」から、テレビは「めったに～ない」の seldom。",
+  "wrong": {
+   "often": "often だと「よく見る」になり、後半と合わない。",
+   "always": "always だと「いつも見る」になる。",
+   "usually": "usually だと「たいてい見る」になる。"
+  }
+ },
+ {
+  "id": "KF-K-017",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "KF-17",
+  "type": "空所補充",
+  "stem": "I met him in Kyoto three years ( ).",
+  "choices": [
+   "ago",
+   "during",
+   "since",
+   "for"
+  ],
+  "answer": "ago",
+  "ja": "私は3年前に京都で彼に会った。",
+  "why": "過去形の文で「今から～前」は期間＋ago。",
+  "wrong": {
+   "since": "since の後ろには起点が来る。また過去形とは合わない。",
+   "for": "for three years は「3年間」で、語順も合わない。",
+   "during": "during の後ろには期間を表す名詞が来る（during the vacation）。"
+  }
+ },
+ {
+  "id": "KF-K-018",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "KF-20",
+  "type": "空所補充",
+  "stem": "This book is ( ) better than that one.",
+  "choices": [
+   "so",
+   "too",
+   "much",
+   "very"
+  ],
+  "answer": "much",
+  "ja": "この本はあの本よりずっと良い。",
+  "why": "比較級を強めるのは much。",
+  "wrong": {
+   "very": "very は原級を強める語で、比較級には使わない。",
+   "so": "so は比較級を強めない。",
+   "too": "too better という形はない。"
+  }
+ },
+ {
+  "id": "KF-K-019",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "KF-23",
+  "type": "空所補充",
+  "stem": "About two ( ) people came to the concert.",
+  "choices": [
+   "hundred of",
+   "hundred",
+   "hundreds of",
+   "hundreds"
+  ],
+  "answer": "hundred",
+  "ja": "約200人がコンサートに来た。",
+  "why": "具体的な数詞（two）がつくときは hundred に s も of もつけない。",
+  "wrong": {
+   "hundreds": "数詞のあとの hundred に s はつけない。",
+   "hundreds of": "hundreds of は「何百もの」で、two とは使わない。",
+   "hundred of": "hundred の後ろに of はつけない。"
+  }
+ },
+ {
+  "id": "KF-K-020",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "KF-12",
+  "type": "空所補充",
+  "stem": "The news was ( ), so everyone talked about it.",
+  "choices": [
+   "surprised",
+   "surprising",
+   "surprise",
+   "surprisingly"
+  ],
+  "answer": "surprising",
+  "ja": "その知らせは驚くべきものだったので、みんながそれについて話した。",
+  "why": "主語は news（事）。人を驚かせる側なので -ing の surprising。",
+  "wrong": {
+   "surprised": "surprised は人が「驚いた」ときに使う。",
+   "surprise": "surprise は名詞・動詞。",
+   "surprisingly": "surprisingly は副詞で補語にならない。"
+  }
+ },
+ {
+  "id": "KF-K-021",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "KF-01",
+  "type": "空所補充",
+  "stem": "I have ( ) friends in this town, so I'm never lonely here.",
+  "choices": [
+   "little",
+   "a little",
+   "few",
+   "a few"
+  ],
+  "answer": "a few",
+  "ja": "この町には友だちが少しいるので、ここで寂しくなることはない。",
+  "why": "friends は可算名詞。「寂しくない」から「少しいる」の a few。",
+  "wrong": {
+   "few": "few だと「ほとんどいない」になり、「寂しくない」と合わない。",
+   "a little": "a little は不可算名詞に使う。",
+   "little": "little は不可算名詞に使い、意味も「ほとんどない」。"
+  }
+ },
+ {
+  "id": "KF-K-022",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "KF-14",
+  "type": "空所補充",
+  "stem": "I can ( ) hear you. Please speak louder.",
+  "choices": [
+   "lately",
+   "hardly",
+   "highly",
+   "hard"
+  ],
+  "answer": "hardly",
+  "ja": "ほとんど聞こえません。もっと大きな声で話してください。",
+  "why": "「もっと大きな声で」から「ほとんど～ない」の hardly。",
+  "wrong": {
+   "hard": "hard は「熱心に・激しく」で意味が通らない。",
+   "highly": "highly は「大いに・高く評価して」で意味が合わない。",
+   "lately": "lately は「最近」。"
+  }
+ },
+ {
+  "id": "KF-K-023",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "KF-21",
+  "type": "空所補充",
+  "stem": "It's late. Let's go ( ).",
+  "choices": [
+   "to home",
+   "in home",
+   "home",
+   "at home"
+  ],
+  "answer": "home",
+  "ja": "遅くなった。家に帰ろう。",
+  "why": "home は「家へ」の意味の副詞なので go home。",
+  "wrong": {
+   "to home": "home は副詞なので to は不要。",
+   "at home": "at home は「家で」で、go とは合わない。",
+   "in home": "in home という言い方はしない。"
+  }
+ },
+ {
+  "id": "KF-K-024",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "KF-03",
+  "type": "空所補充",
+  "stem": "There weren't ( ) cars on the road early this morning.",
+  "choices": [
+   "a lot",
+   "little",
+   "many",
+   "much"
+  ],
+  "answer": "many",
+  "ja": "今朝早くは道路に車があまりなかった。",
+  "why": "cars は可算名詞の複数形なので many。",
+  "wrong": {
+   "much": "much は不可算名詞に使う。",
+   "a lot": "a lot の後ろに名詞を置くなら of が必要（a lot of）。",
+   "little": "little は不可算名詞に使う。"
+  }
+ },
+ {
+  "id": "KF-K-025",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "KF-06",
+  "type": "空所補充",
+  "stem": "Is the fish still ( )? It's moving!",
+  "choices": [
+   "alive",
+   "live",
+   "lives",
+   "life"
+  ],
+  "answer": "alive",
+  "ja": "その魚はまだ生きているの？動いているよ！",
+  "why": "補語として「生きている」を表すのは alive。live は名詞の前で使う。",
+  "wrong": {
+   "live": "live（生きている）は名詞の前で使う形容詞で、補語には使わない。",
+   "life": "life は名詞で「命・生活」。",
+   "lives": "lives は life の複数形か動詞 live の3単現。"
+  }
+ },
+ {
+  "id": "KF-K-026",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "KF-13",
+  "type": "空所補充",
+  "stem": "Please drive ( ). The road is icy.",
+  "choices": [
+   "careless",
+   "care",
+   "carefully",
+   "careful"
+  ],
+  "answer": "carefully",
+  "ja": "慎重に運転してください。道路が凍っています。",
+  "why": "動詞 drive を修飾するので副詞 carefully。",
+  "wrong": {
+   "careful": "careful は形容詞で、動詞を修飾できない。",
+   "care": "care は名詞・動詞。",
+   "careless": "careless は形容詞で、意味も「不注意な」。"
+  }
+ },
+ {
+  "id": "KF-K-027",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "KF-16",
+  "type": "空所補充",
+  "stem": "Is this room ( ) for twenty people?",
+  "choices": [
+   "big enough",
+   "enough big",
+   "very enough",
+   "enough of big"
+  ],
+  "answer": "big enough",
+  "ja": "この部屋は20人が入れるだけの広さがありますか。",
+  "why": "enough は形容詞の後ろに置く：big enough。",
+  "wrong": {
+   "enough big": "enough は形容詞の前に置かない。",
+   "very enough": "very enough という形はない。",
+   "enough of big": "enough of big という形はない。"
+  }
+ },
+ {
+  "id": "KF-K-028",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "KF-18",
+  "type": "空所補充",
+  "stem": "I have ( ) eaten lunch, so I'm not hungry.",
+  "choices": [
+   "yet",
+   "still",
+   "ever",
+   "already"
+  ],
+  "answer": "already",
+  "ja": "もう昼食を食べたので、おなかはすいていない。",
+  "why": "肯定文で「もう・すでに」は already。",
+  "wrong": {
+   "yet": "yet は肯定文では使わない。",
+   "still": "still は「まだ」で意味が合わない。",
+   "ever": "ever は肯定文の現在完了では使わない。"
+  }
+ },
+ {
+  "id": "KF-K-029",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "KF-19",
+  "type": "空所補充",
+  "stem": "I can't swim, and my sister can't swim ( ).",
+  "choices": [
+   "neither",
+   "too",
+   "also",
+   "either"
+  ],
+  "answer": "either",
+  "ja": "私は泳げないし、姉も泳げない。",
+  "why": "否定文の「～も（…ない）」は either。",
+  "wrong": {
+   "too": "too は肯定文で使う。",
+   "neither": "neither は否定語なので can't と重ねない。",
+   "also": "also は否定文の文末で「～も」として使わない。"
+  }
+ },
+ {
+  "id": "KF-K-030",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "KF-02",
+  "type": "空所補充",
+  "stem": "( ) students answered the question correctly, so the teacher explained it again.",
+  "choices": [
+   "Quite a few",
+   "Only a few",
+   "Not a few",
+   "A great many"
+  ],
+  "answer": "Only a few",
+  "ja": "その問題に正解した生徒はほんの少ししかいなかったので、先生はもう一度説明した。",
+  "why": "「もう一度説明した」から、正解者は少なかった。only a few＝ほんの少し。",
+  "wrong": {
+   "Quite a few": "quite a few は「かなり多くの」で、説明し直す理由にならない。",
+   "Not a few": "not a few も「かなり多くの」の意味。",
+   "A great many": "a great many は「非常に多くの」。"
+  }
+ },
+ {
+  "id": "KF-K-031",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "KF-04",
+  "type": "空所補充",
+  "stem": "The price of this bag is too ( ) for me.",
+  "choices": [
+   "high",
+   "much",
+   "expensive",
+   "large"
+  ],
+  "answer": "high",
+  "ja": "このかばんの値段は私には高すぎる。",
+  "why": "price（値段）の高い・安いは high / low で表す。",
+  "wrong": {
+   "expensive": "expensive は「物」が高いときに使う。price is expensive とは言わない。",
+   "much": "much は price の大小を表さない。",
+   "large": "large は price には使わない。"
+  }
+ },
+ {
+  "id": "KF-K-032",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "KF-05",
+  "type": "空所補充",
+  "stem": "( ) people in my town go to bed before eleven.",
+  "choices": [
+   "Mostly",
+   "Most of",
+   "Most",
+   "Almost"
+  ],
+  "answer": "Most",
+  "ja": "私の町のほとんどの人は11時前に寝る。",
+  "why": "名詞 people を直接修飾できるのは形容詞の most。",
+  "wrong": {
+   "Almost": "almost は副詞なので名詞を直接修飾できない。",
+   "Mostly": "mostly も副詞で、名詞の前に置かない。",
+   "Most of": "most of の後ろには the などが必要（most of the people）。"
+  }
+ },
+ {
+  "id": "KF-K-033",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "KF-08",
+  "type": "空所補充",
+  "stem": "( ) is necessary for you to bring your passport.",
+  "choices": [
+   "It",
+   "That",
+   "You",
+   "There"
+  ],
+  "answer": "It",
+  "ja": "あなたはパスポートを持ってくる必要がある。",
+  "why": "necessary は人を主語にしない。形式主語 It を置き、本当の主語は to bring 以下。",
+  "wrong": {
+   "You": "necessary は人を主語にとらない。",
+   "That": "後ろの to 不定詞を受ける形式主語は that ではなく it。",
+   "There": "There is necessary という形はない。"
+  }
+ },
+ {
+  "id": "KF-K-034",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "KF-09",
+  "type": "空所補充",
+  "stem": "My skin is very ( ) to strong sunlight.",
+  "choices": [
+   "sensible",
+   "sense",
+   "sensitive",
+   "sensibly"
+  ],
+  "answer": "sensitive",
+  "ja": "私の肌は強い日差しにとても敏感だ。",
+  "why": "「敏感な」は sensitive。be sensitive to ～の形で使う。",
+  "wrong": {
+   "sensible": "sensible は「賢明な」で意味が合わない。",
+   "sense": "sense は名詞・動詞。",
+   "sensibly": "sensibly は副詞で、補語にならない。"
+  }
+ },
+ {
+  "id": "KF-K-035",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "KF-11",
+  "type": "空所補充",
+  "stem": "It is ( ) to rain this afternoon, so take an umbrella.",
+  "choices": [
+   "alike",
+   "likely",
+   "like",
+   "liked"
+  ],
+  "answer": "likely",
+  "ja": "今日の午後は雨が降りそうなので、傘を持っていきなさい。",
+  "why": "be likely to do＝～しそうだ。likely は形容詞。",
+  "wrong": {
+   "like": "be like to do という形はない。",
+   "liked": "liked は「好かれた」で意味が通らない。",
+   "alike": "alike は「似ている」で、to do を続けない。"
+  }
+ },
+ {
+  "id": "KF-K-036",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "KF-15",
+  "type": "空所補充",
+  "stem": "I ( ) slept last night because of the noise.",
+  "choices": [
+   "didn't hardly",
+   "hardly",
+   "hard",
+   "not hardly"
+  ],
+  "answer": "hardly",
+  "ja": "騒音のせいで昨夜はほとんど眠れなかった。",
+  "why": "hardly 自体が否定の意味をもつので、not と重ねずに hardly＋過去形。",
+  "wrong": {
+   "didn't hardly": "hardly は否定語なので didn't と重ねない。",
+   "hard": "hard は「熱心に」の意味になり通らない。",
+   "not hardly": "not hardly と否定を重ねない。また動詞の形も合わない。"
+  }
+ },
+ {
+  "id": "KF-K-037",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "KF-17",
+  "type": "空所補充",
+  "stem": "I have lived here ( ) 2020.",
+  "choices": [
+   "during",
+   "for",
+   "ago",
+   "since"
+  ],
+  "answer": "since",
+  "ja": "私は2020年からここに住んでいる。",
+  "why": "現在完了で「～以来」は since＋起点。",
+  "wrong": {
+   "ago": "ago は期間の後ろに置き、現在完了とは使わない。",
+   "for": "for の後ろには期間が来る。2020 は起点。",
+   "during": "during は「～の間に」で、起点を表さない。"
+  }
+ },
+ {
+  "id": "KF-K-038",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "KF-20",
+  "type": "空所補充",
+  "stem": "It was ( ) a hot day that we stayed home.",
+  "choices": [
+   "such",
+   "so",
+   "very",
+   "too"
+  ],
+  "answer": "such",
+  "ja": "とても暑い日だったので、私たちは家にいた。",
+  "why": "a＋形容詞＋名詞の前に置くのは such。such ～ that …＝とても～なので…。",
+  "wrong": {
+   "so": "so は形容詞の前に置く（so hot a day / so hot that）。so a hot day とは言わない。",
+   "very": "very a hot day とは言わない。",
+   "too": "too a hot day とは言わない。"
+  }
+ },
+ {
+  "id": "KF-K-039",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "KF-23",
+  "type": "空所補充",
+  "stem": "( ) birds were flying over the lake.",
+  "choices": [
+   "Two hundreds",
+   "Hundred of",
+   "Hundreds of",
+   "Hundreds"
+  ],
+  "answer": "Hundreds of",
+  "ja": "何百羽もの鳥が湖の上を飛んでいた。",
+  "why": "数が決まっていない「何百もの」は hundreds of。",
+  "wrong": {
+   "Hundred of": "hundred に s が必要。",
+   "Hundreds": "名詞の前に置くには of が必要。",
+   "Two hundreds": "数詞のあとの hundred に s はつけない。"
+  }
+ },
+ {
+  "id": "KF-K-040",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "KF-01",
+  "type": "空所補充",
+  "stem": "Hurry up! We have very ( ) time before the train leaves.",
+  "choices": [
+   "few",
+   "a few",
+   "little",
+   "many"
+  ],
+  "answer": "little",
+  "ja": "急いで！電車が出るまでほとんど時間がない。",
+  "why": "time（時間）は不可算名詞。「急いで」から very little＝ほとんどない。",
+  "wrong": {
+   "few": "few は数えられる名詞に使う。",
+   "many": "many は数えられる名詞に使い、「急いで」とも合わない。",
+   "a few": "a few は数えられる名詞用。very a few という形もない。"
+  }
+ },
+ {
+  "id": "KF-K-041",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "KF-14",
+  "type": "空所補充",
+  "stem": "Have you seen Ken ( )? He hasn't come to school this week.",
+  "choices": [
+   "lately",
+   "lateness",
+   "latest",
+   "late"
+  ],
+  "answer": "lately",
+  "ja": "最近ケンを見かけた？今週は学校に来ていないんだ。",
+  "why": "現在完了とともに「最近」を表すのは lately。",
+  "wrong": {
+   "late": "late は「遅く」の意味。",
+   "latest": "latest は「最新の」の形容詞。",
+   "lateness": "lateness は名詞（遅れること）。"
+  }
+ },
+ {
+  "id": "KF-K-042",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "KF-21",
+  "type": "空所補充",
+  "stem": "My father went ( ) to get some juice.",
+  "choices": [
+   "to downstairs",
+   "in downstairs",
+   "downstairs",
+   "at downstairs"
+  ],
+  "answer": "downstairs",
+  "ja": "父はジュースを取りに下の階へ行った。",
+  "why": "downstairs は副詞なので前置詞をつけない。",
+  "wrong": {
+   "to downstairs": "downstairs は副詞なので to は不要。",
+   "at downstairs": "at をつけない。",
+   "in downstairs": "in をつけない。"
+  }
+ },
+ {
+  "id": "KF-K-043",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "KF-03",
+  "type": "空所補充",
+  "stem": "We have ( ) food for the party, so don't buy any more.",
+  "choices": [
+   "plenty",
+   "plenty of",
+   "many",
+   "a few"
+  ],
+  "answer": "plenty of",
+  "ja": "パーティー用の食べ物はたくさんあるので、もう買わないで。",
+  "why": "名詞の前に置くときは plenty of。可算・不可算のどちらにも使える。",
+  "wrong": {
+   "plenty": "plenty の後ろに名詞を置くには of が必要。",
+   "many": "food は不可算名詞なので many は使えない。",
+   "a few": "a few は可算名詞用。"
+  }
+ },
+ {
+  "id": "KF-K-044",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "KF-06",
+  "type": "空所補充",
+  "stem": "Tom and his brother look ( ). I can't tell who is who.",
+  "choices": [
+   "likely",
+   "alike",
+   "like",
+   "same"
+  ],
+  "answer": "alike",
+  "ja": "トムと彼の兄（弟）はよく似ている。どちらがどちらか見分けがつかない。",
+  "why": "補語として「似ている」を表すのは alike。",
+  "wrong": {
+   "like": "look like の後ろには名詞が必要。",
+   "same": "same は the same として使う。",
+   "likely": "likely は「ありそうな」で意味が合わない。"
+  }
+ },
+ {
+  "id": "KF-K-045",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "KF-13",
+  "type": "空所補充",
+  "stem": "This soup tastes ( ).",
+  "choices": [
+   "well",
+   "nicely",
+   "good",
+   "deliciously"
+  ],
+  "answer": "good",
+  "ja": "このスープはおいしい。",
+  "why": "taste の後ろは補語なので形容詞 good。",
+  "wrong": {
+   "well": "well は副詞として「上手に」の意味になり、補語に合わない。",
+   "nicely": "nicely は副詞で補語にならない。",
+   "deliciously": "deliciously も副詞。"
+  }
+ },
+ {
+  "id": "KF-K-046",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "KF-16",
+  "type": "空所補充",
+  "stem": "We don't have ( ) to buy a new car.",
+  "choices": [
+   "enough of money",
+   "enough money",
+   "enough much money",
+   "too money"
+  ],
+  "answer": "enough money",
+  "ja": "私たちには新しい車を買うのに十分なお金がない。",
+  "why": "名詞を修飾する enough は名詞の前：enough money。",
+  "wrong": {
+   "enough of money": "enough の後ろに of は不要（enough of the money のように特定の名詞なら可）。",
+   "enough much money": "enough much という形はない。",
+   "too money": "too は名詞を直接修飾しない。"
+  }
+ },
+ {
+  "id": "KF-K-047",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "KF-18",
+  "type": "空所補充",
+  "stem": "It's noon, but my brother is ( ) in bed.",
+  "choices": [
+   "still",
+   "ago",
+   "since",
+   "yet"
+  ],
+  "answer": "still",
+  "ja": "正午なのに、兄はまだ寝ている。",
+  "why": "「（今も）まだ～している」は still。",
+  "wrong": {
+   "yet": "yet は肯定文で「まだ」の意味にならない。",
+   "ago": "ago は期間の後ろに置く。",
+   "since": "since は「それ以来」で意味が合わない。"
+  }
+ },
+ {
+  "id": "KF-K-048",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "KF-19",
+  "type": "空所補充",
+  "stem": "A: I don't like spicy food. B: Me ( ).",
+  "choices": [
+   "neither",
+   "also",
+   "too",
+   "so"
+  ],
+  "answer": "neither",
+  "ja": "A：辛い食べ物は好きじゃない。B：私も。",
+  "why": "相手の否定文に「私も（～ない）」と応じるのは Me neither.",
+  "wrong": {
+   "too": "Me too. は相手の肯定文に応じる言い方。",
+   "also": "Me also. とは言わない。",
+   "so": "Me so. という言い方はない。"
+  }
+ },
+ {
+  "id": "KF-K-049",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "KF-01",
+  "type": "空所補充",
+  "stem": "( ) students passed the difficult test; most of them failed.",
+  "choices": [
+   "Much",
+   "Few",
+   "Little",
+   "A little"
+  ],
+  "answer": "Few",
+  "ja": "その難しいテストに合格した生徒はほとんどいなかった。大半は不合格だった。",
+  "why": "students は可算名詞の複数形。「大半が不合格」から「ほとんどいない」の Few。",
+  "wrong": {
+   "Little": "Little は不可算名詞に使う。",
+   "Much": "Much は不可算名詞に使う。",
+   "A little": "A little は不可算名詞に使う。"
+  }
+ },
+ {
+  "id": "KF-K-050",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "KF-14",
+  "type": "空所補充",
+  "stem": "The train arrived ( ) because of the heavy snow.",
+  "choices": [
+   "latest",
+   "lateness",
+   "late",
+   "lately"
+  ],
+  "answer": "late",
+  "ja": "大雪のせいで電車は遅れて到着した。",
+  "why": "「遅れて」は副詞の late。",
+  "wrong": {
+   "lately": "lately は「最近」で意味が合わない。",
+   "lateness": "lateness は名詞。",
+   "latest": "latest は「最新の」。"
+  }
+ },
+ {
+  "id": "KF-K-051",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "KF-21",
+  "type": "空所補充",
+  "stem": "Please come ( ) and look at this.",
+  "choices": [
+   "here",
+   "to here",
+   "for here",
+   "at here"
+  ],
+  "answer": "here",
+  "ja": "ここに来てこれを見てください。",
+  "why": "here は副詞なので come here。",
+  "wrong": {
+   "to here": "here は副詞なので to は不要。",
+   "at here": "at here とは言わない。",
+   "for here": "for here は「店内で（食べる）」などの表現で、ここでは合わない。"
+  }
+ },
+ {
+  "id": "KF-K-052",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "KF-03",
+  "type": "空所補充",
+  "stem": "Mr. Tanaka gave me ( ) useful advice.",
+  "choices": [
+   "many",
+   "a great many",
+   "a few",
+   "a lot of"
+  ],
+  "answer": "a lot of",
+  "ja": "田中先生は私に役に立つ助言をたくさんくれた。",
+  "why": "advice は不可算名詞。a lot of は可算・不可算のどちらにも使える。",
+  "wrong": {
+   "many": "many は可算名詞用。advice は数えられない。",
+   "a great many": "a great many も可算名詞用。",
+   "a few": "a few も可算名詞用。"
+  }
+ },
+ {
+  "id": "KF-K-053",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "KF-06",
+  "type": "空所補充",
+  "stem": "Don't be ( ) of making mistakes.",
+  "choices": [
+   "frightening",
+   "fear",
+   "fright",
+   "afraid"
+  ],
+  "answer": "afraid",
+  "ja": "間違えることを恐れてはいけない。",
+  "why": "be afraid of ～＝～を恐れる。afraid は補語で使う形容詞。",
+  "wrong": {
+   "fear": "fear は名詞・動詞で、be fear of とは言わない。",
+   "fright": "fright は名詞。",
+   "frightening": "frightening は「（人を）怖がらせる」で、of ～とつながらない。"
+  }
+ },
+ {
+  "id": "KF-K-054",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "KF-13",
+  "type": "空所補充",
+  "stem": "She speaks English very ( ).",
+  "choices": [
+   "nice",
+   "well",
+   "fluent",
+   "good"
+  ],
+  "answer": "well",
+  "ja": "彼女はとても上手に英語を話す。",
+  "why": "動詞 speaks を修飾するので副詞 well。",
+  "wrong": {
+   "good": "good は形容詞で、動詞を修飾できない。",
+   "fluent": "fluent も形容詞（副詞は fluently）。",
+   "nice": "nice も形容詞。"
+  }
+ },
+ {
+  "id": "KF-K-055",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "KF-16",
+  "type": "空所補充",
+  "stem": "She didn't run fast ( ) to catch the bus.",
+  "choices": [
+   "enough",
+   "much",
+   "too",
+   "so"
+  ],
+  "answer": "enough",
+  "ja": "彼女はバスに間に合うほど速く走らなかった。",
+  "why": "副詞＋enough＋to do＝～できるほど…。",
+  "wrong": {
+   "too": "too は副詞の前に置く（too fast to ～）。",
+   "so": "so は副詞の前に置き、to do を続けない。",
+   "much": "much は fast の後ろに置いて修飾できない。"
+  }
+ },
+ {
+  "id": "KF-K-056",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "KF-18",
+  "type": "空所補充",
+  "stem": "She ( ) doesn't know the result.",
+  "choices": [
+   "yet",
+   "already",
+   "still",
+   "ever"
+  ],
+  "answer": "still",
+  "ja": "彼女はまだその結果を知らない。",
+  "why": "否定文で「まだ」を否定語の前に置くのは still。",
+  "wrong": {
+   "yet": "yet は否定文では文末に置く（doesn't know the result yet）。",
+   "already": "already は肯定文で「もう」。",
+   "ever": "ever は「これまでに」で意味が合わない。"
+  }
+ },
+ {
+  "id": "KF-K-057",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "KF-19",
+  "type": "空所補充",
+  "stem": "Tom didn't go to the party, and I didn't go ( ).",
+  "choices": [
+   "neither",
+   "either",
+   "too",
+   "also"
+  ],
+  "answer": "either",
+  "ja": "トムはパーティーに行かなかったし、私も行かなかった。",
+  "why": "否定文の「～も」は either。",
+  "wrong": {
+   "too": "too は肯定文で使う。",
+   "neither": "neither は didn't と重ねない。",
+   "also": "also は否定文の文末で使わない。"
+  }
+ },
+ {
+  "id": "KF-K-058",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "KF-01",
+  "type": "空所補充",
+  "stem": "Could you add ( ) sugar to my tea? It's a bit bitter.",
+  "choices": [
+   "few",
+   "a few",
+   "a little",
+   "many"
+  ],
+  "answer": "a little",
+  "ja": "紅茶に砂糖を少し入れてもらえますか。ちょっと苦いので。",
+  "why": "sugar は不可算名詞。「少し入れて」とお願いしているので a little。",
+  "wrong": {
+   "a few": "a few は数えられる名詞に使う。",
+   "few": "few は数えられる名詞用で、意味も「ほとんどない」。",
+   "many": "many は数えられる名詞に使う。"
+  }
+ },
+ {
+  "id": "KF-K-059",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "KF-14",
+  "type": "空所補充",
+  "stem": "The bird flew ( ) into the sky.",
+  "choices": [
+   "height",
+   "high",
+   "heighten",
+   "highly"
+  ],
+  "answer": "high",
+  "ja": "その鳥は空高く飛んでいった。",
+  "why": "実際に「高く」は副詞の high。",
+  "wrong": {
+   "highly": "highly は「大いに・高く評価して」の意味で、物理的な高さには使わない。",
+   "height": "height は名詞（高さ）。",
+   "heighten": "heighten は動詞（高める）。"
+  }
+ },
+ {
+  "id": "KF-K-060",
+  "unit": "形容詞・副詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "KF-21",
+  "type": "空所補充",
+  "stem": "She has never lived ( ) before.",
+  "choices": [
+   "on overseas",
+   "to overseas",
+   "at overseas",
+   "overseas"
+  ],
+  "answer": "overseas",
+  "ja": "彼女はこれまで海外に住んだことがない。",
+  "why": "overseas は副詞なので前置詞をつけない。",
+  "wrong": {
+   "to overseas": "overseas は副詞なので to は不要。",
+   "at overseas": "at をつけない。",
+   "on overseas": "on をつけない。"
+  }
+ },
+ {
+  "id": "KF-H-001",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 1,
+  "card": "KF-01",
+  "type": "空所補充",
+  "stem": "The plan sounded difficult, but there were ( ) problems in the end.",
+  "choices": [
+   "few",
+   "a little",
+   "a few",
+   "little"
+  ],
+  "answer": "few",
+  "ja": "その計画は難しそうに思えたが、結局問題はほとんどなかった。",
+  "why": "but で「難しそう」と対比しているので「ほとんどない」。problems は可算名詞なので few。",
+  "wrong": {
+   "a few": "a few は「少しある」で、but の対比と合わない。",
+   "little": "little は不可算名詞に使う。",
+   "a little": "a little は不可算名詞に使う。"
+  }
+ },
+ {
+  "id": "KF-H-002",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 1,
+  "card": "KF-05",
+  "type": "空所補充",
+  "stem": "( ) of the students in this class come from Tokyo.",
+  "choices": [
+   "The most",
+   "Almost",
+   "Most",
+   "Mostly"
+  ],
+  "answer": "Most",
+  "ja": "このクラスの生徒のほとんどは東京出身だ。",
+  "why": "most of the＋名詞＝～のほとんど。most は代名詞として of を続けられる。",
+  "wrong": {
+   "Almost": "almost は副詞なので almost of とは言わない。",
+   "Mostly": "mostly は副詞で、of を続けない。",
+   "The most": "the most of という形は使わない。"
+  }
+ },
+ {
+  "id": "KF-H-003",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 1,
+  "card": "KF-08",
+  "type": "空所補充",
+  "stem": "Let me know when ( ) for you.",
+  "choices": [
+   "you convenient",
+   "it's convenient",
+   "you're convenient",
+   "you'll be convenient"
+  ],
+  "answer": "it's convenient",
+  "ja": "いつが都合がよいか知らせてください。",
+  "why": "convenient は人を主語にしないので it を主語にする。",
+  "wrong": {
+   "you're convenient": "convenient は人を主語にとらない。",
+   "you'll be convenient": "人を主語にしている点が誤り。",
+   "you convenient": "動詞がなく、人を主語にしている。"
+  }
+ },
+ {
+  "id": "KF-H-004",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 1,
+  "card": "KF-09",
+  "type": "空所補充",
+  "stem": "Thank you for being so ( ). You always think of others' feelings.",
+  "choices": [
+   "considerable",
+   "considering",
+   "considered",
+   "considerate"
+  ],
+  "answer": "considerate",
+  "ja": "気をつかってくれてありがとう。あなたはいつも他人の気持ちを考えている。",
+  "why": "「他人の気持ちを考える」から「思いやりのある」の considerate。",
+  "wrong": {
+   "considerable": "considerable は「（量が）かなりの」。",
+   "considering": "considering は前置詞・接続詞で「～を考えると」。",
+   "considered": "considered は「熟慮した上での」で人の性格を表さない。"
+  }
+ },
+ {
+  "id": "KF-H-005",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 1,
+  "card": "KF-15",
+  "type": "空所補充",
+  "stem": "She ( ) goes out on weekends; she usually stays home and reads.",
+  "choices": [
+   "frequently",
+   "always",
+   "often",
+   "rarely"
+  ],
+  "answer": "rarely",
+  "ja": "彼女は週末にめったに出かけない。たいてい家にいて読書をしている。",
+  "why": "「たいてい家にいる」から「めったに～ない」の rarely。",
+  "wrong": {
+   "often": "often だと「よく出かける」になり、後半と合わない。",
+   "always": "always だと「いつも出かける」になる。",
+   "frequently": "frequently も「頻繁に」で合わない。"
+  }
+ },
+ {
+  "id": "KF-H-006",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 1,
+  "card": "KF-02",
+  "type": "空所補充",
+  "stem": "( ) a few students were absent because of the flu; the classroom looked half empty.",
+  "choices": [
+   "Only",
+   "Not",
+   "Just",
+   "Few"
+  ],
+  "answer": "Not",
+  "ja": "インフルエンザでかなり多くの生徒が欠席し、教室は半分空いているように見えた。",
+  "why": "「教室が半分空き」から欠席者は多い。not a few＝かなり多くの。",
+  "wrong": {
+   "Only": "only a few は「ほんの少し」で、半分空きと合わない。",
+   "Just": "just a few も「ほんの少し」。",
+   "Few": "few a few という形はない。"
+  }
+ },
+ {
+  "id": "KF-H-007",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 1,
+  "card": "KF-04",
+  "type": "空所補充",
+  "stem": "The audience at the concert was very ( ).",
+  "choices": [
+   "large",
+   "crowded",
+   "much",
+   "many"
+  ],
+  "answer": "large",
+  "ja": "そのコンサートの聴衆はとても多かった。",
+  "why": "audience（聴衆）の多い・少ないは large / small で表す。",
+  "wrong": {
+   "many": "audience に many は使わない。",
+   "much": "much も audience には使わない。",
+   "crowded": "crowded は場所が「混雑した」ときに使い、audience には使わない。"
+  }
+ },
+ {
+  "id": "KF-H-008",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 1,
+  "card": "KF-06",
+  "type": "空所補充",
+  "stem": "Are you ( ) of the danger of this area?",
+  "choices": [
+   "alive",
+   "awake",
+   "aware",
+   "alike"
+  ],
+  "answer": "aware",
+  "ja": "あなたはこの地域の危険に気づいていますか。",
+  "why": "be aware of ～＝～に気づいている。",
+  "wrong": {
+   "awake": "awake は「目が覚めている」で、of ～とつながらない。",
+   "alike": "alike は「似ている」で意味が合わない。",
+   "alive": "alive は「生きている」で意味が合わない。"
+  }
+ },
+ {
+  "id": "KF-H-009",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 1,
+  "card": "KF-14",
+  "type": "空所補充",
+  "stem": "The movie will start ( ), so let's take our seats.",
+  "choices": [
+   "shortly",
+   "short",
+   "shorten",
+   "shortness"
+  ],
+  "answer": "shortly",
+  "ja": "映画はまもなく始まるので、席に着こう。",
+  "why": "「まもなく」は shortly。",
+  "wrong": {
+   "short": "short は「短く・急に」で意味が合わない。",
+   "shortness": "shortness は名詞。",
+   "shorten": "shorten は動詞。"
+  }
+ },
+ {
+  "id": "KF-H-010",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 1,
+  "card": "KF-17",
+  "type": "空所補充",
+  "stem": "I haven't seen him ( ) he moved to Kyoto.",
+  "choices": [
+   "for",
+   "during",
+   "since",
+   "ago"
+  ],
+  "answer": "since",
+  "ja": "彼が京都に引っ越して以来、会っていない。",
+  "why": "現在完了と「～して以来」は since。後ろに節（起点）を続けられる。",
+  "wrong": {
+   "ago": "ago は期間の後ろに置く副詞で、節を続けない。",
+   "for": "for の後ろには期間が来る。",
+   "during": "during は前置詞で、節を続けない。"
+  }
+ },
+ {
+  "id": "KF-H-011",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 2,
+  "card": "KF-21",
+  "type": "空所補充",
+  "stem": "My uncle is planning to study ( ) next year.",
+  "choices": [
+   "in abroad",
+   "abroad",
+   "foreign",
+   "to abroad"
+  ],
+  "answer": "abroad",
+  "ja": "おじは来年留学する予定だ。",
+  "why": "abroad は副詞なので前置詞をつけない。study abroad＝留学する。",
+  "wrong": {
+   "to abroad": "abroad の前に to は不要。",
+   "in abroad": "abroad の前に in は不要。",
+   "foreign": "foreign は形容詞で、動詞の後ろに単独で置けない。"
+  }
+ },
+ {
+  "id": "KF-H-012",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 2,
+  "card": "KF-03",
+  "type": "空所補充",
+  "stem": "A great deal of ( ) was spent on the new stadium.",
+  "choices": [
+   "coins",
+   "dollars",
+   "bills",
+   "money"
+  ],
+  "answer": "money",
+  "ja": "新しいスタジアムに多額のお金が使われた。",
+  "why": "a great deal of は不可算名詞だけにつく。money は不可算名詞。動詞も was。",
+  "wrong": {
+   "coins": "coins は可算名詞の複数形で、a great deal of につかない。",
+   "dollars": "dollars は可算名詞の複数形。",
+   "bills": "bills は可算名詞の複数形。"
+  }
+ },
+ {
+  "id": "KF-H-013",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 2,
+  "card": "KF-07",
+  "type": "空所補充",
+  "stem": "All the members ( ) agreed with the plan.",
+  "choices": [
+   "presence",
+   "presenting",
+   "presented",
+   "present"
+  ],
+  "answer": "present",
+  "ja": "出席していたメンバー全員がその計画に賛成した。",
+  "why": "名詞の後ろに置いた present は「出席している」。",
+  "wrong": {
+   "presented": "presented は「贈られた・発表された」で意味が通らない。",
+   "presence": "presence は名詞（出席）。",
+   "presenting": "presenting は「発表している」で意味が通らない。"
+  }
+ },
+ {
+  "id": "KF-H-014",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 2,
+  "card": "KF-10",
+  "type": "空所補充",
+  "stem": "Dragons are ( ) animals.",
+  "choices": [
+   "imaginative",
+   "imagination",
+   "imaginable",
+   "imaginary"
+  ],
+  "answer": "imaginary",
+  "ja": "竜は想像上の動物だ。",
+  "why": "「架空の・想像上の」は imaginary。",
+  "wrong": {
+   "imaginable": "imaginable は「想像できる限りの」。",
+   "imaginative": "imaginative は「想像力豊かな」で人などに使う。",
+   "imagination": "imagination は名詞。"
+  }
+ },
+ {
+  "id": "KF-H-015",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 2,
+  "card": "KF-11",
+  "type": "空所補充",
+  "stem": "She smiled at me ( ).",
+  "choices": [
+   "in a friendly way",
+   "friendly",
+   "in friendly",
+   "friendly way"
+  ],
+  "answer": "in a friendly way",
+  "ja": "彼女は親しげに私にほほえんだ。",
+  "why": "friendly は形容詞なので、動詞を修飾するには in a friendly way の形にする。",
+  "wrong": {
+   "friendly": "friendly は形容詞で、動詞を修飾できない。",
+   "friendly way": "前置詞 in と冠詞 a が必要。",
+   "in friendly": "in friendly という形はない。"
+  }
+ },
+ {
+  "id": "KF-H-016",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 2,
+  "card": "KF-13",
+  "type": "空所補充",
+  "stem": "The milk smells ( ). Don't drink it.",
+  "choices": [
+   "badly",
+   "bad",
+   "poorly",
+   "terribly"
+  ],
+  "answer": "bad",
+  "ja": "その牛乳は嫌なにおいがする。飲まないで。",
+  "why": "smell の後ろは補語なので形容詞 bad。",
+  "wrong": {
+   "badly": "badly は副詞で補語にならない。",
+   "terribly": "terribly は副詞。",
+   "poorly": "poorly は副詞。"
+  }
+ },
+ {
+  "id": "KF-H-017",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 2,
+  "card": "KF-16",
+  "type": "空所補充",
+  "stem": "The box was ( ) for the child to carry.",
+  "choices": [
+   "lightly enough",
+   "light enough",
+   "enough light",
+   "enough lightly"
+  ],
+  "answer": "light enough",
+  "ja": "その箱は子どもが運べるほど軽かった。",
+  "why": "形容詞＋enough の語順：light enough。",
+  "wrong": {
+   "enough light": "enough は形容詞の前に置かない。",
+   "lightly enough": "補語には副詞 lightly でなく形容詞が必要。",
+   "enough lightly": "語順も品詞も誤り。"
+  }
+ },
+ {
+  "id": "KF-H-018",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 2,
+  "card": "KF-18",
+  "type": "空所補充",
+  "stem": "I ( ) haven't received a reply from him.",
+  "choices": [
+   "already",
+   "yet",
+   "still",
+   "ever"
+  ],
+  "answer": "still",
+  "ja": "まだ彼から返事をもらっていない。",
+  "why": "否定語の前に置いて「まだ～ない」は still。",
+  "wrong": {
+   "yet": "yet は否定文の文末に置く。",
+   "already": "already は肯定文で使う。",
+   "ever": "ever は否定語の前に置いて「まだ」の意味にならない。"
+  }
+ },
+ {
+  "id": "KF-H-019",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 2,
+  "card": "KF-19",
+  "type": "空所補充",
+  "stem": "My brother doesn't eat fish, and he doesn't eat meat, ( ).",
+  "choices": [
+   "too",
+   "either",
+   "neither",
+   "also"
+  ],
+  "answer": "either",
+  "ja": "弟は魚を食べないし、肉も食べない。",
+  "why": "否定文の「～も」は either。",
+  "wrong": {
+   "too": "too は肯定文で使う。",
+   "neither": "neither は doesn't と重ねない。",
+   "also": "also は否定文の文末で使わない。"
+  }
+ },
+ {
+  "id": "KF-H-020",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 2,
+  "card": "KF-20",
+  "type": "空所補充",
+  "stem": "This problem is ( ) more difficult than the last one.",
+  "choices": [
+   "so",
+   "many",
+   "very",
+   "much"
+  ],
+  "answer": "much",
+  "ja": "この問題は前の問題よりずっと難しい。",
+  "why": "比較級 more difficult を強めるのは much。",
+  "wrong": {
+   "very": "very は比較級を強めない。",
+   "so": "so は比較級を強めない。",
+   "many": "many more の後ろには可算名詞が来る（many more books）。"
+  }
+ },
+ {
+  "id": "KF-H-021",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 3,
+  "card": "KF-23",
+  "type": "空所補充",
+  "stem": "( ) of tourists visit Kyoto every year.",
+  "choices": [
+   "Million",
+   "A million",
+   "Two millions",
+   "Millions"
+  ],
+  "answer": "Millions",
+  "ja": "毎年何百万人もの観光客が京都を訪れる。",
+  "why": "「何百万もの」は millions of。",
+  "wrong": {
+   "Million": "million に s が必要。",
+   "Two millions": "数詞のあとの million に s はつけない。",
+   "A million": "a million の後ろに of は続けない（a million tourists）。"
+  }
+ },
+ {
+  "id": "KF-H-022",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 3,
+  "card": "KF-12",
+  "type": "空所補充",
+  "stem": "I was ( ) with the result of the game.",
+  "choices": [
+   "disappointing",
+   "disappointed",
+   "disappointment",
+   "disappoint"
+  ],
+  "answer": "disappointed",
+  "ja": "私は試合の結果にがっかりした。",
+  "why": "主語は人（I）。人が「がっかりさせられた」ので -ed の disappointed。",
+  "wrong": {
+   "disappointing": "disappointing は物・事が人をがっかりさせる側に使う。",
+   "disappoint": "disappoint は動詞の原形。",
+   "disappointment": "disappointment は名詞。"
+  }
+ },
+ {
+  "id": "KF-H-023",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 3,
+  "card": "KF-22",
+  "type": "空所補充",
+  "stem": "( ), I don't think his plan will work.",
+  "choices": [
+   "Honestly",
+   "Honor",
+   "Honest",
+   "Honesty"
+  ],
+  "answer": "Honestly",
+  "ja": "正直に言うと、彼の計画はうまくいかないと思う。",
+  "why": "文頭でコンマで区切った副詞が文全体を修飾する。Honestly,＝正直に言うと。",
+  "wrong": {
+   "Honest": "honest は形容詞で、文頭で文全体を修飾できない。",
+   "Honesty": "honesty は名詞。",
+   "Honor": "honor は名詞（名誉）。"
+  }
+ },
+ {
+  "id": "KF-H-024",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 3,
+  "card": "KF-01",
+  "type": "空所補充",
+  "stem": "Don't worry. We still have ( ) time, so let's have a cup of coffee.",
+  "choices": [
+   "few",
+   "a few",
+   "a little",
+   "little"
+  ],
+  "answer": "a little",
+  "ja": "心配しないで。まだ少し時間があるから、コーヒーを1杯飲もう。",
+  "why": "time は不可算名詞。「コーヒーを飲もう」から「少しある」の a little。",
+  "wrong": {
+   "little": "little だと「ほとんどない」になり、後半と合わない。",
+   "a few": "a few は可算名詞に使う。",
+   "few": "few は可算名詞に使う。"
+  }
+ },
+ {
+  "id": "KF-H-025",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 3,
+  "card": "KF-05",
+  "type": "空所補充",
+  "stem": "The audience was ( ) young people.",
+  "choices": [
+   "mostly",
+   "almost",
+   "the most",
+   "most"
+  ],
+  "answer": "mostly",
+  "ja": "聴衆は主に若い人たちだった。",
+  "why": "「主に・大部分は」の意味で文を修飾する副詞は mostly。",
+  "wrong": {
+   "most": "was most young people とは言わない。",
+   "almost": "almost は名詞を直接修飾できない。",
+   "the most": "the most young people は「最も若い人々」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "KF-H-026",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 3,
+  "card": "KF-08",
+  "type": "空所補充",
+  "stem": "It is necessary ( ) to finish the report by Monday.",
+  "choices": [
+   "for you",
+   "you",
+   "of you",
+   "that you"
+  ],
+  "answer": "for you",
+  "ja": "あなたは月曜日までに報告書を仕上げる必要がある。",
+  "why": "It is necessary for 人 to do＝人が～する必要がある。意味上の主語は for で示す。",
+  "wrong": {
+   "of you": "of 人 は人の性質を評価する形容詞（kind など）のときに使う。",
+   "you": "you の前に for が必要。",
+   "that you": "that 節にするなら that you (should) finish となり、to finish とはつながらない。"
+  }
+ },
+ {
+  "id": "KF-H-027",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 3,
+  "card": "KF-09",
+  "type": "空所補充",
+  "stem": "A ( ) amount of money was spent on the project.",
+  "choices": [
+   "consider",
+   "considerable",
+   "considering",
+   "considerate"
+  ],
+  "answer": "considerable",
+  "ja": "その事業にはかなりの額のお金が使われた。",
+  "why": "amount（量）を修飾して「かなりの」は considerable。",
+  "wrong": {
+   "considerate": "considerate は「思いやりのある」で人の性質を表す。",
+   "considering": "considering は「～を考えると」で名詞の前に置かない。",
+   "consider": "consider は動詞。"
+  }
+ },
+ {
+  "id": "KF-H-028",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 3,
+  "card": "KF-15",
+  "type": "空所補充",
+  "stem": "There was ( ) any water left in the bottle.",
+  "choices": [
+   "hard",
+   "no",
+   "not hardly",
+   "hardly"
+  ],
+  "answer": "hardly",
+  "ja": "瓶には水がほとんど残っていなかった。",
+  "why": "hardly any＝ほとんど～ない。hardly 自体が否定語。",
+  "wrong": {
+   "not hardly": "not と hardly を重ねない。",
+   "hard": "hard any という形はない。",
+   "no": "no any とは言わない（no water か not any water）。"
+  }
+ },
+ {
+  "id": "KF-H-029",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 3,
+  "card": "KF-02",
+  "type": "空所補充",
+  "stem": "Only a ( ) people knew the secret, so it was kept for years.",
+  "choices": [
+   "lot",
+   "many",
+   "little",
+   "few"
+  ],
+  "answer": "few",
+  "ja": "ほんの少しの人しかその秘密を知らなかったので、何年も守られた。",
+  "why": "people は可算名詞。only a few＝ほんの少しの。",
+  "wrong": {
+   "little": "little は不可算名詞に使う。",
+   "many": "only a many という形はない。",
+   "lot": "a lot の後ろに名詞を置くには of が必要。"
+  }
+ },
+ {
+  "id": "KF-H-030",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 3,
+  "card": "KF-04",
+  "type": "空所補充",
+  "stem": "His salary is ( ) for a man of his age.",
+  "choices": [
+   "expensive",
+   "high",
+   "many",
+   "much"
+  ],
+  "answer": "high",
+  "ja": "彼の給料は彼の年齢の人にしては高い。",
+  "why": "salary（給料）の高い・安いは high / low で表す。",
+  "wrong": {
+   "expensive": "expensive は物の値段が高いときに使い、salary には使わない。",
+   "much": "much は salary の高さを表さない。",
+   "many": "many は可算名詞の数に使う。"
+  }
+ },
+ {
+  "id": "KF-H-031",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 4,
+  "card": "KF-06",
+  "type": "空所補充",
+  "stem": "I found the old man ( ) in the chair.",
+  "choices": [
+   "asleep",
+   "sleep",
+   "slept",
+   "sleeps"
+  ],
+  "answer": "asleep",
+  "ja": "その老人がいすで眠っているのに気づいた。",
+  "why": "find O C の C（補語）には asleep が使える。",
+  "wrong": {
+   "sleep": "sleep は動詞の原形・名詞で、find O の後ろに置けない。",
+   "slept": "slept（過去分詞）だと「眠られた」となり意味が通らない。",
+   "sleeps": "sleeps は3単現の形で、ここには置けない。"
+  }
+ },
+ {
+  "id": "KF-H-032",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 4,
+  "card": "KF-14",
+  "type": "空所補充",
+  "stem": "Watch the children ( ) while they are swimming.",
+  "choices": [
+   "closure",
+   "closing",
+   "closely",
+   "closed"
+  ],
+  "answer": "closely",
+  "ja": "子どもたちが泳いでいる間、注意深く見守りなさい。",
+  "why": "「綿密に・注意深く」は closely。",
+  "wrong": {
+   "closing": "closing は「閉じている」で意味が通らない。",
+   "closed": "closed は「閉じられた」。",
+   "closure": "closure は名詞（閉鎖）。"
+  }
+ },
+ {
+  "id": "KF-H-033",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 4,
+  "card": "KF-17",
+  "type": "空所補充",
+  "stem": "My grandmother died five years ( ).",
+  "choices": [
+   "ago",
+   "for",
+   "during",
+   "since"
+  ],
+  "answer": "ago",
+  "ja": "祖母は5年前に亡くなった。",
+  "why": "過去形で「今から～前」は期間＋ago。",
+  "wrong": {
+   "since": "since は起点の前に置き、現在完了と使う。",
+   "for": "five years for という語順はない。",
+   "during": "during は期間の前に置く前置詞。"
+  }
+ },
+ {
+  "id": "KF-H-034",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 4,
+  "card": "KF-21",
+  "type": "空所補充",
+  "stem": "When did you get ( ) last night?",
+  "choices": [
+   "to home",
+   "in home",
+   "home",
+   "at home"
+  ],
+  "answer": "home",
+  "ja": "昨夜は何時に家に着いたの？",
+  "why": "home は副詞なので get home（家に着く）。",
+  "wrong": {
+   "to home": "home の前に to は不要。",
+   "at home": "at home は「家で」で、get とつながらない。",
+   "in home": "in home とは言わない。"
+  }
+ },
+ {
+  "id": "KF-H-035",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 4,
+  "card": "KF-03",
+  "type": "空所補充",
+  "stem": "There isn't ( ) furniture in his room.",
+  "choices": [
+   "many",
+   "much",
+   "a few",
+   "several"
+  ],
+  "answer": "much",
+  "ja": "彼の部屋には家具があまりない。",
+  "why": "furniture は不可算名詞なので much。",
+  "wrong": {
+   "many": "many は可算名詞に使う。furniture は数えられない。",
+   "a few": "a few は可算名詞に使う。",
+   "several": "several は可算名詞の複数形に使う。"
+  }
+ },
+ {
+  "id": "KF-H-036",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 4,
+  "card": "KF-07",
+  "type": "空所補充",
+  "stem": "I'm ( ) that he will win the race.",
+  "choices": [
+   "a certain",
+   "certainty",
+   "certainly",
+   "certain"
+  ],
+  "answer": "certain",
+  "ja": "私は彼がそのレースに勝つと確信している。",
+  "why": "be certain that ～＝～と確信している。補語で使う certain。",
+  "wrong": {
+   "certainly": "certainly は副詞で、補語にならない。",
+   "a certain": "a certain は「ある～」で名詞の前に置く。",
+   "certainty": "certainty は名詞。"
+  }
+ },
+ {
+  "id": "KF-H-037",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 4,
+  "card": "KF-10",
+  "type": "空所補充",
+  "stem": "Japan became a major ( ) country in the 20th century.",
+  "choices": [
+   "industrious",
+   "industry",
+   "industrial",
+   "industrialize"
+  ],
+  "answer": "industrial",
+  "ja": "日本は20世紀に主要な工業国になった。",
+  "why": "「産業の・工業の」は industrial。",
+  "wrong": {
+   "industrious": "industrious は「勤勉な」。",
+   "industry": "industry は名詞。",
+   "industrialize": "industrialize は動詞（工業化する）。"
+  }
+ },
+ {
+  "id": "KF-H-038",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 4,
+  "card": "KF-11",
+  "type": "空所補充",
+  "stem": "Repairing the old house turned out to be very ( ).",
+  "choices": [
+   "costfully",
+   "costly",
+   "costing",
+   "cost"
+  ],
+  "answer": "costly",
+  "ja": "その古い家の修理は非常に費用がかかることがわかった。",
+  "why": "costly は -ly で終わるが「費用のかかる」の形容詞で、補語になる。",
+  "wrong": {
+   "cost": "cost は名詞・動詞で、very cost とは言わない。",
+   "costing": "costing は形容詞として使わない。",
+   "costfully": "costfully という語はない。"
+  }
+ },
+ {
+  "id": "KF-H-039",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 4,
+  "card": "KF-13",
+  "type": "空所補充",
+  "stem": "He swims very well; he is a very ( ) swimmer.",
+  "choices": [
+   "good",
+   "nicely",
+   "well",
+   "skillfully"
+  ],
+  "answer": "good",
+  "ja": "彼はとても上手に泳ぐ。とても上手な泳ぎ手だ。",
+  "why": "名詞 swimmer を修飾するのは形容詞 good。",
+  "wrong": {
+   "well": "well は副詞として名詞を修飾できない。",
+   "nicely": "nicely は副詞。",
+   "skillfully": "skillfully は副詞（形容詞は skillful）。"
+  }
+ },
+ {
+  "id": "KF-H-040",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 4,
+  "card": "KF-16",
+  "type": "空所補充",
+  "stem": "Do you have ( ) to finish the job today?",
+  "choices": [
+   "the time enough",
+   "time to enough",
+   "enough time",
+   "enough of time"
+  ],
+  "answer": "enough time",
+  "ja": "今日その仕事を終えるのに十分な時間はありますか。",
+  "why": "名詞を修飾する enough は名詞の前：enough time。",
+  "wrong": {
+   "enough of time": "enough の後ろに of は不要。",
+   "the time enough": "the time enough という形は使わない。",
+   "time to enough": "time to enough という形はない。"
+  }
+ },
+ {
+  "id": "KF-H-041",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 5,
+  "card": "KF-18",
+  "type": "空所補充",
+  "stem": "The bus has ( ) left. We have to wait for the next one.",
+  "choices": [
+   "already",
+   "yet",
+   "ever",
+   "still"
+  ],
+  "answer": "already",
+  "ja": "バスはもう出てしまった。次のバスを待たなければならない。",
+  "why": "肯定文で「もう・すでに」は already。",
+  "wrong": {
+   "yet": "yet は肯定文では使わない。",
+   "still": "still は「まだ（続いている）」で意味が合わない。",
+   "ever": "ever は肯定文の現在完了では使わない。"
+  }
+ },
+ {
+  "id": "KF-H-042",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 5,
+  "card": "KF-19",
+  "type": "空所補充",
+  "stem": "A: I've never been to Hokkaido. B: I haven't, ( ).",
+  "choices": [
+   "also",
+   "too",
+   "either",
+   "neither"
+  ],
+  "answer": "either",
+  "ja": "A：北海道に行ったことがない。B：私もない。",
+  "why": "否定の応答で「～も」は either。I haven't, either.",
+  "wrong": {
+   "too": "too は肯定文で使う。",
+   "neither": "neither は haven't と重ねない。",
+   "also": "also は否定文の文末で使わない。"
+  }
+ },
+ {
+  "id": "KF-H-043",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 5,
+  "card": "KF-20",
+  "type": "空所補充",
+  "stem": "She is ( ) a kind teacher that all the students love her.",
+  "choices": [
+   "very",
+   "such",
+   "too",
+   "so"
+  ],
+  "answer": "such",
+  "ja": "彼女はとても親切な先生なので、生徒全員に好かれている。",
+  "why": "a＋形容詞＋名詞の前には such。such ～ that …。",
+  "wrong": {
+   "so": "so は so kind a teacher の語順になり、so a kind とは言わない。",
+   "very": "very a kind teacher とは言わない。",
+   "too": "too a kind teacher とは言わない。"
+  }
+ },
+ {
+  "id": "KF-H-044",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 5,
+  "card": "KF-23",
+  "type": "空所補充",
+  "stem": "The stadium can hold three ( ) people.",
+  "choices": [
+   "thousands of",
+   "thousands",
+   "thousand of",
+   "thousand"
+  ],
+  "answer": "thousand",
+  "ja": "そのスタジアムは3,000人を収容できる。",
+  "why": "具体的な数詞（three）がつくときは thousand に s も of もつけない。",
+  "wrong": {
+   "thousands": "数詞のあとの thousand に s はつけない。",
+   "thousands of": "thousands of は「何千もの」で、数詞とは使わない。",
+   "thousand of": "thousand の後ろに of はつけない。"
+  }
+ },
+ {
+  "id": "KF-H-045",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 5,
+  "card": "KF-01",
+  "type": "空所補充",
+  "stem": "He is a man of ( ) words; he rarely talks at meetings.",
+  "choices": [
+   "little",
+   "a few",
+   "a little",
+   "few"
+  ],
+  "answer": "few",
+  "ja": "彼は口数の少ない人で、会議ではめったに話さない。",
+  "why": "words は可算名詞。「めったに話さない」から「ほとんどない」の few。a man of few words＝口数の少ない人。",
+  "wrong": {
+   "a few": "a few だと「少しはある」となり、後半の内容と合わない。",
+   "little": "little は不可算名詞に使う。",
+   "a little": "a little は不可算名詞に使う。"
+  }
+ },
+ {
+  "id": "KF-H-046",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 5,
+  "card": "KF-05",
+  "type": "空所補充",
+  "stem": "I go jogging ( ) every morning.",
+  "choices": [
+   "almost",
+   "most",
+   "mostly",
+   "the most"
+  ],
+  "answer": "almost",
+  "ja": "私はほとんど毎朝ジョギングをする。",
+  "why": "every を修飾できるのは副詞の almost。almost every＝ほとんど毎～。",
+  "wrong": {
+   "most": "most every という形はない。",
+   "mostly": "mostly は「主に」で、every を修飾しない。",
+   "the most": "the most every という形はない。"
+  }
+ },
+ {
+  "id": "KF-H-047",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 5,
+  "card": "KF-08",
+  "type": "空所補充",
+  "stem": "( ) to finish the work by noon?",
+  "choices": [
+   "Is it possible for you",
+   "Are you possible for you",
+   "Is it possible of you",
+   "Are you possible"
+  ],
+  "answer": "Is it possible for you",
+  "ja": "正午までにその仕事を終えることはできますか。",
+  "why": "possible は人を主語にしない。Is it possible for 人 to do の形。",
+  "wrong": {
+   "Are you possible": "possible は人を主語にとらない。",
+   "Is it possible of you": "意味上の主語は of ではなく for で示す。",
+   "Are you possible for you": "人を主語にしている点が誤り。"
+  }
+ },
+ {
+  "id": "KF-H-048",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 5,
+  "card": "KF-09",
+  "type": "空所補充",
+  "stem": "Students should be ( ) to their teachers.",
+  "choices": [
+   "respectively",
+   "respective",
+   "respectful",
+   "respectable"
+  ],
+  "answer": "respectful",
+  "ja": "生徒は先生に敬意を払うべきだ。",
+  "why": "be respectful to ～＝～に敬意を払う。",
+  "wrong": {
+   "respectable": "respectable は「（世間から見て）立派な」で to ～とつながらない。",
+   "respective": "respective は「それぞれの」で名詞の前に置く。",
+   "respectively": "respectively は副詞「それぞれ」。"
+  }
+ },
+ {
+  "id": "KF-H-049",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 5,
+  "card": "KF-15",
+  "type": "空所補充",
+  "stem": "I could ( ) believe my eyes.",
+  "choices": [
+   "scarcely",
+   "not scarcely",
+   "hardly not",
+   "scarce"
+  ],
+  "answer": "scarcely",
+  "ja": "自分の目がほとんど信じられなかった。",
+  "why": "scarcely＝ほとんど～ない。否定語なので not と重ねない。",
+  "wrong": {
+   "not scarcely": "not と scarcely を重ねない。",
+   "scarce": "scarce は形容詞（乏しい）で、動詞を修飾しない。",
+   "hardly not": "hardly と not を重ねない。"
+  }
+ },
+ {
+  "id": "KF-H-050",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 5,
+  "card": "KF-02",
+  "type": "空所補充",
+  "stem": "The singer has quite ( ) fans in Asia.",
+  "choices": [
+   "a lot",
+   "little",
+   "a little",
+   "a few"
+  ],
+  "answer": "a few",
+  "ja": "その歌手にはアジアにかなり多くのファンがいる。",
+  "why": "fans は可算名詞。quite a few＝かなり多くの。",
+  "wrong": {
+   "a lot": "quite a lot の後ろに名詞を置くには of が必要。",
+   "a little": "a little は不可算名詞に使う。",
+   "little": "little は不可算名詞に使う。"
+  }
+ },
+ {
+  "id": "KF-H-051",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 6,
+  "card": "KF-04",
+  "type": "空所補充",
+  "stem": "A ( ) number of people visit this temple every year.",
+  "choices": [
+   "much",
+   "large",
+   "lot",
+   "many"
+  ],
+  "answer": "large",
+  "ja": "毎年多くの人がこの寺を訪れる。",
+  "why": "number の大小は large / small で表す。a large number of＝多数の。",
+  "wrong": {
+   "many": "a many number という形はない。",
+   "much": "a much number という形はない。",
+   "lot": "a lot number という形はない。"
+  }
+ },
+ {
+  "id": "KF-H-052",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 6,
+  "card": "KF-06",
+  "type": "空所補充",
+  "stem": "They watched a ( ) broadcast of the soccer match.",
+  "choices": [
+   "life",
+   "lives",
+   "alive",
+   "live"
+  ],
+  "answer": "live",
+  "ja": "彼らはサッカーの試合の生放送を見た。",
+  "why": "名詞の前で「生の・実況の」を表すのは live。",
+  "wrong": {
+   "alive": "alive は補語でしか使えず、名詞の前に置けない。",
+   "life": "life は名詞（命・生活）。",
+   "lives": "lives は名詞の複数形か動詞。"
+  }
+ },
+ {
+  "id": "KF-H-053",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 6,
+  "card": "KF-14",
+  "type": "空所補充",
+  "stem": "The new manager is ( ) respected by his staff.",
+  "choices": [
+   "high",
+   "highest",
+   "height",
+   "highly"
+  ],
+  "answer": "highly",
+  "ja": "新しい部長は部下から大いに尊敬されている。",
+  "why": "「大いに・非常に」は highly。過去分詞 respected を修飾する。",
+  "wrong": {
+   "high": "high は物理的に「高く」。",
+   "height": "height は名詞。",
+   "highest": "highest は最上級の形容詞・副詞で、ここでは合わない。"
+  }
+ },
+ {
+  "id": "KF-H-054",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 6,
+  "card": "KF-17",
+  "type": "空所補充",
+  "stem": "I visited Rome in 2015. I had been there once ( ).",
+  "choices": [
+   "ago",
+   "before",
+   "yet",
+   "since"
+  ],
+  "answer": "before",
+  "ja": "2015年にローマを訪れた。それ以前にも一度行ったことがあった。",
+  "why": "過去のある時（2015年）よりも前は before。過去完了と使う。",
+  "wrong": {
+   "ago": "ago は「今から～前」で、期間の後ろに置く。once ago とは言わない。",
+   "since": "since は「それ以来」で意味が合わない。",
+   "yet": "yet は肯定文で「もう」の意味にならない。"
+  }
+ },
+ {
+  "id": "KF-H-055",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 6,
+  "card": "KF-21",
+  "type": "空所補充",
+  "stem": "Let's go ( ) and see what is making that noise.",
+  "choices": [
+   "at upstairs",
+   "to upstairs",
+   "upstairs",
+   "up to stairs"
+  ],
+  "answer": "upstairs",
+  "ja": "上の階に行って、何があの音を立てているのか見てみよう。",
+  "why": "upstairs は副詞なので前置詞をつけない。",
+  "wrong": {
+   "to upstairs": "upstairs の前に to は不要。",
+   "up to stairs": "up to stairs という言い方はしない。",
+   "at upstairs": "at をつけない。"
+  }
+ },
+ {
+  "id": "KF-H-056",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 6,
+  "card": "KF-01",
+  "type": "空所補充",
+  "stem": "The doctor said there was ( ) hope, so the family prepared for the worst.",
+  "choices": [
+   "little",
+   "a little",
+   "few",
+   "a few"
+  ],
+  "answer": "little",
+  "ja": "医者は望みはほとんどないと言ったので、家族は最悪の事態に備えた。",
+  "why": "hope は不可算名詞。「最悪に備えた」から「ほとんどない」の little。",
+  "wrong": {
+   "a little": "a little だと「少しある」となり、最悪に備える理由にならない。",
+   "few": "few は可算名詞に使う。",
+   "a few": "a few は可算名詞に使う。"
+  }
+ },
+ {
+  "id": "KF-H-057",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 6,
+  "card": "KF-05",
+  "type": "空所補充",
+  "stem": "( ) everyone in the village knows Mr. Sato.",
+  "choices": [
+   "Almost",
+   "Most",
+   "Most of",
+   "Mostly"
+  ],
+  "answer": "Almost",
+  "ja": "村のほとんど全員が佐藤さんを知っている。",
+  "why": "everyone を修飾できるのは副詞の almost。",
+  "wrong": {
+   "Most": "most everyone は正式な英文では使わない。",
+   "Mostly": "mostly は「主に」の意味で、everyone を修飾しない。",
+   "Most of": "most of everyone とは言わない。"
+  }
+ },
+ {
+  "id": "KF-H-058",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 6,
+  "card": "KF-08",
+  "type": "空所補充",
+  "stem": "( ) impossible for me to answer all the questions in ten minutes.",
+  "choices": [
+   "That was",
+   "There was",
+   "It was",
+   "I was"
+  ],
+  "answer": "It was",
+  "ja": "10分ですべての質問に答えるのは私には無理だった。",
+  "why": "impossible は人を主語にしない。形式主語 It を使う。",
+  "wrong": {
+   "I was": "impossible は人を主語にとらない（for me があることにも注意）。",
+   "There was": "There was impossible という形はない。",
+   "That was": "to 不定詞を受ける形式主語は that ではなく it。"
+  }
+ },
+ {
+  "id": "KF-H-059",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 6,
+  "card": "KF-09",
+  "type": "空所補充",
+  "stem": "This car is very ( ); it uses little gas.",
+  "choices": [
+   "economy",
+   "economical",
+   "economic",
+   "economics"
+  ],
+  "answer": "economical",
+  "ja": "この車はとても経済的で、ガソリンをほとんど使わない。",
+  "why": "「節約になる・安上がりな」は economical。",
+  "wrong": {
+   "economic": "economic は「経済（学）の」。",
+   "economy": "economy は名詞（経済・節約）。",
+   "economics": "economics は名詞（経済学）。"
+  }
+ },
+ {
+  "id": "KF-H-060",
+  "unit": "形容詞・副詞",
+  "level": "標準",
+  "set": 6,
+  "card": "KF-15",
+  "type": "空所補充",
+  "stem": "He ( ) makes mistakes, so his boss trusts him.",
+  "choices": [
+   "frequently",
+   "often",
+   "doesn't seldom",
+   "seldom"
+  ],
+  "answer": "seldom",
+  "ja": "彼はめったにミスをしないので、上司は彼を信頼している。",
+  "why": "「信頼されている」から「めったに～ない」の seldom。",
+  "wrong": {
+   "often": "often だと「よくミスをする」になり、信頼と合わない。",
+   "doesn't seldom": "seldom は否定語なので doesn't と重ねない。",
+   "frequently": "frequently も「頻繁に」で合わない。"
+  }
+ },
+ {
+  "id": "KF-O-001",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 1,
+  "card": "KF-04",
+  "type": "空所補充",
+  "stem": "Workers in this industry receive ( ) wages.",
+  "choices": [
+   "low",
+   "few",
+   "inexpensive",
+   "cheap"
+  ],
+  "answer": "low",
+  "ja": "この業界の労働者は低い賃金を受け取っている。",
+  "why": "wage（賃金）の高い・低いは high / low で表す。",
+  "wrong": {
+   "cheap": "cheap は物が安いときに使い、wages には使わない。",
+   "inexpensive": "inexpensive も物について使う。",
+   "few": "wage の額を few で表さない。"
+  }
+ },
+ {
+  "id": "KF-O-002",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 1,
+  "card": "KF-05",
+  "type": "空所補充",
+  "stem": "( ) of the information on the website is out of date.",
+  "choices": [
+   "Almost of",
+   "Mostly",
+   "Most",
+   "Almost"
+  ],
+  "answer": "Most",
+  "ja": "そのウェブサイトの情報のほとんどは古い。",
+  "why": "most of the＋名詞＝～のほとんど。不可算名詞でも使える。",
+  "wrong": {
+   "Almost": "almost は副詞なので名詞・of を直接続けられない。",
+   "Mostly": "mostly は副詞で of を続けない。",
+   "Almost of": "almost of という形はない。"
+  }
+ },
+ {
+  "id": "KF-O-003",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 1,
+  "card": "KF-07",
+  "type": "空所補充",
+  "stem": "The ( ) situation does not allow us to take risks.",
+  "choices": [
+   "presently",
+   "presence",
+   "presented",
+   "present"
+  ],
+  "answer": "present",
+  "ja": "現在の状況では、私たちは危険を冒せない。",
+  "why": "名詞の前の present は「現在の」。",
+  "wrong": {
+   "presence": "presence は名詞（存在・出席）。",
+   "presented": "presented は「提示された」で意味が通らない。",
+   "presently": "presently は副詞で名詞を修飾しない。"
+  }
+ },
+ {
+  "id": "KF-O-004",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 1,
+  "card": "KF-09",
+  "type": "空所補充",
+  "stem": "After dinner, the two brothers went back to their ( ) homes.",
+  "choices": [
+   "respecting",
+   "respectable",
+   "respectful",
+   "respective"
+  ],
+  "answer": "respective",
+  "ja": "夕食の後、2人の兄弟はそれぞれの家に帰った。",
+  "why": "「それぞれの」は respective。複数の人と組み合わせて使う。",
+  "wrong": {
+   "respectful": "respectful は「礼儀正しい」で意味が合わない。",
+   "respectable": "respectable は「立派な」で意味が合わない。",
+   "respecting": "respecting は「～に関して」の前置詞。"
+  }
+ },
+ {
+  "id": "KF-O-005",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 1,
+  "card": "KF-10",
+  "type": "空所補充",
+  "stem": "She is an ( ) writer who creates wonderful stories.",
+  "choices": [
+   "imagined",
+   "imaginable",
+   "imaginary",
+   "imaginative"
+  ],
+  "answer": "imaginative",
+  "ja": "彼女はすばらしい物語を作る想像力豊かな作家だ。",
+  "why": "「想像力豊かな」は imaginative。",
+  "wrong": {
+   "imaginary": "imaginary は「架空の」。",
+   "imaginable": "imaginable は「想像できる限りの」。",
+   "imagined": "imagined は「想像された」で人を修飾しない。"
+  }
+ },
+ {
+  "id": "KF-O-006",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 1,
+  "card": "KF-01",
+  "type": "空所補充",
+  "stem": "There is ( ) doubt that the theory is correct; most scientists now accept it.",
+  "choices": [
+   "little",
+   "few",
+   "many",
+   "a few"
+  ],
+  "answer": "little",
+  "ja": "その理論が正しいことにはほとんど疑いがない。今ではほとんどの科学者が受け入れている。",
+  "why": "There is little doubt that ～＝～はほぼ確実だ。doubt はここでは不可算扱いで、「ほとんどない」の little。",
+  "wrong": {
+   "few": "few は可算名詞の複数形に使う。",
+   "a few": "a few も可算名詞の複数形に使う。",
+   "many": "many は可算名詞の複数形に使い、後半とも合わない。"
+  }
+ },
+ {
+  "id": "KF-O-007",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 1,
+  "card": "KF-06",
+  "type": "空所補充",
+  "stem": "The two sisters are so ( ) that even their parents sometimes confuse them.",
+  "choices": [
+   "same",
+   "alike",
+   "like",
+   "likely"
+  ],
+  "answer": "alike",
+  "ja": "その2人の姉妹はとても似ているので、両親でさえときどき取り違える。",
+  "why": "補語として「似ている」は alike。",
+  "wrong": {
+   "like": "like は前置詞で、後ろに名詞が必要。",
+   "likely": "likely は「ありそうな」で意味が合わない。",
+   "same": "same は the same で使い、so same とは言わない。"
+  }
+ },
+ {
+  "id": "KF-O-008",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 1,
+  "card": "KF-08",
+  "type": "空所補充",
+  "stem": "( ) convenient for you to come tomorrow?",
+  "choices": [
+   "Are you",
+   "Do you",
+   "Is it",
+   "Will you be"
+  ],
+  "answer": "Is it",
+  "ja": "明日来ていただくのはご都合がよろしいですか。",
+  "why": "convenient は人を主語にしない。Is it convenient for you to do?",
+  "wrong": {
+   "Are you": "convenient は人を主語にとらない。",
+   "Will you be": "人を主語にしている点が誤り。",
+   "Do you": "Do you convenient は動詞がなく文にならない。"
+  }
+ },
+ {
+  "id": "KF-O-009",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 1,
+  "card": "KF-15",
+  "type": "空所補充",
+  "stem": "Scarcely ( ) the station when the train left.",
+  "choices": [
+   "we had reached",
+   "did we reached",
+   "had we reached",
+   "we reached"
+  ],
+  "answer": "had we reached",
+  "ja": "私たちが駅に着くとすぐに電車が出た。",
+  "why": "Scarcely had S p.p. when ～＝～するとすぐに。否定語が文頭に出ると倒置になる。",
+  "wrong": {
+   "we had reached": "否定語が文頭にあるので倒置が必要。",
+   "did we reached": "did の後ろは原形で、ここでは過去完了を使う。",
+   "we reached": "倒置がなく、過去完了にもなっていない。"
+  }
+ },
+ {
+  "id": "KF-O-010",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 1,
+  "card": "KF-02",
+  "type": "空所補充",
+  "stem": "Not ( ) people believe the rumor, which worries the mayor.",
+  "choices": [
+   "a little",
+   "little",
+   "a few",
+   "few"
+  ],
+  "answer": "a few",
+  "ja": "かなり多くの人がそのうわさを信じていて、それが市長を悩ませている。",
+  "why": "not a few＝かなり多くの。「市長を悩ませる」とも合う。",
+  "wrong": {
+   "few": "not few という形は使わない。",
+   "a little": "a little は不可算名詞に使う。",
+   "little": "little は不可算名詞に使う。"
+  }
+ },
+ {
+  "id": "KF-O-011",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 2,
+  "card": "KF-11",
+  "type": "空所補充",
+  "stem": "It is ( ) that it will snow tonight.",
+  "choices": [
+   "likeness",
+   "likely",
+   "like",
+   "alike"
+  ],
+  "answer": "likely",
+  "ja": "今夜は雪が降りそうだ。",
+  "why": "It is likely that ～＝～しそうだ。",
+  "wrong": {
+   "like": "It is like that ～ という形はない。",
+   "alike": "alike は「似ている」。",
+   "likeness": "likeness は名詞。"
+  }
+ },
+ {
+  "id": "KF-O-012",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 2,
+  "card": "KF-14",
+  "type": "空所補充",
+  "stem": "The two companies are ( ) related.",
+  "choices": [
+   "closed",
+   "closure",
+   "close",
+   "closely"
+  ],
+  "answer": "closely",
+  "ja": "その2社は密接に関係している。",
+  "why": "「密接に」は closely。過去分詞 related を修飾する。",
+  "wrong": {
+   "close": "close は「近くに」で、related を修飾しない。",
+   "closed": "closed は「閉じた」。",
+   "closure": "closure は名詞。"
+  }
+ },
+ {
+  "id": "KF-O-013",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 2,
+  "card": "KF-17",
+  "type": "空所補充",
+  "stem": "It is ten years ( ) we last met.",
+  "choices": [
+   "for",
+   "before",
+   "ago",
+   "since"
+  ],
+  "answer": "since",
+  "ja": "私たちが最後に会ってから10年になる。",
+  "why": "It is＋期間＋since S＋過去形＝～してから…になる。",
+  "wrong": {
+   "ago": "It is ten years ago という形は使わない。",
+   "before": "before だと「会う前の10年」となり意味が通らない。",
+   "for": "for の後ろに節は続けない。"
+  }
+ },
+ {
+  "id": "KF-O-014",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 2,
+  "card": "KF-18",
+  "type": "空所補充",
+  "stem": "I have ( ) to hear from him.",
+  "choices": [
+   "ever",
+   "still",
+   "already",
+   "yet"
+  ],
+  "answer": "yet",
+  "ja": "まだ彼から連絡がない。",
+  "why": "have yet to do＝まだ～していない。",
+  "wrong": {
+   "still": "have still to do は「まだ～しなければならない」で、ここでは意味が合わない。",
+   "already": "have already to という形は使わない。",
+   "ever": "have ever to という形はない。"
+  }
+ },
+ {
+  "id": "KF-O-015",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 2,
+  "card": "KF-20",
+  "type": "空所補充",
+  "stem": "The novel is still ( ) read even today.",
+  "choices": [
+   "much",
+   "very",
+   "such",
+   "so"
+  ],
+  "answer": "much",
+  "ja": "その小説は今日でもなおよく読まれている。",
+  "why": "過去分詞 read（受け身）を強めるのは much。",
+  "wrong": {
+   "very": "very は形容詞・副詞の原級を強め、受け身の過去分詞には使わない。",
+   "so": "so read とは言わない。",
+   "such": "such は名詞を含む語句の前に置く。"
+  }
+ },
+ {
+  "id": "KF-O-016",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 2,
+  "card": "KF-21",
+  "type": "空所補充",
+  "stem": "On my way ( ), I met an old friend.",
+  "choices": [
+   "home",
+   "at home",
+   "for home",
+   "to home"
+  ],
+  "answer": "home",
+  "ja": "家に帰る途中で、昔の友人に会った。",
+  "why": "on one's way home＝家に帰る途中で。home は副詞なので to は不要。",
+  "wrong": {
+   "to home": "home の前に to は不要。",
+   "at home": "at home は「家で」で、way と合わない。",
+   "for home": "for home とは言わない。"
+  }
+ },
+ {
+  "id": "KF-O-017",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 2,
+  "card": "KF-22",
+  "type": "空所補充",
+  "stem": "( ), the rain stopped just before the game started.",
+  "choices": [
+   "Fortunate",
+   "Fortunately",
+   "Unfortunate",
+   "Fortune"
+  ],
+  "answer": "Fortunately",
+  "ja": "幸運にも、試合が始まる直前に雨がやんだ。",
+  "why": "文頭でコンマで区切り、文全体を修飾する副詞 Fortunately。",
+  "wrong": {
+   "Fortunate": "fortunate は形容詞で、文全体を修飾できない。",
+   "Fortune": "fortune は名詞。",
+   "Unfortunate": "unfortunate は形容詞で、意味も逆。"
+  }
+ },
+ {
+  "id": "KF-O-018",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 2,
+  "card": "KF-23",
+  "type": "空所補充",
+  "stem": "( ) of people gathered in the square to watch the fireworks.",
+  "choices": [
+   "A thousand",
+   "Three thousands",
+   "Thousands",
+   "Thousand"
+  ],
+  "answer": "Thousands",
+  "ja": "何千人もの人が花火を見ようと広場に集まった。",
+  "why": "「何千もの」は thousands of。",
+  "wrong": {
+   "Thousand": "thousand に s が必要。",
+   "Three thousands": "数詞のあとの thousand に s はつけない。",
+   "A thousand": "a thousand の後ろに of は続けない（a thousand people）。"
+  }
+ },
+ {
+  "id": "KF-O-019",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 2,
+  "card": "KF-03",
+  "type": "空所補充",
+  "stem": "The guide gave us a great deal of ( ) about the castle.",
+  "choices": [
+   "information",
+   "ideas",
+   "suggestions",
+   "books"
+  ],
+  "answer": "information",
+  "ja": "ガイドはその城についてたくさんの情報をくれた。",
+  "why": "a great deal of は不可算名詞にだけつく。information は不可算名詞。",
+  "wrong": {
+   "suggestions": "suggestions は可算名詞の複数形。",
+   "ideas": "ideas は可算名詞の複数形。",
+   "books": "books は可算名詞の複数形。"
+  }
+ },
+ {
+  "id": "KF-O-020",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 2,
+  "card": "KF-12",
+  "type": "空所補充",
+  "stem": "The lecture was so ( ) that half the audience fell asleep.",
+  "choices": [
+   "bored",
+   "boredom",
+   "bore",
+   "boring"
+  ],
+  "answer": "boring",
+  "ja": "その講義はとても退屈だったので、聴衆の半分が眠ってしまった。",
+  "why": "主語は lecture（事）。人を退屈させる側なので -ing の boring。",
+  "wrong": {
+   "bored": "bored は人が「退屈した」ときに使う。",
+   "bore": "bore は動詞・名詞。",
+   "boredom": "boredom は名詞。"
+  }
+ },
+ {
+  "id": "KF-O-021",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 3,
+  "card": "KF-13",
+  "type": "空所補充",
+  "stem": "She looked at me ( ) when I told her the news.",
+  "choices": [
+   "sadden",
+   "sad",
+   "sadness",
+   "sadly"
+  ],
+  "answer": "sadly",
+  "ja": "その知らせを伝えると、彼女は悲しそうに私を見た。",
+  "why": "look at ～ の look は「見る」の動作なので、修飾するのは副詞 sadly。",
+  "wrong": {
+   "sad": "sad は形容詞で、looked at me の動作を修飾できない。",
+   "sadness": "sadness は名詞。",
+   "sadden": "sadden は動詞。"
+  }
+ },
+ {
+  "id": "KF-O-022",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 3,
+  "card": "KF-16",
+  "type": "空所補充",
+  "stem": "The ice wasn't ( ) for us to skate on.",
+  "choices": [
+   "thick so",
+   "thick enough",
+   "enough thickly",
+   "enough thick"
+  ],
+  "answer": "thick enough",
+  "ja": "氷は私たちがスケートできるほど厚くなかった。",
+  "why": "形容詞＋enough＋for 人 to do の語順。",
+  "wrong": {
+   "enough thick": "enough は形容詞の前に置かない。",
+   "enough thickly": "語順も品詞も誤り。",
+   "thick so": "thick so という形はない。"
+  }
+ },
+ {
+  "id": "KF-O-023",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 3,
+  "card": "KF-19",
+  "type": "空所補充",
+  "stem": "A: I'm not good at math. B: ( ).",
+  "choices": [
+   "I'm not, either",
+   "I'm not, neither",
+   "I am, either",
+   "I'm not, too"
+  ],
+  "answer": "I'm not, either",
+  "ja": "A：私は数学が得意ではない。B：私も得意ではない。",
+  "why": "否定文への「私も」は否定文＋either。",
+  "wrong": {
+   "I'm not, too": "否定文に too は使わない。",
+   "I am, either": "I am と肯定にすると「私は得意」になり、either とも合わない。",
+   "I'm not, neither": "neither は not と重ねない。"
+  }
+ },
+ {
+  "id": "KF-O-024",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 3,
+  "card": "KF-04",
+  "type": "空所補充",
+  "stem": "The population of Japan is ( ) than that of the United States.",
+  "choices": [
+   "more few",
+   "littler",
+   "smaller",
+   "fewer"
+  ],
+  "answer": "smaller",
+  "ja": "日本の人口はアメリカの人口より少ない。",
+  "why": "population の大小は large / small。比較級は smaller。",
+  "wrong": {
+   "fewer": "population に few は使わない。",
+   "more few": "more few という比較級はない。",
+   "littler": "littler は population に使わない。"
+  }
+ },
+ {
+  "id": "KF-O-025",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 3,
+  "card": "KF-05",
+  "type": "空所補充",
+  "stem": "She ( ) always forgets to bring her umbrella.",
+  "choices": [
+   "almost",
+   "mostly",
+   "the most",
+   "most"
+  ],
+  "answer": "almost",
+  "ja": "彼女はほとんどいつも傘を持ってくるのを忘れる。",
+  "why": "always を修飾できるのは副詞の almost。almost always＝ほとんどいつも。",
+  "wrong": {
+   "most": "most always は正式な英文では使わない。",
+   "mostly": "mostly は「主に」で always を修飾しない。",
+   "the most": "the most always という形はない。"
+  }
+ },
+ {
+  "id": "KF-O-026",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 3,
+  "card": "KF-07",
+  "type": "空所補充",
+  "stem": "Most of the students ( ) were surprised at the news.",
+  "choices": [
+   "presenting",
+   "presence",
+   "present",
+   "presented"
+  ],
+  "answer": "present",
+  "ja": "その場にいた生徒のほとんどがその知らせに驚いた。",
+  "why": "名詞の後ろの present は「出席している・その場にいる」。",
+  "wrong": {
+   "presence": "presence は名詞。",
+   "presenting": "presenting は「発表している」で意味が通らない。",
+   "presented": "presented は「贈られた・発表された」で意味が通らない。"
+  }
+ },
+ {
+  "id": "KF-O-027",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 3,
+  "card": "KF-09",
+  "type": "空所補充",
+  "stem": "He comes from a ( ) family that everyone in the town looks up to.",
+  "choices": [
+   "respective",
+   "respectable",
+   "respectful",
+   "respecting"
+  ],
+  "answer": "respectable",
+  "ja": "彼は町のだれもが尊敬する立派な家の出だ。",
+  "why": "「立派な・尊敬に値する」は respectable。",
+  "wrong": {
+   "respectful": "respectful は「（人が）敬意を払う」で、尊敬される側には使わない。",
+   "respective": "respective は「それぞれの」。",
+   "respecting": "respecting は前置詞。"
+  }
+ },
+ {
+  "id": "KF-O-028",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 3,
+  "card": "KF-10",
+  "type": "空所補充",
+  "stem": "We tried every means ( ) to save the company.",
+  "choices": [
+   "imaginative",
+   "imagination",
+   "imaginary",
+   "imaginable"
+  ],
+  "answer": "imaginable",
+  "ja": "私たちはその会社を救うために考えうるあらゆる手段を試した。",
+  "why": "every＋名詞＋imaginable＝考えうるあらゆる～。",
+  "wrong": {
+   "imaginary": "imaginary は「架空の」で意味が通らない。",
+   "imaginative": "imaginative は「想像力豊かな」。",
+   "imagination": "imagination は名詞。"
+  }
+ },
+ {
+  "id": "KF-O-029",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 3,
+  "card": "KF-01",
+  "type": "空所補充",
+  "stem": "( ) as the members were, they managed to finish the huge project.",
+  "choices": [
+   "A few",
+   "Few",
+   "Little",
+   "Many"
+  ],
+  "answer": "Few",
+  "ja": "メンバーは少なかったが、彼らはその巨大な事業をなんとかやり遂げた。",
+  "why": "形容詞＋as S V＝～だけれども。managed（なんとか～した）から「少なかった」の Few。members は可算名詞。",
+  "wrong": {
+   "Little": "little は不可算名詞の量を表し、members には使わない。",
+   "A few": "a few はこの譲歩の形で文頭に置かない。",
+   "Many": "Many だと「多かったけれども」となり、managed と合わない。"
+  }
+ },
+ {
+  "id": "KF-O-030",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 3,
+  "card": "KF-06",
+  "type": "空所補充",
+  "stem": "He was the ( ) person who knew the password.",
+  "choices": [
+   "solely",
+   "only",
+   "along",
+   "alone"
+  ],
+  "answer": "only",
+  "ja": "彼はそのパスワードを知っている唯一の人だった。",
+  "why": "名詞の前に置いて「唯一の」を表すのは only。",
+  "wrong": {
+   "alone": "alone は補語・副詞で、名詞の前に置けない。",
+   "solely": "solely は副詞で名詞を修飾しない。",
+   "along": "along は前置詞・副詞。"
+  }
+ },
+ {
+  "id": "KF-O-031",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 4,
+  "card": "KF-08",
+  "type": "空所補充",
+  "stem": "It is impossible ( ) to the meeting.",
+  "choices": [
+   "for me to go",
+   "me going",
+   "of me to go",
+   "my going"
+  ],
+  "answer": "for me to go",
+  "ja": "私がその会議に行くのは不可能だ。",
+  "why": "It is impossible for 人 to do。意味上の主語は for で示す。",
+  "wrong": {
+   "of me to go": "of 人 は人の性質を評価する形容詞で使う。",
+   "me going": "It is impossible me going という形はない。",
+   "my going": "It is impossible my going という形はない。"
+  }
+ },
+ {
+  "id": "KF-O-032",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 4,
+  "card": "KF-15",
+  "type": "空所補充",
+  "stem": "Mike ( ) late for school; it happens maybe once a year.",
+  "choices": [
+   "rarely does",
+   "doesn't rarely",
+   "is rarely",
+   "isn't rarely"
+  ],
+  "answer": "is rarely",
+  "ja": "マイクはめったに遅刻しない。せいぜい年に1回くらいだ。",
+  "why": "rarely は be 動詞の後ろに置く。否定語なので not と重ねない。",
+  "wrong": {
+   "isn't rarely": "rarely は否定語なので isn't と重ねない。",
+   "doesn't rarely": "否定を重ねているうえ、be late に does は使えない。",
+   "rarely does": "be late の文で does は使えない。"
+  }
+ },
+ {
+  "id": "KF-O-033",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 4,
+  "card": "KF-02",
+  "type": "空所補充",
+  "stem": "The festival attracted quite ( ) visitors from overseas.",
+  "choices": [
+   "a few",
+   "a lot",
+   "a little",
+   "few"
+  ],
+  "answer": "a few",
+  "ja": "その祭りは海外からかなり多くの観光客を集めた。",
+  "why": "visitors は可算名詞。quite a few＝かなり多くの。",
+  "wrong": {
+   "few": "quite few と a を落とさない。",
+   "a little": "a little は不可算名詞に使う。",
+   "a lot": "quite a lot の後ろに名詞を置くには of が必要。"
+  }
+ },
+ {
+  "id": "KF-O-034",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 4,
+  "card": "KF-11",
+  "type": "空所補充",
+  "stem": "The old man lived a ( ) life in the mountains.",
+  "choices": [
+   "alone",
+   "lonesomely",
+   "lonely",
+   "loneliness"
+  ],
+  "answer": "lonely",
+  "ja": "その老人は山の中で孤独な生活を送った。",
+  "why": "名詞 life を修飾する形容詞は lonely。",
+  "wrong": {
+   "alone": "alone は名詞の前に置けない。",
+   "loneliness": "loneliness は名詞。",
+   "lonesomely": "lonesomely は副詞で名詞を修飾しない。"
+  }
+ },
+ {
+  "id": "KF-O-035",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 4,
+  "card": "KF-14",
+  "type": "空所補充",
+  "stem": "It is ( ) ten o'clock; we must hurry.",
+  "choices": [
+   "nearby",
+   "nearest",
+   "near",
+   "nearly"
+  ],
+  "answer": "nearly",
+  "ja": "もうすぐ10時だ。急がなければ。",
+  "why": "「ほとんど・もう少しで」は nearly。",
+  "wrong": {
+   "near": "near は「近くに」で、時刻を修飾しない。",
+   "nearby": "nearby は「近くの・近くに」。",
+   "nearest": "nearest は最上級。"
+  }
+ },
+ {
+  "id": "KF-O-036",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 4,
+  "card": "KF-17",
+  "type": "空所補充",
+  "stem": "I have not heard from her ( ) she left Japan two years ago.",
+  "choices": [
+   "during",
+   "ago",
+   "for",
+   "since"
+  ],
+  "answer": "since",
+  "ja": "彼女が2年前に日本を去って以来、彼女から連絡がない。",
+  "why": "現在完了と「～して以来」は since＋節。",
+  "wrong": {
+   "ago": "ago は期間の後ろに置く副詞で、節を続けない。",
+   "for": "for の後ろには期間が来る。",
+   "during": "during は前置詞で、節を続けない。"
+  }
+ },
+ {
+  "id": "KF-O-037",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 4,
+  "card": "KF-18",
+  "type": "空所補充",
+  "stem": "Ten years have passed, but she ( ) remembers that day.",
+  "choices": [
+   "ever",
+   "still",
+   "already",
+   "yet"
+  ],
+  "answer": "still",
+  "ja": "10年たったが、彼女は今でもあの日のことを覚えている。",
+  "why": "「今でもまだ」は still。",
+  "wrong": {
+   "yet": "yet は肯定文で「まだ」の意味にならない。",
+   "already": "already は「もう」で意味が合わない。",
+   "ever": "ever は肯定文で使わない。"
+  }
+ },
+ {
+  "id": "KF-O-038",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 4,
+  "card": "KF-20",
+  "type": "空所補充",
+  "stem": "It was ( ) cold weather that we canceled the picnic.",
+  "choices": [
+   "too",
+   "such",
+   "so",
+   "very"
+  ],
+  "answer": "such",
+  "ja": "とても寒い天気だったので、私たちはピクニックを中止した。",
+  "why": "形容詞＋名詞（weather）の前には such。不可算名詞なので a はつかない。",
+  "wrong": {
+   "so": "so の後ろは形容詞だけで、名詞を続けない。",
+   "very": "very cold weather that … は such ～ that の形にならない。",
+   "too": "too cold weather とは言わない。"
+  }
+ },
+ {
+  "id": "KF-O-039",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 4,
+  "card": "KF-21",
+  "type": "空所補充",
+  "stem": "Many young people want to work ( ) these days.",
+  "choices": [
+   "overseas",
+   "to overseas",
+   "at overseas",
+   "in overseas"
+  ],
+  "answer": "overseas",
+  "ja": "最近は多くの若者が海外で働きたいと思っている。",
+  "why": "overseas は副詞なので前置詞をつけない。",
+  "wrong": {
+   "to overseas": "overseas の前に to は不要。",
+   "at overseas": "at をつけない。",
+   "in overseas": "in をつけない。"
+  }
+ },
+ {
+  "id": "KF-O-040",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 4,
+  "card": "KF-22",
+  "type": "空所補充",
+  "stem": "She answered the question ( ); she told us everything she knew.",
+  "choices": [
+   "honestly",
+   "honest",
+   "honestness",
+   "honesty"
+  ],
+  "answer": "honestly",
+  "ja": "彼女はその質問に正直に答えた。知っていることをすべて話してくれた。",
+  "why": "動詞 answered の後ろに置いて「正直に」と動作を修飾する副詞。文頭の Honestly,（正直に言うと）とは意味が異なる。",
+  "wrong": {
+   "honest": "honest は形容詞で、動詞を修飾できない。",
+   "honesty": "honesty は名詞。",
+   "honestness": "honestness という語は使わない。"
+  }
+ },
+ {
+  "id": "KF-O-041",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 5,
+  "card": "KF-23",
+  "type": "空所補充",
+  "stem": "The new bridge cost five ( ) dollars.",
+  "choices": [
+   "million",
+   "million of",
+   "millions",
+   "millions of"
+  ],
+  "answer": "million",
+  "ja": "新しい橋には500万ドルかかった。",
+  "why": "具体的な数詞（five）がつくときは million に s も of もつけない。",
+  "wrong": {
+   "millions": "数詞のあとの million に s はつけない。",
+   "millions of": "millions of は「何百万もの」で、数詞とは使わない。",
+   "million of": "million の後ろに of はつけない。"
+  }
+ },
+ {
+  "id": "KF-O-042",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 5,
+  "card": "KF-04",
+  "type": "空所補充",
+  "stem": "Gasoline is ( ) here; it costs less than in the city.",
+  "choices": [
+   "few",
+   "small",
+   "cheap",
+   "low"
+  ],
+  "answer": "cheap",
+  "ja": "ここではガソリンが安い。市内より値段が低い。",
+  "why": "主語が物（gasoline）なので cheap。low は price などに使う。",
+  "wrong": {
+   "low": "low は price・cost などに使い、物そのものには使わない。",
+   "small": "small は大きさを表し、値段の安さを表さない。",
+   "few": "few は可算名詞の数に使う。"
+  }
+ },
+ {
+  "id": "KF-O-043",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 5,
+  "card": "KF-05",
+  "type": "空所補充",
+  "stem": "The guests at the party were ( ) students from abroad.",
+  "choices": [
+   "almost",
+   "mostly",
+   "the most",
+   "most"
+  ],
+  "answer": "mostly",
+  "ja": "パーティーの客は主に海外からの留学生だった。",
+  "why": "「主に・大部分は」の意味で be 動詞の後ろに置く副詞は mostly。",
+  "wrong": {
+   "most": "were most students とは言わない。",
+   "almost": "almost は名詞を直接修飾できない。",
+   "the most": "the most students は「最も多くの学生」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "KF-O-044",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 5,
+  "card": "KF-07",
+  "type": "空所補充",
+  "stem": "The ( ) Mr. Ito was a famous novelist; he passed away last year.",
+  "choices": [
+   "lateness",
+   "later",
+   "lately",
+   "late"
+  ],
+  "answer": "late",
+  "ja": "故伊藤氏は有名な小説家だった。昨年亡くなった。",
+  "why": "the late＋人名＝故～。",
+  "wrong": {
+   "later": "later は「もっと後の」で意味が通らない。",
+   "lately": "lately は副詞（最近）で名詞を修飾しない。",
+   "lateness": "lateness は名詞。"
+  }
+ },
+ {
+  "id": "KF-O-045",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 5,
+  "card": "KF-09",
+  "type": "空所補充",
+  "stem": "The government's ( ) policy failed to reduce unemployment.",
+  "choices": [
+   "economics",
+   "economist",
+   "economic",
+   "economical"
+  ],
+  "answer": "economic",
+  "ja": "政府の経済政策は失業を減らせなかった。",
+  "why": "「経済の」は economic。",
+  "wrong": {
+   "economical": "economical は「節約になる」で意味が合わない。",
+   "economist": "economist は名詞（経済学者）。",
+   "economics": "economics は名詞（経済学）で、ここでは合わない。"
+  }
+ },
+ {
+  "id": "KF-O-046",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 5,
+  "card": "KF-10",
+  "type": "空所補充",
+  "stem": "Ants are very ( ) insects.",
+  "choices": [
+   "industrial",
+   "industrious",
+   "industrialized",
+   "industry"
+  ],
+  "answer": "industrious",
+  "ja": "アリはとても勤勉な昆虫だ。",
+  "why": "「勤勉な」は industrious。",
+  "wrong": {
+   "industrial": "industrial は「産業の」。",
+   "industry": "industry は名詞。",
+   "industrialized": "industrialized は「工業化された」。"
+  }
+ },
+ {
+  "id": "KF-O-047",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 5,
+  "card": "KF-01",
+  "type": "空所補充",
+  "stem": "What ( ) money I had was stolen on the train.",
+  "choices": [
+   "little",
+   "few",
+   "a little",
+   "much"
+  ],
+  "answer": "little",
+  "ja": "わずかながら持っていたお金を電車の中で盗まれた。",
+  "why": "what little＋不可算名詞＝少ないながらもすべての～。money は不可算名詞。",
+  "wrong": {
+   "few": "few は可算名詞に使う。",
+   "a little": "what a little という形はない。",
+   "much": "what much という形は使わない。"
+  }
+ },
+ {
+  "id": "KF-O-048",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 5,
+  "card": "KF-06",
+  "type": "空所補充",
+  "stem": "The passengers who were still ( ) after the accident were taken to hospital.",
+  "choices": [
+   "life",
+   "live",
+   "alive",
+   "lives"
+  ],
+  "answer": "alive",
+  "ja": "事故の後まだ生きていた乗客は病院に運ばれた。",
+  "why": "補語として「生きている」は alive。",
+  "wrong": {
+   "live": "live は名詞の前で使い、補語にならない。",
+   "life": "life は名詞。",
+   "lives": "lives は名詞の複数形か動詞。"
+  }
+ },
+ {
+  "id": "KF-O-049",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 5,
+  "card": "KF-08",
+  "type": "空所補充",
+  "stem": "Will it be ( ) for you to meet me at the station?",
+  "choices": [
+   "convenience",
+   "convenient",
+   "convenienced",
+   "conveniently"
+  ],
+  "answer": "convenient",
+  "ja": "駅まで迎えに来てもらうのは都合がよいですか。",
+  "why": "It is convenient for 人 to do の形。補語には形容詞 convenient。",
+  "wrong": {
+   "convenience": "convenience は名詞。",
+   "conveniently": "conveniently は副詞で補語にならない。",
+   "convenienced": "convenienced という形はない。"
+  }
+ },
+ {
+  "id": "KF-O-050",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 5,
+  "card": "KF-15",
+  "type": "空所補充",
+  "stem": "I ( ) understand what he is saying; his accent is too strong.",
+  "choices": [
+   "can't hardly",
+   "hardly can't",
+   "can hardly",
+   "can hard"
+  ],
+  "answer": "can hardly",
+  "ja": "彼の言っていることがほとんど理解できない。なまりが強すぎる。",
+  "why": "hardly は助動詞の後ろに置く。否定語なので not と重ねない。",
+  "wrong": {
+   "can't hardly": "can't と hardly で否定を重ねている。",
+   "can hard": "hard は「熱心に」で意味が通らない。",
+   "hardly can't": "hardly と can't で否定を重ねている。"
+  }
+ },
+ {
+  "id": "KF-O-051",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 6,
+  "card": "KF-04",
+  "type": "空所補充",
+  "stem": "The number of students who chose this course was ( ).",
+  "choices": [
+   "short",
+   "small",
+   "few",
+   "little"
+  ],
+  "answer": "small",
+  "ja": "このコースを選んだ学生の数は少なかった。",
+  "why": "number（数）の大小は large / small で表す。",
+  "wrong": {
+   "few": "number に few は使わない（few students なら可）。",
+   "little": "number に little は使わない。",
+   "short": "short は長さに使う。"
+  }
+ },
+ {
+  "id": "KF-O-052",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 6,
+  "card": "KF-05",
+  "type": "空所補充",
+  "stem": "( ) every house in this area has solar panels.",
+  "choices": [
+   "Most",
+   "Most of",
+   "Mostly",
+   "Almost"
+  ],
+  "answer": "Almost",
+  "ja": "この地域のほとんどすべての家に太陽光パネルがある。",
+  "why": "every を修飾できるのは副詞の almost。",
+  "wrong": {
+   "Most": "most every は正式な英文では使わない。",
+   "Mostly": "mostly は every を修飾しない。",
+   "Most of": "most of every とは言わない。"
+  }
+ },
+ {
+  "id": "KF-O-053",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 6,
+  "card": "KF-07",
+  "type": "空所補充",
+  "stem": "A ( ) Mr. Smith called you while you were out.",
+  "choices": [
+   "certainty",
+   "certainly",
+   "certain",
+   "sure"
+  ],
+  "answer": "certain",
+  "ja": "あなたの外出中にスミスさんという方から電話があった。",
+  "why": "a certain＋人名＝～という人。",
+  "wrong": {
+   "certainly": "certainly は副詞。",
+   "sure": "a sure Mr. ～ とは言わない。",
+   "certainty": "certainty は名詞。"
+  }
+ },
+ {
+  "id": "KF-O-054",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 6,
+  "card": "KF-09",
+  "type": "空所補充",
+  "stem": "It would be more ( ) to buy the large bottle.",
+  "choices": [
+   "economic",
+   "economical",
+   "economist",
+   "economy"
+  ],
+  "answer": "economical",
+  "ja": "大きいボトルを買うほうが安上がりだろう。",
+  "why": "「節約になる・安上がりな」は economical。",
+  "wrong": {
+   "economic": "economic は「経済の」で意味が合わない。",
+   "economy": "economy は名詞。",
+   "economist": "economist は名詞（経済学者）。"
+  }
+ },
+ {
+  "id": "KF-O-055",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 6,
+  "card": "KF-10",
+  "type": "空所補充",
+  "stem": "The team won three ( ) games.",
+  "choices": [
+   "successive",
+   "successful",
+   "success",
+   "successfully"
+  ],
+  "answer": "successive",
+  "ja": "そのチームは3試合連続で勝った。",
+  "why": "「連続した」は successive。",
+  "wrong": {
+   "successful": "successful は「成功した」で、意味が通らない。",
+   "success": "success は名詞。",
+   "successfully": "successfully は副詞。"
+  }
+ },
+ {
+  "id": "KF-O-056",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 6,
+  "card": "KF-04",
+  "type": "空所補充",
+  "stem": "The museum attracts a ( ) audience every weekend.",
+  "choices": [
+   "crowded",
+   "many",
+   "large",
+   "lot of"
+  ],
+  "answer": "large",
+  "ja": "その博物館は毎週末多くの来館者を集める。",
+  "why": "audience の大小は large / small で表す。",
+  "wrong": {
+   "many": "a many という形はない。",
+   "lot of": "a lot of audience とすると冠詞の位置がおかしい（a lot of＋名詞の形）。",
+   "crowded": "crowded は場所の混雑に使い、audience には使わない。"
+  }
+ },
+ {
+  "id": "KF-O-057",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 6,
+  "card": "KF-05",
+  "type": "空所補充",
+  "stem": "( ) Japanese people know this song.",
+  "choices": [
+   "Most",
+   "Almost",
+   "Mostly",
+   "Most of"
+  ],
+  "answer": "Most",
+  "ja": "ほとんどの日本人はこの歌を知っている。",
+  "why": "名詞を直接修飾できるのは形容詞の most。",
+  "wrong": {
+   "Almost": "almost は副詞なので名詞を直接修飾できない。",
+   "Most of": "most of の後ろには the などの限定詞が必要。",
+   "Mostly": "mostly は副詞で名詞の前に置かない。"
+  }
+ },
+ {
+  "id": "KF-O-058",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 6,
+  "card": "KF-07",
+  "type": "空所補充",
+  "stem": "He has been in ( ) health for years.",
+  "choices": [
+   "badly",
+   "ill",
+   "sick",
+   "illness"
+  ],
+  "answer": "ill",
+  "ja": "彼は何年も体調がすぐれない。",
+  "why": "名詞の前の ill は「悪い」。in ill health＝健康がすぐれない。",
+  "wrong": {
+   "illness": "illness は名詞で、health を修飾しない。",
+   "sick": "sick health とは言わない。",
+   "badly": "badly は副詞で名詞を修飾しない。"
+  }
+ },
+ {
+  "id": "KF-O-059",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 6,
+  "card": "KF-09",
+  "type": "空所補充",
+  "stem": "Teenagers are often ( ) to criticism.",
+  "choices": [
+   "sensible",
+   "sensitive",
+   "sensational",
+   "sensory"
+  ],
+  "answer": "sensitive",
+  "ja": "十代の若者は批判に敏感なことが多い。",
+  "why": "be sensitive to ～＝～に敏感だ。",
+  "wrong": {
+   "sensible": "sensible は「分別のある」で to ～とつながらない。",
+   "sensational": "sensational は「人騒がせな」。",
+   "sensory": "sensory は「感覚の」で人について使わない。"
+  }
+ },
+ {
+  "id": "KF-O-060",
+  "unit": "形容詞・副詞",
+  "level": "応用",
+  "set": 6,
+  "card": "KF-10",
+  "type": "空所補充",
+  "stem": "He was interested in ( ) works such as novels and poems.",
+  "choices": [
+   "literate",
+   "literacy",
+   "literal",
+   "literary"
+  ],
+  "answer": "literary",
+  "ja": "彼は小説や詩のような文学作品に興味をもっていた。",
+  "why": "「文学の」は literary。",
+  "wrong": {
+   "literal": "literal は「文字どおりの」。",
+   "literate": "literate は「読み書きのできる」。",
+   "literacy": "literacy は名詞（読み書きの能力）。"
+  }
+ }
+]

@@ -1,0 +1,723 @@
+[
+ {
+  "id": "JU-01",
+  "unit": "受動態",
+  "title": "受動態の基本形（時制・数の一致）",
+  "level": "基礎",
+  "pattern": "S＋be動詞＋過去分詞（＋by 動作主）",
+  "points": [
+   "受動態は「主語が～される」を表し、be動詞＋過去分詞で作る。",
+   "時制は be動詞で表す。現在 is/am/are、過去 was/were、未来 will be。",
+   "be動詞は主語の数に合わせる。a number of ～ は複数、each of ～ は単数。",
+   "動作主を言う必要があるときだけ by ～ をつける。"
+  ],
+  "examples": [
+   {
+    "en": "The school festival is held every October.",
+    "ja": "文化祭は毎年10月に開かれる。"
+   },
+   {
+    "en": "These photos were taken by my uncle in Hokkaido.",
+    "ja": "これらの写真はおじが北海道で撮ったものだ。"
+   }
+  ],
+  "steps": [
+   "主語が動作をする側か、される側かを決める",
+   "される側なら be＋過去分詞。時を表す語句で be の時制を決める",
+   "主語の単数・複数で be の形を決める"
+  ],
+  "pitfalls": [
+   "過去の年号（in 1990 など）があるのに現在完了の受動態を選ぶ。",
+   "主語が物なのに能動の過去形（built など）を選んで「物が～した」にしてしまう。"
+  ],
+  "related": [
+   "JU-02",
+   "JU-03",
+   "JU-04"
+  ]
+ },
+ {
+  "id": "JU-02",
+  "unit": "受動態",
+  "title": "進行形の受動態",
+  "level": "基礎",
+  "pattern": "S＋be being＋過去分詞",
+  "points": [
+   "「～されているところだ」は be being p.p.。進行形（be ～ing）と受動態（be p.p.）を組み合わせた形。",
+   "過去なら was/were being p.p.。",
+   "主語が物でも be ～ing（能動の進行形）にすると「物が～している」になってしまう。"
+  ],
+  "examples": [
+   {
+    "en": "The kitchen is being cleaned right now.",
+    "ja": "台所は今そうじされているところだ。"
+   },
+   {
+    "en": "The road was being widened when we moved here.",
+    "ja": "私たちが引っ越してきたとき、道路は拡張工事中だった。"
+   }
+  ],
+  "steps": [
+   "now・at that time などで進行中の場面かを確認する",
+   "主語がされる側なら be being p.p. を選ぶ"
+  ],
+  "pitfalls": [
+   "is repairing（能動の進行形）と is being repaired の取り違え。",
+   "being を落として is repaired（現在の一般的な事実）にしてしまう。"
+  ],
+  "related": [
+   "JU-01",
+   "JU-03"
+  ]
+ },
+ {
+  "id": "JU-03",
+  "unit": "受動態",
+  "title": "完了形の受動態",
+  "level": "基礎",
+  "pattern": "S＋have/has/had been＋過去分詞",
+  "points": [
+   "「（もう）～された・ずっと～されてきた」は have/has been p.p.。",
+   "過去のある時点までなら had been p.p.、未来のある時点までなら will have been p.p.。",
+   "時・条件の副詞節（until, when, if など）の中では未来のことでも現在完了（has been p.p.）を使う。"
+  ],
+  "examples": [
+   {
+    "en": "The bridge has been closed since last week.",
+    "ja": "その橋は先週から通行止めになっている。"
+   },
+   {
+    "en": "All the seats had been taken before the show started.",
+    "ja": "ショーが始まる前に席はすべて埋まっていた。"
+   }
+  ],
+  "steps": [
+   "since・yet・already・by the time などの完了のサインを探す",
+   "主語がされる側なら been p.p. を入れる",
+   "主語の数で has/have を決める"
+  ],
+  "pitfalls": [
+   "has repaired（能動の完了形）と has been repaired の取り違え。",
+   "until 節の中に will have been p.p. を入れてしまう。"
+  ],
+  "related": [
+   "JU-01",
+   "JU-02"
+  ]
+ },
+ {
+  "id": "JU-04",
+  "unit": "受動態",
+  "title": "助動詞＋受動態",
+  "level": "基礎",
+  "pattern": "S＋助動詞＋be＋過去分詞",
+  "points": [
+   "助動詞の後ろは原形なので、受動態は助動詞＋be＋p.p.。",
+   "否定は助動詞の後ろに not：should not be p.p.。",
+   "過去のことへの推量・後悔は助動詞＋have been p.p.（could have been avoided など）。"
+  ],
+  "examples": [
+   {
+    "en": "The rules must be followed by every player.",
+    "ja": "そのルールは全選手が守らなければならない。"
+   },
+   {
+    "en": "This box can be opened only with a special key.",
+    "ja": "この箱は特別なかぎでしか開けられない。"
+   }
+  ],
+  "steps": [
+   "助動詞の後ろに be があるかを確認する",
+   "主語がされる側なら be p.p.",
+   "過去の事柄なら have been p.p. を考える"
+  ],
+  "pitfalls": [
+   "must is kept のように助動詞の後ろに is を置く。",
+   "can repaired のように be を落とす。",
+   "be not p.p. の語順にしてしまう。"
+  ],
+  "related": [
+   "JU-01",
+   "JU-03"
+  ]
+ },
+ {
+  "id": "JU-05",
+  "unit": "受動態",
+  "title": "感情・心理の受動態",
+  "level": "基礎",
+  "pattern": "S＋be＋感情の過去分詞＋前置詞／to do／that 節",
+  "points": [
+   "英語では感情は「～させられる」と受動で表す。surprise は「驚かせる」なので「驚く」は be surprised。",
+   "前置詞は決まっている：interested in, pleased/satisfied with, surprised at, absorbed in など。",
+   "感情の原因が動作なら be surprised/excited/disappointed to do、内容なら be convinced that ～。",
+   "人が主語なら -ed、物・こと（感情を起こす側）が主語なら -ing。"
+  ],
+  "examples": [
+   {
+    "en": "The children were excited about the trip to the zoo.",
+    "ja": "子どもたちは動物園への遠足にわくわくしていた。"
+   },
+   {
+    "en": "I was relieved to find my lost key.",
+    "ja": "なくしたかぎが見つかってほっとした。"
+   }
+  ],
+  "steps": [
+   "主語が感情を持つ人か、感情を起こす物かを見る",
+   "人なら -ed 形",
+   "後ろの前置詞・to do・that 節に合う形を選ぶ"
+  ],
+  "pitfalls": [
+   "人が主語なのに interesting・surprising を選ぶ。",
+   "satisfied by, interested at など前置詞を取り違える。"
+  ],
+  "related": [
+   "JU-06"
+  ]
+ },
+ {
+  "id": "JU-06",
+  "unit": "受動態",
+  "title": "by以外の前置詞をとる受動態",
+  "level": "基礎",
+  "pattern": "be covered with / be caught in / be married to / be regarded as / be mistaken for など",
+  "points": [
+   "受動態でも by 以外の前置詞が決まっている表現がある。まとまりで覚える。",
+   "状態・場所：be covered with, be crowded with, be caught in（にわか雨などにあう）。",
+   "関係・評価：be married to, be regarded as / be thought of as（～とみなされる）, be mistaken for（～とまちがえられる）, be reminded of（～を思い出す）。"
+  ],
+  "examples": [
+   {
+    "en": "The desk was covered with old newspapers.",
+    "ja": "机は古い新聞でおおわれていた。"
+   },
+   {
+    "en": "The old man is regarded as a wise leader in the village.",
+    "ja": "その老人は村で賢い指導者とみなされている。"
+   }
+  ],
+  "steps": [
+   "過去分詞を見て、決まった前置詞があるかを思い出す",
+   "意味（～として・～とまちがえて など）から前置詞を確定する"
+  ],
+  "pitfalls": [
+   "married with としてしまう（正しくは married to）。",
+   "mistaken as としてしまう（正しくは mistaken for）。"
+  ],
+  "related": [
+   "JU-05",
+   "JU-07",
+   "JU-08"
+  ]
+ },
+ {
+  "id": "JU-07",
+  "unit": "受動態",
+  "title": "be known to / as / for / by",
+  "level": "基礎",
+  "pattern": "be known to 人／as 資格／for 理由／by 判断の手がかり",
+  "points": [
+   "be known to ～：～に知られている（to の後ろは知っている人）。",
+   "be known as ～：～として知られている（主語＝～の関係）。",
+   "be known for ～：～で有名だ（有名な理由）。",
+   "be known by ～：～で判断される（判断の手がかり）。"
+  ],
+  "examples": [
+   {
+    "en": "This beach is known for its white sand.",
+    "ja": "この浜辺は白い砂で有名だ。"
+   },
+   {
+    "en": "The writer is known as the 'Queen of Mystery'.",
+    "ja": "その作家は「ミステリーの女王」として知られている。"
+   }
+  ],
+  "steps": [
+   "後ろの名詞が人か、主語と同じものか、理由か、判断材料かを見る",
+   "人→to、主語と＝→as、理由→for、判断材料→by"
+  ],
+  "pitfalls": [
+   "主語と＝の関係なのに for を選ぶ。",
+   "有名な理由なのに as を選ぶ。"
+  ],
+  "related": [
+   "JU-06"
+  ]
+ },
+ {
+  "id": "JU-08",
+  "unit": "受動態",
+  "title": "be made of / from / into",
+  "level": "標準",
+  "pattern": "be made of 材料／from 原料／into 製品",
+  "points": [
+   "be made of ～：見てわかる材料（形が変わっても材質は同じ）。",
+   "be made from ～：見てもわからない原料（化学的に変化している）。",
+   "be made into ～：材料が主語で、into の後ろが製品。"
+  ],
+  "examples": [
+   {
+    "en": "This chair is made of plastic.",
+    "ja": "このいすはプラスチックでできている。"
+   },
+   {
+    "en": "Soy sauce is made from soybeans.",
+    "ja": "しょうゆは大豆から作られる。"
+   }
+  ],
+  "steps": [
+   "主語が製品か材料かを見る",
+   "主語が材料なら into",
+   "製品なら、材料が見てわかるか（of）・原料が変化しているか（from）で決める"
+  ],
+  "pitfalls": [
+   "主語が材料なのに from を選ぶ（正しくは into）。",
+   "原料が変化しているのに of を選ぶ。"
+  ],
+  "related": [
+   "JU-06"
+  ]
+ },
+ {
+  "id": "JU-09",
+  "unit": "受動態",
+  "title": "事故での死傷（be killed / be injured）",
+  "level": "基礎",
+  "pattern": "be killed / be injured / be hurt in ～",
+  "points": [
+   "事故・戦争で「死ぬ」は be killed（受動）、「けがをする」は be injured / be hurt。",
+   "die は自動詞なので受動態にしない（× be died）。",
+   "injure は「けがをさせる」なので、人が主語なら be injured。"
+  ],
+  "examples": [
+   {
+    "en": "Nobody was hurt in the fire.",
+    "ja": "その火事でけがをした人はいなかった。"
+   },
+   {
+    "en": "Two soldiers were killed in the battle.",
+    "ja": "その戦闘で2人の兵士が死亡した。"
+   }
+  ],
+  "steps": [
+   "主語がけがを負った人かを確認する",
+   "injure・kill は他動詞なので受動の be injured / be killed にする"
+  ],
+  "pitfalls": [
+   "were died としてしまう。",
+   "人が主語なのに能動の injured を選ぶ。"
+  ],
+  "related": [
+   "JU-11"
+  ]
+ },
+ {
+  "id": "JU-10",
+  "unit": "受動態",
+  "title": "rob と steal の受動態",
+  "level": "基礎",
+  "pattern": "物＋be stolen／人・場所＋be robbed (of 物)",
+  "points": [
+   "steal は steal 物 (from 人) なので、受動態の主語は物：My bike was stolen.",
+   "rob は rob 人・場所 of 物 なので、受動態の主語は人・場所：I was robbed of my bag.／The bank was robbed.",
+   "人が主語で物を失ったときは have 物 stolen（JU-20）も使える。"
+  ],
+  "examples": [
+   {
+    "en": "My umbrella was stolen from the rack.",
+    "ja": "かさ立てからかさが盗まれた。"
+   },
+   {
+    "en": "The tourist was robbed of his camera.",
+    "ja": "その旅行者はカメラを奪われた。"
+   }
+  ],
+  "steps": [
+   "主語が物か、人・場所かを見る",
+   "物→was stolen、人・場所→was robbed（of 物）"
+  ],
+  "pitfalls": [
+   "人が主語なのに was stolen を選ぶ。",
+   "物が主語なのに was robbed を選ぶ。"
+  ],
+  "related": [
+   "JU-20",
+   "JU-21"
+  ]
+ },
+ {
+  "id": "JU-11",
+  "unit": "受動態",
+  "title": "受動態にしない自動詞・状態動詞",
+  "level": "基礎",
+  "pattern": "die / grow up / fail / resemble などは能動のまま",
+  "points": [
+   "目的語をとらない自動詞（die, happen, grow up など）は受動態にならない。",
+   "resemble（～に似ている）は他動詞だが状態を表すので受動態にしない。前置詞も不要。",
+   "fail（失敗する）も「計画が失敗した」は能動の failed。"
+  ],
+  "examples": [
+   {
+    "en": "Her son resembles his grandfather.",
+    "ja": "彼女の息子は祖父に似ている。"
+   },
+   {
+    "en": "The experiment failed because of a small mistake.",
+    "ja": "小さなミスのせいで実験は失敗した。"
+   }
+  ],
+  "steps": [
+   "動詞が目的語をとるか、状態を表すかを確認する",
+   "自動詞・状態動詞なら能動態のままにする"
+  ],
+  "pitfalls": [
+   "is resembled to ／ resembles to としてしまう。",
+   "was grown up ／ was failed としてしまう。"
+  ],
+  "related": [
+   "JU-09",
+   "JU-21"
+  ]
+ },
+ {
+  "id": "JU-12",
+  "unit": "受動態",
+  "title": "群動詞の受動態（動詞＋前置詞・副詞）",
+  "level": "基礎",
+  "pattern": "S＋be＋動詞の過去分詞＋前置詞／副詞（＋by 動作主）",
+  "points": [
+   "laugh at, speak to, look after, look up to など、まとまりで1つの他動詞として働くものは受動態にできる。",
+   "受動態でも前置詞・副詞は残す：He was laughed at by them.（at と by が並ぶ）",
+   "put off（延期する）, call off（中止する）, bring up（育てる）, put up with（がまんする）, do away with（廃止する）, break into（押し入る）など。"
+  ],
+  "examples": [
+   {
+    "en": "The cat was looked after by our neighbor.",
+    "ja": "ねこは隣の人が世話をしてくれた。"
+   },
+   {
+    "en": "Her speech was listened to carefully by everyone.",
+    "ja": "彼女のスピーチはみんなに注意深く聞かれた。"
+   }
+  ],
+  "steps": [
+   "過去分詞の後ろにあるべき前置詞・副詞を確認する",
+   "動作主があれば、その後ろに by を続ける",
+   "疑問文や関係詞で by の後ろが前に出ていないかも見る"
+  ],
+  "pitfalls": [
+   "前置詞・副詞を落とす（was laughed by）。",
+   "by を落とす、または by を重ねる。",
+   "自動詞 wait を was waited としてしまう（正しくは was waited for）。"
+  ],
+  "related": [
+   "JU-13"
+  ]
+ },
+ {
+  "id": "JU-13",
+  "unit": "受動態",
+  "title": "名詞を含む群動詞の受動態",
+  "level": "基礎",
+  "pattern": "take care of / make fun of / pay attention to / take notice of / lose sight of など",
+  "points": [
+   "動詞＋名詞＋前置詞のまとまりは、全体を1つの動詞として受動態にする：The dog was taken care of by Ken.",
+   "名詞の部分を主語にする形もある：Attention must be paid to ～／No notice was taken of ～。",
+   "名詞が主語のときは be の数を名詞に合わせる（attention・notice は単数）。"
+  ],
+  "examples": [
+   {
+    "en": "The garden is taken good care of by my mother.",
+    "ja": "庭は母がよく手入れしている。"
+   },
+   {
+    "en": "Special attention was paid to the safety of the children.",
+    "ja": "子どもたちの安全に特に注意が払われた。"
+   }
+  ],
+  "steps": [
+   "まとまりの最後の前置詞が残っているかを見る",
+   "主語が人・物か、まとまりの中の名詞かを見て形を決める"
+  ],
+  "pitfalls": [
+   "taken care の後ろの of を落とす。",
+   "名詞主語の文で be の数を間違える。"
+  ],
+  "related": [
+   "JU-12"
+  ]
+ },
+ {
+  "id": "JU-14",
+  "unit": "受動態",
+  "title": "SVOO の受動態（tell / give / ask 型）",
+  "level": "基礎",
+  "pattern": "人＋be told/given/asked＋物／物＋be given to 人",
+  "points": [
+   "SVOO は O が2つあるので、人を主語にする形と物を主語にする形がある。",
+   "人が主語：I was given a book.（物が後ろに残る）",
+   "物が主語：A book was given to me.（人の前に to／for が必要）。do harm to ～ は Harm is done to ～ の形でも出る。"
+  ],
+  "examples": [
+   {
+    "en": "We were shown some old pictures by the guide.",
+    "ja": "ガイドが私たちに古い写真を何枚か見せてくれた。"
+   },
+   {
+    "en": "A medal was given to each runner.",
+    "ja": "ランナー一人ひとりにメダルが渡された。"
+   }
+  ],
+  "steps": [
+   "主語が人か物かを見る",
+   "人なら be p.p.＋物、物なら be p.p.＋to 人"
+  ],
+  "pitfalls": [
+   "物が主語の文で to を落とす。",
+   "人が主語なのに能動の told・gave を選ぶ。"
+  ],
+  "related": [
+   "JU-15"
+  ]
+ },
+ {
+  "id": "JU-15",
+  "unit": "受動態",
+  "title": "SVOC の受動態",
+  "level": "基礎",
+  "pattern": "S＋be＋過去分詞＋C（名詞・形容詞・分詞）",
+  "points": [
+   "SVOC の O を主語にすると、C は be p.p. の後ろに残る：The door was left open.",
+   "call / name / elect O C → be called / named / elected C（役職には冠詞をつけない）。",
+   "keep O ～ing → be kept ～ing、find O 形容詞 → be found 形容詞、make O public → be made public。"
+  ],
+  "examples": [
+   {
+    "en": "The room was kept warm for the guests.",
+    "ja": "部屋は客のために暖かくしてあった。"
+   },
+   {
+    "en": "The dog is called Pochi by the children.",
+    "ja": "その犬は子どもたちにポチと呼ばれている。"
+   }
+  ],
+  "steps": [
+   "能動の SVOC に戻して C を確認する",
+   "C の形（形容詞・名詞・分詞）をそのまま残す"
+  ],
+  "pitfalls": [
+   "C に副詞（cleanly など）を置く。",
+   "be kept to wait のように形を変える。"
+  ],
+  "related": [
+   "JU-14",
+   "JU-16"
+  ]
+ },
+ {
+  "id": "JU-16",
+  "unit": "受動態",
+  "title": "知覚・使役動詞の受動態",
+  "level": "基礎",
+  "pattern": "be made / seen / heard＋to do／be caught ～ing",
+  "points": [
+   "能動では make O 原形・see O 原形だが、受動態では to が復活する：He was made to wait.",
+   "see・hear は受動で be seen to do／be seen ～ing。",
+   "catch O ～ing（～しているところを見つける）は be caught ～ing。"
+  ],
+  "examples": [
+   {
+    "en": "The students were made to stand in line.",
+    "ja": "生徒たちは一列に並ばされた。"
+   },
+   {
+    "en": "She was heard to say goodbye.",
+    "ja": "彼女がさよならと言うのが聞こえた。"
+   }
+  ],
+  "steps": [
+   "be made / seen / heard の後ろかを確認する",
+   "原形ではなく to do（または ～ing）を選ぶ"
+  ],
+  "pitfalls": [
+   "能動のときと同じ原形を選ぶ（was made wait）。",
+   "be caught の後ろに to do を置く。"
+  ],
+  "related": [
+   "JU-15",
+   "JU-17"
+  ]
+ },
+ {
+  "id": "JU-17",
+  "unit": "受動態",
+  "title": "SVO to do の受動態",
+  "level": "標準",
+  "pattern": "S＋be expected / advised / allowed / told (not) to do",
+  "points": [
+   "expect / advise / allow / tell / ask O to do は、O を主語にして be p.p. to do となる。",
+   "否定は to の前に not：be told not to do。",
+   "be used to do（～するのに使われる）と be used to ～ing（～に慣れている）を区別する。"
+  ],
+  "examples": [
+   {
+    "en": "We were asked to bring our own lunch.",
+    "ja": "私たちは弁当を持参するよう頼まれた。"
+   },
+   {
+    "en": "The visitors were told not to take pictures.",
+    "ja": "見学者は写真を撮らないように言われた。"
+   }
+  ],
+  "steps": [
+   "be p.p. の後ろに to do が続く型かを確認する",
+   "否定なら not to do の語順",
+   "be used to の後ろは意味で to do か ～ing かを決める"
+  ],
+  "pitfalls": [
+   "be allowed using のように ～ing を置く。",
+   "to not ～ing など形を崩す。",
+   "慣れの意味なのに be used to do を選ぶ。"
+  ],
+  "related": [
+   "JU-16"
+  ]
+ },
+ {
+  "id": "JU-18",
+  "unit": "受動態",
+  "title": "It is said that ～ / S is said to do",
+  "level": "基礎",
+  "pattern": "It is said that S V ／ S is said to do／to have p.p.",
+  "points": [
+   "「～と言われている」は It is said that ～ または S is said to do。",
+   "say / believe / think / report / expect などで同じ形が作れる。",
+   "that 節の中が述語動詞より前のことなら to have p.p.（完了不定詞）、受動なら to have been p.p.。",
+   "× He is said that ～ のように人を主語にして that 節を続けない。"
+  ],
+  "examples": [
+   {
+    "en": "It is said that this lake never freezes.",
+    "ja": "この湖は決して凍らないと言われている。"
+   },
+   {
+    "en": "The painter is believed to have lived in this house.",
+    "ja": "その画家はこの家に住んでいたと信じられている。"
+   }
+  ],
+  "steps": [
+   "主語が It か人・物かを見る",
+   "It なら that 節、人・物なら to do",
+   "時のずれがあれば to have p.p."
+  ],
+  "pitfalls": [
+   "It is said to ～ ／ He is said that ～ と混ぜる。",
+   "過去のことなのに to do（単純形）を選ぶ。"
+  ],
+  "related": [
+   "JU-17"
+  ]
+ },
+ {
+  "id": "JU-19",
+  "unit": "受動態",
+  "title": "命令文・疑問文の受動態",
+  "level": "基礎",
+  "pattern": "Let O be p.p.／Don't let O be p.p.／Who … by?／By whom …?／What is X called?",
+  "points": [
+   "命令文の受動態は Let O be p.p.。否定は Don't let O be p.p.。",
+   "動作主をたずねる疑問文は Who was it made by?（文末に by が残る）または By whom was it made?",
+   "名前をたずねるときは What is X called (in English)?"
+  ],
+  "examples": [
+   {
+    "en": "Let the door be kept closed.",
+    "ja": "ドアは閉めておきなさい。"
+   },
+   {
+    "en": "Who was this letter sent by?",
+    "ja": "この手紙は誰によって送られたのですか。"
+   }
+  ],
+  "steps": [
+   "Let の後ろの O が「される」側なら be p.p.",
+   "疑問詞が動作主なら by を残す・by whom を前に出す"
+  ],
+  "pitfalls": [
+   "Let O p.p.（be 抜け）にする。",
+   "Who … ? の文末の by を落とす。",
+   "What is X called? を How is X called? としてしまう。"
+  ],
+  "related": [
+   "JU-01",
+   "JU-12"
+  ]
+ },
+ {
+  "id": "JU-20",
+  "unit": "受動態",
+  "title": "have O p.p.（被害・使役）",
+  "level": "基礎",
+  "pattern": "S＋have＋O＋過去分詞",
+  "points": [
+   "O と過去分詞が「O が～される」の関係になる。",
+   "被害：have one's bag stolen（バッグを盗まれる）。使役：have one's hair cut（髪を切ってもらう）。",
+   "O が自分で動作をする場合は have O 原形。O が「される」側なら過去分詞。"
+  ],
+  "examples": [
+   {
+    "en": "I had my watch fixed at a shop.",
+    "ja": "店で時計を直してもらった。"
+   },
+   {
+    "en": "She had her coat torn on a nail.",
+    "ja": "彼女はくぎにひっかけてコートを破いてしまった。"
+   }
+  ],
+  "steps": [
+   "O とその後ろの動詞の関係を見る",
+   "O が「される」側なら過去分詞を選ぶ"
+  ],
+  "pitfalls": [
+   "have O 原形・～ing と混同する。",
+   "I was stolen my bag. のような誤った受動態にする。"
+  ],
+  "related": [
+   "JU-10"
+  ]
+ },
+ {
+  "id": "JU-21",
+  "unit": "受動態",
+  "title": "能動態を選ぶ（主語が動作主）",
+  "level": "標準",
+  "pattern": "主語が動作をする側 → 能動態",
+  "points": [
+   "受動態の問題でも、主語が実際に動作をする側なら能動態が正解。",
+   "人が銀行を襲った → robbed a bank、風が屋根を飛ばした → blew the roof off。",
+   "目的語が後ろにあれば能動態のサイン。"
+  ],
+  "examples": [
+   {
+    "en": "A group of students cleaned the beach last weekend.",
+    "ja": "先週末、学生のグループが浜辺を清掃した。"
+   },
+   {
+    "en": "The storm knocked down many trees.",
+    "ja": "嵐で多くの木が倒れた。"
+   }
+  ],
+  "steps": [
+   "主語が動作をする側か、される側かを決める",
+   "空所の後ろに目的語があるかを確認する"
+  ],
+  "pitfalls": [
+   "受動態の単元だからと何でも be p.p. を選ぶ。"
+  ],
+  "related": [
+   "JU-10",
+   "JU-11"
+  ]
+ }
+]

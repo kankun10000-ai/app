@@ -1,0 +1,2442 @@
+[
+ {
+  "id": "BUN-K-01",
+  "level": "基礎",
+  "set": 1,
+  "card": "BUN-02",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第1文型",
+  "parts": [
+   [
+    "The train",
+    "S"
+   ],
+   [
+    "arrived",
+    "V"
+   ],
+   [
+    "at the station",
+    "M"
+   ],
+   [
+    "on time",
+    "M"
+   ]
+  ],
+  "ja": "電車は時間どおりに駅に着いた。",
+  "why": "arrive は O をとらない動詞。at the station も on time も M なので S＋V だけの第1文型。",
+  "wrong": {
+   "第2文型": "arrived の後ろに S と＝になる語（C）はない。",
+   "第3文型": "the station の前に at がある。前置詞の後ろの名詞は O にならない。",
+   "第4文型": "O が2つ並んでいない。",
+   "第5文型": "第5文型なら O と、O を説明する C が必要。この文には O も C もない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-K-02",
+  "level": "基礎",
+  "set": 1,
+  "card": "BUN-04",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第2文型",
+  "parts": [
+   [
+    "This cake",
+    "S"
+   ],
+   [
+    "tastes",
+    "V"
+   ],
+   [
+    "sweet",
+    "C"
+   ]
+  ],
+  "ja": "このケーキは甘い味がする。",
+  "why": "taste＋形容詞は「～な味がする」。This cake＝sweet の関係なので sweet は C。",
+  "wrong": {
+   "第1文型": "sweet は文に欠かせない C。M ではない。",
+   "第3文型": "形容詞は O になれない。",
+   "第4文型": "第4文型なら「人に・物を」の O が2つ必要。この文には O がない。",
+   "第5文型": "O がないので第5文型にはならない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-K-03",
+  "level": "基礎",
+  "set": 1,
+  "card": "BUN-08",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第4文型",
+  "parts": [
+   [
+    "My grandfather",
+    "S"
+   ],
+   [
+    "gave",
+    "V"
+   ],
+   [
+    "me",
+    "O1"
+   ],
+   [
+    "an old watch",
+    "O2"
+   ]
+  ],
+  "ja": "祖父が私に古い腕時計をくれた。",
+  "why": "give＋人＋物。me と an old watch は＝にならない（me≠watch）ので O が2つの第4文型。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「me」・「an old watch」 がある。",
+   "第2文型": "gave の後ろに S と＝になる C はない。",
+   "第3文型": "O が me と an old watch の2つある。",
+   "第5文型": "第5文型なら「me＝an old watch」が成り立つ必要がある。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-K-04",
+  "level": "基礎",
+  "set": 1,
+  "card": "BUN-10",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第5文型",
+  "parts": [
+   [
+    "Everyone",
+    "S"
+   ],
+   [
+    "calls",
+    "V"
+   ],
+   [
+    "him",
+    "O"
+   ],
+   [
+    "Taku",
+    "C"
+   ]
+  ],
+  "ja": "みんなは彼をタクと呼ぶ。",
+  "why": "call O C「O を C と呼ぶ」。him＝Taku なので第5文型。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「him」 がある。",
+   "第2文型": "calls の後ろに O（him）がある。",
+   "第3文型": "Taku も文に欠かせない C。",
+   "第4文型": "him と Taku は同じ人（＝）なので O が2つではない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-K-05",
+  "level": "基礎",
+  "set": 1,
+  "card": "BUN-02",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第1文型",
+  "parts": [
+   [
+    "There",
+    "－"
+   ],
+   [
+    "is",
+    "V"
+   ],
+   [
+    "a big tree",
+    "S"
+   ],
+   [
+    "in front of the school",
+    "M"
+   ]
+  ],
+  "ja": "校舎の前に大きな木がある。",
+  "why": "There is＋S は第1文型。S は a big tree で、in front of the school は M。",
+  "wrong": {
+   "第2文型": "There は主語ではないので「There＝a big tree」の関係はない。",
+   "第3文型": "a big tree は O ではなく S。",
+   "第4文型": "O が2つ並んでいない。",
+   "第5文型": "第5文型なら O と、O を説明する C が必要。この文には O も C もない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-K-06",
+  "level": "基礎",
+  "set": 1,
+  "card": "BUN-06",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第3文型",
+  "parts": [
+   [
+    "My sister",
+    "S"
+   ],
+   [
+    "plays",
+    "V"
+   ],
+   [
+    "the violin",
+    "O"
+   ],
+   [
+    "after school",
+    "M"
+   ]
+  ],
+  "ja": "姉は放課後にバイオリンを弾く。",
+  "why": "the violin は「～を」にあたる O。My sister≠the violin なので第3文型。",
+  "wrong": {
+   "第1文型": "the violin は O。after school だけが M。",
+   "第2文型": "My sister＝the violin ではないので C ではない。",
+   "第4文型": "O は1つだけ。",
+   "第5文型": "第5文型なら O と、O を説明する C が必要。この文には C がない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-K-07",
+  "level": "基礎",
+  "set": 1,
+  "card": "BUN-10",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第5文型",
+  "parts": [
+   [
+    "The movie",
+    "S"
+   ],
+   [
+    "made",
+    "V"
+   ],
+   [
+    "me",
+    "O"
+   ],
+   [
+    "sleepy",
+    "C"
+   ]
+  ],
+  "ja": "その映画を見て私は眠くなった。",
+  "why": "make O C「O を C にする」。me＝sleepy の関係なので第5文型。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「me」 がある。",
+   "第2文型": "made の後ろに O（me）がある。",
+   "第3文型": "sleepy も欠かせない C。",
+   "第4文型": "sleepy は形容詞で O にはなれない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-K-08",
+  "level": "基礎",
+  "set": 1,
+  "card": "BUN-08",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第4文型",
+  "parts": [
+   [
+    "Ms. Sato",
+    "S"
+   ],
+   [
+    "teaches",
+    "V"
+   ],
+   [
+    "us",
+    "O1"
+   ],
+   [
+    "science",
+    "O2"
+   ]
+  ],
+  "ja": "佐藤先生は私たちに理科を教えている。",
+  "why": "teach＋人＋物。us≠science なので O が2つの第4文型。",
+  "wrong": {
+   "第1文型": "teaches の後ろに O がある。",
+   "第2文型": "第2文型は S＝C の関係。この文の 「us」・「science」 は O で、S と＝にならない。",
+   "第3文型": "O が us と science の2つある。",
+   "第5文型": "us＝science は成り立たない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-K-09",
+  "level": "基礎",
+  "set": 1,
+  "card": "BUN-03",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第2文型",
+  "parts": [
+   [
+    "Are",
+    "V"
+   ],
+   [
+    "you",
+    "S"
+   ],
+   [
+    "ready",
+    "C"
+   ],
+   [
+    "for the test",
+    "M"
+   ]
+  ],
+  "ja": "テストの準備はできていますか。",
+  "why": "疑問文でも考え方は同じ。you＝ready なので be＋C の第2文型。",
+  "wrong": {
+   "第1文型": "ready は文に欠かせない C。",
+   "第3文型": "形容詞 ready は O になれない。",
+   "第4文型": "第4文型なら「人に・物を」の O が2つ必要。この文には O がない。",
+   "第5文型": "O がない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-K-10",
+  "level": "基礎",
+  "set": 1,
+  "card": "BUN-02",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第1文型",
+  "parts": [
+   [
+    "We",
+    "S"
+   ],
+   [
+    "talked",
+    "V"
+   ],
+   [
+    "about the trip",
+    "M"
+   ],
+   [
+    "for an hour",
+    "M"
+   ]
+  ],
+  "ja": "私たちは1時間その旅行について話した。",
+  "why": "talk about ～ の「～」は前置詞 about の後ろなので M。S＋V の第1文型。",
+  "wrong": {
+   "第2文型": "C はない。",
+   "第3文型": "the trip の前に about がある。前置詞の後ろは O にならない。",
+   "第4文型": "O は1つもない。",
+   "第5文型": "第5文型なら O と、O を説明する C が必要。この文には O も C もない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-K-11",
+  "level": "基礎",
+  "set": 2,
+  "card": "BUN-08",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第3文型",
+  "parts": [
+   [
+    "She",
+    "S"
+   ],
+   [
+    "showed",
+    "V"
+   ],
+   [
+    "her passport",
+    "O"
+   ],
+   [
+    "to the officer",
+    "M"
+   ]
+  ],
+  "ja": "彼女は係員にパスポートを見せた。",
+  "why": "show＋物＋to 人 の形。to the officer は M なので O は her passport の1つだけ。第3文型。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「her passport」 がある。",
+   "第2文型": "She＝her passport ではない。",
+   "第4文型": "人が to の後ろに回っているので O は1つ。第4文型なら showed the officer her passport。",
+   "第5文型": "C はない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-K-12",
+  "level": "基礎",
+  "set": 2,
+  "card": "BUN-04",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第2文型",
+  "parts": [
+   [
+    "You",
+    "S"
+   ],
+   [
+    "look",
+    "V"
+   ],
+   [
+    "tired",
+    "C"
+   ],
+   [
+    "today",
+    "M"
+   ]
+  ],
+  "ja": "今日は疲れているように見えるね。",
+  "why": "look＋形容詞は「～に見える」。You＝tired なので C。",
+  "wrong": {
+   "第1文型": "tired は欠かせない C。today だけが M。",
+   "第3文型": "形容詞は O にならない。look at ～ と混同しないこと。",
+   "第4文型": "O がない。",
+   "第5文型": "第5文型なら O と、O を説明する C が必要。この文には O がない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-K-13",
+  "level": "基礎",
+  "set": 2,
+  "card": "BUN-10",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第5文型",
+  "parts": [
+   [
+    "Please",
+    "M"
+   ],
+   [
+    "keep",
+    "V"
+   ],
+   [
+    "the door",
+    "O"
+   ],
+   [
+    "closed",
+    "C"
+   ]
+  ],
+  "ja": "ドアを閉めたままにしておいてください。",
+  "why": "keep O C「O を C のままにしておく」。the door＝closed の関係なので第5文型（命令文で S は省略）。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「the door」 がある。",
+   "第2文型": "keep の後ろに O（the door）がある。",
+   "第3文型": "closed も欠かせない C。",
+   "第4文型": "closed は O にならない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-K-14",
+  "level": "基礎",
+  "set": 2,
+  "card": "BUN-08",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第4文型",
+  "parts": [
+   [
+    "Could",
+    "V"
+   ],
+   [
+    "you",
+    "S"
+   ],
+   [
+    "lend",
+    "V"
+   ],
+   [
+    "me",
+    "O1"
+   ],
+   [
+    "your umbrella",
+    "O2"
+   ]
+  ],
+  "ja": "傘を貸してもらえますか。",
+  "why": "lend＋人＋物。me≠your umbrella なので第4文型。（疑問文で主語が間に入っているが、Could ～ lend で1つの V。）",
+  "wrong": {
+   "第1文型": "lend の後ろに O がある。",
+   "第2文型": "第2文型は S＝C の関係。この文の 「me」・「your umbrella」 は O で、S と＝にならない。",
+   "第3文型": "O が me と your umbrella の2つある。",
+   "第5文型": "me＝your umbrella は成り立たない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-K-15",
+  "level": "基礎",
+  "set": 2,
+  "card": "BUN-05",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第2文型",
+  "parts": [
+   [
+    "It",
+    "S"
+   ],
+   [
+    "got",
+    "V"
+   ],
+   [
+    "dark",
+    "C"
+   ],
+   [
+    "very quickly",
+    "M"
+   ]
+  ],
+  "ja": "あっという間に暗くなった。",
+  "why": "get＋形容詞は「～になる」。It＝dark なので第2文型。",
+  "wrong": {
+   "第1文型": "dark は欠かせない C。",
+   "第3文型": "形容詞 dark は O ではない。",
+   "第4文型": "第4文型なら「人に・物を」の O が2つ必要。この文には O がない。",
+   "第5文型": "O がない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-K-16",
+  "level": "基礎",
+  "set": 2,
+  "card": "BUN-11",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第4文型",
+  "parts": [
+   [
+    "Dad",
+    "S"
+   ],
+   [
+    "made",
+    "V"
+   ],
+   [
+    "us",
+    "O1"
+   ],
+   [
+    "pancakes",
+    "O2"
+   ],
+   [
+    "this morning",
+    "M"
+   ]
+  ],
+  "ja": "今朝父が私たちにパンケーキを作ってくれた。",
+  "why": "make＋人＋物「人に物を作る」。us≠pancakes なので第4文型。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「us」・「pancakes」 がある。",
+   "第2文型": "made の後ろに O がある。",
+   "第3文型": "O が us と pancakes の2つある。",
+   "第5文型": "us＝pancakes ではない。make O C（O を C にする）とは違う。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-K-17",
+  "level": "基礎",
+  "set": 2,
+  "card": "BUN-06",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第3文型",
+  "parts": [
+   [
+    "He",
+    "S"
+   ],
+   [
+    "married",
+    "V"
+   ],
+   [
+    "a nurse",
+    "O"
+   ],
+   [
+    "last year",
+    "M"
+   ]
+  ],
+  "ja": "彼は昨年、看護師と結婚した。",
+  "why": "marry は前置詞なしで O をとる動詞（× marry with）。a nurse が O の第3文型。",
+  "wrong": {
+   "第1文型": "a nurse は O。last year だけが M。",
+   "第2文型": "He＝a nurse ではない。",
+   "第4文型": "O は1つ。",
+   "第5文型": "第5文型なら O と、O を説明する C が必要。この文には C がない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-K-18",
+  "level": "基礎",
+  "set": 2,
+  "card": "BUN-10",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第5文型",
+  "parts": [
+   [
+    "The team",
+    "S"
+   ],
+   [
+    "elected",
+    "V"
+   ],
+   [
+    "Mika",
+    "O"
+   ],
+   [
+    "captain",
+    "C"
+   ]
+  ],
+  "ja": "チームはミカをキャプテンに選んだ。",
+  "why": "elect O C「O を C に選ぶ」。Mika＝captain なので第5文型。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「Mika」 がある。",
+   "第2文型": "elected の後ろに O（Mika）がある。",
+   "第3文型": "captain も欠かせない C。",
+   "第4文型": "Mika と captain は同じ人（＝）なので第5文型。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-K-19",
+  "level": "基礎",
+  "set": 2,
+  "card": "BUN-02",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第1文型",
+  "parts": [
+   [
+    "Many birds",
+    "S"
+   ],
+   [
+    "live",
+    "V"
+   ],
+   [
+    "on this island",
+    "M"
+   ]
+  ],
+  "ja": "この島にはたくさんの鳥がすんでいる。",
+  "why": "live は O をとらない動詞。on this island は M なので第1文型。",
+  "wrong": {
+   "第2文型": "C はない。",
+   "第3文型": "this island の前に on がある。",
+   "第4文型": "O がない。",
+   "第5文型": "第5文型なら O と、O を説明する C が必要。この文には O も C もない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-K-20",
+  "level": "基礎",
+  "set": 2,
+  "card": "BUN-08",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第4文型",
+  "parts": [
+   [
+    "Kenta",
+    "S"
+   ],
+   [
+    "bought",
+    "V"
+   ],
+   [
+    "his mother",
+    "O1"
+   ],
+   [
+    "some flowers",
+    "O2"
+   ]
+  ],
+  "ja": "ケンタは母親に花を買ってあげた。",
+  "why": "buy＋人＋物。his mother≠some flowers なので第4文型（第3文型にすると bought some flowers for his mother）。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「his mother」・「some flowers」 がある。",
+   "第2文型": "bought の後ろに O がある。",
+   "第3文型": "O が2つある。",
+   "第5文型": "his mother＝some flowers ではない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-H-01",
+  "level": "標準",
+  "set": 1,
+  "card": "BUN-05",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第3文型",
+  "parts": [
+   [
+    "My grandmother",
+    "S"
+   ],
+   [
+    "grows",
+    "V"
+   ],
+   [
+    "tomatoes",
+    "O"
+   ],
+   [
+    "in her garden",
+    "M"
+   ]
+  ],
+  "ja": "祖母は庭でトマトを育てている。",
+  "why": "grow＋作物は「～を育てる」。My grandmother≠tomatoes なので tomatoes は O。第3文型。",
+  "wrong": {
+   "第1文型": "tomatoes は O。in her garden だけが M。",
+   "第2文型": "grow が「～になる」の意味なら C をとるが、祖母＝トマトではない。",
+   "第4文型": "第4文型なら「人に・物を」の O が2つ必要。この文の O は 「tomatoes」 の1つだけ。",
+   "第5文型": "C がない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-H-02",
+  "level": "標準",
+  "set": 1,
+  "card": "BUN-05",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第2文型",
+  "parts": [
+   [
+    "Her wish",
+    "S"
+   ],
+   [
+    "finally",
+    "M"
+   ],
+   [
+    "came",
+    "V"
+   ],
+   [
+    "true",
+    "C"
+   ]
+  ],
+  "ja": "彼女の願いはついにかなった。",
+  "why": "come true「実現する」。Her wish＝true（現実の・本当の状態）になったので true は C。第2文型。",
+  "wrong": {
+   "第1文型": "true は欠かせない C。",
+   "第3文型": "形容詞 true は O ではない。",
+   "第4文型": "O がない。",
+   "第5文型": "第5文型なら O と、O を説明する C が必要。この文には O がない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-H-03",
+  "level": "標準",
+  "set": 1,
+  "card": "BUN-06",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第1文型",
+  "parts": [
+   [
+    "The ship",
+    "S"
+   ],
+   [
+    "left",
+    "V"
+   ],
+   [
+    "for Hawaii",
+    "M"
+   ],
+   [
+    "at dawn",
+    "M"
+   ]
+  ],
+  "ja": "船は夜明けにハワイへ向けて出発した。",
+  "why": "leave for ～「～へ向けて出発する」。for Hawaii は M なので第1文型。",
+  "wrong": {
+   "第2文型": "C はない。",
+   "第3文型": "leave Hawaii（ハワイを出発する）なら第3文型だが、for がある。",
+   "第4文型": "O がない。",
+   "第5文型": "第5文型なら O と、O を説明する C が必要。この文には O も C もない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-H-04",
+  "level": "標準",
+  "set": 1,
+  "card": "BUN-06",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第3文型",
+  "parts": [
+   [
+    "The students",
+    "S"
+   ],
+   [
+    "discussed",
+    "V"
+   ],
+   [
+    "the problem",
+    "O"
+   ],
+   [
+    "in class",
+    "M"
+   ]
+  ],
+  "ja": "生徒たちは授業でその問題について話し合った。",
+  "why": "discuss は前置詞なしで O をとる（× discuss about）。the problem が O の第3文型。",
+  "wrong": {
+   "第1文型": "the problem は O。",
+   "第2文型": "The students＝the problem ではない。",
+   "第4文型": "O は1つ。",
+   "第5文型": "第5文型なら O と、O を説明する C が必要。この文には C がない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-H-05",
+  "level": "標準",
+  "set": 1,
+  "card": "BUN-02",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第1文型",
+  "parts": [
+   [
+    "There",
+    "M"
+   ],
+   [
+    "goes",
+    "V"
+   ],
+   [
+    "the last bus",
+    "S"
+   ]
+  ],
+  "ja": "あ、最終バスが行ってしまう。",
+  "why": "There goes＋S は倒置。S は the last bus で、S＋V の第1文型。",
+  "wrong": {
+   "第2文型": "There は主語ではない。the last bus は C ではなく S。",
+   "第3文型": "the last bus は O ではなく S。",
+   "第4文型": "第4文型なら「人に・物を」の O が2つ必要。この文には O がない。",
+   "第5文型": "O も C もない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-H-06",
+  "level": "標準",
+  "set": 1,
+  "card": "BUN-09",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第4文型",
+  "parts": [
+   [
+    "My cousin",
+    "S"
+   ],
+   [
+    "taught",
+    "V"
+   ],
+   [
+    "me",
+    "O1"
+   ],
+   [
+    "how to ride a unicycle",
+    "O2"
+   ]
+  ],
+  "ja": "いとこが私に一輪車の乗り方を教えてくれた。",
+  "why": "teach＋人＋疑問詞 to do。me≠how to ride ～ なので O が2つの第4文型。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「me」・「how to ride a unicycle」 がある。",
+   "第2文型": "taught の後ろに O がある。",
+   "第3文型": "O が me と how to ride ～ の2つある。",
+   "第5文型": "me＝how to ride ～ の関係はない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-H-07",
+  "level": "標準",
+  "set": 1,
+  "card": "BUN-12",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第5文型",
+  "parts": [
+   [
+    "The doctor",
+    "S"
+   ],
+   [
+    "advised",
+    "V"
+   ],
+   [
+    "him",
+    "O"
+   ],
+   [
+    "to get more sleep",
+    "C"
+   ]
+  ],
+  "ja": "医者は彼にもっと睡眠をとるよう助言した。",
+  "why": "advise O to do。睡眠をとるのは him（O）なので「O が～する」関係があり、第5文型として扱う。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「him」 がある。",
+   "第2文型": "advised の後ろに O がある。",
+   "第3文型": "to get more sleep も文に欠かせない要素。",
+   "第4文型": "to do するのが O（him）なので第5文型。to do するのが S なら（promise）第4文型。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-H-08",
+  "level": "標準",
+  "set": 1,
+  "card": "BUN-12",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第5文型",
+  "parts": [
+   [
+    "I",
+    "S"
+   ],
+   [
+    "want",
+    "V"
+   ],
+   [
+    "you",
+    "O"
+   ],
+   [
+    "to meet my sister",
+    "C"
+   ]
+  ],
+  "ja": "あなたに私の姉に会ってほしい。",
+  "why": "want O to do「O に～してほしい」。会うのは you（O）なので第5文型。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「you」 がある。",
+   "第2文型": "want の後ろに O がある。",
+   "第3文型": "I want to meet ～（第3文型）とは違い、you が間に入っている。",
+   "第4文型": "you と to meet ～ は「人に物を」の関係ではなく、「you が会う」という主語・述語の関係。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-H-09",
+  "level": "標準",
+  "set": 1,
+  "card": "BUN-03",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第1文型",
+  "parts": [
+   [
+    "The cat",
+    "S"
+   ],
+   [
+    "is",
+    "V"
+   ],
+   [
+    "under the table",
+    "M"
+   ]
+  ],
+  "ja": "猫はテーブルの下にいる。",
+  "why": "be＋場所の前置詞句は「～にいる」。under the table は M なので第1文型。",
+  "wrong": {
+   "第2文型": "be の後ろが名詞・形容詞ではなく前置詞句。The cat＝under the table ではない。",
+   "第3文型": "O はない。",
+   "第4文型": "O はない。",
+   "第5文型": "第5文型なら O と、O を説明する C が必要。この文には O も C もない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-H-10",
+  "level": "標準",
+  "set": 1,
+  "card": "BUN-11",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第4文型",
+  "parts": [
+   [
+    "Will",
+    "V"
+   ],
+   [
+    "you",
+    "S"
+   ],
+   [
+    "get",
+    "V"
+   ],
+   [
+    "me",
+    "O1"
+   ],
+   [
+    "a glass of water",
+    "O2"
+   ]
+  ],
+  "ja": "水を1杯持ってきてくれますか。",
+  "why": "get＋人＋物「人に物を取ってくる」。me≠a glass of water なので第4文型。（疑問文で主語が間に入っているが、Will ～ get で1つの V。）",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「me」・「a glass of water」 がある。",
+   "第2文型": "get の後ろに O がある。get＋形容詞（～になる）とは違う。",
+   "第3文型": "O が2つある。",
+   "第5文型": "me＝a glass of water ではない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-H-11",
+  "level": "標準",
+  "set": 2,
+  "card": "BUN-09",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第4文型",
+  "parts": [
+   [
+    "He",
+    "S"
+   ],
+   [
+    "promised",
+    "V"
+   ],
+   [
+    "his son",
+    "O1"
+   ],
+   [
+    "to buy him a new bike",
+    "O2"
+   ]
+  ],
+  "ja": "彼は息子に新しい自転車を買ってやると約束した。",
+  "why": "promise＋人＋to do。自転車を買うのは He（S）で、his son ではない。この形は第4文型として扱う。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「his son」・「to buy him a new bike」 がある。",
+   "第2文型": "promised の後ろに O がある。",
+   "第3文型": "O が his son と to buy ～ の2つある。",
+   "第5文型": "第5文型なら to do するのは O（his son）のはず。ここで買うのは S。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-H-12",
+  "level": "標準",
+  "set": 2,
+  "card": "BUN-12",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第5文型",
+  "parts": [
+   [
+    "My teacher",
+    "S"
+   ],
+   [
+    "told",
+    "V"
+   ],
+   [
+    "me",
+    "O"
+   ],
+   [
+    "to rewrite the report",
+    "C"
+   ]
+  ],
+  "ja": "先生は私にレポートを書き直すように言った。",
+  "why": "tell O to do「O に～するよう言う」。書き直すのは me（O）なので第5文型。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「me」 がある。",
+   "第2文型": "told の後ろに O がある。",
+   "第3文型": "to rewrite ～ も欠かせない要素。",
+   "第4文型": "tell 人 how to do（第4）と違い、to do するのは O。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-H-13",
+  "level": "標準",
+  "set": 2,
+  "card": "BUN-09",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第4文型",
+  "parts": [
+   [
+    "A tourist",
+    "S"
+   ],
+   [
+    "asked",
+    "V"
+   ],
+   [
+    "me",
+    "O1"
+   ],
+   [
+    "where the museum was",
+    "O2"
+   ]
+  ],
+  "ja": "旅行者が私に美術館はどこかとたずねた。",
+  "why": "ask＋人＋wh節。me≠where ～ なので O が2つの第4文型。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「me」・「where the museum was」 がある。",
+   "第2文型": "asked の後ろに O がある。",
+   "第3文型": "O が me と where ～ の2つある。",
+   "第5文型": "me＝where the museum was の関係はない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-H-14",
+  "level": "標準",
+  "set": 2,
+  "card": "BUN-05",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第2文型",
+  "parts": [
+   [
+    "Please",
+    "M"
+   ],
+   [
+    "remain",
+    "V"
+   ],
+   [
+    "seated",
+    "C"
+   ],
+   [
+    "until the plane comes to a complete stop",
+    "M"
+   ]
+  ],
+  "ja": "飛行機が完全に止まるまで座ったままでいてください。",
+  "why": "remain＋C「～のままでいる」。seated（座った状態）は C で、第2文型。",
+  "wrong": {
+   "第1文型": "seated は欠かせない C。",
+   "第3文型": "seated は O ではない。",
+   "第4文型": "第4文型なら「人に・物を」の O が2つ必要。この文には O がない。",
+   "第5文型": "O がない。受動態でもない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-H-15",
+  "level": "標準",
+  "set": 2,
+  "card": "BUN-12",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第5文型",
+  "parts": [
+   [
+    "Her parents",
+    "S"
+   ],
+   [
+    "allowed",
+    "V"
+   ],
+   [
+    "her",
+    "O"
+   ],
+   [
+    "to study abroad",
+    "C"
+   ]
+  ],
+  "ja": "両親は彼女が留学するのを許した。",
+  "why": "allow O to do「O が～するのを許す」。留学するのは her（O）なので第5文型。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「her」 がある。",
+   "第2文型": "allowed の後ろに O がある。",
+   "第3文型": "to study abroad も欠かせない要素。",
+   "第4文型": "to do するのが O なので第5文型。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-H-16",
+  "level": "標準",
+  "set": 2,
+  "card": "BUN-02",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第1文型",
+  "parts": [
+   [
+    "There",
+    "－"
+   ],
+   [
+    "remain",
+    "V"
+   ],
+   [
+    "a few problems to solve",
+    "S"
+   ]
+  ],
+  "ja": "解決すべき問題がまだいくつか残っている。",
+  "why": "There＋remain＋S は There is 構文と同じ第1文型。S は a few problems to solve（to solve は problems を修飾し、S の一部）。",
+  "wrong": {
+   "第2文型": "There は主語ではない。",
+   "第3文型": "a few problems は O ではなく S。",
+   "第4文型": "O はない。",
+   "第5文型": "第5文型なら O と、O を説明する C が必要。この文には O も C もない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-H-17",
+  "level": "標準",
+  "set": 2,
+  "card": "BUN-12",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第5文型",
+  "parts": [
+   [
+    "Everyone",
+    "S"
+   ],
+   [
+    "believed",
+    "V"
+   ],
+   [
+    "the story",
+    "O"
+   ],
+   [
+    "to be true",
+    "C"
+   ]
+  ],
+  "ja": "みんなその話は本当だと信じていた。",
+  "why": "believe O to be C「O が C だと信じる」。the story＝true の関係なので第5文型。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「the story」 がある。",
+   "第2文型": "believed の後ろに O がある。",
+   "第3文型": "to be true も欠かせない要素。",
+   "第4文型": "the story と to be true は「人＋物」の関係ではない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-H-18",
+  "level": "標準",
+  "set": 2,
+  "card": "BUN-04",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第2文型",
+  "parts": [
+   [
+    "The plan",
+    "S"
+   ],
+   [
+    "seems",
+    "V"
+   ],
+   [
+    "perfect",
+    "C"
+   ],
+   [
+    "to me",
+    "M"
+   ]
+  ],
+  "ja": "その計画は私には完璧に思える。",
+  "why": "seem＋形容詞「～に思える」。The plan＝perfect なので第2文型。to me は M。",
+  "wrong": {
+   "第1文型": "perfect は欠かせない C。",
+   "第3文型": "形容詞は O にならない。",
+   "第4文型": "to me は前置詞句なので O ではない。",
+   "第5文型": "第5文型なら O と、O を説明する C が必要。この文には O がない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-H-19",
+  "level": "標準",
+  "set": 2,
+  "card": "BUN-06",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第3文型",
+  "parts": [
+   [
+    "You",
+    "S"
+   ],
+   [
+    "should keep",
+    "V"
+   ],
+   [
+    "your promise",
+    "O"
+   ]
+  ],
+  "ja": "約束は守るべきだ。",
+  "why": "keep＋名詞「～を守る」。You≠your promise なので O の第3文型。",
+  "wrong": {
+   "第1文型": "your promise は O。",
+   "第2文型": "keep＋形容詞（～のままでいる）とは違う。You＝your promise ではない。",
+   "第4文型": "O は1つ。",
+   "第5文型": "第5文型なら O と、O を説明する C が必要。この文には C がない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-H-20",
+  "level": "標準",
+  "set": 2,
+  "card": "BUN-08",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第4文型",
+  "parts": [
+   [
+    "Would",
+    "V"
+   ],
+   [
+    "you",
+    "S"
+   ],
+   [
+    "do",
+    "V"
+   ],
+   [
+    "me",
+    "O1"
+   ],
+   [
+    "a favor",
+    "O2"
+   ]
+  ],
+  "ja": "お願いがあるのですが。",
+  "why": "do＋人＋a favor「人の頼みを聞く」。me≠a favor なので第4文型。（疑問文で主語が間に入っているが、Would ～ do で1つの V。）",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「me」・「a favor」 がある。",
+   "第2文型": "do の後ろに O がある。",
+   "第3文型": "O が me と a favor の2つある。",
+   "第5文型": "me＝a favor ではない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-O-01",
+  "level": "応用",
+  "set": 1,
+  "card": "BUN-07",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第3文型",
+  "parts": [
+   [
+    "She",
+    "S"
+   ],
+   [
+    "managed",
+    "V"
+   ],
+   [
+    "to catch the last train",
+    "O"
+   ]
+  ],
+  "ja": "彼女はなんとか終電に間に合った。",
+  "why": "manage to do「なんとか～する」。to catch ～ は「～すること」にあたる O。She＝to catch ～ ではないので第3文型。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「to catch the last train」 がある。",
+   "第2文型": "She＝to catch ～ の関係はない。",
+   "第4文型": "O は1つ。",
+   "第5文型": "O と C の組がない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-O-02",
+  "level": "応用",
+  "set": 1,
+  "card": "BUN-07",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第3文型",
+  "parts": [
+   [
+    "Do",
+    "V"
+   ],
+   [
+    "you",
+    "S"
+   ],
+   [
+    "mind",
+    "V"
+   ],
+   [
+    "opening the window",
+    "O"
+   ]
+  ],
+  "ja": "窓を開けてもらえませんか。",
+  "why": "mind ～ing「～するのを気にする」。opening the window は O の動名詞。第3文型。（疑問文で主語が間に入っているが、Do ～ mind で1つの V。）",
+  "wrong": {
+   "第1文型": "opening the window は O で、欠かせない要素。",
+   "第2文型": "you＝opening ～ ではない。進行形でもない。",
+   "第4文型": "O は1つ。",
+   "第5文型": "第5文型なら O と、O を説明する C が必要。この文には C がない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-O-03",
+  "level": "応用",
+  "set": 1,
+  "card": "BUN-03",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第2文型",
+  "parts": [
+   [
+    "My goal",
+    "S"
+   ],
+   [
+    "is",
+    "V"
+   ],
+   [
+    "to win the speech contest",
+    "C"
+   ]
+  ],
+  "ja": "私の目標はスピーチコンテストで優勝することだ。",
+  "why": "is の後ろの to win ～ は「～すること」。My goal＝to win ～ なので C。第2文型。",
+  "wrong": {
+   "第1文型": "to win ～ は欠かせない C。目的「～するために」の M ではない。",
+   "第3文型": "be 動詞は O をとらない。",
+   "第4文型": "第4文型なら「人に・物を」の O が2つ必要。この文には O がない。",
+   "第5文型": "O がない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-O-04",
+  "level": "応用",
+  "set": 1,
+  "card": "BUN-14",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第5文型",
+  "parts": [
+   [
+    "I",
+    "S"
+   ],
+   [
+    "had",
+    "V"
+   ],
+   [
+    "my hair",
+    "O"
+   ],
+   [
+    "cut",
+    "C"
+   ],
+   [
+    "yesterday",
+    "M"
+   ]
+  ],
+  "ja": "きのう髪を切ってもらった。",
+  "why": "have O p.p.「O を～してもらう」。my hair が cut される関係なので cut は C。第5文型。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「my hair」 がある。",
+   "第2文型": "had の後ろに O がある。",
+   "第3文型": "cut も欠かせない C。過去完了（had cut）ではない。",
+   "第4文型": "cut は過去分詞で O にはならない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-O-05",
+  "level": "応用",
+  "set": 1,
+  "card": "BUN-07",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第3文型",
+  "parts": [
+   [
+    "Nobody",
+    "S"
+   ],
+   [
+    "knew",
+    "V"
+   ],
+   [
+    "what to do next",
+    "O"
+   ]
+  ],
+  "ja": "だれも次に何をすべきかわからなかった。",
+  "why": "know＋疑問詞 to do。what to do next は「何をすべきか」という名詞のかたまりで O。第3文型。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「what to do next」 がある。",
+   "第2文型": "Nobody＝what to do ではない。",
+   "第4文型": "knew の後ろに「人」がないので O は1つ。",
+   "第5文型": "C がない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-O-06",
+  "level": "応用",
+  "set": 1,
+  "card": "BUN-13",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第5文型",
+  "parts": [
+   [
+    "The coach",
+    "S"
+   ],
+   [
+    "made",
+    "V"
+   ],
+   [
+    "the players",
+    "O"
+   ],
+   [
+    "run ten laps",
+    "C"
+   ]
+  ],
+  "ja": "コーチは選手たちにグラウンドを10周走らせた。",
+  "why": "使役 make O 原形「O に（無理に）～させる」。走るのは the players なので第5文型。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「the players」 がある。",
+   "第2文型": "made の後ろに O がある。",
+   "第3文型": "run ten laps も欠かせない C。",
+   "第4文型": "the players と run ～ は「人＋物」ではなく「選手が走る」の関係。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-O-07",
+  "level": "応用",
+  "set": 1,
+  "card": "BUN-14",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第5文型",
+  "parts": [
+   [
+    "Don't leave",
+    "V"
+   ],
+   [
+    "the water",
+    "O"
+   ],
+   [
+    "running",
+    "C"
+   ]
+  ],
+  "ja": "水を出しっぱなしにしてはいけない。",
+  "why": "leave O ～ing「O を～したままにしておく」。the water が流れている関係なので running は C。第5文型。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「the water」 がある。",
+   "第2文型": "leave の後ろに O がある。",
+   "第3文型": "running も欠かせない C。",
+   "第4文型": "running は O ではない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-O-08",
+  "level": "応用",
+  "set": 1,
+  "card": "BUN-07",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第3文型",
+  "parts": [
+   [
+    "I",
+    "S"
+   ],
+   [
+    "hope",
+    "V"
+   ],
+   [
+    "that you will enjoy your stay",
+    "O"
+   ]
+  ],
+  "ja": "滞在を楽しんでいただけるといいのですが。",
+  "why": "hope＋that節。that 以下は「～ということ」で O。第3文型。",
+  "wrong": {
+   "第1文型": "that節は欠かせない O。",
+   "第2文型": "I＝that 以下 ではない。",
+   "第4文型": "O は that節の1つだけ。",
+   "第5文型": "第5文型なら O と、O を説明する C が必要。この文には C がない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-O-09",
+  "level": "応用",
+  "set": 1,
+  "card": "BUN-15",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第5文型",
+  "parts": [
+   [
+    "She",
+    "S"
+   ],
+   [
+    "found",
+    "V"
+   ],
+   [
+    "it",
+    "O"
+   ],
+   [
+    "easy",
+    "C"
+   ],
+   [
+    "to make friends at her new school",
+    "真O"
+   ]
+  ],
+  "ja": "彼女は新しい学校で友だちを作るのは簡単だとわかった。",
+  "why": "find it C to do。it は形式目的語で、本当の O は to make friends ～。「it（＝to make friends ～）＝easy」なので第5文型。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「it」・「to make friends at her new school」 がある。",
+   "第2文型": "found の後ろに O（it）がある。",
+   "第3文型": "easy も欠かせない C。",
+   "第4文型": "it と easy は「人＋物」の関係ではない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-O-10",
+  "level": "応用",
+  "set": 1,
+  "card": "BUN-02",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第1文型",
+  "parts": [
+   [
+    "There",
+    "－"
+   ],
+   [
+    "used to be",
+    "V"
+   ],
+   [
+    "a bookstore",
+    "S"
+   ],
+   [
+    "on this corner",
+    "M"
+   ]
+  ],
+  "ja": "以前この角に本屋があった。",
+  "why": "There used to be＋S も There is 構文と同じ第1文型。S は a bookstore、on this corner は M。",
+  "wrong": {
+   "第2文型": "There は主語ではない。a bookstore は C ではなく S。",
+   "第3文型": "a bookstore は O ではなく S。",
+   "第4文型": "O はない。",
+   "第5文型": "第5文型なら O と、O を説明する C が必要。この文には O も C もない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-O-11",
+  "level": "応用",
+  "set": 2,
+  "card": "BUN-14",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第5文型",
+  "parts": [
+   [
+    "He",
+    "S"
+   ],
+   [
+    "couldn't make",
+    "V"
+   ],
+   [
+    "himself",
+    "O"
+   ],
+   [
+    "understood",
+    "C"
+   ],
+   [
+    "in French",
+    "M"
+   ]
+  ],
+  "ja": "彼はフランス語で自分の言うことを分かってもらえなかった。",
+  "why": "make oneself understood「自分の言うことを分からせる」。himself が理解される関係なので understood は C。第5文型。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「himself」 がある。",
+   "第2文型": "make の後ろに O（himself）がある。",
+   "第3文型": "understood も欠かせない C。",
+   "第4文型": "understood は過去分詞で O にならない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-O-12",
+  "level": "応用",
+  "set": 2,
+  "card": "BUN-07",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第3文型",
+  "parts": [
+   [
+    "We",
+    "S"
+   ],
+   [
+    "can't afford",
+    "V"
+   ],
+   [
+    "to buy a new car",
+    "O"
+   ]
+  ],
+  "ja": "私たちには新車を買う余裕がない。",
+  "why": "afford to do「～する余裕がある」。to buy ～ は O。第3文型。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「to buy a new car」 がある。",
+   "第2文型": "We＝to buy ～ ではない。",
+   "第4文型": "O は1つ。",
+   "第5文型": "O と C の組がない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-O-13",
+  "level": "応用",
+  "set": 2,
+  "card": "BUN-13",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第5文型",
+  "parts": [
+   [
+    "I",
+    "S"
+   ],
+   [
+    "saw",
+    "V"
+   ],
+   [
+    "a cat",
+    "O"
+   ],
+   [
+    "jump over the fence",
+    "C"
+   ]
+  ],
+  "ja": "猫がへいを飛び越えるのを見た。",
+  "why": "知覚 see O 原形「O が～するのを見る」。跳ぶのは a cat なので第5文型。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「a cat」 がある。",
+   "第2文型": "saw の後ろに O がある。",
+   "第3文型": "jump ～ も欠かせない C。",
+   "第4文型": "a cat と jump ～ は「人＋物」ではない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-O-14",
+  "level": "応用",
+  "set": 2,
+  "card": "BUN-08",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第4文型",
+  "parts": [
+   [
+    "This app",
+    "S"
+   ],
+   [
+    "will save",
+    "V"
+   ],
+   [
+    "you",
+    "O1"
+   ],
+   [
+    "a lot of time",
+    "O2"
+   ]
+  ],
+  "ja": "このアプリを使えば時間がかなり節約できる。",
+  "why": "save＋人＋物「人の物を省く」。you≠a lot of time なので O が2つの第4文型。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「you」・「a lot of time」 がある。",
+   "第2文型": "save の後ろに O がある。",
+   "第3文型": "O が you と a lot of time の2つある。",
+   "第5文型": "you＝a lot of time ではない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-O-15",
+  "level": "応用",
+  "set": 2,
+  "card": "BUN-14",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第5文型",
+  "parts": [
+   [
+    "I",
+    "S"
+   ],
+   [
+    "found",
+    "V"
+   ],
+   [
+    "him",
+    "O"
+   ],
+   [
+    "sleeping on the sofa",
+    "C"
+   ],
+   [
+    "when I came home",
+    "M"
+   ]
+  ],
+  "ja": "帰宅すると、彼がソファで眠っていた。",
+  "why": "find O ～ing「O が～しているのを見つける」。him が眠っている関係なので sleeping on the sofa は C。第5文型。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「him」 がある。",
+   "第2文型": "found の後ろに O（him）がある。",
+   "第3文型": "sleeping ～ も欠かせない C。代名詞 him は後ろから修飾されないので、「眠っている彼」という1つの O にはならない。",
+   "第4文型": "sleeping ～ は O ではない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-O-16",
+  "level": "応用",
+  "set": 2,
+  "card": "BUN-07",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第3文型",
+  "parts": [
+   [
+    "He",
+    "S"
+   ],
+   [
+    "gave up",
+    "V"
+   ],
+   [
+    "eating sweets",
+    "O"
+   ],
+   [
+    "for his health",
+    "M"
+   ]
+  ],
+  "ja": "彼は健康のために甘いものを食べるのをやめた。",
+  "why": "give up ～ing「～するのをやめる」。gave up で1つの V、eating sweets が O。第3文型。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「eating sweets」 がある。",
+   "第2文型": "He＝eating sweets ではない。",
+   "第4文型": "gave だけを見て give＋人＋物 と考えない。gave up で1つの動詞（群動詞）として扱う。",
+   "第5文型": "C がない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-O-17",
+  "level": "応用",
+  "set": 2,
+  "card": "BUN-09",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第4文型",
+  "parts": [
+   [
+    "The guide",
+    "S"
+   ],
+   [
+    "told",
+    "V"
+   ],
+   [
+    "us",
+    "O1"
+   ],
+   [
+    "that the castle was built 400 years ago",
+    "O2"
+   ]
+  ],
+  "ja": "ガイドは私たちに、その城は400年前に建てられたと話した。",
+  "why": "tell＋人＋that節。us≠that 以下 なので O が2つの第4文型。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「us」・「that the castle was built 400 years ago」 がある。",
+   "第2文型": "told の後ろに O がある。",
+   "第3文型": "O が us と that節の2つある。",
+   "第5文型": "us＝that 以下 の関係はない。tell O to do（第5）とは形が違う。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-O-18",
+  "level": "応用",
+  "set": 2,
+  "card": "BUN-11",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第5文型",
+  "parts": [
+   [
+    "The long walk",
+    "S"
+   ],
+   [
+    "left",
+    "V"
+   ],
+   [
+    "us",
+    "O"
+   ],
+   [
+    "exhausted",
+    "C"
+   ]
+  ],
+  "ja": "長い散歩で私たちはくたくたになった。",
+  "why": "leave O C「O を C の状態にする」。us＝exhausted なので第5文型。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「us」 がある。",
+   "第2文型": "left の後ろに O がある。",
+   "第3文型": "exhausted も欠かせない C。",
+   "第4文型": "leave＋人＋物（人に物を残す）なら第4だが、exhausted は形容詞で物ではない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-O-19",
+  "level": "応用",
+  "set": 2,
+  "card": "BUN-02",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第1文型",
+  "parts": [
+   [
+    "On the hill",
+    "M"
+   ],
+   [
+    "stands",
+    "V"
+   ],
+   [
+    "an old castle",
+    "S"
+   ]
+  ],
+  "ja": "丘の上に古い城が立っている。",
+  "why": "場所の句 On the hill を文頭に出した倒置。S は an old castle で、S＋V の第1文型（An old castle stands on the hill. と同じ）。",
+  "wrong": {
+   "第2文型": "an old castle は C ではなく S。",
+   "第3文型": "an old castle は O ではなく S。動詞の後ろの名詞がいつも O とは限らない。",
+   "第4文型": "第4文型なら「人に・物を」の O が2つ必要。この文には O がない。",
+   "第5文型": "O も C もない。"
+  },
+  "type": "文型判定"
+ },
+ {
+  "id": "BUN-O-20",
+  "level": "応用",
+  "set": 2,
+  "card": "BUN-10",
+  "choices": [
+   "第1文型",
+   "第2文型",
+   "第3文型",
+   "第4文型",
+   "第5文型"
+  ],
+  "answer": "第5文型",
+  "parts": [
+   [
+    "I",
+    "S"
+   ],
+   [
+    "found",
+    "V"
+   ],
+   [
+    "the second question",
+    "O"
+   ],
+   [
+    "much easier than the first one",
+    "C"
+   ]
+  ],
+  "ja": "2問目のほうが1問目よりずっと簡単だとわかった。",
+  "why": "find O C「O が C だとわかる」。the second question＝much easier なので第5文型。",
+  "wrong": {
+   "第1文型": "第1文型なら V の後ろは M だけ。この文には 「the second question」 がある。",
+   "第2文型": "found の後ろに O がある。",
+   "第3文型": "much easier も欠かせない C。",
+   "第4文型": "much easier は形容詞で O にならない。find＋人＋物（人に物を見つけてやる）とは違う。"
+  },
+  "type": "文型判定"
+ }
+]

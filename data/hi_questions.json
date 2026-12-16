@@ -1,0 +1,6212 @@
+[
+ {
+  "id": "HI-K-001",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 1,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "Our school library holds ( ) books as the town library.",
+  "choices": [
+   "three times as many",
+   "three as many times",
+   "as many three times",
+   "three times as much"
+  ],
+  "answer": "three times as many",
+  "ja": "私たちの学校の図書館には町の図書館の3倍の本がある。",
+  "why": "books は数えられるので as many。倍数は最初の as の前に置く。",
+  "wrong": {
+   "three times as much": "books は数えられる名詞なので much は使えない。",
+   "as many three times": "倍数は as の前に置く。",
+   "three as many times": "three times はひとまとまりで as の前に置く。"
+  }
+ },
+ {
+  "id": "HI-K-002",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 1,
+  "card": "HI-22",
+  "type": "空所補充",
+  "stem": "Nothing is ( ) important than health.",
+  "choices": [
+   "as",
+   "more",
+   "most",
+   "so"
+  ],
+  "answer": "more",
+  "ja": "健康ほど大切なものはない。",
+  "why": "後ろに than があるので比較級 more important。",
+  "wrong": {
+   "as": "as なら後半も as。than とは組まない。",
+   "most": "最上級は than と組まない。",
+   "so": "so なら後半は as。"
+  }
+ },
+ {
+  "id": "HI-K-003",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 1,
+  "card": "HI-09",
+  "type": "空所補充",
+  "stem": "This box is ( ) heavy than that one.",
+  "choices": [
+   "least",
+   "less",
+   "fewer",
+   "little"
+  ],
+  "answer": "less",
+  "ja": "この箱はあの箱ほど重くない。",
+  "why": "less ＋原級＋ than で「～ほど…でない」。",
+  "wrong": {
+   "fewer": "fewer は数えられる名詞の数に使う。形容詞の前には置かない。",
+   "little": "little は than と組まない。",
+   "least": "最上級は than と組まない。"
+  }
+ },
+ {
+  "id": "HI-K-004",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 1,
+  "card": "HI-15",
+  "type": "空所補充",
+  "stem": "She is good at algebra, ( ) at simple arithmetic.",
+  "choices": [
+   "much less",
+   "many more",
+   "still fewer",
+   "much more"
+  ],
+  "answer": "much more",
+  "ja": "彼女は代数が得意だ。まして簡単な計算はなおさらだ。",
+  "why": "肯定文の後で「まして～はなおさら」は much more。",
+  "wrong": {
+   "much less": "much less は否定文の後で使う。",
+   "many more": "many more は数の表現で「なおさら」の意味にならない。",
+   "still fewer": "fewer は数えられる名詞の数に使い、「まして～はなおさら」の意味にならない。"
+  }
+ },
+ {
+  "id": "HI-K-005",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 1,
+  "card": "HI-01",
+  "type": "空所補充",
+  "stem": "Ken can swim as ( ) as his older brother.",
+  "choices": [
+   "fastest",
+   "more fast",
+   "faster",
+   "fast"
+  ],
+  "answer": "fast",
+  "ja": "ケンは兄と同じくらい速く泳げる。",
+  "why": "as と as の間には原級が入る。swim を修飾する副詞 fast の原級。",
+  "wrong": {
+   "faster": "比較級は than と組む。as ～ as の間には入らない。",
+   "fastest": "最上級は as ～ as の間には入らない。",
+   "more fast": "比較級の形。しかも fast の比較級は faster。"
+  }
+ },
+ {
+  "id": "HI-K-006",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 1,
+  "card": "HI-06",
+  "type": "空所補充",
+  "stem": "To me, Mr. Oda is not ( ) a boss as a father.",
+  "choices": [
+   "so much",
+   "too much",
+   "so many",
+   "much so"
+  ],
+  "answer": "so much",
+  "ja": "私にとって、小田さんは上司というよりむしろ父親のような存在だ。",
+  "why": "not so much A as B で「AというよりむしろB」。",
+  "wrong": {
+   "so many": "so many では構文にならない。",
+   "too much": "too much では後ろの as とつながらない。",
+   "much so": "語順が逆。so much とする。"
+  }
+ },
+ {
+  "id": "HI-K-007",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 1,
+  "card": "HI-22",
+  "type": "空所補充",
+  "stem": "Nobody in my family gets up ( ) than my grandmother.",
+  "choices": [
+   "earlier",
+   "early",
+   "earliest",
+   "more early"
+  ],
+  "answer": "earlier",
+  "ja": "家族で祖母より早く起きる人はいない。",
+  "why": "Nobody ～ 比較級 than A で最上級の意味。early の比較級は earlier。",
+  "wrong": {
+   "early": "than の前には比較級が必要。",
+   "earliest": "最上級は than と組まない。",
+   "more early": "early は -er 型。"
+  }
+ },
+ {
+  "id": "HI-K-008",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 1,
+  "card": "HI-13",
+  "type": "空所補充",
+  "stem": "The trip was all the ( ) enjoyable because the weather was perfect.",
+  "choices": [
+   "much",
+   "many",
+   "most",
+   "more"
+  ],
+  "answer": "more",
+  "ja": "天気が申し分なかったので、旅行はいっそう楽しかった。",
+  "why": "all the ＋比較級＋ because ～ で「～なのでいっそう」。enjoyable の比較級は more enjoyable。",
+  "wrong": {
+   "most": "最上級は all the の後に入らない。",
+   "much": "much は比較級ではない。",
+   "many": "many は形容詞を修飾しない。"
+  }
+ },
+ {
+  "id": "HI-K-009",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 1,
+  "card": "HI-19",
+  "type": "空所補充",
+  "stem": "Soccer is one of the most popular ( ) in the world.",
+  "choices": [
+   "sports",
+   "sporting",
+   "a sport",
+   "sport"
+  ],
+  "answer": "sports",
+  "ja": "サッカーは世界で最も人気のあるスポーツの1つだ。",
+  "why": "one of the ＋最上級＋複数名詞。",
+  "wrong": {
+   "sport": "one of the の後は複数名詞。",
+   "a sport": "a は不要。複数名詞にする。",
+   "sporting": "名詞が必要。"
+  }
+ },
+ {
+  "id": "HI-K-010",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 1,
+  "card": "HI-03",
+  "type": "空所補充",
+  "stem": "It was so ( ) that the game was canceled.",
+  "choices": [
+   "stormy a day",
+   "stormy day a",
+   "a stormy day",
+   "a day stormy"
+  ],
+  "answer": "stormy a day",
+  "ja": "とても荒れた天気の日だったので試合は中止になった。",
+  "why": "so の後は「形容詞＋a＋名詞」の語順（so stormy a day）。",
+  "wrong": {
+   "a stormy day": "so の直後に a を置く形は誤り（such なら such a stormy day）。",
+   "stormy day a": "a は名詞 day の前に置く。",
+   "a day stormy": "形容詞は名詞の後ろに置かない。"
+  }
+ },
+ {
+  "id": "HI-K-011",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 2,
+  "card": "HI-13",
+  "type": "空所補充",
+  "stem": "He took the medicine, but he was none the ( ).",
+  "choices": [
+   "most",
+   "best",
+   "better",
+   "good"
+  ],
+  "answer": "better",
+  "ja": "彼は薬を飲んだが、少しもよくならなかった。",
+  "why": "none the ＋比較級 で「少しも～ない」。",
+  "wrong": {
+   "good": "none the の後は比較級。",
+   "best": "最上級は none the の後に入らない。",
+   "most": "最上級で、しかも形容詞がない。"
+  }
+ },
+ {
+  "id": "HI-K-012",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 2,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "This box is ( ) as heavy as that one.",
+  "choices": [
+   "second",
+   "twice",
+   "two",
+   "double"
+  ],
+  "answer": "twice",
+  "ja": "この箱はあの箱の2倍の重さだ。",
+  "why": "「2倍」は twice を as の前に置く。",
+  "wrong": {
+   "two": "two だけでは「2倍」にならない。",
+   "second": "second は「2番目の」。倍数ではない。",
+   "double": "double は as ～ as の前には置かない。名詞の前で double the ～ と使う。"
+  }
+ },
+ {
+  "id": "HI-K-013",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 2,
+  "card": "HI-15",
+  "type": "空所補充",
+  "stem": "I don't even know her name, ( ) her address.",
+  "choices": [
+   "still less",
+   "no more",
+   "still fewer",
+   "still more"
+  ],
+  "answer": "still less",
+  "ja": "彼女の名前さえ知らない。まして住所なんて知らない。",
+  "why": "否定文の後なので still less（まして～ない）。",
+  "wrong": {
+   "still more": "still more は肯定文の後で使う。",
+   "still fewer": "fewer は数えられる名詞の数に使う。",
+   "no more": "no more では「まして～ない」の意味にならない。"
+  }
+ },
+ {
+  "id": "HI-K-014",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 2,
+  "card": "HI-06",
+  "type": "空所補充",
+  "stem": "She is not so ( ) shy as quiet.",
+  "choices": [
+   "many",
+   "very",
+   "much",
+   "more"
+  ],
+  "answer": "much",
+  "ja": "彼女は内気というより無口なのだ。",
+  "why": "not so much A as B の形。A・B は形容詞でもよい。",
+  "wrong": {
+   "many": "so many では「AというよりB」の意味にならない。",
+   "very": "not so very ～ as では構文にならない。",
+   "more": "so more という形はない。"
+  }
+ },
+ {
+  "id": "HI-K-015",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 2,
+  "card": "HI-24",
+  "type": "空所補充",
+  "stem": "Ryo didn't show the ( ) sign of being nervous.",
+  "choices": [
+   "slight",
+   "slightly",
+   "slightest",
+   "slighter"
+  ],
+  "answer": "slightest",
+  "ja": "リョウは緊張している様子を少しも見せなかった。",
+  "why": "not the slightest ＋名詞 で「少しの～もない」。",
+  "wrong": {
+   "slighter": "the ＋比較級では否定の強調にならない。",
+   "slight": "原級では否定の強調にならない。",
+   "slightly": "副詞は名詞 sign を修飾できない。"
+  }
+ },
+ {
+  "id": "HI-K-016",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 2,
+  "card": "HI-09",
+  "type": "空所補充",
+  "stem": "The second exam was ( ) than the first.",
+  "choices": [
+   "hardly",
+   "more harder",
+   "more hard",
+   "harder"
+  ],
+  "answer": "harder",
+  "ja": "2回目の試験は1回目より難しかった。",
+  "why": "hard の比較級は harder。",
+  "wrong": {
+   "more harder": "more と -er を重ねる二重比較は誤り。",
+   "hardly": "hardly は「ほとんど～ない」で別の語。",
+   "more hard": "hard は短い語なので -er を付ける。"
+  }
+ },
+ {
+  "id": "HI-K-017",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 2,
+  "card": "HI-01",
+  "type": "空所補充",
+  "stem": "This soup tastes as ( ) as the one my grandmother makes.",
+  "choices": [
+   "most delicious",
+   "deliciously",
+   "delicious",
+   "more delicious"
+  ],
+  "answer": "delicious",
+  "ja": "このスープは祖母が作るものと同じくらいおいしい。",
+  "why": "taste は後ろに形容詞（補語）をとる。as ～ as の間なので原級の delicious。",
+  "wrong": {
+   "deliciously": "副詞は taste の補語にならない。",
+   "more delicious": "比較級は as ～ as の間に入らない。",
+   "most delicious": "最上級は as ～ as の間に入らない。"
+  }
+ },
+ {
+  "id": "HI-K-018",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 2,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "The new runway is four times the ( ) of the old one.",
+  "choices": [
+   "long",
+   "lengthy",
+   "longer",
+   "length"
+  ],
+  "answer": "length",
+  "ja": "新しい滑走路は古い滑走路の4倍の長さだ。",
+  "why": "倍数＋the length of ～ で「～の…倍の長さ」。the と of の間は名詞。",
+  "wrong": {
+   "long": "long は形容詞。名詞が必要。",
+   "longer": "比較級は the ～ of の間に入らない。",
+   "lengthy": "lengthy は形容詞（長ったらしい）。名詞が必要。"
+  }
+ },
+ {
+  "id": "HI-K-019",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 2,
+  "card": "HI-22",
+  "type": "空所補充",
+  "stem": "Nothing makes me so relaxed ( ) a hot bath.",
+  "choices": [
+   "to",
+   "that",
+   "as",
+   "than"
+  ],
+  "answer": "as",
+  "ja": "熱いお風呂ほど私をくつろがせてくれるものはない。",
+  "why": "Nothing ～ so … as A で最上級の意味。so の後半は as。",
+  "wrong": {
+   "than": "than は比較級と組む。so とは組まない。",
+   "to": "to はラテン比較級などで使う。",
+   "that": "that では比較の相手を表せない。"
+  }
+ },
+ {
+  "id": "HI-K-020",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 2,
+  "card": "HI-19",
+  "type": "空所補充",
+  "stem": "This is the ( ) expensive watch in the shop.",
+  "choices": [
+   "least",
+   "fewest",
+   "less",
+   "little"
+  ],
+  "answer": "least",
+  "ja": "これはその店でいちばん安い（最も値段が高くない）時計だ。",
+  "why": "the least ＋原級 で「最も～でない」。in the shop の範囲があるので最上級。",
+  "wrong": {
+   "less": "less は比較級。範囲と the があるので最上級。",
+   "little": "little では最上級にならない。",
+   "fewest": "fewest は数えられる名詞の数に使う。"
+  }
+ },
+ {
+  "id": "HI-K-021",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 3,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "An adult elephant weighs about ten times as ( ) as a horse.",
+  "choices": [
+   "many",
+   "heavier",
+   "much",
+   "more"
+  ],
+  "answer": "much",
+  "ja": "大人のゾウは馬の約10倍の重さがある。",
+  "why": "weigh の後の「重さの量」は much で表す（weigh as much as）。",
+  "wrong": {
+   "many": "重さは数えられる数ではないので many は使えない。",
+   "more": "比較級は as ～ as の間に入らない。",
+   "heavier": "比較級は as ～ as の間に入らない。また weigh の後に heavy は置かない。"
+  }
+ },
+ {
+  "id": "HI-K-022",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 3,
+  "card": "HI-06",
+  "type": "空所補充",
+  "stem": "The guest left without so much as ( ) the host.",
+  "choices": [
+   "to thank",
+   "thank",
+   "thanked",
+   "thanking"
+  ],
+  "answer": "thanking",
+  "ja": "その客は主人にお礼さえ言わずに帰った。",
+  "why": "without so much as doing で「～さえしないで」。without は前置詞なので -ing。",
+  "wrong": {
+   "thank": "前置詞 without の後に原形は置けない。",
+   "to thank": "前置詞 without の後に不定詞は置けない。",
+   "thanked": "過去形は前置詞の後に置けない。"
+  }
+ },
+ {
+  "id": "HI-K-023",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 3,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "Our new house is ( ) as large as our old one.",
+  "choices": [
+   "three time",
+   "three times",
+   "third times",
+   "times three"
+  ],
+  "answer": "three times",
+  "ja": "新しい家は古い家の3倍の広さだ。",
+  "why": "「3倍」は three times。as の前に置く。",
+  "wrong": {
+   "three time": "「～倍」の time は複数形 times にする。",
+   "third times": "third は「3番目」。three times とする。",
+   "times three": "語順が逆。数詞＋times。"
+  }
+ },
+ {
+  "id": "HI-K-024",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 3,
+  "card": "HI-09",
+  "type": "空所補充",
+  "stem": "My grandfather walks ( ) than he did before.",
+  "choices": [
+   "slowlier",
+   "more slowlier",
+   "most slowly",
+   "more slowly"
+  ],
+  "answer": "more slowly",
+  "ja": "祖父は以前よりゆっくり歩く。",
+  "why": "-ly で終わる副詞は more ～ で比較級を作る。",
+  "wrong": {
+   "slowlier": "slowlier という形はない。",
+   "more slowlier": "more と -er を重ねるのは誤り。",
+   "most slowly": "最上級は than と組まない。"
+  }
+ },
+ {
+  "id": "HI-K-025",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 3,
+  "card": "HI-15",
+  "type": "空所補充",
+  "stem": "We had no time to eat lunch, ( ) take a nap.",
+  "choices": [
+   "much fewer",
+   "much more",
+   "no less",
+   "much less"
+  ],
+  "answer": "much less",
+  "ja": "昼食を食べる時間もなかった。まして昼寝なんてできなかった。",
+  "why": "no time（否定）の後の「まして～ない」は much less。",
+  "wrong": {
+   "much more": "much more は肯定文の後で使う。",
+   "much fewer": "fewer は名詞の数に使う。",
+   "no less": "no less では「まして～ない」の意味にならない。"
+  }
+ },
+ {
+  "id": "HI-K-026",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 3,
+  "card": "HI-14",
+  "type": "空所補充",
+  "stem": "This computer is superior ( ) that one.",
+  "choices": [
+   "from",
+   "as",
+   "than",
+   "to"
+  ],
+  "answer": "to",
+  "ja": "このコンピューターはあれより優れている。",
+  "why": "superior は than ではなく to をとる。",
+  "wrong": {
+   "than": "superior などラテン比較級には than を使わない。",
+   "from": "from は「～から」で比較を表さない。",
+   "as": "as は原級比較で使う。"
+  }
+ },
+ {
+  "id": "HI-K-027",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 3,
+  "card": "HI-24",
+  "type": "空所補充",
+  "stem": "She didn't show the ( ) interest in the plan.",
+  "choices": [
+   "little",
+   "fewest",
+   "less",
+   "least"
+  ],
+  "answer": "least",
+  "ja": "彼女はその計画に少しの興味も示さなかった。",
+  "why": "not the least ＋名詞 で「少しの～もない」。",
+  "wrong": {
+   "less": "the less ＋名詞では否定の強調にならない。",
+   "little": "the little では否定の強調にならない。",
+   "fewest": "fewest は数えられる名詞の数に使う。interest はここでは数えない。"
+  }
+ },
+ {
+  "id": "HI-K-028",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 3,
+  "card": "HI-01",
+  "type": "空所補充",
+  "stem": "My sister studies as hard as I ( ).",
+  "choices": [
+   "do",
+   "have",
+   "does",
+   "am"
+  ],
+  "answer": "do",
+  "ja": "姉は私と同じくらい一生懸命勉強する。",
+  "why": "後半は studies をくり返す代わりに代動詞で受ける。主語が I なので do。",
+  "wrong": {
+   "am": "be動詞の文ではないので am では受けられない。",
+   "does": "does は3人称単数の主語に使う。主語は I。",
+   "have": "完了形の文ではない。"
+  }
+ },
+ {
+  "id": "HI-K-029",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 3,
+  "card": "HI-20",
+  "type": "空所補充",
+  "stem": "The water in this bay is ( ) in August.",
+  "choices": [
+   "the warmly",
+   "most warmly",
+   "warmly",
+   "warmest"
+  ],
+  "answer": "warmest",
+  "ja": "この湾の水は8月がいちばん温かい。",
+  "why": "同じ湾の水を時期によって比べているので、the をつけない最上級 warmest。",
+  "wrong": {
+   "warmly": "副詞は be動詞の補語にならない。",
+   "most warmly": "副詞の最上級では補語にならない。",
+   "the warmly": "副詞に the は付けない。"
+  }
+ },
+ {
+  "id": "HI-K-030",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 3,
+  "card": "HI-22",
+  "type": "空所補充",
+  "stem": "This dictionary is more useful than any ( ) dictionary on the shelf.",
+  "choices": [
+   "another",
+   "other",
+   "the other",
+   "others"
+  ],
+  "answer": "other",
+  "ja": "この辞書は棚の他のどの辞書よりも役に立つ。",
+  "why": "比較級＋than any other ＋単数名詞。この辞書も棚の辞書の1つなので other が必要。",
+  "wrong": {
+   "others": "others は代名詞で名詞の前に置けない。",
+   "another": "any another という形はない。",
+   "the other": "any the other という形はない。"
+  }
+ },
+ {
+  "id": "HI-K-031",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 4,
+  "card": "HI-02",
+  "type": "空所補充",
+  "stem": "Our team won ( ) as last season.",
+  "choices": [
+   "as medals many",
+   "as many medal",
+   "as much medals",
+   "as many medals"
+  ],
+  "answer": "as many medals",
+  "ja": "私たちのチームは昨シーズンと同じ数のメダルを獲得した。",
+  "why": "数えられる名詞 medals は many の直後に置き、as many medals as の形にする。",
+  "wrong": {
+   "as much medals": "medals は数えられる名詞なので much は使えない。",
+   "as medals many": "名詞は many の後ろに置く。語順が誤り。",
+   "as many medal": "many の後は複数名詞。"
+  }
+ },
+ {
+  "id": "HI-K-032",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 4,
+  "card": "HI-20",
+  "type": "空所補充",
+  "stem": "Our dog is ( ) right after his walk.",
+  "choices": [
+   "calmest",
+   "calmly",
+   "most calmly",
+   "the calmly"
+  ],
+  "answer": "calmest",
+  "ja": "うちの犬は散歩の直後がいちばんおとなしい。",
+  "why": "同じ犬の時期・状態による比較なので the なしの最上級。be動詞の補語なので形容詞。",
+  "wrong": {
+   "calmly": "副詞は be動詞の補語にならない。",
+   "most calmly": "副詞の最上級は補語にならない。",
+   "the calmly": "副詞に the は付けない。"
+  }
+ },
+ {
+  "id": "HI-K-033",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 4,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "This river is ( ) as the one near my town.",
+  "choices": [
+   "long twice as",
+   "twice as long",
+   "as twice long",
+   "twice long as"
+  ],
+  "answer": "twice as long",
+  "ja": "この川は私の町の近くの川の2倍の長さだ。",
+  "why": "倍数は最初の as の前に置き、twice as long as の形にする。",
+  "wrong": {
+   "as twice long": "倍数を as の後ろに置くのは誤り。",
+   "twice long as": "最初の as が抜けている（後ろの as と重なってしまう）。",
+   "long twice as": "語順がくずれている。"
+  }
+ },
+ {
+  "id": "HI-K-034",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 4,
+  "card": "HI-24",
+  "type": "空所補充",
+  "stem": "Before the trip, I didn't have the ( ) notion of how cold it would be.",
+  "choices": [
+   "faintest",
+   "faint",
+   "fainter",
+   "faintly"
+  ],
+  "answer": "faintest",
+  "ja": "旅行の前は、どれほど寒くなるのかまったく見当がつかなかった。",
+  "why": "not the faintest ＋名詞 で「少しの～もない」。",
+  "wrong": {
+   "fainter": "比較級では否定の強調にならない。",
+   "faint": "原級では否定の強調にならない。",
+   "faintly": "副詞は名詞を修飾できない。"
+  }
+ },
+ {
+  "id": "HI-K-035",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 4,
+  "card": "HI-16",
+  "type": "空所補充",
+  "stem": "I had ( ) than 300 yen in my wallet, so I couldn't buy the book.",
+  "choices": [
+   "no fewer",
+   "no more",
+   "many more",
+   "no less"
+  ],
+  "answer": "no more",
+  "ja": "財布にたった300円しかなかったので、その本を買えなかった。",
+  "why": "「買えなかった」から少ないと感じている。no more than ＝ only。",
+  "wrong": {
+   "no less": "no less than は「～も（多い）」。買えなかった理由にならない。",
+   "no fewer": "金額には fewer を使わない。",
+   "many more": "many は金額に使わない。"
+  }
+ },
+ {
+  "id": "HI-K-036",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 4,
+  "card": "HI-06",
+  "type": "空所補充",
+  "stem": "My brother didn't so much as ( ) a finger to help me.",
+  "choices": [
+   "lifted",
+   "to lift",
+   "lifting",
+   "lift"
+  ],
+  "answer": "lift",
+  "ja": "兄は私を手伝おうと指一本動かさなかった。",
+  "why": "not so much as do で「～さえしない」。didn't の後なので原形。",
+  "wrong": {
+   "lifting": "didn't の後に -ing は置けない。",
+   "to lift": "so much as の後に to は不要。",
+   "lifted": "didn't の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "HI-K-037",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 4,
+  "card": "HI-14",
+  "type": "空所補充",
+  "stem": "The captain is senior ( ) all the other players on the team.",
+  "choices": [
+   "to",
+   "for",
+   "than",
+   "over"
+  ],
+  "answer": "to",
+  "ja": "キャプテンはチームの他のどの選手よりも年上だ。",
+  "why": "senior（年上の）は to をとる。",
+  "wrong": {
+   "than": "senior は than をとらない。",
+   "for": "for では比較の相手を表せない。",
+   "over": "senior は over をとらない。"
+  }
+ },
+ {
+  "id": "HI-K-038",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 4,
+  "card": "HI-22",
+  "type": "空所補充",
+  "stem": "No ( ) runner on the team is as fast as Kenji.",
+  "choices": [
+   "others",
+   "more",
+   "other",
+   "another"
+  ],
+  "answer": "other",
+  "ja": "チームでケンジほど速い走者はいない。",
+  "why": "No other ＋単数名詞＋ as ～ as A。ケンジもチームの一員なので other。",
+  "wrong": {
+   "another": "No another という形はない。",
+   "others": "others は名詞の前に置けない。",
+   "more": "No more runner では意味が通らない。"
+  }
+ },
+ {
+  "id": "HI-K-039",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 4,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "Prices here are about ( ) as they were ten years ago.",
+  "choices": [
+   "as twice high",
+   "twice as higher",
+   "twice as high",
+   "twice as many"
+  ],
+  "answer": "twice as high",
+  "ja": "ここの物価は10年前の約2倍だ。",
+  "why": "prices（物価）の高さは high で表す。倍数＋as high as。",
+  "wrong": {
+   "twice as many": "物価は数ではないので many は使えない。",
+   "twice as higher": "as ～ as の間には原級を入れる。",
+   "as twice high": "倍数は as の前に置く。"
+  }
+ },
+ {
+  "id": "HI-K-040",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 4,
+  "card": "HI-10",
+  "type": "空所補充",
+  "stem": "Of the two puppies, I chose the ( ) one.",
+  "choices": [
+   "more livelier",
+   "most lively",
+   "livelier",
+   "liveliest"
+  ],
+  "answer": "livelier",
+  "ja": "2匹の子犬のうち、私は元気な方を選んだ。",
+  "why": "2匹の中で「より～な方」は the ＋比較級。lively の比較級は livelier。",
+  "wrong": {
+   "liveliest": "2匹の比較に最上級は使わない。",
+   "most lively": "2匹の比較に最上級は使わない。",
+   "more livelier": "more と -er を重ねる二重比較は誤り。"
+  }
+ },
+ {
+  "id": "HI-K-041",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 5,
+  "card": "HI-10",
+  "type": "空所補充",
+  "stem": "Which is ( ) of the two plans?",
+  "choices": [
+   "the better",
+   "the good",
+   "the most",
+   "the best"
+  ],
+  "answer": "the better",
+  "ja": "2つの計画のうちどちらがよいですか。",
+  "why": "of the two（2つのうち）なので the ＋比較級。good の比較級は better。",
+  "wrong": {
+   "the best": "2つの比較に最上級は使わない。",
+   "the good": "原級では比較の意味にならない。",
+   "the most": "the most だけでは形容詞がない。また最上級は2つの比較に使わない。"
+  }
+ },
+ {
+  "id": "HI-K-042",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 5,
+  "card": "HI-22",
+  "type": "空所補充",
+  "stem": "Ms. Tanaka is as kind as ( ) nurse in this hospital.",
+  "choices": [
+   "all",
+   "any",
+   "no",
+   "every"
+  ],
+  "answer": "any",
+  "ja": "田中さんはこの病院のどの看護師にも劣らず親切だ。",
+  "why": "as ～ as any ＋単数名詞 で「どの～にも劣らず」。",
+  "wrong": {
+   "all": "all の後は複数名詞で、この形では使わない。",
+   "every": "as ～ as every という形はない。",
+   "no": "as kind as no nurse では意味が逆になる。"
+  }
+ },
+ {
+  "id": "HI-K-043",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 5,
+  "card": "HI-24",
+  "type": "空所補充",
+  "stem": "Mr. Ito is the ( ) person to tell a lie.",
+  "choices": [
+   "lately",
+   "later",
+   "latest",
+   "last"
+  ],
+  "answer": "last",
+  "ja": "伊藤さんは決してうそをつくような人ではない。",
+  "why": "the last person to do で「最も～しそうにない人」。",
+  "wrong": {
+   "latest": "latest は「最新の」。",
+   "later": "the later person という形はない。",
+   "lately": "lately は「最近」という副詞。"
+  }
+ },
+ {
+  "id": "HI-K-044",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 5,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "The new phone costs ( ) as the old model.",
+  "choices": [
+   "half as much",
+   "half as many",
+   "as half much",
+   "half much as"
+  ],
+  "answer": "half as much",
+  "ja": "新しい電話は旧型の半分の値段だ。",
+  "why": "「半分」は half を as の前に置く。値段（金額）なので much。",
+  "wrong": {
+   "as half much": "half は as の前に置く。",
+   "half as many": "cost の量（金額）には many は使わない。",
+   "half much as": "最初の as が抜けている。"
+  }
+ },
+ {
+  "id": "HI-K-045",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 5,
+  "card": "HI-02",
+  "type": "空所補充",
+  "stem": "We don't have as ( ) time as we thought.",
+  "choices": [
+   "many",
+   "most",
+   "much",
+   "more"
+  ],
+  "answer": "much",
+  "ja": "思っていたほど時間がない。",
+  "why": "time は数えられない名詞なので as much time as。",
+  "wrong": {
+   "many": "many は数えられる名詞に使う。",
+   "more": "比較級は as ～ as の間に入らない。",
+   "most": "最上級は as ～ as の間に入らない。"
+  }
+ },
+ {
+  "id": "HI-K-046",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 5,
+  "card": "HI-16",
+  "type": "空所補充",
+  "stem": "( ) than 1,000 people came to the concert. It was a great success.",
+  "choices": [
+   "No fewer",
+   "Not much",
+   "No more",
+   "No much"
+  ],
+  "answer": "No fewer",
+  "ja": "1,000人もの人がコンサートに来た。大成功だった。",
+  "why": "「大成功」から多いと感じている。people は数えられるので no fewer than（＝as many as）。",
+  "wrong": {
+   "No more": "no more than は「たった～しか」。大成功と合わない。",
+   "No much": "No much という形はない。",
+   "Not much": "people は数えられるので much は使えない。"
+  }
+ },
+ {
+  "id": "HI-K-047",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 5,
+  "card": "HI-20",
+  "type": "空所補充",
+  "stem": "Which season do you like ( )?",
+  "choices": [
+   "best",
+   "the better",
+   "goodest",
+   "most good"
+  ],
+  "answer": "best",
+  "ja": "どの季節がいちばん好きですか。",
+  "why": "like ～ best で「～がいちばん好き」。副詞の最上級なので the は付けない。",
+  "wrong": {
+   "most good": "good の最上級は best。most good とはしない。",
+   "the better": "2つの比較（of the two）ではない。",
+   "goodest": "goodest という形はない。"
+  }
+ },
+ {
+  "id": "HI-K-048",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 5,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "My father is ( ) my age.",
+  "choices": [
+   "three times",
+   "as three times",
+   "three times as",
+   "three time"
+  ],
+  "answer": "three times",
+  "ja": "父は私の3倍の年齢だ。",
+  "why": "倍数＋名詞（my age）で「～の…倍」を表せる。three times my age。",
+  "wrong": {
+   "three times as": "後ろに as ～ as の形がないので as は不要。",
+   "as three times": "倍数の前に as は置かない。",
+   "three time": "「～倍」は times と複数形にする。"
+  }
+ },
+ {
+  "id": "HI-K-049",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 5,
+  "card": "HI-14",
+  "type": "空所補充",
+  "stem": "Do you prefer rice ( ) bread for breakfast?",
+  "choices": [
+   "for",
+   "from",
+   "to",
+   "than"
+  ],
+  "answer": "to",
+  "ja": "朝食はパンよりご飯の方が好きですか。",
+  "why": "prefer A to B で「BよりAを好む」。",
+  "wrong": {
+   "than": "prefer は than ではなく to をとる。",
+   "from": "from では比べる相手を表せない。",
+   "for": "for では比べる相手を表せない。"
+  }
+ },
+ {
+  "id": "HI-K-050",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 5,
+  "card": "HI-07",
+  "type": "空所補充",
+  "stem": "Our team played three games in ( ) days.",
+  "choices": [
+   "as many",
+   "so much",
+   "many as",
+   "as much"
+  ],
+  "answer": "as many",
+  "ja": "私たちのチームは3日で3試合をした。",
+  "why": "in as many ＋複数名詞 で「同じ数の～で」（3日で）。days は数えられる。",
+  "wrong": {
+   "as much": "days は数えられる名詞なので much は使えない。",
+   "so much": "so much は量の表現。数えられる名詞には使えない。",
+   "many as": "語順が誤り。as many の形。"
+  }
+ },
+ {
+  "id": "HI-K-051",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 6,
+  "card": "HI-07",
+  "type": "空所補充",
+  "stem": "From the plane, the houses looked like so ( ) toy blocks.",
+  "choices": [
+   "more",
+   "many",
+   "as",
+   "much"
+  ],
+  "answer": "many",
+  "ja": "飛行機から見ると、家々はまるでおもちゃの積み木のようだった。",
+  "why": "like so many ＋複数名詞 で「まるで～のように」。",
+  "wrong": {
+   "much": "blocks は数えられる名詞なので much は使えない。",
+   "more": "so more という形はない。",
+   "as": "so as では意味が通らない。"
+  }
+ },
+ {
+  "id": "HI-K-052",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 6,
+  "card": "HI-22",
+  "type": "空所補充",
+  "stem": "No one in the office works ( ) than Ms. Sato.",
+  "choices": [
+   "hard",
+   "hardest",
+   "harder",
+   "hardly"
+  ],
+  "answer": "harder",
+  "ja": "会社で佐藤さんほど一生懸命働く人はいない。",
+  "why": "No one ～ 比較級 than A で最上級の意味。",
+  "wrong": {
+   "hard": "than の前には比較級が必要。",
+   "hardest": "最上級は than と組まない。",
+   "hardly": "hardly は「ほとんど～ない」。"
+  }
+ },
+ {
+  "id": "HI-K-053",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 6,
+  "card": "HI-14",
+  "type": "空所補充",
+  "stem": "This copy is inferior ( ) the original painting.",
+  "choices": [
+   "under",
+   "than",
+   "to",
+   "of"
+  ],
+  "answer": "to",
+  "ja": "この複製は元の絵より劣っている。",
+  "why": "inferior（より劣った）は to をとる。",
+  "wrong": {
+   "than": "inferior は than をとらない。",
+   "under": "under では比較の相手を表せない。",
+   "of": "of では比較の相手を表せない。"
+  }
+ },
+ {
+  "id": "HI-K-054",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 6,
+  "card": "HI-17",
+  "type": "空所補充",
+  "stem": "Money is no more a guarantee of happiness than a big house ( ).",
+  "choices": [
+   "isn't",
+   "is",
+   "does",
+   "doesn't"
+  ],
+  "answer": "is",
+  "ja": "お金が幸せの保証にならないのは、大きな家が保証にならないのと同じだ。",
+  "why": "no more A than B の後半は肯定の形で書く。be動詞の文なので is。",
+  "wrong": {
+   "isn't": "than の後ろを否定にしない。no more がすでに否定の意味を持つ。",
+   "does": "be動詞の文なので does では受けられない。",
+   "doesn't": "否定にしない。しかも be動詞の文。"
+  }
+ },
+ {
+  "id": "HI-K-055",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 6,
+  "card": "HI-11",
+  "type": "空所補充",
+  "stem": "It is getting ( ) day by day.",
+  "choices": [
+   "warmer and warmer",
+   "warm and warm",
+   "more warm and warm",
+   "warmest and warmest"
+  ],
+  "answer": "warmer and warmer",
+  "ja": "日ごとにますます暖かくなっている。",
+  "why": "比較級 and 比較級 で「ますます～」。warm の比較級は warmer。",
+  "wrong": {
+   "more warm and warm": "warm は -er 型。more は付けない。",
+   "warm and warm": "原級を重ねても「ますます」にならない。",
+   "warmest and warmest": "最上級は重ねない。"
+  }
+ },
+ {
+  "id": "HI-K-056",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 6,
+  "card": "HI-24",
+  "type": "空所補充",
+  "stem": "The players were not ( ) the least tired after the game.",
+  "choices": [
+   "at",
+   "in",
+   "on",
+   "of"
+  ],
+  "answer": "in",
+  "ja": "選手たちは試合の後でも少しも疲れていなかった。",
+  "why": "not in the least で「少しも～ない」。",
+  "wrong": {
+   "at": "not at the least という形はない（at least は「少なくとも」）。",
+   "on": "on は使わない。",
+   "of": "of は使わない。"
+  }
+ },
+ {
+  "id": "HI-K-057",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 6,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "The rent for this apartment is ( ) what I paid last year.",
+  "choices": [
+   "as double",
+   "double",
+   "twice as",
+   "double as"
+  ],
+  "answer": "double",
+  "ja": "このアパートの家賃は去年払った額の2倍だ。",
+  "why": "double は名詞（ここでは what I paid）の前に置いて「～の2倍」を表せる。",
+  "wrong": {
+   "double as": "double の後に as は置かない。",
+   "twice as": "twice as なら後ろに原級と as が必要。",
+   "as double": "倍数の前に as は置かない。"
+  }
+ },
+ {
+  "id": "HI-K-058",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 6,
+  "card": "HI-20",
+  "type": "空所補充",
+  "stem": "Of all the students, Yuki works ( ).",
+  "choices": [
+   "hardest",
+   "most hardly",
+   "hardly",
+   "the hardly"
+  ],
+  "answer": "hardest",
+  "ja": "全生徒の中でユキがいちばん一生懸命勉強する。",
+  "why": "work を修飾する副詞 hard の最上級 hardest。",
+  "wrong": {
+   "hardly": "hardly は「ほとんど～ない」で別の語。",
+   "most hardly": "hardly は別の意味の語。最上級にもならない。",
+   "the hardly": "副詞 hardly に the は付けない。"
+  }
+ },
+ {
+  "id": "HI-K-059",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 6,
+  "card": "HI-02",
+  "type": "空所補充",
+  "stem": "There are ( ) students in this class as in that one.",
+  "choices": [
+   "more",
+   "as much",
+   "as many",
+   "many as"
+  ],
+  "answer": "as many",
+  "ja": "このクラスにはあのクラスと同じ数の生徒がいる。",
+  "why": "後ろに as in that one があるので as many ＋複数名詞＋ as の形。students は数えられる。",
+  "wrong": {
+   "as much": "students は数えられる名詞なので much は使えない。",
+   "many as": "最初の as が欠けていて形にならない。",
+   "more": "more なら後ろは than。as とは組まない。"
+  }
+ },
+ {
+  "id": "HI-K-060",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 6,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "This tower is three times the ( ) of that building.",
+  "choices": [
+   "tall",
+   "highly",
+   "high",
+   "height"
+  ],
+  "answer": "height",
+  "ja": "この塔はあの建物の3倍の高さだ。",
+  "why": "倍数＋the＋名詞＋of の型。the と of の間には名詞 height が入る。",
+  "wrong": {
+   "high": "high は形容詞。the ～ of の間には名詞が必要。",
+   "tall": "tall は形容詞。名詞が必要。",
+   "highly": "highly は副詞。名詞が必要。"
+  }
+ },
+ {
+  "id": "HI-K-061",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 7,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "Light travels about 880,000 times ( ) sound.",
+  "choices": [
+   "faster as",
+   "as faster as",
+   "as fast as",
+   "as fast than"
+  ],
+  "answer": "as fast as",
+  "ja": "光は音の約88万倍の速さで進む。",
+  "why": "倍数＋as ～ as の形。as と as の間は原級。",
+  "wrong": {
+   "faster as": "比較級は than と組む。as とは組まない。",
+   "as fast than": "as ～ as の後半に than は使えない。",
+   "as faster as": "as ～ as の間には原級を入れる。"
+  }
+ },
+ {
+  "id": "HI-K-062",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 7,
+  "card": "HI-11",
+  "type": "空所補充",
+  "stem": "People are becoming ( ) interested in electric cars.",
+  "choices": [
+   "much and much",
+   "many and many",
+   "most and most",
+   "more and more"
+  ],
+  "answer": "more and more",
+  "ja": "人々は電気自動車にますます興味を持つようになっている。",
+  "why": "more 型の語（interested）は more and more ＋原級 で「ますます～」。",
+  "wrong": {
+   "much and much": "much は比較級ではないので重ねても「ますます」にならない。",
+   "most and most": "最上級は重ねない。",
+   "many and many": "原級 many を重ねる形はない。"
+  }
+ },
+ {
+  "id": "HI-K-063",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 7,
+  "card": "HI-09",
+  "type": "空所補充",
+  "stem": "This question is ( ) than that one.",
+  "choices": [
+   "easier",
+   "more easier",
+   "easiest",
+   "more easy"
+  ],
+  "answer": "easier",
+  "ja": "この問題はあの問題よりやさしい。",
+  "why": "than があるので比較級。easy は -y を i に変えて easier。",
+  "wrong": {
+   "more easy": "easy の比較級は easier。more は付けない。",
+   "easiest": "最上級は than と組まない。",
+   "more easier": "more と -er を重ねる二重比較は誤り。"
+  }
+ },
+ {
+  "id": "HI-K-064",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 7,
+  "card": "HI-14",
+  "type": "空所補充",
+  "stem": "Although she is junior ( ) him in the company, she earns more.",
+  "choices": [
+   "from",
+   "at",
+   "than",
+   "to"
+  ],
+  "answer": "to",
+  "ja": "彼女は会社では彼より後輩だが、収入は多い。",
+  "why": "junior（年下の・後輩の）は to をとる。",
+  "wrong": {
+   "than": "junior は than をとらない。",
+   "from": "from では比較の相手を表せない。",
+   "at": "at では比較の相手を表せない。"
+  }
+ },
+ {
+  "id": "HI-K-065",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 7,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "A soccer ball is about ( ) the weight of a tennis ball.",
+  "choices": [
+   "as seven times",
+   "seven times as",
+   "seventh times",
+   "seven times"
+  ],
+  "answer": "seven times",
+  "ja": "サッカーボールはテニスボールの約7倍の重さだ。",
+  "why": "倍数＋the weight of ～ で「～の…倍の重さ」。",
+  "wrong": {
+   "seven times as": "the weight of の型に as は不要。",
+   "as seven times": "倍数の前に as は置かない。",
+   "seventh times": "seventh は「7番目」。seven times とする。"
+  }
+ },
+ {
+  "id": "HI-K-066",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 7,
+  "card": "HI-02",
+  "type": "空所補充",
+  "stem": "This factory uses as ( ) as ten small towns.",
+  "choices": [
+   "many electricity",
+   "electricity much",
+   "much electricity",
+   "many electricities"
+  ],
+  "answer": "much electricity",
+  "ja": "この工場は小さな町10個分と同じくらいの電気を使う。",
+  "why": "electricity は数えられない名詞なので as much electricity as。",
+  "wrong": {
+   "many electricity": "数えられない名詞に many は使えない。",
+   "electricity much": "名詞は much の直後に置く。語順が誤り。",
+   "many electricities": "electricity は複数形にしない。"
+  }
+ },
+ {
+  "id": "HI-K-067",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 7,
+  "card": "HI-22",
+  "type": "空所補充",
+  "stem": "No other student in our class is ( ) than Aya.",
+  "choices": [
+   "as tall",
+   "tall",
+   "taller",
+   "tallest"
+  ],
+  "answer": "taller",
+  "ja": "クラスでアヤより背の高い生徒はいない。",
+  "why": "No other ～ 比較級 than A で最上級の意味。",
+  "wrong": {
+   "tall": "than の前には比較級が必要。",
+   "tallest": "最上級は than と組まない。",
+   "as tall": "as tall なら後ろは as。than とは組まない。"
+  }
+ },
+ {
+  "id": "HI-K-068",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 7,
+  "card": "HI-24",
+  "type": "空所補充",
+  "stem": "He doesn't have the ( ) chance of winning the race.",
+  "choices": [
+   "remoter",
+   "remotely",
+   "remotest",
+   "remote"
+  ],
+  "answer": "remotest",
+  "ja": "彼がレースに勝つ見込みはまったくない。",
+  "why": "not the remotest ＋名詞 で「少しの～もない」。",
+  "wrong": {
+   "remoter": "比較級では否定の強調にならない。",
+   "remote": "原級では否定の強調にならない。",
+   "remotely": "副詞は名詞 chance を修飾できない。"
+  }
+ },
+ {
+  "id": "HI-K-069",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 7,
+  "card": "HI-22",
+  "type": "空所補充",
+  "stem": "Tokyo is larger than ( ) other city in Japan.",
+  "choices": [
+   "some",
+   "all",
+   "any",
+   "no"
+  ],
+  "answer": "any",
+  "ja": "東京は日本の他のどの都市よりも大きい。",
+  "why": "比較級＋than any other ＋単数名詞。",
+  "wrong": {
+   "all": "all other の後は複数名詞になる。",
+   "some": "some other では「他のどれよりも」の意味にならない。",
+   "no": "than no other city では意味が通らない。"
+  }
+ },
+ {
+  "id": "HI-K-070",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 7,
+  "card": "HI-19",
+  "type": "空所補充",
+  "stem": "This is the ( ) building in our town.",
+  "choices": [
+   "tallest",
+   "tall",
+   "most tall",
+   "taller"
+  ],
+  "answer": "tallest",
+  "ja": "これは私たちの町でいちばん高い建物だ。",
+  "why": "in our town（範囲）があり、the があるので最上級。",
+  "wrong": {
+   "taller": "比較級は than か of the two と組む。",
+   "most tall": "tall は -est 型。",
+   "tall": "the と範囲があるので最上級が必要。"
+  }
+ },
+ {
+  "id": "HI-K-071",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 8,
+  "card": "HI-19",
+  "type": "空所補充",
+  "stem": "Lucy is the best singer ( ) the five girls.",
+  "choices": [
+   "at",
+   "of",
+   "from",
+   "in"
+  ],
+  "answer": "of",
+  "ja": "ルーシーは5人の女の子の中でいちばん歌がうまい。",
+  "why": "同類の複数（the five girls）の中で、は of。",
+  "wrong": {
+   "in": "in は場所や集団を表す語（the class など）に使う。",
+   "at": "at では範囲を表せない。",
+   "from": "from では範囲を表せない。"
+  }
+ },
+ {
+  "id": "HI-K-072",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 8,
+  "card": "HI-22",
+  "type": "空所補充",
+  "stem": "No other bird in this forest sings as beautifully ( ) the nightingale.",
+  "choices": [
+   "to",
+   "as",
+   "so",
+   "than"
+  ],
+  "answer": "as",
+  "ja": "この森でナイチンゲールほど美しく鳴く鳥はいない。",
+  "why": "as beautifully の後なので as ～ as の後半の as。",
+  "wrong": {
+   "than": "than は比較級と組む。",
+   "so": "so は as ～ as の後半には使わない。",
+   "to": "to はラテン比較級などで使う。"
+  }
+ },
+ {
+  "id": "HI-K-073",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 8,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "This dictionary is ( ) as that one.",
+  "choices": [
+   "thick one-third as",
+   "as one-third thick",
+   "one-third thick as",
+   "one-third as thick"
+  ],
+  "answer": "one-third as thick",
+  "ja": "この辞書はあの辞書の3分の1の厚さだ。",
+  "why": "分数も倍数と同じく最初の as の前に置く。",
+  "wrong": {
+   "as one-third thick": "分数を as の後ろに置くのは誤り。",
+   "one-third thick as": "最初の as が抜けている。",
+   "thick one-third as": "語順がくずれている。"
+  }
+ },
+ {
+  "id": "HI-K-074",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 8,
+  "card": "HI-03",
+  "type": "空所補充",
+  "stem": "I have never seen as ( ) as this one.",
+  "choices": [
+   "a sunset beautiful",
+   "a beautiful sunset",
+   "beautiful sunset a",
+   "beautiful a sunset"
+  ],
+  "answer": "beautiful a sunset",
+  "ja": "こんなに美しい夕日は見たことがない。",
+  "why": "as の後は「形容詞＋a＋名詞」の語順になる。",
+  "wrong": {
+   "a beautiful sunset": "as の後に a を先に置く語順は誤り。",
+   "beautiful sunset a": "a は名詞の前に置く。",
+   "a sunset beautiful": "形容詞は名詞の後ろに置かない。"
+  }
+ },
+ {
+  "id": "HI-K-075",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 8,
+  "card": "HI-24",
+  "type": "空所補充",
+  "stem": "The ( ) thing he wants is to cause trouble for his friends.",
+  "choices": [
+   "last",
+   "latest",
+   "lastly",
+   "later"
+  ],
+  "answer": "last",
+  "ja": "友だちに迷惑をかけることなど、彼がいちばんしたくないことだ。",
+  "why": "the last thing (that) S want(s) で「最も～したくないこと」。",
+  "wrong": {
+   "latest": "latest は「最新の」。",
+   "lastly": "lastly は「最後に」という副詞で名詞を修飾できない。",
+   "later": "the later thing では意味が通らない。"
+  }
+ },
+ {
+  "id": "HI-K-076",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 8,
+  "card": "HI-14",
+  "type": "空所補充",
+  "stem": "I prefer walking ( ) taking the bus.",
+  "choices": [
+   "from",
+   "than",
+   "to",
+   "with"
+  ],
+  "answer": "to",
+  "ja": "バスに乗るより歩く方が好きだ。",
+  "why": "prefer A to B。A・B はどちらも動名詞でそろっている。",
+  "wrong": {
+   "than": "prefer A to B の形では than は使わない。",
+   "from": "from では比べる相手を表せない。",
+   "with": "with では比べる相手を表せない。"
+  }
+ },
+ {
+  "id": "HI-K-077",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 8,
+  "card": "HI-09",
+  "type": "空所補充",
+  "stem": "Your plan is ( ) than mine.",
+  "choices": [
+   "most practical",
+   "more practicaler",
+   "more practical",
+   "practicaler"
+  ],
+  "answer": "more practical",
+  "ja": "あなたの計画は私の計画より実用的だ。",
+  "why": "practical は長い語なので more practical than。",
+  "wrong": {
+   "practicaler": "長い語に -er は付けない。",
+   "most practical": "最上級は than と組まない。",
+   "more practicaler": "more と -er を重ねるのは誤り。"
+  }
+ },
+ {
+  "id": "HI-K-078",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 8,
+  "card": "HI-22",
+  "type": "空所補充",
+  "stem": "Nothing is ( ) than a good night's sleep before an exam.",
+  "choices": [
+   "as helpful",
+   "most helpful",
+   "more helpful",
+   "helpfuler"
+  ],
+  "answer": "more helpful",
+  "ja": "試験前にはぐっすり眠ることほど役に立つものはない。",
+  "why": "than があるので比較級。helpful は more 型。",
+  "wrong": {
+   "most helpful": "最上級は than と組まない。",
+   "helpfuler": "helpful に -er は付けない。",
+   "as helpful": "as なら後半も as。"
+  }
+ },
+ {
+  "id": "HI-K-079",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 8,
+  "card": "HI-12",
+  "type": "空所補充",
+  "stem": "The ( ) you practice, the better you will play.",
+  "choices": [
+   "much",
+   "more",
+   "many",
+   "most"
+  ],
+  "answer": "more",
+  "ja": "練習すればするほど上手になる。",
+  "why": "The 比較級 ～, the 比較級 … の形。practice much の比較級 more。",
+  "wrong": {
+   "much": "比較級にしなければ構文にならない。",
+   "most": "最上級は使わない。",
+   "many": "原級では構文にならない。"
+  }
+ },
+ {
+  "id": "HI-K-080",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 8,
+  "card": "HI-05",
+  "type": "空所補充",
+  "stem": "This test was not ( ) difficult as the last one.",
+  "choices": [
+   "very",
+   "than",
+   "as",
+   "more"
+  ],
+  "answer": "as",
+  "ja": "このテストは前回ほど難しくなかった。",
+  "why": "後ろに as があるので not as ～ as（…ほど～でない）。",
+  "wrong": {
+   "than": "than は比較級と組む。",
+   "more": "more difficult なら than が必要。",
+   "very": "very では後ろの as とつながらない。"
+  }
+ },
+ {
+  "id": "HI-K-081",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 9,
+  "card": "HI-15",
+  "type": "空所補充",
+  "stem": "My grandfather doesn't use e-mail, ( ) social media.",
+  "choices": [
+   "much more",
+   "still more",
+   "no less",
+   "much less"
+  ],
+  "answer": "much less",
+  "ja": "祖父はメールも使わない。ましてSNSなんて使わない。",
+  "why": "否定文の後で「まして～ない」は much less。",
+  "wrong": {
+   "much more": "much more は肯定文の後で使う。",
+   "still more": "still more も肯定文の後で使う。",
+   "no less": "no less では「まして～ない」の意味にならない。"
+  }
+ },
+ {
+  "id": "HI-K-082",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 9,
+  "card": "HI-24",
+  "type": "空所補充",
+  "stem": "He didn't pay the ( ) attention to my advice.",
+  "choices": [
+   "least",
+   "lesser",
+   "lest",
+   "less"
+  ],
+  "answer": "least",
+  "ja": "彼は私の忠告に少しも注意を払わなかった。",
+  "why": "not the least ＋名詞 で「少しの～もない」。",
+  "wrong": {
+   "less": "比較級では否定の強調にならない。",
+   "lesser": "lesser は「より小さい・劣った」で否定の強調にならない。",
+   "lest": "lest は接続詞。"
+  }
+ },
+ {
+  "id": "HI-K-083",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 9,
+  "card": "HI-03",
+  "type": "空所補充",
+  "stem": "Grandpa tells as ( ) as any professional.",
+  "choices": [
+   "funny story a",
+   "funny a story",
+   "a funny story",
+   "a story funny"
+  ],
+  "answer": "funny a story",
+  "ja": "祖父はどんなプロにも劣らずおもしろい話をする。",
+  "why": "as の後なので「形容詞＋a＋名詞」の語順で as funny a story as。",
+  "wrong": {
+   "a funny story": "as の直後に a を置く語順は誤り。",
+   "funny story a": "a は名詞 story の前に置く。",
+   "a story funny": "形容詞を名詞の後ろに置く語順は誤り。"
+  }
+ },
+ {
+  "id": "HI-K-084",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 9,
+  "card": "HI-19",
+  "type": "空所補充",
+  "stem": "Mr. Kubo is the oldest teacher ( ) our school.",
+  "choices": [
+   "of",
+   "in",
+   "on",
+   "for"
+  ],
+  "answer": "in",
+  "ja": "久保先生は私たちの学校でいちばん年上の先生だ。",
+  "why": "場所・集団（our school）の中で、は in。",
+  "wrong": {
+   "of": "of は同類の複数（all the teachers など）に使う。",
+   "for": "for では範囲を表せない。",
+   "on": "on では範囲を表せない。"
+  }
+ },
+ {
+  "id": "HI-K-085",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 9,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "There were ( ) as many visitors this year as last year.",
+  "choices": [
+   "twin",
+   "two",
+   "second",
+   "twice"
+  ],
+  "answer": "twice",
+  "ja": "今年は去年の2倍の来場者があった。",
+  "why": "「2倍」は twice。as many ～ as の前に置く。",
+  "wrong": {
+   "two": "two だけでは倍数にならない。",
+   "twin": "twin は「双子（の）」。",
+   "second": "second は「2番目の」。"
+  }
+ },
+ {
+  "id": "HI-K-086",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 9,
+  "card": "HI-12",
+  "type": "空所補充",
+  "stem": "The longer the movie went on, the ( ) the children became.",
+  "choices": [
+   "more sleepy",
+   "sleepy",
+   "sleepier",
+   "sleepiest"
+  ],
+  "answer": "sleepier",
+  "ja": "映画が長く続けば続くほど、子どもたちは眠くなった。",
+  "why": "後半も the ＋比較級。sleepy の比較級は sleepier。",
+  "wrong": {
+   "sleepy": "the の後も比較級が必要。",
+   "sleepiest": "最上級は使わない。",
+   "more sleepy": "sleepy は -er 型（sleepier）。"
+  }
+ },
+ {
+  "id": "HI-K-087",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 9,
+  "card": "HI-22",
+  "type": "空所補充",
+  "stem": "Time is more precious than any other ( ).",
+  "choices": [
+   "the thing",
+   "thing",
+   "a thing",
+   "things"
+  ],
+  "answer": "thing",
+  "ja": "時間は他のどんなものよりも貴重だ。",
+  "why": "比較級＋than any other ＋単数名詞。",
+  "wrong": {
+   "things": "any other の後は単数名詞。",
+   "the thing": "any other の後に the は付けない。",
+   "a thing": "any other の後に a は付けない。"
+  }
+ },
+ {
+  "id": "HI-K-088",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 9,
+  "card": "HI-05",
+  "type": "空所補充",
+  "stem": "I can't run as ( ) as I used to.",
+  "choices": [
+   "fast",
+   "fastly",
+   "fastest",
+   "faster"
+  ],
+  "answer": "fast",
+  "ja": "私は以前ほど速く走れない。",
+  "why": "not as ～ as の間は原級。run を修飾する副詞 fast。",
+  "wrong": {
+   "faster": "比較級は as ～ as の間に入らない。",
+   "fastly": "fastly という語はない。fast は形容詞と副詞が同じ形。",
+   "fastest": "最上級は as ～ as の間に入らない。"
+  }
+ },
+ {
+  "id": "HI-K-089",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 9,
+  "card": "HI-09",
+  "type": "空所補充",
+  "stem": "Our teacher looked more ( ) than angry.",
+  "choices": [
+   "sadly",
+   "sad",
+   "sadder",
+   "saddest"
+  ],
+  "answer": "sad",
+  "ja": "先生は怒っているというより悲しそうに見えた。",
+  "why": "同じ人の2つの性質を比べるときは more ＋原級＋ than ＋原級。",
+  "wrong": {
+   "sadder": "同じ人の性質比較では -er 形は使わない。more とも重なる。",
+   "saddest": "最上級は使えない。",
+   "sadly": "look の補語には形容詞が必要。"
+  }
+ },
+ {
+  "id": "HI-K-090",
+  "unit": "比較",
+  "level": "基礎",
+  "set": 9,
+  "card": "HI-22",
+  "type": "空所補充",
+  "stem": "No ( ) in the world is as large as the Pacific.",
+  "choices": [
+   "other oceans",
+   "other ocean",
+   "another ocean",
+   "others ocean"
+  ],
+  "answer": "other ocean",
+  "ja": "世界で太平洋ほど大きな海はない。",
+  "why": "No other ＋単数名詞。太平洋も世界の海の1つなので other が必要。",
+  "wrong": {
+   "other oceans": "No other の後は単数名詞。",
+   "another ocean": "No another という形はない。",
+   "others ocean": "others は名詞の前に置けない。"
+  }
+ },
+ {
+  "id": "HI-H-001",
+  "unit": "比較",
+  "level": "標準",
+  "set": 1,
+  "card": "HI-11",
+  "type": "空所補充",
+  "stem": "His health went from ( ) to worse after he lost his job.",
+  "choices": [
+   "worse",
+   "worst",
+   "bad",
+   "badly"
+  ],
+  "answer": "bad",
+  "ja": "仕事を失ってから、彼の健康はますます悪くなった。",
+  "why": "from bad to worse で「ますます悪く」。",
+  "wrong": {
+   "worse": "from worse to worse という形はない。",
+   "worst": "最上級は使わない。",
+   "badly": "副詞 badly では決まった形にならない。"
+  }
+ },
+ {
+  "id": "HI-H-002",
+  "unit": "比較",
+  "level": "標準",
+  "set": 1,
+  "card": "HI-07",
+  "type": "空所補充",
+  "stem": "The rookie hit three home runs in as ( ) games.",
+  "choices": [
+   "much",
+   "many",
+   "few",
+   "more"
+  ],
+  "answer": "many",
+  "ja": "その新人は3試合で3本のホームランを打った。",
+  "why": "数詞＋名詞＋ in as many ＋名詞 で「同じ数の～で」。",
+  "wrong": {
+   "much": "games は数えられる名詞なので much は使えない。",
+   "more": "as more という形はない。",
+   "few": "as few では「同じ数」の意味にならない。"
+  }
+ },
+ {
+  "id": "HI-H-003",
+  "unit": "比較",
+  "level": "標準",
+  "set": 1,
+  "card": "HI-05",
+  "type": "空所補充",
+  "stem": "The movie wasn't ( ) exciting as I had hoped.",
+  "choices": [
+   "so",
+   "too",
+   "very",
+   "such"
+  ],
+  "answer": "so",
+  "ja": "その映画は期待していたほどわくわくするものではなかった。",
+  "why": "not so ～ as で「…ほど～でない」。",
+  "wrong": {
+   "such": "such は名詞を伴う。such exciting as の形はない。",
+   "too": "too では後ろの as とつながらない。",
+   "very": "very では後ろの as とつながらない。"
+  }
+ },
+ {
+  "id": "HI-H-004",
+  "unit": "比較",
+  "level": "標準",
+  "set": 1,
+  "card": "HI-22",
+  "type": "空所補充",
+  "stem": "No other ( ) in the class speaks English as well as Mika.",
+  "choices": [
+   "the student",
+   "a student",
+   "students",
+   "student"
+  ],
+  "answer": "student",
+  "ja": "クラスでミカほど上手に英語を話す生徒はいない。",
+  "why": "No other ＋単数名詞。",
+  "wrong": {
+   "students": "No other の後は単数名詞。動詞も speaks と単数。",
+   "a student": "No other の後に a は置けない。",
+   "the student": "No other の後に the は置けない。"
+  }
+ },
+ {
+  "id": "HI-H-005",
+  "unit": "比較",
+  "level": "標準",
+  "set": 1,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "The bus ride took twice ( ) the train ride.",
+  "choices": [
+   "as longer as",
+   "as long as",
+   "the long of",
+   "longer than as"
+  ],
+  "answer": "as long as",
+  "ja": "バスでの移動は電車の2倍の時間がかかった。",
+  "why": "倍数＋as long as で「～の…倍の時間」。",
+  "wrong": {
+   "as longer as": "as ～ as の間は原級。",
+   "longer than as": "比較級と as を混ぜた形は誤り。",
+   "the long of": "the ～ of の間には名詞が入る。long は形容詞。"
+  }
+ },
+ {
+  "id": "HI-H-006",
+  "unit": "比較",
+  "level": "標準",
+  "set": 1,
+  "card": "HI-21",
+  "type": "空所補充",
+  "stem": "This bike is ( ) better than my old one.",
+  "choices": [
+   "so",
+   "very",
+   "more",
+   "much"
+  ],
+  "answer": "much",
+  "ja": "この自転車は前の自転車よりずっといい。",
+  "why": "比較級を強めるのは much。",
+  "wrong": {
+   "very": "very は比較級を強められない。",
+   "more": "more better は二重比較。",
+   "so": "so は比較級を強めない。"
+  }
+ },
+ {
+  "id": "HI-H-007",
+  "unit": "比較",
+  "level": "標準",
+  "set": 1,
+  "card": "HI-15",
+  "type": "空所補充",
+  "stem": "He can hardly ride a bicycle, ( ) drive a car.",
+  "choices": [
+   "still more",
+   "much more",
+   "no less",
+   "still less"
+  ],
+  "answer": "still less",
+  "ja": "彼は自転車にもほとんど乗れない。まして車の運転などできない。",
+  "why": "hardly は否定語。否定の後の「まして～ない」は still less。",
+  "wrong": {
+   "still more": "still more は肯定文の後で使う。",
+   "much more": "much more は肯定文の後で使う。",
+   "no less": "no less では「まして～ない」の意味にならない。"
+  }
+ },
+ {
+  "id": "HI-H-008",
+  "unit": "比較",
+  "level": "標準",
+  "set": 1,
+  "card": "HI-17",
+  "type": "空所補充",
+  "stem": "Jim is not a child any ( ) than you are.",
+  "choices": [
+   "less",
+   "more",
+   "longer",
+   "much"
+  ],
+  "answer": "more",
+  "ja": "あなたが子どもでないのと同様に、ジムも子どもではない。",
+  "why": "not ～ any more than … で「…でないのと同様に～でない」。",
+  "wrong": {
+   "less": "any less では意味が逆になる。",
+   "longer": "any longer than では比較の構文にならない。",
+   "much": "any much という形はない。"
+  }
+ },
+ {
+  "id": "HI-H-009",
+  "unit": "比較",
+  "level": "標準",
+  "set": 1,
+  "card": "HI-24",
+  "type": "空所補充",
+  "stem": "He is the last man ( ) such a thing.",
+  "choices": [
+   "does",
+   "done",
+   "doing",
+   "to do"
+  ],
+  "answer": "to do",
+  "ja": "彼は決してそんなことをする男ではない。",
+  "why": "the last man to do で「最も～しそうにない人」。",
+  "wrong": {
+   "doing": "the last man の後は to 不定詞。",
+   "done": "過去分詞では意味が通らない。",
+   "does": "動詞の現在形は名詞の後に直接つなげない。"
+  }
+ },
+ {
+  "id": "HI-H-010",
+  "unit": "比較",
+  "level": "標準",
+  "set": 1,
+  "card": "HI-01",
+  "type": "空所補充",
+  "stem": "The rent in this area is as ( ) as in the city center.",
+  "choices": [
+   "high",
+   "tall",
+   "many",
+   "highly"
+  ],
+  "answer": "high",
+  "ja": "この地域の家賃は都心と同じくらい高い。",
+  "why": "rent（家賃）の高さは high で表す。be動詞の補語なので形容詞。",
+  "wrong": {
+   "highly": "副詞は be動詞の補語にならない。",
+   "tall": "tall は背や建物の高さに使う。",
+   "many": "家賃は数ではないので many は使えない。"
+  }
+ },
+ {
+  "id": "HI-H-011",
+  "unit": "比較",
+  "level": "標準",
+  "set": 2,
+  "card": "HI-05",
+  "type": "空所補充",
+  "stem": "Life in the countryside is not as ( ) as it seems.",
+  "choices": [
+   "easily",
+   "ease",
+   "easier",
+   "easy"
+  ],
+  "answer": "easy",
+  "ja": "田舎の生活は見かけほど楽ではない。",
+  "why": "be動詞の補語なので形容詞。as ～ as の間は原級。",
+  "wrong": {
+   "easily": "副詞は be動詞の補語にならない。",
+   "easier": "比較級は as ～ as の間に入らない。",
+   "ease": "名詞 ease は「～ほど楽」の意味にならない。"
+  }
+ },
+ {
+  "id": "HI-H-012",
+  "unit": "比較",
+  "level": "標準",
+  "set": 2,
+  "card": "HI-22",
+  "type": "空所補充",
+  "stem": "Nothing is ( ) than losing a close friend.",
+  "choices": [
+   "more bad",
+   "worse",
+   "bad",
+   "worst"
+  ],
+  "answer": "worse",
+  "ja": "親しい友人を失うことほどつらいことはない。",
+  "why": "Nothing is 比較級 than A。bad の比較級は worse。",
+  "wrong": {
+   "bad": "than の前には比較級が必要。",
+   "worst": "最上級は than と組まない。",
+   "more bad": "bad の比較級は worse。"
+  }
+ },
+ {
+  "id": "HI-H-013",
+  "unit": "比較",
+  "level": "標準",
+  "set": 2,
+  "card": "HI-21",
+  "type": "空所補充",
+  "stem": "This is by ( ) the most useful app on my phone.",
+  "choices": [
+   "very",
+   "so",
+   "much",
+   "far"
+  ],
+  "answer": "far",
+  "ja": "これは私の携帯でずば抜けて役に立つアプリだ。",
+  "why": "by far the ＋最上級 で「ずば抜けて～」。",
+  "wrong": {
+   "much": "by much という形はない。",
+   "very": "by very という形はない。",
+   "so": "by so という形はない。"
+  }
+ },
+ {
+  "id": "HI-H-014",
+  "unit": "比較",
+  "level": "標準",
+  "set": 2,
+  "card": "HI-17",
+  "type": "空所補充",
+  "stem": "The story is no less interesting ( ) the movie.",
+  "choices": [
+   "to",
+   "as",
+   "from",
+   "than"
+  ],
+  "answer": "than",
+  "ja": "その原作は映画に劣らずおもしろい。",
+  "why": "no less ＋原級＋ than ～ で「～に劣らず…」。",
+  "wrong": {
+   "as": "less は比較級なので as とは組まない。",
+   "to": "to はラテン比較級で使う。",
+   "from": "from では比較の相手を表せない。"
+  }
+ },
+ {
+  "id": "HI-H-015",
+  "unit": "比較",
+  "level": "標準",
+  "set": 2,
+  "card": "HI-07",
+  "type": "空所補充",
+  "stem": "The guards stood without moving, like so many ( ).",
+  "choices": [
+   "the statue",
+   "a statue",
+   "statue",
+   "statues"
+  ],
+  "answer": "statues",
+  "ja": "警備員たちはまるで像のように動かずに立っていた。",
+  "why": "like so many の後は複数名詞。",
+  "wrong": {
+   "statue": "so many の後は複数名詞。",
+   "a statue": "so many の後に a は置けない。",
+   "the statue": "so many の後に the は置けない。"
+  }
+ },
+ {
+  "id": "HI-H-016",
+  "unit": "比較",
+  "level": "標準",
+  "set": 2,
+  "card": "HI-25",
+  "type": "空所補充",
+  "stem": "Sara made the ( ) of her year in Canada and became fluent in English.",
+  "choices": [
+   "most",
+   "more",
+   "many",
+   "much"
+  ],
+  "answer": "most",
+  "ja": "サラはカナダでの1年を最大限に生かし、英語が流ちょうになった。",
+  "why": "よい機会を最大限に生かすのは make the most of。",
+  "wrong": {
+   "more": "make the more of という形はない。",
+   "much": "make the much of という形はない。",
+   "many": "make the many of という形はない。"
+  }
+ },
+ {
+  "id": "HI-H-017",
+  "unit": "比較",
+  "level": "標準",
+  "set": 2,
+  "card": "HI-15",
+  "type": "空所補充",
+  "stem": "I have never been to Hokkaido, ( ) Okinawa.",
+  "choices": [
+   "many less",
+   "no less",
+   "much more",
+   "much less"
+  ],
+  "answer": "much less",
+  "ja": "北海道にも行ったことがない。まして沖縄なんて行ったことがない。",
+  "why": "never は否定語。否定の後は much less。",
+  "wrong": {
+   "much more": "much more は肯定文の後で使う。",
+   "no less": "no less では意味が通らない。",
+   "many less": "many less という形はない。"
+  }
+ },
+ {
+  "id": "HI-H-018",
+  "unit": "比較",
+  "level": "標準",
+  "set": 2,
+  "card": "HI-03",
+  "type": "空所補充",
+  "stem": "It was too ( ) to miss.",
+  "choices": [
+   "a good chance",
+   "good chance a",
+   "a chance good",
+   "good a chance"
+  ],
+  "answer": "good a chance",
+  "ja": "それは見逃すにはあまりに惜しいチャンスだった。",
+  "why": "too の後は「形容詞＋a＋名詞」の語順（too good a chance）。",
+  "wrong": {
+   "a good chance": "too の直後に a を置くのは誤り。",
+   "good chance a": "a は名詞の前に置く。",
+   "a chance good": "形容詞は名詞の後ろに置かない。"
+  }
+ },
+ {
+  "id": "HI-H-019",
+  "unit": "比較",
+  "level": "標準",
+  "set": 2,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "Sales this year are ( ) last year's.",
+  "choices": [
+   "twice as",
+   "as double",
+   "double",
+   "double as"
+  ],
+  "answer": "double",
+  "ja": "今年の売り上げは昨年の2倍だ。",
+  "why": "double ＋名詞（last year's）で「～の2倍」。",
+  "wrong": {
+   "as double": "倍数の前に as は置かない。",
+   "twice as": "twice as なら後ろに原級と as が必要。",
+   "double as": "double の後に as は置かない。"
+  }
+ },
+ {
+  "id": "HI-H-020",
+  "unit": "比較",
+  "level": "標準",
+  "set": 2,
+  "card": "HI-11",
+  "type": "空所補充",
+  "stem": "As winter came, the days became ( ).",
+  "choices": [
+   "shorter and shorter",
+   "shortest and shortest",
+   "short and short",
+   "more short and short"
+  ],
+  "answer": "shorter and shorter",
+  "ja": "冬が近づくにつれ、日がますます短くなった。",
+  "why": "比較級 and 比較級 で「ますます～」。",
+  "wrong": {
+   "short and short": "原級を重ねても「ますます」にならない。",
+   "more short and short": "short は -er 型。",
+   "shortest and shortest": "最上級は重ねない。"
+  }
+ },
+ {
+  "id": "HI-H-021",
+  "unit": "比較",
+  "level": "標準",
+  "set": 3,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "Last winter we spent ( ) on heating as we did this winter.",
+  "choices": [
+   "three time as much",
+   "three times as many",
+   "three times as much",
+   "as much three times"
+  ],
+  "answer": "three times as much",
+  "ja": "昨年の冬は今年の冬の3倍の暖房費を使った。",
+  "why": "お金の量なので much。倍数は as の前。",
+  "wrong": {
+   "three times as many": "お金の量には many は使えない。",
+   "as much three times": "倍数は as の前に置く。",
+   "three time as much": "time は複数形 times にする。"
+  }
+ },
+ {
+  "id": "HI-H-022",
+  "unit": "比較",
+  "level": "標準",
+  "set": 3,
+  "card": "HI-22",
+  "type": "空所補充",
+  "stem": "There is nothing ( ) than cold water on a hot day.",
+  "choices": [
+   "better",
+   "well",
+   "good",
+   "best"
+  ],
+  "answer": "better",
+  "ja": "暑い日には冷たい水ほどいいものはない。",
+  "why": "nothing ＋比較級＋ than で最上級の意味。good の比較級 better。",
+  "wrong": {
+   "best": "最上級は than と組まない。",
+   "good": "than の前には比較級が必要。",
+   "well": "原級で、しかも副詞なので合わない。"
+  }
+ },
+ {
+  "id": "HI-H-023",
+  "unit": "比較",
+  "level": "標準",
+  "set": 3,
+  "card": "HI-16",
+  "type": "空所補充",
+  "stem": "The repair bill came to ( ) than 80,000 yen — far more than we expected.",
+  "choices": [
+   "not much",
+   "no more",
+   "no less",
+   "no fewer"
+  ],
+  "answer": "no less",
+  "ja": "修理代は8万円にもなった。予想よりはるかに高かった。",
+  "why": "「予想よりはるかに高い」から多いと感じている。金額には no less than（＝as much as）。",
+  "wrong": {
+   "no more": "no more than は「たった～しか」で、後半と合わない。",
+   "no fewer": "金額には fewer を使わない。",
+   "not much": "not much than という形はない。"
+  }
+ },
+ {
+  "id": "HI-H-024",
+  "unit": "比較",
+  "level": "標準",
+  "set": 3,
+  "card": "HI-03",
+  "type": "空所補充",
+  "stem": "How ( ) do you need for the party?",
+  "choices": [
+   "a big room",
+   "big a room",
+   "big room a",
+   "a room big"
+  ],
+  "answer": "big a room",
+  "ja": "パーティーにはどのくらいの広さの部屋が必要ですか。",
+  "why": "how の後は「形容詞＋a＋名詞」の語順（how big a room）。",
+  "wrong": {
+   "a big room": "how の直後に a を置くのは誤り。",
+   "big room a": "a は名詞の前に置く。",
+   "a room big": "形容詞は名詞の後ろに置かない。"
+  }
+ },
+ {
+  "id": "HI-H-025",
+  "unit": "比較",
+  "level": "標準",
+  "set": 3,
+  "card": "HI-12",
+  "type": "空所補充",
+  "stem": "The ( ) I learned about the problem, the more worried I became.",
+  "choices": [
+   "more",
+   "much",
+   "many",
+   "most"
+  ],
+  "answer": "more",
+  "ja": "その問題について知れば知るほど不安になった。",
+  "why": "The 比較級 ～, the 比較級 … の形。learn much の比較級 more。",
+  "wrong": {
+   "much": "比較級にしないと構文にならない。",
+   "most": "最上級は使わない。",
+   "many": "原級では構文にならない。"
+  }
+ },
+ {
+  "id": "HI-H-026",
+  "unit": "比較",
+  "level": "標準",
+  "set": 3,
+  "card": "HI-18",
+  "type": "空所補充",
+  "stem": "Mika knows better ( ) to tell her secret to Ken, who can't keep his mouth shut.",
+  "choices": [
+   "than",
+   "to",
+   "as",
+   "for"
+  ],
+  "answer": "than",
+  "ja": "ミカは、口の軽いケンに秘密を話すほどばかではない。",
+  "why": "know better than to do で「～するほどばかではない」。",
+  "wrong": {
+   "as": "better は比較級なので as とは組まない。",
+   "to": "to を重ねる形はない。",
+   "for": "for では構文にならない。"
+  }
+ },
+ {
+  "id": "HI-H-027",
+  "unit": "比較",
+  "level": "標準",
+  "set": 3,
+  "card": "HI-21",
+  "type": "空所補充",
+  "stem": "You're the ( ) first person I've told about this.",
+  "choices": [
+   "so",
+   "very",
+   "much",
+   "far"
+  ],
+  "answer": "very",
+  "ja": "このことを話したのは、本当にあなたが最初だ。",
+  "why": "the very ＋最上級（first など）で強める。",
+  "wrong": {
+   "much": "much で強めるときは much the ～ の語順。",
+   "far": "far で強めるなら by far the ～ の形。",
+   "so": "so は最上級を強めない。"
+  }
+ },
+ {
+  "id": "HI-H-028",
+  "unit": "比較",
+  "level": "標準",
+  "set": 3,
+  "card": "HI-25",
+  "type": "空所補充",
+  "stem": "Stuck at the airport for hours, the passengers made the ( ) of a bad situation.",
+  "choices": [
+   "best",
+   "good",
+   "well",
+   "better"
+  ],
+  "answer": "best",
+  "ja": "何時間も空港で足止めされた乗客たちは、悪い状況の中でなんとかうまくやった。",
+  "why": "不利な条件でなんとかうまくやるのは make the best of。",
+  "wrong": {
+   "better": "make the better of という形はない。",
+   "good": "make the good of という形はない。",
+   "well": "make the well of という形はない。"
+  }
+ },
+ {
+  "id": "HI-H-029",
+  "unit": "比較",
+  "level": "標準",
+  "set": 3,
+  "card": "HI-08",
+  "type": "空所補充",
+  "stem": "Please come home as early as ( ).",
+  "choices": [
+   "possibly",
+   "you possible",
+   "able",
+   "possible"
+  ],
+  "answer": "possible",
+  "ja": "できるだけ早く帰ってきてください。",
+  "why": "as ～ as possible で「できるだけ～」。",
+  "wrong": {
+   "you possible": "possible の前に主語は置かない。",
+   "possibly": "副詞 possibly ではこの形にならない。",
+   "able": "as early as able という形はない。"
+  }
+ },
+ {
+  "id": "HI-H-030",
+  "unit": "比較",
+  "level": "標準",
+  "set": 3,
+  "card": "HI-06",
+  "type": "空所補充",
+  "stem": "The problem is not ( ) a lack of money as a lack of time.",
+  "choices": [
+   "very much",
+   "so much",
+   "so many",
+   "as many"
+  ],
+  "answer": "so much",
+  "ja": "問題はお金の不足というより、むしろ時間の不足だ。",
+  "why": "not so much A as B で「AというよりむしろB」。",
+  "wrong": {
+   "so many": "so many では構文にならない。",
+   "as many": "as many では構文にならない。",
+   "very much": "not very much A as B という形はない。"
+  }
+ },
+ {
+  "id": "HI-H-031",
+  "unit": "比較",
+  "level": "標準",
+  "set": 4,
+  "card": "HI-22",
+  "type": "空所補充",
+  "stem": "The cheetah runs faster than ( ) land animal.",
+  "choices": [
+   "any other",
+   "every",
+   "all other",
+   "any"
+  ],
+  "answer": "any other",
+  "ja": "チーターは他のどんな陸上動物よりも速く走る。",
+  "why": "チーターも陸上動物の1つなので any other が必要。",
+  "wrong": {
+   "any": "any だとチーター自身も含まれ、「自分より速い」ことになってしまう。",
+   "all other": "all other の後は複数名詞。",
+   "every": "than every では最上級の意味の決まった形にならない。"
+  }
+ },
+ {
+  "id": "HI-H-032",
+  "unit": "比較",
+  "level": "標準",
+  "set": 4,
+  "card": "HI-12",
+  "type": "空所補充",
+  "stem": "The more you smile, the ( ) people around you will feel.",
+  "choices": [
+   "comfortabler",
+   "most comfortable",
+   "more comfortable",
+   "much comfortable"
+  ],
+  "answer": "more comfortable",
+  "ja": "あなたが笑顔でいればいるほど、周りの人は居心地よく感じる。",
+  "why": "後半も the ＋比較級。comfortable は more 型。",
+  "wrong": {
+   "most comfortable": "最上級は使わない。",
+   "comfortabler": "comfortable に -er は付けない。",
+   "much comfortable": "比較級にしないと構文にならない。"
+  }
+ },
+ {
+  "id": "HI-H-033",
+  "unit": "比較",
+  "level": "標準",
+  "set": 4,
+  "card": "HI-25",
+  "type": "空所補充",
+  "stem": "I'm not at my ( ) in the morning, so let's meet after lunch.",
+  "choices": [
+   "best",
+   "better",
+   "most",
+   "good"
+  ],
+  "answer": "best",
+  "ja": "私は朝は調子がよくないので、昼食の後に会いましょう。",
+  "why": "at one's best で「最もよい状態で」。",
+  "wrong": {
+   "better": "at my better という形はない。",
+   "good": "at my good という形はない。",
+   "most": "at my most だけでは意味をなさない。"
+  }
+ },
+ {
+  "id": "HI-H-034",
+  "unit": "比較",
+  "level": "標準",
+  "set": 4,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "The new tunnel is only one-fourth ( ) the old one.",
+  "choices": [
+   "as long of",
+   "the long of",
+   "as length as",
+   "the length of"
+  ],
+  "answer": "the length of",
+  "ja": "新しいトンネルは古いトンネルの4分の1の長さしかない。",
+  "why": "分数＋the length of ～ で「～の…分の1の長さ」。",
+  "wrong": {
+   "as long of": "as ～ as と the ～ of の型が混ざっている。",
+   "the long of": "the ～ of の間には名詞 length が入る。",
+   "as length as": "as ～ as の間には形容詞 long が入る。"
+  }
+ },
+ {
+  "id": "HI-H-035",
+  "unit": "比較",
+  "level": "標準",
+  "set": 4,
+  "card": "HI-08",
+  "type": "空所補充",
+  "stem": "I'll collect as ( ) as I can.",
+  "choices": [
+   "many informations",
+   "much informations",
+   "much information",
+   "many information"
+  ],
+  "answer": "much information",
+  "ja": "できるだけ多くの情報を集めます。",
+  "why": "information は数えられない名詞なので much を使い、複数形にしない。",
+  "wrong": {
+   "many informations": "information は数えられないので many も複数形も使えない。",
+   "many information": "数えられない名詞に many は使えない。",
+   "much informations": "information は複数形にしない。"
+  }
+ },
+ {
+  "id": "HI-H-036",
+  "unit": "比較",
+  "level": "標準",
+  "set": 4,
+  "card": "HI-03",
+  "type": "空所補充",
+  "stem": "She is not so ( ) as people think.",
+  "choices": [
+   "a poor player",
+   "poor player a",
+   "poor a player",
+   "such a poor player"
+  ],
+  "answer": "poor a player",
+  "ja": "彼女は人が思うほど下手な選手ではない。",
+  "why": "so の後は「形容詞＋a＋名詞」の語順（so poor a player）。",
+  "wrong": {
+   "a poor player": "so の直後に a を置くのは誤り。",
+   "poor player a": "a は名詞の前に置く。",
+   "such a poor player": "so の後に such は続けられない。"
+  }
+ },
+ {
+  "id": "HI-H-037",
+  "unit": "比較",
+  "level": "標準",
+  "set": 4,
+  "card": "HI-06",
+  "type": "空所補充",
+  "stem": "Success depends not so much on talent ( ) on effort.",
+  "choices": [
+   "so",
+   "but",
+   "as",
+   "than"
+  ],
+  "answer": "as",
+  "ja": "成功は才能よりむしろ努力によって決まる。",
+  "why": "not so much A as B。A・B はどちらも on ＋名詞でそろっている。",
+  "wrong": {
+   "than": "not so much は than と組まない。",
+   "but": "not A but B と混同している。so much があるので as。",
+   "so": "so では構文にならない。"
+  }
+ },
+ {
+  "id": "HI-H-038",
+  "unit": "比較",
+  "level": "標準",
+  "set": 4,
+  "card": "HI-18",
+  "type": "空所補充",
+  "stem": "A careful driver knows better than ( ) while texting.",
+  "choices": [
+   "drove",
+   "to drive",
+   "driving",
+   "drive"
+  ],
+  "answer": "to drive",
+  "ja": "慎重なドライバーは、メールを打ちながら運転するほど愚かではない。",
+  "why": "know better than の後は to ＋動詞の原形。",
+  "wrong": {
+   "driving": "than の後に -ing は使わない。",
+   "drive": "than の後は to 不定詞。",
+   "drove": "過去形は使わない。"
+  }
+ },
+ {
+  "id": "HI-H-039",
+  "unit": "比較",
+  "level": "標準",
+  "set": 4,
+  "card": "HI-17",
+  "type": "空所補充",
+  "stem": "I am no more a genius than you ( ).",
+  "choices": [
+   "don't",
+   "do",
+   "are",
+   "aren't"
+  ],
+  "answer": "are",
+  "ja": "あなたが天才でないのと同様に、私も天才ではない。",
+  "why": "no more A than B の後半は肯定の形。be動詞の文なので are。",
+  "wrong": {
+   "aren't": "than の後は否定にしない。",
+   "do": "be動詞の文なので do では受けられない。",
+   "don't": "否定にしない。しかも be動詞の文。"
+  }
+ },
+ {
+  "id": "HI-H-040",
+  "unit": "比較",
+  "level": "標準",
+  "set": 4,
+  "card": "HI-21",
+  "type": "空所補充",
+  "stem": "The box is much ( ) heavy for a child to carry.",
+  "choices": [
+   "too",
+   "more",
+   "very",
+   "so"
+  ],
+  "answer": "too",
+  "ja": "その箱は子どもが運ぶにはあまりにも重すぎる。",
+  "why": "much too ＋原級 で too を強める。後ろの for ～ to do と組む。",
+  "wrong": {
+   "very": "much very という形はない。",
+   "more": "heavy の比較級は heavier で more heavy とはせず、for ～ to do ともつながらない。",
+   "so": "much so heavy という形はない。"
+  }
+ },
+ {
+  "id": "HI-H-041",
+  "unit": "比較",
+  "level": "標準",
+  "set": 5,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "This year's festival attracted twice as ( ) volunteers as last year's.",
+  "choices": [
+   "more",
+   "most",
+   "many",
+   "much"
+  ],
+  "answer": "many",
+  "ja": "今年の祭りには昨年の2倍のボランティアが集まった。",
+  "why": "volunteers は数えられるので twice as many ＋複数名詞＋ as。",
+  "wrong": {
+   "much": "volunteers は数えられる名詞なので much は使えない。",
+   "more": "比較級は as ～ as の間に入らない。",
+   "most": "最上級は as ～ as の間に入らない。"
+  }
+ },
+ {
+  "id": "HI-H-042",
+  "unit": "比較",
+  "level": "標準",
+  "set": 5,
+  "card": "HI-09",
+  "type": "空所補充",
+  "stem": "After he fell off the bike, the boy was more ( ) than hurt.",
+  "choices": [
+   "surprising",
+   "surprised",
+   "more surprised",
+   "surpriseder"
+  ],
+  "answer": "surprised",
+  "ja": "自転車から落ちた少年は、けがをしたというより驚いていた。",
+  "why": "同じ人の2つの状態を比べるので more ＋原級＋ than ＋原級。人の気持ちなので surprised。",
+  "wrong": {
+   "surpriseder": "そのような形はない。",
+   "more surprised": "more を重ねる二重比較は誤り。",
+   "surprising": "surprising は「（人を）驚かせる」。少年の気持ちには surprised。"
+  }
+ },
+ {
+  "id": "HI-H-043",
+  "unit": "比較",
+  "level": "標準",
+  "set": 5,
+  "card": "HI-13",
+  "type": "空所補充",
+  "stem": "The town is all the more attractive ( ) its old wooden houses.",
+  "choices": [
+   "on",
+   "at",
+   "to",
+   "for"
+  ],
+  "answer": "for",
+  "ja": "古い木造家屋があるので、その町はいっそう魅力的だ。",
+  "why": "all the ＋比較級＋ for ＋名詞 で「～のためにいっそう」。",
+  "wrong": {
+   "to": "to では理由を表せない。",
+   "at": "at では理由を表せない。",
+   "on": "on では理由を表せない。"
+  }
+ },
+ {
+  "id": "HI-H-044",
+  "unit": "比較",
+  "level": "標準",
+  "set": 5,
+  "card": "HI-25",
+  "type": "空所補充",
+  "stem": "The bridge, to the best of my ( ), was built in 1920.",
+  "choices": [
+   "knowledge",
+   "knowing",
+   "know",
+   "known"
+  ],
+  "answer": "knowledge",
+  "ja": "その橋は、私の知る限り1920年に造られた。",
+  "why": "to the best of my knowledge で「私の知る限り」。my の後は名詞。",
+  "wrong": {
+   "know": "動詞の原形は my の後に置けない。",
+   "known": "過去分詞は my の後に置けない。",
+   "knowing": "決まった形は knowledge。"
+  }
+ },
+ {
+  "id": "HI-H-045",
+  "unit": "比較",
+  "level": "標準",
+  "set": 5,
+  "card": "HI-21",
+  "type": "空所補充",
+  "stem": "This summer was ( ) hotter than last summer.",
+  "choices": [
+   "too",
+   "so",
+   "very",
+   "a lot"
+  ],
+  "answer": "a lot",
+  "ja": "今年の夏は去年の夏よりずっと暑かった。",
+  "why": "a lot ＋比較級 で比較級を強める。",
+  "wrong": {
+   "very": "very は比較級を強められない。",
+   "so": "so は比較級を強めない。",
+   "too": "too は比較級を強めない。"
+  }
+ },
+ {
+  "id": "HI-H-046",
+  "unit": "比較",
+  "level": "標準",
+  "set": 5,
+  "card": "HI-18",
+  "type": "空所補充",
+  "stem": "We should have known ( ) than to go hiking without a map.",
+  "choices": [
+   "more",
+   "best",
+   "better",
+   "well"
+  ],
+  "answer": "better",
+  "ja": "地図なしでハイキングに行くべきではないと分かっているべきだった。",
+  "why": "should have known better than to do で「～しないだけの分別があるべきだった」。",
+  "wrong": {
+   "more": "know more than to という形はない。",
+   "best": "最上級は than と組まない。",
+   "well": "well は than と組まない。"
+  }
+ },
+ {
+  "id": "HI-H-047",
+  "unit": "比較",
+  "level": "標準",
+  "set": 5,
+  "card": "HI-17",
+  "type": "空所補充",
+  "stem": "He can no more speak French than he can ( ) to the moon.",
+  "choices": [
+   "flew",
+   "not fly",
+   "fly",
+   "flying"
+  ],
+  "answer": "fly",
+  "ja": "彼がフランス語を話せないのは、月まで飛べないのと同じだ。",
+  "why": "後半は肯定の形で can の後なので原形。",
+  "wrong": {
+   "not fly": "than の後ろに not を入れない。",
+   "flying": "can の後は原形。",
+   "flew": "can の後は原形。"
+  }
+ },
+ {
+  "id": "HI-H-048",
+  "unit": "比較",
+  "level": "標準",
+  "set": 5,
+  "card": "HI-06",
+  "type": "空所補充",
+  "stem": "The cat didn't so much as ( ) when the doorbell rang.",
+  "choices": [
+   "move",
+   "moved",
+   "moving",
+   "to move"
+  ],
+  "answer": "move",
+  "ja": "玄関のベルが鳴っても、猫は動きさえしなかった。",
+  "why": "not so much as do で「～さえしない」。didn't の後なので原形。",
+  "wrong": {
+   "moving": "didn't の後に -ing は置けない。",
+   "to move": "so much as の後に to は不要。",
+   "moved": "didn't の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "HI-H-049",
+  "unit": "比較",
+  "level": "標準",
+  "set": 5,
+  "card": "HI-23",
+  "type": "空所補充",
+  "stem": "Of all the cities I have ( ) visited, Kyoto is my favorite.",
+  "choices": [
+   "ever",
+   "yet",
+   "already",
+   "never"
+  ],
+  "answer": "ever",
+  "ja": "今までに訪れたすべての都市の中で、京都がいちばん好きだ。",
+  "why": "「今までに～した中で」は have ever p.p.。",
+  "wrong": {
+   "never": "never だと「訪れたことがない都市」となり意味が通らない。",
+   "yet": "yet はこの位置で使わない。",
+   "already": "already では「今までに」の意味にならない。"
+  }
+ },
+ {
+  "id": "HI-H-050",
+  "unit": "比較",
+  "level": "標準",
+  "set": 5,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "The new express runs ( ) as fast as the old one.",
+  "choices": [
+   "one half and times",
+   "one and a half time",
+   "one and a half times",
+   "one and half times"
+  ],
+  "answer": "one and a half times",
+  "ja": "新しい急行は古い急行の1.5倍の速さで走る。",
+  "why": "「1.5倍」は one and a half times。",
+  "wrong": {
+   "one and half times": "half の前に a が必要。",
+   "one and a half time": "time は複数形 times にする。",
+   "one half and times": "語順がくずれている。"
+  }
+ },
+ {
+  "id": "HI-H-051",
+  "unit": "比較",
+  "level": "標準",
+  "set": 6,
+  "card": "HI-06",
+  "type": "空所補充",
+  "stem": "The boy ran off without so much as ( ) sorry.",
+  "choices": [
+   "saying",
+   "say",
+   "to say",
+   "said"
+  ],
+  "answer": "saying",
+  "ja": "その少年はごめんなさいさえ言わずに走り去った。",
+  "why": "without so much as doing。without は前置詞なので -ing。",
+  "wrong": {
+   "said": "過去形は前置詞の後に置けない。",
+   "to say": "前置詞の後に to 不定詞は置けない。",
+   "say": "前置詞の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "HI-H-052",
+  "unit": "比較",
+  "level": "標準",
+  "set": 6,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "A blue whale can weigh about twenty-five times ( ) an elephant.",
+  "choices": [
+   "more as",
+   "as heavy",
+   "as much as",
+   "as many as"
+  ],
+  "answer": "as much as",
+  "ja": "シロナガスクジラはゾウの約25倍の重さになることがある。",
+  "why": "weigh の後は as much as。倍数は as の前に置く。",
+  "wrong": {
+   "as many as": "重さは数ではないので many は使えない。",
+   "as heavy": "後半の as がない。また weigh の後に heavy は置かない。",
+   "more as": "more は than と組む。"
+  }
+ },
+ {
+  "id": "HI-H-053",
+  "unit": "比較",
+  "level": "標準",
+  "set": 6,
+  "card": "HI-17",
+  "type": "空所補充",
+  "stem": "Listening is no ( ) important than speaking; good conversation needs both.",
+  "choices": [
+   "fewer",
+   "little",
+   "more",
+   "less"
+  ],
+  "answer": "less",
+  "ja": "聞くことは話すことに劣らず大切だ。よい会話には両方が必要だ。",
+  "why": "「両方が必要」から両方とも大切。no less A than B ＝「Bに劣らずA」。",
+  "wrong": {
+   "more": "no more important では「どちらも大切でない」の意味になり、後半と合わない。",
+   "fewer": "fewer は名詞の数に使う。",
+   "little": "no little than という形はない。"
+  }
+ },
+ {
+  "id": "HI-H-054",
+  "unit": "比較",
+  "level": "標準",
+  "set": 6,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "The tower is ( ) high as the building next to it.",
+  "choices": [
+   "as three times",
+   "three times than",
+   "three time as",
+   "three times as"
+  ],
+  "answer": "three times as",
+  "ja": "その塔は隣の建物の3倍の高さだ。",
+  "why": "倍数＋as ～ as。後ろに as があるので three times as high as。",
+  "wrong": {
+   "as three times": "倍数は as の前に置く。",
+   "three time as": "time は複数形 times にする。",
+   "three times than": "than は比較級と組む。"
+  }
+ },
+ {
+  "id": "HI-H-055",
+  "unit": "比較",
+  "level": "標準",
+  "set": 6,
+  "card": "HI-09",
+  "type": "空所補充",
+  "stem": "This method is ( ) costly than the old one.",
+  "choices": [
+   "least",
+   "less",
+   "lesser",
+   "fewer"
+  ],
+  "answer": "less",
+  "ja": "この方法は古い方法ほど費用がかからない。",
+  "why": "less ＋原級＋ than で「～ほど…でない」。",
+  "wrong": {
+   "fewer": "fewer は名詞の数に使う。形容詞の前には置かない。",
+   "lesser": "lesser は名詞の前で使う形容詞。than とは組まない。",
+   "least": "最上級は than と組まない。"
+  }
+ },
+ {
+  "id": "HI-H-056",
+  "unit": "比較",
+  "level": "標準",
+  "set": 6,
+  "card": "HI-25",
+  "type": "空所補充",
+  "stem": "Don't let your temper get the ( ) of you during the match.",
+  "choices": [
+   "better",
+   "more",
+   "well",
+   "good"
+  ],
+  "answer": "better",
+  "ja": "試合中にかっとなって自分を見失ってはいけない。",
+  "why": "get the better of ～ で「～に勝つ」。怒りに負けるな、という意味。",
+  "wrong": {
+   "well": "get the well of という形はない。",
+   "good": "get the good of という形はない。",
+   "more": "get the more of という形はない。"
+  }
+ },
+ {
+  "id": "HI-H-057",
+  "unit": "比較",
+  "level": "標準",
+  "set": 6,
+  "card": "HI-22",
+  "type": "空所補充",
+  "stem": "( ) has the town been so quiet as it is tonight.",
+  "choices": [
+   "Once",
+   "Ever",
+   "Always",
+   "Never"
+  ],
+  "answer": "Never",
+  "ja": "今夜ほど町が静かだったことはない。",
+  "why": "後ろが has the town と倒置しているので、否定語 Never が文頭にある。",
+  "wrong": {
+   "Ever": "Ever は文頭で倒置を起こさない。",
+   "Always": "Always は倒置を起こさない。",
+   "Once": "Once では倒置にならない。"
+  }
+ },
+ {
+  "id": "HI-H-058",
+  "unit": "比較",
+  "level": "標準",
+  "set": 6,
+  "card": "HI-13",
+  "type": "空所補充",
+  "stem": "She studied all the harder ( ) she had failed the first exam.",
+  "choices": [
+   "because",
+   "unless",
+   "though",
+   "until"
+  ],
+  "answer": "because",
+  "ja": "最初の試験に落ちたので、彼女はいっそう一生懸命勉強した。",
+  "why": "all the ＋比較級＋ because 節 で「～なのでいっそう」。",
+  "wrong": {
+   "though": "though は「～だけれども」で理由にならない。",
+   "unless": "unless は「～でない限り」で意味が通らない。",
+   "until": "until は「～まで」で意味が通らない。"
+  }
+ },
+ {
+  "id": "HI-H-059",
+  "unit": "比較",
+  "level": "標準",
+  "set": 6,
+  "card": "HI-23",
+  "type": "空所補充",
+  "stem": "Grandpa has never caught ( ) fish than this one.",
+  "choices": [
+   "a bigger",
+   "a most big",
+   "the biggest",
+   "bigger a"
+  ],
+  "answer": "a bigger",
+  "ja": "祖父はこれより大きな魚を釣ったことがない。",
+  "why": "never ～ a 比較級＋名詞＋ than this の形。",
+  "wrong": {
+   "bigger a": "bigger a の語順は誤り。",
+   "the biggest": "最上級は than と組まない。",
+   "a most big": "big の最上級は biggest。また than と組まない。"
+  }
+ },
+ {
+  "id": "HI-H-060",
+  "unit": "比較",
+  "level": "標準",
+  "set": 6,
+  "card": "HI-18",
+  "type": "空所補充",
+  "stem": "I ( ) better than to argue with my mother when she is tired.",
+  "choices": [
+   "do",
+   "am",
+   "know",
+   "have"
+  ],
+  "answer": "know",
+  "ja": "母が疲れているときに言い返すほど、私はばかではない。",
+  "why": "know better than to do。",
+  "wrong": {
+   "am": "be better than to では意味が通らない。",
+   "have": "have better than to という形はない。",
+   "do": "do better は「もっとうまくやる」で、この形にならない。"
+  }
+ },
+ {
+  "id": "HI-H-061",
+  "unit": "比較",
+  "level": "標準",
+  "set": 7,
+  "card": "HI-09",
+  "type": "空所補充",
+  "stem": "Her second novel was ( ) than her first.",
+  "choices": [
+   "most popular",
+   "popularer",
+   "more popular",
+   "more popularer"
+  ],
+  "answer": "more popular",
+  "ja": "彼女の2作目の小説は1作目より人気があった。",
+  "why": "popular は長い語なので more popular than。",
+  "wrong": {
+   "popularer": "長い語に -er は付けない。",
+   "more popularer": "more と -er を重ねる二重比較は誤り。",
+   "most popular": "最上級は than と組まない。"
+  }
+ },
+ {
+  "id": "HI-H-062",
+  "unit": "比較",
+  "level": "標準",
+  "set": 7,
+  "card": "HI-17",
+  "type": "空所補充",
+  "stem": "My grandmother can't use a smartphone ( ) than she can drive a bus.",
+  "choices": [
+   "any less",
+   "no more",
+   "any more",
+   "much more"
+  ],
+  "answer": "any more",
+  "ja": "祖母がスマートフォンを使えないのは、バスを運転できないのと同じだ。",
+  "why": "not ～ any more than … で「…でないのと同様に～でない」。",
+  "wrong": {
+   "no more": "can't と no more で否定が重なる。",
+   "much more": "much more では「同様に～ない」の意味にならない。",
+   "any less": "any less では意味が逆になる。"
+  }
+ },
+ {
+  "id": "HI-H-063",
+  "unit": "比較",
+  "level": "標準",
+  "set": 7,
+  "card": "HI-22",
+  "type": "空所補充",
+  "stem": "Nowhere else in the world ( ) find such clear water.",
+  "choices": [
+   "you could",
+   "do you can",
+   "you can",
+   "can you"
+  ],
+  "answer": "can you",
+  "ja": "世界中ほかのどこでもこんなに澄んだ水は見られない。",
+  "why": "否定語 Nowhere が文頭にあるので、後ろは疑問文の語順（can you）。",
+  "wrong": {
+   "you can": "否定語が文頭にあるのに倒置していない。",
+   "you could": "倒置していないうえ、時制も合わない。",
+   "do you can": "助動詞を2つ重ねることはできない。"
+  }
+ },
+ {
+  "id": "HI-H-064",
+  "unit": "比較",
+  "level": "標準",
+  "set": 7,
+  "card": "HI-13",
+  "type": "空所補充",
+  "stem": "Although he apologized, I was ( ) the less angry.",
+  "choices": [
+   "not",
+   "nothing",
+   "none",
+   "no"
+  ],
+  "answer": "none",
+  "ja": "彼は謝ったが、私の怒りは少しもおさまらなかった。",
+  "why": "none the ＋比較級 で「少しも～ない」。",
+  "wrong": {
+   "no": "no the less という形はない。",
+   "not": "not the less という形はない。",
+   "nothing": "nothing the less という形はない。"
+  }
+ },
+ {
+  "id": "HI-H-065",
+  "unit": "比較",
+  "level": "標準",
+  "set": 7,
+  "card": "HI-23",
+  "type": "空所補充",
+  "stem": "Such a generous person ( ) Mrs. Kondo is hard to find.",
+  "choices": [
+   "that",
+   "than",
+   "as",
+   "so"
+  ],
+  "answer": "as",
+  "ja": "近藤さんほど気前のいい人はなかなか見つからない。",
+  "why": "such a ～ as A で「Aのような～」。",
+  "wrong": {
+   "than": "than は比較級と組む。",
+   "that": "that では「近藤さんのような」の意味にならない。",
+   "so": "such ～ so という形はない。"
+  }
+ },
+ {
+  "id": "HI-H-066",
+  "unit": "比較",
+  "level": "標準",
+  "set": 7,
+  "card": "HI-05",
+  "type": "空所補充",
+  "stem": "Mr. Hill is not as strict as he ( ).",
+  "choices": [
+   "is seemed",
+   "seems",
+   "seeming",
+   "seem"
+  ],
+  "answer": "seems",
+  "ja": "ヒル先生は見かけほど厳しくない。",
+  "why": "not as ～ as S seems で「見かけほど～でない」。主語 he なので seems。",
+  "wrong": {
+   "is seemed": "seem は受け身にしない。",
+   "seem": "主語 he に合わせて -s が必要。",
+   "seeming": "-ing 形だけでは文の動詞にならない。"
+  }
+ },
+ {
+  "id": "HI-H-067",
+  "unit": "比較",
+  "level": "標準",
+  "set": 7,
+  "card": "HI-19",
+  "type": "空所補充",
+  "stem": "Which do you like best ( ) all the dishes on the menu?",
+  "choices": [
+   "from",
+   "in",
+   "of",
+   "at"
+  ],
+  "answer": "of",
+  "ja": "メニューの全料理の中でどれがいちばん好きですか。",
+  "why": "同類の複数（all the dishes）の中で、は of。",
+  "wrong": {
+   "in": "in は場所や集団の範囲に使う。all the ～ の複数には of。",
+   "at": "at では範囲を表せない。",
+   "from": "from では範囲を表せない。"
+  }
+ },
+ {
+  "id": "HI-H-068",
+  "unit": "比較",
+  "level": "標準",
+  "set": 7,
+  "card": "HI-06",
+  "type": "空所補充",
+  "stem": "I don't dislike him so much ( ) feel sorry for him.",
+  "choices": [
+   "as",
+   "that",
+   "than",
+   "but"
+  ],
+  "answer": "as",
+  "ja": "私は彼が嫌いというより、むしろ気の毒に思っている。",
+  "why": "not A so much as B で「AというよりむしろB」。",
+  "wrong": {
+   "than": "so much は than と組まない。",
+   "but": "but では so much と組み合わない。",
+   "that": "that では構文にならない。"
+  }
+ },
+ {
+  "id": "HI-H-069",
+  "unit": "比較",
+  "level": "標準",
+  "set": 7,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "We received twice ( ) applications as last year.",
+  "choices": [
+   "more",
+   "the number",
+   "as many",
+   "as much"
+  ],
+  "answer": "as many",
+  "ja": "昨年の2倍の応募を受けた。",
+  "why": "後ろに as があるので as many ＋複数名詞＋ as。applications は数えられる。",
+  "wrong": {
+   "as much": "applications は数えられる名詞なので much は使えない。",
+   "more": "more は than と組む。as とは組まない。",
+   "the number": "the number なら of が必要で、後ろの as とも合わない。"
+  }
+ },
+ {
+  "id": "HI-H-070",
+  "unit": "比較",
+  "level": "標準",
+  "set": 7,
+  "card": "HI-25",
+  "type": "空所補充",
+  "stem": "Kasumigaura is the ( ) largest lake in Japan after Lake Biwa.",
+  "choices": [
+   "two",
+   "secondly",
+   "second",
+   "twice"
+  ],
+  "answer": "second",
+  "ja": "霞ヶ浦は琵琶湖に次いで日本で2番目に大きい湖だ。",
+  "why": "the second ＋最上級 で「2番目に～な」。",
+  "wrong": {
+   "two": "two は「2番目」の意味にならない。",
+   "twice": "twice は「2倍・2回」。",
+   "secondly": "secondly は「第二に」という副詞。"
+  }
+ },
+ {
+  "id": "HI-H-071",
+  "unit": "比較",
+  "level": "標準",
+  "set": 8,
+  "card": "HI-10",
+  "type": "空所補充",
+  "stem": "Of the two routes to the station, this one is ( ).",
+  "choices": [
+   "the shorter",
+   "shortest",
+   "the shortest",
+   "shorter one"
+  ],
+  "answer": "the shorter",
+  "ja": "駅までの2つの道のうち、こちらの方が近い。",
+  "why": "2つの中で「より～な方」は the ＋比較級。",
+  "wrong": {
+   "the shortest": "2つの比較に最上級は使わない。",
+   "shorter one": "the が必要（the shorter one なら可）。",
+   "shortest": "2つの比較に最上級は使わない。"
+  }
+ },
+ {
+  "id": "HI-H-072",
+  "unit": "比較",
+  "level": "標準",
+  "set": 8,
+  "card": "HI-23",
+  "type": "空所補充",
+  "stem": "She is the best teacher that I have ever ( ).",
+  "choices": [
+   "has",
+   "having",
+   "have",
+   "had"
+  ],
+  "answer": "had",
+  "ja": "彼女は今までに習った中で最高の先生だ。",
+  "why": "have ever ＋過去分詞。have の過去分詞は had。",
+  "wrong": {
+   "have": "have の後は過去分詞。",
+   "having": "完了形に -ing は使わない。",
+   "has": "has は I に合わず、過去分詞でもない。"
+  }
+ },
+ {
+  "id": "HI-H-073",
+  "unit": "比較",
+  "level": "標準",
+  "set": 8,
+  "card": "HI-19",
+  "type": "空所補充",
+  "stem": "Ms. Ueda is one of the most respected ( ) in the town.",
+  "choices": [
+   "the doctor",
+   "doctor",
+   "doctors",
+   "a doctor"
+  ],
+  "answer": "doctors",
+  "ja": "上田さんは町で最も尊敬されている医者の1人だ。",
+  "why": "one of the ＋最上級＋複数名詞。",
+  "wrong": {
+   "doctor": "one of the の後は複数名詞。",
+   "a doctor": "a は付けない。複数名詞にする。",
+   "the doctor": "the を重ねない。複数名詞にする。"
+  }
+ },
+ {
+  "id": "HI-H-074",
+  "unit": "比較",
+  "level": "標準",
+  "set": 8,
+  "card": "HI-17",
+  "type": "空所補充",
+  "stem": "Our new apartment is no ( ) than the old one, so there is still no room for a piano.",
+  "choices": [
+   "more big",
+   "bigger",
+   "big",
+   "biggest"
+  ],
+  "answer": "bigger",
+  "ja": "新しいアパートは前のと同じくらい狭いので、相変わらずピアノを置く場所がない。",
+  "why": "no ＋比較級＋ than で「～と同様に…でない」（同じくらい狭い）。後半の内容と合う。",
+  "wrong": {
+   "big": "than の前には比較級が必要。",
+   "biggest": "最上級は than と組まない。",
+   "more big": "big の比較級は bigger。"
+  }
+ },
+ {
+  "id": "HI-H-075",
+  "unit": "比較",
+  "level": "標準",
+  "set": 8,
+  "card": "HI-25",
+  "type": "空所補充",
+  "stem": "Even the ( ) athlete needs rest after a marathon.",
+  "choices": [
+   "stronger",
+   "strongly",
+   "strongest",
+   "more strong"
+  ],
+  "answer": "strongest",
+  "ja": "どんなに体力のある選手でも、マラソンの後には休養が必要だ。",
+  "why": "the ＋最上級＋名詞 で「どんなに～な人でも」。",
+  "wrong": {
+   "stronger": "比較級では「どんなに～でも」の意味にならない。",
+   "more strong": "strong は -er 型で、比較級でも意味が通らない。",
+   "strongly": "副詞は名詞を修飾できない。"
+  }
+ },
+ {
+  "id": "HI-H-076",
+  "unit": "比較",
+  "level": "標準",
+  "set": 8,
+  "card": "HI-22",
+  "type": "空所補充",
+  "stem": "At no time ( ) the station so crowded as during the festival.",
+  "choices": [
+   "did",
+   "it was",
+   "was",
+   "were"
+  ],
+  "answer": "was",
+  "ja": "祭りの間ほど駅が混んだことはなかった。",
+  "why": "At no time が文頭にあるので倒置（was the station）。",
+  "wrong": {
+   "it was": "主語 the station があるので it は不要。倒置もしていない。",
+   "were": "主語 the station は単数。",
+   "did": "crowded は形容詞なので be動詞が必要。"
+  }
+ },
+ {
+  "id": "HI-H-077",
+  "unit": "比較",
+  "level": "標準",
+  "set": 8,
+  "card": "HI-14",
+  "type": "空所補充",
+  "stem": "Many people prefer to work at home rather ( ) go to the office.",
+  "choices": [
+   "as",
+   "than",
+   "from",
+   "to"
+  ],
+  "answer": "than",
+  "ja": "会社に行くより家で働く方を好む人が多い。",
+  "why": "prefer to do rather than do の形。",
+  "wrong": {
+   "to": "prefer to do の後は rather than を使う。",
+   "from": "rather from という形はない。",
+   "as": "rather as という形はない。"
+  }
+ },
+ {
+  "id": "HI-H-078",
+  "unit": "比較",
+  "level": "標準",
+  "set": 8,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "The new stadium is ( ) the old one.",
+  "choices": [
+   "three times the large of",
+   "three times as large",
+   "three times the size of",
+   "as three times large as"
+  ],
+  "answer": "three times the size of",
+  "ja": "新しい競技場は古いものの3倍の大きさだ。",
+  "why": "倍数＋the size of ～。",
+  "wrong": {
+   "three times as large": "as large の後に as が必要。",
+   "as three times large as": "倍数は as の前に置く。",
+   "three times the large of": "the ～ of の間には名詞 size が入る。"
+  }
+ },
+ {
+  "id": "HI-H-079",
+  "unit": "比較",
+  "level": "標準",
+  "set": 8,
+  "card": "HI-05",
+  "type": "空所補充",
+  "stem": "The new printer doesn't work as ( ) as the old one.",
+  "choices": [
+   "best",
+   "good",
+   "better",
+   "well"
+  ],
+  "answer": "well",
+  "ja": "新しいプリンターは古いものほど調子よく動かない。",
+  "why": "work を修飾する副詞が必要。as ～ as の間なので原級 well。",
+  "wrong": {
+   "good": "good は形容詞で動詞 work を修飾できない。",
+   "better": "比較級は as ～ as の間に入らない。",
+   "best": "最上級は as ～ as の間に入らない。"
+  }
+ },
+ {
+  "id": "HI-H-080",
+  "unit": "比較",
+  "level": "標準",
+  "set": 8,
+  "card": "HI-07",
+  "type": "空所補充",
+  "stem": "The climber reached four summits in as many ( ).",
+  "choices": [
+   "a day",
+   "day",
+   "the day",
+   "days"
+  ],
+  "answer": "days",
+  "ja": "その登山家は4日間で4つの頂上に到達した。",
+  "why": "in as many ＋複数名詞 で「同じ数の～で」。many の後は複数名詞。",
+  "wrong": {
+   "day": "many の後は複数名詞。",
+   "a day": "many の後に a は置けない。",
+   "the day": "many の後に the は置けない。"
+  }
+ },
+ {
+  "id": "HI-H-081",
+  "unit": "比較",
+  "level": "標準",
+  "set": 9,
+  "card": "HI-10",
+  "type": "空所補充",
+  "stem": "Of these two bags, I'll take ( ) one.",
+  "choices": [
+   "the cheaper",
+   "a cheaper",
+   "cheaper",
+   "the cheapest"
+  ],
+  "answer": "the cheaper",
+  "ja": "この2つのかばんのうち、安い方にします。",
+  "why": "2つの中の「より安い方」は the ＋比較級。",
+  "wrong": {
+   "the cheapest": "2つの比較に最上級は使わない。",
+   "cheaper": "特定の1つを指すので the が必要。",
+   "a cheaper": "2つのうちの特定の1つなので a ではなく the。"
+  }
+ },
+ {
+  "id": "HI-H-082",
+  "unit": "比較",
+  "level": "標準",
+  "set": 9,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "The new smartphone is only ( ) as thick as the old model.",
+  "choices": [
+   "a half",
+   "as half",
+   "half",
+   "halves"
+  ],
+  "answer": "half",
+  "ja": "新しいスマートフォンは旧型の半分の厚さしかない。",
+  "why": "「半分」は half を as の前に置く（half as thick as）。",
+  "wrong": {
+   "a half": "half as ～ as の形では a は付けない。",
+   "halves": "halves は名詞の複数形。",
+   "as half": "half の前に as は置かない。"
+  }
+ },
+ {
+  "id": "HI-H-083",
+  "unit": "比較",
+  "level": "標準",
+  "set": 9,
+  "card": "HI-14",
+  "type": "空所補充",
+  "stem": "This plan is preferable ( ) the other one.",
+  "choices": [
+   "to",
+   "of",
+   "from",
+   "than"
+  ],
+  "answer": "to",
+  "ja": "この計画はもう一方の計画より好ましい。",
+  "why": "preferable は than ではなく to をとる。",
+  "wrong": {
+   "than": "preferable は than をとらない。",
+   "from": "from では比較の相手を表せない。",
+   "of": "of では比較の相手を表せない。"
+  }
+ },
+ {
+  "id": "HI-H-084",
+  "unit": "比較",
+  "level": "標準",
+  "set": 9,
+  "card": "HI-22",
+  "type": "空所補充",
+  "stem": "He is as brave as ( ) man alive.",
+  "choices": [
+   "all",
+   "any",
+   "no",
+   "every"
+  ],
+  "answer": "any",
+  "ja": "彼は生きているだれにも劣らず勇敢だ。",
+  "why": "as ～ as any ＋単数名詞 で「どの～にも劣らず」。",
+  "wrong": {
+   "all": "all の後は複数名詞で、この形では使わない。",
+   "every": "as ～ as every という形はない。",
+   "no": "as brave as no man では意味が逆になる。"
+  }
+ },
+ {
+  "id": "HI-H-085",
+  "unit": "比較",
+  "level": "標準",
+  "set": 9,
+  "card": "HI-25",
+  "type": "空所補充",
+  "stem": "It will take at ( ) three hours to get there.",
+  "choices": [
+   "little",
+   "less",
+   "lesser",
+   "least"
+  ],
+  "answer": "least",
+  "ja": "そこに着くには少なくとも3時間かかるだろう。",
+  "why": "at least で「少なくとも」。",
+  "wrong": {
+   "less": "at less という形はない。",
+   "little": "at little という形はない。",
+   "lesser": "at lesser という形はない。"
+  }
+ },
+ {
+  "id": "HI-H-086",
+  "unit": "比較",
+  "level": "標準",
+  "set": 9,
+  "card": "HI-17",
+  "type": "空所補充",
+  "stem": "You can no more learn to swim by reading books than you ( ) learn to cook by watching TV.",
+  "choices": [
+   "can't",
+   "do",
+   "can",
+   "don't"
+  ],
+  "answer": "can",
+  "ja": "本を読んで泳げるようにならないのは、テレビを見て料理ができるようにならないのと同じだ。",
+  "why": "no more ～ than の後半は肯定の形。前半の can に合わせて can。",
+  "wrong": {
+   "can't": "than の後は否定にしない。",
+   "do": "前半の助動詞 can に合わせる。",
+   "don't": "否定にしない。また前半の can に合わせる。"
+  }
+ },
+ {
+  "id": "HI-H-087",
+  "unit": "比較",
+  "level": "標準",
+  "set": 9,
+  "card": "HI-07",
+  "type": "空所補充",
+  "stem": "The fallen leaves danced in the wind like so ( ) butterflies.",
+  "choices": [
+   "few",
+   "many",
+   "more",
+   "much"
+  ],
+  "answer": "many",
+  "ja": "落ち葉がまるで蝶のように風に舞った。",
+  "why": "like so many ＋複数名詞 で「まるで～のように」。",
+  "wrong": {
+   "much": "butterflies は数えられるので much は使えない。",
+   "more": "so more という形はない。",
+   "few": "so few では「まるで～のように」の意味にならない。"
+  }
+ },
+ {
+  "id": "HI-H-088",
+  "unit": "比較",
+  "level": "標準",
+  "set": 9,
+  "card": "HI-20",
+  "type": "空所補充",
+  "stem": "Mr. Mori works ( ) under pressure.",
+  "choices": [
+   "best",
+   "most good",
+   "the better",
+   "most well"
+  ],
+  "answer": "best",
+  "ja": "森さんはプレッシャーがあるときにいちばんよい仕事をする。",
+  "why": "work を修飾する副詞 well の最上級 best。同じ人の状況による比較なので the は付けない。",
+  "wrong": {
+   "most good": "good の最上級は best。most good とはしない。",
+   "the better": "2つの比較ではない。",
+   "most well": "well の最上級は best。most well とはしない。"
+  }
+ },
+ {
+  "id": "HI-H-089",
+  "unit": "比較",
+  "level": "標準",
+  "set": 9,
+  "card": "HI-05",
+  "type": "空所補充",
+  "stem": "My grandfather is not as strong as he ( ) to be.",
+  "choices": [
+   "was used",
+   "used",
+   "uses",
+   "is used"
+  ],
+  "answer": "used",
+  "ja": "祖父は昔ほど力が強くない。",
+  "why": "used to be で「以前は～だった」。not as ～ as S used to be で「以前ほど～でない」。",
+  "wrong": {
+   "uses": "uses to という形はない。",
+   "was used": "was used to be は「～に使われた」の意味になり通らない。",
+   "is used": "is used to be も受け身の意味になり通らない。"
+  }
+ },
+ {
+  "id": "HI-H-090",
+  "unit": "比較",
+  "level": "標準",
+  "set": 9,
+  "card": "HI-24",
+  "type": "空所補充",
+  "stem": "He wasn't the least ( ) tired after the long walk.",
+  "choices": [
+   "less",
+   "piece",
+   "more",
+   "bit"
+  ],
+  "answer": "bit",
+  "ja": "彼は長い散歩の後でも少しも疲れていなかった。",
+  "why": "not the least bit ＋形容詞 で「少しも～ない」。",
+  "wrong": {
+   "piece": "the least piece という形容詞の強め方はない。",
+   "more": "the least more という形はない。",
+   "less": "the least less という形はない。"
+  }
+ },
+ {
+  "id": "HI-O-001",
+  "unit": "比較",
+  "level": "応用",
+  "set": 1,
+  "card": "HI-01",
+  "type": "空所補充",
+  "stem": "A nurse's salary in that country is not as ( ) as a doctor's.",
+  "choices": [
+   "tall",
+   "high",
+   "long",
+   "many"
+  ],
+  "answer": "high",
+  "ja": "その国の看護師の給料は医者ほど高くない。",
+  "why": "salary（給料）の高さは high で表す。",
+  "wrong": {
+   "many": "給料は数ではないので many は使えない。",
+   "tall": "tall は背や建物の高さに使う。",
+   "long": "long は長さに使う。"
+  }
+ },
+ {
+  "id": "HI-O-002",
+  "unit": "比較",
+  "level": "応用",
+  "set": 1,
+  "card": "HI-06",
+  "type": "空所補充",
+  "stem": "He didn't so much as ( ) at the letter before throwing it away.",
+  "choices": [
+   "glanced",
+   "to glance",
+   "glancing",
+   "glance"
+  ],
+  "answer": "glance",
+  "ja": "彼はその手紙をちらりと見ることさえせずに捨てた。",
+  "why": "not so much as do で「～さえしない」。didn't の後なので原形。",
+  "wrong": {
+   "glancing": "didn't の後に -ing は置けない。",
+   "to glance": "so much as の後に to は不要。",
+   "glanced": "didn't の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "HI-O-003",
+  "unit": "比較",
+  "level": "応用",
+  "set": 1,
+  "card": "HI-10",
+  "type": "空所補充",
+  "stem": "Which of the two routes is ( )?",
+  "choices": [
+   "safest",
+   "the most safe",
+   "the safest",
+   "the safer"
+  ],
+  "answer": "the safer",
+  "ja": "2つのルートのうちどちらが安全ですか。",
+  "why": "of the two なので the ＋比較級。",
+  "wrong": {
+   "the safest": "2つの比較に最上級は使わない。",
+   "the most safe": "最上級で、しかも safe は -est 型。",
+   "safest": "2つの比較に最上級は使わない。"
+  }
+ },
+ {
+  "id": "HI-O-004",
+  "unit": "比較",
+  "level": "応用",
+  "set": 1,
+  "card": "HI-03",
+  "type": "空所補充",
+  "stem": "It was not so ( ) as I had expected.",
+  "choices": [
+   "difficult an exam",
+   "a difficult exam",
+   "difficult exam",
+   "an exam so difficult"
+  ],
+  "answer": "difficult an exam",
+  "ja": "それは思っていたほど難しい試験ではなかった。",
+  "why": "so の後は「形容詞＋a(n)＋名詞」。冠詞は名詞 exam の前なので an。",
+  "wrong": {
+   "a difficult exam": "so の直後に冠詞を置くのは誤り。",
+   "an exam so difficult": "so が重なり、文の形がくずれる。",
+   "difficult exam": "可算名詞の単数 exam に冠詞が必要。"
+  }
+ },
+ {
+  "id": "HI-O-005",
+  "unit": "比較",
+  "level": "応用",
+  "set": 1,
+  "card": "HI-24",
+  "type": "空所補充",
+  "stem": "She wasn't ( ) the least surprised to hear the news.",
+  "choices": [
+   "at",
+   "on",
+   "in",
+   "of"
+  ],
+  "answer": "in",
+  "ja": "彼女はその知らせを聞いても少しも驚かなかった。",
+  "why": "not in the least で「少しも～ない」。",
+  "wrong": {
+   "at": "at least は「少なくとも」で、not at the least という形はない。",
+   "of": "of は使わない。",
+   "on": "on は使わない。"
+  }
+ },
+ {
+  "id": "HI-O-006",
+  "unit": "比較",
+  "level": "応用",
+  "set": 1,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "The new tablet's battery lasts one and a half times ( ) the old one's.",
+  "choices": [
+   "the long of",
+   "longer as",
+   "as long as",
+   "as length as"
+  ],
+  "answer": "as long as",
+  "ja": "新しいタブレットの電池は古いものの1.5倍長持ちする。",
+  "why": "倍数＋as long as ～。last を修飾する副詞 long。",
+  "wrong": {
+   "as length as": "as ～ as の間には名詞 length は入らない。",
+   "longer as": "比較級は as と組まない。",
+   "the long of": "the ～ of の間には名詞が入る。"
+  }
+ },
+ {
+  "id": "HI-O-007",
+  "unit": "比較",
+  "level": "応用",
+  "set": 1,
+  "card": "HI-16",
+  "type": "空所補充",
+  "stem": "No ( ) than 300 students took part in the event.",
+  "choices": [
+   "few",
+   "fewer",
+   "many",
+   "much"
+  ],
+  "answer": "fewer",
+  "ja": "300人もの学生がそのイベントに参加した。",
+  "why": "数えられる名詞の数を強調するのは no fewer than（＝as many as）。",
+  "wrong": {
+   "many": "no many than という形はない。",
+   "much": "no much than という形はない。",
+   "few": "比較級でないので than と組まない。"
+  }
+ },
+ {
+  "id": "HI-O-008",
+  "unit": "比較",
+  "level": "応用",
+  "set": 1,
+  "card": "HI-12",
+  "type": "空所補充",
+  "stem": "The warmer the water is, ( ) sugar dissolves in it.",
+  "choices": [
+   "the fastest",
+   "faster",
+   "the fast",
+   "the faster"
+  ],
+  "answer": "the faster",
+  "ja": "水が温かければ温かいほど、砂糖は速く溶ける。",
+  "why": "後半も the ＋比較級。",
+  "wrong": {
+   "faster": "後半にも the が必要。",
+   "the fastest": "最上級は使わない。",
+   "the fast": "the の後は比較級。"
+  }
+ },
+ {
+  "id": "HI-O-009",
+  "unit": "比較",
+  "level": "応用",
+  "set": 1,
+  "card": "HI-19",
+  "type": "空所補充",
+  "stem": "Taking the train is the least ( ) way to get to the airport.",
+  "choices": [
+   "more expensive",
+   "expensive",
+   "expensively",
+   "expense"
+  ],
+  "answer": "expensive",
+  "ja": "電車で行くのが空港まで最も安い方法だ。",
+  "why": "the least ＋原級 で「最も～でない」。名詞 way を修飾する形容詞。",
+  "wrong": {
+   "expensively": "副詞は名詞を修飾できない。",
+   "more expensive": "the least の後は原級。",
+   "expense": "名詞は名詞 way を修飾できない。"
+  }
+ },
+ {
+  "id": "HI-O-010",
+  "unit": "比較",
+  "level": "応用",
+  "set": 1,
+  "card": "HI-22",
+  "type": "空所補充",
+  "stem": "No other planet in the solar system has ( ) moons as Saturn.",
+  "choices": [
+   "so much",
+   "as many",
+   "more",
+   "as much"
+  ],
+  "answer": "as many",
+  "ja": "太陽系で土星ほど多くの衛星をもつ惑星はない。",
+  "why": "No other ～ as many ＋複数名詞＋ as A。moons は数えられる。",
+  "wrong": {
+   "as much": "moons は数えられるので much は使えない。",
+   "so much": "数えられる名詞に much は使えない。",
+   "more": "more なら後ろは than。"
+  }
+ },
+ {
+  "id": "HI-O-011",
+  "unit": "比較",
+  "level": "応用",
+  "set": 2,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "Mr. Ono weighs ( ) his son.",
+  "choices": [
+   "twice as many as",
+   "twice as heavy",
+   "twice heavier as",
+   "twice as much as"
+  ],
+  "answer": "twice as much as",
+  "ja": "小野さんは息子の2倍の体重がある。",
+  "why": "weigh の後は as much as。倍数は as の前。",
+  "wrong": {
+   "twice as many as": "重さは数ではないので many は使えない。",
+   "twice as heavy": "後半の as がない。また weigh の後に heavy は置かない。",
+   "twice heavier as": "比較級と as を混ぜた形は誤り。"
+  }
+ },
+ {
+  "id": "HI-O-012",
+  "unit": "比較",
+  "level": "応用",
+  "set": 2,
+  "card": "HI-03",
+  "type": "空所補充",
+  "stem": "How ( ) do you think she is?",
+  "choices": [
+   "a good swimmer",
+   "good swimmer a",
+   "good a swimmer",
+   "a swimmer good"
+  ],
+  "answer": "good a swimmer",
+  "ja": "彼女はどのくらい泳ぎがうまいと思いますか。",
+  "why": "how の後は「形容詞＋a＋名詞」の語順（how good a swimmer）。",
+  "wrong": {
+   "a good swimmer": "how の直後に a を置くのは誤り。",
+   "good swimmer a": "a は名詞の前に置く。",
+   "a swimmer good": "形容詞は名詞の後ろに置かない。"
+  }
+ },
+ {
+  "id": "HI-O-013",
+  "unit": "比較",
+  "level": "応用",
+  "set": 2,
+  "card": "HI-12",
+  "type": "空所補充",
+  "stem": "The ( ) the game was, the louder the fans cheered.",
+  "choices": [
+   "much exciting",
+   "more exciting",
+   "most exciting",
+   "more excited"
+  ],
+  "answer": "more exciting",
+  "ja": "試合がおもしろくなればなるほど、ファンは大きな声援を送った。",
+  "why": "元の文は the game was exciting。試合が人をわくわくさせるので exciting。",
+  "wrong": {
+   "more excited": "excited は人の気持ち。主語は the game。",
+   "most exciting": "最上級は使わない。",
+   "much exciting": "比較級にしないと構文にならない。"
+  }
+ },
+ {
+  "id": "HI-O-014",
+  "unit": "比較",
+  "level": "応用",
+  "set": 2,
+  "card": "HI-20",
+  "type": "空所補充",
+  "stem": "Of all the members, Rika sings ( ).",
+  "choices": [
+   "best",
+   "goodest",
+   "the better",
+   "most well"
+  ],
+  "answer": "best",
+  "ja": "メンバー全員の中でリカがいちばん歌がうまい。",
+  "why": "sing を修飾する副詞 well の最上級 best。",
+  "wrong": {
+   "the better": "2つの比較ではない。",
+   "most well": "well の最上級は best。",
+   "goodest": "goodest という形はない。"
+  }
+ },
+ {
+  "id": "HI-O-015",
+  "unit": "比較",
+  "level": "応用",
+  "set": 2,
+  "card": "HI-24",
+  "type": "空所補充",
+  "stem": "There is not the ( ) doubt about his honesty.",
+  "choices": [
+   "slightest",
+   "slighter",
+   "slightly",
+   "slight"
+  ],
+  "answer": "slightest",
+  "ja": "彼が正直であることには少しの疑いもない。",
+  "why": "not the slightest ＋名詞 で「少しの～もない」。",
+  "wrong": {
+   "slightly": "副詞は名詞を修飾できない。",
+   "slighter": "比較級では否定の強調にならない。",
+   "slight": "原級では否定の強調にならない。"
+  }
+ },
+ {
+  "id": "HI-O-016",
+  "unit": "比較",
+  "level": "応用",
+  "set": 2,
+  "card": "HI-01",
+  "type": "空所補充",
+  "stem": "Jane speaks Spanish as ( ) as a native speaker.",
+  "choices": [
+   "fluency",
+   "fluently",
+   "fluent",
+   "more fluent"
+  ],
+  "answer": "fluently",
+  "ja": "ジェーンはネイティブスピーカーと同じくらい流ちょうにスペイン語を話す。",
+  "why": "speaks を修飾するので副詞。as ～ as の間は原級。",
+  "wrong": {
+   "fluent": "形容詞は動詞 speaks を修飾できない。",
+   "more fluent": "比較級は as ～ as の間に入らない。",
+   "fluency": "名詞は as ～ as の間に入らない。"
+  }
+ },
+ {
+  "id": "HI-O-017",
+  "unit": "比較",
+  "level": "応用",
+  "set": 2,
+  "card": "HI-10",
+  "type": "空所補充",
+  "stem": "Of the twins, Emi is the ( ) talkative.",
+  "choices": [
+   "more",
+   "many",
+   "much",
+   "most"
+  ],
+  "answer": "more",
+  "ja": "双子のうち、エミの方がおしゃべりだ。",
+  "why": "twins は2人なので the ＋比較級（the more talkative）。",
+  "wrong": {
+   "most": "双子は2人なので最上級は使わない。",
+   "much": "much では比較級にならない。",
+   "many": "many は形容詞を修飾しない。"
+  }
+ },
+ {
+  "id": "HI-O-018",
+  "unit": "比較",
+  "level": "応用",
+  "set": 2,
+  "card": "HI-06",
+  "type": "空所補充",
+  "stem": "Rice is not so much a food ( ) a way of life in this region.",
+  "choices": [
+   "as",
+   "or",
+   "than",
+   "but"
+  ],
+  "answer": "as",
+  "ja": "この地域では、米は食べ物というよりむしろ生き方そのものだ。",
+  "why": "not so much A as B。A・B はどちらも名詞。",
+  "wrong": {
+   "than": "not so much は than と組まない。",
+   "but": "so much があるので as。",
+   "or": "or では「AというよりB」にならない。"
+  }
+ },
+ {
+  "id": "HI-O-019",
+  "unit": "比較",
+  "level": "応用",
+  "set": 2,
+  "card": "HI-16",
+  "type": "空所補充",
+  "stem": "The old coin was worth ( ) 2 million yen.",
+  "choices": [
+   "as many as",
+   "so many",
+   "as much as",
+   "as much"
+  ],
+  "answer": "as much as",
+  "ja": "その古い硬貨には200万円もの価値があった。",
+  "why": "金額の多さを強調するのは as much as。",
+  "wrong": {
+   "as many as": "金額には many を使わない。",
+   "as much": "後ろの as が抜けている。",
+   "so many": "金額には many を使わない。また後ろの as もない。"
+  }
+ },
+ {
+  "id": "HI-O-020",
+  "unit": "比較",
+  "level": "応用",
+  "set": 2,
+  "card": "HI-22",
+  "type": "空所補充",
+  "stem": "The Yangtze is longer than any ( ) in Asia.",
+  "choices": [
+   "other rivers",
+   "river",
+   "other river",
+   "rivers"
+  ],
+  "answer": "other river",
+  "ja": "長江はアジアの他のどの川よりも長い。",
+  "why": "長江もアジアの川なので any other ＋単数名詞 にする。",
+  "wrong": {
+   "river": "other がないと長江自身も含まれ、意味が通らない。",
+   "other rivers": "any other の後は単数名詞。",
+   "rivers": "other がなく、しかも複数形。"
+  }
+ },
+ {
+  "id": "HI-O-021",
+  "unit": "比較",
+  "level": "応用",
+  "set": 3,
+  "card": "HI-25",
+  "type": "空所補充",
+  "stem": "Although the hotel was old and noisy, we made the ( ) of our stay.",
+  "choices": [
+   "well",
+   "good",
+   "best",
+   "better"
+  ],
+  "answer": "best",
+  "ja": "ホテルは古くてうるさかったが、私たちはなんとか滞在を楽しんだ。",
+  "why": "不利な条件でなんとかうまくやるのは make the best of。",
+  "wrong": {
+   "better": "make the better of という形はない。",
+   "good": "make the good of という形はない。",
+   "well": "make the well of という形はない。"
+  }
+ },
+ {
+  "id": "HI-O-022",
+  "unit": "比較",
+  "level": "応用",
+  "set": 3,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "Our income is now ( ) it was ten years ago.",
+  "choices": [
+   "half what",
+   "half that",
+   "as half",
+   "half as"
+  ],
+  "answer": "half what",
+  "ja": "私たちの収入は今では10年前の半分だ。",
+  "why": "half ＋名詞節（what it was）で「～の半分」。",
+  "wrong": {
+   "half as": "half as なら後ろに原級と as が必要。",
+   "as half": "分数の前に as は置かない。",
+   "half that": "that it was では「10年前の額」の意味にならない。what が必要。"
+  }
+ },
+ {
+  "id": "HI-O-023",
+  "unit": "比較",
+  "level": "応用",
+  "set": 3,
+  "card": "HI-13",
+  "type": "空所補充",
+  "stem": "The car was in a minor accident, but it is none the ( ) for it.",
+  "choices": [
+   "worse",
+   "worst",
+   "bad",
+   "more bad"
+  ],
+  "answer": "worse",
+  "ja": "その車は軽い事故にあったが、少しも悪くなっていない。",
+  "why": "none the worse for ～ で「～にもかかわらず少しも悪くなっていない」。none the ＋比較級。",
+  "wrong": {
+   "bad": "none the の後は比較級。",
+   "worst": "最上級は使わない。",
+   "more bad": "bad の比較級は worse。"
+  }
+ },
+ {
+  "id": "HI-O-024",
+  "unit": "比較",
+  "level": "応用",
+  "set": 3,
+  "card": "HI-10",
+  "type": "空所補充",
+  "stem": "Between the two candidates, voters found Mr. Ito the ( ) convincing.",
+  "choices": [
+   "little",
+   "lesser",
+   "least",
+   "less"
+  ],
+  "answer": "less",
+  "ja": "2人の候補者のうち、有権者は伊藤氏の方が説得力に欠けると感じた。",
+  "why": "2人の比較なので the less ＋原級。",
+  "wrong": {
+   "least": "2人の比較に最上級は使わない。",
+   "lesser": "lesser は形容詞の前には置かない。",
+   "little": "little では比較の意味にならない。"
+  }
+ },
+ {
+  "id": "HI-O-025",
+  "unit": "比較",
+  "level": "応用",
+  "set": 3,
+  "card": "HI-22",
+  "type": "空所補充",
+  "stem": "Mt. Everest is higher than any ( ) in Europe.",
+  "choices": [
+   "other mountain",
+   "mountain",
+   "mountains",
+   "other mountains"
+  ],
+  "answer": "mountain",
+  "ja": "エベレストはヨーロッパのどの山よりも高い。",
+  "why": "エベレストはヨーロッパの山ではないので other は付けない。",
+  "wrong": {
+   "other mountain": "other を付けるとエベレストがヨーロッパの山ということになる。",
+   "mountains": "any の後は単数名詞。",
+   "other mountains": "other が不要で、しかも複数形。"
+  }
+ },
+ {
+  "id": "HI-O-026",
+  "unit": "比較",
+  "level": "応用",
+  "set": 3,
+  "card": "HI-03",
+  "type": "空所補充",
+  "stem": "The children had so ( ) at the camp that they didn't want to leave.",
+  "choices": [
+   "such pleasant a time",
+   "a pleasant time",
+   "pleasant time",
+   "pleasant a time"
+  ],
+  "answer": "pleasant a time",
+  "ja": "子どもたちはキャンプでとても楽しい時を過ごしたので、帰りたがらなかった。",
+  "why": "so の後は「形容詞＋a＋名詞」の語順。",
+  "wrong": {
+   "a pleasant time": "so の直後に a を置くのは誤り。",
+   "such pleasant a time": "so の後に such は続けられない。",
+   "pleasant time": "「楽しいひととき」の time には a が必要。"
+  }
+ },
+ {
+  "id": "HI-O-027",
+  "unit": "比較",
+  "level": "応用",
+  "set": 3,
+  "card": "HI-20",
+  "type": "空所補充",
+  "stem": "This road is ( ) in the early morning.",
+  "choices": [
+   "busiest",
+   "busily",
+   "most busily",
+   "the busily"
+  ],
+  "answer": "busiest",
+  "ja": "この道路は早朝がいちばん混む。",
+  "why": "同じ道路の時間帯による比較なので the なしの最上級。be動詞の補語なので形容詞。",
+  "wrong": {
+   "busily": "副詞は be動詞の補語にならない。",
+   "most busily": "副詞の最上級は補語にならない。",
+   "the busily": "副詞に the は付けない。"
+  }
+ },
+ {
+  "id": "HI-O-028",
+  "unit": "比較",
+  "level": "応用",
+  "set": 3,
+  "card": "HI-17",
+  "type": "空所補充",
+  "stem": "This old laptop can no more run the new game than a bicycle ( ) win a car race.",
+  "choices": [
+   "doesn't",
+   "does",
+   "can",
+   "can't"
+  ],
+  "answer": "can",
+  "ja": "この古いノートパソコンで新しいゲームが動かないのは、自転車が自動車レースで勝てないのと同じだ。",
+  "why": "後半は肯定の形。前半の can に合わせる。",
+  "wrong": {
+   "can't": "than の後は否定にしない。",
+   "does": "前半の助動詞 can に合わせる。",
+   "doesn't": "否定にしない。また can に合わせる。"
+  }
+ },
+ {
+  "id": "HI-O-029",
+  "unit": "比較",
+  "level": "応用",
+  "set": 3,
+  "card": "HI-07",
+  "type": "空所補充",
+  "stem": "The team won four games in ( ) days.",
+  "choices": [
+   "the same",
+   "as much",
+   "so many",
+   "as many"
+  ],
+  "answer": "as many",
+  "ja": "チームは4日間で4試合に勝った。",
+  "why": "in as many ＋名詞 で「同じ数の～で」。",
+  "wrong": {
+   "so many": "in so many days では「同じ数の」の意味にならない。",
+   "as much": "days は数えられるので much は使えない。",
+   "the same": "in the same days では「同じ数の日数で」の意味にならない。"
+  }
+ },
+ {
+  "id": "HI-O-030",
+  "unit": "比較",
+  "level": "応用",
+  "set": 3,
+  "card": "HI-01",
+  "type": "空所補充",
+  "stem": "My brother doesn't eat vegetables as often as I ( ).",
+  "choices": [
+   "do",
+   "don't",
+   "does",
+   "am"
+  ],
+  "answer": "do",
+  "ja": "弟は私ほどよく野菜を食べない。",
+  "why": "後半は eat を受ける代動詞。主語 I なので do。",
+  "wrong": {
+   "am": "be動詞の文ではない。",
+   "don't": "後半を否定にすると意味が通らない。",
+   "does": "does は3人称単数の主語に使う。"
+  }
+ },
+ {
+  "id": "HI-O-031",
+  "unit": "比較",
+  "level": "応用",
+  "set": 4,
+  "card": "HI-03",
+  "type": "空所補充",
+  "stem": "That is too ( ) to ask a small child.",
+  "choices": [
+   "such a difficult question",
+   "difficult a question",
+   "a difficult question",
+   "difficult question a"
+  ],
+  "answer": "difficult a question",
+  "ja": "それは小さな子どもにたずねるには難しすぎる質問だ。",
+  "why": "too の後は「形容詞＋a＋名詞」の語順。",
+  "wrong": {
+   "a difficult question": "too の直後に a を置くのは誤り。",
+   "difficult question a": "a は名詞の前に置く。",
+   "such a difficult question": "too の後に such は続けられない。"
+  }
+ },
+ {
+  "id": "HI-O-032",
+  "unit": "比較",
+  "level": "応用",
+  "set": 4,
+  "card": "HI-05",
+  "type": "空所補充",
+  "stem": "The hotel was not as luxurious as it ( ) in the advertisement.",
+  "choices": [
+   "was looking",
+   "looked",
+   "looked like",
+   "was looked"
+  ],
+  "answer": "looked",
+  "ja": "そのホテルは広告で見たほど豪華ではなかった。",
+  "why": "not as ～ as S looked で「見かけほど～でない」。",
+  "wrong": {
+   "was looked": "look は自動詞なので受け身にしない。",
+   "looked like": "looked like の後には名詞が必要。",
+   "was looking": "進行形では「見かけ」の意味にならない。"
+  }
+ },
+ {
+  "id": "HI-O-033",
+  "unit": "比較",
+  "level": "応用",
+  "set": 4,
+  "card": "HI-22",
+  "type": "空所補充",
+  "stem": "At no time in history ( ) so many people lived in cities as today.",
+  "choices": [
+   "did",
+   "have",
+   "were",
+   "has"
+  ],
+  "answer": "have",
+  "ja": "歴史上、今日ほど多くの人々が都市に住んでいた時代はない。",
+  "why": "否定語句 At no time が文頭にあるので倒置。主語 people は複数なので have。",
+  "wrong": {
+   "has": "主語 so many people は複数。",
+   "did": "did の後なら動詞は原形 live になる。",
+   "were": "were の後に lived は続かない。"
+  }
+ },
+ {
+  "id": "HI-O-034",
+  "unit": "比較",
+  "level": "応用",
+  "set": 4,
+  "card": "HI-17",
+  "type": "空所補充",
+  "stem": "Money can no more buy true friendship than it ( ) buy time.",
+  "choices": [
+   "can't",
+   "is",
+   "can",
+   "isn't"
+  ],
+  "answer": "can",
+  "ja": "お金で本当の友情が買えないのは、時間が買えないのと同じだ。",
+  "why": "後半は肯定の形。前半の can に合わせる。",
+  "wrong": {
+   "can't": "than の後は否定にしない。",
+   "is": "後ろに動詞 buy があるので be動詞は入らない。",
+   "isn't": "否定にしない。また be動詞は入らない。"
+  }
+ },
+ {
+  "id": "HI-O-035",
+  "unit": "比較",
+  "level": "応用",
+  "set": 4,
+  "card": "HI-07",
+  "type": "空所補充",
+  "stem": "Shoppers rushed into the store like so ( ) bees.",
+  "choices": [
+   "few",
+   "more",
+   "many",
+   "much"
+  ],
+  "answer": "many",
+  "ja": "買い物客がまるでハチの群れのように店に押し寄せた。",
+  "why": "like so many ＋複数名詞 で「まるで～のように」。",
+  "wrong": {
+   "much": "bees は数えられるので much は使えない。",
+   "few": "so few では「まるで～のように」の意味にならない。",
+   "more": "so more という形はない。"
+  }
+ },
+ {
+  "id": "HI-O-036",
+  "unit": "比較",
+  "level": "応用",
+  "set": 4,
+  "card": "HI-10",
+  "type": "空所補充",
+  "stem": "When both choices are bad, pick the ( ) of the two evils.",
+  "choices": [
+   "least",
+   "littler",
+   "lessest",
+   "lesser"
+  ],
+  "answer": "lesser",
+  "ja": "どちらの選択肢も悪いときは、2つの悪のうちましな方を選びなさい。",
+  "why": "the lesser of the two evils で「2つの悪のうちましな方」。2つなので比較級。",
+  "wrong": {
+   "least": "2つの比較に最上級は使わない。",
+   "littler": "littler という形は使わない。",
+   "lessest": "lessest という形はない。"
+  }
+ },
+ {
+  "id": "HI-O-037",
+  "unit": "比較",
+  "level": "応用",
+  "set": 4,
+  "card": "HI-20",
+  "type": "空所補充",
+  "stem": "I can concentrate ( ) late at night.",
+  "choices": [
+   "most good",
+   "most well",
+   "better than",
+   "best"
+  ],
+  "answer": "best",
+  "ja": "私は夜遅くがいちばん集中できる。",
+  "why": "concentrate を修飾する副詞 well の最上級 best。",
+  "wrong": {
+   "most good": "good の最上級は best。most good とはしない。",
+   "better than": "than の後に比較の相手がない。",
+   "most well": "well の最上級は best。"
+  }
+ },
+ {
+  "id": "HI-O-038",
+  "unit": "比較",
+  "level": "応用",
+  "set": 4,
+  "card": "HI-25",
+  "type": "空所補充",
+  "stem": "Students should make the ( ) of their long summer vacation.",
+  "choices": [
+   "most",
+   "many",
+   "much",
+   "more"
+  ],
+  "answer": "most",
+  "ja": "学生は長い夏休みを最大限に活用すべきだ。",
+  "why": "よい条件を最大限に生かすのは make the most of。",
+  "wrong": {
+   "more": "make the more of という形はない。",
+   "much": "make the much of という形はない。",
+   "many": "make the many of という形はない。"
+  }
+ },
+ {
+  "id": "HI-O-039",
+  "unit": "比較",
+  "level": "応用",
+  "set": 4,
+  "card": "HI-02",
+  "type": "空所補充",
+  "stem": "There isn't ( ) furniture in this room as in the living room.",
+  "choices": [
+   "as much",
+   "many as",
+   "as many",
+   "as more"
+  ],
+  "answer": "as much",
+  "ja": "この部屋には居間ほど家具がない。",
+  "why": "furniture は数えられない名詞なので as much ～ as。",
+  "wrong": {
+   "as many": "furniture は数えられない名詞なので many は使えない。",
+   "as more": "as more という形はない。",
+   "many as": "最初の as が抜けている。また many は使えない。"
+  }
+ },
+ {
+  "id": "HI-O-040",
+  "unit": "比較",
+  "level": "応用",
+  "set": 4,
+  "card": "HI-13",
+  "type": "空所補充",
+  "stem": "The victory was all the sweeter ( ) nobody had expected it.",
+  "choices": [
+   "though",
+   "so",
+   "because",
+   "unless"
+  ],
+  "answer": "because",
+  "ja": "だれも予想していなかったので、その勝利はいっそううれしかった。",
+  "why": "all the ＋比較級＋ because 節。",
+  "wrong": {
+   "though": "though は「～だけれども」で理由にならない。",
+   "unless": "unless は「～でない限り」で意味が通らない。",
+   "so": "so は結果を表し、ここでは使えない。"
+  }
+ },
+ {
+  "id": "HI-O-041",
+  "unit": "比較",
+  "level": "応用",
+  "set": 5,
+  "card": "HI-21",
+  "type": "空所補充",
+  "stem": "Today's test was ( ) harder than yesterday's.",
+  "choices": [
+   "so",
+   "too",
+   "very",
+   "even"
+  ],
+  "answer": "even",
+  "ja": "今日のテストは昨日のよりさらに難しかった。",
+  "why": "比較級を強めるのは even（さらに）。",
+  "wrong": {
+   "very": "very は比較級を強められない。",
+   "so": "so は比較級を強めない。",
+   "too": "too は比較級を強めない。"
+  }
+ },
+ {
+  "id": "HI-O-042",
+  "unit": "比較",
+  "level": "応用",
+  "set": 5,
+  "card": "HI-14",
+  "type": "空所補充",
+  "stem": "Most experts consider solar power preferable ( ) coal.",
+  "choices": [
+   "than",
+   "for",
+   "from",
+   "to"
+  ],
+  "answer": "to",
+  "ja": "ほとんどの専門家は石炭より太陽光発電の方が好ましいと考えている。",
+  "why": "preferable は than ではなく to をとる。",
+  "wrong": {
+   "than": "preferable は than をとらない。",
+   "from": "from では比較の相手を表せない。",
+   "for": "for では比較の相手を表せない。"
+  }
+ },
+ {
+  "id": "HI-O-043",
+  "unit": "比較",
+  "level": "応用",
+  "set": 5,
+  "card": "HI-05",
+  "type": "空所補充",
+  "stem": "My grandmother doesn't cook as ( ) as she used to.",
+  "choices": [
+   "frequent",
+   "oftener",
+   "often",
+   "many"
+  ],
+  "answer": "often",
+  "ja": "祖母は以前ほど頻繁に料理しない。",
+  "why": "cook を修飾する副詞 often の原級が入る。",
+  "wrong": {
+   "many": "many は名詞の数を表し、動詞を修飾しない。",
+   "oftener": "比較級は as ～ as の間に入らない。",
+   "frequent": "frequent は形容詞で、動詞を修飾できない。"
+  }
+ },
+ {
+  "id": "HI-O-044",
+  "unit": "比較",
+  "level": "応用",
+  "set": 5,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "The new hall can seat ( ) people as the old one.",
+  "choices": [
+   "three times as much",
+   "three times as many",
+   "as many three times",
+   "three times more as"
+  ],
+  "answer": "three times as many",
+  "ja": "新しいホールは古いホールの3倍の人数を収容できる。",
+  "why": "people は数えられる複数名詞なので as many。倍数は as の前。",
+  "wrong": {
+   "three times as much": "people は数えられるので much は使えない。",
+   "as many three times": "倍数は as の前に置く。",
+   "three times more as": "more は than と組む。"
+  }
+ },
+ {
+  "id": "HI-O-045",
+  "unit": "比較",
+  "level": "応用",
+  "set": 5,
+  "card": "HI-08",
+  "type": "空所補充",
+  "stem": "We need to carry as ( ) as possible to the campsite.",
+  "choices": [
+   "many equipments",
+   "many equipment",
+   "much equipment",
+   "much equipments"
+  ],
+  "answer": "much equipment",
+  "ja": "できるだけ多くの道具をキャンプ場へ運ぶ必要がある。",
+  "why": "equipment は数えられない名詞。much を使い、複数形にしない。",
+  "wrong": {
+   "many equipments": "equipment は複数形にせず、many も使わない。",
+   "many equipment": "数えられない名詞に many は使えない。",
+   "much equipments": "equipment は複数形にしない。"
+  }
+ },
+ {
+  "id": "HI-O-046",
+  "unit": "比較",
+  "level": "応用",
+  "set": 5,
+  "card": "HI-11",
+  "type": "空所補充",
+  "stem": "Her English is getting ( ) every year.",
+  "choices": [
+   "more and more good",
+   "best and best",
+   "good and good",
+   "better and better"
+  ],
+  "answer": "better and better",
+  "ja": "彼女の英語は年々ますます上達している。",
+  "why": "比較級 and 比較級。good の比較級は better。",
+  "wrong": {
+   "more and more good": "good の比較級は better。",
+   "good and good": "原級を重ねても「ますます」にならない。",
+   "best and best": "最上級は重ねない。"
+  }
+ },
+ {
+  "id": "HI-O-047",
+  "unit": "比較",
+  "level": "応用",
+  "set": 5,
+  "card": "HI-25",
+  "type": "空所補充",
+  "stem": "Our team played at its ( ) in the final.",
+  "choices": [
+   "best",
+   "better",
+   "most",
+   "good"
+  ],
+  "answer": "best",
+  "ja": "私たちのチームは決勝で最高の力を発揮した。",
+  "why": "at one's best で「最もよい状態で」。",
+  "wrong": {
+   "better": "at its better という形はない。",
+   "good": "at its good という形はない。",
+   "most": "at its most だけでは意味をなさない。"
+  }
+ },
+ {
+  "id": "HI-O-048",
+  "unit": "比較",
+  "level": "応用",
+  "set": 5,
+  "card": "HI-17",
+  "type": "空所補充",
+  "stem": "He didn't pass the test any more than I ( ).",
+  "choices": [
+   "did",
+   "was",
+   "do",
+   "didn't"
+  ],
+  "answer": "did",
+  "ja": "私と同様に、彼もテストに合格しなかった。",
+  "why": "not ～ any more than … の後半は肯定の形。過去の一般動詞なので did。",
+  "wrong": {
+   "didn't": "than の後は否定にしない。",
+   "do": "前半が過去なので did。",
+   "was": "一般動詞の文なので was では受けられない。"
+  }
+ },
+ {
+  "id": "HI-O-049",
+  "unit": "比較",
+  "level": "応用",
+  "set": 5,
+  "card": "HI-22",
+  "type": "空所補充",
+  "stem": "She is as kind a person as ( ) I know.",
+  "choices": [
+   "every",
+   "any",
+   "none",
+   "all"
+  ],
+  "answer": "any",
+  "ja": "彼女は私の知っているだれにも劣らず親切な人だ。",
+  "why": "as ～ as any で「どの～にも劣らず」。",
+  "wrong": {
+   "all": "all ではこの構文にならない。",
+   "every": "every は単独で代名詞として使えない。",
+   "none": "as kind as none では意味が通らない。"
+  }
+ },
+ {
+  "id": "HI-O-050",
+  "unit": "比較",
+  "level": "応用",
+  "set": 5,
+  "card": "HI-03",
+  "type": "空所補充",
+  "stem": "Mozart started composing at as ( ) as five.",
+  "choices": [
+   "young age an",
+   "an age young",
+   "a young age",
+   "young an age"
+  ],
+  "answer": "young an age",
+  "ja": "モーツァルトはわずか5歳という若さで作曲を始めた。",
+  "why": "as の後は「形容詞＋a(n)＋名詞」。冠詞は母音で始まる age の直前なので an。",
+  "wrong": {
+   "a young age": "as の直後に冠詞を置くのは誤り。",
+   "young age an": "冠詞は名詞の前に置く。",
+   "an age young": "形容詞は名詞の後ろに置かない。"
+  }
+ },
+ {
+  "id": "HI-O-051",
+  "unit": "比較",
+  "level": "応用",
+  "set": 6,
+  "card": "HI-14",
+  "type": "空所補充",
+  "stem": "In terms of quality, his work is superior ( ) mine.",
+  "choices": [
+   "from",
+   "at",
+   "than",
+   "to"
+  ],
+  "answer": "to",
+  "ja": "質の点で、彼の作品は私のものより優れている。",
+  "why": "superior は to をとる。",
+  "wrong": {
+   "than": "superior は than をとらない。",
+   "from": "from では比較の相手を表せない。",
+   "at": "at では比較の相手を表せない。"
+  }
+ },
+ {
+  "id": "HI-O-052",
+  "unit": "比較",
+  "level": "応用",
+  "set": 6,
+  "card": "HI-08",
+  "type": "空所補充",
+  "stem": "Try to eat as ( ) vegetables as you can.",
+  "choices": [
+   "more",
+   "many",
+   "much",
+   "most"
+  ],
+  "answer": "many",
+  "ja": "できるだけたくさん野菜を食べるようにしなさい。",
+  "why": "vegetables は数えられる複数名詞なので as many ～ as S can。",
+  "wrong": {
+   "much": "数えられる複数名詞に much は使えない。",
+   "more": "比較級は as ～ as の間に入らない。",
+   "most": "最上級は as ～ as の間に入らない。"
+  }
+ },
+ {
+  "id": "HI-O-053",
+  "unit": "比較",
+  "level": "応用",
+  "set": 6,
+  "card": "HI-05",
+  "type": "空所補充",
+  "stem": "Things are not as ( ) as they used to be.",
+  "choices": [
+   "simple",
+   "simply",
+   "simplicity",
+   "simpler"
+  ],
+  "answer": "simple",
+  "ja": "物事は以前ほど単純ではない。",
+  "why": "be動詞の補語なので形容詞。as ～ as の間は原級。",
+  "wrong": {
+   "simply": "副詞は be動詞の補語にならない。",
+   "simpler": "比較級は as ～ as の間に入らない。",
+   "simplicity": "名詞は as ～ as の間に入らない。"
+  }
+ },
+ {
+  "id": "HI-O-054",
+  "unit": "比較",
+  "level": "応用",
+  "set": 6,
+  "card": "HI-12",
+  "type": "空所補充",
+  "stem": "The more ( ) you feel, the harder it is to fall asleep.",
+  "choices": [
+   "worrying",
+   "worry",
+   "worried",
+   "worriedly"
+  ],
+  "answer": "worried",
+  "ja": "不安になればなるほど、寝つくのが難しくなる。",
+  "why": "元の文は you feel worried。人の気持ちなので worried。",
+  "wrong": {
+   "worrying": "worrying は「（物事が人を）不安にさせる」。主語は人。",
+   "worry": "名詞・動詞の worry は feel の補語として使えない。",
+   "worriedly": "副詞は feel の補語にならない。"
+  }
+ },
+ {
+  "id": "HI-O-055",
+  "unit": "比較",
+  "level": "応用",
+  "set": 6,
+  "card": "HI-25",
+  "type": "空所補充",
+  "stem": "The young boxer finally got the ( ) of his rival in the final round.",
+  "choices": [
+   "more",
+   "good",
+   "well",
+   "better"
+  ],
+  "answer": "better",
+  "ja": "その若いボクサーは最終ラウンドでついにライバルを打ち負かした。",
+  "why": "get the better of ～ で「～に勝つ」。",
+  "wrong": {
+   "good": "get the good of という形はない。",
+   "well": "get the well of という形はない。",
+   "more": "get the more of という形はない。"
+  }
+ },
+ {
+  "id": "HI-O-056",
+  "unit": "比較",
+  "level": "応用",
+  "set": 6,
+  "card": "HI-22",
+  "type": "空所補充",
+  "stem": "To me, nothing is ( ) than a quiet evening with a good book.",
+  "choices": [
+   "relaxinger",
+   "as relaxing",
+   "more relaxing",
+   "most relaxing"
+  ],
+  "answer": "more relaxing",
+  "ja": "私にとって、良い本と過ごす静かな夜ほどくつろげるものはない。",
+  "why": "than があるので比較級。relaxing は more 型。",
+  "wrong": {
+   "most relaxing": "最上級は than と組まない。",
+   "as relaxing": "as なら後半も as。",
+   "relaxinger": "relaxing に -er は付けない。"
+  }
+ },
+ {
+  "id": "HI-O-057",
+  "unit": "比較",
+  "level": "応用",
+  "set": 6,
+  "card": "HI-03",
+  "type": "空所補充",
+  "stem": "Hardly anyone could solve so ( ) in ten minutes.",
+  "choices": [
+   "tricky a puzzle",
+   "a tricky puzzle",
+   "such tricky a puzzle",
+   "tricky puzzle"
+  ],
+  "answer": "tricky a puzzle",
+  "ja": "これほどやっかいなパズルを10分で解ける人はほとんどいなかった。",
+  "why": "so の後は「形容詞＋a＋名詞」の語順（so tricky a puzzle）。",
+  "wrong": {
+   "a tricky puzzle": "so の直後に a を置くのは誤り。",
+   "such tricky a puzzle": "so の後に such は続けられない。",
+   "tricky puzzle": "可算名詞の単数 puzzle に a が必要。"
+  }
+ },
+ {
+  "id": "HI-O-058",
+  "unit": "比較",
+  "level": "応用",
+  "set": 6,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "This planet is ( ) the earth.",
+  "choices": [
+   "about ten times as large",
+   "about ten times larger as",
+   "about ten times the size of",
+   "as ten times large as"
+  ],
+  "answer": "about ten times the size of",
+  "ja": "この惑星は地球の約10倍の大きさだ。",
+  "why": "倍数＋the size of ～。",
+  "wrong": {
+   "about ten times as large": "as large の後に as が必要。",
+   "as ten times large as": "倍数は as の前に置く。",
+   "about ten times larger as": "比較級と as を混ぜた形は誤り。"
+  }
+ },
+ {
+  "id": "HI-O-059",
+  "unit": "比較",
+  "level": "応用",
+  "set": 6,
+  "card": "HI-17",
+  "type": "空所補充",
+  "stem": "Kenta is no ( ) clever than his brother, who won a national science prize.",
+  "choices": [
+   "less",
+   "fewer",
+   "more",
+   "little"
+  ],
+  "answer": "less",
+  "ja": "健太は、全国科学賞をとった兄に劣らず頭がいい。",
+  "why": "兄は賞をとるほど頭がいい。no less A than B ＝「Bに劣らずA」。",
+  "wrong": {
+   "more": "no more clever は「どちらも頭がよくない」の意味になり、兄の受賞と合わない。",
+   "fewer": "fewer は名詞の数に使う。",
+   "little": "no little than という形はない。"
+  }
+ },
+ {
+  "id": "HI-O-060",
+  "unit": "比較",
+  "level": "応用",
+  "set": 6,
+  "card": "HI-21",
+  "type": "空所補充",
+  "stem": "She is ( ) the cleverest girl in her class.",
+  "choices": [
+   "more",
+   "much",
+   "so",
+   "very"
+  ],
+  "answer": "much",
+  "ja": "彼女はクラスで断然いちばん賢い女の子だ。",
+  "why": "much the ＋最上級 で最上級を強める。",
+  "wrong": {
+   "very": "very は the の前に置けない。",
+   "more": "more the cleverest は二重比較。",
+   "so": "so は最上級を強めない。"
+  }
+ },
+ {
+  "id": "HI-O-061",
+  "unit": "比較",
+  "level": "応用",
+  "set": 7,
+  "card": "HI-03",
+  "type": "空所補充",
+  "stem": "It is too ( ) for us to miss.",
+  "choices": [
+   "good an opportunity",
+   "a good opportunity",
+   "an opportunity good",
+   "good opportunity an"
+  ],
+  "answer": "good an opportunity",
+  "ja": "それは見逃すにはあまりに惜しい機会だ。",
+  "why": "too の後は「形容詞＋a(n)＋名詞」の語順。冠詞は母音で始まる opportunity の直前なので an。",
+  "wrong": {
+   "a good opportunity": "too の直後に冠詞を置くのは誤り。",
+   "good opportunity an": "冠詞は名詞の前に置く。",
+   "an opportunity good": "形容詞は名詞の後ろに置かない。"
+  }
+ },
+ {
+  "id": "HI-O-062",
+  "unit": "比較",
+  "level": "応用",
+  "set": 7,
+  "card": "HI-05",
+  "type": "空所補充",
+  "stem": "This town is not as lively as it ( ) to be.",
+  "choices": [
+   "was used",
+   "uses",
+   "used",
+   "is used"
+  ],
+  "answer": "used",
+  "ja": "この町は以前ほどにぎやかではない。",
+  "why": "used to be で「以前は～だった」。",
+  "wrong": {
+   "was used": "was used to be は受け身の意味になる。",
+   "uses": "uses to という形はない。",
+   "is used": "is used to be は受け身の意味になる。"
+  }
+ },
+ {
+  "id": "HI-O-063",
+  "unit": "比較",
+  "level": "応用",
+  "set": 7,
+  "card": "HI-15",
+  "type": "空所補充",
+  "stem": "He can't afford a bicycle, ( ) a car.",
+  "choices": [
+   "much less",
+   "much more",
+   "any more",
+   "no less"
+  ],
+  "answer": "much less",
+  "ja": "彼は自転車も買えない。まして車なんて無理だ。",
+  "why": "否定文の後の「まして～ない」は much less。",
+  "wrong": {
+   "much more": "much more は肯定文の後で使う。",
+   "no less": "no less では意味が通らない。",
+   "any more": "any more では「まして」の意味にならない。"
+  }
+ },
+ {
+  "id": "HI-O-064",
+  "unit": "比較",
+  "level": "応用",
+  "set": 7,
+  "card": "HI-12",
+  "type": "空所補充",
+  "stem": "The ( ) you walk, the more tired you will be.",
+  "choices": [
+   "far",
+   "farther",
+   "more far",
+   "farthest"
+  ],
+  "answer": "farther",
+  "ja": "遠くまで歩けば歩くほど疲れるだろう。",
+  "why": "the ＋比較級。距離の far の比較級は farther。",
+  "wrong": {
+   "far": "the の後には比較級が必要。",
+   "farthest": "最上級は使わない。",
+   "more far": "far の比較級は farther。"
+  }
+ },
+ {
+  "id": "HI-O-065",
+  "unit": "比較",
+  "level": "応用",
+  "set": 7,
+  "card": "HI-23",
+  "type": "空所補充",
+  "stem": "I've never eaten ( ) than the one my grandmother used to make.",
+  "choices": [
+   "the best apple pie",
+   "better an apple pie",
+   "a best apple pie",
+   "a better apple pie"
+  ],
+  "answer": "a better apple pie",
+  "ja": "祖母がよく作ってくれたものよりおいしいアップルパイは食べたことがない。",
+  "why": "never ～ a 比較級＋名詞＋ than … の形。",
+  "wrong": {
+   "better an apple pie": "better an apple pie の語順は誤り。",
+   "the best apple pie": "最上級は than と組まない。",
+   "a best apple pie": "a best という形はなく、than とも組まない。"
+  }
+ },
+ {
+  "id": "HI-O-066",
+  "unit": "比較",
+  "level": "応用",
+  "set": 7,
+  "card": "HI-18",
+  "type": "空所補充",
+  "stem": "Anyone who has lived here would know better ( ) to leave the windows open in the rainy season.",
+  "choices": [
+   "as",
+   "than",
+   "but",
+   "to"
+  ],
+  "answer": "than",
+  "ja": "ここに住んだことのある人なら、梅雨に窓を開けっぱなしにするようなことはしない。",
+  "why": "know better than to do で「～するほどばかではない」。",
+  "wrong": {
+   "as": "better は比較級なので as とは組まない。",
+   "to": "to を重ねる形はない。",
+   "but": "but では構文にならない。"
+  }
+ },
+ {
+  "id": "HI-O-067",
+  "unit": "比較",
+  "level": "応用",
+  "set": 7,
+  "card": "HI-25",
+  "type": "空所補充",
+  "stem": "This is the third ( ) building in the world.",
+  "choices": [
+   "tallest",
+   "most tall",
+   "tall",
+   "taller"
+  ],
+  "answer": "tallest",
+  "ja": "これは世界で3番目に高い建物だ。",
+  "why": "the third ＋最上級 で「3番目に～な」。",
+  "wrong": {
+   "taller": "the third の後は最上級。",
+   "tall": "原級では「3番目に～」にならない。",
+   "most tall": "tall は -est 型。"
+  }
+ },
+ {
+  "id": "HI-O-068",
+  "unit": "比較",
+  "level": "応用",
+  "set": 7,
+  "card": "HI-09",
+  "type": "空所補充",
+  "stem": "The child is ( ) than naughty.",
+  "choices": [
+   "more lively",
+   "liveliest",
+   "lively more",
+   "livelier"
+  ],
+  "answer": "more lively",
+  "ja": "その子はいたずらというより元気なのだ。",
+  "why": "同じ人の2つの性質の比較は more ＋原級＋ than ＋原級。",
+  "wrong": {
+   "livelier": "性質比較では -er 形を使わない。",
+   "liveliest": "最上級は than と組まない。",
+   "lively more": "語順が逆。"
+  }
+ },
+ {
+  "id": "HI-O-069",
+  "unit": "比較",
+  "level": "応用",
+  "set": 7,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "The tickets cost ( ) what we had expected.",
+  "choices": [
+   "double",
+   "doubly",
+   "double as",
+   "as double"
+  ],
+  "answer": "double",
+  "ja": "チケットは予想していた額の2倍した。",
+  "why": "double ＋名詞（what 節）で「～の2倍」。",
+  "wrong": {
+   "double as": "double の後に as は置かない。",
+   "as double": "倍数の前に as は置かない。",
+   "doubly": "副詞 doubly は名詞の前で「2倍の」の意味にならない。"
+  }
+ },
+ {
+  "id": "HI-O-070",
+  "unit": "比較",
+  "level": "応用",
+  "set": 7,
+  "card": "HI-21",
+  "type": "空所補充",
+  "stem": "Your plan is ( ) more practical than mine.",
+  "choices": [
+   "too",
+   "very",
+   "far",
+   "so"
+  ],
+  "answer": "far",
+  "ja": "あなたの計画は私のよりはるかに実用的だ。",
+  "why": "比較級を強めるのは far。",
+  "wrong": {
+   "very": "very は比較級を強められない。",
+   "so": "so は比較級を強めない。",
+   "too": "too は比較級を強めない。"
+  }
+ },
+ {
+  "id": "HI-O-071",
+  "unit": "比較",
+  "level": "応用",
+  "set": 8,
+  "card": "HI-21",
+  "type": "空所補充",
+  "stem": "That was the ( ) last thing I wanted to hear.",
+  "choices": [
+   "far",
+   "so",
+   "very",
+   "much"
+  ],
+  "answer": "very",
+  "ja": "それは私がいちばん聞きたくないことだった。",
+  "why": "the very ＋最上級 で強調する。",
+  "wrong": {
+   "much": "much で強めるなら much the last の語順。",
+   "far": "far で強めるなら by far the の形。",
+   "so": "so は最上級を強めない。"
+  }
+ },
+ {
+  "id": "HI-O-072",
+  "unit": "比較",
+  "level": "応用",
+  "set": 8,
+  "card": "HI-24",
+  "type": "空所補充",
+  "stem": "There wasn't the ( ) hope of rescue.",
+  "choices": [
+   "faint",
+   "faintly",
+   "faintest",
+   "fainter"
+  ],
+  "answer": "faintest",
+  "ja": "救助の望みはまったくなかった。",
+  "why": "not the faintest ＋名詞 で「少しの～もない」。",
+  "wrong": {
+   "faintly": "副詞は名詞を修飾できない。",
+   "fainter": "比較級では否定の強調にならない。",
+   "faint": "原級では否定の強調にならない。"
+  }
+ },
+ {
+  "id": "HI-O-073",
+  "unit": "比較",
+  "level": "応用",
+  "set": 8,
+  "card": "HI-06",
+  "type": "空所補充",
+  "stem": "The movie didn't frighten me so much ( ) bore me.",
+  "choices": [
+   "than",
+   "but",
+   "nor",
+   "as"
+  ],
+  "answer": "as",
+  "ja": "その映画は怖いというより、むしろ退屈だった。",
+  "why": "not A so much as B で「AというよりむしろB」。",
+  "wrong": {
+   "than": "so much は than と組まない。",
+   "but": "but では so much と組み合わない。",
+   "nor": "nor では構文にならない。"
+  }
+ },
+ {
+  "id": "HI-O-074",
+  "unit": "比較",
+  "level": "応用",
+  "set": 8,
+  "card": "HI-25",
+  "type": "空所補充",
+  "stem": "The ( ) student in the class could not answer that question.",
+  "choices": [
+   "brightly",
+   "brighter",
+   "more bright",
+   "brightest"
+  ],
+  "answer": "brightest",
+  "ja": "クラスでいちばん優秀な生徒でもその問題は答えられなかった。",
+  "why": "the ＋最上級が主語で「どんなに～な人でも」の譲歩の意味。",
+  "wrong": {
+   "brighter": "比較級では「どんなに～でも」の意味にならない。",
+   "more bright": "bright は -er 型で、比較級でも意味が通らない。",
+   "brightly": "副詞は名詞を修飾できない。"
+  }
+ },
+ {
+  "id": "HI-O-075",
+  "unit": "比較",
+  "level": "応用",
+  "set": 8,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "Our cat sleeps nearly ( ) as many hours as I do.",
+  "choices": [
+   "twice",
+   "double",
+   "second",
+   "two"
+  ],
+  "answer": "twice",
+  "ja": "うちの猫は私のほぼ2倍の時間眠る。",
+  "why": "「2倍」は twice を as の前に置く。",
+  "wrong": {
+   "two": "two だけでは倍数にならない。",
+   "second": "second は「2番目の」。",
+   "double": "double は as ～ as の前には置かない。"
+  }
+ },
+ {
+  "id": "HI-O-076",
+  "unit": "比較",
+  "level": "応用",
+  "set": 8,
+  "card": "HI-03",
+  "type": "空所補充",
+  "stem": "I didn't realize how ( ) it was.",
+  "choices": [
+   "a serious problem",
+   "such a serious problem",
+   "serious problem a",
+   "serious a problem"
+  ],
+  "answer": "serious a problem",
+  "ja": "それがどれほど深刻な問題か気づいていなかった。",
+  "why": "how の後は「形容詞＋a＋名詞」の語順（how serious a problem）。",
+  "wrong": {
+   "a serious problem": "how の直後に a を置くのは誤り。",
+   "serious problem a": "a は名詞の前に置く。",
+   "such a serious problem": "how の後に such は続けられない。"
+  }
+ },
+ {
+  "id": "HI-O-077",
+  "unit": "比較",
+  "level": "応用",
+  "set": 8,
+  "card": "HI-12",
+  "type": "空所補充",
+  "stem": "The more ( ) the students got, the less attention they paid.",
+  "choices": [
+   "boredom",
+   "bore",
+   "bored",
+   "boring"
+  ],
+  "answer": "bored",
+  "ja": "生徒たちは退屈すればするほど注意を払わなくなった。",
+  "why": "元の文は the students got bored。人の気持ちなので bored。",
+  "wrong": {
+   "boring": "boring は「（物事が）退屈な」。主語は生徒。",
+   "bore": "動詞の原形は get の補語にならない。",
+   "boredom": "名詞は get の補語として意味が通らない。"
+  }
+ },
+ {
+  "id": "HI-O-078",
+  "unit": "比較",
+  "level": "応用",
+  "set": 8,
+  "card": "HI-09",
+  "type": "空所補充",
+  "stem": "This medicine was ( ) effective than we had hoped.",
+  "choices": [
+   "fewer",
+   "lesser",
+   "littler",
+   "less"
+  ],
+  "answer": "less",
+  "ja": "この薬は期待していたほど効かなかった。",
+  "why": "less ＋原級＋ than で「～ほど…でない」。",
+  "wrong": {
+   "fewer": "fewer は名詞の数に使う。",
+   "lesser": "lesser は名詞の前で使う形容詞。than とは組まない。",
+   "littler": "littler という形は使わない。"
+  }
+ },
+ {
+  "id": "HI-O-079",
+  "unit": "比較",
+  "level": "応用",
+  "set": 8,
+  "card": "HI-18",
+  "type": "空所補充",
+  "stem": "I know better than ( ) on him for help.",
+  "choices": [
+   "relying",
+   "rely",
+   "relied",
+   "to rely"
+  ],
+  "answer": "to rely",
+  "ja": "彼の助けを当てにするほど私はばかではない。",
+  "why": "know better than の後は to ＋動詞の原形。",
+  "wrong": {
+   "relying": "than の後に -ing は使わない。",
+   "rely": "to が必要。",
+   "relied": "過去形は使わない。"
+  }
+ },
+ {
+  "id": "HI-O-080",
+  "unit": "比較",
+  "level": "応用",
+  "set": 8,
+  "card": "HI-15",
+  "type": "空所補充",
+  "stem": "Few people can understand this theory, still ( ) explain it.",
+  "choices": [
+   "fewer",
+   "lesser",
+   "more",
+   "less"
+  ],
+  "answer": "less",
+  "ja": "この理論を理解できる人はほとんどいない。まして説明できる人などいない。",
+  "why": "few は否定の意味。否定の後は still less。",
+  "wrong": {
+   "more": "still more は肯定の後で使う。few は否定の意味。",
+   "fewer": "fewer は名詞の数に使う。",
+   "lesser": "still lesser という形はない。"
+  }
+ },
+ {
+  "id": "HI-O-081",
+  "unit": "比較",
+  "level": "応用",
+  "set": 9,
+  "card": "HI-06",
+  "type": "空所補充",
+  "stem": "Good writing depends not so much on long words ( ) on clear thinking.",
+  "choices": [
+   "nor",
+   "but",
+   "as",
+   "than"
+  ],
+  "answer": "as",
+  "ja": "よい文章は長い単語よりもむしろ明確な思考による。",
+  "why": "not so much A as B。",
+  "wrong": {
+   "than": "not so much は than と組まない。",
+   "but": "not A but B と混同している。so much があるので as。",
+   "nor": "nor では構文にならない。"
+  }
+ },
+ {
+  "id": "HI-O-082",
+  "unit": "比較",
+  "level": "応用",
+  "set": 9,
+  "card": "HI-25",
+  "type": "空所補充",
+  "stem": "I answered every question to the best of my ( ).",
+  "choices": [
+   "enable",
+   "able",
+   "ability",
+   "capable"
+  ],
+  "answer": "ability",
+  "ja": "私はすべての質問に力の限り答えた。",
+  "why": "to the best of one's ability で「力の限り」。my の後は名詞。",
+  "wrong": {
+   "able": "able は形容詞で my の後に置けない。",
+   "capable": "capable は形容詞で my の後に置けない。",
+   "enable": "enable は動詞。"
+  }
+ },
+ {
+  "id": "HI-O-083",
+  "unit": "比較",
+  "level": "応用",
+  "set": 9,
+  "card": "HI-24",
+  "type": "空所補充",
+  "stem": "Getting lost in the mountains was the ( ) thing we had expected.",
+  "choices": [
+   "last",
+   "lastly",
+   "later",
+   "latest"
+  ],
+  "answer": "last",
+  "ja": "山で道に迷うなんて、まったく予想していなかった。",
+  "why": "the last thing (that) S V で「最も～しそうにないこと」。",
+  "wrong": {
+   "latest": "latest は「最新の」。",
+   "lastly": "lastly は「最後に」という副詞。",
+   "later": "the later thing では意味が通らない。"
+  }
+ },
+ {
+  "id": "HI-O-084",
+  "unit": "比較",
+  "level": "応用",
+  "set": 9,
+  "card": "HI-18",
+  "type": "空所補充",
+  "stem": "She knew better ( ) argue with her boss in front of clients.",
+  "choices": [
+   "to",
+   "rather than",
+   "than",
+   "than to"
+  ],
+  "answer": "than to",
+  "ja": "彼女は客の前で上司と言い争うほど愚かではなかった。",
+  "why": "know better than to do。",
+  "wrong": {
+   "than": "than の後に to が必要。",
+   "to": "better の後に than が必要。",
+   "rather than": "know better rather than という形はない。"
+  }
+ },
+ {
+  "id": "HI-O-085",
+  "unit": "比較",
+  "level": "応用",
+  "set": 9,
+  "card": "HI-03",
+  "type": "空所補充",
+  "stem": "It was as ( ) as I have ever experienced.",
+  "choices": [
+   "hot summer a",
+   "a hot summer",
+   "a summer as hot",
+   "hot a summer"
+  ],
+  "answer": "hot a summer",
+  "ja": "それは今まで経験したことがないほど暑い夏だった。",
+  "why": "as の後は「形容詞＋a＋名詞」の語順（as hot a summer as）。",
+  "wrong": {
+   "a hot summer": "as の直後に a を置くのは誤り。",
+   "hot summer a": "a は名詞の前に置く。",
+   "a summer as hot": "as が重なり、文の形がくずれる。"
+  }
+ },
+ {
+  "id": "HI-O-086",
+  "unit": "比較",
+  "level": "応用",
+  "set": 9,
+  "card": "HI-12",
+  "type": "空所補充",
+  "stem": "The ( ) we have, the more we want.",
+  "choices": [
+   "much",
+   "many",
+   "most",
+   "more"
+  ],
+  "answer": "more",
+  "ja": "持てば持つほど欲しくなる。",
+  "why": "The 比較級 ～, the 比較級 … の形。",
+  "wrong": {
+   "much": "比較級にしないと構文にならない。",
+   "most": "最上級は使わない。",
+   "many": "原級では構文にならない。"
+  }
+ },
+ {
+  "id": "HI-O-087",
+  "unit": "比較",
+  "level": "応用",
+  "set": 9,
+  "card": "HI-15",
+  "type": "空所補充",
+  "stem": "He is always willing to help strangers, ( ) his own friends.",
+  "choices": [
+   "any less",
+   "much less",
+   "much more",
+   "still fewer"
+  ],
+  "answer": "much more",
+  "ja": "彼はいつも見知らぬ人を喜んで助ける。まして自分の友人ならなおさらだ。",
+  "why": "肯定文の後の「まして～はなおさら」は much more。",
+  "wrong": {
+   "much less": "much less は否定文の後で使う。",
+   "still fewer": "fewer は名詞の数に使う。",
+   "any less": "any less では意味が通らない。"
+  }
+ },
+ {
+  "id": "HI-O-088",
+  "unit": "比較",
+  "level": "応用",
+  "set": 9,
+  "card": "HI-10",
+  "type": "空所補充",
+  "stem": "Of the two answers, the second is ( ) accurate one.",
+  "choices": [
+   "the more",
+   "more",
+   "most",
+   "the most"
+  ],
+  "answer": "the more",
+  "ja": "2つの答えのうち、2つ目の方が正確だ。",
+  "why": "of the two で「より～な方」は the ＋比較級。",
+  "wrong": {
+   "the most": "2つの比較に最上級は使わない。",
+   "more": "the が必要。",
+   "most": "2つの比較に最上級は使わない。"
+  }
+ },
+ {
+  "id": "HI-O-089",
+  "unit": "比較",
+  "level": "応用",
+  "set": 9,
+  "card": "HI-22",
+  "type": "空所補充",
+  "stem": "Hardly any other singer in Japan has sold as many records ( ) she has.",
+  "choices": [
+   "than",
+   "so",
+   "as",
+   "that"
+  ],
+  "answer": "as",
+  "ja": "日本で彼女ほど多くのレコードを売った歌手はほとんどいない。",
+  "why": "as many ～ as の後半なので as。",
+  "wrong": {
+   "than": "than は比較級と組む。",
+   "so": "so は as ～ as の後半には使わない。",
+   "that": "that では比較の相手を表せない。"
+  }
+ },
+ {
+  "id": "HI-O-090",
+  "unit": "比較",
+  "level": "応用",
+  "set": 9,
+  "card": "HI-04",
+  "type": "空所補充",
+  "stem": "The new refrigerator uses only ( ) the electricity of the old one.",
+  "choices": [
+   "as one-third",
+   "one-third",
+   "one-third as",
+   "one-three"
+  ],
+  "answer": "one-third",
+  "ja": "新しい冷蔵庫は古いものの3分の1の電気しか使わない。",
+  "why": "分数＋the＋名詞＋of の型。one-third the electricity of ～。",
+  "wrong": {
+   "one-third as": "the ～ of の型に as は不要。",
+   "as one-third": "分数の前に as は置かない。",
+   "one-three": "3分の1は one-third。"
+  }
+ }
+]

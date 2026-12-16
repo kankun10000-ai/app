@@ -1,0 +1,6212 @@
+[
+ {
+  "id": "KT-K-001",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 1,
+  "card": "KT-02",
+  "type": "空所補充",
+  "stem": "If I had checked my bag before leaving this morning, I ( ) my lunch at home.",
+  "choices": [
+   "hadn't left",
+   "wouldn't have left",
+   "won't leave",
+   "wouldn't leave"
+  ],
+  "answer": "wouldn't have left",
+  "ja": "今朝出かける前にかばんを確かめていたら、弁当を家に置き忘れなかっただろう。",
+  "why": "if 節が had checked で今朝（過去）のこと。主節は would not have p.p.。",
+  "wrong": {
+   "wouldn't leave": "would not＋原形は今のことで、今朝の話と合わない。",
+   "won't leave": "will は直説法で、仮定法の主節にならない。",
+   "hadn't left": "主節に had p.p. は使わない。"
+  }
+ },
+ {
+  "id": "KT-K-002",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 1,
+  "card": "KT-01",
+  "type": "空所補充",
+  "stem": "If our class ( ) a bigger room, we could hold the concert there.",
+  "choices": [
+   "would have",
+   "had",
+   "have",
+   "will have"
+  ],
+  "answer": "had",
+  "ja": "私たちのクラスにもっと広い部屋があれば、そこでコンサートを開けるのに。",
+  "why": "主節が could hold なので、今の事実に反する仮定。if 節は過去形 had。",
+  "wrong": {
+   "have": "現在形は実際にありうる条件で、主節の could と合わない。",
+   "will have": "条件の if 節に will は使わない。",
+   "would have": "if 節に would は入れない。"
+  }
+ },
+ {
+  "id": "KT-K-003",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 1,
+  "card": "KT-03",
+  "type": "空所補充",
+  "stem": "If she hadn't missed the bus, she ( ) here with us now.",
+  "choices": [
+   "will be",
+   "is",
+   "would be",
+   "would have been"
+  ],
+  "answer": "would be",
+  "ja": "バスに乗り遅れていなければ、彼女は今ここに私たちといるだろう。",
+  "why": "乗り遅れたのは過去、主節は now の話なので would＋原形。",
+  "wrong": {
+   "would have been": "would have been は過去の結果で、now と合わない。",
+   "will be": "will は直説法で、仮定法の主節にならない。",
+   "is": "is は事実を述べる形で、仮定の結果にならない。"
+  }
+ },
+ {
+  "id": "KT-K-004",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 1,
+  "card": "KT-11",
+  "type": "空所補充",
+  "stem": "To see her paint, you ( ) she was a professional artist.",
+  "choices": [
+   "thought",
+   "would think",
+   "will think",
+   "think"
+  ],
+  "answer": "would think",
+  "ja": "彼女が絵を描くのを見たら、プロの画家だと思うだろう。",
+  "why": "To see ～が「見れば」と条件を表す。主節は would＋原形。",
+  "wrong": {
+   "will think": "will は直説法で、仮定の気持ちが出ない。",
+   "thought": "過去形だけでは仮定の結果にならない。",
+   "think": "現在形では「思うだろう」という仮定にならない。"
+  }
+ },
+ {
+  "id": "KT-K-005",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 1,
+  "card": "KT-08",
+  "type": "空所補充",
+  "stem": "It's high time the town ( ) the old playground.",
+  "choices": [
+   "will repair",
+   "repairs",
+   "repaired",
+   "has repaired"
+  ],
+  "answer": "repaired",
+  "ja": "町はとっくに古い遊び場を修理すべきころだ。",
+  "why": "It's high time S＋過去形で「とっくに～すべきころ」。",
+  "wrong": {
+   "repairs": "現在形は It's high time S の後ろに使わない。",
+   "will repair": "will は It's time S の後ろに使わない。",
+   "has repaired": "現在完了は It's time S の後ろに使わない。"
+  }
+ },
+ {
+  "id": "KT-K-006",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 1,
+  "card": "KT-05",
+  "type": "空所補充",
+  "stem": "If he ( ) free now, ask him to help you.",
+  "choices": [
+   "had been",
+   "were",
+   "is",
+   "would be"
+  ],
+  "answer": "is",
+  "ja": "彼が今ひまなら、手伝ってくれるよう頼みなさい。",
+  "why": "主節が命令文で、実際にありうる条件なので直説法 is。",
+  "wrong": {
+   "were": "were は仮定法で、命令文と合わない。",
+   "had been": "過去完了は過去の仮定で、now と合わない。",
+   "would be": "if 節に would は入れない。"
+  }
+ },
+ {
+  "id": "KT-K-007",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 1,
+  "card": "KT-09",
+  "type": "空所補充",
+  "stem": "My uncle talked about the war as if he ( ) in it himself, though he was born after it.",
+  "choices": [
+   "has fought",
+   "would fight",
+   "had fought",
+   "fights"
+  ],
+  "answer": "had fought",
+  "ja": "おじはまるで自分が戦ったかのように戦争の話をしたが、実は戦後生まれだ。",
+  "why": "戦ったのは話したときより前のことなので had p.p.。",
+  "wrong": {
+   "fights": "現在形は主節の talked と時制が合わない。",
+   "would fight": "would fight では「戦ったかのよう」にならない。",
+   "has fought": "現在完了は主節の過去と合わない。"
+  }
+ },
+ {
+  "id": "KT-K-008",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 1,
+  "card": "KT-13",
+  "type": "空所補充",
+  "stem": "You ( ) me earlier! I waited for an hour.",
+  "choices": [
+   "could have called",
+   "must call",
+   "can call",
+   "could call"
+  ],
+  "answer": "could have called",
+  "ja": "もっと早く電話してくれてもよかったのに！1時間も待ったよ。",
+  "why": "過去にしなかったことへの不満なので could have p.p.。",
+  "wrong": {
+   "can call": "can は今・これからのことで、待った過去と合わない。",
+   "could call": "could＋原形はこれからの提案で、過去と合わない。",
+   "must call": "must は「～しなければならない」で過去の不満にならない。"
+  }
+ },
+ {
+  "id": "KT-K-009",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 1,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "I wish I ( ) my umbrella at home this morning; now I'm all wet.",
+  "choices": [
+   "don't leave",
+   "hadn't left",
+   "haven't left",
+   "didn't leave"
+  ],
+  "answer": "hadn't left",
+  "ja": "今朝傘を家に置いてこなければよかった。今はびしょぬれだ。",
+  "why": "this morning の後悔なので I wish＋had p.p.。",
+  "wrong": {
+   "didn't leave": "過去形は今への願望で、this morning と合わない。",
+   "don't leave": "現在形は wish の後ろに使えない。",
+   "haven't left": "現在完了は this morning のような過去の時と使えない。"
+  }
+ },
+ {
+  "id": "KT-K-010",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 1,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "( ) I been in your position, I would have done the same thing.",
+  "choices": [
+   "Have",
+   "Had",
+   "Were",
+   "If"
+  ],
+  "answer": "Had",
+  "ja": "私があなたの立場だったら、同じことをしただろう。",
+  "why": "後ろが been で主節が would have done なので Had I been。",
+  "wrong": {
+   "Were": "Were の後ろに been は続かない。",
+   "If": "If を使うなら If I had been と had が必要。",
+   "Have": "現在完了の倒置は仮定法にならない。"
+  }
+ },
+ {
+  "id": "KT-K-011",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 2,
+  "card": "KT-02",
+  "type": "空所補充",
+  "stem": "If she ( ) the map carefully, she wouldn't have gotten lost yesterday.",
+  "choices": [
+   "has read",
+   "would read",
+   "had read",
+   "read"
+  ],
+  "answer": "had read",
+  "ja": "地図をよく読んでいたら、彼女は昨日道に迷わなかっただろう。",
+  "why": "主節が wouldn't have gotten で昨日のこと。if 節は had p.p.。",
+  "wrong": {
+   "read": "過去形は今の仮定で、主節の would have p.p. と合わない。",
+   "has read": "現在完了は仮定法の形ではない。",
+   "would read": "if 節に would は入れない。"
+  }
+ },
+ {
+  "id": "KT-K-012",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 2,
+  "card": "KT-10",
+  "type": "空所補充",
+  "stem": "If it ( ) not for the sun, plants could not grow.",
+  "choices": [
+   "has",
+   "were",
+   "is",
+   "had"
+  ],
+  "answer": "were",
+  "ja": "太陽がなければ、植物は育たないだろう。",
+  "why": "If it were not for ～で「（今）～がなければ」。主節は could＋原形。",
+  "wrong": {
+   "is": "is は直説法で、could grow と合わない。",
+   "had": "had なら had not been for の形が必要。",
+   "has": "has not for という形はない。"
+  }
+ },
+ {
+  "id": "KT-K-013",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 2,
+  "card": "KT-08",
+  "type": "空所補充",
+  "stem": "It's about time we ( ) dinner.",
+  "choices": [
+   "had",
+   "to have",
+   "will have",
+   "are having"
+  ],
+  "answer": "had",
+  "ja": "そろそろ夕食にしてもいいころだ。",
+  "why": "It's about time S＋過去形の形。",
+  "wrong": {
+   "are having": "進行形は It's time S の後ろに使わない。",
+   "will have": "will は It's time S の後ろに使わない。",
+   "to have": "to 不定詞を使うなら for us to have の形になる。"
+  }
+ },
+ {
+  "id": "KT-K-014",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 2,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "Were I to move abroad, I ( ) my dog with me.",
+  "choices": [
+   "took",
+   "will take",
+   "would take",
+   "would have taken"
+  ],
+  "answer": "would take",
+  "ja": "仮に外国に引っ越すとしたら、犬を連れていくだろう。",
+  "why": "Were I to move＝If I were to move。主節は would＋原形。",
+  "wrong": {
+   "will take": "will は were to の文の主節に合わない。",
+   "would have taken": "would have p.p. は過去の結果で、未来の仮定と合わない。",
+   "took": "過去形だけでは仮定の結果にならない。"
+  }
+ },
+ {
+  "id": "KT-K-015",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 2,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "If only I ( ) more time to finish this report!",
+  "choices": [
+   "have",
+   "will have",
+   "had",
+   "having"
+  ],
+  "answer": "had",
+  "ja": "このレポートを仕上げる時間がもっとあればなあ！",
+  "why": "If only＋過去形で今の事実に反する願望。",
+  "wrong": {
+   "have": "have は直説法で、願望の意味にならない。",
+   "will have": "will は願望の内容に合わない。",
+   "having": "動詞が -ing 形だけでは文にならない。"
+  }
+ },
+ {
+  "id": "KT-K-016",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 2,
+  "card": "KT-03",
+  "type": "空所補充",
+  "stem": "If you ( ) your jacket this morning, you wouldn't be cold now.",
+  "choices": [
+   "wore",
+   "wear",
+   "had worn",
+   "have worn"
+  ],
+  "answer": "had worn",
+  "ja": "今朝上着を着ていっていれば、今寒くないのに。",
+  "why": "this morning（過去）のことなので if 節は had p.p.。主節は now の話。",
+  "wrong": {
+   "wore": "過去形だと今の仮定になり、this morning の話と合わない。",
+   "have worn": "現在完了は仮定法の形ではない。",
+   "wear": "現在形は直説法で、主節の wouldn't と合わない。"
+  }
+ },
+ {
+  "id": "KT-K-017",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 2,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "( ) I good at drawing, I would design posters for the festival.",
+  "choices": [
+   "Am",
+   "If",
+   "Had",
+   "Were"
+  ],
+  "answer": "Were",
+  "ja": "絵が得意なら、祭りのポスターをデザインするのに。",
+  "why": "If I were good at drawing の if を省いた倒置。were が主語の前に出る。",
+  "wrong": {
+   "If": "If を使うなら If I were good と動詞が必要。",
+   "Am": "am は直説法で倒置の形にならない。",
+   "Had": "Had I なら後ろは過去分詞。good は続かない。"
+  }
+ },
+ {
+  "id": "KT-K-018",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 2,
+  "card": "KT-13",
+  "type": "空所補充",
+  "stem": "Our new apartment is close to the station and the school. The location couldn't be ( ).",
+  "choices": [
+   "most convenient",
+   "very convenient",
+   "less convenient",
+   "more convenient"
+  ],
+  "answer": "more convenient",
+  "ja": "新しいアパートは駅にも学校にも近い。立地はこれ以上ないほど便利だ。",
+  "why": "couldn't be＋比較級で「これ以上～にはなりえない」＝最高に～。",
+  "wrong": {
+   "most convenient": "最上級は使わない。",
+   "very convenient": "very＋原級では「あまり便利ではありえない」となり意味が合わない。",
+   "less convenient": "less では「まったく不便」となり、駅や学校に近いことと矛盾する。"
+  }
+ },
+ {
+  "id": "KT-K-019",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 2,
+  "card": "KT-01",
+  "type": "空所補充",
+  "stem": "If my sister lived nearer, I ( ) her more often.",
+  "choices": [
+   "will visit",
+   "would visit",
+   "visit",
+   "am visiting"
+  ],
+  "answer": "would visit",
+  "ja": "姉がもっと近くに住んでいれば、もっと頻繁に訪ねるのに。",
+  "why": "if 節が過去形 lived なので仮定法過去。主節は would＋原形。",
+  "wrong": {
+   "will visit": "will は直説法。if 節の過去形 lived と合わない。",
+   "visit": "現在形では「～するのに」という仮定の気持ちが出ない。",
+   "am visiting": "進行形の直説法で、仮定法の主節にならない。"
+  }
+ },
+ {
+  "id": "KT-K-020",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 2,
+  "card": "KT-11",
+  "type": "空所補充",
+  "stem": "A good coach ( ) not have shouted at the players like that.",
+  "choices": [
+   "does",
+   "has",
+   "would",
+   "is"
+  ],
+  "answer": "would",
+  "ja": "よいコーチなら、あんなふうに選手をどなりつけなかっただろう。",
+  "why": "主語 A good coach に「よいコーチなら」という条件がこもる。後ろが have shouted なので would。",
+  "wrong": {
+   "does": "does の後ろに have shouted は続かない。",
+   "has": "has の後ろに have shouted は続かない。",
+   "is": "is の後ろに have shouted は続かない。"
+  }
+ },
+ {
+  "id": "KT-K-021",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 3,
+  "card": "KT-08",
+  "type": "空所補充",
+  "stem": "It's time the children ( ) their rooms.",
+  "choices": [
+   "cleaned",
+   "have cleaned",
+   "cleaning",
+   "will clean"
+  ],
+  "answer": "cleaned",
+  "ja": "そろそろ子どもたちは部屋を掃除してもいいころだ。",
+  "why": "It's time S＋過去形の形。",
+  "wrong": {
+   "will clean": "will は It's time S の後ろに使わない。",
+   "have cleaned": "現在完了は It's time S の後ろに使わない。",
+   "cleaning": "-ing 形だけでは S＋V にならない。"
+  }
+ },
+ {
+  "id": "KT-K-022",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 3,
+  "card": "KT-14",
+  "type": "空所補充",
+  "stem": "The teacher suggested that we ( ) our essays again.",
+  "choices": [
+   "will check",
+   "to check",
+   "check",
+   "checking"
+  ],
+  "answer": "check",
+  "ja": "先生は私たちに作文を見直すよう提案した。",
+  "why": "suggest that S＋（should）原形。that 節の動詞は原形。",
+  "wrong": {
+   "to check": "that 節の動詞に to 不定詞は使えない。",
+   "checking": "-ing 形だけでは that 節の動詞にならない。",
+   "will check": "提案の that 節に will は使わない。"
+  }
+ },
+ {
+  "id": "KT-K-023",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 3,
+  "card": "KT-03",
+  "type": "空所補充",
+  "stem": "If I had saved more money last year, I ( ) a new bike now.",
+  "choices": [
+   "could buy",
+   "can buy",
+   "bought",
+   "could have bought"
+  ],
+  "answer": "could buy",
+  "ja": "去年もっとお金をためていたら、今新しい自転車が買えるのに。",
+  "why": "if 節は last year、主節は now の話。主節は could＋原形。",
+  "wrong": {
+   "could have bought": "could have p.p. は過去のことで、now と合わない。",
+   "can buy": "can は直説法で、仮定法の主節にならない。",
+   "bought": "過去形だけでは仮定の結果にならない。"
+  }
+ },
+ {
+  "id": "KT-K-024",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 3,
+  "card": "KT-10",
+  "type": "空所補充",
+  "stem": "( ) the timer, I would have burned the cookies.",
+  "choices": [
+   "If",
+   "Unless",
+   "With",
+   "Without"
+  ],
+  "answer": "Without",
+  "ja": "タイマーがなかったら、クッキーを焦がしていただろう。",
+  "why": "Without ～で「～がなかったら」。主節が would have p.p. なので過去の仮定。",
+  "wrong": {
+   "With": "With では「タイマーがあったら焦がした」となり意味が逆。",
+   "If": "If の後ろには S＋V が必要。",
+   "Unless": "unless は接続詞で、後ろに名詞だけは置けない。"
+  }
+ },
+ {
+  "id": "KT-K-025",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 3,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "( ) I known the truth, I would have told you.",
+  "choices": [
+   "If",
+   "Have",
+   "Did",
+   "Had"
+  ],
+  "answer": "Had",
+  "ja": "本当のことを知っていたら、あなたに話していただろう。",
+  "why": "If I had known の if を省いた倒置。had が主語の前に出る。",
+  "wrong": {
+   "If": "If を使うなら If I had known と had が必要。",
+   "Have": "現在完了の倒置は仮定法にならない。",
+   "Did": "Did の後ろは原形で、known は続かない。"
+  }
+ },
+ {
+  "id": "KT-K-026",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 3,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "( ) you to visit Kyoto, which temple would you see first?",
+  "choices": [
+   "Should",
+   "Were",
+   "If",
+   "Had"
+  ],
+  "answer": "Were",
+  "ja": "仮に京都を訪れるとしたら、どの寺を最初に見ますか。",
+  "why": "後ろが to visit なので Were you to visit（＝If you were to visit）。",
+  "wrong": {
+   "If": "If を使うなら If you were to visit と were が必要。",
+   "Should": "Should の後ろは原形で、to は来ない。",
+   "Had": "Had の後ろは過去分詞で、to visit は続かない。"
+  }
+ },
+ {
+  "id": "KT-K-027",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 3,
+  "card": "KT-01",
+  "type": "空所補充",
+  "stem": "If she ( ) the answer, she would tell us.",
+  "choices": [
+   "knows",
+   "will know",
+   "knew",
+   "has known"
+  ],
+  "answer": "knew",
+  "ja": "もし彼女が答えを知っていれば、私たちに教えてくれるだろうに。",
+  "why": "主節が would tell なので今の事実に反する仮定。if 節は過去形 knew。",
+  "wrong": {
+   "knows": "現在形は直説法で、主節の would と合わない。",
+   "will know": "条件の if 節に will は使わない。",
+   "has known": "現在完了は仮定法の if 節の形ではない。"
+  }
+ },
+ {
+  "id": "KT-K-028",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 3,
+  "card": "KT-11",
+  "type": "空所補充",
+  "stem": "Fifty years ago, this machine ( ) a whole room.",
+  "choices": [
+   "would have filled",
+   "would fill",
+   "will fill",
+   "fills"
+  ],
+  "answer": "would have filled",
+  "ja": "50年前なら、この機械は部屋をまるごと1つ占めていただろう。",
+  "why": "Fifty years ago が「50年前なら」と過去の条件を表す。主節は would have p.p.。",
+  "wrong": {
+   "would fill": "would＋原形は今の仮定で、fifty years ago と合わない。",
+   "will fill": "will は未来の直説法で、過去と合わない。",
+   "fills": "現在形は fifty years ago と合わない。"
+  }
+ },
+ {
+  "id": "KT-K-029",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 3,
+  "card": "KT-02",
+  "type": "空所補充",
+  "stem": "The festival ( ) more visitors last Saturday if the posters had been put up earlier.",
+  "choices": [
+   "may attract",
+   "might have attracted",
+   "might attract",
+   "attracted"
+  ],
+  "answer": "might have attracted",
+  "ja": "ポスターがもっと早く貼られていたら、先週の土曜の祭りにはもっと人が来たかもしれない。",
+  "why": "if 節が had been put up で過去のこと。主節は might have p.p.。",
+  "wrong": {
+   "might attract": "might＋原形は今・これからのことで、last Saturday と合わない。",
+   "may attract": "may＋原形は直説法で、仮定の意味にならない。",
+   "attracted": "過去形だけでは仮定の結果にならない。"
+  }
+ },
+ {
+  "id": "KT-K-030",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 3,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "She wishes she ( ) in a big city.",
+  "choices": [
+   "will live",
+   "lives",
+   "lived",
+   "has lived"
+  ],
+  "answer": "lived",
+  "ja": "彼女は大都市に住んでいればいいのにと思っている。",
+  "why": "今の事実に反する願望なので過去形 lived。",
+  "wrong": {
+   "lives": "現在形は wish の後ろに使えない。",
+   "will live": "will は願望の内容に合わない。",
+   "has lived": "現在完了は wish の後ろの仮定法の形ではない。"
+  }
+ },
+ {
+  "id": "KT-K-031",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 4,
+  "card": "KT-14",
+  "type": "空所補充",
+  "stem": "My mother insisted that I ( ) a doctor.",
+  "choices": [
+   "see",
+   "seeing",
+   "to see",
+   "will see"
+  ],
+  "answer": "see",
+  "ja": "母は私に医者に診てもらうよう強く言った。",
+  "why": "要求の insist that S＋原形。",
+  "wrong": {
+   "to see": "that 節の動詞に to 不定詞は使えない。",
+   "will see": "要求の that 節に will は使わない。",
+   "seeing": "-ing 形だけでは that 節の動詞にならない。"
+  }
+ },
+ {
+  "id": "KT-K-032",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 4,
+  "card": "KT-11",
+  "type": "空所補充",
+  "stem": "Raised in the countryside, she ( ) have learned the names of many birds.",
+  "choices": [
+   "would",
+   "will",
+   "does",
+   "is"
+  ],
+  "answer": "would",
+  "ja": "田舎で育っていたら、彼女は多くの鳥の名前を覚えていただろう。",
+  "why": "Raised in ～が「育っていたら」と条件を表す。後ろが have learned なので would。",
+  "wrong": {
+   "will": "will では過去の仮定にならない。",
+   "does": "does の後ろに have learned は続かない。",
+   "is": "is の後ろに have learned は続かない。"
+  }
+ },
+ {
+  "id": "KT-K-033",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 4,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "Had the store opened on time, the line ( ) so long.",
+  "choices": [
+   "will not get",
+   "would not get",
+   "would not have gotten",
+   "did not get"
+  ],
+  "answer": "would not have gotten",
+  "ja": "店が時間どおりに開いていたら、列はあんなに長くならなかっただろう。",
+  "why": "Had the store opened＝If the store had opened で過去の仮定。主節は would not have p.p.。",
+  "wrong": {
+   "would not get": "would not＋原形は今のことで、過去の出来事と合わない。",
+   "will not get": "will は直説法で、仮定法の主節にならない。",
+   "did not get": "did not get は事実の否定で、列が長くなった事実と矛盾する。"
+  }
+ },
+ {
+  "id": "KT-K-034",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 4,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "( ) the alarm ring, leave the building at once.",
+  "choices": [
+   "Were",
+   "Should",
+   "Would",
+   "Did"
+  ],
+  "answer": "Should",
+  "ja": "万一警報が鳴ったら、すぐに建物から出なさい。",
+  "why": "If the alarm should ring の倒置。後ろが原形 ring なので Should。",
+  "wrong": {
+   "Would": "Would は条件を表す倒置にならない。",
+   "Were": "Were なら Were the alarm to ring と to が必要。",
+   "Did": "Did the alarm ring は疑問文の形で、条件にならない。"
+  }
+ },
+ {
+  "id": "KT-K-035",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 4,
+  "card": "KT-04",
+  "type": "空所補充",
+  "stem": "If you ( ) see Mr. Kato, please give him this letter.",
+  "choices": [
+   "had",
+   "would",
+   "were",
+   "should"
+  ],
+  "answer": "should",
+  "ja": "万一加藤さんに会ったら、この手紙を渡してください。",
+  "why": "後ろが原形 see で主節が命令文なので、「万一～したら」の should。",
+  "wrong": {
+   "would": "if 節に would は入れない。",
+   "were": "were なら were to see と to が必要。",
+   "had": "had の後ろは過去分詞で、原形 see は続かない。"
+  }
+ },
+ {
+  "id": "KT-K-036",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 4,
+  "card": "KT-01",
+  "type": "空所補充",
+  "stem": "What would you do if you ( ) a wallet on the street?",
+  "choices": [
+   "find",
+   "found",
+   "have found",
+   "will find"
+  ],
+  "answer": "found",
+  "ja": "道で財布を見つけたら、あなたならどうしますか。",
+  "why": "主節が would do なので仮定法過去。if 節は過去形 found。",
+  "wrong": {
+   "find": "現在形は直説法で、would do と合わない。",
+   "will find": "条件の if 節に will は使わない。",
+   "have found": "現在完了は仮定法の形ではない。"
+  }
+ },
+ {
+  "id": "KT-K-037",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 4,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "I wish you ( ) me about the steep path before we started.",
+  "choices": [
+   "had warned",
+   "warn",
+   "have warned",
+   "warned"
+  ],
+  "answer": "had warned",
+  "ja": "出発前に険しい道のことを教えてくれていたらよかったのに。",
+  "why": "出発前（過去）のことへの願望なので had p.p.。",
+  "wrong": {
+   "warned": "過去形は今への願望で、出発前の話と合わない。",
+   "warn": "原形は wish の後ろに使えない。",
+   "have warned": "現在完了は仮定法の形ではない。"
+  }
+ },
+ {
+  "id": "KT-K-038",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 4,
+  "card": "KT-10",
+  "type": "空所補充",
+  "stem": "If it had not been ( ) his advice, I would have made a big mistake.",
+  "choices": [
+   "with",
+   "for",
+   "of",
+   "by"
+  ],
+  "answer": "for",
+  "ja": "彼の助言がなかったら、大きな間違いをしていただろう。",
+  "why": "If it had not been for ～で「（あのとき）～がなかったら」。",
+  "wrong": {
+   "with": "with ではこの意味にならない。",
+   "by": "by ではこの意味にならない。",
+   "of": "of ではこの意味にならない。"
+  }
+ },
+ {
+  "id": "KT-K-039",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 4,
+  "card": "KT-08",
+  "type": "空所補充",
+  "stem": "Isn't it time you ( ) a new phone?",
+  "choices": [
+   "bought",
+   "to buy",
+   "will buy",
+   "have bought"
+  ],
+  "answer": "bought",
+  "ja": "そろそろ新しい電話を買ってもいいころじゃない？",
+  "why": "Isn't it time S＋過去形？で「～してもいいころでは？」。",
+  "wrong": {
+   "will buy": "will は It's time S の後ろに使わない。",
+   "have bought": "現在完了は It's time S の後ろに使わない。",
+   "to buy": "you の後ろに to 不定詞だけは置けない。"
+  }
+ },
+ {
+  "id": "KT-K-040",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 4,
+  "card": "KT-02",
+  "type": "空所補充",
+  "stem": "If you had told me about the party, I ( ) you a present.",
+  "choices": [
+   "would bring",
+   "would have brought",
+   "will bring",
+   "brought"
+  ],
+  "answer": "would have brought",
+  "ja": "パーティーのことを教えてくれていたら、プレゼントを持ってきたのに。",
+  "why": "if 節が had told なので過去の事実に反する仮定。主節は would have p.p.。",
+  "wrong": {
+   "would bring": "would＋原形は今のことで、had told と合わない。",
+   "will bring": "will は直説法で、仮定法の主節にならない。",
+   "brought": "過去形だけでは仮定の結果にならない。"
+  }
+ },
+ {
+  "id": "KT-K-041",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 5,
+  "card": "KT-10",
+  "type": "空所補充",
+  "stem": "( ) for the rain, we would have finished the game.",
+  "choices": [
+   "With",
+   "If",
+   "But",
+   "Without"
+  ],
+  "answer": "But",
+  "ja": "雨がなかったら、試合を終えられただろう。",
+  "why": "But for ～で「～がなかったら」。",
+  "wrong": {
+   "Without": "Without なら for は不要。",
+   "If": "If なら If it had not been for と S＋V が必要。",
+   "With": "With for という形はない。"
+  }
+ },
+ {
+  "id": "KT-K-042",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 5,
+  "card": "KT-04",
+  "type": "空所補充",
+  "stem": "If all the ice in the world ( ) melt, many cities would be under water.",
+  "choices": [
+   "is to",
+   "will",
+   "were to",
+   "would"
+  ],
+  "answer": "were to",
+  "ja": "仮に世界中の氷がとけたら、多くの都市が水没するだろう。",
+  "why": "ありそうにないことの仮定で主節が would なので、If S were to＋原形。",
+  "wrong": {
+   "is to": "is to は直説法で、主節の would と合わない。",
+   "will": "条件の if 節に will は使わない。",
+   "would": "if 節に would は入れない。"
+  }
+ },
+ {
+  "id": "KT-K-043",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 5,
+  "card": "KT-09",
+  "type": "空所補充",
+  "stem": "He looks as if he ( ) a marathon.",
+  "choices": [
+   "had run",
+   "would run",
+   "has to run",
+   "will run"
+  ],
+  "answer": "had run",
+  "ja": "彼はまるでマラソンを走ってきたかのような様子だ。",
+  "why": "走ったのは今の様子より前のことなので as if＋had p.p.。",
+  "wrong": {
+   "will run": "will は as if 節の仮定に使わない。",
+   "would run": "would run では「走ってきたかのよう」の意味にならない。",
+   "has to run": "has to run は「走らなければならない」で意味が合わない。"
+  }
+ },
+ {
+  "id": "KT-K-044",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 5,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "If only he ( ) listened to his parents!",
+  "choices": [
+   "had",
+   "did",
+   "has",
+   "would"
+  ],
+  "answer": "had",
+  "ja": "彼が両親の言うことを聞いていたらなあ！",
+  "why": "後ろが listened（過去分詞）なので had＋p.p.。過去への願望。",
+  "wrong": {
+   "has": "has listened は直説法で、願望の意味にならない。",
+   "would": "would の後ろは原形で、listened は続かない。",
+   "did": "did の後ろは原形で、listened は続かない。"
+  }
+ },
+ {
+  "id": "KT-K-045",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 5,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "( ) anyone ask for me, say I'm in the library.",
+  "choices": [
+   "Were",
+   "If",
+   "Would",
+   "Should"
+  ],
+  "answer": "Should",
+  "ja": "万一誰かが私を訪ねてきたら、図書館にいると伝えて。",
+  "why": "後ろが原形 ask なので Should anyone ask（＝If anyone should ask）。",
+  "wrong": {
+   "If": "If なら If anyone asks と -s が必要。",
+   "Were": "Were なら Were anyone to ask と to が必要。",
+   "Would": "Would は条件を表す倒置にならない。"
+  }
+ },
+ {
+  "id": "KT-K-046",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 5,
+  "card": "KT-11",
+  "type": "空所補充",
+  "stem": "It would be kind of you ( ) me carry this box.",
+  "choices": [
+   "helping",
+   "to help",
+   "help",
+   "helped"
+  ],
+  "answer": "to help",
+  "ja": "この箱を運ぶのを手伝ってくれるとありがたいのですが。",
+  "why": "to 不定詞が「～してくれれば」と条件を表す。It would be kind of you to do の形。",
+  "wrong": {
+   "help": "原形だけでは of you の後ろに続かない。",
+   "helping": "-ing 形ではこの構文にならない。",
+   "helped": "過去形ではこの構文にならない。"
+  }
+ },
+ {
+  "id": "KT-K-047",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 5,
+  "card": "KT-01",
+  "type": "空所補充",
+  "stem": "If I ( ) the captain of the team, I would change the practice schedule.",
+  "choices": [
+   "were",
+   "will be",
+   "am",
+   "be"
+  ],
+  "answer": "were",
+  "ja": "私がチームのキャプテンなら、練習の予定を変えるだろう。",
+  "why": "主節が would change で、今の事実に反する仮定。be 動詞は were。",
+  "wrong": {
+   "am": "am は直説法で、would と合わない。",
+   "be": "if 節に原形 be は使わない。",
+   "will be": "条件の if 節に will は使わない。"
+  }
+ },
+ {
+  "id": "KT-K-048",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 5,
+  "card": "KT-02",
+  "type": "空所補充",
+  "stem": "If it ( ) last weekend, we would have gone hiking.",
+  "choices": [
+   "hadn't rained",
+   "didn't rain",
+   "wouldn't rain",
+   "doesn't rain"
+  ],
+  "answer": "hadn't rained",
+  "ja": "先週末雨が降らなかったら、ハイキングに行っただろう。",
+  "why": "主節が would have gone で先週末のこと。if 節は had p.p. の否定。",
+  "wrong": {
+   "didn't rain": "過去形は今の仮定で、would have gone と合わない。",
+   "doesn't rain": "現在形は直説法で、last weekend と合わない。",
+   "wouldn't rain": "if 節に would は入れない。"
+  }
+ },
+ {
+  "id": "KT-K-049",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 5,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "Had she taken a taxi, she ( ) in time for the meeting.",
+  "choices": [
+   "would have arrived",
+   "arrived",
+   "would arrive",
+   "will arrive"
+  ],
+  "answer": "would have arrived",
+  "ja": "タクシーに乗っていたら、彼女は会議に間に合っただろう。",
+  "why": "Had she taken＝If she had taken で過去の仮定。主節は would have p.p.。",
+  "wrong": {
+   "would arrive": "would＋原形は今のことで、過去の仮定と合わない。",
+   "will arrive": "will は直説法で、仮定法の主節にならない。",
+   "arrived": "過去形だけでは仮定の結果にならない。"
+  }
+ },
+ {
+  "id": "KT-K-050",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 5,
+  "card": "KT-14",
+  "type": "空所補充",
+  "stem": "It is necessary that every student ( ) the rules.",
+  "choices": [
+   "following",
+   "followed",
+   "should follow",
+   "will follow"
+  ],
+  "answer": "should follow",
+  "ja": "生徒全員が規則を守ることが必要だ。",
+  "why": "It is necessary that S＋should＋原形（または原形）。",
+  "wrong": {
+   "will follow": "necessary の that 節に will は使わない。",
+   "followed": "過去形は necessary の that 節に合わない。",
+   "following": "-ing 形だけでは that 節の動詞にならない。"
+  }
+ },
+ {
+  "id": "KT-K-051",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 6,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "Were he here now, he ( ) us what to do.",
+  "choices": [
+   "would tell",
+   "will tell",
+   "would have told",
+   "tells"
+  ],
+  "answer": "would tell",
+  "ja": "彼が今ここにいたら、どうすべきか教えてくれるだろう。",
+  "why": "Were he here＝If he were here で今の仮定。主節は would＋原形。",
+  "wrong": {
+   "would have told": "would have p.p. は過去の結果で、now と合わない。",
+   "will tell": "will は直説法で、仮定法の主節にならない。",
+   "tells": "現在形は事実を述べる形で、仮定の結果にならない。"
+  }
+ },
+ {
+  "id": "KT-K-052",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 6,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "I would have helped you, ( ) you asked me.",
+  "choices": [
+   "did",
+   "were",
+   "have",
+   "had"
+  ],
+  "answer": "had",
+  "ja": "頼んでくれていたら、手伝ってあげたのに。",
+  "why": "主節が would have helped なので、if you had asked の倒置 had you asked。",
+  "wrong": {
+   "were": "were の後ろに asked を置くと受け身になり、意味が通らない。",
+   "did": "did の後ろは原形で、asked は続かない。",
+   "have": "現在完了の倒置は仮定法にならない。"
+  }
+ },
+ {
+  "id": "KT-K-053",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 6,
+  "card": "KT-14",
+  "type": "空所補充",
+  "stem": "The manager demanded that the report ( ) by Friday.",
+  "choices": [
+   "be finished",
+   "to be finished",
+   "finishing",
+   "finish"
+  ],
+  "answer": "be finished",
+  "ja": "部長は報告書を金曜までに仕上げるよう求めた。",
+  "why": "demand that S＋原形。報告書は「仕上げられる」ので be p.p.。",
+  "wrong": {
+   "finish": "能動の原形では「報告書が仕上げる」になってしまう。",
+   "to be finished": "that 節の動詞に to 不定詞は使えない。",
+   "finishing": "-ing 形だけでは that 節の動詞にならない。"
+  }
+ },
+ {
+  "id": "KT-K-054",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 6,
+  "card": "KT-02",
+  "type": "空所補充",
+  "stem": "If the doctor ( ) earlier, the patient could have been saved.",
+  "choices": [
+   "came",
+   "has come",
+   "had come",
+   "would come"
+  ],
+  "answer": "had come",
+  "ja": "医者がもっと早く来ていたら、患者は助かったかもしれない。",
+  "why": "主節が could have been saved で過去のこと。if 節は had p.p.。",
+  "wrong": {
+   "came": "過去形は今の仮定で、主節と合わない。",
+   "has come": "現在完了は仮定法の形ではない。",
+   "would come": "if 節に would は入れない。"
+  }
+ },
+ {
+  "id": "KT-K-055",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 6,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "My brother wishes he ( ) a dog, but our apartment doesn't allow pets.",
+  "choices": [
+   "had",
+   "had had",
+   "has",
+   "will have"
+  ],
+  "answer": "had",
+  "ja": "弟は犬を飼えたらいいのにと思っているが、アパートはペット禁止だ。",
+  "why": "今飼えないことへの願望なので過去形 had。",
+  "wrong": {
+   "has": "現在形は wish の後ろに使えない。",
+   "will have": "will は願望の内容に合わない。",
+   "had had": "過去完了は過去への願望で、今の話と合わない。"
+  }
+ },
+ {
+  "id": "KT-K-056",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 6,
+  "card": "KT-04",
+  "type": "空所補充",
+  "stem": "If my flight ( ) be delayed, I will call you from the airport.",
+  "choices": [
+   "could",
+   "would",
+   "must",
+   "should"
+  ],
+  "answer": "should",
+  "ja": "万一飛行機が遅れたら、空港から電話するよ。",
+  "why": "後ろが原形 be で主節が will。「万一～したら」の should。",
+  "wrong": {
+   "would": "if 節に would は入れない。",
+   "could": "could では「万一」の意味にならない。",
+   "must": "must は「～しなければならない」で意味が合わない。"
+  }
+ },
+ {
+  "id": "KT-K-057",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 6,
+  "card": "KT-11",
+  "type": "空所補充",
+  "stem": "In a quieter room, I ( ) better.",
+  "choices": [
+   "studied",
+   "have studied",
+   "could study",
+   "can study"
+  ],
+  "answer": "could study",
+  "ja": "もっと静かな部屋なら、もっとよく勉強できるのに。",
+  "why": "In a quieter room が「もっと静かな部屋なら」と条件を表す。主節は could＋原形。",
+  "wrong": {
+   "can study": "can は直説法で、仮定の気持ちが出ない。",
+   "studied": "過去形だけでは仮定の結果にならない。",
+   "have studied": "現在完了では仮定の結果にならない。"
+  }
+ },
+ {
+  "id": "KT-K-058",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 6,
+  "card": "KT-10",
+  "type": "空所補充",
+  "stem": "Had it not been for the map, we ( ) lost in the forest.",
+  "choices": [
+   "would have gotten",
+   "will get",
+   "had gotten",
+   "would get"
+  ],
+  "answer": "would have gotten",
+  "ja": "地図がなかったら、私たちは森で道に迷っていただろう。",
+  "why": "Had it not been for で過去の仮定。主節は would have p.p.。",
+  "wrong": {
+   "would get": "would＋原形は今のことで、had not been と合わない。",
+   "will get": "will は直説法で、仮定法の主節にならない。",
+   "had gotten": "主節に had p.p. は使わない。"
+  }
+ },
+ {
+  "id": "KT-K-059",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 6,
+  "card": "KT-01",
+  "type": "空所補充",
+  "stem": "If it ( ) so cold today, we could play tennis outside.",
+  "choices": [
+   "won't be",
+   "weren't",
+   "isn't",
+   "doesn't"
+  ],
+  "answer": "weren't",
+  "ja": "今日こんなに寒くなければ、外でテニスができるのに。",
+  "why": "主節が could play で、今日の事実（寒い）に反する仮定。were not を使う。",
+  "wrong": {
+   "isn't": "isn't は直説法。主節の could play と合わない。",
+   "won't be": "条件の if 節に will は使わない。",
+   "doesn't": "cold は形容詞なので be 動詞が必要。doesn't は使えない。"
+  }
+ },
+ {
+  "id": "KT-K-060",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 6,
+  "card": "KT-09",
+  "type": "空所補充",
+  "stem": "He treats me as if I ( ) a child.",
+  "choices": [
+   "were",
+   "have been",
+   "will be",
+   "be"
+  ],
+  "answer": "were",
+  "ja": "彼は私をまるで子どものように扱う。",
+  "why": "主節と同じ時の仮定なので as if＋過去形 were。",
+  "wrong": {
+   "be": "原形 be は as if の後ろに使えない。",
+   "will be": "will は as if 節の仮定に使わない。",
+   "have been": "現在完了は仮定法の形ではない。"
+  }
+ },
+ {
+  "id": "KT-K-061",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 7,
+  "card": "KT-12",
+  "type": "空所補充",
+  "stem": "I took a taxi; otherwise I ( ) late for school.",
+  "choices": [
+   "will be",
+   "would have been",
+   "was",
+   "would be"
+  ],
+  "answer": "would have been",
+  "ja": "タクシーに乗った。そうでなければ学校に遅刻していただろう。",
+  "why": "前の文が過去の事実なので、otherwise の後ろは would have p.p.。",
+  "wrong": {
+   "would be": "would＋原形は今の仮定で、過去の事実と合わない。",
+   "will be": "will は直説法で、仮定の結果にならない。",
+   "was": "was は事実を述べる形で、遅刻しなかった事実と矛盾する。"
+  }
+ },
+ {
+  "id": "KT-K-062",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 7,
+  "card": "KT-15",
+  "type": "空所補充",
+  "stem": "My grandfather insisted ( ) walking to the station by himself.",
+  "choices": [
+   "on",
+   "for",
+   "to",
+   "in"
+  ],
+  "answer": "on",
+  "ja": "祖父はひとりで駅まで歩いていくと言ってきかなかった。",
+  "why": "insist on ～ing で「～すると言い張る」。",
+  "wrong": {
+   "to": "insist to ～ing という形はない。",
+   "for": "insist for という形はない。",
+   "in": "insist in という形はない。"
+  }
+ },
+ {
+  "id": "KT-K-063",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 7,
+  "card": "KT-10",
+  "type": "空所補充",
+  "stem": "( ) a dictionary, I could read this English letter.",
+  "choices": [
+   "If",
+   "But for",
+   "Without",
+   "With"
+  ],
+  "answer": "With",
+  "ja": "辞書があれば、この英語の手紙が読めるのに。",
+  "why": "With ～で「～があれば」。辞書があれば読める、で意味が通る。",
+  "wrong": {
+   "Without": "Without では「辞書がなければ読める」となり意味が逆。",
+   "But for": "But for も「～がなければ」で意味が逆。",
+   "If": "If の後ろには S＋V が必要。"
+  }
+ },
+ {
+  "id": "KT-K-064",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 7,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "( ) the weather been better, the festival would have been a success.",
+  "choices": [
+   "Had",
+   "Has",
+   "If",
+   "Were"
+  ],
+  "answer": "Had",
+  "ja": "天気がもっとよかったら、祭りは成功していただろう。",
+  "why": "後ろが been で主節が would have been なので、If the weather had been の倒置。",
+  "wrong": {
+   "If": "If を使うなら If the weather had been と had が必要。",
+   "Were": "Were の後ろに been は続かない。",
+   "Has": "現在完了の倒置は仮定法にならない。"
+  }
+ },
+ {
+  "id": "KT-K-065",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 7,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "I wish it ( ) Sunday today.",
+  "choices": [
+   "will be",
+   "were",
+   "is",
+   "has been"
+  ],
+  "answer": "were",
+  "ja": "今日が日曜日ならいいのに。",
+  "why": "today の事実に反する願望なので were。",
+  "wrong": {
+   "is": "is は直説法で、wish の後ろに使えない。",
+   "will be": "will は今日の話と合わない。",
+   "has been": "現在完了は仮定法の形ではない。"
+  }
+ },
+ {
+  "id": "KT-K-066",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 7,
+  "card": "KT-09",
+  "type": "空所補充",
+  "stem": "Mike spoke as though he ( ) the movie before, but he had never seen it.",
+  "choices": [
+   "had seen",
+   "has seen",
+   "would see",
+   "sees"
+  ],
+  "answer": "had seen",
+  "ja": "マイクはまるでその映画を前に見たかのように話したが、一度も見たことがなかった。",
+  "why": "見たのは話したときより前のことなので as though＋had p.p.。",
+  "wrong": {
+   "has seen": "主節が過去なので現在完了は使えない。",
+   "sees": "現在形は時制が合わない。",
+   "would see": "would see では「見たかのよう」にならない。"
+  }
+ },
+ {
+  "id": "KT-K-067",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 7,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "( ) he less shy, he would make friends more easily.",
+  "choices": [
+   "Should",
+   "Is",
+   "Were",
+   "Had"
+  ],
+  "answer": "Were",
+  "ja": "もっと内気でなければ、彼はもっと簡単に友だちができるだろう。",
+  "why": "If he were less shy の倒置。形容詞が続くので Were。",
+  "wrong": {
+   "Had": "Had の後ろは過去分詞で、形容詞は続かない。",
+   "Is": "Is は直説法で、would make と合わない。",
+   "Should": "Should の後ろには原形が必要。"
+  }
+ },
+ {
+  "id": "KT-K-068",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 7,
+  "card": "KT-01",
+  "type": "空所補充",
+  "stem": "If the bridge were wider, more cars ( ) it at once.",
+  "choices": [
+   "will cross",
+   "could cross",
+   "crossed",
+   "can cross"
+  ],
+  "answer": "could cross",
+  "ja": "橋がもっと広ければ、一度にもっと多くの車が渡れるのに。",
+  "why": "if 節が were なので仮定法過去。主節は could＋原形。",
+  "wrong": {
+   "can cross": "can は直説法の形。were と合わない。",
+   "will cross": "will は直説法の形。were と合わない。",
+   "crossed": "主節に過去形だけを置くと仮定の意味にならない。"
+  }
+ },
+ {
+  "id": "KT-K-069",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 7,
+  "card": "KT-04",
+  "type": "空所補充",
+  "stem": "Even if I ( ) to fail this time, I would try again next year.",
+  "choices": [
+   "will",
+   "am",
+   "would",
+   "were"
+  ],
+  "answer": "were",
+  "ja": "たとえ今回失敗するとしても、来年また挑戦するだろう。",
+  "why": "後ろが to fail で主節が would なので、were to＋原形。",
+  "wrong": {
+   "am": "am to は直説法で、主節の would と合わない。",
+   "will": "will の後ろに to は来ない。",
+   "would": "would の後ろに to は来ない。"
+  }
+ },
+ {
+  "id": "KT-K-070",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 7,
+  "card": "KT-03",
+  "type": "空所補充",
+  "stem": "If I had charged my phone last night, I ( ) it now.",
+  "choices": [
+   "could use",
+   "could have used",
+   "used",
+   "can use"
+  ],
+  "answer": "could use",
+  "ja": "昨夜スマホを充電しておけば、今使えるのに。",
+  "why": "if 節は昨夜（過去）、主節は now（今）の話なので混合仮定法。主節は could＋原形。",
+  "wrong": {
+   "could have used": "could have p.p. は過去の結果で、now と合わない。",
+   "can use": "can は直説法で、仮定法の主節にならない。",
+   "used": "過去形だけでは仮定の結果にならない。"
+  }
+ },
+ {
+  "id": "KT-K-071",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 8,
+  "card": "KT-09",
+  "type": "空所補充",
+  "stem": "Emma looked at me as if she ( ) me.",
+  "choices": [
+   "doesn't know",
+   "didn't know",
+   "won't know",
+   "hasn't known"
+  ],
+  "answer": "didn't know",
+  "ja": "エマはまるで私を知らないかのように私を見た。",
+  "why": "主節と同じ時の仮定なので as if＋過去形。",
+  "wrong": {
+   "doesn't know": "現在形は主節の looked と時制が合わない。",
+   "won't know": "will は as if 節の仮定に使わない。",
+   "hasn't known": "現在完了は仮定法の形ではない。"
+  }
+ },
+ {
+  "id": "KT-K-072",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 8,
+  "card": "KT-03",
+  "type": "空所補充",
+  "stem": "If he ( ) the job offer five years ago, he would be living in London now.",
+  "choices": [
+   "accepts",
+   "has accepted",
+   "accepted",
+   "had accepted"
+  ],
+  "answer": "had accepted",
+  "ja": "5年前にその仕事の申し出を受けていたら、彼は今ロンドンに住んでいるだろう。",
+  "why": "five years ago（過去）のことなので if 節は had p.p.。主節は now の話。",
+  "wrong": {
+   "accepted": "過去形は今の仮定になり、five years ago と合わない。",
+   "has accepted": "現在完了は ago といっしょに使えない。",
+   "accepts": "現在形は直説法で、過去のことに合わない。"
+  }
+ },
+ {
+  "id": "KT-K-073",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 8,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "Should the shop be sold out, we ( ) somewhere else.",
+  "choices": [
+   "have tried",
+   "tried",
+   "will try",
+   "would have tried"
+  ],
+  "answer": "will try",
+  "ja": "万一その店が売り切れなら、ほかの店に行ってみよう。",
+  "why": "Should S＋原形（万一～なら）の主節は will も使える。これからの話。",
+  "wrong": {
+   "would have tried": "would have p.p. は過去の結果で、これからの話と合わない。",
+   "have tried": "現在完了はこれからのことを表せない。",
+   "tried": "過去形はこれからの話と合わない。"
+  }
+ },
+ {
+  "id": "KT-K-074",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 8,
+  "card": "KT-15",
+  "type": "空所補充",
+  "stem": "The boy insisted that he ( ) the window, but nobody believed him.",
+  "choices": [
+   "not to break",
+   "shouldn't break",
+   "hadn't broken",
+   "not break"
+  ],
+  "answer": "hadn't broken",
+  "ja": "少年は自分は窓を割っていないと言い張ったが、誰も信じなかった。",
+  "why": "ここの insist は「事実だと言い張る」なので直説法。割ったかどうかは言い張る前のことで had p.p.。",
+  "wrong": {
+   "not break": "not＋原形は要求の insist の形で、事実の主張に合わない。",
+   "shouldn't break": "should では「割るべきでない」となり意味が合わない。",
+   "not to break": "that 節の動詞に to 不定詞は使えない。"
+  }
+ },
+ {
+  "id": "KT-K-075",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 8,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "I wish I ( ) older. Then I could get a driver's license.",
+  "choices": [
+   "am",
+   "were",
+   "be",
+   "will be"
+  ],
+  "answer": "were",
+  "ja": "もっと年が上ならいいのに。そうすれば運転免許が取れるのに。",
+  "why": "今の事実に反する願望なので I wish＋過去形 were。",
+  "wrong": {
+   "am": "am は直説法で、wish の後ろに使えない。",
+   "will be": "will は願望の内容に合わない。",
+   "be": "原形 be は wish の後ろに使えない。"
+  }
+ },
+ {
+  "id": "KT-K-076",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 8,
+  "card": "KT-08",
+  "type": "空所補充",
+  "stem": "It's time you ( ) your piano practice, Ken.",
+  "choices": [
+   "will start",
+   "starting",
+   "have started",
+   "started"
+  ],
+  "answer": "started",
+  "ja": "ケン、そろそろピアノの練習を始める時間よ。",
+  "why": "It's time S＋過去形で「もう～するころだ」。",
+  "wrong": {
+   "will start": "will＋原形は It's time S の後ろに使わない。",
+   "have started": "現在完了は It's time S の後ろに使わない。",
+   "starting": "-ing 形だけでは S＋V にならない。"
+  }
+ },
+ {
+  "id": "KT-K-077",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 8,
+  "card": "KT-10",
+  "type": "空所補充",
+  "stem": "If it ( ) for the seat belt, the driver would have been badly hurt.",
+  "choices": [
+   "has not been",
+   "had not been",
+   "would not be",
+   "is not"
+  ],
+  "answer": "had not been",
+  "ja": "シートベルトがなかったら、運転手は大けがをしていただろう。",
+  "why": "主節が would have been なので過去の仮定。If it had not been for ～。",
+  "wrong": {
+   "would not be": "if 節に would は入れない。",
+   "is not": "is not は直説法で、主節と合わない。",
+   "has not been": "現在完了は仮定法の形ではない。"
+  }
+ },
+ {
+  "id": "KT-K-078",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 8,
+  "card": "KT-05",
+  "type": "空所補充",
+  "stem": "If the library ( ) open on Sunday, I'll study there.",
+  "choices": [
+   "had been",
+   "were",
+   "will be",
+   "is"
+  ],
+  "answer": "is",
+  "ja": "図書館が日曜に開いていれば、そこで勉強するつもりだ。",
+  "why": "主節が will で、実際にありうる条件なので直説法。条件の if 節は未来でも現在形。",
+  "wrong": {
+   "were": "were は仮定法で、主節の will と合わない。",
+   "will be": "条件の if 節では未来のことも現在形で表す。",
+   "had been": "過去完了は過去の仮定で、主節と合わない。"
+  }
+ },
+ {
+  "id": "KT-K-079",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 8,
+  "card": "KT-01",
+  "type": "空所補充",
+  "stem": "If we ( ) a dishwasher, cleaning up after dinner would be much easier.",
+  "choices": [
+   "will have",
+   "have had",
+   "had",
+   "have"
+  ],
+  "answer": "had",
+  "ja": "食器洗い機があれば、夕食の後片づけはずっと楽なのに。",
+  "why": "主節が would be なので今の事実に反する仮定。if 節は過去形 had。",
+  "wrong": {
+   "have": "現在形は直説法で、would と合わない。",
+   "have had": "現在完了は仮定法の if 節の形ではない。",
+   "will have": "条件の if 節に will は使わない。"
+  }
+ },
+ {
+  "id": "KT-K-080",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 8,
+  "card": "KT-12",
+  "type": "空所補充",
+  "stem": "He is very busy now; otherwise he ( ) us.",
+  "choices": [
+   "would join",
+   "joins",
+   "will join",
+   "would have joined"
+  ],
+  "answer": "would join",
+  "ja": "彼は今とても忙しい。そうでなければ私たちに加わるだろう。",
+  "why": "前の文が今の事実なので、otherwise の後ろは would＋原形。",
+  "wrong": {
+   "would have joined": "would have p.p. は過去の仮定で、now と合わない。",
+   "will join": "will は直説法で、仮定の結果にならない。",
+   "joins": "現在形は事実を述べる形で、仮定にならない。"
+  }
+ },
+ {
+  "id": "KT-K-081",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 9,
+  "card": "KT-08",
+  "type": "空所補充",
+  "stem": "It's time for us ( ) the classroom.",
+  "choices": [
+   "clean",
+   "cleaned",
+   "cleaning",
+   "to clean"
+  ],
+  "answer": "to clean",
+  "ja": "そろそろ私たちが教室を掃除する時間だ。",
+  "why": "It's time for S to＋原形の形。for があるので to 不定詞。",
+  "wrong": {
+   "cleaning": "for us の後ろに -ing は使わない。",
+   "cleaned": "for と過去形を混ぜることはできない。",
+   "clean": "for us の後ろに原形だけは置けない。"
+  }
+ },
+ {
+  "id": "KT-K-082",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 9,
+  "card": "KT-10",
+  "type": "空所補充",
+  "stem": "Without the Internet, our lives ( ) very different.",
+  "choices": [
+   "would be",
+   "are",
+   "had been",
+   "will be"
+  ],
+  "answer": "would be",
+  "ja": "インターネットがなければ、私たちの生活はまったく違うものだろう。",
+  "why": "Without ～が今の仮定を表すので、主節は would＋原形。",
+  "wrong": {
+   "will be": "will は直説法で、仮定の結果にならない。",
+   "are": "are は事実を述べる形で、仮定の結果にならない。",
+   "had been": "主節に had p.p. は使わない。"
+  }
+ },
+ {
+  "id": "KT-K-083",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 9,
+  "card": "KT-05",
+  "type": "空所補充",
+  "stem": "If you ( ) any questions, please raise your hand.",
+  "choices": [
+   "would have",
+   "will have",
+   "had had",
+   "have"
+  ],
+  "answer": "have",
+  "ja": "質問があれば手を挙げてください。",
+  "why": "実際にありうる条件で主節が命令文なので、直説法の現在形。",
+  "wrong": {
+   "had had": "過去完了は過去の仮定で、命令文と合わない。",
+   "would have": "if 節に would は入れない。",
+   "will have": "条件の if 節に will は使わない。"
+  }
+ },
+ {
+  "id": "KT-K-084",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 9,
+  "card": "KT-09",
+  "type": "空所補充",
+  "stem": "My little brother sometimes acts as though he ( ) the king of our house.",
+  "choices": [
+   "were",
+   "has been",
+   "be",
+   "will be"
+  ],
+  "answer": "were",
+  "ja": "弟はときどき、まるで家の王様であるかのようにふるまう。",
+  "why": "主節と同じ時の仮定なので as though＋were。",
+  "wrong": {
+   "be": "原形 be は as though の後ろに使えない。",
+   "has been": "現在完了は仮定法の形ではない。",
+   "will be": "will は as though 節の仮定に使わない。"
+  }
+ },
+ {
+  "id": "KT-K-085",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 9,
+  "card": "KT-13",
+  "type": "空所補充",
+  "stem": "\"Is this a good time to talk?\" \"Sure, the timing couldn't be ( ).\"",
+  "choices": [
+   "best",
+   "well",
+   "better",
+   "good"
+  ],
+  "answer": "better",
+  "ja": "「今話しても大丈夫？」「もちろん、ちょうどいいタイミングだよ」",
+  "why": "couldn't be better で「これ以上よくはなりえない」＝最高。比較級が必要。",
+  "wrong": {
+   "good": "原級では「最高」の意味にならない。",
+   "best": "最上級は使わない。",
+   "well": "well は比較級ではなく、「最高」の意味にならない。"
+  }
+ },
+ {
+  "id": "KT-K-086",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 9,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "I would buy that dress, ( ) it a little cheaper.",
+  "choices": [
+   "did",
+   "should",
+   "were",
+   "is"
+  ],
+  "answer": "were",
+  "ja": "もう少し安ければ、あのドレスを買うのに。",
+  "why": "if it were a little cheaper の倒置が後ろに置かれた形。",
+  "wrong": {
+   "is": "is は直説法で、would buy と合わない。",
+   "should": "should の後ろには原形が必要で、cheaper だけでは続かない。",
+   "did": "did の後ろに形容詞は続かない。"
+  }
+ },
+ {
+  "id": "KT-K-087",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 9,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "I wish I ( ) ride a bike. Then I could go to school with my friends.",
+  "choices": [
+   "can",
+   "could",
+   "have",
+   "will"
+  ],
+  "answer": "could",
+  "ja": "自転車に乗れたらいいのに。そうすれば友だちと学校へ行けるのに。",
+  "why": "今できないことへの願望なので could＋原形。",
+  "wrong": {
+   "can": "can は直説法で、wish の後ろに使えない。",
+   "will": "will では「できたら」の意味にならない。",
+   "have": "have の後ろに原形は続かない。"
+  }
+ },
+ {
+  "id": "KT-K-088",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 9,
+  "card": "KT-01",
+  "type": "空所補充",
+  "stem": "If Grandpa used a smartphone, we ( ) him photos of the trip next week.",
+  "choices": [
+   "can send",
+   "send",
+   "could send",
+   "could have sent"
+  ],
+  "answer": "could send",
+  "ja": "おじいちゃんがスマートフォンを使っていたら、来週旅行の写真を送れるのに。",
+  "why": "if 節が過去形 used の仮定法過去で、来週の話。主節は could＋原形。",
+  "wrong": {
+   "can send": "can は直説法で、used と合わない。",
+   "could have sent": "could have p.p. は過去のことで、next week と合わない。",
+   "send": "現在形では仮定の結果にならない。"
+  }
+ },
+ {
+  "id": "KT-K-089",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 9,
+  "card": "KT-03",
+  "type": "空所補充",
+  "stem": "If we had bought that house then, we ( ) a big garden today.",
+  "choices": [
+   "will have",
+   "would have",
+   "would have had",
+   "have"
+  ],
+  "answer": "would have",
+  "ja": "あのときあの家を買っていたら、今日では広い庭があるのに。",
+  "why": "if 節は then（過去）、主節は today（今）の話。主節は would＋原形。",
+  "wrong": {
+   "would have had": "would have p.p. は過去の結果で、today と合わない。",
+   "will have": "will は直説法で、仮定法の主節にならない。",
+   "have": "現在形は事実を述べる形で、仮定の結果にならない。"
+  }
+ },
+ {
+  "id": "KT-K-090",
+  "unit": "仮定法",
+  "level": "基礎",
+  "set": 9,
+  "card": "KT-16",
+  "type": "空所補充",
+  "stem": "I'd rather you ( ) your phone during dinner.",
+  "choices": [
+   "haven't used",
+   "won't use",
+   "didn't use",
+   "not use"
+  ],
+  "answer": "didn't use",
+  "ja": "食事中はスマホを使わないでほしいのですが。",
+  "why": "would rather S＋過去形で「～してほしい」。否定は didn't＋原形。",
+  "wrong": {
+   "won't use": "will は would rather S の後ろに使わない。",
+   "not use": "not＋原形だけでは S＋V にならない。",
+   "haven't used": "現在完了は would rather S の後ろに使わない。"
+  }
+ },
+ {
+  "id": "KT-H-001",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 1,
+  "card": "KT-09",
+  "type": "空所補充",
+  "stem": "You act as if you ( ) the only person with problems, but you aren't.",
+  "choices": [
+   "be",
+   "being",
+   "will be",
+   "were"
+  ],
+  "answer": "were",
+  "ja": "君はまるで悩みがあるのは自分だけであるかのようにふるまうが、そうではない。",
+  "why": "but you aren't とあり事実に反するので as if＋were。",
+  "wrong": {
+   "be": "原形 be は as if の後ろに使えない。",
+   "will be": "will は as if 節の仮定に使わない。",
+   "being": "-ing 形だけでは S＋V にならない。"
+  }
+ },
+ {
+  "id": "KT-H-002",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 1,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "How I wish I ( ) on a beach right now instead of in this office!",
+  "choices": [
+   "have been",
+   "will be",
+   "am",
+   "were"
+  ],
+  "answer": "were",
+  "ja": "このオフィスではなく、今ビーチにいられたらどんなにいいだろう！",
+  "why": "right now の事実に反する願望なので were。",
+  "wrong": {
+   "am": "am は直説法で、wish の後ろに使えない。",
+   "will be": "will は right now と合わない。",
+   "have been": "現在完了は仮定法の形ではない。"
+  }
+ },
+ {
+  "id": "KT-H-003",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 1,
+  "card": "KT-03",
+  "type": "空所補充",
+  "stem": "If I hadn't spent all my money on games, I ( ) broke now.",
+  "choices": [
+   "am not",
+   "wouldn't be",
+   "wouldn't have been",
+   "won't be"
+  ],
+  "answer": "wouldn't be",
+  "ja": "ゲームにお金を全部使わなかったら、今こんなに金欠ではないのに。",
+  "why": "if 節は過去、主節は now の話なので混合仮定法。主節は would not＋原形。",
+  "wrong": {
+   "wouldn't have been": "would have p.p. は過去の結果で、now と合わない。",
+   "won't be": "will は直説法で、仮定法の主節にならない。",
+   "am not": "am not は事実と反対で、仮定の結果にならない。"
+  }
+ },
+ {
+  "id": "KT-H-004",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 1,
+  "card": "KT-01",
+  "type": "空所補充",
+  "stem": "If I ( ) to choose again, I would pick the same school.",
+  "choices": [
+   "had",
+   "will have",
+   "have",
+   "would have"
+  ],
+  "answer": "had",
+  "ja": "もう一度選ばなければならないとしても、同じ学校を選ぶだろう。",
+  "why": "主節が would pick なので仮定法過去。have to の過去形 had to。",
+  "wrong": {
+   "have": "現在形は直説法で、would と合わない。",
+   "would have": "if 節に would は入れない。",
+   "will have": "条件の if 節に will は使わない。"
+  }
+ },
+ {
+  "id": "KT-H-005",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 1,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "Were she to see this mess, she ( ) be very angry.",
+  "choices": [
+   "will",
+   "would",
+   "has",
+   "had"
+  ],
+  "answer": "would",
+  "ja": "仮に彼女がこの散らかりようを見たら、とても怒るだろう。",
+  "why": "Were she to see＝If she were to see。主節は would＋原形。",
+  "wrong": {
+   "will": "were to の文の主節に will は合わない。",
+   "has": "has の後ろに原形 be は続かない。",
+   "had": "had の後ろに原形 be は続かない。"
+  }
+ },
+ {
+  "id": "KT-H-006",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 1,
+  "card": "KT-04",
+  "type": "空所補充",
+  "stem": "Even if the whole world ( ) against me, I would keep my promise.",
+  "choices": [
+   "were to turn",
+   "has turned",
+   "turns",
+   "will turn"
+  ],
+  "answer": "were to turn",
+  "ja": "たとえ世界中が私に背を向けても、約束は守るだろう。",
+  "why": "主節が would keep。ありそうにないことの仮定なので even if S were to＋原形。",
+  "wrong": {
+   "turns": "現在形は直説法で、would と合わない。",
+   "will turn": "条件の節に will は使わない。",
+   "has turned": "現在完了は仮定法の形ではない。"
+  }
+ },
+ {
+  "id": "KT-H-007",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 1,
+  "card": "KT-14",
+  "type": "空所補充",
+  "stem": "They proposed that the old gym ( ) into a library.",
+  "choices": [
+   "turning",
+   "be turned",
+   "turn",
+   "is turning"
+  ],
+  "answer": "be turned",
+  "ja": "彼らは古い体育館を図書館に変えることを提案した。",
+  "why": "propose that S＋原形。体育館は「変えられる」ので be p.p.。",
+  "wrong": {
+   "turn": "能動の原形では「体育館が変える」になってしまう。",
+   "is turning": "進行形の能動では意味が通らない。",
+   "turning": "-ing 形だけでは that 節の動詞にならない。"
+  }
+ },
+ {
+  "id": "KT-H-008",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 1,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "( ) the bakery closed earlier, we would have missed the fresh bread.",
+  "choices": [
+   "If",
+   "Were",
+   "Had",
+   "Has"
+  ],
+  "answer": "Had",
+  "ja": "パン屋がもっと早く閉まっていたら、焼きたてのパンを買いそびれていただろう。",
+  "why": "主節が would have missed なので If the bakery had closed の倒置。",
+  "wrong": {
+   "Has": "現在完了の倒置は仮定法にならない。",
+   "If": "If the bakery closed では今の仮定になり、主節と合わない。",
+   "Were": "Were の後ろに closed を置くと「閉められていた」となり、倒置の仮定法過去完了にならない。"
+  }
+ },
+ {
+  "id": "KT-H-009",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 1,
+  "card": "KT-11",
+  "type": "空所補充",
+  "stem": "Two years earlier, the operation ( ) a success.",
+  "choices": [
+   "will be",
+   "would have been",
+   "is",
+   "would be"
+  ],
+  "answer": "would have been",
+  "ja": "2年早ければ、手術は成功していただろう。",
+  "why": "Two years earlier が「2年早ければ」と過去の条件を表す。主節は would have p.p.。",
+  "wrong": {
+   "would be": "would＋原形は今の仮定で、過去の手術と合わない。",
+   "will be": "will は直説法で、仮定法の主節にならない。",
+   "is": "現在形は事実を述べる形で、仮定にならない。"
+  }
+ },
+ {
+  "id": "KT-H-010",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 1,
+  "card": "KT-01",
+  "type": "空所補充",
+  "stem": "If our school ( ) a swimming pool, we could practice all year round.",
+  "choices": [
+   "would have",
+   "had",
+   "has had",
+   "has"
+  ],
+  "answer": "had",
+  "ja": "学校にプールがあれば、一年中練習できるのに。",
+  "why": "主節が could practice なので今の事実に反する仮定。if 節は過去形 had。",
+  "wrong": {
+   "has": "現在形は直説法で、could と合わない。",
+   "would have": "if 節に would は入れない。",
+   "has had": "現在完了は仮定法の if 節の形ではない。"
+  }
+ },
+ {
+  "id": "KT-H-011",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 2,
+  "card": "KT-04",
+  "type": "空所補充",
+  "stem": "If the meeting ( ) be canceled, I will let you know immediately.",
+  "choices": [
+   "should",
+   "were",
+   "will",
+   "would"
+  ],
+  "answer": "should",
+  "ja": "万一会議が中止になったら、すぐに知らせます。",
+  "why": "後ろが原形 be で主節が will なので「万一～なら」の should。",
+  "wrong": {
+   "were": "were の後ろに原形 be は続かない。",
+   "would": "if 節に would は入れない。",
+   "will": "条件の if 節に will は使わない。"
+  }
+ },
+ {
+  "id": "KT-H-012",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 2,
+  "card": "KT-01",
+  "type": "空所補充",
+  "stem": "If animals could talk, we ( ) a lot about their feelings.",
+  "choices": [
+   "had learned",
+   "learn",
+   "will learn",
+   "would learn"
+  ],
+  "answer": "would learn",
+  "ja": "動物が話せたら、彼らの気持ちについて多くのことがわかるだろう。",
+  "why": "if 節が could talk の仮定法過去なので、主節は would＋原形。",
+  "wrong": {
+   "will learn": "will は直説法で、could talk と合わない。",
+   "learn": "現在形では仮定の結果にならない。",
+   "had learned": "主節に had p.p. は使わない。"
+  }
+ },
+ {
+  "id": "KT-H-013",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 2,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "( ) there no Internet, how would we search for information?",
+  "choices": [
+   "If",
+   "Had",
+   "Were",
+   "Should"
+  ],
+  "answer": "Were",
+  "ja": "インターネットがなければ、どうやって情報を探すだろう。",
+  "why": "If there were no Internet の倒置 Were there no Internet。",
+  "wrong": {
+   "If": "If なら If there were と動詞が必要。",
+   "Had": "Had の後ろは過去分詞で、no Internet は続かない。",
+   "Should": "Should の後ろには原形の動詞が必要。"
+  }
+ },
+ {
+  "id": "KT-H-014",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 2,
+  "card": "KT-14",
+  "type": "空所補充",
+  "stem": "Before the big game, the coach insisted that every player ( ) to bed early.",
+  "choices": [
+   "to go",
+   "going",
+   "will go",
+   "go"
+  ],
+  "answer": "go",
+  "ja": "大事な試合の前に、コーチは選手全員が早く寝るよう強く求めた。",
+  "why": "要求の insist that S＋原形。",
+  "wrong": {
+   "going": "-ing 形だけでは that 節の動詞にならない。",
+   "to go": "that 節の動詞に to 不定詞は使えない。",
+   "will go": "要求の that 節に will は使わない。"
+  }
+ },
+ {
+  "id": "KT-H-015",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 2,
+  "card": "KT-02",
+  "type": "空所補充",
+  "stem": "If I ( ) about the sale, I would have waited to buy this coat.",
+  "choices": [
+   "knew",
+   "would know",
+   "had known",
+   "have known"
+  ],
+  "answer": "had known",
+  "ja": "セールのことを知っていたら、このコートを買うのを待っていただろう。",
+  "why": "主節が would have waited なので過去の仮定。if 節は had p.p.。",
+  "wrong": {
+   "knew": "過去形は今の仮定で、would have p.p. と合わない。",
+   "have known": "現在完了は仮定法の形ではない。",
+   "would know": "if 節に would は入れない。"
+  }
+ },
+ {
+  "id": "KT-H-016",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 2,
+  "card": "KT-09",
+  "type": "空所補充",
+  "stem": "Lisa felt as if she ( ) in a dream.",
+  "choices": [
+   "will be",
+   "were",
+   "be",
+   "is"
+  ],
+  "answer": "were",
+  "ja": "リサはまるで夢の中にいるような気がした。",
+  "why": "主節と同じ時の仮定なので、主節が過去でも過去形 were のまま。",
+  "wrong": {
+   "is": "is は主節の felt と時制が合わない。",
+   "will be": "will は as if 節の仮定に使わない。",
+   "be": "原形 be は as if の後ろに使えない。"
+  }
+ },
+ {
+  "id": "KT-H-017",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 2,
+  "card": "KT-03",
+  "type": "空所補充",
+  "stem": "If she had kept practicing the violin as a child, she ( ) in an orchestra now.",
+  "choices": [
+   "might be playing",
+   "plays",
+   "may play",
+   "might have played"
+  ],
+  "answer": "might be playing",
+  "ja": "子どものころバイオリンの練習を続けていたら、彼女は今ごろオーケストラで演奏しているかもしれない。",
+  "why": "if 節は子どものころ、主節は now の話なので might＋原形（進行形）。",
+  "wrong": {
+   "might have played": "might have p.p. は過去の結果で、now と合わない。",
+   "may play": "may は直説法で、仮定の結果にならない。",
+   "plays": "現在形は事実を述べる形で、仮定の結果にならない。"
+  }
+ },
+ {
+  "id": "KT-H-018",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 2,
+  "card": "KT-11",
+  "type": "空所補充",
+  "stem": "Ten minutes later, and we ( ) the last bus.",
+  "choices": [
+   "missed",
+   "would have missed",
+   "would miss",
+   "will miss"
+  ],
+  "answer": "would have missed",
+  "ja": "あと10分遅かったら、終バスに乗り遅れていただろう。",
+  "why": "Ten minutes later, and ～で「10分遅かったら～」。過去の仮定なので would have p.p.。",
+  "wrong": {
+   "would miss": "would＋原形は今の仮定で、過去の出来事と合わない。",
+   "will miss": "will は直説法で、仮定法の主節にならない。",
+   "missed": "missed は事実を述べる形で、間に合った事実と矛盾する。"
+  }
+ },
+ {
+  "id": "KT-H-019",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 2,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "The cake would have tasted better, ( ) I added less sugar.",
+  "choices": [
+   "were",
+   "if",
+   "had",
+   "did"
+  ],
+  "answer": "had",
+  "ja": "砂糖を少なめに入れていたら、ケーキはもっとおいしかっただろう。",
+  "why": "if I had added の倒置 had I added。主節が would have tasted。",
+  "wrong": {
+   "if": "if なら if I had added と had が必要。",
+   "did": "did の後ろは原形で、added は続かない。",
+   "were": "were の後ろに added を置くと受け身になり、意味が通らない。"
+  }
+ },
+ {
+  "id": "KT-H-020",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 2,
+  "card": "KT-08",
+  "type": "空所補充",
+  "stem": "It's time you ( ) about your future seriously.",
+  "choices": [
+   "will think",
+   "thought",
+   "have thought",
+   "thinking"
+  ],
+  "answer": "thought",
+  "ja": "そろそろ自分の将来を真剣に考えてもいいころだ。",
+  "why": "It's time S＋過去形。",
+  "wrong": {
+   "will think": "will は It's time S の後ろに使わない。",
+   "thinking": "-ing 形だけでは S＋V にならない。",
+   "have thought": "現在完了は It's time S の後ろに使わない。"
+  }
+ },
+ {
+  "id": "KT-H-021",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 3,
+  "card": "KT-08",
+  "type": "空所補充",
+  "stem": "It's high time we ( ) our plans for the school festival.",
+  "choices": [
+   "will make",
+   "making",
+   "made",
+   "have made"
+  ],
+  "answer": "made",
+  "ja": "もうとっくに文化祭の計画を立てるべきころだ。",
+  "why": "It's high time S＋過去形で「とっくに～すべき時」。",
+  "wrong": {
+   "will make": "will は It's time S の後ろに使わない。",
+   "have made": "現在完了は It's time S の後ろに使わない。",
+   "making": "-ing 形だけでは S＋V にならない。"
+  }
+ },
+ {
+  "id": "KT-H-022",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 3,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "( ) she practiced more, she would have won the speech contest.",
+  "choices": [
+   "Had",
+   "Has",
+   "Was",
+   "Did"
+  ],
+  "answer": "Had",
+  "ja": "もっと練習していたら、彼女はスピーチコンテストで優勝していただろう。",
+  "why": "主節が would have won なので If she had practiced の倒置 Had she practiced。",
+  "wrong": {
+   "Has": "現在完了の倒置は仮定法にならない。",
+   "Did": "Did の後ろは原形で、practiced は続かない。",
+   "Was": "Was の後ろに practiced を置くと受け身になり、意味が通らない。"
+  }
+ },
+ {
+  "id": "KT-H-023",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 3,
+  "card": "KT-02",
+  "type": "空所補充",
+  "stem": "We ( ) the project last month if we had had a little more help.",
+  "choices": [
+   "had finished",
+   "can finish",
+   "could have finished",
+   "could finish"
+  ],
+  "answer": "could have finished",
+  "ja": "もう少し手伝いがあったら、先月計画を終えられたのに。",
+  "why": "if 節が had had で last month の話。主節は could have p.p.。",
+  "wrong": {
+   "could finish": "could＋原形は今のことで、last month と合わない。",
+   "can finish": "can は直説法で、仮定法の主節にならない。",
+   "had finished": "主節に had p.p. は使わない。"
+  }
+ },
+ {
+  "id": "KT-H-024",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 3,
+  "card": "KT-05",
+  "type": "空所補充",
+  "stem": "If he ( ) here by six, we'll start dinner without him.",
+  "choices": [
+   "weren't",
+   "isn't",
+   "hadn't been",
+   "won't be"
+  ],
+  "answer": "isn't",
+  "ja": "6時までに彼が来なければ、彼抜きで夕食を始めよう。",
+  "why": "主節が will で実際に起こりうる条件なので直説法。if 節は現在形。",
+  "wrong": {
+   "weren't": "weren't は仮定法で、主節の will と合わない。",
+   "won't be": "条件の if 節では未来も現在形で表す。",
+   "hadn't been": "過去完了は過去の仮定で、主節と合わない。"
+  }
+ },
+ {
+  "id": "KT-H-025",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 3,
+  "card": "KT-03",
+  "type": "空所補充",
+  "stem": "If we ( ) the wrong train, we would be at the hotel by now.",
+  "choices": [
+   "hadn't taken",
+   "had taken",
+   "haven't taken",
+   "didn't take"
+  ],
+  "answer": "hadn't taken",
+  "ja": "電車を乗り間違えなかったら、今ごろはホテルに着いているだろう。",
+  "why": "間違えたのは過去なので had p.p.。「乗り間違えなかったら」なので否定。",
+  "wrong": {
+   "had taken": "肯定では「乗り間違えていたら着いている」となり意味が逆。",
+   "didn't take": "過去形は今の仮定で、過去の出来事と合わない。",
+   "haven't taken": "現在完了は仮定法の形ではない。"
+  }
+ },
+ {
+  "id": "KT-H-026",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 3,
+  "card": "KT-10",
+  "type": "空所補充",
+  "stem": "( ) for the lifeguard, the boy would have drowned.",
+  "choices": [
+   "With",
+   "If",
+   "Without",
+   "But"
+  ],
+  "answer": "But",
+  "ja": "ライフガードがいなかったら、少年はおぼれていただろう。",
+  "why": "But for ～で「～がなかったら」。",
+  "wrong": {
+   "Without": "Without なら for は不要。",
+   "If": "If の後ろには S＋V が必要。",
+   "With": "With for という形はない。"
+  }
+ },
+ {
+  "id": "KT-H-027",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 3,
+  "card": "KT-01",
+  "type": "空所補充",
+  "stem": "Even if he ( ) me a thousand dollars, I would not sell this guitar.",
+  "choices": [
+   "offered",
+   "offers",
+   "will offer",
+   "offering"
+  ],
+  "answer": "offered",
+  "ja": "たとえ彼が千ドル出すと言っても、このギターは売らないだろう。",
+  "why": "主節が would not sell なので、even if＋過去形で「たとえ～しても」。",
+  "wrong": {
+   "offers": "現在形は直説法で、would と合わない。",
+   "will offer": "条件の節に will は使わない。",
+   "offering": "-ing 形だけでは S＋V にならない。"
+  }
+ },
+ {
+  "id": "KT-H-028",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 3,
+  "card": "KT-14",
+  "type": "空所補充",
+  "stem": "It is important that the children ( ) taught how to swim.",
+  "choices": [
+   "are being",
+   "should be",
+   "will be",
+   "being"
+  ],
+  "answer": "should be",
+  "ja": "子どもたちが泳ぎ方を教わることが大切だ。",
+  "why": "It is important that S＋should＋原形。受け身なので should be p.p.。",
+  "wrong": {
+   "will be": "important の that 節に will は使わない。",
+   "are being": "進行形は「教わっている最中」となり、必要性を述べる文に合わない。",
+   "being": "-ing 形だけでは that 節の動詞にならない。"
+  }
+ },
+ {
+  "id": "KT-H-029",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 3,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "Were the bridge to collapse, the town ( ) cut off from the outside world.",
+  "choices": [
+   "has been",
+   "will be",
+   "would have been",
+   "would be"
+  ],
+  "answer": "would be",
+  "ja": "仮に橋が崩れたら、町は外の世界から孤立するだろう。",
+  "why": "Were S to＋原形で未来の仮定。主節は would＋原形。",
+  "wrong": {
+   "will be": "were to の文の主節に will は合わない。",
+   "would have been": "would have p.p. は過去の結果で、未来の仮定と合わない。",
+   "has been": "現在完了は仮定の結果にならない。"
+  }
+ },
+ {
+  "id": "KT-H-030",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 3,
+  "card": "KT-11",
+  "type": "空所補充",
+  "stem": "Living in a big city, I ( ) able to go to concerts more often, but I live in a small village.",
+  "choices": [
+   "was",
+   "would be",
+   "am",
+   "will be"
+  ],
+  "answer": "would be",
+  "ja": "大都市に住んでいれば、もっとコンサートに行けるのだが、私は小さな村に住んでいる。",
+  "why": "but I live in a small village から事実に反する仮定。分詞が条件を表し、主節は would＋原形。",
+  "wrong": {
+   "will be": "will は直説法で、事実に反する仮定にならない。",
+   "am": "am は事実を述べる形で、村に住んでいる事実と矛盾する。",
+   "was": "was は過去の事実を述べる形で、仮定にならない。"
+  }
+ },
+ {
+  "id": "KT-H-031",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 4,
+  "card": "KT-02",
+  "type": "空所補充",
+  "stem": "If he ( ) the bus, he would have arrived at the meeting on time.",
+  "choices": [
+   "didn't miss",
+   "hadn't missed",
+   "wouldn't miss",
+   "hasn't missed"
+  ],
+  "answer": "hadn't missed",
+  "ja": "バスに乗り遅れなかったら、彼は会議に間に合っていただろう。",
+  "why": "主節が would have arrived なので過去の仮定。if 節は had not p.p.。",
+  "wrong": {
+   "didn't miss": "過去形は今の仮定で、主節と合わない。",
+   "wouldn't miss": "if 節に would は入れない。",
+   "hasn't missed": "現在完了は仮定法の形ではない。"
+  }
+ },
+ {
+  "id": "KT-H-032",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 4,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "Were it ( ) snow in Okinawa, people would be very surprised.",
+  "choices": [
+   "should",
+   "for",
+   "to",
+   "going"
+  ],
+  "answer": "to",
+  "ja": "仮に沖縄で雪が降ったら、人々はとても驚くだろう。",
+  "why": "Were it to snow＝If it were to snow。were の後ろは to＋原形。",
+  "wrong": {
+   "for": "Were it for では「～がなければ」の構文にもならず、snow が続かない。",
+   "going": "going なら going to snow と to が必要。",
+   "should": "were と should を並べることはできない。"
+  }
+ },
+ {
+  "id": "KT-H-033",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 4,
+  "card": "KT-03",
+  "type": "空所補充",
+  "stem": "If my parents hadn't met in Sapporo, I ( ) in this city today.",
+  "choices": [
+   "won't live",
+   "don't live",
+   "wouldn't have lived",
+   "wouldn't be living"
+  ],
+  "answer": "wouldn't be living",
+  "ja": "両親が札幌で出会っていなかったら、私は今日この町に住んでいないだろう。",
+  "why": "if 節は過去、主節は today の話なので would＋原形（進行形）。",
+  "wrong": {
+   "wouldn't have lived": "would have p.p. は過去の結果で、today と合わない。",
+   "won't live": "will は直説法で、仮定法の主節にならない。",
+   "don't live": "現在形の否定は事実と反対で、仮定の結果にならない。"
+  }
+ },
+ {
+  "id": "KT-H-034",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 4,
+  "card": "KT-10",
+  "type": "空所補充",
+  "stem": "If it ( ) not been for the doctor's quick action, the boy would have died.",
+  "choices": [
+   "had",
+   "would",
+   "were",
+   "has"
+  ],
+  "answer": "had",
+  "ja": "医者のすばやい処置がなかったら、少年は死んでいただろう。",
+  "why": "後ろが been で主節が would have died なので If it had not been for。",
+  "wrong": {
+   "were": "were の後ろに been は続かない。",
+   "has": "現在完了は仮定法の形ではない。",
+   "would": "if 節に would は入れない。"
+  }
+ },
+ {
+  "id": "KT-H-035",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 4,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "I would have brought an extra chair, ( ) I known you were coming with a friend.",
+  "choices": [
+   "had",
+   "if",
+   "did",
+   "were"
+  ],
+  "answer": "had",
+  "ja": "友だちと来ると知っていたら、いすをもう1つ持ってきたのに。",
+  "why": "if I had known の倒置 had I known。",
+  "wrong": {
+   "if": "if なら if I had known と had が必要。",
+   "were": "were の後ろに known を置くと受け身になり、意味が通らない。",
+   "did": "did の後ろは原形で、known は続かない。"
+  }
+ },
+ {
+  "id": "KT-H-036",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 4,
+  "card": "KT-12",
+  "type": "空所補充",
+  "stem": "I left home early; otherwise I ( ) stuck in the traffic jam.",
+  "choices": [
+   "would have gotten",
+   "will get",
+   "got",
+   "would get"
+  ],
+  "answer": "would have gotten",
+  "ja": "早めに家を出た。そうでなければ渋滞に巻き込まれていただろう。",
+  "why": "前の文が過去の事実なので、otherwise の後ろは would have p.p.。",
+  "wrong": {
+   "would get": "would＋原形は今の仮定で、過去の事実と合わない。",
+   "will get": "will は直説法で、仮定の結果にならない。",
+   "got": "got は事実を述べる形で、巻き込まれなかった事実と矛盾する。"
+  }
+ },
+ {
+  "id": "KT-H-037",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 4,
+  "card": "KT-01",
+  "type": "空所補充",
+  "stem": "If people ( ) more carefully, there would be fewer accidents.",
+  "choices": [
+   "would drive",
+   "will drive",
+   "drive",
+   "drove"
+  ],
+  "answer": "drove",
+  "ja": "人々がもっと慎重に運転すれば、事故は減るだろうに。",
+  "why": "主節が would be なので仮定法過去。if 節は過去形 drove。",
+  "wrong": {
+   "drive": "現在形は直説法で、would と合わない。",
+   "will drive": "条件の if 節に will は使わない。",
+   "would drive": "if 節に would は入れない。"
+  }
+ },
+ {
+  "id": "KT-H-038",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 4,
+  "card": "KT-05",
+  "type": "空所補充",
+  "stem": "If you ( ) to that party tomorrow, will you take me with you?",
+  "choices": [
+   "had gone",
+   "went",
+   "would go",
+   "go"
+  ],
+  "answer": "go",
+  "ja": "明日そのパーティーに行くなら、私も連れていってくれる？",
+  "why": "主節が will で実際にありうる条件なので直説法の現在形。",
+  "wrong": {
+   "went": "過去形は仮定法で、主節の will と合わない。",
+   "would go": "if 節に would は入れない。",
+   "had gone": "過去完了は過去の仮定で、tomorrow と合わない。"
+  }
+ },
+ {
+  "id": "KT-H-039",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 4,
+  "card": "KT-08",
+  "type": "空所補充",
+  "stem": "It's time ( ) the team to choose a new captain.",
+  "choices": [
+   "to",
+   "of",
+   "for",
+   "that"
+  ],
+  "answer": "for",
+  "ja": "そろそろチームが新しいキャプテンを選ぶ時期だ。",
+  "why": "It's time for S to＋原形。to choose の意味上の主語は for で示す。",
+  "wrong": {
+   "of": "of では不定詞の主語を示せない。",
+   "that": "that の後ろには S＋V が必要。",
+   "to": "to the team では意味が通らない。"
+  }
+ },
+ {
+  "id": "KT-H-040",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 4,
+  "card": "KT-14",
+  "type": "空所補充",
+  "stem": "My parents requested that I ( ) home before ten.",
+  "choices": [
+   "to come",
+   "coming",
+   "come",
+   "will come"
+  ],
+  "answer": "come",
+  "ja": "両親は私に10時前に帰宅するよう求めた。",
+  "why": "request that S＋（should）原形。",
+  "wrong": {
+   "to come": "that 節の動詞に to 不定詞は使えない。",
+   "coming": "-ing 形だけでは that 節の動詞にならない。",
+   "will come": "要求の that 節に will は使わない。"
+  }
+ },
+ {
+  "id": "KT-H-041",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 5,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "( ) we left earlier, we wouldn't be stuck in this traffic now.",
+  "choices": [
+   "Did",
+   "Were",
+   "If",
+   "Had"
+  ],
+  "answer": "Had",
+  "ja": "もっと早く出ていたら、今この渋滞にはまっていないだろうに。",
+  "why": "出発は過去、主節は now の混合仮定法。If we had left の倒置 Had we left。",
+  "wrong": {
+   "Did": "Did の後ろは原形で、left は続かない。",
+   "Were": "Were の後ろに left を置くと受け身になり、意味が通らない。",
+   "If": "If we left では今の仮定になり、出発した過去と合わない。"
+  }
+ },
+ {
+  "id": "KT-H-042",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 5,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "( ) there be a power failure, the emergency lights will turn on.",
+  "choices": [
+   "Should",
+   "If",
+   "Were",
+   "Had"
+  ],
+  "answer": "Should",
+  "ja": "万一停電したら、非常灯がつきます。",
+  "why": "後ろが原形 be なので Should there be（＝If there should be）。",
+  "wrong": {
+   "If": "If なら If there should be (または If there is) と、there の前に If を置いた語順が必要。",
+   "Were": "Were の後ろに原形 be は続かない。",
+   "Had": "Had の後ろは過去分詞で、be は続かない。"
+  }
+ },
+ {
+  "id": "KT-H-043",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 5,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "I wish I ( ) the fireworks last night; my friends say they were amazing.",
+  "choices": [
+   "have seen",
+   "saw",
+   "had seen",
+   "would see"
+  ],
+  "answer": "had seen",
+  "ja": "昨夜花火を見ればよかった。友だちがすごかったと言っている。",
+  "why": "last night への後悔なので I wish＋had p.p.。",
+  "wrong": {
+   "saw": "過去形は今への願望で、last night と合わない。",
+   "have seen": "現在完了は last night と使えない。",
+   "would see": "would see はこれからの要望で、過去と合わない。"
+  }
+ },
+ {
+  "id": "KT-H-044",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 5,
+  "card": "KT-08",
+  "type": "空所補充",
+  "stem": "It's about time the city ( ) a new library.",
+  "choices": [
+   "builds",
+   "has built",
+   "built",
+   "will build"
+  ],
+  "answer": "built",
+  "ja": "そろそろ市が新しい図書館を建ててもいいころだ。",
+  "why": "It's about time S＋過去形。",
+  "wrong": {
+   "builds": "現在形は It's time S の後ろに使わない。",
+   "will build": "will は It's time S の後ろに使わない。",
+   "has built": "現在完了は It's time S の後ろに使わない。"
+  }
+ },
+ {
+  "id": "KT-H-045",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 5,
+  "card": "KT-15",
+  "type": "空所補充",
+  "stem": "She insisted on ( ) the dishes, though she was our guest.",
+  "choices": [
+   "wash",
+   "washed",
+   "to wash",
+   "washing"
+  ],
+  "answer": "washing",
+  "ja": "彼女はお客さんなのに、皿を洗うと言ってきかなかった。",
+  "why": "insist on ～ing。前置詞 on の後ろは動名詞。",
+  "wrong": {
+   "wash": "前置詞の後ろに原形は置けない。",
+   "to wash": "前置詞の後ろに to 不定詞は置けない。",
+   "washed": "前置詞の後ろに過去形は置けない。"
+  }
+ },
+ {
+  "id": "KT-H-046",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 5,
+  "card": "KT-02",
+  "type": "空所補充",
+  "stem": "If it had not been so foggy, the plane ( ) on schedule.",
+  "choices": [
+   "would land",
+   "would have been landed",
+   "would have landed",
+   "would be landed"
+  ],
+  "answer": "would have landed",
+  "ja": "あんなに霧が深くなかったら、飛行機は予定どおり着陸していただろう。",
+  "why": "過去の仮定なので would have p.p.。land（着陸する）は自動詞で受け身にしない。",
+  "wrong": {
+   "would land": "would＋原形は今のことで、過去の仮定と合わない。",
+   "would be landed": "land は自動詞なので受け身にならない。",
+   "would have been landed": "land は自動詞なので受け身にならない。"
+  }
+ },
+ {
+  "id": "KT-H-047",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 5,
+  "card": "KT-03",
+  "type": "空所補充",
+  "stem": "If you had studied abroad then, your English ( ) much better now.",
+  "choices": [
+   "would have been",
+   "will be",
+   "had been",
+   "would be"
+  ],
+  "answer": "would be",
+  "ja": "あのとき留学していたら、今ごろ英語はずっと上手だろう。",
+  "why": "if 節は then、主節は now の話なので would＋原形。",
+  "wrong": {
+   "would have been": "would have p.p. は過去の結果で、now と合わない。",
+   "will be": "will は直説法で、仮定法の主節にならない。",
+   "had been": "主節に had p.p. は使わない。"
+  }
+ },
+ {
+  "id": "KT-H-048",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 5,
+  "card": "KT-12",
+  "type": "空所補充",
+  "stem": "She must be ill; otherwise she ( ) here.",
+  "choices": [
+   "would be",
+   "will be",
+   "would have been",
+   "is"
+  ],
+  "answer": "would be",
+  "ja": "彼女は具合が悪いにちがいない。そうでなければここに来ているだろう。",
+  "why": "前の文が今のことなので、otherwise の後ろは would＋原形。",
+  "wrong": {
+   "would have been": "would have p.p. は過去の仮定で、今の話と合わない。",
+   "is": "is は事実を述べる形で、来ていない事実と矛盾する。",
+   "will be": "will は直説法で、仮定の結果にならない。"
+  }
+ },
+ {
+  "id": "KT-H-049",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 5,
+  "card": "KT-10",
+  "type": "空所補充",
+  "stem": "If it were not ( ) the Internet, our lives would be quite different.",
+  "choices": [
+   "by",
+   "with",
+   "for",
+   "without"
+  ],
+  "answer": "for",
+  "ja": "インターネットがなければ、私たちの生活はまったく違うだろう。",
+  "why": "If it were not for ～で「（今）～がなければ」。",
+  "wrong": {
+   "with": "with ではこの構文にならない。",
+   "by": "by ではこの構文にならない。",
+   "without": "not と without で否定が重なり意味が逆になる。"
+  }
+ },
+ {
+  "id": "KT-H-050",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 5,
+  "card": "KT-01",
+  "type": "空所補充",
+  "stem": "I ( ) happier if I didn't have so much homework.",
+  "choices": [
+   "will be",
+   "am",
+   "would be",
+   "had been"
+  ],
+  "answer": "would be",
+  "ja": "宿題がこんなに多くなければ、もっと楽しいのに。",
+  "why": "if 節が didn't have の仮定法過去なので、主節は would＋原形。",
+  "wrong": {
+   "will be": "will は直説法で、didn't have と合わない。",
+   "am": "am は事実を述べる形で、仮定の結果にならない。",
+   "had been": "主節に had p.p. は使わない。"
+  }
+ },
+ {
+  "id": "KT-H-051",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 6,
+  "card": "KT-13",
+  "type": "空所補充",
+  "stem": "I just heard I passed the exam. I couldn't be ( ).",
+  "choices": [
+   "happy",
+   "happily",
+   "happiest",
+   "happier"
+  ],
+  "answer": "happier",
+  "ja": "試験に受かったと今聞いた。これ以上ないほどうれしい。",
+  "why": "couldn't be＋比較級で「これ以上～にはなりえない」＝最高に～。",
+  "wrong": {
+   "happy": "原級では「最高にうれしい」の意味にならない。",
+   "happiest": "最上級は使わない。",
+   "happily": "副詞は be の補語にならない。"
+  }
+ },
+ {
+  "id": "KT-H-052",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 6,
+  "card": "KT-08",
+  "type": "空所補充",
+  "stem": "Isn't it time you ( ) your old sneakers away?",
+  "choices": [
+   "to throw",
+   "will throw",
+   "threw",
+   "have thrown"
+  ],
+  "answer": "threw",
+  "ja": "そろそろその古いスニーカーを捨ててもいいころじゃない？",
+  "why": "Isn't it time S＋過去形？",
+  "wrong": {
+   "will throw": "will は It's time S の後ろに使わない。",
+   "have thrown": "現在完了は It's time S の後ろに使わない。",
+   "to throw": "you の後ろに to 不定詞だけは置けない。"
+  }
+ },
+ {
+  "id": "KT-H-053",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 6,
+  "card": "KT-15",
+  "type": "空所補充",
+  "stem": "My friend suggested ( ) to the beach together.",
+  "choices": [
+   "going",
+   "go",
+   "to go",
+   "us to go"
+  ],
+  "answer": "going",
+  "ja": "友人はいっしょに海に行こうと提案した。",
+  "why": "suggest は目的語に動名詞をとる。suggest ～ing。",
+  "wrong": {
+   "to go": "suggest は to 不定詞を目的語にとらない。",
+   "go": "suggest の後ろに原形だけは置けない。",
+   "us to go": "suggest O to do の形はとらない。"
+  }
+ },
+ {
+  "id": "KT-H-054",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 6,
+  "card": "KT-02",
+  "type": "空所補充",
+  "stem": "If you had read the instructions, you ( ) the machine.",
+  "choices": [
+   "won't break",
+   "wouldn't have broken",
+   "hadn't broken",
+   "wouldn't break"
+  ],
+  "answer": "wouldn't have broken",
+  "ja": "説明書を読んでいたら、機械を壊さなかっただろうに。",
+  "why": "if 節が had read の過去の仮定なので、主節は would not have p.p.。",
+  "wrong": {
+   "wouldn't break": "would not＋原形は今のことで、過去の出来事と合わない。",
+   "won't break": "will は直説法で、仮定法の主節にならない。",
+   "hadn't broken": "主節に had p.p. は使わない。"
+  }
+ },
+ {
+  "id": "KT-H-055",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 6,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "I wish you ( ) making that noise. It's driving me crazy.",
+  "choices": [
+   "have stopped",
+   "will stop",
+   "would stop",
+   "stop"
+  ],
+  "answer": "would stop",
+  "ja": "その音を立てるのをやめてくれたらいいのに。頭がおかしくなりそうだ。",
+  "why": "相手にしてほしいこと（要望）なので I wish S would＋原形。",
+  "wrong": {
+   "will stop": "will は wish の後ろに使わない。",
+   "stop": "原形だけは wish の後ろに使えない。",
+   "have stopped": "現在完了は仮定法の形ではない。"
+  }
+ },
+ {
+  "id": "KT-H-056",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 6,
+  "card": "KT-10",
+  "type": "空所補充",
+  "stem": "( ) a bigger tent, all of us could have slept inside.",
+  "choices": [
+   "If",
+   "With",
+   "Without",
+   "But for"
+  ],
+  "answer": "With",
+  "ja": "もっと大きなテントがあったら、全員中で寝られたのに。",
+  "why": "With ～で「～があったら」。大きなテントがあれば全員寝られた、で意味が通る。",
+  "wrong": {
+   "Without": "Without では「テントがなければ寝られた」となり意味が逆。",
+   "But for": "But for も「～がなければ」で意味が逆。",
+   "If": "If の後ろには S＋V が必要。"
+  }
+ },
+ {
+  "id": "KT-H-057",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 6,
+  "card": "KT-01",
+  "type": "空所補充",
+  "stem": "If he were a little more organized, he ( ) his keys so often.",
+  "choices": [
+   "doesn't lose",
+   "wouldn't lose",
+   "didn't lose",
+   "won't lose"
+  ],
+  "answer": "wouldn't lose",
+  "ja": "彼がもう少しきちんとしていれば、そんなにしょっちゅうかぎをなくさないだろう。",
+  "why": "if 節が were の仮定法過去なので、主節は would not＋原形。",
+  "wrong": {
+   "won't lose": "will は直説法で、were と合わない。",
+   "doesn't lose": "現在形の否定は事実を述べる形で、仮定にならない。",
+   "didn't lose": "過去形の否定だけでは仮定の結果にならない。"
+  }
+ },
+ {
+  "id": "KT-H-058",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 6,
+  "card": "KT-04",
+  "type": "空所補充",
+  "stem": "If the package should arrive while I'm out, ( ) it with my neighbor.",
+  "choices": [
+   "to leave",
+   "leave",
+   "you left",
+   "leaving"
+  ],
+  "answer": "leave",
+  "ja": "万一留守中に荷物が届いたら、隣の人に預けておいて。",
+  "why": "If S should ～の主節は命令文にもできる。動詞の原形で始める。",
+  "wrong": {
+   "you left": "過去形の文では「万一～なら」に対応する指示にならない。",
+   "leaving": "-ing 形だけでは主節にならない。",
+   "to leave": "to 不定詞だけでは主節にならない。"
+  }
+ },
+ {
+  "id": "KT-H-059",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 6,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "( ) the moon to fall to the earth, what would happen?",
+  "choices": [
+   "Should",
+   "If",
+   "Had",
+   "Were"
+  ],
+  "answer": "Were",
+  "ja": "仮に月が地球に落ちてきたら、どうなるだろう。",
+  "why": "後ろが to fall なので Were the moon to fall（＝If the moon were to fall）。",
+  "wrong": {
+   "If": "If なら If the moon were to fall と were が必要。",
+   "Should": "Should の後ろは原形で、to は来ない。",
+   "Had": "Had の後ろは過去分詞で、to fall は続かない。"
+  }
+ },
+ {
+  "id": "KT-H-060",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 6,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "( ) you change your mind, I'll be waiting here.",
+  "choices": [
+   "Should",
+   "Had",
+   "Were",
+   "Would"
+  ],
+  "answer": "Should",
+  "ja": "万一気が変わったら、ここで待っているよ。",
+  "why": "後ろが原形 change で主節が will なので Should you change。",
+  "wrong": {
+   "Would": "Would は条件を表す倒置にならない。",
+   "Were": "Were なら Were you to change と to が必要。",
+   "Had": "Had の後ろは過去分詞で、change は続かない。"
+  }
+ },
+ {
+  "id": "KT-H-061",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 7,
+  "card": "KT-02",
+  "type": "空所補充",
+  "stem": "If the guard ( ) more attention, the painting would not have been stolen.",
+  "choices": [
+   "would pay",
+   "have paid",
+   "paid",
+   "had paid"
+  ],
+  "answer": "had paid",
+  "ja": "警備員がもっと注意を払っていたら、絵は盗まれなかっただろう。",
+  "why": "主節が would not have been stolen なので過去の仮定。if 節は had p.p.。",
+  "wrong": {
+   "paid": "過去形は今の仮定で、主節と合わない。",
+   "would pay": "if 節に would は入れない。",
+   "have paid": "現在完了は仮定法の形ではない。"
+  }
+ },
+ {
+  "id": "KT-H-062",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 7,
+  "card": "KT-13",
+  "type": "空所補充",
+  "stem": "He couldn't care ( ) whether his team wins or loses; he just enjoys playing.",
+  "choices": [
+   "more",
+   "least",
+   "less",
+   "little"
+  ],
+  "answer": "less",
+  "ja": "彼はチームが勝とうが負けようがまったく気にしない。ただプレーを楽しんでいる。",
+  "why": "couldn't care less で「まったく気にしない」。",
+  "wrong": {
+   "more": "couldn't care more では「とても気にする」となり意味が逆。",
+   "little": "比較級でなければこの慣用にならない。",
+   "least": "最上級は使わない。"
+  }
+ },
+ {
+  "id": "KT-H-063",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 7,
+  "card": "KT-09",
+  "type": "空所補充",
+  "stem": "That girl talks as if she ( ) a princess.",
+  "choices": [
+   "will be",
+   "be",
+   "were",
+   "has been"
+  ],
+  "answer": "were",
+  "ja": "あの女の子はまるでお姫様であるかのように話す。",
+  "why": "主節と同じ時の仮定なので as if＋were。",
+  "wrong": {
+   "be": "原形 be は as if の後ろに使えない。",
+   "has been": "現在完了は仮定法の形ではない。",
+   "will be": "will は as if 節の仮定に使わない。"
+  }
+ },
+ {
+  "id": "KT-H-064",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 7,
+  "card": "KT-10",
+  "type": "空所補充",
+  "stem": "Without the volunteers last weekend, the beach cleanup ( ) so successful.",
+  "choices": [
+   "will not be",
+   "was not",
+   "would not be",
+   "would not have been"
+  ],
+  "answer": "would not have been",
+  "ja": "先週末ボランティアがいなかったら、海岸清掃はあんなにうまくいかなかっただろう。",
+  "why": "last weekend の話なので、Without ～の主節は would not have p.p.。",
+  "wrong": {
+   "would not be": "would not＋原形は今のことで、last weekend と合わない。",
+   "will not be": "will は直説法で、仮定法の主節にならない。",
+   "was not": "was not は事実の否定で、うまくいった事実と矛盾する。"
+  }
+ },
+ {
+  "id": "KT-H-065",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 7,
+  "card": "KT-04",
+  "type": "空所補充",
+  "stem": "If the sun ( ) to disappear, all life on earth would die.",
+  "choices": [
+   "is",
+   "would",
+   "were",
+   "should"
+  ],
+  "answer": "were",
+  "ja": "仮に太陽が消えたら、地球上の生命はすべて死ぬだろう。",
+  "why": "後ろが to disappear なので If S were to＋原形。",
+  "wrong": {
+   "should": "should の後ろは原形で、to は来ない。",
+   "would": "if 節に would は入れない。",
+   "is": "is to は直説法で、主節の would と合わない。"
+  }
+ },
+ {
+  "id": "KT-H-066",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 7,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "Had he not changed schools, he ( ) my classmate now.",
+  "choices": [
+   "had been",
+   "would have been",
+   "will be",
+   "would be"
+  ],
+  "answer": "would be",
+  "ja": "彼が転校していなければ、今ごろ私の同級生だろう。",
+  "why": "if 節は過去、主節は now の混合仮定法。主節は would＋原形。",
+  "wrong": {
+   "would have been": "would have p.p. は過去の結果で、now と合わない。",
+   "will be": "will は直説法で、仮定法の主節にならない。",
+   "had been": "主節に had p.p. は使わない。"
+  }
+ },
+ {
+  "id": "KT-H-067",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 7,
+  "card": "KT-15",
+  "type": "空所補充",
+  "stem": "Our guide suggested ( ) us that we visit the castle in the morning.",
+  "choices": [
+   "for",
+   "with",
+   "at",
+   "to"
+  ],
+  "answer": "to",
+  "ja": "ガイドは城を午前中に訪れるよう私たちに提案した。",
+  "why": "提案する相手は suggest to A that ～で表す。suggest A that ～の形はない。",
+  "wrong": {
+   "for": "suggest for A という形はない。",
+   "at": "suggest at A という形はない。",
+   "with": "suggest with A という形はない。"
+  }
+ },
+ {
+  "id": "KT-H-068",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 7,
+  "card": "KT-01",
+  "type": "空所補充",
+  "stem": "If I ( ) the president of this company, I would let everyone work from home.",
+  "choices": [
+   "will be",
+   "being",
+   "were",
+   "am"
+  ],
+  "answer": "were",
+  "ja": "私がこの会社の社長なら、全員を在宅勤務にするだろう。",
+  "why": "主節が would let なので今の事実に反する仮定。be 動詞は were。",
+  "wrong": {
+   "am": "am は直説法で、would と合わない。",
+   "will be": "条件の if 節に will は使わない。",
+   "being": "-ing 形だけでは S＋V にならない。"
+  }
+ },
+ {
+  "id": "KT-H-069",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 7,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "If only I ( ) swim, I could join my friends at the pool.",
+  "choices": [
+   "had",
+   "can",
+   "could",
+   "will"
+  ],
+  "answer": "could",
+  "ja": "泳げさえすれば、プールで友だちに加われるのに。",
+  "why": "今できないことへの願望なので If only＋could＋原形。",
+  "wrong": {
+   "can": "can は直説法で、願望の意味にならない。",
+   "will": "will では「泳げたら」にならない。",
+   "had": "had の後ろに原形 swim は続かない。"
+  }
+ },
+ {
+  "id": "KT-H-070",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 7,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "( ) I not been so busy, I would have gone to the concert.",
+  "choices": [
+   "If",
+   "Did",
+   "Had",
+   "Were"
+  ],
+  "answer": "Had",
+  "ja": "あんなに忙しくなかったら、コンサートに行っていただろう。",
+  "why": "後ろが not been で主節が would have gone なので Had I not been。",
+  "wrong": {
+   "Were": "Were の後ろに been は続かない。",
+   "If": "If なら If I had not been と had が必要。",
+   "Did": "Did の後ろは原形で、been は続かない。"
+  }
+ },
+ {
+  "id": "KT-H-071",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 8,
+  "card": "KT-16",
+  "type": "空所補充",
+  "stem": "I'd rather you ( ) anything about this to anyone.",
+  "choices": [
+   "won't say",
+   "haven't said",
+   "didn't say",
+   "not say"
+  ],
+  "answer": "didn't say",
+  "ja": "このことは誰にも何も言わないでほしいのですが。",
+  "why": "would rather S＋過去形で「～してほしい」。",
+  "wrong": {
+   "won't say": "will は would rather S の後ろに使わない。",
+   "not say": "not＋原形だけでは S＋V にならない。",
+   "haven't said": "現在完了は would rather S の後ろに使わない。"
+  }
+ },
+ {
+  "id": "KT-H-072",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 8,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "( ) I in charge of the cafeteria, I would serve more vegetables.",
+  "choices": [
+   "Were",
+   "If",
+   "Had",
+   "Am"
+  ],
+  "answer": "Were",
+  "ja": "私が食堂の責任者なら、もっと野菜を出すだろう。",
+  "why": "If I were in charge of ～の倒置。",
+  "wrong": {
+   "If": "If なら If I were と動詞が必要。",
+   "Had": "Had の後ろは過去分詞で、in charge は続かない。",
+   "Am": "Am は直説法で、倒置の仮定にならない。"
+  }
+ },
+ {
+  "id": "KT-H-073",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 8,
+  "card": "KT-04",
+  "type": "空所補充",
+  "stem": "If the printer should break down again, the office ( ) a new one.",
+  "choices": [
+   "will have bought",
+   "is buying",
+   "has bought",
+   "will buy"
+  ],
+  "answer": "will buy",
+  "ja": "万一プリンターがまた故障したら、事務室は新しいのを買うだろう。",
+  "why": "If S should ～の主節は will も使える。これからの話なので will＋原形。",
+  "wrong": {
+   "will have bought": "未来完了は「買ってしまっているだろう」となり意味が合わない。",
+   "has bought": "現在完了はこれからのことを表せない。",
+   "is buying": "進行形の現在では故障した後のことを表せない。"
+  }
+ },
+ {
+  "id": "KT-H-074",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 8,
+  "card": "KT-01",
+  "type": "空所補充",
+  "stem": "It would be wonderful if we ( ) go to the moon on a school trip.",
+  "choices": [
+   "may",
+   "could",
+   "will",
+   "can"
+  ],
+  "answer": "could",
+  "ja": "修学旅行で月に行けたらすばらしいだろう。",
+  "why": "主節が would be の仮定法過去。if 節は could＋原形。",
+  "wrong": {
+   "can": "can は直説法で、would と合わない。",
+   "will": "条件の if 節に will は使わない。",
+   "may": "may は直説法で、仮定の条件にならない。"
+  }
+ },
+ {
+  "id": "KT-H-075",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 8,
+  "card": "KT-02",
+  "type": "空所補充",
+  "stem": "If I had had a pen with me, I ( ) down her address.",
+  "choices": [
+   "can write",
+   "had written",
+   "could have written",
+   "could write"
+  ],
+  "answer": "could have written",
+  "ja": "ペンを持っていたら、彼女の住所を書きとめられたのに。",
+  "why": "if 節が had had の過去の仮定なので、主節は could have p.p.。",
+  "wrong": {
+   "could write": "could＋原形は今のことで、had had と合わない。",
+   "can write": "can は直説法で、仮定法の主節にならない。",
+   "had written": "主節に had p.p. は使わない。"
+  }
+ },
+ {
+  "id": "KT-H-076",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 8,
+  "card": "KT-11",
+  "type": "空所補充",
+  "stem": "Written in simpler English, this book ( ) popular with children, but it is full of difficult words.",
+  "choices": [
+   "would be",
+   "was",
+   "is",
+   "has been"
+  ],
+  "answer": "would be",
+  "ja": "もっとやさしい英語で書かれていたら、この本は子どもに人気が出るだろうが、難しい語だらけだ。",
+  "why": "but 以下から事実に反する仮定。Written ～が「書かれていたら」と条件を表し、主節は would＋原形。",
+  "wrong": {
+   "is": "is は事実を述べる形で、難しい語だらけという事実と矛盾する。",
+   "was": "was は過去の事実を述べる形で、仮定にならない。",
+   "has been": "現在完了は事実を述べる形で、仮定にならない。"
+  }
+ },
+ {
+  "id": "KT-H-077",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 8,
+  "card": "KT-14",
+  "type": "空所補充",
+  "stem": "The dentist recommended that she ( ) her teeth after every meal.",
+  "choices": [
+   "to brush",
+   "will brush",
+   "brush",
+   "brushing"
+  ],
+  "answer": "brush",
+  "ja": "歯医者は彼女に毎食後歯をみがくよう勧めた。",
+  "why": "recommend that S＋（should）原形。主語が she でも原形。",
+  "wrong": {
+   "to brush": "that 節の動詞に to 不定詞は使えない。",
+   "brushing": "-ing 形だけでは that 節の動詞にならない。",
+   "will brush": "勧めの that 節に will は使わない。"
+  }
+ },
+ {
+  "id": "KT-H-078",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 8,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "She wished she ( ) as calm as her sister.",
+  "choices": [
+   "is",
+   "be",
+   "were",
+   "will be"
+  ],
+  "answer": "were",
+  "ja": "彼女は姉のように落ち着いていられたらいいのにと思った。",
+  "why": "願った時点と同じ時のことなので、wished でも過去形 were のまま。",
+  "wrong": {
+   "is": "is は直説法で、wish の後ろに使えない。",
+   "will be": "will は願望の内容に合わない。",
+   "be": "原形 be は wish の後ろに使えない。"
+  }
+ },
+ {
+  "id": "KT-H-079",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 8,
+  "card": "KT-09",
+  "type": "空所補充",
+  "stem": "He gave directions as though he ( ) in that town for years, but he had just arrived.",
+  "choices": [
+   "were",
+   "had lived",
+   "would live",
+   "has lived"
+  ],
+  "answer": "had lived",
+  "ja": "彼はまるで何年もその町に住んでいたかのように道案内をしたが、実は着いたばかりだった。",
+  "why": "道案内をした時までずっと住んでいた、という仮定なので had p.p.。",
+  "wrong": {
+   "has lived": "主節が過去なので現在完了は使えない。",
+   "were": "were では「住んでいた」の意味にならない。",
+   "would live": "would live では「住んでいたかのよう」にならない。"
+  }
+ },
+ {
+  "id": "KT-H-080",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 8,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "Had I known it was your birthday, I ( ) you a cake.",
+  "choices": [
+   "would bake",
+   "had baked",
+   "would have baked",
+   "will bake"
+  ],
+  "answer": "would have baked",
+  "ja": "誕生日だと知っていたら、ケーキを焼いてあげたのに。",
+  "why": "Had I known＝If I had known で過去の仮定。主節は would have p.p.。",
+  "wrong": {
+   "would bake": "would＋原形は今のことで、過去の仮定と合わない。",
+   "will bake": "will は直説法で、仮定法の主節にならない。",
+   "had baked": "主節に had p.p. は使わない。"
+  }
+ },
+ {
+  "id": "KT-H-081",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 9,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "I wish I ( ) so much money on clothes last month.",
+  "choices": [
+   "hadn't spent",
+   "wouldn't spend",
+   "don't spend",
+   "didn't spend"
+  ],
+  "answer": "hadn't spent",
+  "ja": "先月服にあんなにお金を使わなければよかった。",
+  "why": "last month への後悔なので had not p.p.。",
+  "wrong": {
+   "didn't spend": "過去形は今への願望で、last month と合わない。",
+   "don't spend": "現在形は wish の後ろに使えない。",
+   "wouldn't spend": "would はこれからの要望で、過去と合わない。"
+  }
+ },
+ {
+  "id": "KT-H-082",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 9,
+  "card": "KT-01",
+  "type": "空所補充",
+  "stem": "If the earth ( ) no moon, the nights would be much darker.",
+  "choices": [
+   "has",
+   "had",
+   "has had",
+   "would have"
+  ],
+  "answer": "had",
+  "ja": "地球に月がなければ、夜はずっと暗いだろう。",
+  "why": "実際には月があるので、事実に反する仮定。if 節は過去形 had。",
+  "wrong": {
+   "has": "現在形は直説法で、would と合わない。",
+   "would have": "if 節に would は入れない。",
+   "has had": "現在完了は仮定法の形ではない。"
+  }
+ },
+ {
+  "id": "KT-H-083",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 9,
+  "card": "KT-16",
+  "type": "空所補充",
+  "stem": "I would rather you ( ) me before you borrowed my bike yesterday.",
+  "choices": [
+   "have asked",
+   "had asked",
+   "ask",
+   "asked"
+  ],
+  "answer": "had asked",
+  "ja": "昨日自転車を借りる前に、ひと言聞いてくれたらよかったのに。",
+  "why": "yesterday の話なので would rather S＋had p.p.。",
+  "wrong": {
+   "asked": "過去形は今・これからのことで、yesterday と合わない。",
+   "ask": "原形は would rather S の後ろに使えない。",
+   "have asked": "現在完了は yesterday と使えない。"
+  }
+ },
+ {
+  "id": "KT-H-084",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 9,
+  "card": "KT-02",
+  "type": "空所補充",
+  "stem": "If they ( ) married in Hawaii, their parents would have been very happy.",
+  "choices": [
+   "had gotten",
+   "would get",
+   "got",
+   "have got"
+  ],
+  "answer": "had gotten",
+  "ja": "彼らがハワイで結婚していたら、両親はとても喜んだだろう。",
+  "why": "主節が would have been なので過去の仮定。if 節は had p.p.。",
+  "wrong": {
+   "got": "過去形は今の仮定で、主節と合わない。",
+   "have got": "現在完了は仮定法の形ではない。",
+   "would get": "if 節に would は入れない。"
+  }
+ },
+ {
+  "id": "KT-H-085",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 9,
+  "card": "KT-14",
+  "type": "空所補充",
+  "stem": "It is essential that everyone ( ) on time.",
+  "choices": [
+   "to be",
+   "being",
+   "be",
+   "will be"
+  ],
+  "answer": "be",
+  "ja": "全員が時間を守ることが不可欠だ。",
+  "why": "It is essential that S＋（should）原形。",
+  "wrong": {
+   "being": "-ing 形だけでは that 節の動詞にならない。",
+   "to be": "that 節の動詞に to 不定詞は使えない。",
+   "will be": "essential の that 節に will は使わない。"
+  }
+ },
+ {
+  "id": "KT-H-086",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 9,
+  "card": "KT-11",
+  "type": "空所補充",
+  "stem": "A careful scientist ( ) have checked the data twice.",
+  "choices": [
+   "has",
+   "would",
+   "did",
+   "is"
+  ],
+  "answer": "would",
+  "ja": "慎重な科学者なら、データを2度確認しただろう。",
+  "why": "主語 A careful scientist に「慎重な科学者なら」という条件がこもる。後ろが have checked なので would。",
+  "wrong": {
+   "did": "did の後ろに have checked は続かない。",
+   "has": "has の後ろに have checked は続かない。",
+   "is": "is の後ろに have checked は続かない。"
+  }
+ },
+ {
+  "id": "KT-H-087",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 9,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "Should anything ( ) wrong, call this number.",
+  "choices": [
+   "going",
+   "goes",
+   "went",
+   "go"
+  ],
+  "answer": "go",
+  "ja": "万一何か問題が起きたら、この番号に電話してください。",
+  "why": "Should S の後ろは原形。",
+  "wrong": {
+   "goes": "should の後ろに -s のついた形は来ない。",
+   "went": "should の後ろに過去形は来ない。",
+   "going": "should の後ろに -ing 形は来ない。"
+  }
+ },
+ {
+  "id": "KT-H-088",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 9,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "Should the price ( ) further, we will have to cancel the order.",
+  "choices": [
+   "rose",
+   "rises",
+   "risen",
+   "rise"
+  ],
+  "answer": "rise",
+  "ja": "万一価格がさらに上がれば、注文を取り消さなければならない。",
+  "why": "Should S の後ろは原形。",
+  "wrong": {
+   "rises": "should の後ろに -s のついた形は来ない。",
+   "rose": "should の後ろに過去形は来ない。",
+   "risen": "should の後ろに過去分詞は来ない。"
+  }
+ },
+ {
+  "id": "KT-H-089",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 9,
+  "card": "KT-09",
+  "type": "空所補充",
+  "stem": "My dog looked at me as if it ( ) what I said.",
+  "choices": [
+   "to understand",
+   "understood",
+   "will understand",
+   "understanding"
+  ],
+  "answer": "understood",
+  "ja": "犬はまるで私の言うことがわかったかのように私を見た。",
+  "why": "主節と同じ時の仮定なので as if＋過去形。",
+  "wrong": {
+   "will understand": "will は as if 節の仮定に使わない。",
+   "to understand": "to 不定詞だけでは S＋V にならない。",
+   "understanding": "-ing 形だけでは S＋V にならない。"
+  }
+ },
+ {
+  "id": "KT-H-090",
+  "unit": "仮定法",
+  "level": "標準",
+  "set": 9,
+  "card": "KT-04",
+  "type": "空所補充",
+  "stem": "If you were ( ) become an astronaut, what would you want to see from space?",
+  "choices": [
+   "going",
+   "should",
+   "would",
+   "to"
+  ],
+  "answer": "to",
+  "ja": "仮に宇宙飛行士になるとしたら、宇宙から何を見たいですか。",
+  "why": "were の後ろに原形 become が続くので、were to＋原形。",
+  "wrong": {
+   "should": "were と should を並べることはできない。",
+   "would": "were と would を並べることはできない。",
+   "going": "were going なら going to become と to が必要。"
+  }
+ },
+ {
+  "id": "KT-O-001",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 1,
+  "card": "KT-12",
+  "type": "空所補充",
+  "stem": "I had a map with me; otherwise I ( ) lost in the old town.",
+  "choices": [
+   "would get",
+   "had gotten",
+   "would not have gotten",
+   "would have gotten"
+  ],
+  "answer": "would have gotten",
+  "ja": "地図を持っていた。そうでなければ旧市街で道に迷っていただろう。",
+  "why": "前の文が過去の事実なので would have p.p.。地図がなければ「迷った」ので肯定。",
+  "wrong": {
+   "would get": "would＋原形は今の仮定で、過去の事実と合わない。",
+   "had gotten": "主節に had p.p. は使わない。",
+   "would not have gotten": "否定では「地図がなければ迷わなかった」となり意味が逆。"
+  }
+ },
+ {
+  "id": "KT-O-002",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 1,
+  "card": "KT-10",
+  "type": "空所補充",
+  "stem": "( ) for gravity, everything would float away.",
+  "choices": [
+   "If there not",
+   "Were there not",
+   "Were it not",
+   "If it not"
+  ],
+  "answer": "Were it not",
+  "ja": "重力がなければ、何もかもふわふわ飛んでいってしまうだろう。",
+  "why": "If it were not for ～の倒置 Were it not for ～。主語は it。",
+  "wrong": {
+   "If it not": "If を使うなら If it were not for と were が必要。",
+   "Were there not": "この構文の主語は it で、there は使わない。",
+   "If there not": "主語は it で、動詞 were も必要。"
+  }
+ },
+ {
+  "id": "KT-O-003",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 1,
+  "card": "KT-02",
+  "type": "空所補充",
+  "stem": "The fire spread quickly. Had the alarm worked, more people ( ) out of the building.",
+  "choices": [
+   "could get",
+   "could have gotten",
+   "could have been gotten",
+   "can get"
+  ],
+  "answer": "could have gotten",
+  "ja": "火はすぐに広がった。警報が作動していたら、もっと多くの人が建物から出られただろう。",
+  "why": "Had the alarm worked で過去の仮定。主節は could have p.p.。get out は自動詞的に使う。",
+  "wrong": {
+   "could get": "could＋原形は今の仮定で、過去の火事と合わない。",
+   "could have been gotten": "get out of を受け身にすると意味が通らない。",
+   "can get": "can は直説法で、仮定法の主節にならない。"
+  }
+ },
+ {
+  "id": "KT-O-004",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 1,
+  "card": "KT-03",
+  "type": "空所補充",
+  "stem": "If I ( ) sunscreen at the beach yesterday, my skin wouldn't hurt now.",
+  "choices": [
+   "would put on",
+   "had been put on",
+   "had put on",
+   "put on"
+  ],
+  "answer": "had put on",
+  "ja": "昨日海で日焼け止めを塗っていたら、今肌が痛むことはないのに。",
+  "why": "yesterday（過去）の仮定なので had p.p.。主節は now（今）の話。",
+  "wrong": {
+   "put on": "put on は過去形と見ても今の仮定になり、yesterday と合わない。",
+   "had been put on": "受け身では「私が塗られる」になってしまう。",
+   "would put on": "if 節に would は入れない。"
+  }
+ },
+ {
+  "id": "KT-O-005",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 1,
+  "card": "KT-08",
+  "type": "空所補充",
+  "stem": "It's high time you ( ) responsibility for your own actions.",
+  "choices": [
+   "will take",
+   "took",
+   "taking",
+   "have taken"
+  ],
+  "answer": "took",
+  "ja": "もうとっくに自分の行動に責任を持つべきころだ。",
+  "why": "It's high time S＋過去形。",
+  "wrong": {
+   "taking": "-ing 形だけでは S＋V にならない。",
+   "will take": "will は It's time S の後ろに使わない。",
+   "have taken": "現在完了は It's time S の後ろに使わない。"
+  }
+ },
+ {
+  "id": "KT-O-006",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 1,
+  "card": "KT-04",
+  "type": "空所補充",
+  "stem": "Even if the government ( ) taxes, the economy would not improve.",
+  "choices": [
+   "raises",
+   "were to raise",
+   "would raise",
+   "will raise"
+  ],
+  "answer": "were to raise",
+  "ja": "たとえ政府が増税するとしても、経済はよくならないだろう。",
+  "why": "主節が would not improve なので未来の仮定 even if S were to＋原形。",
+  "wrong": {
+   "raises": "現在形は直説法で、would と合わない。",
+   "will raise": "条件の節に will は使わない。",
+   "would raise": "if 節に would は入れない。"
+  }
+ },
+ {
+  "id": "KT-O-007",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 1,
+  "card": "KT-01",
+  "type": "空所補充",
+  "stem": "Mom is out now. If she ( ) here, she would know what to do.",
+  "choices": [
+   "would be",
+   "should be",
+   "had been",
+   "were"
+  ],
+  "answer": "were",
+  "ja": "母は今出かけている。母がここにいたら、どうすればいいかわかるのに。",
+  "why": "Mom is out now から今の事実に反する仮定。if 節は were。",
+  "wrong": {
+   "had been": "過去完了は過去の仮定で、now の話と合わない。",
+   "would be": "if 節に would は入れない。",
+   "should be": "should be は「万一いたら」で、今いない事実に反する仮定にならない。"
+  }
+ },
+ {
+  "id": "KT-O-008",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 1,
+  "card": "KT-09",
+  "type": "空所補充",
+  "stem": "The man acted as if nothing ( ), though he had just broken the vase.",
+  "choices": [
+   "had happened",
+   "would happen",
+   "has happened",
+   "happens"
+  ],
+  "answer": "had happened",
+  "ja": "その男は花びんを割ったばかりなのに、まるで何もなかったかのようにふるまった。",
+  "why": "何かが起きたのはふるまったときより前なので as if＋had p.p.。",
+  "wrong": {
+   "has happened": "主節が過去なので現在完了は使えない。",
+   "would happen": "would happen では「何もなかったかのよう」にならない。",
+   "happens": "現在形は主節の acted と時制が合わない。"
+  }
+ },
+ {
+  "id": "KT-O-009",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 1,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "Would that I ( ) young again!",
+  "choices": [
+   "am",
+   "be",
+   "were",
+   "had"
+  ],
+  "answer": "were",
+  "ja": "もう一度若くなれたらなあ！",
+  "why": "Would that＋仮定法過去で「～ならなあ」。今の事実に反する願望なので were。",
+  "wrong": {
+   "am": "am は直説法で、願望の形にならない。",
+   "had": "had young という形はない。",
+   "be": "原形 be は使えない。"
+  }
+ },
+ {
+  "id": "KT-O-010",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 1,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "( ) we not taken the shortcut, we would still be driving.",
+  "choices": [
+   "Have",
+   "Had",
+   "Did",
+   "Were"
+  ],
+  "answer": "Had",
+  "ja": "近道をしていなかったら、まだ車を走らせているだろう。",
+  "why": "近道したのは過去、主節は still の話。If we had not taken の倒置。",
+  "wrong": {
+   "Did": "Did の後ろは原形で、taken は続かない。",
+   "Were": "Were の後ろに taken を置くと受け身になり、意味が通らない。",
+   "Have": "現在完了の倒置は仮定法にならない。"
+  }
+ },
+ {
+  "id": "KT-O-011",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 2,
+  "card": "KT-03",
+  "type": "空所補充",
+  "stem": "Bill is still at the office. If he had finished his report earlier, he ( ) dinner with us now.",
+  "choices": [
+   "would be having",
+   "would have been having",
+   "would have had",
+   "will have"
+  ],
+  "answer": "would be having",
+  "ja": "ビルはまだ会社にいる。レポートをもっと早く終えていたら、今ごろ私たちと夕食を食べているだろう。",
+  "why": "if 節は過去、主節は now の話なので would＋原形（進行形）。",
+  "wrong": {
+   "would have had": "would have p.p. は過去の結果で、now と合わない。",
+   "would have been having": "would have been ～ing も過去の結果で、now と合わない。",
+   "will have": "will は直説法で、仮定法の主節にならない。"
+  }
+ },
+ {
+  "id": "KT-O-012",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 2,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "I wish I ( ) come to your wedding last month, but I was abroad.",
+  "choices": [
+   "could have",
+   "could",
+   "can",
+   "would"
+  ],
+  "answer": "could have",
+  "ja": "先月の結婚式に行けたらよかったのだが、海外にいた。",
+  "why": "last month のことで「できたらよかった」なので could have p.p.。",
+  "wrong": {
+   "could": "could＋原形は今への願望で、last month と合わない。",
+   "can": "can は直説法で、wish の後ろに使えない。",
+   "would": "would come はこれからの要望で、過去と合わない。"
+  }
+ },
+ {
+  "id": "KT-O-013",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 2,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "Were it to snow tonight, the roads ( ) dangerous tomorrow morning.",
+  "choices": [
+   "would have been",
+   "would be",
+   "are",
+   "had been"
+  ],
+  "answer": "would be",
+  "ja": "仮に今夜雪が降ったら、明日の朝は道路が危険だろう。",
+  "why": "Were it to＋原形で未来の仮定。主節は would＋原形。",
+  "wrong": {
+   "would have been": "would have p.p. は過去の結果で、tomorrow と合わない。",
+   "had been": "主節に had p.p. は使わない。",
+   "are": "are は事実を述べる形で、仮定の結果にならない。"
+  }
+ },
+ {
+  "id": "KT-O-014",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 2,
+  "card": "KT-09",
+  "type": "空所補充",
+  "stem": "He speaks English as if it ( ) his native language.",
+  "choices": [
+   "had been",
+   "be",
+   "were",
+   "would be"
+  ],
+  "answer": "were",
+  "ja": "彼はまるで英語が母語であるかのように話す。",
+  "why": "主節と同じ時の仮定なので as if＋were。",
+  "wrong": {
+   "had been": "had been は過去の仮定で、今話している様子と合わない。",
+   "would be": "would be では今の事実に反する仮定にならない。",
+   "be": "原形 be は as if の後ろに使えない。"
+  }
+ },
+ {
+  "id": "KT-O-015",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 2,
+  "card": "KT-02",
+  "type": "空所補充",
+  "stem": "If the guests ( ) late, the ceremony would have started on time.",
+  "choices": [
+   "didn't arrive",
+   "had arrived",
+   "hadn't arrived",
+   "hadn't been arrived"
+  ],
+  "answer": "hadn't arrived",
+  "ja": "客が遅れて来なかったら、式は時間どおりに始まっただろう。",
+  "why": "式が遅れた事実に反する仮定なので「遅れて来なかったら」で否定。過去の仮定は had p.p.。",
+  "wrong": {
+   "had arrived": "肯定では「遅れて来ていたら時間どおり」となり意味が逆。",
+   "hadn't been arrived": "arrive は自動詞なので受け身にならない。",
+   "didn't arrive": "過去形は今の仮定で、would have started と合わない。"
+  }
+ },
+ {
+  "id": "KT-O-016",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 2,
+  "card": "KT-10",
+  "type": "空所補充",
+  "stem": "Without the GPS yesterday, we ( ) the wrong turn.",
+  "choices": [
+   "would take",
+   "would have taken",
+   "would be taken",
+   "had taken"
+  ],
+  "answer": "would have taken",
+  "ja": "昨日GPSがなかったら、道を曲がり間違えていただろう。",
+  "why": "yesterday の話なので、Without ～の主節は would have p.p.。",
+  "wrong": {
+   "would take": "would＋原形は今の仮定で、yesterday と合わない。",
+   "had taken": "主節に had p.p. は使わない。",
+   "would be taken": "受け身では「私たちが取られる」になり意味が通らない。"
+  }
+ },
+ {
+  "id": "KT-O-017",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 2,
+  "card": "KT-13",
+  "type": "空所補充",
+  "stem": "You ( ) me you were coming! I would have cleaned the house.",
+  "choices": [
+   "might have told",
+   "may tell",
+   "had told",
+   "might tell"
+  ],
+  "answer": "might have told",
+  "ja": "来るなら言ってくれてもよかったのに！家を掃除しておいたのに。",
+  "why": "might have p.p. で「～してくれてもよかったのに」と過去の不満を表す。",
+  "wrong": {
+   "might tell": "might＋原形はこれからのことで、過去の不満にならない。",
+   "may tell": "may＋原形は直説法で、過去の不満にならない。",
+   "had told": "had told は事実を述べる形で、言わなかった事実と矛盾する。"
+  }
+ },
+ {
+  "id": "KT-O-018",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 2,
+  "card": "KT-08",
+  "type": "空所補充",
+  "stem": "It's time ( ) the dog for a walk.",
+  "choices": [
+   "for you took",
+   "you took",
+   "you to take",
+   "for you taking"
+  ],
+  "answer": "you took",
+  "ja": "そろそろ犬を散歩に連れていく時間だよ。",
+  "why": "It's time S＋過去形の形。for を使うなら for you to take。",
+  "wrong": {
+   "for you took": "for と過去形を混ぜることはできない。",
+   "you to take": "for がないと you to take は続かない。",
+   "for you taking": "for you の後ろに -ing 形は使わない。"
+  }
+ },
+ {
+  "id": "KT-O-019",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 2,
+  "card": "KT-01",
+  "type": "空所補充",
+  "stem": "I'm afraid I can't lend you the comic yet. If I ( ) finished it, I would gladly lend it to you.",
+  "choices": [
+   "should have",
+   "had",
+   "would have",
+   "have"
+  ],
+  "answer": "had",
+  "ja": "あいにくそのマンガはまだ貸せない。読み終えていたら喜んで貸すのだが。",
+  "why": "今まだ読み終えていない事実に反する仮定。have finished を仮定法過去にすると had finished。",
+  "wrong": {
+   "have": "have finished は直説法で、would lend と合わない。",
+   "would have": "if 節に would は入れない。",
+   "should have": "should have p.p. は「～すべきだった」で条件にならない。"
+  }
+ },
+ {
+  "id": "KT-O-020",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 2,
+  "card": "KT-04",
+  "type": "空所補充",
+  "stem": "If the baby should wake up, ( ) give her any candy.",
+  "choices": [
+   "didn't",
+   "don't",
+   "not",
+   "wouldn't"
+  ],
+  "answer": "don't",
+  "ja": "万一赤ちゃんが目を覚ましたら、あめはあげないでね。",
+  "why": "If S should ～の主節は命令文にできる。否定の命令文は Don't＋原形。",
+  "wrong": {
+   "not": "not だけでは命令文にならない。",
+   "didn't": "過去形では命令文にならない。",
+   "wouldn't": "wouldn't では命令文にならない。"
+  }
+ },
+ {
+  "id": "KT-O-021",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 3,
+  "card": "KT-03",
+  "type": "空所補充",
+  "stem": "If the printing press hadn't been invented, books ( ) so cheap today.",
+  "choices": [
+   "hadn't been",
+   "wouldn't have been",
+   "wouldn't be",
+   "won't be"
+  ],
+  "answer": "wouldn't be",
+  "ja": "印刷機が発明されていなかったら、今日本はこんなに安くないだろう。",
+  "why": "if 節は過去、主節は today の話なので would＋原形。",
+  "wrong": {
+   "wouldn't have been": "would have p.p. は過去の結果で、today と合わない。",
+   "won't be": "will は直説法で、仮定法の主節にならない。",
+   "hadn't been": "主節に had p.p. は使わない。"
+  }
+ },
+ {
+  "id": "KT-O-022",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 3,
+  "card": "KT-10",
+  "type": "空所補充",
+  "stem": "If it ( ) for the noise from the highway, this would be a perfect place to live.",
+  "choices": [
+   "were",
+   "is not",
+   "were not",
+   "would not be"
+  ],
+  "answer": "were not",
+  "ja": "高速道路の騒音がなければ、ここは住むのに申し分のない場所なのだが。",
+  "why": "主節が would be で今の話。「～がなければ」なので If it were not for。",
+  "wrong": {
+   "is not": "is not は直説法で、would と合わない。",
+   "were": "not がないと「騒音があれば」となり意味が逆。",
+   "would not be": "if 節に would は入れない。"
+  }
+ },
+ {
+  "id": "KT-O-023",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 3,
+  "card": "KT-13",
+  "type": "空所補充",
+  "stem": "\"This park needs more benches.\" \"I couldn't agree ( ).\"",
+  "choices": [
+   "less",
+   "much",
+   "most",
+   "more"
+  ],
+  "answer": "more",
+  "ja": "「この公園にはもっとベンチが必要だ」「まったく同感だ」",
+  "why": "couldn't agree more で「これ以上賛成することはできない」＝大賛成。",
+  "wrong": {
+   "less": "less では「まったく賛成しない」となり意味が逆。",
+   "most": "最上級は使わない。",
+   "much": "比較級でなければこの慣用にならない。"
+  }
+ },
+ {
+  "id": "KT-O-024",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 3,
+  "card": "KT-09",
+  "type": "空所補充",
+  "stem": "Ann felt as if she ( ) flying.",
+  "choices": [
+   "has",
+   "had",
+   "would",
+   "were"
+  ],
+  "answer": "were",
+  "ja": "アンはまるで空を飛んでいるような気がした。",
+  "why": "感じたときと同じ時の仮定なので were＋～ing。",
+  "wrong": {
+   "had": "had の後ろに -ing 形は続かない。",
+   "has": "has の後ろに -ing 形は続かない。",
+   "would": "would の後ろに -ing 形は続かない。"
+  }
+ },
+ {
+  "id": "KT-O-025",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 3,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "The bridge would have survived the storm, ( ) it been built of steel.",
+  "choices": [
+   "had",
+   "should",
+   "were",
+   "did"
+  ],
+  "answer": "had",
+  "ja": "鉄で造られていたら、その橋は嵐に耐えただろう。",
+  "why": "後ろが been で主節が would have survived なので had it been。",
+  "wrong": {
+   "were": "were の後ろに been は続かない。",
+   "should": "should の後ろに been は続かない。",
+   "did": "did の後ろに been は続かない。"
+  }
+ },
+ {
+  "id": "KT-O-026",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 3,
+  "card": "KT-01",
+  "type": "空所補充",
+  "stem": "It's a pity the café isn't open on Sundays. If it ( ), we could meet there tomorrow.",
+  "choices": [
+   "is",
+   "would be",
+   "had been",
+   "were"
+  ],
+  "answer": "were",
+  "ja": "そのカフェが日曜に開いていないのは残念だ。開いていれば明日そこで会えるのに。",
+  "why": "isn't open という今の事実に反する仮定なので were。",
+  "wrong": {
+   "had been": "過去完了は過去の仮定で、明日の話と合わない。",
+   "is": "is は直説法で、主節の could と合わない。",
+   "would be": "if 節に would は入れない。"
+  }
+ },
+ {
+  "id": "KT-O-027",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 3,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "I wish I ( ) how to cook. Then I wouldn't have to eat out every day.",
+  "choices": [
+   "had known",
+   "know",
+   "would know",
+   "knew"
+  ],
+  "answer": "knew",
+  "ja": "料理の仕方を知っていればいいのに。そうすれば毎日外食しなくてすむのに。",
+  "why": "今知らないことへの願望なので過去形 knew。",
+  "wrong": {
+   "had known": "過去完了は過去への願望で、今の話と合わない。",
+   "know": "現在形は wish の後ろに使えない。",
+   "would know": "would know では今の状態への願望にならない。"
+  }
+ },
+ {
+  "id": "KT-O-028",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 3,
+  "card": "KT-02",
+  "type": "空所補充",
+  "stem": "The concert was canceled. If the singer hadn't caught a cold, it ( ) as planned.",
+  "choices": [
+   "would have held",
+   "would have been held",
+   "had been held",
+   "would be held"
+  ],
+  "answer": "would have been held",
+  "ja": "コンサートは中止になった。歌手がかぜをひかなかったら、予定どおり開かれていただろう。",
+  "why": "過去の仮定なので would have p.p.。コンサートは「開かれる」ので受け身 have been p.p.。",
+  "wrong": {
+   "would have held": "能動では「コンサートが開く」になってしまう。",
+   "would be held": "would be p.p. は今の仮定で、中止になった過去の話と合わない。",
+   "had been held": "主節に had p.p. は使わない。"
+  }
+ },
+ {
+  "id": "KT-O-029",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 3,
+  "card": "KT-08",
+  "type": "空所補充",
+  "stem": "It's about time something ( ) about this noise problem.",
+  "choices": [
+   "did",
+   "has done",
+   "is done",
+   "was done"
+  ],
+  "answer": "was done",
+  "ja": "そろそろこの騒音問題に何か手が打たれてもいいころだ。",
+  "why": "It's time S＋過去形。something は「される」側なので受け身の過去形。",
+  "wrong": {
+   "is done": "現在形は It's time S の後ろに使わない。",
+   "has done": "現在完了の能動は意味も形も合わない。",
+   "did": "能動では「何かがする」になり意味が通らない。"
+  }
+ },
+ {
+  "id": "KT-O-030",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 3,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "( ) I been told about the change, I wouldn't be standing here in the rain now.",
+  "choices": [
+   "If",
+   "Were",
+   "Have",
+   "Had"
+  ],
+  "answer": "Had",
+  "ja": "変更のことを知らされていたら、今ここで雨の中に立っていないだろう。",
+  "why": "後ろが been told で過去の仮定。主節は now の話。If I had been told の倒置。",
+  "wrong": {
+   "Were": "Were の後ろに been は続かない。",
+   "If": "If なら If I had been told と had が必要。",
+   "Have": "現在完了の倒置は仮定法にならない。"
+  }
+ },
+ {
+  "id": "KT-O-031",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 4,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "Should you ( ) Mr. Smith at the conference, please give him my regards.",
+  "choices": [
+   "met",
+   "to meet",
+   "meeting",
+   "meet"
+  ],
+  "answer": "meet",
+  "ja": "万一会議でスミス氏に会ったら、よろしくお伝えください。",
+  "why": "Should S の後ろは原形。",
+  "wrong": {
+   "met": "should の後ろに過去形は来ない。",
+   "meeting": "should の後ろに -ing 形は来ない。",
+   "to meet": "should の後ろに to は来ない。"
+  }
+ },
+ {
+  "id": "KT-O-032",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 4,
+  "card": "KT-02",
+  "type": "空所補充",
+  "stem": "If I had known she was a vegetarian, I ( ) beef stew for dinner yesterday.",
+  "choices": [
+   "hadn't cooked",
+   "would have cooked",
+   "wouldn't cook",
+   "wouldn't have cooked"
+  ],
+  "answer": "wouldn't have cooked",
+  "ja": "彼女が菜食主義者だと知っていたら、昨日夕食にビーフシチューを作らなかっただろう。",
+  "why": "知っていたら肉料理は作らなかったはずなので否定。昨日の話で would not have p.p.。",
+  "wrong": {
+   "would have cooked": "肯定では意味が通らない（知っていても作った、になる）。",
+   "wouldn't cook": "would not＋原形は今の仮定で、yesterday と合わない。",
+   "hadn't cooked": "主節に had p.p. は使わない。"
+  }
+ },
+ {
+  "id": "KT-O-033",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 4,
+  "card": "KT-09",
+  "type": "空所補充",
+  "stem": "The child cried as though his heart ( ).",
+  "choices": [
+   "has broken",
+   "will break",
+   "breaks",
+   "would break"
+  ],
+  "answer": "would break",
+  "ja": "その子はまるで胸が張り裂けんばかりに泣いた。",
+  "why": "as though S would＋原形で「今にも～しそうに」。",
+  "wrong": {
+   "will break": "will は as though 節の仮定に使わない。",
+   "breaks": "現在形は主節の cried と時制が合わない。",
+   "has broken": "現在完了は主節の過去と合わない。"
+  }
+ },
+ {
+  "id": "KT-O-034",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 4,
+  "card": "KT-08",
+  "type": "空所補充",
+  "stem": "Isn't it high time the school ( ) its rules?",
+  "choices": [
+   "has changed",
+   "will change",
+   "changes",
+   "changed"
+  ],
+  "answer": "changed",
+  "ja": "学校はもうとっくに規則を変えるべきころではないか。",
+  "why": "It's high time S＋過去形。",
+  "wrong": {
+   "changes": "現在形は It's time S の後ろに使わない。",
+   "will change": "will は It's time S の後ろに使わない。",
+   "has changed": "現在完了は It's time S の後ろに使わない。"
+  }
+ },
+ {
+  "id": "KT-O-035",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 4,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "Now I wish I ( ) that old car. I really need it today.",
+  "choices": [
+   "hadn't sold",
+   "didn't sell",
+   "wouldn't sell",
+   "haven't sold"
+  ],
+  "answer": "hadn't sold",
+  "ja": "今となってはあの古い車を売らなければよかった。今日はどうしても必要だ。",
+  "why": "売ったのは過去のことなので had not p.p.。",
+  "wrong": {
+   "didn't sell": "過去形は今への願望で、売った過去と合わない。",
+   "wouldn't sell": "would はこれからの要望で、過去と合わない。",
+   "haven't sold": "現在完了は仮定法の形ではない。"
+  }
+ },
+ {
+  "id": "KT-O-036",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 4,
+  "card": "KT-03",
+  "type": "空所補充",
+  "stem": "If she weren't so shy, she ( ) him yesterday when they met.",
+  "choices": [
+   "had spoken to",
+   "would speak to",
+   "would have spoken to",
+   "will speak to"
+  ],
+  "answer": "would have spoken to",
+  "ja": "彼女がそんなに内気でなければ、昨日会ったときに彼に話しかけていただろう。",
+  "why": "if 節は今も変わらない性格、主節は yesterday の話なので would have p.p.。",
+  "wrong": {
+   "would speak to": "would＋原形は今の結果で、yesterday と合わない。",
+   "had spoken to": "主節に had p.p. は使わない。",
+   "will speak to": "will は直説法で、仮定法の主節にならない。"
+  }
+ },
+ {
+  "id": "KT-O-037",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 4,
+  "card": "KT-13",
+  "type": "空所補充",
+  "stem": "I ( ) you a postcard from Paris, but I lost your address.",
+  "choices": [
+   "had sent",
+   "would have sent",
+   "will have sent",
+   "would send"
+  ],
+  "answer": "would have sent",
+  "ja": "パリから絵はがきを送るつもりだったのだが、住所をなくしてしまった。",
+  "why": "実現しなかった過去の意向なので would have p.p.。",
+  "wrong": {
+   "would send": "would＋原形は今・これからのことで、過去の話と合わない。",
+   "had sent": "had sent は事実を述べる形で、送らなかった事実と矛盾する。",
+   "will have sent": "未来完了は過去の話と合わない。"
+  }
+ },
+ {
+  "id": "KT-O-038",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 4,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "I wish it ( ) raining. I want to go out.",
+  "choices": [
+   "had stopped",
+   "would stop",
+   "will stop",
+   "stops"
+  ],
+  "answer": "would stop",
+  "ja": "雨がやんでくれたらいいのに。外に出たいんだ。",
+  "why": "これから起きてほしいこと（雨がやむこと）への願望なので I wish S would＋原形。",
+  "wrong": {
+   "will stop": "will は wish の後ろに使わない。",
+   "stops": "現在形は wish の後ろに使えない。",
+   "had stopped": "過去完了は過去への願望で、これからのことに合わない。"
+  }
+ },
+ {
+  "id": "KT-O-039",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 4,
+  "card": "KT-01",
+  "type": "空所補充",
+  "stem": "If my grandfather ( ) still alive, he would be ninety this year.",
+  "choices": [
+   "were",
+   "had been",
+   "would be",
+   "is"
+  ],
+  "answer": "were",
+  "ja": "祖父がまだ生きていたら、今年で90歳だろう。",
+  "why": "this year の話で、今生きていない事実に反する仮定なので were。",
+  "wrong": {
+   "had been": "過去完了は過去の仮定で、still と this year の話と合わない。",
+   "is": "is は直説法で、would be と合わない。",
+   "would be": "if 節に would は入れない。"
+  }
+ },
+ {
+  "id": "KT-O-040",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 4,
+  "card": "KT-10",
+  "type": "空所補充",
+  "stem": "Had it not been for the guide dog, the old man ( ) able to cross the busy street yesterday.",
+  "choices": [
+   "would have been",
+   "would not be",
+   "would not have been",
+   "had not been"
+  ],
+  "answer": "would not have been",
+  "ja": "盲導犬がいなかったら、その老人は昨日にぎやかな通りを渡れなかっただろう。",
+  "why": "yesterday の話なので would have p.p.。盲導犬がいなかったら「渡れなかった」ので否定。",
+  "wrong": {
+   "would not be": "would not＋原形は今の仮定で、yesterday と合わない。",
+   "would have been": "肯定では「盲導犬がいなくても渡れた」となり意味が逆。",
+   "had not been": "主節に had p.p. は使わない。"
+  }
+ },
+ {
+  "id": "KT-O-041",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 5,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "I wish you ( ) interrupting me while I'm talking.",
+  "choices": [
+   "don't keep",
+   "won't keep",
+   "hadn't kept",
+   "wouldn't keep"
+  ],
+  "answer": "wouldn't keep",
+  "ja": "私が話しているときに何度も口をはさまないでほしいのだが。",
+  "why": "相手の行動への不満・要望なので I wish S would not＋原形。",
+  "wrong": {
+   "won't keep": "will は wish の後ろに使わない。",
+   "don't keep": "現在形は wish の後ろに使えない。",
+   "hadn't kept": "過去完了は過去への願望で、今くり返す行動に合わない。"
+  }
+ },
+ {
+  "id": "KT-O-042",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 5,
+  "card": "KT-01",
+  "type": "空所補充",
+  "stem": "Suppose you ( ) stranded on a desert island. What would you want with you?",
+  "choices": [
+   "were",
+   "would be",
+   "had been",
+   "be"
+  ],
+  "answer": "were",
+  "ja": "無人島に取り残されたとしよう。何を持っていたいですか。",
+  "why": "Suppose は if と同じく仮定を表す。主節が would want なので仮定法過去 were。",
+  "wrong": {
+   "had been": "過去完了は過去の仮定で、would want と合わない。",
+   "would be": "Suppose の後ろの節に would は入れない。",
+   "be": "原形 be は Suppose S の後ろに使えない。"
+  }
+ },
+ {
+  "id": "KT-O-043",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 5,
+  "card": "KT-03",
+  "type": "空所補充",
+  "stem": "If I ( ) afraid of heights, I would have joined you on the roller coaster.",
+  "choices": [
+   "weren't",
+   "am not",
+   "shouldn't be",
+   "wouldn't be"
+  ],
+  "answer": "weren't",
+  "ja": "高い所がこわくなければ、いっしょにジェットコースターに乗ったのに。",
+  "why": "高所恐怖症は今も変わらない性質なので if 節は過去形。主節は過去の結果（would have p.p.）。",
+  "wrong": {
+   "am not": "am not は直説法で、仮定の条件にならない。",
+   "wouldn't be": "if 節に would は入れない。",
+   "shouldn't be": "shouldn't be では「こわがるべきでないなら」となり意味が合わない。"
+  }
+ },
+ {
+  "id": "KT-O-044",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 5,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "We all wished the summer vacation ( ) forever.",
+  "choices": [
+   "will last",
+   "would last",
+   "has lasted",
+   "lasts"
+  ],
+  "answer": "would last",
+  "ja": "私たちはみな夏休みがずっと続けばいいのにと思った。",
+  "why": "願った時より後まで続いてほしいことなので wish S would＋原形。",
+  "wrong": {
+   "will last": "will は wish の後ろに使わない。",
+   "lasts": "現在形は wish の後ろに使えない。",
+   "has lasted": "現在完了は仮定法の形ではない。"
+  }
+ },
+ {
+  "id": "KT-O-045",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 5,
+  "card": "KT-14",
+  "type": "空所補充",
+  "stem": "The committee recommended that the old bridge ( ) for safety reasons.",
+  "choices": [
+   "be closed",
+   "closed",
+   "be closing",
+   "close"
+  ],
+  "answer": "be closed",
+  "ja": "委員会は安全上の理由でその古い橋を閉鎖するよう勧告した。",
+  "why": "recommend that S＋原形。橋は「閉鎖される」ので be p.p.。",
+  "wrong": {
+   "closed": "過去形は勧告の that 節に合わない。",
+   "close": "能動の原形では「橋が閉める」になってしまう。",
+   "be closing": "進行形では「橋が閉めている」になってしまう。"
+  }
+ },
+ {
+  "id": "KT-O-046",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 5,
+  "card": "KT-10",
+  "type": "空所補充",
+  "stem": "( ) the umbrella you lent me, I would have been soaked to the skin.",
+  "choices": [
+   "With for",
+   "But for",
+   "But",
+   "Without for"
+  ],
+  "answer": "But for",
+  "ja": "あなたが貸してくれた傘がなかったら、ずぶぬれになっていただろう。",
+  "why": "But for ～で「～がなかったら」。",
+  "wrong": {
+   "But": "But だけでは「～がなかったら」の意味にならない。",
+   "With for": "With for という形はない。",
+   "Without for": "Without に for は不要。"
+  }
+ },
+ {
+  "id": "KT-O-047",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 5,
+  "card": "KT-09",
+  "type": "空所補充",
+  "stem": "They spoke to each other in whispers as if they ( ) afraid of being heard.",
+  "choices": [
+   "had",
+   "would",
+   "have",
+   "were"
+  ],
+  "answer": "were",
+  "ja": "彼らはまるで聞かれるのを恐れているかのように小声で話した。",
+  "why": "話したときと同じ時の仮定なので were。afraid は形容詞で be 動詞が必要。",
+  "wrong": {
+   "had": "had の後ろに形容詞 afraid は続かない。",
+   "would": "would の後ろに形容詞 afraid は続かない。",
+   "have": "have の後ろに形容詞 afraid は続かない。"
+  }
+ },
+ {
+  "id": "KT-O-048",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 5,
+  "card": "KT-02",
+  "type": "空所補充",
+  "stem": "The letter was sent to the wrong address. If it ( ) correctly, she would have received it last week.",
+  "choices": [
+   "would be addressed",
+   "were addressed",
+   "had addressed",
+   "had been addressed"
+  ],
+  "answer": "had been addressed",
+  "ja": "手紙は間違った住所に送られた。正しくあて名が書かれていたら、彼女は先週受け取っていただろう。",
+  "why": "手紙は「あて名を書かれる」ので受け身。過去の仮定なので had been p.p.。",
+  "wrong": {
+   "had addressed": "能動では「手紙があて名を書く」になってしまう。",
+   "were addressed": "were p.p. は今の仮定で、last week と合わない。",
+   "would be addressed": "if 節に would は入れない。"
+  }
+ },
+ {
+  "id": "KT-O-049",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 5,
+  "card": "KT-08",
+  "type": "空所補充",
+  "stem": "The guests will be here soon. It's time we ( ) the sandwiches.",
+  "choices": [
+   "making",
+   "have made",
+   "made",
+   "will make"
+  ],
+  "answer": "made",
+  "ja": "もうすぐお客さんが来る。そろそろサンドイッチを作る時間だ。",
+  "why": "It's time S＋過去形。",
+  "wrong": {
+   "making": "-ing 形だけでは S＋V にならない。",
+   "have made": "現在完了は It's time S の後ろに使わない。",
+   "will make": "will は It's time S の後ろに使わない。"
+  }
+ },
+ {
+  "id": "KT-O-050",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 5,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "Were he ( ) the truth, he would be shocked.",
+  "choices": [
+   "learn",
+   "to learn",
+   "learned",
+   "learning"
+  ],
+  "answer": "to learn",
+  "ja": "仮に彼が真実を知ったら、ショックを受けるだろう。",
+  "why": "Were S to＋原形（＝If S were to＋原形）。",
+  "wrong": {
+   "learned": "were の後ろに learned を置くと受け身になり、意味が通らない。",
+   "learning": "Were he learning では「知りつつあるなら」となり意味が合わない。",
+   "learn": "were の後ろに原形は続かない。"
+  }
+ },
+ {
+  "id": "KT-O-051",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 6,
+  "card": "KT-02",
+  "type": "空所補充",
+  "stem": "I didn't take an umbrella because the forecast said it would be sunny. If I ( ) the sky, I would have taken one.",
+  "choices": [
+   "had looked at",
+   "looked at",
+   "have looked at",
+   "would look at"
+  ],
+  "answer": "had looked at",
+  "ja": "予報が晴れだと言っていたので傘を持たなかった。空を見ていたら持っていっただろう。",
+  "why": "主節が would have taken なので過去の仮定。if 節は had p.p.。",
+  "wrong": {
+   "looked at": "過去形は今の仮定で、would have taken と合わない。",
+   "would look at": "if 節に would は入れない。",
+   "have looked at": "現在完了は仮定法の形ではない。"
+  }
+ },
+ {
+  "id": "KT-O-052",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 6,
+  "card": "KT-14",
+  "type": "空所補充",
+  "stem": "It was urged that the plan ( ) immediately.",
+  "choices": [
+   "be carrying out",
+   "carry out",
+   "carried out",
+   "be carried out"
+  ],
+  "answer": "be carried out",
+  "ja": "その計画をただちに実行するよう強く求められた。",
+  "why": "urge（強く求める）の that 節は原形。計画は「実行される」ので be p.p.。",
+  "wrong": {
+   "carry out": "能動の原形では「計画が実行する」になってしまう。",
+   "be carrying out": "進行形の能動では意味が通らない。",
+   "carried out": "過去形は要求の that 節に合わない。"
+  }
+ },
+ {
+  "id": "KT-O-053",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 6,
+  "card": "KT-08",
+  "type": "空所補充",
+  "stem": "It is time for the club ( ) its members' opinions.",
+  "choices": [
+   "heard",
+   "to hear",
+   "hearing",
+   "hears"
+  ],
+  "answer": "to hear",
+  "ja": "クラブが部員の意見を聞くべき時だ。",
+  "why": "It's time for S to＋原形。",
+  "wrong": {
+   "heard": "for と過去形を混ぜることはできない。",
+   "hears": "for the club の後ろに現在形は置けない。",
+   "hearing": "for the club の後ろに -ing は使わない。"
+  }
+ },
+ {
+  "id": "KT-O-054",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 6,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "The meeting would have gone smoothly, ( ) the chairman not lost his temper.",
+  "choices": [
+   "did",
+   "were",
+   "if",
+   "had"
+  ],
+  "answer": "had",
+  "ja": "議長がかんしゃくを起こさなかったら、会議は順調に進んでいただろう。",
+  "why": "if the chairman had not lost の倒置 had the chairman not lost。",
+  "wrong": {
+   "did": "did の後ろは原形で、lost は続かない。",
+   "were": "were の後ろに lost を置くと受け身になり、意味が通らない。",
+   "if": "if なら if the chairman had not lost と had が必要。"
+  }
+ },
+ {
+  "id": "KT-O-055",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 6,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "She wished she ( ) the piano lessons when she was a child.",
+  "choices": [
+   "wouldn't quit",
+   "hadn't quit",
+   "hasn't quit",
+   "didn't quit"
+  ],
+  "answer": "hadn't quit",
+  "ja": "彼女は子どものころピアノのレッスンをやめなければよかったと思った。",
+  "why": "子どものころは願った時より前なので had p.p.。",
+  "wrong": {
+   "didn't quit": "過去形は願った時と同じ時のことで、子どものころの後悔にならない。",
+   "hasn't quit": "現在完了は仮定法の形ではない。",
+   "wouldn't quit": "would はこれからの要望で、過去と合わない。"
+  }
+ },
+ {
+  "id": "KT-O-056",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 6,
+  "card": "KT-01",
+  "type": "空所補充",
+  "stem": "I would gladly lend you my notes ( ) I didn't need them for tomorrow's test.",
+  "choices": [
+   "unless",
+   "as if",
+   "if",
+   "even though"
+  ],
+  "answer": "if",
+  "ja": "明日のテストで必要でなければ、喜んでノートを貸すのだが。",
+  "why": "主節が would lend、後ろが didn't need の仮定法過去なので条件の if。",
+  "wrong": {
+   "unless": "unless I didn't ～では「必要でないのでなければ」となり意味が逆。",
+   "as if": "as if では「まるで～のように」となり意味が通らない。",
+   "even though": "even though は事実を述べる接続詞で、would lend と合わない。"
+  }
+ },
+ {
+  "id": "KT-O-057",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 6,
+  "card": "KT-10",
+  "type": "空所補充",
+  "stem": "( ) it not been for the heavy snow, the train would have arrived on time.",
+  "choices": [
+   "Had",
+   "If",
+   "Should",
+   "Were"
+  ],
+  "answer": "Had",
+  "ja": "大雪がなかったら、電車は時間どおりに着いていただろう。",
+  "why": "If it had not been for ～の倒置 Had it not been for ～。",
+  "wrong": {
+   "Were": "Were の後ろに been は続かない。",
+   "If": "If なら If it had not been と had が必要。",
+   "Should": "Should の後ろに been は続かない。"
+  }
+ },
+ {
+  "id": "KT-O-058",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 6,
+  "card": "KT-11",
+  "type": "空所補充",
+  "stem": "A more experienced cook ( ) the soup so salty.",
+  "choices": [
+   "hadn't made",
+   "wouldn't make",
+   "wouldn't be made",
+   "wouldn't have made"
+  ],
+  "answer": "wouldn't have made",
+  "ja": "もっと経験のある料理人なら、スープをこんなにしょっぱくしなかっただろう。",
+  "why": "主語が「もっと経験のある料理人なら」という条件を表す。できあがったスープの話なので would not have p.p.。",
+  "wrong": {
+   "wouldn't make": "would not＋原形は今の仮定で、もうできたスープの話と合わない。",
+   "hadn't made": "主節に had p.p. は使わない。",
+   "wouldn't be made": "受け身では「料理人が作られる」になり意味が通らない。"
+  }
+ },
+ {
+  "id": "KT-O-059",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 6,
+  "card": "KT-03",
+  "type": "空所補充",
+  "stem": "If you hadn't introduced us at that party, we ( ) married now.",
+  "choices": [
+   "won't be",
+   "wouldn't have been",
+   "would be",
+   "wouldn't be"
+  ],
+  "answer": "wouldn't be",
+  "ja": "あのパーティーであなたが紹介してくれなかったら、私たちは今結婚していないだろう。",
+  "why": "if 節は過去、主節は now の話なので would＋原形。紹介がなければ「結婚していない」ので否定。",
+  "wrong": {
+   "wouldn't have been": "would have p.p. は過去の結果で、now と合わない。",
+   "would be": "肯定では「紹介がなくても結婚している」となり意味が逆。",
+   "won't be": "will は直説法で、仮定法の主節にならない。"
+  }
+ },
+ {
+  "id": "KT-O-060",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 6,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "I wish my brother ( ) his room more often. It's always a mess.",
+  "choices": [
+   "cleans",
+   "would clean",
+   "had cleaned",
+   "will clean"
+  ],
+  "answer": "would clean",
+  "ja": "弟がもっと部屋を掃除してくれたらいいのに。いつも散らかっている。",
+  "why": "相手の行動への不満・要望なので wish S would＋原形。",
+  "wrong": {
+   "will clean": "will は wish の後ろに使わない。",
+   "cleans": "現在形は wish の後ろに使えない。",
+   "had cleaned": "過去完了は過去への願望で、いつものことに合わない。"
+  }
+ },
+ {
+  "id": "KT-O-061",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 7,
+  "card": "KT-04",
+  "type": "空所補充",
+  "stem": "If you ( ) to fail again, what would your parents say?",
+  "choices": [
+   "were",
+   "should",
+   "had",
+   "would"
+  ],
+  "answer": "were",
+  "ja": "仮にまた失敗したら、ご両親は何と言うだろう。",
+  "why": "後ろが to fail なので were to＋原形。",
+  "wrong": {
+   "should": "should の後ろは原形で、to は来ない。",
+   "had": "had to では「失敗しなければならない」となり意味が通らない。",
+   "would": "if 節に would は入れない。"
+  }
+ },
+ {
+  "id": "KT-O-062",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 7,
+  "card": "KT-09",
+  "type": "空所補充",
+  "stem": "The tour guide described the old castle as though he ( ) in it as a boy, but in fact he grew up in another country.",
+  "choices": [
+   "has lived",
+   "had lived",
+   "lives",
+   "would live"
+  ],
+  "answer": "had lived",
+  "ja": "ツアーガイドはまるで少年時代にその古城に住んでいたかのように説明したが、実は別の国で育った。",
+  "why": "住んでいたのは説明した時より前のことなので as though＋had p.p.。",
+  "wrong": {
+   "has lived": "主節が過去なので現在完了は使えない。",
+   "would live": "would live では「住んでいたかのよう」にならない。",
+   "lives": "現在形は主節の described と時制が合わない。"
+  }
+ },
+ {
+  "id": "KT-O-063",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 7,
+  "card": "KT-01",
+  "type": "空所補充",
+  "stem": "Even if you ( ) me ten times a day, I wouldn't change my mind.",
+  "choices": [
+   "would call",
+   "will call",
+   "called",
+   "call"
+  ],
+  "answer": "called",
+  "ja": "たとえ君が1日に10回電話してきても、私の考えは変わらないだろう。",
+  "why": "主節が wouldn't change なので even if＋過去形の仮定法過去。",
+  "wrong": {
+   "call": "現在形は直説法で、wouldn't と合わない。",
+   "would call": "if 節に would は入れない。",
+   "will call": "条件の節に will は使わない。"
+  }
+ },
+ {
+  "id": "KT-O-064",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 7,
+  "card": "KT-11",
+  "type": "空所補充",
+  "stem": "Left to himself, the boy ( ) lost in the crowd yesterday.",
+  "choices": [
+   "would have gotten",
+   "would get",
+   "gets",
+   "had gotten"
+  ],
+  "answer": "would have gotten",
+  "ja": "ひとりにされていたら、少年は昨日人ごみで迷子になっていただろう。",
+  "why": "Left to himself が「ひとりにされていたら」と条件を表す。yesterday なので would have p.p.。",
+  "wrong": {
+   "would get": "would＋原形は今の仮定で、yesterday と合わない。",
+   "had gotten": "主節に had p.p. は使わない。",
+   "gets": "現在形は yesterday と合わない。"
+  }
+ },
+ {
+  "id": "KT-O-065",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 7,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "He wished he ( ) rich, but he had only a little money.",
+  "choices": [
+   "were",
+   "had been",
+   "would be",
+   "is"
+  ],
+  "answer": "were",
+  "ja": "彼は金持ちならいいのにと思ったが、わずかなお金しかなかった。",
+  "why": "願った時と同じ時のことなので、wished でも過去形 were。",
+  "wrong": {
+   "had been": "had been は願った時より前のことで、文脈と合わない。",
+   "is": "is は直説法で、wish の後ろに使えない。",
+   "would be": "would be ではそのときの状態への願望にならない。"
+  }
+ },
+ {
+  "id": "KT-O-066",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 7,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "( ) the earth a little closer to the sun, life could not exist on it.",
+  "choices": [
+   "Had",
+   "Were",
+   "Should",
+   "If"
+  ],
+  "answer": "Were",
+  "ja": "地球がもう少し太陽に近ければ、生命は存在できないだろう。",
+  "why": "If the earth were ～の倒置。後ろが形容詞句なので Were。",
+  "wrong": {
+   "Had": "Had の後ろは過去分詞で、形容詞句は続かない。",
+   "Should": "Should の後ろには原形の動詞が必要。",
+   "If": "If なら If the earth were と動詞が必要。"
+  }
+ },
+ {
+  "id": "KT-O-067",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 7,
+  "card": "KT-02",
+  "type": "空所補充",
+  "stem": "She married a doctor. If she had ( ) a musician instead, her life would have been quite different.",
+  "choices": [
+   "married",
+   "married with",
+   "marrying",
+   "married to"
+  ],
+  "answer": "married",
+  "ja": "彼女は医者と結婚した。もし代わりに音楽家と結婚していたら、人生はまったく違っていただろう。",
+  "why": "marry は他動詞なので前置詞なしで目的語をとる。had p.p. の形。",
+  "wrong": {
+   "married to": "marry は他動詞で、to は不要。",
+   "married with": "marry は他動詞で、with は不要。",
+   "marrying": "had の後ろに -ing 形は続かない。"
+  }
+ },
+ {
+  "id": "KT-O-068",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 7,
+  "card": "KT-16",
+  "type": "空所補充",
+  "stem": "I'd rather you ( ) my diary yesterday without asking.",
+  "choices": [
+   "haven't read",
+   "wouldn't read",
+   "hadn't read",
+   "didn't read"
+  ],
+  "answer": "hadn't read",
+  "ja": "昨日、断りもなく私の日記を読まないでほしかった。",
+  "why": "yesterday（過去）のことなので would rather S＋had p.p.。",
+  "wrong": {
+   "didn't read": "過去形は今・これからのことで、yesterday と合わない。",
+   "haven't read": "現在完了は would rather S の後ろに使わない。",
+   "wouldn't read": "would は would rather S の後ろに使わない。"
+  }
+ },
+ {
+  "id": "KT-O-069",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 7,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "If only it ( ) sunny yesterday!",
+  "choices": [
+   "would be",
+   "had been",
+   "has been",
+   "were"
+  ],
+  "answer": "had been",
+  "ja": "昨日晴れていたらなあ！",
+  "why": "yesterday への願望なので had p.p.。",
+  "wrong": {
+   "were": "were は今への願望で、yesterday と合わない。",
+   "would be": "would be はこれからの要望で、過去と合わない。",
+   "has been": "現在完了は yesterday と使えない。"
+  }
+ },
+ {
+  "id": "KT-O-070",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 7,
+  "card": "KT-10",
+  "type": "空所補充",
+  "stem": "But ( ) his timely warning, many people would have died.",
+  "choices": [
+   "for",
+   "with",
+   "without",
+   "of"
+  ],
+  "answer": "for",
+  "ja": "彼がちょうどよいときに警告しなかったら、多くの人が死んでいただろう。",
+  "why": "But for ～で「～がなかったら」。",
+  "wrong": {
+   "with": "But with という形はない。",
+   "without": "But without という形はない。",
+   "of": "But of という形はない。"
+  }
+ },
+ {
+  "id": "KT-O-071",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 8,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "I wish I ( ) the chance to travel when I was younger.",
+  "choices": [
+   "would have",
+   "had had",
+   "had",
+   "have had"
+  ],
+  "answer": "had had",
+  "ja": "若いころに旅行する機会があればよかったのに。",
+  "why": "when I was younger（過去）への願望なので had p.p.。have の過去分詞で had had。",
+  "wrong": {
+   "had": "過去形は今への願望で、when I was younger と合わない。",
+   "have had": "現在完了は仮定法の形ではない。",
+   "would have": "would have はこれからの要望で、過去と合わない。"
+  }
+ },
+ {
+  "id": "KT-O-072",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 8,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "If only I ( ) my passport last night, I wouldn't be stuck at the airport now.",
+  "choices": [
+   "would pack",
+   "had packed",
+   "packed",
+   "have packed"
+  ],
+  "answer": "had packed",
+  "ja": "昨夜パスポートを荷物に入れておけば、今空港で足止めされていないのに。",
+  "why": "last night（過去）の後悔なので had p.p.。主節は now の混合型。",
+  "wrong": {
+   "packed": "過去形は今への願望で、last night と合わない。",
+   "would pack": "would はこれからの要望で、過去と合わない。",
+   "have packed": "現在完了は last night と使えない。"
+  }
+ },
+ {
+  "id": "KT-O-073",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 8,
+  "card": "KT-16",
+  "type": "空所補充",
+  "stem": "I would rather you ( ) home now; it's getting late.",
+  "choices": [
+   "going",
+   "will go",
+   "went",
+   "had gone"
+  ],
+  "answer": "went",
+  "ja": "もう帰ってほしいのだが。遅くなってきた。",
+  "why": "now（これから）のことなので would rather S＋過去形。",
+  "wrong": {
+   "will go": "will は would rather S の後ろに使わない。",
+   "had gone": "過去完了は過去のことで、now と合わない。",
+   "going": "-ing 形だけでは S＋V にならない。"
+  }
+ },
+ {
+  "id": "KT-O-074",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 8,
+  "card": "KT-11",
+  "type": "空所補充",
+  "stem": "One more step, and she ( ) off the cliff.",
+  "choices": [
+   "will fall",
+   "would fall",
+   "would have fallen",
+   "had fallen"
+  ],
+  "answer": "would have fallen",
+  "ja": "あと1歩で、彼女はがけから落ちるところだった。",
+  "why": "One more step, and ～で「あと1歩進んでいたら～」。過去の仮定なので would have p.p.。",
+  "wrong": {
+   "would fall": "would＋原形は今の仮定で、過去の出来事と合わない。",
+   "had fallen": "主節に had p.p. は使わない。",
+   "will fall": "will は直説法で、仮定法の主節にならない。"
+  }
+ },
+ {
+  "id": "KT-O-075",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 8,
+  "card": "KT-02",
+  "type": "空所補充",
+  "stem": "The experiment failed. It ( ) if we had checked the equipment beforehand.",
+  "choices": [
+   "would succeed",
+   "would have been succeeded",
+   "had succeeded",
+   "would have succeeded"
+  ],
+  "answer": "would have succeeded",
+  "ja": "実験は失敗した。事前に装置を点検していたら成功していただろう。",
+  "why": "過去の事実に反する仮定なので would have p.p.。succeed は自動詞。",
+  "wrong": {
+   "would have been succeeded": "succeed は自動詞なので受け身にならない。",
+   "would succeed": "would＋原形は今の仮定で、過去の実験と合わない。",
+   "had succeeded": "主節に had p.p. は使わない。"
+  }
+ },
+ {
+  "id": "KT-O-076",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 8,
+  "card": "KT-10",
+  "type": "空所補充",
+  "stem": "With better weather, the rocket launch ( ) yesterday.",
+  "choices": [
+   "would have been succeeded",
+   "would be succeeded",
+   "would have succeeded",
+   "had succeeded"
+  ],
+  "answer": "would have succeeded",
+  "ja": "天気がもっとよければ、昨日のロケット打ち上げは成功していただろう。",
+  "why": "With ～（～があったら）の主節。yesterday の話で、succeed は自動詞なので would have p.p.（能動）。",
+  "wrong": {
+   "would have been succeeded": "succeed は自動詞なので受け身にならない。",
+   "would be succeeded": "succeed は自動詞なので受け身にならない。",
+   "had succeeded": "主節に had p.p. は使わない。"
+  }
+ },
+ {
+  "id": "KT-O-077",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 8,
+  "card": "KT-02",
+  "type": "空所補充",
+  "stem": "I'm sorry I missed your call last night. If my phone ( ) on, I would have answered.",
+  "choices": [
+   "had",
+   "had been",
+   "would be",
+   "were"
+  ],
+  "answer": "had been",
+  "ja": "昨夜は電話に出られなくてごめん。電話の電源が入っていたら出たのに。",
+  "why": "主節が would have answered で昨夜の話。if 節は had been。",
+  "wrong": {
+   "were": "were は今の仮定で、昨夜の話と合わない。",
+   "had": "had on では「電源が入っていた」の意味にならない。",
+   "would be": "if 節に would は入れない。"
+  }
+ },
+ {
+  "id": "KT-O-078",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 8,
+  "card": "KT-04",
+  "type": "空所補充",
+  "stem": "If the plan should fail, we ( ) another one.",
+  "choices": [
+   "have tried",
+   "would have tried",
+   "had tried",
+   "will try"
+  ],
+  "answer": "will try",
+  "ja": "万一その計画が失敗したら、別の計画を試すつもりだ。",
+  "why": "If S should ～の主節は will も使える。これからの話なので will＋原形。",
+  "wrong": {
+   "would have tried": "would have p.p. は過去の結果で、これからの話と合わない。",
+   "had tried": "主節に had p.p. は使わない。",
+   "have tried": "現在完了はこれからのことを表せない。"
+  }
+ },
+ {
+  "id": "KT-O-079",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 8,
+  "card": "KT-09",
+  "type": "空所補充",
+  "stem": "He looked at me as though I ( ) mad.",
+  "choices": [
+   "be",
+   "were",
+   "would be",
+   "had been"
+  ],
+  "answer": "were",
+  "ja": "彼はまるで私の気が狂っているかのように私を見た。",
+  "why": "見たときと同じ時の仮定なので、主節が過去でも were。",
+  "wrong": {
+   "had been": "had been は見たときより前のことになり、文脈と合わない。",
+   "would be": "would be では「今気が狂っている」の意味にならない。",
+   "be": "原形 be は as though の後ろに使えない。"
+  }
+ },
+ {
+  "id": "KT-O-080",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 8,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "Had I been more careful, I ( ) so much trouble now.",
+  "choices": [
+   "wouldn't be in",
+   "won't be in",
+   "wouldn't have been in",
+   "hadn't been in"
+  ],
+  "answer": "wouldn't be in",
+  "ja": "もっと注意していたら、今こんなに困っていないだろう。",
+  "why": "if 節は過去、主節は now の話の混合仮定法。主節は would＋原形。",
+  "wrong": {
+   "wouldn't have been in": "would have p.p. は過去の結果で、now と合わない。",
+   "won't be in": "will は直説法で、仮定法の主節にならない。",
+   "hadn't been in": "主節に had p.p. は使わない。"
+  }
+ },
+ {
+  "id": "KT-O-081",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 9,
+  "card": "KT-04",
+  "type": "空所補充",
+  "stem": "If anything ( ) happen to you, your family would be very sad.",
+  "choices": [
+   "will",
+   "would",
+   "is to",
+   "were to"
+  ],
+  "answer": "were to",
+  "ja": "仮にあなたの身に何かあったら、家族はとても悲しむだろう。",
+  "why": "主節が would be で、後ろが原形 happen なので were to＋原形。",
+  "wrong": {
+   "is to": "is to は直説法で、would be と合わない。",
+   "would": "if 節に would は入れない。",
+   "will": "条件の if 節に will は使わない。"
+  }
+ },
+ {
+  "id": "KT-O-082",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 9,
+  "card": "KT-09",
+  "type": "空所補充",
+  "stem": "You look as if you ( ) for days. Are you all right?",
+  "choices": [
+   "don't sleep",
+   "not to sleep",
+   "won't sleep",
+   "haven't slept"
+  ],
+  "answer": "haven't slept",
+  "ja": "何日も眠っていないような顔をしているね。大丈夫？",
+  "why": "for days とあり、今までずっと続いた状態なので完了形。実際にそう見えるので直説法も使える。",
+  "wrong": {
+   "won't sleep": "will では「眠っていない」状態を表せない。",
+   "don't sleep": "現在形では for days（今までずっと）と合わない。",
+   "not to sleep": "to 不定詞だけでは S＋V にならない。"
+  }
+ },
+ {
+  "id": "KT-O-083",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 9,
+  "card": "KT-02",
+  "type": "空所補充",
+  "stem": "He lost his wallet on the train. He ( ) it if he had kept it in his bag.",
+  "choices": [
+   "wouldn't have been lost",
+   "wouldn't have lost",
+   "hadn't lost",
+   "wouldn't lose"
+  ],
+  "answer": "wouldn't have lost",
+  "ja": "彼は電車で財布をなくした。かばんに入れておいたらなくさなかっただろう。",
+  "why": "過去の事実（なくした）に反する仮定。主節は would not have p.p.。",
+  "wrong": {
+   "wouldn't lose": "would not＋原形は今の仮定で、過去の出来事と合わない。",
+   "hadn't lost": "主節に had p.p. は使わない。",
+   "wouldn't have been lost": "受け身にすると目的語 it が置けず、文が成り立たない。"
+  }
+ },
+ {
+  "id": "KT-O-084",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 9,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "If only you ( ) be quiet for a minute!",
+  "choices": [
+   "did",
+   "had",
+   "would",
+   "will"
+  ],
+  "answer": "would",
+  "ja": "少しの間でいいから静かにしてくれたらなあ！",
+  "why": "相手にしてほしいことなので If only S would＋原形。",
+  "wrong": {
+   "will": "will は願望の形にならない。",
+   "did": "did の後ろに原形 be は続かない。",
+   "had": "had の後ろに原形 be は続かない。"
+  }
+ },
+ {
+  "id": "KT-O-085",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 9,
+  "card": "KT-10",
+  "type": "空所補充",
+  "stem": "If it ( ) for the heavy traffic, we would be home by now.",
+  "choices": [
+   "didn't",
+   "weren't",
+   "isn't",
+   "won't be"
+  ],
+  "answer": "weren't",
+  "ja": "ひどい渋滞がなければ、今ごろは家に着いているだろう。",
+  "why": "主節が would be で今の話。If it were not for ～。",
+  "wrong": {
+   "isn't": "isn't は直説法で、would be と合わない。",
+   "won't be": "条件の if 節に will は使わない。",
+   "didn't": "If it didn't for という形はない。"
+  }
+ },
+ {
+  "id": "KT-O-086",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 9,
+  "card": "KT-07",
+  "type": "空所補充",
+  "stem": "Don't you wish you ( ) the answer to that question?",
+  "choices": [
+   "know",
+   "would know",
+   "will know",
+   "knew"
+  ],
+  "answer": "knew",
+  "ja": "その質問の答えを知っていたらいいと思わない？",
+  "why": "今知らないことへの願望なので過去形 knew。",
+  "wrong": {
+   "know": "現在形は wish の後ろに使えない。",
+   "will know": "will は wish の後ろに使わない。",
+   "would know": "would know では今の状態への願望にならない。"
+  }
+ },
+ {
+  "id": "KT-O-087",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 9,
+  "card": "KT-06",
+  "type": "空所補充",
+  "stem": "( ) the train be delayed, passengers will receive a full refund.",
+  "choices": [
+   "Would",
+   "Had",
+   "Should",
+   "Were"
+  ],
+  "answer": "Should",
+  "ja": "万一列車が遅れた場合、乗客は全額払い戻しを受けられる。",
+  "why": "後ろが原形 be で主節が will なので Should the train be。",
+  "wrong": {
+   "Would": "Would は条件を表す倒置にならない。",
+   "Had": "Had の後ろは過去分詞で、原形 be は続かない。",
+   "Were": "Were の後ろに原形 be は続かない。"
+  }
+ },
+ {
+  "id": "KT-O-088",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 9,
+  "card": "KT-16",
+  "type": "空所補充",
+  "stem": "Would you rather I ( ) here or came with you?",
+  "choices": [
+   "had stayed",
+   "stayed",
+   "staying",
+   "will stay"
+  ],
+  "answer": "stayed",
+  "ja": "私はここに残ったほうがいい？それともいっしょに行ったほうがいい？",
+  "why": "would rather S＋過去形。or の後ろの came とも形がそろう。",
+  "wrong": {
+   "had stayed": "過去完了は過去のことで、これからの話と合わない。",
+   "will stay": "will は would rather S の後ろに使わない。",
+   "staying": "-ing 形だけでは S＋V にならない。"
+  }
+ },
+ {
+  "id": "KT-O-089",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 9,
+  "card": "KT-12",
+  "type": "空所補充",
+  "stem": "She must have practiced a lot; otherwise she ( ) the piano so beautifully at the recital.",
+  "choices": [
+   "hadn't played",
+   "could have played",
+   "couldn't play",
+   "couldn't have played"
+  ],
+  "answer": "couldn't have played",
+  "ja": "彼女はたくさん練習したにちがいない。そうでなければ発表会であんなに美しくピアノを弾けなかっただろう。",
+  "why": "前の文が過去の推量なので could have p.p.。練習しなかったら「弾けなかった」ので否定。",
+  "wrong": {
+   "could have played": "肯定では「練習しなければ弾けた」となり意味が逆。",
+   "couldn't play": "could not＋原形は今の仮定で、過去の発表会と合わない。",
+   "hadn't played": "主節に had p.p. は使わない。"
+  }
+ },
+ {
+  "id": "KT-O-090",
+  "unit": "仮定法",
+  "level": "応用",
+  "set": 9,
+  "card": "KT-02",
+  "type": "空所補充",
+  "stem": "What ( ) if the plane had left on time?",
+  "choices": [
+   "had happened",
+   "would have been happened",
+   "would have happened",
+   "would happen"
+  ],
+  "answer": "would have happened",
+  "ja": "飛行機が時間どおりに出発していたら、何が起きていただろうか。",
+  "why": "if 節が had left の過去の仮定なので would have p.p.。happen は自動詞。",
+  "wrong": {
+   "would happen": "would＋原形は今の仮定で、had left と合わない。",
+   "would have been happened": "happen は自動詞なので受け身にならない。",
+   "had happened": "主節に had p.p. は使わない。"
+  }
+ }
+]

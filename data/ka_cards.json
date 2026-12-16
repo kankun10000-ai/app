@@ -1,0 +1,935 @@
+[
+ {
+  "id": "KA-01",
+  "unit": "関係詞",
+  "title": "主格の who（人が先行詞）",
+  "level": "基礎",
+  "pattern": "先行詞（人）＋who＋V …",
+  "points": [
+   "先行詞が人で、関係詞の直後に動詞が続く（＝節の中の主語が欠けている）ときは who。",
+   "who の後ろの動詞は先行詞の人称・数に合わせる（a girl who plays / people who play）。",
+   "those who ～ は「～する人々」。"
+  ],
+  "examples": [
+   {
+    "en": "The nurse who looked after me was very gentle.",
+    "ja": "私の世話をしてくれた看護師はとても優しかった。"
+   },
+   {
+    "en": "Those who arrive late must wait outside.",
+    "ja": "遅れて来た人は外で待たなければならない。"
+   }
+  ],
+  "steps": [
+   "先行詞が人か物かを確かめる",
+   "関係詞の直後が動詞なら主格（who）"
+  ],
+  "pitfalls": [
+   "人の先行詞に which を使ってしまう。",
+   "主語が欠けているのに目的格の whom を選ぶ。"
+  ],
+  "related": [
+   "KA-02",
+   "KA-03"
+  ]
+ },
+ {
+  "id": "KA-02",
+  "unit": "関係詞",
+  "title": "主格の which（物・動物が先行詞）",
+  "level": "基礎",
+  "pattern": "先行詞（物・動物）＋which＋V …",
+  "points": [
+   "先行詞が物・動物で、関係詞の直後に動詞が続くときは which。",
+   "先行詞が場所を表す語でも、後ろに主語がなければ where ではなく which。",
+   "which の後ろの動詞は先行詞の数に合わせる。"
+  ],
+  "examples": [
+   {
+    "en": "I bought a jacket which keeps me warm in winter.",
+    "ja": "冬に暖かく過ごせる上着を買った。"
+   },
+   {
+    "en": "The road which leads to the lake is closed today.",
+    "ja": "湖へ通じる道は今日は通行止めだ。"
+   }
+  ],
+  "steps": [
+   "先行詞が物・動物かを確かめる",
+   "関係詞の直後が動詞なら主格（which）"
+  ],
+  "pitfalls": [
+   "先行詞が場所だというだけで where を選ぶ。",
+   "物の先行詞に who を使う。"
+  ],
+  "related": [
+   "KA-01",
+   "KA-04",
+   "KA-14"
+  ]
+ },
+ {
+  "id": "KA-03",
+  "unit": "関係詞",
+  "title": "目的格の whom（人が先行詞）",
+  "level": "基礎",
+  "pattern": "先行詞（人）＋whom＋S＋V（目的語が欠けている）",
+  "points": [
+   "先行詞が人で、関係詞の後ろが S＋V となり、動詞や前置詞の目的語が欠けているときは whom。",
+   "目的格の関係代名詞は省略できる（the man I met）。",
+   "前置詞が文末に残る形（the person whom I talked to）も目的格。"
+  ],
+  "examples": [
+   {
+    "en": "The actor whom we met in the street was very tall.",
+    "ja": "通りで会った俳優はとても背が高かった。"
+   },
+   {
+    "en": "She is the coach whom every player trusts.",
+    "ja": "彼女はどの選手も信頼しているコーチだ。"
+   }
+  ],
+  "steps": [
+   "関係詞の後ろに主語があるかを見る",
+   "動詞・前置詞の目的語が欠けていれば目的格",
+   "先行詞が人なら whom"
+  ],
+  "pitfalls": [
+   "後ろに主語があるのに主格の形を選ぶ。",
+   "所有格 whose を選ぶ（whose の後ろには名詞が続く）。"
+  ],
+  "related": [
+   "KA-01",
+   "KA-04",
+   "KA-26"
+  ]
+ },
+ {
+  "id": "KA-04",
+  "unit": "関係詞",
+  "title": "目的格の which（物が先行詞）",
+  "level": "基礎",
+  "pattern": "先行詞（物）＋which＋S＋V（目的語が欠けている）",
+  "points": [
+   "先行詞が物で、後ろの S＋V に目的語が欠けているときは which。",
+   "文末に前置詞が残る形（the box which I put the toys in）も目的格。",
+   "目的格の which は省略できる。"
+  ],
+  "examples": [
+   {
+    "en": "The bike which I borrowed from Ken was very light.",
+    "ja": "ケンから借りた自転車はとても軽かった。"
+   },
+   {
+    "en": "This is the photo which I told you about.",
+    "ja": "これが君に話した写真だ。"
+   }
+  ],
+  "steps": [
+   "後ろに主語があるか見る",
+   "動詞・前置詞の後ろの名詞が欠けていれば目的格の which"
+  ],
+  "pitfalls": [
+   "欠けている目的語の位置に it などを入れたままにする。",
+   "先行詞の意味だけで where / when を選ぶ。"
+  ],
+  "related": [
+   "KA-02",
+   "KA-03",
+   "KA-14"
+  ]
+ },
+ {
+  "id": "KA-05",
+  "unit": "関係詞",
+  "title": "所有格 whose と the＋名詞＋of which",
+  "level": "基礎",
+  "pattern": "先行詞＋whose＋無冠詞名詞＋V … ／ 先行詞, the＋名詞＋of which＋V …",
+  "points": [
+   "関係詞の直後に冠詞のない名詞が来て「その～が」の意味になるときは whose。人にも物にも使える。",
+   "物の先行詞では the＋名詞＋of which の形もある（a house, the roof of which is red）。",
+   "人なら the＋名詞＋of whom。of whose という形はない。"
+  ],
+  "examples": [
+   {
+    "en": "I met a girl whose brother plays in a band.",
+    "ja": "お兄さんがバンドで演奏している女の子に会った。"
+   },
+   {
+    "en": "He lives in a town, the streets of which are lined with cherry trees.",
+    "ja": "彼は通りに桜並木がある町に住んでいる。"
+   }
+  ],
+  "steps": [
+   "関係詞の直後が無冠詞の名詞なら whose",
+   "the＋名詞の後ろなら of which / of whom"
+  ],
+  "pitfalls": [
+   "無冠詞名詞の前に of which を置く。",
+   "the＋名詞の後ろに whose を置く。",
+   "who's（＝who is）と whose を混同する。"
+  ],
+  "related": [
+   "KA-01",
+   "KA-06"
+  ]
+ },
+ {
+  "id": "KA-06",
+  "unit": "関係詞",
+  "title": "前置詞＋関係代名詞",
+  "level": "基礎",
+  "pattern": "先行詞＋前置詞＋which / whom＋完全な S V",
+  "points": [
+   "関係詞節の中で前置詞の目的語になる関係代名詞は、前置詞ごと前に出せる（the house in which he lives）。",
+   "前置詞は、節の中の動詞・形容詞・名詞との組み合わせで決まる（depend on / belong to / be aware of / the extent to which）。",
+   "前置詞の後ろに that は置けない。人なら whom、物なら which。",
+   "前置詞を前に出すと、節の中は欠けのない文になる。"
+  ],
+  "examples": [
+   {
+    "en": "The friend with whom I share a room is from Brazil.",
+    "ja": "部屋を一緒に使っている友人はブラジル出身だ。"
+   },
+   {
+    "en": "The hall in which the ceremony took place was full.",
+    "ja": "式典が行われたホールは満員だった。"
+   }
+  ],
+  "steps": [
+   "関係詞節を元の文に戻す（He lives in the house.）",
+   "そこで使われている前置詞を確かめる",
+   "人なら前置詞＋whom、物なら前置詞＋which"
+  ],
+  "pitfalls": [
+   "前置詞を落として which / whom だけを選ぶ。",
+   "前置詞を取り違える（on / in / at / to など）。",
+   "in that のように前置詞の後ろに that を置く。"
+  ],
+  "related": [
+   "KA-03",
+   "KA-04",
+   "KA-10"
+  ]
+ },
+ {
+  "id": "KA-07",
+  "unit": "関係詞",
+  "title": "関係代名詞 that を使う場合",
+  "level": "基礎",
+  "pattern": "the only / the very / 最上級 / all / nothing / Who … ＋that",
+  "points": [
+   "先行詞に the only / the very / the first / 最上級 / all / every / no がつくときは that がよく使われる。",
+   "先行詞が「人＋動物・物」のときは that。疑問詞 Who の後ろでは who の重なりを避けて that。",
+   "補語の関係代名詞（昔の彼・その町の様子）は先行詞があれば that（または省略）。先行詞がなければ what。",
+   "that は前置詞の直後とカンマの後ろでは使えない。"
+  ],
+  "examples": [
+   {
+    "en": "This is the only bridge that crosses the river here.",
+    "ja": "これがここで川を渡る唯一の橋だ。"
+   },
+   {
+    "en": "He is not the careless boy that he used to be.",
+    "ja": "彼はもう以前のような不注意な少年ではない。"
+   }
+  ],
+  "steps": [
+   "先行詞に only / all / 最上級 などがあるか見る",
+   "先行詞があるなら what ではなく that"
+  ],
+  "pitfalls": [
+   "先行詞があるのに what を選ぶ。",
+   "カンマの後や前置詞の後ろで that を使う。"
+  ],
+  "related": [
+   "KA-08",
+   "KA-16"
+  ]
+ },
+ {
+  "id": "KA-08",
+  "unit": "関係詞",
+  "title": "関係代名詞 what",
+  "level": "基礎",
+  "pattern": "what＋不完全な文（＝the thing(s) which …）",
+  "points": [
+   "what は先行詞を中に含む関係代名詞で「～すること・もの」の意味。",
+   "what の節は名詞のはたらき（主語・目的語・補語・前置詞の目的語）をする。",
+   "what の後ろは主語か目的語が欠けた文になる。"
+  ],
+  "examples": [
+   {
+    "en": "What she wrote in the letter made me cry.",
+    "ja": "彼女が手紙に書いたことに私は泣かされた。"
+   },
+   {
+    "en": "This map is what we need for the hike.",
+    "ja": "この地図がハイキングに必要なものだ。"
+   }
+  ],
+  "steps": [
+   "空所の前に先行詞（名詞）があるか見る",
+   "先行詞がなく、後ろが不完全なら what"
+  ],
+  "pitfalls": [
+   "先行詞がないのに which / that を選ぶ。",
+   "先行詞があるのに what を選ぶ。"
+  ],
+  "related": [
+   "KA-07",
+   "KA-09",
+   "KA-23"
+  ]
+ },
+ {
+  "id": "KA-09",
+  "unit": "関係詞",
+  "title": "what を使った慣用表現",
+  "level": "基礎",
+  "pattern": "what S is / what S used to be ／ what we call ／ A is to B what C is to D",
+  "points": [
+   "what S is（今の S）、what S was / used to be（昔の S）。",
+   "what we call / what is called ＝いわゆる。",
+   "A is to B what C is to D ＝ A と B の関係は C と D の関係と同じ。",
+   "what is more ＝さらに、what with A and B ＝ A やら B やらで。"
+  ],
+  "examples": [
+   {
+    "en": "Hard work made him what he is now.",
+    "ja": "努力が今の彼をつくった。"
+   },
+   {
+    "en": "Music is to me what sunshine is to flowers.",
+    "ja": "私にとって音楽は花にとっての日光のようなものだ。"
+   }
+  ],
+  "steps": [
+   "what＋S＋be動詞の形を見つける",
+   "決まった形に当てはまるかを確かめる"
+  ],
+  "pitfalls": [
+   "決まった形なのに which / that を選ぶ。",
+   "what is called を what we call と混ぜて語を落とす。"
+  ],
+  "related": [
+   "KA-08"
+  ]
+ },
+ {
+  "id": "KA-10",
+  "unit": "関係詞",
+  "title": "関係副詞 where",
+  "level": "基礎",
+  "pattern": "場所の先行詞＋where＋完全な文",
+  "points": [
+   "先行詞が場所で、後ろが欠けのない完全な文なら where（＝in / at which）。",
+   "where は副詞のはたらきなので、後ろの文に主語・目的語の欠けはない。"
+  ],
+  "examples": [
+   {
+    "en": "This is the beach where we built a sandcastle.",
+    "ja": "ここが砂の城を作った浜辺だ。"
+   },
+   {
+    "en": "I know a bakery where you can buy fresh bread early in the morning.",
+    "ja": "朝早く焼きたてのパンが買えるパン屋を知っている。"
+   }
+  ],
+  "steps": [
+   "先行詞が場所かを見る",
+   "後ろが完全な文なら where、不完全なら which"
+  ],
+  "pitfalls": [
+   "後ろが不完全なのに where を選ぶ（→KA-14）。"
+  ],
+  "related": [
+   "KA-06",
+   "KA-14",
+   "KA-19"
+  ]
+ },
+ {
+  "id": "KA-11",
+  "unit": "関係詞",
+  "title": "関係副詞 when",
+  "level": "基礎",
+  "pattern": "時の先行詞＋when＋完全な文",
+  "points": [
+   "先行詞が時（day / year / time / season など）で、後ろが完全な文なら when。",
+   "The time will come when … のように、先行詞と when が離れることがある。"
+  ],
+  "examples": [
+   {
+    "en": "I remember the night when the power went out.",
+    "ja": "停電した夜のことを覚えている。"
+   },
+   {
+    "en": "The day will come when you thank your coach.",
+    "ja": "コーチに感謝する日が来るだろう。"
+   }
+  ],
+  "steps": [
+   "先行詞が時かを見る",
+   "後ろが完全な文なら when",
+   "先行詞が離れていないか、文全体を見る"
+  ],
+  "pitfalls": [
+   "後ろが不完全なのに when を選ぶ（the summer which we spent …）。"
+  ],
+  "related": [
+   "KA-14",
+   "KA-19"
+  ]
+ },
+ {
+  "id": "KA-12",
+  "unit": "関係詞",
+  "title": "関係副詞 why",
+  "level": "基礎",
+  "pattern": "the reason＋why＋完全な文",
+  "points": [
+   "先行詞が reason で、後ろが完全な文なら why（＝for which）。",
+   "the reason that … や the reason を省いた why … の形もある。",
+   "for the reason that …（～という理由で）の that は同格の接続詞。"
+  ],
+  "examples": [
+   {
+    "en": "Nobody knows the reason why the shop closed.",
+    "ja": "その店が閉店した理由はだれも知らない。"
+   },
+   {
+    "en": "That is the reason why I chose this school.",
+    "ja": "それが私がこの学校を選んだ理由だ。"
+   }
+  ],
+  "steps": [
+   "先行詞が reason かを見る",
+   "後ろが完全な文なら why、不完全（give / explain の目的語が欠ける）なら which"
+  ],
+  "pitfalls": [
+   "reason の後ろなら必ず why と思い込む（the reason which he gave …）。"
+  ],
+  "related": [
+   "KA-14",
+   "KA-15"
+  ]
+ },
+ {
+  "id": "KA-13",
+  "unit": "関係詞",
+  "title": "the way と how",
+  "level": "基礎",
+  "pattern": "the way S V ／ how S V ／ the way that / in which S V",
+  "points": [
+   "「～する方法・やり方」は the way S V か how S V で表す。",
+   "the way how という形はない。",
+   "the way that S V、the way in which S V も使える。"
+  ],
+  "examples": [
+   {
+    "en": "I like the way she smiles.",
+    "ja": "私は彼女の笑い方が好きだ。"
+   },
+   {
+    "en": "This is how the machine sorts the letters.",
+    "ja": "このようにしてその機械は手紙を仕分ける。"
+   }
+  ],
+  "steps": [
+   "「方法・やり方」の意味かを見る",
+   "the way の後ろなら that / in which / 何も入れない、先行詞がなければ how"
+  ],
+  "pitfalls": [
+   "the way how と並べてしまう。",
+   "the way which（前置詞 in の欠落）を選ぶ。"
+  ],
+  "related": [
+   "KA-15"
+  ]
+ },
+ {
+  "id": "KA-14",
+  "unit": "関係詞",
+  "title": "関係代名詞か関係副詞か",
+  "level": "基礎",
+  "pattern": "後ろが不完全→which ／ 後ろが完全→where / when / why",
+  "points": [
+   "先行詞の意味ではなく、後ろの文が完全か不完全かで決める。",
+   "visit / spend / build / call / explain などは目的語が必要。目的語が欠けていれば which。",
+   "主語が欠けていれば which（the factory which makes …）。",
+   "文末に前置詞が残っていれば which（the hospital which I was taken to）。"
+  ],
+  "examples": [
+   {
+    "en": "Hakodate is a city which I want to visit again.",
+    "ja": "函館はもう一度訪れたい都市だ。"
+   },
+   {
+    "en": "Hakodate is a city where I want to live someday.",
+    "ja": "函館はいつか住みたい都市だ。"
+   }
+  ],
+  "steps": [
+   "空所の後ろの文を取り出す",
+   "主語・目的語・前置詞の目的語が欠けていれば which",
+   "欠けがなければ where / when / why"
+  ],
+  "pitfalls": [
+   "場所の名詞だから where、時の名詞だから when と決めてしまう。",
+   "live（自動詞）と visit（他動詞）を区別しない。"
+  ],
+  "related": [
+   "KA-02",
+   "KA-04",
+   "KA-10",
+   "KA-11",
+   "KA-12"
+  ]
+ },
+ {
+  "id": "KA-15",
+  "unit": "関係詞",
+  "title": "先行詞のない関係副詞",
+  "level": "基礎",
+  "pattern": "That's why / because / how ＋ S V ／ This is where … ／ Stay where …",
+  "points": [
+   "That's why S V ＝だから S V（前の文が原因、後ろが結果）。",
+   "That's because S V ＝それは S V だからだ（前の文が結果、後ろが原因）。",
+   "That's how S V ＝そのようにして S V。This is where / when S V ＝ここが／この時が S V するところ・時。",
+   "Stay where you are.（今いる所にいなさい）、Where there is A, there is B.（A のある所に B がある）。"
+  ],
+  "examples": [
+   {
+    "en": "The shop was closed. That's why I came back empty-handed.",
+    "ja": "店が閉まっていた。だから手ぶらで帰ってきた。"
+   },
+   {
+    "en": "I came back empty-handed. That's because the shop was closed.",
+    "ja": "手ぶらで帰ってきた。それは店が閉まっていたからだ。"
+   }
+  ],
+  "steps": [
+   "前の文と後ろの文のどちらが原因かを見る",
+   "前が原因なら why、後ろが原因なら because",
+   "方法なら how、場所なら where"
+  ],
+  "pitfalls": [
+   "That's why と That's because の因果を逆にする。",
+   "先行詞がないのに which / what を選ぶ。"
+  ],
+  "related": [
+   "KA-12",
+   "KA-13"
+  ]
+ },
+ {
+  "id": "KA-16",
+  "unit": "関係詞",
+  "title": "非制限用法（カンマ＋関係詞）",
+  "level": "基礎",
+  "pattern": "先行詞, who / whom / whose / which …",
+  "points": [
+   "カンマの後ろの関係詞は先行詞に説明を付け加える（非制限用法）。",
+   "固有名詞や、1つしかないもの（my mother など）の説明によく使う。",
+   "非制限用法では that は使えない。"
+  ],
+  "examples": [
+   {
+    "en": "My grandmother, who is eighty, still swims every day.",
+    "ja": "祖母は80歳だが、今でも毎日泳いでいる。"
+   },
+   {
+    "en": "Lake Biwa, which is the largest lake in Japan, supplies water to many cities.",
+    "ja": "琵琶湖は日本最大の湖で、多くの都市に水を供給している。"
+   }
+  ],
+  "steps": [
+   "空所の前にカンマがあるか見る",
+   "カンマの後なら that を外し、人・物と格で選ぶ"
+  ],
+  "pitfalls": [
+   "カンマの後ろに that を入れる。"
+  ],
+  "related": [
+   "KA-07",
+   "KA-17",
+   "KA-19"
+  ]
+ },
+ {
+  "id": "KA-17",
+  "unit": "関係詞",
+  "title": "前の文の内容を受ける which",
+  "level": "標準",
+  "pattern": "S V …, which V …",
+  "points": [
+   "カンマ＋which は、前の名詞だけでなく、前の文・句全体の内容を受けることができる。",
+   "補語の形容詞や名詞の内容を受けることもある（He said he was rich, which he was not.）。",
+   "that や it ではつながらない（接続のはたらきがない）。"
+  ],
+  "examples": [
+   {
+    "en": "She finished the race in first place, which made her coach very proud.",
+    "ja": "彼女は1位でゴールし、そのことでコーチはとても誇らしく思った。"
+   },
+   {
+    "en": "He promised to come early, which he never did.",
+    "ja": "彼は早く来ると約束したが、決してそうしなかった。"
+   }
+  ],
+  "steps": [
+   "カンマの後ろで、前の文全体を指しているかを見る",
+   "接続のはたらきが必要なので which"
+  ],
+  "pitfalls": [
+   "カンマの後ろに that や it を入れる。",
+   "what を選ぶ（what は前の内容を受けられない）。"
+  ],
+  "related": [
+   "KA-16"
+  ]
+ },
+ {
+  "id": "KA-18",
+  "unit": "関係詞",
+  "title": "数量詞＋of whom / of which",
+  "level": "基礎",
+  "pattern": "先行詞, all / most / some / both / none ＋of whom / which …",
+  "points": [
+   "「そのうちの全員・大部分・2人とも」などは、数量を表す語＋of whom（人）／of which（物）。",
+   "of them / of it ではつながらない（文と文をつなぐ語がない）。"
+  ],
+  "examples": [
+   {
+    "en": "He has many friends, most of whom live abroad.",
+    "ja": "彼には友人がたくさんいて、その大部分は外国に住んでいる。"
+   },
+   {
+    "en": "She bought ten apples, three of which were rotten.",
+    "ja": "彼女はリンゴを10個買ったが、そのうち3個は腐っていた。"
+   }
+  ],
+  "steps": [
+   "カンマの後ろに数量の語＋of があるか見る",
+   "人なら whom、物なら which"
+  ],
+  "pitfalls": [
+   "of them を選んで、2つの文がつながらなくなる。",
+   "前置詞 of の後ろに who を置く。"
+  ],
+  "related": [
+   "KA-06",
+   "KA-16"
+  ]
+ },
+ {
+  "id": "KA-19",
+  "unit": "関係詞",
+  "title": "関係副詞の非制限用法",
+  "level": "基礎",
+  "pattern": "場所, where … ／ 時, when …",
+  "points": [
+   "カンマ＋where は「そしてそこで」、カンマ＋when は「そしてその時」。",
+   "後ろが完全な文であることは制限用法と同じ。",
+   "why と how には非制限用法はない。"
+  ],
+  "examples": [
+   {
+    "en": "We moved to Sapporo, where my father found a new job.",
+    "ja": "私たちは札幌に引っ越し、そこで父は新しい仕事を見つけた。"
+   },
+   {
+    "en": "I was reading in bed, when I heard a strange noise.",
+    "ja": "ベッドで本を読んでいると、その時変な音が聞こえた。"
+   }
+  ],
+  "steps": [
+   "カンマの前が場所か時かを見る",
+   "後ろが完全な文なら where / when"
+  ],
+  "pitfalls": [
+   "後ろが完全な文なのに which を選ぶ。",
+   "カンマの後ろに that を入れる。"
+  ],
+  "related": [
+   "KA-10",
+   "KA-11",
+   "KA-16"
+  ]
+ },
+ {
+  "id": "KA-20",
+  "unit": "関係詞",
+  "title": "複合関係詞（名詞節）",
+  "level": "基礎",
+  "pattern": "whoever / whomever / whatever / whichever（＋名詞）＋V …",
+  "points": [
+   "whoever ＝ anyone who、whatever ＝ anything that、whichever ＝ any one that。",
+   "節の中で主語なら whoever、目的語なら whomever。前置詞の後ろでも、節の中の格で決める（to whoever wants it）。",
+   "whatever / whichever は名詞の前に置いて「どんな～でも」の意味にもなる。"
+  ],
+  "examples": [
+   {
+    "en": "Whoever finishes first will get a prize.",
+    "ja": "最初に終えた人はだれでも賞をもらえる。"
+   },
+   {
+    "en": "You can borrow whichever book you like.",
+    "ja": "好きな本をどれでも借りてよい。"
+   }
+  ],
+  "steps": [
+   "先行詞がないことを確かめる",
+   "節の中で欠けている要素（主語か目的語か）を見る",
+   "人なら whoever / whomever、物なら whatever / whichever"
+  ],
+  "pitfalls": [
+   "前置詞の後ろだから whomever と決めてしまう。",
+   "先行詞がないのに who / which を選ぶ。"
+  ],
+  "related": [
+   "KA-08",
+   "KA-21"
+  ]
+ },
+ {
+  "id": "KA-21",
+  "unit": "関係詞",
+  "title": "譲歩の複合関係代名詞",
+  "level": "基礎",
+  "pattern": "Whatever / Whoever / Whichever …, S V ＝ No matter what / who / which …",
+  "points": [
+   "文頭の Whatever S V, … ＝たとえ何を～しても。Whoever ～, … ＝だれが～しても。",
+   "No matter what / who / which に言いかえられる。",
+   "名詞節（主語・目的語）か、カンマで区切られた副詞節かを見分ける。"
+  ],
+  "examples": [
+   {
+    "en": "Whatever you decide, I will respect your choice.",
+    "ja": "君が何を決めても、私はその選択を尊重する。"
+   },
+   {
+    "en": "Whoever wins the game, we'll have a party afterward.",
+    "ja": "どちらが試合に勝っても、あとでパーティーをしよう。"
+   }
+  ],
+  "steps": [
+   "カンマで区切られた副詞節かを見る",
+   "節の中で欠けている要素と、人か物かで選ぶ"
+  ],
+  "pitfalls": [
+   "What / Which など、譲歩の意味が出ない語を選ぶ。",
+   "However（程度・方法）と Whatever（もの）を混同する。"
+  ],
+  "related": [
+   "KA-20",
+   "KA-22"
+  ]
+ },
+ {
+  "id": "KA-22",
+  "unit": "関係詞",
+  "title": "複合関係副詞と however",
+  "level": "標準",
+  "pattern": "Wherever / Whenever S V ／ However＋形容詞・副詞＋S V",
+  "points": [
+   "wherever ＝どこへ～しても・どこでも、whenever ＝～するときはいつでも・いつ～しても。",
+   "however＋形容詞・副詞＋S V ＝どんなに～でも。形容詞は however の直後に置く。",
+   "No matter how / where / when に言いかえられる。"
+  ],
+  "examples": [
+   {
+    "en": "However busy she is, she always answers my emails.",
+    "ja": "どんなに忙しくても、彼女はいつも私のメールに返事をくれる。"
+   },
+   {
+    "en": "Wherever you travel, take this map with you.",
+    "ja": "どこへ旅行しても、この地図を持って行きなさい。"
+   }
+  ],
+  "steps": [
+   "後ろが完全な文か、形容詞・副詞が続くかを見る",
+   "形容詞・副詞が続くなら however"
+  ],
+  "pitfalls": [
+   "however と形容詞を離した語順にする。",
+   "完全な文の前に Whatever / Whoever を置く。"
+  ],
+  "related": [
+   "KA-21"
+  ]
+ },
+ {
+  "id": "KA-23",
+  "unit": "関係詞",
+  "title": "連鎖関係詞節（I think などがはさまる形）",
+  "level": "基礎",
+  "pattern": "関係詞＋S think / believe / say＋V … ／ 関係詞＋S think＋O to be …",
+  "points": [
+   "関係詞の後ろに I think / we believe / they say などがはさまることがある。はさまった部分を外して格を決める。",
+   "関係詞＋I think＋V なら、V の主語が欠けているので主格（who / which）。",
+   "think O to be ～ の形なら、think の目的語が欠けているので目的格（whom）。",
+   "先行詞がなければ what（what you think is right）。"
+  ],
+  "examples": [
+   {
+    "en": "The boy who I thought was Ken turned out to be his brother.",
+    "ja": "ケンだと思った少年は彼の兄だとわかった。"
+   },
+   {
+    "en": "Do what you believe is fair.",
+    "ja": "公平だと信じることをしなさい。"
+   }
+  ],
+  "steps": [
+   "関係詞の直後の S think / believe を（ ）でくくる",
+   "残った部分で欠けている要素を見る",
+   "先行詞がなければ what"
+  ],
+  "pitfalls": [
+   "はさまった I think に引かれて目的格 whom を選ぶ。",
+   "think O to be の形なのに主格を選ぶ。"
+  ],
+  "related": [
+   "KA-01",
+   "KA-03",
+   "KA-08"
+  ]
+ },
+ {
+  "id": "KA-24",
+  "unit": "関係詞",
+  "title": "擬似関係代名詞 as・than",
+  "level": "基礎",
+  "pattern": "such / the same / as ～ as … ／ 比較級＋名詞＋than … ／ As is often the case with ～",
+  "points": [
+   "such ～ as …、the same ～ as …、as many / much ～ as … の as は関係代名詞のはたらきをする。",
+   "比較級＋名詞＋than の than も、後ろの主語・目的語が欠けていれば関係代名詞のはたらき（more money than is necessary）。",
+   "As is often the case with ～ ＝～にはよくあることだが。as は後ろ（または前）の文の内容を受ける。"
+  ],
+  "examples": [
+   {
+    "en": "Take as many cookies as you want.",
+    "ja": "欲しいだけクッキーを取りなさい。"
+   },
+   {
+    "en": "As is often the case with my sister, she forgot her phone.",
+    "ja": "妹にはよくあることだが、彼女は携帯電話を忘れた。"
+   }
+  ],
+  "steps": [
+   "前に such / the same / as / 比較級があるか見る",
+   "それに対応する as / than を選ぶ"
+  ],
+  "pitfalls": [
+   "such・the same・as に対応させずに which を選ぶ。",
+   "比較級の後ろで as を選ぶ（as ～ as と more ～ than の取り違え）。"
+  ],
+  "related": [
+   "KA-17"
+  ]
+ },
+ {
+  "id": "KA-25",
+  "unit": "関係詞",
+  "title": "関係形容詞 what・which",
+  "level": "基礎",
+  "pattern": "what (little / few)＋名詞＋S V ／ …, which＋名詞 ／ in which case",
+  "points": [
+   "what (little / few)＋名詞 ＝（少ないけれど）～するすべての…（＝all the … that）。",
+   "カンマ＋which＋名詞 ＝そしてその～。in which case ＝その場合には。",
+   "関係形容詞の後ろには名詞が来る。"
+  ],
+  "examples": [
+   {
+    "en": "He spent what little time he had with his children.",
+    "ja": "彼はわずかながら持っている時間をすべて子どもたちと過ごした。"
+   },
+   {
+    "en": "The bus may be late, in which case we will take a taxi.",
+    "ja": "バスが遅れるかもしれない、その場合はタクシーに乗ろう。"
+   }
+  ],
+  "steps": [
+   "空所の直後に名詞（little＋名詞）があるか見る",
+   "先行詞がなければ what、カンマの後ろで前の内容を受けるなら which"
+  ],
+  "pitfalls": [
+   "what little を which little / that little にする。",
+   "in which case を in that case と混同して接続のはたらきを失う。"
+  ],
+  "related": [
+   "KA-08",
+   "KA-17"
+  ]
+ },
+ {
+  "id": "KA-26",
+  "unit": "関係詞",
+  "title": "関係代名詞の省略",
+  "level": "標準",
+  "pattern": "名詞＋S＋V（＋前置詞）",
+  "points": [
+   "目的格の関係代名詞は省略できる。名詞の直後に S V が続いたら省略を疑う。",
+   "省略された形でも、前置詞は文末に残る（the friend I went with）。",
+   "省略された関係代名詞の位置に代名詞（it / him）を入れてはいけない。"
+  ],
+  "examples": [
+   {
+    "en": "The shop I usually go to is closed on Mondays.",
+    "ja": "私がよく行く店は月曜日が休みだ。"
+   },
+   {
+    "en": "The video you sent me was really funny.",
+    "ja": "君が送ってくれた動画は本当におもしろかった。"
+   }
+  ],
+  "steps": [
+   "名詞の直後に S V があるか見る",
+   "欠けている目的語（前置詞の目的語も）を確かめる",
+   "前置詞が必要なら文末に残す"
+  ],
+  "pitfalls": [
+   "関係副詞と文末の前置詞を重ねる（where we stayed at）。",
+   "前置詞を落とす。"
+  ],
+  "related": [
+   "KA-03",
+   "KA-04",
+   "KA-06"
+  ]
+ },
+ {
+  "id": "KA-27",
+  "unit": "関係詞",
+  "title": "抽象名詞＋where",
+  "level": "応用",
+  "pattern": "case / point / situation / stage ＋where＋完全な文",
+  "points": [
+   "case（場合）、point（点・段階）、situation（状況）、stage（段階）など、場所でない名詞も where で修飾できる。",
+   "後ろが完全な文であることは場所の where と同じ。"
+  ],
+  "examples": [
+   {
+    "en": "There are cases where a short rest works better than medicine.",
+    "ja": "短い休息が薬より効く場合がある。"
+   },
+   {
+    "en": "We reached a point where nobody wanted to talk.",
+    "ja": "だれも話したがらない段階に達した。"
+   }
+  ],
+  "steps": [
+   "先行詞が case / point / situation などかを見る",
+   "後ろが完全な文なら where"
+  ],
+  "pitfalls": [
+   "場所ではないからと which / when を選ぶ。"
+  ],
+  "related": [
+   "KA-10",
+   "KA-14"
+  ]
+ }
+]

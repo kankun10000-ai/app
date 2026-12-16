@@ -1,0 +1,852 @@
+[
+ {
+  "id": "JI-01",
+  "unit": "時制",
+  "title": "現在形：習慣・くり返し",
+  "level": "基礎",
+  "pattern": "S＋動詞の現在形（＋every day / usually など）",
+  "points": [
+   "今の習慣やくり返し行う動作は現在形で表す。",
+   "主語が3人称単数（he / she / it / 単数名詞）なら動詞に -s / -es をつける。否定・疑問は does を使う。",
+   "usually / often / every morning などの頻度を表す語句が手がかり。"
+  ],
+  "examples": [
+   {
+    "en": "My uncle bakes bread every Saturday.",
+    "ja": "おじは毎週土曜日にパンを焼く。"
+   },
+   {
+    "en": "Our club meets on Wednesdays after school.",
+    "ja": "私たちの部は毎週水曜日の放課後に集まる。"
+   }
+  ],
+  "steps": [
+   "頻度の語句（every ～, usually など）があるか確かめる。",
+   "主語が3人称単数なら -s のついた形を選ぶ。"
+  ],
+  "pitfalls": [
+   "主語が3人称単数なのに原形を選ぶ。",
+   "-ing 形や過去分詞だけで述語にしてしまう。"
+  ],
+  "related": [
+   "JI-14"
+  ]
+ },
+ {
+  "id": "JI-02",
+  "unit": "時制",
+  "title": "状態動詞は進行形にしない",
+  "level": "基礎",
+  "pattern": "know / like / belong / resemble / have（持っている）などは単純形",
+  "points": [
+   "状態動詞は「すでにその状態にある」ことを表すので、進行形（be -ing）にしない。",
+   "代表例：know, understand, believe, like, love, want, need, belong to, resemble, have（所有）, contain, consist of, fit, taste（～な味がする）。",
+   "継続を表すときも完了進行形ではなく現在完了（have known など）を使う。"
+  ],
+  "examples": [
+   {
+    "en": "This laptop belongs to my sister.",
+    "ja": "このノートパソコンは姉のものだ。"
+   },
+   {
+    "en": "I have known Mr. Ono since I was a child.",
+    "ja": "私は子どものころから小野さんを知っている。"
+   }
+  ],
+  "steps": [
+   "動詞が「状態」（知っている・似ている・所属している）か「動作」かを見る。",
+   "状態なら進行形・完了進行形の選択肢を外す。",
+   "継続なら have p.p. を選ぶ。"
+  ],
+  "pitfalls": [
+   "is resembling / am knowing のように状態動詞を進行形にする。",
+   "belong / resemble を受動態にする（これらは受動態にならない）。"
+  ],
+  "related": [
+   "JI-03",
+   "JI-11"
+  ]
+ },
+ {
+  "id": "JI-03",
+  "unit": "時制",
+  "title": "状態動詞の動作用法は進行形にできる",
+  "level": "標準",
+  "pattern": "have＝食べる・過ごす／think＝考える（考え中）→ 進行形可",
+  "points": [
+   "同じ動詞でも動作の意味で使うときは進行形にできる。",
+   "have：「持っている」は状態だが、「食べる・（風呂に）入る・過ごす」は動作。",
+   "think：「～と思う（意見）」は状態だが、「～について考える（考えている最中）」は動作。"
+  ],
+  "examples": [
+   {
+    "en": "We are having a picnic by the lake.",
+    "ja": "私たちは湖のそばでピクニックをしている。"
+   },
+   {
+    "en": "Dad is thinking about changing jobs.",
+    "ja": "父は転職しようかと考えているところだ。"
+   }
+  ],
+  "steps": [
+   "have / think の意味が「状態」か「動作」かを和訳で確かめる。",
+   "動作の意味で、今・その時に進行中なら進行形を選ぶ。"
+  ],
+  "pitfalls": [
+   "「have は進行形にしない」と丸暗記して、have lunch / have a bath の進行形を外す。"
+  ],
+  "related": [
+   "JI-02"
+  ]
+ },
+ {
+  "id": "JI-04",
+  "unit": "時制",
+  "title": "不変の真理・ことわざは現在形",
+  "level": "基礎",
+  "pattern": "主節が過去でも that 節の真理・ことわざは現在形",
+  "points": [
+   "自然の法則・科学的事実・ことわざなど、いつでも成り立つことは現在形で表す。",
+   "主節が said / learned / taught など過去形でも、真理は時制の一致を受けず現在形のままにする（試験では現在形を選ぶ）。",
+   "真理は「進行中の動作」ではないので進行形にもしない。"
+  ],
+  "examples": [
+   {
+    "en": "The teacher told us that oil floats on water.",
+    "ja": "先生は油は水に浮くと教えてくれた。"
+   },
+   {
+    "en": "Grandpa used to say that every cloud has a silver lining.",
+    "ja": "祖父は「どんな雲にも銀の裏地がある（悪いことにも良い面がある）」とよく言っていた。"
+   }
+  ],
+  "steps": [
+   "that 節の内容が「いつでも正しいこと」かどうかを見る。",
+   "真理・ことわざなら主節の時制に関係なく現在形を選ぶ。"
+  ],
+  "pitfalls": [
+   "主節が過去だからと過去完了・進行形にする。"
+  ],
+  "related": [
+   "JI-05",
+   "JI-21"
+  ]
+ },
+ {
+  "id": "JI-05",
+  "unit": "時制",
+  "title": "歴史的事実は過去形",
+  "level": "基礎",
+  "pattern": "主節が過去でも歴史上の出来事は過去形（年号とともに）",
+  "points": [
+   "歴史上の出来事は、主節が過去でも過去形で表す（時制の一致の例外として扱う）。",
+   "in 1945 のような過去の年号は現在完了と一緒に使えない。",
+   "受け身の出来事（建てられた・こわされた）は was / were p.p.。"
+  ],
+  "examples": [
+   {
+    "en": "Our guide said that the castle was built in 1610.",
+    "ja": "ガイドはその城は1610年に建てられたと言った。"
+   },
+   {
+    "en": "We learned that the Edo period ended in 1868.",
+    "ja": "江戸時代は1868年に終わったと習った。"
+   }
+  ],
+  "steps": [
+   "過去の年号・時代があるか確かめる。",
+   "現在完了・現在形を外し、過去形（受け身なら was / were p.p.）を選ぶ。"
+  ],
+  "pitfalls": [
+   "年号があるのに has p.p. を選ぶ。",
+   "能動と受動を取り違える。"
+  ],
+  "related": [
+   "JI-04",
+   "JI-09",
+   "JI-21"
+  ]
+ },
+ {
+  "id": "JI-06",
+  "unit": "時制",
+  "title": "時・条件の副詞節では未来のことも現在形",
+  "level": "基礎",
+  "pattern": "when / if / until / as soon as / before / after / unless ＋ 現在形 → 主節は will",
+  "points": [
+   "時や条件を表す副詞節（when, if, before, after, until, as soon as, by the time, unless, once, in case, as long as など）の中では、未来のことでも現在形を使う。",
+   "主節のほうは will などで未来を表す。",
+   "It won't be long before ～（まもなく～）の before 節も副詞節なので現在形。"
+  ],
+  "examples": [
+   {
+    "en": "If you hurry, you will catch the last train.",
+    "ja": "急げば終電に間に合うだろう。"
+   },
+   {
+    "en": "I'll wait here until the rain stops.",
+    "ja": "雨がやむまでここで待とう。"
+   }
+  ],
+  "steps": [
+   "空所のある節が if / when などで始まる「副詞節」か確かめる（主節を修飾している）。",
+   "副詞節なら will を外し現在形を選ぶ。",
+   "3単現の -s も忘れずに。"
+  ],
+  "pitfalls": [
+   "未来のことだからと副詞節に will を入れる。",
+   "名詞節（know if ～ / when ～ is a secret）と混同する（→JI-08）。"
+  ],
+  "related": [
+   "JI-07",
+   "JI-08"
+  ]
+ },
+ {
+  "id": "JI-07",
+  "unit": "時制",
+  "title": "副詞節では未来完了の代わりに現在完了",
+  "level": "応用",
+  "pattern": "as soon as / until / when / after ＋ have p.p.",
+  "points": [
+   "時の副詞節で「（未来のある時までに）～し終えたら」と完了を強調するときは、未来完了ではなく現在完了を使う。",
+   "will have p.p. は副詞節の中では使わない。",
+   "主語が3人称単数（everyone など）なら has p.p.。"
+  ],
+  "examples": [
+   {
+    "en": "You may leave when you have answered all the questions.",
+    "ja": "全部の問題に答え終えたら退出してよい。"
+   },
+   {
+    "en": "I'll send the file after I have checked it.",
+    "ja": "確認し終えたらファイルを送ります。"
+   }
+  ],
+  "steps": [
+   "副詞節で「～し終えたら」という完了の意味か確かめる。",
+   "will have p.p. を外し、have / has p.p. を選ぶ。"
+  ],
+  "pitfalls": [
+   "未来の完了だからと will have p.p. を副詞節に入れる。",
+   "everyone を複数扱いして have を選ぶ。"
+  ],
+  "related": [
+   "JI-06",
+   "JI-24"
+  ]
+ },
+ {
+  "id": "JI-08",
+  "unit": "時制",
+  "title": "名詞節の中の未来は will",
+  "level": "基礎",
+  "pattern": "know / wonder / ask ＋ if・whether・when 節、When ～ が主語 → will",
+  "points": [
+   "if / whether / when が「～かどうか」「いつ～か」という名詞節をつくるときは、未来のことは will で表す。",
+   "know / wonder / ask / tell / be not sure などの目的語になっている節は名詞節。",
+   "When ～ が文の主語になっているときも名詞節。"
+  ],
+  "examples": [
+   {
+    "en": "I wonder if he will call me tonight.",
+    "ja": "今夜彼が電話をくれるかしら。"
+   },
+   {
+    "en": "When the new bridge will open has not been announced.",
+    "ja": "新しい橋がいつ開通するかはまだ発表されていない。"
+   }
+  ],
+  "steps": [
+   "if / when 節が動詞の目的語や文の主語になっていないか確かめる。",
+   "名詞節で未来のことなら will を選ぶ。",
+   "「～したら」なら副詞節（JI-06）、「～かどうか・いつ～か」なら名詞節。"
+  ],
+  "pitfalls": [
+   "副詞節のルールを当てはめて現在形を選ぶ。"
+  ],
+  "related": [
+   "JI-06"
+  ]
+ },
+ {
+  "id": "JI-09",
+  "unit": "時制",
+  "title": "過去の時点を示す語句は過去形",
+  "level": "基礎",
+  "pattern": "yesterday / last ～ / ～ ago / in＋過去の年 → 過去形",
+  "points": [
+   "yesterday, last night, ～ ago, in 2010 など、はっきり過去の時点を示す語句があれば過去形を使う。",
+   "現在完了は「今」とつながる表現なので、過去の時点を示す語句と一緒に使えない。",
+   "from 2018 to 2020 のように過去に終わった期間も過去形。"
+  ],
+  "examples": [
+   {
+    "en": "I met Ms. Kim at the bookstore three days ago.",
+    "ja": "3日前に本屋でキムさんに会った。"
+   },
+   {
+    "en": "The festival was canceled last year.",
+    "ja": "その祭りは去年中止された。"
+   }
+  ],
+  "steps": [
+   "文中に過去の時点・期間を示す語句があるか探す。",
+   "あれば現在完了・現在形を外し過去形を選ぶ。"
+  ],
+  "pitfalls": [
+   "yesterday / ago があるのに have p.p. を選ぶ。",
+   "過去完了（had p.p.）を基準となる過去の時点なしに使う。"
+  ],
+  "related": [
+   "JI-10",
+   "JI-19"
+  ]
+ },
+ {
+  "id": "JI-10",
+  "unit": "時制",
+  "title": "When ～? と just now は現在完了と使えない",
+  "level": "基礎",
+  "pattern": "When did ～?／～ just now → 過去形",
+  "points": [
+   "When ～? は「いつ」という過去の時点をたずねるので、現在完了ではなく過去形で表す。",
+   "just now（ついさっき）は過去の時点を表すので過去形と使う（just だけなら現在完了も可）。",
+   "疑問文では did＋原形の形になる。"
+  ],
+  "examples": [
+   {
+    "en": "When did the new café open?",
+    "ja": "新しいカフェはいつ開店したの？"
+   },
+   {
+    "en": "Mr. Ito left the office just now.",
+    "ja": "伊藤さんはついさっき会社を出ました。"
+   }
+  ],
+  "steps": [
+   "When で始まる疑問文か、just now があるか確かめる。",
+   "現在完了を外し、過去形（疑問文なら did＋原形）を選ぶ。"
+  ],
+  "pitfalls": [
+   "When have you ～? のように現在完了にする。",
+   "just now を just と同じだと考えて have p.p. を選ぶ。"
+  ],
+  "related": [
+   "JI-09",
+   "JI-12"
+  ]
+ },
+ {
+  "id": "JI-11",
+  "unit": "時制",
+  "title": "現在完了：継続",
+  "level": "基礎",
+  "pattern": "have / has p.p. ＋ for ～ / since ～、It has been ～ since …、期間 have passed since …",
+  "points": [
+   "過去から今まで続いている状態は現在完了で表す。for＋期間、since＋起点が手がかり。",
+   "It has been＋期間＋since S＋過去形（～してから…になる）。",
+   "期間を主語にすると ～ have passed since …（期間がひとまとまりなら has passed）。"
+  ],
+  "examples": [
+   {
+    "en": "My family has lived in this house since 2015.",
+    "ja": "私の家族は2015年からこの家に住んでいる。"
+   },
+   {
+    "en": "It has been two years since we last met.",
+    "ja": "最後に会ってから2年になる。"
+   }
+  ],
+  "steps": [
+   "for / since / now があり、今まで続いている状態か確かめる。",
+   "現在形・現在進行形・過去形を外し、have / has p.p. を選ぶ。"
+  ],
+  "pitfalls": [
+   "for ～ があるのに現在形や現在進行形を使う。",
+   "主語の単数・複数と have / has を合わせ忘れる。"
+  ],
+  "related": [
+   "JI-02",
+   "JI-13",
+   "JI-18"
+  ]
+ },
+ {
+  "id": "JI-12",
+  "unit": "時制",
+  "title": "現在完了：経験（have been to / have gone to）",
+  "level": "基礎",
+  "pattern": "have p.p.（ever / never / ～ times）、最上級＋S have ever p.p.",
+  "points": [
+   "「～したことがある」という経験は現在完了。ever, never, once, twice, ～ times, How many times が手がかり。",
+   "have been to ～＝～へ行ったことがある（経験）。have gone to ～＝～へ行ってしまった（今ここにいない）。",
+   "the＋最上級＋名詞＋（that）S have ever p.p.＝今までで一番～な…。abroad / home は副詞なので to をつけない。"
+  ],
+  "examples": [
+   {
+    "en": "I have visited that museum three times.",
+    "ja": "あの博物館には3回行ったことがある。"
+   },
+   {
+    "en": "This is the best curry I have ever tasted.",
+    "ja": "これは今まで食べた中で一番おいしいカレーだ。"
+   }
+  ],
+  "steps": [
+   "経験（回数・ever）か、行ってしまった結果かを読み分ける。",
+   "経験なら have been、今いないなら have gone を選ぶ。"
+  ],
+  "pitfalls": [
+   "経験の意味なのに have gone を選ぶ。",
+   "最上級の文で had ever p.p. を選ぶ。"
+  ],
+  "related": [
+   "JI-10",
+   "JI-11"
+  ]
+ },
+ {
+  "id": "JI-13",
+  "unit": "時制",
+  "title": "現在完了進行形",
+  "level": "標準",
+  "pattern": "have / has been -ing ＋ for ～ / since ～",
+  "points": [
+   "動作が過去から今まで続いている（今も続いている）ことは現在完了進行形で表す。",
+   "状態動詞は完了進行形にせず現在完了にする（→JI-02・11）。",
+   "What have you been doing? のように、今の様子から直前まで続いていた動作をたずねることもできる。"
+  ],
+  "examples": [
+   {
+    "en": "She has been practicing the violin since noon.",
+    "ja": "彼女は正午からずっとバイオリンを練習している。"
+   },
+   {
+    "en": "The kids have been building a snowman since lunch.",
+    "ja": "子どもたちは昼食後からずっと雪だるまを作っている。"
+   }
+  ],
+  "steps": [
+   "動作動詞で、for / since がつき今まで続いているか確かめる。",
+   "現在進行形・過去形を外し、have / has been -ing を選ぶ。"
+  ],
+  "pitfalls": [
+   "for ～ があるのに現在進行形を使う。",
+   "状態動詞（know など）を完了進行形にする。"
+  ],
+  "related": [
+   "JI-11",
+   "JI-20"
+  ]
+ },
+ {
+  "id": "JI-14",
+  "unit": "時制",
+  "title": "現在進行形",
+  "level": "応用",
+  "pattern": "am / is / are -ing（now / at the moment / this week）",
+  "points": [
+   "今まさに進行中の動作や、一時的に続いている動作（this week など）は現在進行形。",
+   "usually / every day などの習慣は現在形、now / at the moment / this week などは現在進行形と使い分ける。",
+   "Be quiet! / Look! など、今の状況を示す命令文も手がかり。"
+  ],
+  "examples": [
+   {
+    "en": "Dad usually cooks on Sundays, but today Mom is cooking.",
+    "ja": "日曜はたいてい父が料理するが、今日は母が料理している。"
+   },
+   {
+    "en": "Listen! Someone is knocking on the door.",
+    "ja": "聞いて！誰かがドアをノックしている。"
+   }
+  ],
+  "steps": [
+   "習慣の話か、今・一時的な動作の話かを文脈で判断する。",
+   "今・一時的なら am / is / are -ing を選ぶ。"
+  ],
+  "pitfalls": [
+   "now や this week があるのに現在形を選ぶ。"
+  ],
+  "related": [
+   "JI-01",
+   "JI-16"
+  ]
+ },
+ {
+  "id": "JI-15",
+  "unit": "時制",
+  "title": "過去進行形",
+  "level": "基礎",
+  "pattern": "was / were -ing（when＋過去形／at＋過去の時刻）",
+  "points": [
+   "過去のある時点で「～しているところだった」は過去進行形。when I called / at nine yesterday が手がかり。",
+   "while ～（～している間）の中でも使う。",
+   "「～しかけていた（まだ完了していない）」という未完了の意味も表す（was dying＝死にかけていた）。"
+  ],
+  "examples": [
+   {
+    "en": "When the bell rang, we were singing in the music room.",
+    "ja": "ベルが鳴ったとき、私たちは音楽室で歌っていた。"
+   },
+   {
+    "en": "What were you doing around midnight?",
+    "ja": "真夜中ごろ何をしていたの？"
+   }
+  ],
+  "steps": [
+   "過去の一時点（when＋過去、at＋時刻）があるか確かめる。",
+   "その時点で進行中なら was / were -ing を選ぶ。",
+   "結果が逆になる文脈（助かった・聞こえなかった）なら未完了の進行形。"
+  ],
+  "pitfalls": [
+   "when I called に過去形を入れて「電話したあとで～した」の意味にしてしまう。",
+   "主語と was / were を合わせ忘れる。"
+  ],
+  "related": [
+   "JI-14",
+   "JI-20"
+  ]
+ },
+ {
+  "id": "JI-16",
+  "unit": "時制",
+  "title": "未来表現：現在進行形・be going to",
+  "level": "標準",
+  "pattern": "be -ing（決まった予定・すぐ～する）／be going to（兆候から予測）",
+  "points": [
+   "個人的に決まっている近い予定は現在進行形で表せる（We are leaving soon. / She is getting married in May.）。",
+   "呼ばれて「今行きます」は I'm coming.（相手の所へ行くので come）。",
+   "今の状況・兆候から「～しそうだ」と判断するときは be going to。"
+  ],
+  "examples": [
+   {
+    "en": "We are moving to Kobe next month.",
+    "ja": "私たちは来月神戸に引っ越す予定だ。"
+   },
+   {
+    "en": "Watch out! That ladder is going to fall.",
+    "ja": "危ない！あのはしごが倒れそうだ。"
+   }
+  ],
+  "steps": [
+   "予定・すぐの行動か、目の前の兆候からの予測かを見る。",
+   "予定なら be -ing、兆候なら be going to を選ぶ。"
+  ],
+  "pitfalls": [
+   "相手の所へ行くのに I'm going. を選ぶ。",
+   "未来の予定を過去形で表す。"
+  ],
+  "related": [
+   "JI-14",
+   "JI-23"
+  ]
+ },
+ {
+  "id": "JI-17",
+  "unit": "時制",
+  "title": "always＋進行形（非難・いらだち）",
+  "level": "標準",
+  "pattern": "S is always -ing ＝ いつも～してばかりいる",
+  "points": [
+   "always / constantly を進行形と使うと「いつも～してばかり」という非難・いらだちの気持ちを表す。",
+   "形は be＋always＋-ing。be 動詞は主語と時制に合わせる。"
+  ],
+  "examples": [
+   {
+    "en": "He is always losing his keys!",
+    "ja": "彼はいつも鍵をなくしてばかりいる！"
+   },
+   {
+    "en": "My sister is constantly borrowing my clothes.",
+    "ja": "妹は私の服をしょっちゅう借りていく。"
+   }
+  ],
+  "steps": [
+   "always の前後に be 動詞があるか確かめる。",
+   "be 動詞があれば後ろは -ing、-ing があれば前は be 動詞。"
+  ],
+  "pitfalls": [
+   "be always のあとに原形・過去形を置く。",
+   "be の代わりに have / do を使う。"
+  ],
+  "related": [
+   "JI-14"
+  ]
+ },
+ {
+  "id": "JI-18",
+  "unit": "時制",
+  "title": "過去完了：完了・経験・継続",
+  "level": "基礎",
+  "pattern": "had p.p.（過去の基準時＝when / before / by the time＋過去形 まで）",
+  "points": [
+   "過去のある時点（基準時）までに完了していたこと・経験・継続は過去完了 had p.p. で表す。",
+   "基準時は when ～ / by the time ～ / before ～ / until ～ などの過去形で示される。",
+   "It was the first time ～ had p.p.、No sooner had S p.p. than … も過去完了。"
+  ],
+  "examples": [
+   {
+    "en": "When I woke up, my parents had already left for work.",
+    "ja": "目が覚めたとき、両親はもう仕事に出かけていた。"
+   },
+   {
+    "en": "I had never eaten sushi until I came to Japan.",
+    "ja": "日本に来るまで寿司を食べたことがなかった。"
+   }
+  ],
+  "steps": [
+   "過去の基準時（when / before / by the time＋過去形）を見つける。",
+   "それより前から基準時までの完了・経験・継続なら had p.p. を選ぶ。",
+   "has / have p.p. は「今」が基準なので外す。"
+  ],
+  "pitfalls": [
+   "過去の基準時があるのに現在完了を選ぶ。",
+   "未来完了（will have p.p.）と混同する。"
+  ],
+  "related": [
+   "JI-11",
+   "JI-19",
+   "JI-20",
+   "JI-24"
+  ]
+ },
+ {
+  "id": "JI-19",
+  "unit": "時制",
+  "title": "過去完了：大過去",
+  "level": "基礎",
+  "pattern": "過去の出来事 ＜ それより前の出来事＝had p.p.",
+  "points": [
+   "過去の出来事よりさらに前に起きたことは過去完了で表し、前後関係をはっきりさせる。",
+   "found / realized / showed など過去の動詞の目的語・関係詞節の中によく出る。",
+   "～ earlier / the week before のような「その時から見て前」の語句が手がかり。"
+  ],
+  "examples": [
+   {
+    "en": "She noticed that someone had opened her letter.",
+    "ja": "彼女は誰かが自分の手紙を開けたことに気づいた。"
+   },
+   {
+    "en": "He wore the sweater his aunt had knitted for him.",
+    "ja": "彼はおばが編んでくれたセーターを着ていた。"
+   }
+  ],
+  "steps": [
+   "文中の過去の出来事を2つ見つけ、どちらが先か確かめる。",
+   "先に起きたほうに had p.p. を選ぶ。"
+  ],
+  "pitfalls": [
+   "前の出来事に現在完了（has p.p.）を使う。"
+  ],
+  "related": [
+   "JI-18",
+   "JI-22"
+  ]
+ },
+ {
+  "id": "JI-20",
+  "unit": "時制",
+  "title": "過去完了進行形",
+  "level": "基礎",
+  "pattern": "had been -ing（過去の基準時まで続いていた動作）",
+  "points": [
+   "過去のある時点まで、ある動作がずっと続いていたことは過去完了進行形で表す。",
+   "for ～ when …（過去形）／ because ～（過去の様子の理由）の形が多い。",
+   "状態動詞（know など）は過去完了進行形にしない。"
+  ],
+  "examples": [
+   {
+    "en": "He had been running for an hour when it started to rain.",
+    "ja": "雨が降り出したとき、彼は1時間走り続けていた。"
+   },
+   {
+    "en": "Her hands were dirty because she had been planting flowers.",
+    "ja": "彼女は花を植えていたので手が汚れていた。"
+   }
+  ],
+  "steps": [
+   "過去の基準時（when＋過去形、過去の様子）があるか確かめる。",
+   "その時まで続いていた動作なら had been -ing を選ぶ。",
+   "has / have been -ing は今が基準なので外す。"
+  ],
+  "pitfalls": [
+   "過去の話なのに現在完了進行形を選ぶ。",
+   "had been -ing と will have been -ing を混同する。"
+  ],
+  "related": [
+   "JI-13",
+   "JI-18",
+   "JI-25"
+  ]
+ },
+ {
+  "id": "JI-21",
+  "unit": "時制",
+  "title": "時制の一致（と例外）",
+  "level": "基礎",
+  "pattern": "said / told / asked（過去）＋ that 節の時制を1つ過去へ",
+  "points": [
+   "主節の動詞が過去形なら、that 節・if 節の時制も過去へずらす（will→would、過去→過去完了）。",
+   "the next day / the day before のように過去から見た言い方がヒントになる。",
+   "例外：tomorrow など今から見た語句が残っていて、話の内容がまだ未来なら will のままでよい。真理（JI-04）・歴史的事実（JI-05）も例外。"
+  ],
+  "examples": [
+   {
+    "en": "Yuki said that she would bring her camera.",
+    "ja": "ユキはカメラを持ってくると言った。"
+   },
+   {
+    "en": "He told me that he had seen the movie twice.",
+    "ja": "彼はその映画を2回見たと私に言った。"
+   }
+  ],
+  "steps": [
+   "主節の動詞が過去形か確かめる。",
+   "that 節の時制を1つ過去にずらした形を選ぶ。",
+   "tomorrow など今を基準にした語句があれば、will のままでよい。"
+  ],
+  "pitfalls": [
+   "the next day なのに will を選ぶ。",
+   "過去の話の中で現在完了を選ぶ。"
+  ],
+  "related": [
+   "JI-04",
+   "JI-05",
+   "JI-19"
+  ]
+ },
+ {
+  "id": "JI-22",
+  "unit": "時制",
+  "title": "起きた順に述べるときは過去形",
+  "level": "標準",
+  "pattern": "S 過去形, 過去形, and 過去形.",
+  "points": [
+   "出来事を起きた順に並べて述べるときは、すべて過去形でよい。過去完了にする必要はない。",
+   "過去完了は、話の順番と起きた順番が逆になるときに使う。"
+  ],
+  "examples": [
+   {
+    "en": "She washed the dishes, dried them, and put them away.",
+    "ja": "彼女は皿を洗い、ふいて、片づけた。"
+   },
+   {
+    "en": "I bought a ticket and got on the train.",
+    "ja": "切符を買って電車に乗った。"
+   }
+  ],
+  "steps": [
+   "動作が and でつながり、起きた順に並んでいるか確かめる。",
+   "並んでいる他の動詞と同じ過去形を選ぶ。"
+  ],
+  "pitfalls": [
+   "「先に起きたから」と過去完了を選ぶ。"
+  ],
+  "related": [
+   "JI-19"
+  ]
+ },
+ {
+  "id": "JI-23",
+  "unit": "時制",
+  "title": "未来進行形",
+  "level": "基礎",
+  "pattern": "will be -ing（at this time tomorrow / then）",
+  "points": [
+   "未来のある時点で「～しているだろう」と進行中の動作を表すときは未来進行形。",
+   "at this time tomorrow / this time next week / then / when you arrive などが手がかり。",
+   "「（予定どおり）～することになっている」の意味でも使い、Will you be using ～? は相手の予定をていねいにたずねる言い方。"
+  ],
+  "examples": [
+   {
+    "en": "At noon tomorrow, we will be climbing Mt. Takao.",
+    "ja": "明日の正午には高尾山を登っているだろう。"
+   },
+   {
+    "en": "Will you be staying home this evening?",
+    "ja": "今晩は家にいる予定ですか。"
+   }
+  ],
+  "steps": [
+   "未来の一時点が示されているか確かめる。",
+   "その時点で進行中の動作なら will be -ing を選ぶ。"
+  ],
+  "pitfalls": [
+   "未来の話なのに過去進行形を選ぶ。",
+   "will の後ろに be を落とす。"
+  ],
+  "related": [
+   "JI-15",
+   "JI-24"
+  ]
+ },
+ {
+  "id": "JI-24",
+  "unit": "時制",
+  "title": "未来完了",
+  "level": "基礎",
+  "pattern": "will have p.p.（by the time / by＋未来の時点）",
+  "points": [
+   "未来のある時点までに完了・経験・継続していることは未来完了 will have p.p. で表す。",
+   "by the time＋現在形 / by＋未来の時点 / next year などが手がかり。",
+   "「もう一度～すれば○回～したことになる」も未来完了。受け身は will have been p.p.。"
+  ],
+  "examples": [
+   {
+    "en": "By the time you wake up, I will have arrived in London.",
+    "ja": "君が目を覚ますころには、ぼくはロンドンに着いているだろう。"
+   },
+   {
+    "en": "By next spring, this bridge will have been repaired.",
+    "ja": "来春までにはこの橋は修理されているだろう。"
+   }
+  ],
+  "steps": [
+   "未来の基準時（by the time＋現在形、by＋未来）を見つける。",
+   "その時までに完了しているなら will have p.p.（受け身なら will have been p.p.）を選ぶ。"
+  ],
+  "pitfalls": [
+   "未来の基準時があるのに現在完了・過去完了を選ぶ。",
+   "物が主語なのに能動の will have p.p. にする。"
+  ],
+  "related": [
+   "JI-07",
+   "JI-18",
+   "JI-25"
+  ]
+ },
+ {
+  "id": "JI-25",
+  "unit": "時制",
+  "title": "未来完了進行形",
+  "level": "基礎",
+  "pattern": "will have been -ing（未来の基準時まで続いている動作）",
+  "points": [
+   "未来のある時点まで、ある動作がずっと続いていることを表す。",
+   "by＋未来の時点 / next ～ / when＋現在形 と for＋期間 が一緒に出ることが多い。"
+  ],
+  "examples": [
+   {
+    "en": "By this summer, I will have been playing tennis for ten years.",
+    "ja": "この夏で、テニスを10年続けていることになる。"
+   },
+   {
+    "en": "When the new hall opens, they will have been building it for three years.",
+    "ja": "新しいホールが開くとき、3年間建設し続けたことになる。"
+   }
+  ],
+  "steps": [
+   "未来の基準時と for＋期間 がそろっているか確かめる。",
+   "動作が続いているなら will have been -ing を選ぶ。"
+  ],
+  "pitfalls": [
+   "現在完了進行形や過去完了進行形と取り違える。"
+  ],
+  "related": [
+   "JI-13",
+   "JI-20",
+   "JI-24"
+  ]
+ }
+]

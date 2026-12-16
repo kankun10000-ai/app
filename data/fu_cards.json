@@ -1,0 +1,780 @@
+[
+ {
+  "id": "FU-01",
+  "unit": "不定詞",
+  "title": "to不定詞を目的語にとる動詞",
+  "level": "基礎",
+  "pattern": "S＋V（decide / hope / manage など）＋to V",
+  "points": [
+   "decide / hope / wish / expect / promise / plan / agree / refuse / manage / fail / afford / offer / pretend / hesitate などは目的語に to V をとる。",
+   "これらの動詞は「これから先のこと」を表すものが多い（決める・望む・約束する）。",
+   "to の後ろは必ず動詞の原形。to ～ing にはしない。"
+  ],
+  "examples": [
+   {
+    "en": "Our class decided to plant flowers along the school gate.",
+    "ja": "私たちのクラスは校門沿いに花を植えることに決めた。"
+   },
+   {
+    "en": "The shy boy finally managed to say hello to her.",
+    "ja": "内気な少年はついに何とか彼女にあいさつできた。"
+   }
+  ],
+  "steps": [
+   "空所の前の動詞が to V をとる動詞かどうかを確かめる。",
+   "～ing（動名詞）や to ～ing が選択肢にあっても、動詞の語法で切る。"
+  ],
+  "pitfalls": [
+   "decide ～ing / manage ～ing のように動名詞を選ぶ。",
+   "to の後ろに ～ing や過去形を置く。"
+  ],
+  "related": [
+   "FU-21",
+   "FU-11"
+  ]
+ },
+ {
+  "id": "FU-02",
+  "unit": "不定詞",
+  "title": "疑問詞＋to不定詞",
+  "level": "基礎",
+  "pattern": "how / what / which ＋（名詞）＋to V",
+  "points": [
+   "how to V（～のしかた）、what to V（何を～すべきか）、where to V（どこで～すべきか）、which＋名詞＋to V。",
+   "全体で名詞のかたまりになり、know / tell / ask / learn などの目的語になる。",
+   "疑問詞が to V の目的語になる場合（what to do）と、副詞になる場合（how to get）を区別する。"
+  ],
+  "examples": [
+   {
+    "en": "Nobody told us what to bring to the camp.",
+    "ja": "キャンプに何を持っていけばよいか、だれも教えてくれなかった。"
+   },
+   {
+    "en": "She showed me how to fold a paper crane.",
+    "ja": "彼女は折り鶴の折り方を教えてくれた。"
+   }
+  ],
+  "steps": [
+   "to V の後ろに目的語がそろっているか見る（そろっていれば how / where など副詞の疑問詞）。",
+   "目的語が欠けていれば what / which。"
+  ],
+  "pitfalls": [
+   "目的語がそろっているのに what を選ぶ。"
+  ],
+  "related": [
+   "FU-01"
+  ]
+ },
+ {
+  "id": "FU-03",
+  "unit": "不定詞",
+  "title": "形容詞的用法（名詞＋to V・前置詞の残留）",
+  "level": "基礎",
+  "pattern": "名詞＋to V（＋前置詞）／名詞＋to be p.p.／同格の to V",
+  "points": [
+   "名詞のすぐ後の to V が「～するための・～すべき」と名詞を説明する。",
+   "名詞が前置詞の目的語にあたるときは前置詞を残す：a house to live in（live in a house）、paper to write on。",
+   "名詞が動詞の目的語にあたるときは、to V の後ろに it / them を置かない（重複）。",
+   "名詞が「される側」なら to be p.p.、decision / plan / ability などの後の to V は内容を表す（同格）。"
+  ],
+  "examples": [
+   {
+    "en": "The village had no well to draw water from.",
+    "ja": "その村には水をくむ井戸がなかった。"
+   },
+   {
+    "en": "Her plan to open a bakery finally came true.",
+    "ja": "パン屋を開くという彼女の計画がついに実現した。"
+   }
+  ],
+  "steps": [
+   "名詞を to V の後ろに戻して文を作ってみる（live in a house → 前置詞が必要）。",
+   "戻した位置に目的語がすでにあれば重複なので誤り。",
+   "名詞と動詞が「される」関係なら to be p.p.。"
+  ],
+  "pitfalls": [
+   "前置詞を落とす（a house to live）。",
+   "目的語を重複させる（homework to do it）。",
+   "～ing で名詞を修飾して意味がずれる。"
+  ],
+  "related": [
+   "FU-04",
+   "FU-20"
+  ]
+ },
+ {
+  "id": "FU-04",
+  "unit": "不定詞",
+  "title": "前置詞＋関係代名詞＋to V",
+  "level": "基礎",
+  "pattern": "名詞＋前置詞＋which / whom＋to V",
+  "points": [
+   "a house to live in は a house in which to live とも言える。",
+   "この形では関係代名詞は which（物）/ whom（人）だけ。that や what は使えない。",
+   "前置詞は to V の動詞との結びつき（sit on / write with / depend on）で決まる。"
+  ],
+  "examples": [
+   {
+    "en": "The team needed a coach on whom to rely.",
+    "ja": "チームには頼れるコーチが必要だった。"
+   },
+   {
+    "en": "They looked for a field in which to set up their tents.",
+    "ja": "彼らはテントを張る野原を探した。"
+   }
+  ],
+  "steps": [
+   "to V の動詞とセットになる前置詞を考える。",
+   "前置詞の後ろは which / whom を選ぶ。"
+  ],
+  "pitfalls": [
+   "前置詞の後ろに that を置く。",
+   "動詞に合わない前置詞を選ぶ。"
+  ],
+  "related": [
+   "FU-03"
+  ]
+ },
+ {
+  "id": "FU-05",
+  "unit": "不定詞",
+  "title": "副詞的用法：目的",
+  "level": "基礎",
+  "pattern": "to V／in order to V／so as to V／in order for 人 to V",
+  "points": [
+   "「～するために」は to V、はっきりさせるときは in order to V / so as to V。",
+   "否定の目的「～しないように」は in order not to / so as not to（not は to の直前）。",
+   "目的の行為をする人が主語と違うときは in order for 人 to V。"
+  ],
+  "examples": [
+   {
+    "en": "She set two alarms so as not to oversleep.",
+    "ja": "彼女は寝坊しないように目覚ましを2つかけた。"
+   },
+   {
+    "en": "The guide spoke slowly in order for the tourists to follow her.",
+    "ja": "ガイドは観光客がついてこられるようにゆっくり話した。"
+   }
+  ],
+  "steps": [
+   "「～するために／～しないように」の意味かを確かめる。",
+   "not の位置は to の直前。",
+   "to V の主語が文の主語と違えば for 人。"
+  ],
+  "pitfalls": [
+   "so as to not / not so as to のように not の位置を誤る。",
+   "in order 人 to V（for の脱落）。"
+  ],
+  "related": [
+   "FU-17",
+   "FU-12"
+  ]
+ },
+ {
+  "id": "FU-06",
+  "unit": "不定詞",
+  "title": "副詞的用法：結果",
+  "level": "基礎",
+  "pattern": "grow up to be／live to V／wake up to find／only to V／never to V",
+  "points": [
+   "to V が「その結果～した」を表す。前から順に訳す。",
+   "grow up to be ～（成長して～になる）、live to be 90（90歳まで生きる）、wake up to find ～（目が覚めると～だった）。",
+   "…, only to V（～したが結局…しただけだった：期待外れ）、…, never to V（そして二度と～しなかった）。"
+  ],
+  "examples": [
+   {
+    "en": "The quiet girl grew up to be a famous lawyer.",
+    "ja": "そのおとなしい少女は成長して有名な弁護士になった。"
+   },
+   {
+    "en": "She bought a new umbrella, only to leave it on the bus.",
+    "ja": "彼女は新しい傘を買ったが、結局バスに置き忘れてしまった。"
+   }
+  ],
+  "steps": [
+   "「～するために」と訳すと不自然なら結果用法を疑う。",
+   "期待外れなら only to、二度となかったなら never to。"
+  ],
+  "pitfalls": [
+   "目的の in order to / so as to と取り違える。",
+   "never ～ing / only ～ing のように分詞にする。"
+  ],
+  "related": [
+   "FU-05"
+  ]
+ },
+ {
+  "id": "FU-07",
+  "unit": "不定詞",
+  "title": "副詞的用法：感情の原因",
+  "level": "基礎",
+  "pattern": "be glad / surprised / sorry / disappointed ＋ to V",
+  "points": [
+   "感情を表す形容詞・過去分詞の後の to V は「～して（うれしい・驚いた）」と原因を表す。",
+   "be glad to V は be glad that S V に書きかえられる。",
+   "to の後ろは原形。～ing や to ～ing にしない。"
+  ],
+  "examples": [
+   {
+    "en": "We were delighted to get a letter from our old teacher.",
+    "ja": "昔の先生から手紙をもらって私たちは大喜びした。"
+   },
+   {
+    "en": "I'm sorry to hear that your cat is sick.",
+    "ja": "あなたの猫が病気だと聞いて気の毒に思います。"
+   }
+  ],
+  "steps": [
+   "空所の前が感情の形容詞かを見る。",
+   "後ろに「～して」の原因が続くなら to V。"
+  ],
+  "pitfalls": [
+   "to ～ing や過去形を選ぶ。"
+  ],
+  "related": [
+   "FU-08"
+  ]
+ },
+ {
+  "id": "FU-08",
+  "unit": "不定詞",
+  "title": "副詞的用法：判断の根拠",
+  "level": "基礎",
+  "pattern": "must be ～ to V／What a ～ S is to V!／Who are you to V?",
+  "points": [
+   "to V が「～するなんて」と、話し手がそう判断した根拠を表す。",
+   "He must be clever to solve it.（それを解くなんて頭がいいに違いない）",
+   "What a fool I was to ～!（～するなんて私は何とばかだったか）、Who are you to ～?（～するなんて何様だ）。"
+  ],
+  "examples": [
+   {
+    "en": "She must be very honest to return the lost wallet.",
+    "ja": "落とし物の財布を返すなんて、彼女はとても正直に違いない。"
+   },
+   {
+    "en": "How lucky we were to find a seat on that crowded train!",
+    "ja": "あの混んだ電車で座れたなんて、私たちは何と運がよかったのだろう。"
+   }
+  ],
+  "steps": [
+   "must be / What a ～ などの判断・感嘆の表現の後かを見る。",
+   "「～するなんて」と訳せれば to V。"
+  ],
+  "pitfalls": [
+   "過去形や ～s を入れて文の形を崩す。"
+  ],
+  "related": [
+   "FU-07"
+  ]
+ },
+ {
+  "id": "FU-09",
+  "unit": "不定詞",
+  "title": "副詞的用法：条件",
+  "level": "基礎",
+  "pattern": "To V ～, S would V（～すれば…だろう）",
+  "points": [
+   "文頭の To V が「もし～すれば」という条件を表すことがある。",
+   "主節に would / could が使われ、仮定法の意味になることが多い。"
+  ],
+  "examples": [
+   {
+    "en": "To see her dance, you would think she was a professional.",
+    "ja": "彼女が踊るのを見たら、プロだと思うだろう。"
+   },
+   {
+    "en": "To taste this soup, you would never guess it has no salt.",
+    "ja": "このスープを味わえば、塩が入っていないとは思わないだろう。"
+   }
+  ],
+  "steps": [
+   "主節に would があり、文頭が「～すれば」なら To V。",
+   "命令文や過去分詞で始めると文が成り立たない。"
+  ],
+  "pitfalls": [
+   "文頭に動詞の原形（命令文の形）を置いてしまう。"
+  ],
+  "related": [
+   "FU-06"
+  ]
+ },
+ {
+  "id": "FU-10",
+  "unit": "不定詞",
+  "title": "too ～ to／enough to／so ～ as to",
+  "level": "基礎",
+  "pattern": "too 形 (for 人) to V／形 enough (for 人) to V／so 形 as to V",
+  "points": [
+   "too 形 to V＝「～すぎて…できない」。形容詞・副詞＋enough to V＝「…するほど～」（enough は形容詞の後ろ）。",
+   "文の主語が to V の目的語にあたるときは、to V の後ろに it を置かない（too hot to drink）。",
+   "so 形 as to V＝「…するほど～」。not so 形 as to V＝「…するほど～ではない」。",
+   "so 形 that S V に書きかえると、that 節には目的語 it が必要になる。"
+  ],
+  "examples": [
+   {
+    "en": "The shelf was too high for the child to reach.",
+    "ja": "その棚は高すぎて子どもには届かなかった。"
+   },
+   {
+    "en": "The rope was strong enough to hold two people.",
+    "ja": "そのロープは2人を支えられるほど丈夫だった。"
+   }
+  ],
+  "steps": [
+   "enough の位置（形容詞の後ろ）を確認する。",
+   "主語が to V の目的語なら it を置かない。",
+   "so ～ that 節なら it が要る。"
+  ],
+  "pitfalls": [
+   "enough old のように enough を前に置く。",
+   "too heavy to lift it（目的語の重複）。",
+   "not の位置を enough の前に置く。"
+  ],
+  "related": [
+   "FU-12",
+   "FU-20"
+  ]
+ },
+ {
+  "id": "FU-11",
+  "unit": "不定詞",
+  "title": "be＋形容詞＋to V",
+  "level": "基礎",
+  "pattern": "be able / likely / sure / willing / ready ＋ to V",
+  "points": [
+   "be able to V（～できる）、be likely to V（～しそうだ）、be sure to V（きっと～する／必ず～しなさい）。",
+   "これらの形容詞の後は to＋原形。～ing や to ～ing にしない。"
+  ],
+  "examples": [
+   {
+    "en": "This new robot is able to climb stairs.",
+    "ja": "この新しいロボットは階段を上ることができる。"
+   },
+   {
+    "en": "It is likely to snow tonight, so be sure to wear a warm coat.",
+    "ja": "今夜は雪が降りそうだから、必ず暖かいコートを着なさい。"
+   }
+  ],
+  "steps": [
+   "空所の前が able / likely / sure かを確かめる。",
+   "後ろは to＋原形。"
+  ],
+  "pitfalls": [
+   "to ～ing を選ぶ。",
+   "be able の後に原形をそのまま置く。"
+  ],
+  "related": [
+   "FU-01"
+  ]
+ },
+ {
+  "id": "FU-12",
+  "unit": "不定詞",
+  "title": "不定詞の意味上の主語（for / of）",
+  "level": "基礎",
+  "pattern": "It is 形 for 人 to V／It is 形 of 人 to V",
+  "points": [
+   "to V の動作をする人は for 人 で示す：It is hard for children to ～。",
+   "kind / careless / wise / foolish / brave / rude / generous など「人の性質」を表す形容詞のときは of 人。",
+   "of 人 のときは「人＝形容詞」が成り立つ（You are kind.）。",
+   "There is 構文を不定詞にすると for there to be ～。"
+  ],
+  "examples": [
+   {
+    "en": "It is important for everyone to wash their hands often.",
+    "ja": "だれにとっても手をよく洗うことが大切だ。"
+   },
+   {
+    "en": "It was thoughtful of you to bring an umbrella for me.",
+    "ja": "私に傘を持ってきてくれるなんて、あなたは思いやりがある。"
+   }
+  ],
+  "steps": [
+   "形容詞が人の性質を表すか考える。",
+   "「人 is 形容詞」と言えれば of、言えなければ for。"
+  ],
+  "pitfalls": [
+   "kind / careless に for を使う。",
+   "difficult / necessary に of を使う。"
+  ],
+  "related": [
+   "FU-10",
+   "FU-05"
+  ]
+ },
+ {
+  "id": "FU-13",
+  "unit": "不定詞",
+  "title": "完了不定詞 to have p.p.",
+  "level": "基礎",
+  "pattern": "S seem / is said / is thought to have p.p.",
+  "points": [
+   "to have p.p. は、述語動詞の時より前のことを表す。",
+   "He seems to have been rich.＝It seems that he was rich.（今「昔～だったようだ」と思う）",
+   "be said / be believed / appear なども同じ。受け身なら to have been p.p.。",
+   "intended / meant / was to have p.p. は「～するつもりだったが実現しなかった」。"
+  ],
+  "examples": [
+   {
+    "en": "The bridge is thought to have been built by the Romans.",
+    "ja": "その橋はローマ人によって造られたと考えられている。"
+   },
+   {
+    "en": "Grandma appears to have forgotten her glasses again.",
+    "ja": "おばあちゃんはまためがねを忘れたらしい。"
+   }
+  ],
+  "steps": [
+   "yesterday / when he was young など過去の語句があるか見る。",
+   "述語動詞（seem など）が現在で、内容が過去なら to have p.p.。",
+   "「される」ことなら to have been p.p.。"
+  ],
+  "pitfalls": [
+   "過去のことなのに to be / to V を選ぶ。",
+   "受け身の been を落とす（to have destroyed）。"
+  ],
+  "related": [
+   "FU-14"
+  ]
+ },
+ {
+  "id": "FU-14",
+  "unit": "不定詞",
+  "title": "seem / happen to V と It ～ that 構文",
+  "level": "標準",
+  "pattern": "S happen to V ⇔ It (so) happens that S V",
+  "points": [
+   "happen to V＝「たまたま～する」。It so happened that S V と書きかえられる。",
+   "seem to V も It seems that S V と書きかえられる。",
+   "It ～ that 構文では that の後に S V が完全にそろう。"
+  ],
+  "examples": [
+   {
+    "en": "I happened to sit next to a famous actor on the plane.",
+    "ja": "飛行機でたまたま有名な俳優の隣に座った。"
+   },
+   {
+    "en": "It so happened that the store was closed that day.",
+    "ja": "たまたまその日は店が閉まっていた。"
+   }
+  ],
+  "steps": [
+   "happen の後に to V が来るか、It ～ that S V の形か見る。",
+   "that 節の中が完全な文なら接続詞 that。"
+  ],
+  "pitfalls": [
+   "that の代わりに what / which を選ぶ。",
+   "happen の後に原形や ～ing を置く。"
+  ],
+  "related": [
+   "FU-13"
+  ]
+ },
+ {
+  "id": "FU-15",
+  "unit": "不定詞",
+  "title": "使役動詞＋O＋原形／p.p.／to V",
+  "level": "標準",
+  "pattern": "make / have / let＋O＋原形、have / get / make＋O＋p.p.、get＋O＋to V、be made to V",
+  "points": [
+   "make（無理に～させる）/ have（～してもらう）/ let（～させてやる）＋O＋動詞の原形。",
+   "O が「される」側なら have / get / make＋O＋p.p.：have my bike repaired。",
+   "get は get＋O＋to V（～してもらう）。to が必要。",
+   "make の受け身は be made to V（to が復活する）。"
+  ],
+  "examples": [
+   {
+    "en": "Our coach made us practice serves for an hour.",
+    "ja": "コーチは私たちにサーブを1時間練習させた。"
+   },
+   {
+    "en": "I had my old watch fixed at the shop.",
+    "ja": "古い腕時計を店で直してもらった。"
+   }
+  ],
+  "steps": [
+   "使役動詞の種類を見る（make / have / let は原形、get は to V）。",
+   "O と後ろの動詞が「する」か「される」か考える。",
+   "受け身 be made の後は to V。"
+  ],
+  "pitfalls": [
+   "make / let＋O＋to V。",
+   "get＋O＋原形。",
+   "be made＋原形（to の脱落）。"
+  ],
+  "related": [
+   "FU-16"
+  ]
+ },
+ {
+  "id": "FU-16",
+  "unit": "不定詞",
+  "title": "知覚動詞＋O＋原形／分詞",
+  "level": "標準",
+  "pattern": "see / hear / feel / watch / notice＋O＋原形・～ing・p.p.",
+  "points": [
+   "知覚動詞＋O＋原形（～するのを見る・聞く）。to V にはしない。",
+   "O が「される」側なら p.p.：hear my name called。",
+   "受け身になると to V が必要：He was seen to enter the room.",
+   "hear it said that ～（～と言われるのを聞く）。"
+  ],
+  "examples": [
+   {
+    "en": "We watched the children build a sandcastle.",
+    "ja": "子どもたちが砂の城を作るのを私たちは見ていた。"
+   },
+   {
+    "en": "She heard the door locked behind her.",
+    "ja": "彼女は背後でドアにかぎがかけられる音を聞いた。"
+   }
+  ],
+  "steps": [
+   "知覚動詞かを確認し、O と動詞の関係（する／される）を見る。",
+   "受け身（be seen / be heard）の後は to V。"
+  ],
+  "pitfalls": [
+   "see＋O＋to V。",
+   "O が「される」側なのに原形を選ぶ。",
+   "be seen の後に原形を置く。"
+  ],
+  "related": [
+   "FU-15"
+  ]
+ },
+ {
+  "id": "FU-17",
+  "unit": "不定詞",
+  "title": "不定詞の否定・代不定詞",
+  "level": "基礎",
+  "pattern": "not / never＋to V／動詞＋to（代不定詞）",
+  "points": [
+   "不定詞の否定は not / never を to の直前に置く：tell 人 not to V。",
+   "前に出た動詞のくり返しを避けて to だけを残す（代不定詞）：I told him not to.",
+   "to の後ろに don't を置いたり、not を動詞の後ろに回したりしない。"
+  ],
+  "examples": [
+   {
+    "en": "Mom reminded me not to leave the gas on.",
+    "ja": "母はガスをつけっぱなしにしないよう私に念を押した。"
+   },
+   {
+    "en": "I wanted to stay longer, but my parents told me not to.",
+    "ja": "もっといたかったが、両親にだめだと言われた。"
+   }
+  ],
+  "steps": [
+   "否定語の位置は to の直前。",
+   "後ろの動詞が省略されているなら to を残す。"
+  ],
+  "pitfalls": [
+   "to don't V / to V not の語順。",
+   "代不定詞で to を落とす（told me not）。"
+  ],
+  "related": [
+   "FU-05",
+   "FU-10"
+  ]
+ },
+ {
+  "id": "FU-18",
+  "unit": "不定詞",
+  "title": "独立不定詞",
+  "level": "標準",
+  "pattern": "to tell the truth／to make matters worse／so to speak／to say nothing of ～／to put it mildly",
+  "points": [
+   "文全体を修飾する決まり文句で、形を変えずに覚える。",
+   "to tell the truth（実を言うと）、to make matters worse（さらに悪いことに）、so to speak（いわば）。",
+   "to say nothing of ～（～は言うまでもなく）、to put it mildly（控えめに言っても）、to do 人 justice（公平に言えば）。"
+  ],
+  "examples": [
+   {
+    "en": "To make matters worse, the bus driver took the wrong road.",
+    "ja": "さらに悪いことに、バスの運転手は道をまちがえた。"
+   },
+   {
+    "en": "He is, so to speak, the brain of our team.",
+    "ja": "彼はいわば私たちのチームの頭脳だ。"
+   }
+  ],
+  "steps": [
+   "文頭や挿入句の位置で、文全体に意味を添えているか見る。",
+   "決まった語順・語形そのままか確かめる。"
+  ],
+  "pitfalls": [
+   "worse を worst / bad にする。",
+   "so to speak を so as to speak にする。"
+  ],
+  "related": [
+   "FU-22"
+  ]
+ },
+ {
+  "id": "FU-19",
+  "unit": "不定詞",
+  "title": "be to 構文",
+  "level": "標準",
+  "pattern": "be to V（予定・意図・可能・義務・運命）",
+  "points": [
+   "be to V は文脈で意味が変わる：予定（～することになっている）、意図（if 節で「～したいなら」）、可能（否定・受け身で「～できる」）。",
+   "可能の意味は be to be p.p. の形が多い：was nowhere to be seen（どこにも見当たらなかった）。",
+   "is not to be had＝手に入らない。"
+  ],
+  "examples": [
+   {
+    "en": "The new museum is to open next spring.",
+    "ja": "新しい博物館は来春開館する予定だ。"
+   },
+   {
+    "en": "If you are to pass the test, you must start studying now.",
+    "ja": "試験に受かりたいなら、今すぐ勉強を始めなければならない。"
+   }
+  ],
+  "steps": [
+   "be 動詞の直後に to V が来ているか見る。",
+   "否定語や受け身（to be p.p.）があれば可能の意味。"
+  ],
+  "pitfalls": [
+   "to を落とす、または going / about にする。",
+   "be to be p.p. の be を落とす。"
+  ],
+  "related": [
+   "FU-22"
+  ]
+ },
+ {
+  "id": "FU-20",
+  "unit": "不定詞",
+  "title": "難易形容詞構文",
+  "level": "応用",
+  "pattern": "S is easy / hard / dangerous to V（＋前置詞）",
+  "points": [
+   "S is easy to V では、主語 S が to V の意味上の目的語になる（This book is easy to read.）。",
+   "主語が前置詞の目的語なら前置詞を残す：He is easy to talk to.／This pool is safe to swim in.",
+   "to V の後ろに主語を指す it / him を重ねない。"
+  ],
+  "examples": [
+   {
+    "en": "This old map is hard to understand.",
+    "ja": "この古い地図は理解しにくい。"
+   },
+   {
+    "en": "The new teacher is easy to get along with.",
+    "ja": "新しい先生は付き合いやすい。"
+   }
+  ],
+  "steps": [
+   "主語を to V の後ろに戻してみる（talk to him → to を残す）。",
+   "戻した位置にすでに代名詞があれば重複で誤り。"
+  ],
+  "pitfalls": [
+   "easy to talk（前置詞の脱落）。",
+   "easy to talk to him（主語の重複）。"
+  ],
+  "related": [
+   "FU-03",
+   "FU-10"
+  ]
+ },
+ {
+  "id": "FU-21",
+  "unit": "不定詞",
+  "title": "come / learn to V（～するようになる）",
+  "level": "基礎",
+  "pattern": "come / learn / get to V",
+  "points": [
+   "「～するようになる」は come to V（自然とそうなる）、learn to V（努力・経験でできるようになる）。",
+   "become to V とは言わない。become の後は名詞・形容詞。",
+   "come to know / like / understand / realize のように状態・認識の動詞と結びつきやすい。"
+  ],
+  "examples": [
+   {
+    "en": "After the trip, I came to love the sea.",
+    "ja": "旅行の後、私は海が大好きになった。"
+   },
+   {
+    "en": "The puppy soon learned to sit on command.",
+    "ja": "子犬はすぐに命令でおすわりができるようになった。"
+   }
+  ],
+  "steps": [
+   "「～するようになる」の意味か確かめる。",
+   "動詞が become なら誤り、come / learn を選ぶ。"
+  ],
+  "pitfalls": [
+   "become to V。",
+   "come ～ing / learn ～ing。"
+  ],
+  "related": [
+   "FU-01"
+  ]
+ },
+ {
+  "id": "FU-22",
+  "unit": "不定詞",
+  "title": "to不定詞を含む慣用表現",
+  "level": "基礎",
+  "pattern": "never fail to／have no choice but to／know better than to／be about to／as if to／leave nothing to be desired",
+  "points": [
+   "never fail to V（必ず～する）、have no choice (alternative) but to V（～するしかない）。",
+   "know better than to V（～するほどばかではない）、be about to V（まさに～しようとしている）。",
+   "as if to V（まるで～するかのように）、leave nothing to be desired（申し分ない）、have only to V（～しさえすればよい）。"
+  ],
+  "examples": [
+   {
+    "en": "My uncle never fails to bring us sweets when he visits.",
+    "ja": "おじは訪ねてくるとき必ずお菓子を持ってきてくれる。"
+   },
+   {
+    "en": "The train was about to leave when we reached the platform.",
+    "ja": "私たちがホームに着いたとき、電車はまさに発車しようとしていた。"
+   }
+  ],
+  "steps": [
+   "決まった語の組み合わせ（no choice but / better than / about）を探す。",
+   "前置詞・接続詞の部分を入れかえた誤答を切る。"
+  ],
+  "pitfalls": [
+   "no choice than to のように but を than にする。",
+   "know better as to など than を落とす。"
+  ],
+  "related": [
+   "FU-23",
+   "FU-18"
+  ]
+ },
+ {
+  "id": "FU-23",
+  "unit": "不定詞",
+  "title": "原形を用いる慣用表現",
+  "level": "基礎",
+  "pattern": "had better (not) V／cannot but V／cannot choose but V／do nothing but V（cf. cannot help ～ing）",
+  "points": [
+   "had better＋原形（～したほうがよい）。否定は had better not＋原形。",
+   "cannot but V／cannot choose but V＝「～せずにはいられない」。but の後は原形。",
+   "do nothing but V（～してばかりいる）。All S did was (to) V も同じ考え方。",
+   "cannot help ～ing は動名詞。cannot help but V は口語の混合形。"
+  ],
+  "examples": [
+   {
+    "en": "You had better not stay up too late before the exam.",
+    "ja": "試験の前はあまり夜ふかししないほうがよい。"
+   },
+   {
+    "en": "The baby did nothing but cry all night.",
+    "ja": "赤ちゃんは一晩中泣いてばかりいた。"
+   }
+  ],
+  "steps": [
+   "had better / but の後は原形。",
+   "help の直後なら ～ing。",
+   "had better の否定は better の後ろに not。"
+  ],
+  "pitfalls": [
+   "had better to V／had not better。",
+   "cannot help laugh（help の後の原形）。"
+  ],
+  "related": [
+   "FU-22"
+  ]
+ }
+]

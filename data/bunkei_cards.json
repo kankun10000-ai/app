@@ -1,0 +1,1060 @@
+[
+ {
+  "id": "BUN-01",
+  "unit": "文型",
+  "title": "文の要素：S・V・O・C と M",
+  "level": "基礎",
+  "pattern": "S＝主語　V＝動詞　O＝目的語　C＝補語　M＝修飾語（文型には数えない）",
+  "points": [
+   "文型は S・V・O・C の4つだけで決まる。M（修飾語）はいくら付いても文型に関係しない。",
+   "前置詞＋名詞（at the station, for an hour など）は必ず M。前置詞の後ろの名詞は O にならない。",
+   "副詞（yesterday, very, here など）も M。",
+   "O は「～を・～に」にあたる名詞、C は主語や O が「何であるか・どんな状態か」を説明する語。"
+  ],
+  "examples": [
+   {
+    "parts": [
+     [
+      "My brother",
+      "S"
+     ],
+     [
+      "runs",
+      "V"
+     ],
+     [
+      "in the park",
+      "M"
+     ],
+     [
+      "every morning",
+      "M"
+     ]
+    ],
+    "ja": "兄は毎朝公園で走る。"
+   },
+   {
+    "parts": [
+     [
+      "Ken",
+      "S"
+     ],
+     [
+      "waited",
+      "V"
+     ],
+     [
+      "for his friend",
+      "M"
+     ],
+     [
+      "at the gate",
+      "M"
+     ]
+    ],
+    "ja": "ケンは門のところで友だちを待った。"
+   }
+  ],
+  "steps": [
+   "動詞（V）を見つける",
+   "V の前の主語（S）を見つける",
+   "前置詞＋名詞・副詞を M としてカッコでくくる",
+   "残った語が O か C か、何もないかを見る"
+  ],
+  "pitfalls": [
+   "wait for ～ の「～」を O と考えてしまう → for があるので M。",
+   "文が長いと文型も複雑だと思い込む → M を消せば短い文になる。"
+  ],
+  "related": [
+   "BUN-02",
+   "BUN-06"
+  ]
+ },
+ {
+  "id": "BUN-02",
+  "unit": "文型",
+  "title": "第1文型 SV（There is 構文・倒置も）",
+  "level": "基礎",
+  "pattern": "S＋V（＋M）",
+  "points": [
+   "O も C もとらない動詞（自動詞）の文。go, come, live, arrive, happen, rise など。",
+   "There is/are＋S は第1文型。There は主語ではなく、be の後ろの名詞が S。",
+   "There live(s)／There remain(s) のように be 以外の動詞でも同じ。",
+   "Here comes the bus. / There goes the train. のような倒置も第1文型（S は文末の名詞）。"
+  ],
+  "examples": [
+   {
+    "parts": [
+     [
+      "The sun",
+      "S"
+     ],
+     [
+      "rises",
+      "V"
+     ],
+     [
+      "in the east",
+      "M"
+     ]
+    ],
+    "ja": "太陽は東から昇る。"
+   },
+   {
+    "parts": [
+     [
+      "There",
+      "－"
+     ],
+     [
+      "are",
+      "V"
+     ],
+     [
+      "three cats",
+      "S"
+     ],
+     [
+      "under the bench",
+      "M"
+     ]
+    ],
+    "ja": "ベンチの下に猫が3匹いる。"
+   },
+   {
+    "parts": [
+     [
+      "Here",
+      "M"
+     ],
+     [
+      "comes",
+      "V"
+     ],
+     [
+      "our teacher",
+      "S"
+     ]
+    ],
+    "ja": "ほら、先生が来た。"
+   }
+  ],
+  "steps": [
+   "V の後ろが M（前置詞句・副詞）だけなら第1文型",
+   "There＋be／Here＋come などで始まる文は、V の後ろの名詞を S と考える"
+  ],
+  "pitfalls": [
+   "There を S とみて「S＋V＋C」と考える → There はただの合図。",
+   "talk about, listen to などの「～」を O と考える。"
+  ],
+  "related": [
+   "BUN-01",
+   "BUN-03"
+  ]
+ },
+ {
+  "id": "BUN-03",
+  "unit": "文型",
+  "title": "第2文型 S＋be＋C",
+  "level": "基礎",
+  "pattern": "S＋be動詞＋C（名詞・形容詞）　S＝C",
+  "points": [
+   "be の後ろの名詞・形容詞は C。「S＝C」の関係が成り立つ。",
+   "疑問文（Are you ready?）や命令文（Be quiet.）でも同じ。",
+   "be の後ろが前置詞句だけ（He is in the kitchen.）なら第1文型。",
+   "不定詞・動名詞が S や C になることもある（My dream is to travel abroad.）。"
+  ],
+  "examples": [
+   {
+    "parts": [
+     [
+      "Her uncle",
+      "S"
+     ],
+     [
+      "is",
+      "V"
+     ],
+     [
+      "a pilot",
+      "C"
+     ]
+    ],
+    "ja": "彼女のおじはパイロットだ。"
+   },
+   {
+    "parts": [
+     [
+      "My hobby",
+      "S"
+     ],
+     [
+      "is",
+      "V"
+     ],
+     [
+      "collecting stamps",
+      "C"
+     ]
+    ],
+    "ja": "私の趣味は切手集めだ。"
+   }
+  ],
+  "steps": [
+   "be の後ろに名詞・形容詞があるか",
+   "S＝その語 の関係になるか → なれば第2文型"
+  ],
+  "pitfalls": [
+   "be＋～ing をいつも進行形だと思う → 「趣味は集めること」のように S＝C なら第2文型の C。",
+   "be＋場所（in the room）を C と考える → 場所の前置詞句は M。"
+  ],
+  "related": [
+   "BUN-04",
+   "BUN-05"
+  ]
+ },
+ {
+  "id": "BUN-04",
+  "unit": "文型",
+  "title": "第2文型 look/sound/taste＋形容詞",
+  "level": "基礎",
+  "pattern": "S＋look / seem / sound / smell / taste / feel＋形容詞（C）",
+  "points": [
+   "「～に見える・～に聞こえる・～の味がする」の動詞は後ろに形容詞の C をとる。",
+   "S＝C の関係（This soup tastes salty. → スープ＝しょっぱい）。",
+   "後ろは副詞ではなく形容詞（× sounds wonderfully）。"
+  ],
+  "examples": [
+   {
+    "parts": [
+     [
+      "This blanket",
+      "S"
+     ],
+     [
+      "feels",
+      "V"
+     ],
+     [
+      "soft",
+      "C"
+     ]
+    ],
+    "ja": "この毛布は手触りがやわらかい。"
+   },
+   {
+    "parts": [
+     [
+      "Your idea",
+      "S"
+     ],
+     [
+      "sounds",
+      "V"
+     ],
+     [
+      "interesting",
+      "C"
+     ]
+    ],
+    "ja": "君の考えはおもしろそうだ。"
+   }
+  ],
+  "steps": [
+   "知覚・様子の動詞の後ろに形容詞1語 → 第2文型"
+  ],
+  "pitfalls": [
+   "形容詞を O と考えて第3文型にする → 形容詞は O になれない。",
+   "look at ～（～を見る）と混同する → look at は第1文型＋M。"
+  ],
+  "related": [
+   "BUN-03"
+  ]
+ },
+ {
+  "id": "BUN-05",
+  "unit": "文型",
+  "title": "第2文型 become/get/turn/remain＋C",
+  "level": "標準",
+  "pattern": "S＋become / get / grow / turn / come / fall / go＋C（変化）　S＋remain / keep / stay＋C（状態の継続）",
+  "points": [
+   "「～になる」「～のままである」の動詞は C をとる。",
+   "come true（実現する）、fall asleep（眠り込む）、go bad（腐る）、remain silent（黙ったままでいる）。",
+   "同じ動詞でも意味によって文型が変わる：grow＋形容詞（～になる）は第2、grow＋作物（～を育てる）は第3。"
+  ],
+  "examples": [
+   {
+    "parts": [
+     [
+      "The leaves",
+      "S"
+     ],
+     [
+      "turned",
+      "V"
+     ],
+     [
+      "yellow",
+      "C"
+     ]
+    ],
+    "ja": "葉が黄色くなった。"
+   },
+   {
+    "parts": [
+     [
+      "The milk",
+      "S"
+     ],
+     [
+      "went",
+      "V"
+     ],
+     [
+      "bad",
+      "C"
+     ],
+     [
+      "in the heat",
+      "M"
+     ]
+    ],
+    "ja": "牛乳が暑さで腐った。"
+   },
+   {
+    "parts": [
+     [
+      "They",
+      "S"
+     ],
+     [
+      "remained",
+      "V"
+     ],
+     [
+      "silent",
+      "C"
+     ],
+     [
+      "during the meeting",
+      "M"
+     ]
+    ],
+    "ja": "彼らは会議中ずっと黙っていた。"
+   }
+  ],
+  "steps": [
+   "V の後ろの語が S の状態を表すか（S＝その語）",
+   "「～を」と訳せるなら O（第3文型）"
+  ],
+  "pitfalls": [
+   "grow tomatoes（トマトを育てる）も第2文型だと思う → tomatoes は S と＝にならないので O。",
+   "remain seated を受動態と考える → seated は C の分詞。"
+  ],
+  "related": [
+   "BUN-03",
+   "BUN-06"
+  ]
+ },
+ {
+  "id": "BUN-06",
+  "unit": "文型",
+  "title": "第3文型 SVO（前置詞のいらない他動詞）",
+  "level": "基礎",
+  "pattern": "S＋V＋O（名詞）　S≠O",
+  "points": [
+   "「～を・～に」にあたる名詞 O を1つとる文。",
+   "O は S と別のもの（S≠O）。",
+   "marry, discuss, enter, reach, approach, leave（～を出発する）は前置詞なしで O をとる（× marry with, × discuss about）。",
+   "命令文・疑問文でも、O が1つなら第3文型。"
+  ],
+  "examples": [
+   {
+    "parts": [
+     [
+      "We",
+      "S"
+     ],
+     [
+      "discussed",
+      "V"
+     ],
+     [
+      "the plan",
+      "O"
+     ],
+     [
+      "after lunch",
+      "M"
+     ]
+    ],
+    "ja": "私たちは昼食後にその計画について話し合った。"
+   },
+   {
+    "parts": [
+     [
+      "She",
+      "S"
+     ],
+     [
+      "left",
+      "V"
+     ],
+     [
+      "Osaka",
+      "O"
+     ],
+     [
+      "at noon",
+      "M"
+     ]
+    ],
+    "ja": "彼女は正午に大阪を出発した。"
+   }
+  ],
+  "steps": [
+   "V の直後の名詞が「～を」と訳せ、S と＝にならない → O"
+  ],
+  "pitfalls": [
+   "leave for Osaka（大阪へ向けて出発する）は第1文型、leave Osaka（大阪を出発する）は第3文型。",
+   "discuss about のように前置詞を入れてしまう。"
+  ],
+  "related": [
+   "BUN-02",
+   "BUN-07"
+  ]
+ },
+ {
+  "id": "BUN-07",
+  "unit": "文型",
+  "title": "第3文型 O が不定詞・動名詞・節",
+  "level": "応用",
+  "pattern": "S＋V＋to do ／ ～ing ／ that節 ／ 疑問詞＋to do",
+  "points": [
+   "O は名詞だけでなく、名詞のはたらきをする語句でもよい。",
+   "decide / hope / want / manage / fail＋to do、enjoy / finish / mind / give up＋～ing。",
+   "think / know / say＋that節、know＋what to do（疑問詞＋to do）。",
+   "どれも「～することを・～ということを」と訳せる → O。"
+  ],
+  "examples": [
+   {
+    "parts": [
+     [
+      "He",
+      "S"
+     ],
+     [
+      "decided",
+      "V"
+     ],
+     [
+      "to study abroad",
+      "O"
+     ]
+    ],
+    "ja": "彼は留学することに決めた。"
+   },
+   {
+    "parts": [
+     [
+      "I",
+      "S"
+     ],
+     [
+      "think",
+      "V"
+     ],
+     [
+      "that she is right",
+      "O"
+     ]
+    ],
+    "ja": "私は彼女が正しいと思う。"
+   },
+   {
+    "parts": [
+     [
+      "They",
+      "S"
+     ],
+     [
+      "finished",
+      "V"
+     ],
+     [
+      "cleaning the room",
+      "O"
+     ]
+    ],
+    "ja": "彼らは部屋の掃除を終えた。"
+   }
+  ],
+  "steps": [
+   "V の後ろの to do／～ing／節を「～すること（を）」と訳せるか",
+   "S＝その語句 にはならない → O（第3文型）"
+  ],
+  "pitfalls": [
+   "be＋～ing の進行形と、finish＋～ing（O）を混同する。",
+   "to do を見ると何でも M（目的「～するために」）だと思う。"
+  ],
+  "related": [
+   "BUN-06",
+   "BUN-03"
+  ]
+ },
+ {
+  "id": "BUN-08",
+  "unit": "文型",
+  "title": "第4文型 SVOO（人に物を）",
+  "level": "基礎",
+  "pattern": "S＋V＋O₁（人に）＋O₂（物を）　O₁≠O₂",
+  "points": [
+   "give, send, show, teach, tell, lend, buy, make, cook, find など「人に物を～する」動詞。",
+   "O₁（人）と O₂（物）は別のもの（O₁≠O₂）。",
+   "第3文型への書き換え：give / send / show / teach / tell / lend → to 人、buy / make / cook / find / get → for 人。",
+   "書き換えて「物＋to/for 人」になれば第3文型（to/for 人 は M）。",
+   "ask 人 a question、do 人 a favor、save 人 time なども第4文型。"
+  ],
+  "examples": [
+   {
+    "parts": [
+     [
+      "My aunt",
+      "S"
+     ],
+     [
+      "sent",
+      "V"
+     ],
+     [
+      "me",
+      "O1"
+     ],
+     [
+      "a birthday card",
+      "O2"
+     ]
+    ],
+    "ja": "おばが私に誕生日カードを送ってくれた。"
+   },
+   {
+    "parts": [
+     [
+      "My aunt",
+      "S"
+     ],
+     [
+      "sent",
+      "V"
+     ],
+     [
+      "a birthday card",
+      "O"
+     ],
+     [
+      "to me",
+      "M"
+     ]
+    ],
+    "ja": "おばが私に誕生日カードを送ってくれた。（to me を使った第3文型の形）"
+   }
+  ],
+  "steps": [
+   "V の後ろに名詞が2つ並ぶ",
+   "1つめ＝2つめ にならない（人≠物）→ 第4文型"
+  ],
+  "pitfalls": [
+   "名詞が2つあるので第5文型と考える → me＝a card ではないので第4。",
+   "to 人／for 人 の形も第4文型だと思う → 前置詞句は M なので第3。"
+  ],
+  "related": [
+   "BUN-09",
+   "BUN-11"
+  ]
+ },
+ {
+  "id": "BUN-09",
+  "unit": "文型",
+  "title": "第4文型 V＋人＋疑問詞 to do／節／promise 人 to do",
+  "level": "標準",
+  "pattern": "S＋tell / ask / show / teach＋人＋疑問詞＋to do（wh節・that節）　S＋promise＋人＋to do",
+  "points": [
+   "「人に（何を）～か教える」の形は、O₂ が名詞の代わりに疑問詞＋to do や節になった第4文型。",
+   "ask 人 where ～ / tell 人 that ～ も第4文型。",
+   "promise 人 to do は「人に～すると約束する」。to do するのは S なので第4文型として扱う。",
+   "tell 人 to do（人に～するよう言う）は第5文型（BUN-12）。to do するのが O の人かどうかで区別する。"
+  ],
+  "examples": [
+   {
+    "parts": [
+     [
+      "Please",
+      "M"
+     ],
+     [
+      "show",
+      "V"
+     ],
+     [
+      "me",
+      "O1"
+     ],
+     [
+      "how to use this camera",
+      "O2"
+     ]
+    ],
+    "ja": "このカメラの使い方を教えてください。"
+   },
+   {
+    "parts": [
+     [
+      "She",
+      "S"
+     ],
+     [
+      "promised",
+      "V"
+     ],
+     [
+      "her mother",
+      "O1"
+     ],
+     [
+      "to come home early",
+      "O2"
+     ]
+    ],
+    "ja": "彼女は母親に早く帰ると約束した。"
+   }
+  ],
+  "steps": [
+   "V＋人＋疑問詞（how / what / where）→ 第4文型",
+   "V＋人＋to do のとき、to do するのが「人」なら第5、「S」なら第4（promise）"
+  ],
+  "pitfalls": [
+   "tell 人 how to do と tell 人 to do を同じ文型だと思う。",
+   "promise 人 to do を第5文型と考える。"
+  ],
+  "related": [
+   "BUN-08",
+   "BUN-12"
+  ]
+ },
+ {
+  "id": "BUN-10",
+  "unit": "文型",
+  "title": "第5文型 SVOC（O＝C）",
+  "level": "基礎",
+  "pattern": "S＋call / name / elect / make / keep / leave / find＋O＋C（名詞・形容詞）　O＝C",
+  "points": [
+   "C は O を説明する。「O が C である（になる）」と言える。",
+   "call O C（O を C と呼ぶ）、name O C（名づける）、elect O C（選ぶ）、make O C（O を C にする）、keep / leave O C（O を C のままにする）、find O C（O が C だとわかる）。"
+  ],
+  "examples": [
+   {
+    "parts": [
+     [
+      "We",
+      "S"
+     ],
+     [
+      "call",
+      "V"
+     ],
+     [
+      "the dog",
+      "O"
+     ],
+     [
+      "Choco",
+      "C"
+     ]
+    ],
+    "ja": "私たちはその犬をチョコと呼ぶ。"
+   },
+   {
+    "parts": [
+     [
+      "The news",
+      "S"
+     ],
+     [
+      "made",
+      "V"
+     ],
+     [
+      "everyone",
+      "O"
+     ],
+     [
+      "happy",
+      "C"
+     ]
+    ],
+    "ja": "その知らせはみんなを幸せにした。"
+   },
+   {
+    "parts": [
+     [
+      "Keep",
+      "V"
+     ],
+     [
+      "the window",
+      "O"
+     ],
+     [
+      "open",
+      "C"
+     ]
+    ],
+    "ja": "窓を開けたままにしておいて。"
+   }
+  ],
+  "steps": [
+   "V の後ろに 名詞＋名詞／名詞＋形容詞",
+   "「O は C だ」と言えれば第5文型"
+  ],
+  "pitfalls": [
+   "名詞が2つ並ぶと第4文型だと思う → O＝C なら第5。",
+   "命令文では S が省略されている（Keep the window open. も第5文型）。"
+  ],
+  "related": [
+   "BUN-11",
+   "BUN-12"
+  ]
+ },
+ {
+  "id": "BUN-11",
+  "unit": "文型",
+  "title": "第4か第5か：make / find / call / leave / get",
+  "level": "基礎",
+  "pattern": "V＋A＋B　A≠B → 第4文型（Aに Bを）　A＝B → 第5文型（AをBに）",
+  "points": [
+   "同じ動詞が第4文型にも第5文型にもなる。決め手は V の後ろの2語 A・B の関係。",
+   "make：make me a sandwich（私にサンドイッチを作る＝第4）／make me angry（私を怒らせる＝第5）。",
+   "find：find him a seat（彼に席を見つけてやる＝第4）／find him kind（彼が親切だとわかる＝第5）。",
+   "call：call me a taxi（私にタクシーを呼ぶ＝第4）／call me Ken（私をケンと呼ぶ＝第5）。",
+   "leave：leave him a message（彼に伝言を残す＝第4）／leave him alone（彼をそっとしておく＝第5）。",
+   "get：get me a drink（私に飲み物を持ってくる＝第4）／get him angry（彼を怒らせる＝第5）。",
+   "She will make him a good wife.（彼女は彼にとってよい妻になるだろう）は、よい妻になるのは S（She）で、him≠a good wife。この教材では第4文型として扱う。"
+  ],
+  "examples": [
+   {
+    "parts": [
+     [
+      "She",
+      "S"
+     ],
+     [
+      "found",
+      "V"
+     ],
+     [
+      "me",
+      "O1"
+     ],
+     [
+      "a good seat",
+      "O2"
+     ]
+    ],
+    "ja": "彼女は私によい席を見つけてくれた。"
+   },
+   {
+    "parts": [
+     [
+      "She",
+      "S"
+     ],
+     [
+      "found",
+      "V"
+     ],
+     [
+      "the movie",
+      "O"
+     ],
+     [
+      "boring",
+      "C"
+     ]
+    ],
+    "ja": "彼女はその映画を退屈だと思った。"
+   }
+  ],
+  "steps": [
+   "V の後ろの2語 A・B を取り出す",
+   "「A は B だ」が成り立つか → 成り立てば第5、成り立たなければ第4"
+  ],
+  "pitfalls": [
+   "動詞だけを見て文型を決める → 必ず A と B の関係を見る。"
+  ],
+  "related": [
+   "BUN-08",
+   "BUN-10"
+  ]
+ },
+ {
+  "id": "BUN-12",
+  "unit": "文型",
+  "title": "第5文型 V＋O＋to do ／ to be C",
+  "level": "標準",
+  "pattern": "S＋tell / ask / want / advise / allow / encourage / expect / get＋O＋to do　S＋believe / find＋O＋to be C",
+  "points": [
+   "「O に～してほしい・するよう言う」の形。to do するのは O。",
+   "O と to do の間に「O が～する」という主語・述語の関係がある → 第5文型として扱う。",
+   "believe / find＋O＋to be C は「O が C であると思う」。to be を省いた第5文型と同じ意味。"
+  ],
+  "examples": [
+   {
+    "parts": [
+     [
+      "My parents",
+      "S"
+     ],
+     [
+      "want",
+      "V"
+     ],
+     [
+      "me",
+      "O"
+     ],
+     [
+      "to become a doctor",
+      "C"
+     ]
+    ],
+    "ja": "両親は私に医者になってほしいと思っている。"
+   },
+   {
+    "parts": [
+     [
+      "The coach",
+      "S"
+     ],
+     [
+      "told",
+      "V"
+     ],
+     [
+      "us",
+      "O"
+     ],
+     [
+      "to run faster",
+      "C"
+     ]
+    ],
+    "ja": "コーチは私たちにもっと速く走るよう言った。"
+   }
+  ],
+  "steps": [
+   "V＋人＋to do の形",
+   "to do するのは「人（O）」か → そうなら第5文型"
+  ],
+  "pitfalls": [
+   "promise 人 to do（to do するのは S）と混同する → こちらは第4。",
+   "tell 人 how to do（第4）と混同する。"
+  ],
+  "related": [
+   "BUN-09",
+   "BUN-10"
+  ]
+ },
+ {
+  "id": "BUN-13",
+  "unit": "文型",
+  "title": "第5文型 使役・知覚動詞＋O＋原形",
+  "level": "応用",
+  "pattern": "S＋make / let / have＋O＋原形　S＋see / hear / feel＋O＋原形（～ing）",
+  "points": [
+   "使役：make O do（無理に～させる）、let O do（～させてやる）、have O do（～してもらう）。",
+   "知覚：see / hear / feel O do（O が～するのを見る・聞く・感じる）。",
+   "C が原形不定詞（to のない動詞）になる第5文型。",
+   "詳しくは不定詞・分詞の単元で扱う。"
+  ],
+  "examples": [
+   {
+    "parts": [
+     [
+      "Her father",
+      "S"
+     ],
+     [
+      "let",
+      "V"
+     ],
+     [
+      "her",
+      "O"
+     ],
+     [
+      "drive his car",
+      "C"
+     ]
+    ],
+    "ja": "父親は彼女に車を運転させてやった。"
+   },
+   {
+    "parts": [
+     [
+      "I",
+      "S"
+     ],
+     [
+      "heard",
+      "V"
+     ],
+     [
+      "someone",
+      "O"
+     ],
+     [
+      "call my name",
+      "C"
+     ]
+    ],
+    "ja": "だれかが私の名前を呼ぶのが聞こえた。"
+   }
+  ],
+  "steps": [
+   "使役・知覚動詞＋O＋動詞の原形 → 第5文型"
+  ],
+  "pitfalls": [
+   "原形があるので文が2つあると思う → 1つの第5文型。"
+  ],
+  "related": [
+   "BUN-14",
+   "BUN-12"
+  ]
+ },
+ {
+  "id": "BUN-14",
+  "unit": "文型",
+  "title": "第5文型 V＋O＋分詞",
+  "level": "応用",
+  "pattern": "S＋keep / leave / find / see＋O＋～ing（O が～している）　S＋have / get / make / leave＋O＋p.p.（O が～される）",
+  "points": [
+   "C が現在分詞・過去分詞になる第5文型。",
+   "O と分詞の間に「O が～している（される）」の関係がある。",
+   "have O p.p.（O を～してもらう・される）、make oneself understood（自分の言うことを分からせる）。",
+   "詳しくは分詞の単元で扱う。"
+  ],
+  "examples": [
+   {
+    "parts": [
+     [
+      "The bus driver",
+      "S"
+     ],
+     [
+      "kept",
+      "V"
+     ],
+     [
+      "us",
+      "O"
+     ],
+     [
+      "waiting",
+      "C"
+     ],
+     [
+      "for twenty minutes",
+      "M"
+     ]
+    ],
+    "ja": "バスの運転手は私たちを20分待たせた。"
+   },
+   {
+    "parts": [
+     [
+      "I",
+      "S"
+     ],
+     [
+      "had",
+      "V"
+     ],
+     [
+      "my bike",
+      "O"
+     ],
+     [
+      "repaired",
+      "C"
+     ],
+     [
+      "yesterday",
+      "M"
+     ]
+    ],
+    "ja": "きのう自転車を修理してもらった。"
+   }
+  ],
+  "steps": [
+   "V＋O＋～ing／p.p. の形",
+   "「O が～している／される」と言えれば第5文型"
+  ],
+  "pitfalls": [
+   "had＋O＋p.p. を過去完了だと思う → had と p.p. の間に O がある。",
+   "be 動詞がないのに受動態だと考える。"
+  ],
+  "related": [
+   "BUN-13",
+   "BUN-10"
+  ]
+ },
+ {
+  "id": "BUN-15",
+  "unit": "文型",
+  "title": "第5文型 形式目的語 it",
+  "level": "応用",
+  "pattern": "S＋find / make / think＋it＋C＋to do（that節）",
+  "points": [
+   "to do や that節を O にするときは、O の位置に形式目的語 it を置き、本当の O を C の後ろに回す（V＋O＋C の O の位置に to do や that節は置けない）。",
+   "it＝to 以下（that 以下）。it は「それ」と訳さない。",
+   "find it easy to do（～するのは簡単だとわかる）、make it a rule to do（～することにしている）。"
+  ],
+  "examples": [
+   {
+    "parts": [
+     [
+      "I",
+      "S"
+     ],
+     [
+      "found",
+      "V"
+     ],
+     [
+      "it",
+      "O"
+     ],
+     [
+      "difficult",
+      "C"
+     ],
+     [
+      "to answer the question",
+      "真O"
+     ]
+    ],
+    "ja": "その質問に答えるのは難しいとわかった。"
+   }
+  ],
+  "steps": [
+   "find / make / think＋it＋形容詞（名詞）＋to do → 形式目的語の第5文型"
+  ],
+  "pitfalls": [
+   "it を「それ」と訳してしまう。",
+   "to do を目的（～するために）の M だと考える。"
+  ],
+  "related": [
+   "BUN-10"
+  ]
+ }
+]

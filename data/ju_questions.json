@@ -1,0 +1,4142 @@
+[
+ {
+  "id": "JU-K-001",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 1,
+  "card": "JU-01",
+  "type": "空所補充",
+  "stem": "This castle ( ) by an earthquake in 1891 and rebuilt in 1959.",
+  "choices": [
+   "has been destroyed",
+   "is destroyed",
+   "was destroyed",
+   "destroyed"
+  ],
+  "answer": "was destroyed",
+  "ja": "この城は1891年に地震で壊れ、1959年に再建された。",
+  "why": "城は「破壊される」側で、in 1891 は過去の時点なので was destroyed。",
+  "wrong": {
+   "is destroyed": "現在形では1891年という過去のことを表せない。",
+   "destroyed": "能動の過去形だと「城が何かを破壊した」になる。",
+   "has been destroyed": "現在完了は in 1891 のような過去の時点を表す語句といっしょに使えない。"
+  }
+ },
+ {
+  "id": "JU-K-002",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 1,
+  "card": "JU-01",
+  "type": "空所補充",
+  "stem": "Fresh vegetables ( ) to this shop every morning, so they are always good.",
+  "choices": [
+   "are delivered",
+   "are delivering",
+   "is delivered",
+   "deliver"
+  ],
+  "answer": "are delivered",
+  "ja": "新鮮な野菜が毎朝この店に配達されるので、いつも品質が良い。",
+  "why": "野菜は「配達される」側で、主語 vegetables は複数なので are delivered。",
+  "wrong": {
+   "is delivered": "主語 vegetables は複数なので is は合わない。",
+   "deliver": "能動形だと「野菜が配達する」になる。",
+   "are delivering": "能動の進行形で「野菜が配達している」になる。"
+  }
+ },
+ {
+  "id": "JU-K-003",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 1,
+  "card": "JU-01",
+  "type": "空所補充",
+  "stem": "The first Olympic Games in Asia ( ) in Tokyo in 1964.",
+  "choices": [
+   "held",
+   "was held",
+   "are held",
+   "were held"
+  ],
+  "answer": "were held",
+  "ja": "アジアで最初のオリンピックは1964年に東京で開かれた。",
+  "why": "大会は「開かれる」側。in 1964 で過去、主語 Games は複数扱いなので were held。",
+  "wrong": {
+   "was held": "主語 Games は複数形なので was は合わない。",
+   "are held": "現在形では1964年という過去のことを表せない。",
+   "held": "能動の過去形だと「大会が何かを開いた」になる。"
+  }
+ },
+ {
+  "id": "JU-K-004",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 1,
+  "card": "JU-02",
+  "type": "空所補充",
+  "stem": "The old school gym ( ) now, so we have P.E. in the classroom.",
+  "choices": [
+   "repairs",
+   "is repairing",
+   "has repaired",
+   "is being repaired"
+  ],
+  "answer": "is being repaired",
+  "ja": "古い体育館は今修理中なので、体育は教室でやっている。",
+  "why": "now があり「今修理されているところ」なので進行形の受動態 is being repaired。",
+  "wrong": {
+   "is repairing": "能動の進行形で「体育館が修理している」になる。",
+   "has repaired": "能動の現在完了で「体育館が修理した」になる。",
+   "repairs": "能動の現在形で、体育館が修理する側になってしまう。"
+  }
+ },
+ {
+  "id": "JU-K-005",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 1,
+  "card": "JU-02",
+  "type": "空所補充",
+  "stem": "When I visited my grandparents, their roof ( ).",
+  "choices": [
+   "was being painted",
+   "painted",
+   "is being painted",
+   "was painting"
+  ],
+  "answer": "was being painted",
+  "ja": "祖父母の家を訪ねたとき、屋根にペンキが塗られているところだった。",
+  "why": "訪ねた過去の時点で「塗られているところだった」ので was being painted。",
+  "wrong": {
+   "was painting": "能動の過去進行形で「屋根が塗っていた」になる。",
+   "is being painted": "When 節が過去（visited）なので現在形の is は合わない。",
+   "painted": "能動の過去形で、屋根が塗る側になってしまう。"
+  }
+ },
+ {
+  "id": "JU-K-006",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 1,
+  "card": "JU-03",
+  "type": "空所補充",
+  "stem": "Look! All the cookies ( ) already.",
+  "choices": [
+   "were eating",
+   "has been eaten",
+   "have been eaten",
+   "have eaten"
+  ],
+  "answer": "have been eaten",
+  "ja": "見て！クッキーがもう全部食べられてしまっている。",
+  "why": "already と「今の結果」から現在完了。クッキーは食べられる側で、主語は複数なので have been eaten。",
+  "wrong": {
+   "have eaten": "能動の現在完了で「クッキーが食べた」になる。",
+   "has been eaten": "主語 cookies は複数なので has は合わない。",
+   "were eating": "能動の進行形で「クッキーが食べていた」になる。"
+  }
+ },
+ {
+  "id": "JU-K-007",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 1,
+  "card": "JU-04",
+  "type": "空所補充",
+  "stem": "This medicine must ( ) out of the reach of children.",
+  "choices": [
+   "keep",
+   "be kept",
+   "been kept",
+   "is kept"
+  ],
+  "answer": "be kept",
+  "ja": "この薬は子どもの手の届かないところに保管しなければならない。",
+  "why": "薬は「保管される」側。助動詞 must の後ろは原形なので be kept。",
+  "wrong": {
+   "keep": "能動の原形で「薬が保管する」になる。",
+   "is kept": "助動詞の後ろに is は置けない。",
+   "been kept": "助動詞の後ろに been だけを置くことはできない（have been なら可）。"
+  }
+ },
+ {
+  "id": "JU-K-008",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 1,
+  "card": "JU-04",
+  "type": "空所補充",
+  "stem": "The heavy box couldn't ( ) by one person.",
+  "choices": [
+   "lifted",
+   "be lifted",
+   "lift",
+   "is lifted"
+  ],
+  "answer": "be lifted",
+  "ja": "その重い箱は一人では持ち上げられなかった。",
+  "why": "箱は「持ち上げられる」側。couldn't の後ろは原形なので be lifted。",
+  "wrong": {
+   "lift": "能動の原形で「箱が持ち上げる」になる。",
+   "lifted": "助動詞の後ろに過去分詞だけを置くことはできない。",
+   "is lifted": "助動詞の後ろに is は置けない。"
+  }
+ },
+ {
+  "id": "JU-K-009",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 1,
+  "card": "JU-09",
+  "type": "空所補充",
+  "stem": "A cyclist ( ) when a car hit his bicycle at the corner.",
+  "choices": [
+   "injured",
+   "was injured",
+   "is injured",
+   "was injuring"
+  ],
+  "answer": "was injured",
+  "ja": "角で車が自転車にぶつかり、自転車に乗っていた人がけがをした。",
+  "why": "injure は「けがをさせる」なので、けがをした人が主語なら受動の was injured。",
+  "wrong": {
+   "injured": "能動の過去形で「（誰かに）けがをさせた」になる。",
+   "was injuring": "能動の進行形で「けがをさせていた」になる。",
+   "is injured": "when 節が過去（hit）なので現在形は合わない。"
+  }
+ },
+ {
+  "id": "JU-K-010",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 1,
+  "card": "JU-11",
+  "type": "空所補充",
+  "stem": "The new building ( ) a giant ship.",
+  "choices": [
+   "is resembled by",
+   "is resembled to",
+   "resembles to",
+   "resembles"
+  ],
+  "answer": "resembles",
+  "ja": "その新しい建物は巨大な船に似ている。",
+  "why": "resemble は状態を表す他動詞で受動態にしない。前置詞も不要なので resembles。",
+  "wrong": {
+   "is resembled by": "resemble は受動態にしない。",
+   "is resembled to": "resemble は受動態にせず、to も不要。",
+   "resembles to": "resemble は他動詞なので後ろに to は不要。"
+  }
+ },
+ {
+  "id": "JU-K-011",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 2,
+  "card": "JU-01",
+  "type": "空所補充",
+  "stem": "Hundreds of e-mails ( ) to the company every day.",
+  "choices": [
+   "are sent",
+   "is sent",
+   "send",
+   "are sending"
+  ],
+  "answer": "are sent",
+  "ja": "その会社には毎日何百通ものメールが送られてくる。",
+  "why": "メールは「送られる」側。主語 e-mails は複数なので are sent。",
+  "wrong": {
+   "is sent": "主語 e-mails は複数なので is は合わない。",
+   "send": "能動形だと「メールが送る」になる。",
+   "are sending": "能動の進行形で、メールが送る側になってしまう。"
+  }
+ },
+ {
+  "id": "JU-K-012",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 2,
+  "card": "JU-05",
+  "type": "空所補充",
+  "stem": "My brother is very ( ) in Japanese history.",
+  "choices": [
+   "interested",
+   "interesting",
+   "interest",
+   "interests"
+  ],
+  "answer": "interested",
+  "ja": "兄は日本の歴史にとても興味がある。",
+  "why": "interest は「興味を持たせる」。人が興味を持つときは be interested in。",
+  "wrong": {
+   "interesting": "interesting は「（物が）おもしろい」。人が主語で in と続ける形にならない。",
+   "interest": "is の後ろに動詞の原形は置けない。",
+   "interests": "is の後ろに -s のついた動詞は置けない。"
+  }
+ },
+ {
+  "id": "JU-K-013",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 2,
+  "card": "JU-05",
+  "type": "空所補充",
+  "stem": "We were ( ) at the news that our team had won.",
+  "choices": [
+   "surprising",
+   "surprise",
+   "to surprise",
+   "surprised"
+  ],
+  "answer": "surprised",
+  "ja": "自分たちのチームが勝ったという知らせに私たちは驚いた。",
+  "why": "surprise は「驚かせる」。人が驚くときは be surprised at。",
+  "wrong": {
+   "surprising": "surprising は「（物が）驚くべき」で、人が主語の文には合わない。",
+   "surprise": "were の後ろに原形は置けない。",
+   "to surprise": "were to surprise では「驚かせることになっていた」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "JU-K-014",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 2,
+  "card": "JU-05",
+  "type": "空所補充",
+  "stem": "Most customers were ( ) with the new delivery service.",
+  "choices": [
+   "satisfied",
+   "satisfying",
+   "satisfaction",
+   "satisfy"
+  ],
+  "answer": "satisfied",
+  "ja": "ほとんどの客は新しい配達サービスに満足していた。",
+  "why": "satisfy は「満足させる」。人が満足するときは be satisfied with。",
+  "wrong": {
+   "satisfying": "satisfying は「（物が）満足のいく」で、客が主語の文には合わない。",
+   "satisfy": "were の後ろに原形は置けない。",
+   "satisfaction": "satisfaction は名詞で、客＝満足という関係にならない。"
+  }
+ },
+ {
+  "id": "JU-K-015",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 2,
+  "card": "JU-06",
+  "type": "空所補充",
+  "stem": "When I opened the box, the old books inside were covered ( ) dust.",
+  "choices": [
+   "of",
+   "to",
+   "at",
+   "with"
+  ],
+  "answer": "with",
+  "ja": "箱を開けると、中の古い本はほこりでおおわれていた。",
+  "why": "「～でおおわれている」は be covered with。",
+  "wrong": {
+   "at": "covered at という言い方はしない。",
+   "of": "covered of という言い方はしない。",
+   "to": "covered to という言い方はしない。"
+  }
+ },
+ {
+  "id": "JU-K-016",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 2,
+  "card": "JU-06",
+  "type": "空所補充",
+  "stem": "My cousin has been married ( ) a Canadian for ten years.",
+  "choices": [
+   "at",
+   "to",
+   "for",
+   "with"
+  ],
+  "answer": "to",
+  "ja": "いとこはカナダ人と結婚して10年になる。",
+  "why": "「～と結婚している」は be married to。",
+  "wrong": {
+   "with": "日本語の「～と」につられて with にしない。",
+   "for": "married for では「～と」の意味にならない（for ten years の for とは別）。",
+   "at": "married at では相手を表せない。"
+  }
+ },
+ {
+  "id": "JU-K-017",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 2,
+  "card": "JU-07",
+  "type": "空所補充",
+  "stem": "The story of this old castle is known ( ) every child in the village.",
+  "choices": [
+   "to",
+   "with",
+   "as",
+   "for"
+  ],
+  "answer": "to",
+  "ja": "この古い城の話は村の子どもなら誰でも知っている。",
+  "why": "知っている人（every child）が後ろに来るので be known to。",
+  "wrong": {
+   "for": "for の後ろは有名な理由。子どもは理由ではない。",
+   "as": "as は「～として」で、主語＝後ろの語の関係が必要。",
+   "with": "known with という言い方はしない。"
+  }
+ },
+ {
+  "id": "JU-K-018",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 2,
+  "card": "JU-07",
+  "type": "空所補充",
+  "stem": "This region is known ( ) its delicious apples.",
+  "choices": [
+   "as",
+   "of",
+   "to",
+   "for"
+  ],
+  "answer": "for",
+  "ja": "この地方はおいしいりんごで有名だ。",
+  "why": "りんごはこの地方が有名な理由なので be known for。",
+  "wrong": {
+   "to": "to の後ろは知っている人。",
+   "as": "as だと「地方＝りんご」の関係になってしまう。",
+   "of": "known of という言い方はしない。"
+  }
+ },
+ {
+  "id": "JU-K-019",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 2,
+  "card": "JU-07",
+  "type": "空所補充",
+  "stem": "Mr. Tanaka is known ( ) a great cook among his friends.",
+  "choices": [
+   "of",
+   "to",
+   "for",
+   "as"
+  ],
+  "answer": "as",
+  "ja": "田中さんは友人の間ではすばらしい料理人として知られている。",
+  "why": "田中さん＝すばらしい料理人の関係なので「～として」の be known as。",
+  "wrong": {
+   "for": "for の後ろは有名な理由。人そのものを表す語は置かない。",
+   "to": "to の後ろは知っている人で、a great cook は知っている人ではない。",
+   "of": "known of という言い方はしない。"
+  }
+ },
+ {
+  "id": "JU-K-020",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 2,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "The singer was ( ) by everyone in the restaurant.",
+  "choices": [
+   "staring at",
+   "stared to",
+   "stared",
+   "stared at"
+  ],
+  "answer": "stared at",
+  "ja": "その歌手はレストランにいた全員にじろじろ見られた。",
+  "why": "stare at（～をじっと見る）を受動態にすると be stared at。at は残す。",
+  "wrong": {
+   "stared": "at を落とすと「見る」が他動詞として働かず受動態にならない。",
+   "staring at": "was staring at だと能動の進行形になり by と合わない。",
+   "stared to": "stare to という言い方はしない。"
+  }
+ },
+ {
+  "id": "JU-K-021",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 3,
+  "card": "JU-05",
+  "type": "空所補充",
+  "stem": "I was disappointed ( ) hear that the concert was canceled.",
+  "choices": [
+   "to",
+   "with",
+   "for",
+   "at"
+  ],
+  "answer": "to",
+  "ja": "コンサートが中止になったと聞いてがっかりした。",
+  "why": "後ろが動詞の原形 hear なので、感情の原因を表す不定詞 to。",
+  "wrong": {
+   "at": "at の後ろに動詞の原形は置けない。",
+   "with": "with の後ろに動詞の原形は置けない。",
+   "for": "for の後ろに動詞の原形は置けない。"
+  }
+ },
+ {
+  "id": "JU-K-022",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 3,
+  "card": "JU-06",
+  "type": "空所補充",
+  "stem": "The hikers were caught ( ) a sudden storm near the top.",
+  "choices": [
+   "for",
+   "at",
+   "on",
+   "in"
+  ],
+  "answer": "in",
+  "ja": "登山者たちは頂上付近で突然の嵐にあった。",
+  "why": "「（嵐・にわか雨など）にあう」は be caught in。",
+  "wrong": {
+   "at": "caught at という言い方はしない。",
+   "on": "caught on は「流行する」などの意味で合わない。",
+   "for": "caught for では嵐にあう意味にならない。"
+  }
+ },
+ {
+  "id": "JU-K-023",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 3,
+  "card": "JU-07",
+  "type": "空所補充",
+  "stem": "His name is known ( ) few people outside the town.",
+  "choices": [
+   "to",
+   "as",
+   "for",
+   "of"
+  ],
+  "answer": "to",
+  "ja": "彼の名前は町の外ではほとんど知られていない。",
+  "why": "後ろの few people は「知っている人」なので be known to。",
+  "wrong": {
+   "for": "for の後ろは有名な理由。",
+   "as": "as だと「名前＝少数の人」の関係になってしまう。",
+   "of": "known of という言い方はしない。"
+  }
+ },
+ {
+  "id": "JU-K-024",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 3,
+  "card": "JU-07",
+  "type": "空所補充",
+  "stem": "This small town is known ( ) a center of the silk industry.",
+  "choices": [
+   "to",
+   "for",
+   "as",
+   "of"
+  ],
+  "answer": "as",
+  "ja": "この小さな町は絹産業の中心地として知られている。",
+  "why": "町＝絹産業の中心地の関係なので be known as。",
+  "wrong": {
+   "for": "for の後ろは有名な理由。「町＝中心地」のように主語と＝になる語は as で表す。",
+   "to": "to の後ろは知っている人。",
+   "of": "known of という言い方はしない。"
+  }
+ },
+ {
+  "id": "JU-K-025",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 3,
+  "card": "JU-10",
+  "type": "空所補充",
+  "stem": "Two bicycles ( ) from in front of the library.",
+  "choices": [
+   "were robbed",
+   "stole",
+   "robbed",
+   "were stolen"
+  ],
+  "answer": "were stolen",
+  "ja": "図書館の前から自転車が2台盗まれた。",
+  "why": "物（bicycles）が主語なので steal の受動態 were stolen。",
+  "wrong": {
+   "were robbed": "rob の受動態は人・場所が主語。物は主語にしない。",
+   "stole": "能動の過去形で「自転車が盗んだ」になる。",
+   "robbed": "能動の過去形で「自転車が奪った」になる。"
+  }
+ },
+ {
+  "id": "JU-K-026",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 3,
+  "card": "JU-10",
+  "type": "空所補充",
+  "stem": "The shop owner ( ) of the day's sales by a man with a knife.",
+  "choices": [
+   "stole",
+   "was stolen",
+   "was robbed",
+   "robbed"
+  ],
+  "answer": "was robbed",
+  "ja": "店主はナイフを持った男にその日の売上金を奪われた。",
+  "why": "人が主語で of 物 が続くので rob 人 of 物 の受動態 was robbed。",
+  "wrong": {
+   "was stolen": "steal の受動態は物が主語。人を主語にできない。",
+   "robbed": "能動の robbed だと「店主が奪った」になり by と合わない。",
+   "stole": "steal は of 物 の形をとらない。"
+  }
+ },
+ {
+  "id": "JU-K-027",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 3,
+  "card": "JU-14",
+  "type": "空所補充",
+  "stem": "We ( ) an interesting story by the guide.",
+  "choices": [
+   "were telling",
+   "told",
+   "was told",
+   "were told"
+  ],
+  "answer": "were told",
+  "ja": "私たちはガイドからおもしろい話を聞かされた。",
+  "why": "tell 人 物 の人を主語にした受動態。主語 We なので were told。",
+  "wrong": {
+   "told": "能動だと「私たちがガイドによって話した」となり by と合わない。",
+   "were telling": "能動の進行形で by the guide と合わない。",
+   "was told": "主語 We には was は使わない。"
+  }
+ },
+ {
+  "id": "JU-K-028",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 3,
+  "card": "JU-15",
+  "type": "空所補充",
+  "stem": "The baby ( ) Hana after her grandmother.",
+  "choices": [
+   "named",
+   "was named",
+   "was naming",
+   "is naming"
+  ],
+  "answer": "was named",
+  "ja": "その赤ちゃんは祖母にちなんでハナと名付けられた。",
+  "why": "name O C（O を C と名付ける）の O を主語にした受動態。赤ちゃんは名付けられる側。",
+  "wrong": {
+   "named": "能動の過去形で「赤ちゃんがハナに名前をつけた」になる。",
+   "was naming": "能動の進行形で、赤ちゃんが名付ける側になってしまう。",
+   "is naming": "能動の進行形のうえ、現在形で名付けた時点（過去）と合わない。"
+  }
+ },
+ {
+  "id": "JU-K-029",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 3,
+  "card": "JU-15",
+  "type": "空所補充",
+  "stem": "The lights ( ) on all night, so my mother was angry.",
+  "choices": [
+   "were leaving",
+   "were left",
+   "left",
+   "leaves"
+  ],
+  "answer": "were left",
+  "ja": "電気が一晩中つけっぱなしだったので、母は怒っていた。",
+  "why": "leave O on（O をつけたままにする）の O を主語にした受動態 were left on。",
+  "wrong": {
+   "left": "能動の過去形で「電気が去った」の意味になってしまう。",
+   "were leaving": "能動の進行形で「電気が去ろうとしていた」になる。",
+   "leaves": "主語 lights は複数で、意味も通らない。"
+  }
+ },
+ {
+  "id": "JU-K-030",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 3,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "The cat ( ) by my neighbor while we were traveling.",
+  "choices": [
+   "looked after",
+   "was looked",
+   "was looked after",
+   "was looking after"
+  ],
+  "answer": "was looked after",
+  "ja": "私たちが旅行している間、ねこは隣の人が世話をしてくれた。",
+  "why": "look after（～の世話をする）の受動態は be looked after。after を残す。",
+  "wrong": {
+   "looked after": "能動の過去形で「ねこが世話をした」になり by と合わない。",
+   "was looked": "after を落とすと「世話をする」の意味にならない。",
+   "was looking after": "能動の進行形で、ねこが世話をする側になってしまう。"
+  }
+ },
+ {
+  "id": "JU-K-031",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 4,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "I was called ( ) by the teacher to answer the question.",
+  "choices": [
+   "off",
+   "with",
+   "on",
+   "at"
+  ],
+  "answer": "on",
+  "ja": "私は先生にあてられて、その質問に答えることになった。",
+  "why": "call on（指名する）の受動態 be called on。on を残す。",
+  "wrong": {
+   "at": "call at は「（場所）を訪ねる」で、人を指名する意味にならない。",
+   "off": "call off は「中止する」で意味が合わない。",
+   "with": "call with という言い方はしない。"
+  }
+ },
+ {
+  "id": "JU-K-032",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 4,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "The old school building was ( ) last year.",
+  "choices": [
+   "pulling down",
+   "pulled down",
+   "pulled out",
+   "pulled"
+  ],
+  "answer": "pulled down",
+  "ja": "古い校舎は昨年取り壊された。",
+  "why": "pull down（取り壊す）の受動態 be pulled down。down を残す。",
+  "wrong": {
+   "pulled": "down を落とすと「取り壊す」の意味にならない。",
+   "pulling down": "能動の進行形で「校舎が取り壊していた」になる。",
+   "pulled out": "pull out は「引き抜く・撤退する」で建物には合わない。"
+  }
+ },
+ {
+  "id": "JU-K-033",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 4,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "The empty cans were picked ( ) by volunteers.",
+  "choices": [
+   "up",
+   "at",
+   "into",
+   "on"
+  ],
+  "answer": "up",
+  "ja": "空き缶はボランティアの人たちが拾い集めた。",
+  "why": "pick up（拾う）の受動態 be picked up。",
+  "wrong": {
+   "on": "pick on は「いじめる」で空き缶には合わない。",
+   "at": "pick at は「つつく」で意味が合わない。",
+   "into": "pick into という言い方はしない。"
+  }
+ },
+ {
+  "id": "JU-K-034",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 4,
+  "card": "JU-13",
+  "type": "空所補充",
+  "stem": "These rare plants are taken good care ( ) in the botanical garden.",
+  "choices": [
+   "of",
+   "with",
+   "for",
+   "to"
+  ],
+  "answer": "of",
+  "ja": "これらの珍しい植物は植物園で大切に手入れされている。",
+  "why": "take care of（～の世話をする）は of を残して be taken care of。",
+  "wrong": {
+   "with": "take care with は「～に注意する」で、この受動態の形にならない。",
+   "for": "take care for という言い方はしない。",
+   "to": "take care to は不定詞が続く形で、世話の意味にならない。"
+  }
+ },
+ {
+  "id": "JU-K-035",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 4,
+  "card": "JU-13",
+  "type": "空所補充",
+  "stem": "Nobody likes to be made fun ( ) in public.",
+  "choices": [
+   "at",
+   "of",
+   "with",
+   "for"
+  ],
+  "answer": "of",
+  "ja": "人前でからかわれるのが好きな人はいない。",
+  "why": "make fun of（～をからかう）の受動態 be made fun of。",
+  "wrong": {
+   "at": "make fun at という言い方はしない。",
+   "with": "make fun with という言い方はしない。",
+   "for": "make fun for という言い方はしない。"
+  }
+ },
+ {
+  "id": "JU-K-036",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 4,
+  "card": "JU-13",
+  "type": "空所補充",
+  "stem": "In this hospital, much attention is paid ( ) what patients eat.",
+  "choices": [
+   "of",
+   "for",
+   "to",
+   "at"
+  ],
+  "answer": "to",
+  "ja": "この病院では、患者が何を食べるかに大きな注意が払われている。",
+  "why": "pay attention to の attention を主語にした形。to は残す。",
+  "wrong": {
+   "for": "pay attention for という言い方はしない。",
+   "of": "pay attention of という言い方はしない。",
+   "at": "pay attention at という言い方はしない。"
+  }
+ },
+ {
+  "id": "JU-K-037",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 4,
+  "card": "JU-18",
+  "type": "空所補充",
+  "stem": "It is said ( ) this old house was built about two hundred years ago.",
+  "choices": [
+   "that",
+   "to",
+   "what",
+   "which"
+  ],
+  "answer": "that",
+  "ja": "この古い家は約200年前に建てられたと言われている。",
+  "why": "It is said の後ろに文（S＋V）が続くので that。",
+  "wrong": {
+   "to": "to の後ろには動詞の原形が来る。後ろは文なので合わない。",
+   "what": "what の後ろは何かが欠けた文になる。この文は欠けていない。",
+   "which": "which ではこの It is said の形が作れない。"
+  }
+ },
+ {
+  "id": "JU-K-038",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 4,
+  "card": "JU-18",
+  "type": "空所補充",
+  "stem": "This shrine is said ( ) over a thousand years old.",
+  "choices": [
+   "be",
+   "that it is",
+   "being",
+   "to be"
+  ],
+  "answer": "to be",
+  "ja": "この神社は千年以上の歴史があると言われている。",
+  "why": "It 以外が主語のときは S is said to do の形。",
+  "wrong": {
+   "that it is": "It 以外が主語の is said の後ろに that 節は続けない。",
+   "being": "is said の後ろに ～ing は置かない。",
+   "be": "is said の後ろに原形は置かない。to が必要。"
+  }
+ },
+ {
+  "id": "JU-K-039",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 4,
+  "card": "JU-19",
+  "type": "空所補充",
+  "stem": "Let the door ( ) locked at night.",
+  "choices": [
+   "is kept",
+   "keep",
+   "be kept",
+   "kept"
+  ],
+  "answer": "be kept",
+  "ja": "夜はドアにかぎをかけておきなさい。",
+  "why": "命令文の受動態は Let O be p.p.。ドアは「保たれる」側なので be kept。",
+  "wrong": {
+   "keep": "Let the door keep だと「ドアが保つ」になり、locked と合わない。",
+   "kept": "Let O の後ろは原形なので、be を落とした kept は置けない。",
+   "is kept": "Let O の後ろは原形なので is は置けない。"
+  }
+ },
+ {
+  "id": "JU-K-040",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 4,
+  "card": "JU-20",
+  "type": "空所補充",
+  "stem": "I had my bike ( ) at the shop near my house.",
+  "choices": [
+   "repair",
+   "to repair",
+   "repaired",
+   "repairing"
+  ],
+  "answer": "repaired",
+  "ja": "家の近くの店で自転車を修理してもらった。",
+  "why": "自転車は「修理される」側なので have O p.p.。",
+  "wrong": {
+   "repair": "have O 原形は O が動作をする場合。自転車は修理しない。",
+   "repairing": "have O ～ing だと「自転車が修理している」になる。",
+   "to repair": "have O to do という形はこの意味では使わない。"
+  }
+ },
+ {
+  "id": "JU-K-041",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 5,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "Our school's computer room was broken ( ) during the holidays.",
+  "choices": [
+   "to",
+   "out",
+   "into",
+   "in"
+  ],
+  "answer": "into",
+  "ja": "休み中に学校のコンピューター室に泥棒が入った。",
+  "why": "break into（～に押し入る）の受動態は be broken into。",
+  "wrong": {
+   "in": "break in は自動詞として働くので、部屋を主語にした受動態にならない。",
+   "to": "break to という言い方はしない。",
+   "out": "break out は「（戦争・火事が）起こる」で意味が合わない。"
+  }
+ },
+ {
+  "id": "JU-K-042",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 5,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "The trash was taken ( ) by my brother this morning.",
+  "choices": [
+   "out",
+   "over",
+   "off",
+   "after"
+  ],
+  "answer": "out",
+  "ja": "けさは弟がごみを出してくれた。",
+  "why": "take out（外に出す）の受動態は be taken out。",
+  "wrong": {
+   "off": "take off は「脱ぐ・離陸する」で意味が合わない。",
+   "after": "take after は「（親に）似る」で意味が合わない。",
+   "over": "take over は「引き継ぐ」で意味が合わない。"
+  }
+ },
+ {
+  "id": "JU-K-043",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 5,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "The baby was smiled ( ) by everyone in the room.",
+  "choices": [
+   "for",
+   "to",
+   "on",
+   "at"
+  ],
+  "answer": "at",
+  "ja": "赤ちゃんは部屋にいるみんなにほほえみかけられた。",
+  "why": "smile at（～にほほえみかける）の受動態は be smiled at。",
+  "wrong": {
+   "to": "smile to ～ という言い方はふつうしない。",
+   "for": "smile for では「～にほほえみかける」の意味にならない。",
+   "on": "smile on は「（運などが）～に味方する」で意味が合わない。"
+  }
+ },
+ {
+  "id": "JU-K-044",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 5,
+  "card": "JU-13",
+  "type": "空所補充",
+  "stem": "Little notice was taken ( ) the small crack in the wall.",
+  "choices": [
+   "of",
+   "at",
+   "to",
+   "for"
+  ],
+  "answer": "of",
+  "ja": "壁の小さなひびはほとんど気にとめられなかった。",
+  "why": "take notice of（～に注意を払う）の notice を主語にした形。of を残す。",
+  "wrong": {
+   "to": "take notice to という言い方はしない。",
+   "for": "take notice for という言い方はしない。",
+   "at": "take notice at という言い方はしない。"
+  }
+ },
+ {
+  "id": "JU-K-045",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 5,
+  "card": "JU-13",
+  "type": "空所補充",
+  "stem": "The injured bird was taken care of ( ) a vet for two weeks.",
+  "choices": [
+   "with",
+   "to",
+   "by",
+   "of"
+  ],
+  "answer": "by",
+  "ja": "けがをした鳥は2週間獣医に世話をしてもらった。",
+  "why": "be taken care of の後ろに動作主を示す by が続く。",
+  "wrong": {
+   "of": "of がすでにあるので、さらに of を重ねない。",
+   "to": "動作主は to では表さない。",
+   "with": "動作主は with では表さない。"
+  }
+ },
+ {
+  "id": "JU-K-046",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 5,
+  "card": "JU-13",
+  "type": "空所補充",
+  "stem": "As the kite flew higher, it was soon lost sight ( ).",
+  "choices": [
+   "of",
+   "in",
+   "by",
+   "to"
+  ],
+  "answer": "of",
+  "ja": "たこは高く上がるにつれて、すぐに見えなくなった。",
+  "why": "lose sight of（～を見失う）の受動態は be lost sight of。",
+  "wrong": {
+   "in": "lose sight in という言い方はしない。",
+   "to": "lose sight to という言い方はしない。",
+   "by": "of を落として by を置くと、lose sight of のまとまりがこわれる。"
+  }
+ },
+ {
+  "id": "JU-K-047",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 5,
+  "card": "JU-18",
+  "type": "空所補充",
+  "stem": "It is ( ) that this lake is the deepest in Japan.",
+  "choices": [
+   "think",
+   "thought",
+   "to think",
+   "thinking"
+  ],
+  "answer": "thought",
+  "ja": "この湖は日本でいちばん深いと考えられている。",
+  "why": "It is thought that ～ で「～と考えられている」。",
+  "wrong": {
+   "thinking": "is thinking は能動の進行形で「それが考えている」になる。",
+   "think": "is の後ろに原形は置けない。",
+   "to think": "is to think では「考えることになっている」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "JU-K-048",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 5,
+  "card": "JU-16",
+  "type": "空所補充",
+  "stem": "The students were made ( ) the classroom after school.",
+  "choices": [
+   "cleaned",
+   "cleaning",
+   "to clean",
+   "clean"
+  ],
+  "answer": "to clean",
+  "ja": "生徒たちは放課後に教室をそうじさせられた。",
+  "why": "使役の make は受動態になると to が復活する。be made to do。",
+  "wrong": {
+   "clean": "能動の make O 原形の形のまま to を落としている。",
+   "cleaning": "be made の後ろに ～ing は置かない。",
+   "cleaned": "were made cleaned という形はない。"
+  }
+ },
+ {
+  "id": "JU-K-049",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 5,
+  "card": "JU-19",
+  "type": "空所補充",
+  "stem": "( ) was this picture painted by?",
+  "choices": [
+   "What",
+   "Who",
+   "Which",
+   "Whose"
+  ],
+  "answer": "Who",
+  "ja": "この絵は誰によって描かれたのですか。",
+  "why": "文末の by の後ろの「人」をたずねるので Who。",
+  "wrong": {
+   "What": "What は物・ことをたずねる語で、描いた人をたずねる文にならない。",
+   "Which": "Which だけでは何の中から選ぶかが示されていない。",
+   "Whose": "Whose は「誰の」で、後ろに名詞が必要。"
+  }
+ },
+ {
+  "id": "JU-K-050",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 5,
+  "card": "JU-20",
+  "type": "空所補充",
+  "stem": "At the hospital, I waited an hour before I had my name ( ).",
+  "choices": [
+   "calling",
+   "call",
+   "to call",
+   "called"
+  ],
+  "answer": "called",
+  "ja": "病院で1時間待ってやっと名前を呼ばれた。",
+  "why": "名前は「呼ばれる」側なので have O p.p.。",
+  "wrong": {
+   "call": "have O 原形だと「名前が呼ぶ」になる。",
+   "calling": "have O ～ing だと「名前が呼んでいる」になる。",
+   "to call": "have O to do はこの意味では使わない。"
+  }
+ },
+ {
+  "id": "JU-K-051",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 6,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "The dog was run ( ) by a truck, but it survived.",
+  "choices": [
+   "off",
+   "over",
+   "into",
+   "out"
+  ],
+  "answer": "over",
+  "ja": "その犬はトラックにひかれたが、助かった。",
+  "why": "run over（ひく）の受動態は be run over。",
+  "wrong": {
+   "into": "run into は「ぶつかる・偶然会う」で、この受動態の形にはならない。",
+   "out": "run out は「なくなる」で意味が合わない。",
+   "off": "run off は「逃げる」で意味が合わない。"
+  }
+ },
+ {
+  "id": "JU-K-052",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 6,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "All the reports were handed ( ) to the teacher on time.",
+  "choices": [
+   "at",
+   "in",
+   "for",
+   "of"
+  ],
+  "answer": "in",
+  "ja": "レポートは全部期限どおりに先生に提出された。",
+  "why": "hand in（提出する）の受動態は be handed in。",
+  "wrong": {
+   "at": "hand at という言い方はしない。",
+   "of": "hand of という言い方はしない。",
+   "for": "hand for という言い方はしない。"
+  }
+ },
+ {
+  "id": "JU-K-053",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 6,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "The problem was dealt ( ) quickly by the manager.",
+  "choices": [
+   "to",
+   "with",
+   "for",
+   "at"
+  ],
+  "answer": "with",
+  "ja": "その問題は店長がすぐに対処した。",
+  "why": "deal with（対処する）の受動態は be dealt with。",
+  "wrong": {
+   "to": "deal to という言い方はしない。",
+   "for": "deal for では「対処する」の意味にならない。",
+   "at": "deal at という言い方はしない。"
+  }
+ },
+ {
+  "id": "JU-K-054",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 6,
+  "card": "JU-13",
+  "type": "空所補充",
+  "stem": "Good use was made ( ) the free time.",
+  "choices": [
+   "to",
+   "of",
+   "for",
+   "with"
+  ],
+  "answer": "of",
+  "ja": "空き時間は有効に使われた。",
+  "why": "make use of（～を利用する）の use を主語にした形。of を残す。",
+  "wrong": {
+   "for": "make use for という言い方はしない。",
+   "to": "make use to という言い方はしない。",
+   "with": "make use with という言い方はしない。"
+  }
+ },
+ {
+  "id": "JU-K-055",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 6,
+  "card": "JU-13",
+  "type": "空所補充",
+  "stem": "The old woman was taken advantage ( ) by a dishonest salesman.",
+  "choices": [
+   "with",
+   "for",
+   "of",
+   "to"
+  ],
+  "answer": "of",
+  "ja": "その老婦人は不正直なセールスマンにつけこまれた。",
+  "why": "take advantage of（つけこむ）の受動態は be taken advantage of。",
+  "wrong": {
+   "to": "take advantage to という言い方はしない。",
+   "with": "take advantage with という言い方はしない。",
+   "for": "take advantage for という言い方はしない。"
+  }
+ },
+ {
+  "id": "JU-K-056",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 6,
+  "card": "JU-18",
+  "type": "空所補充",
+  "stem": "She is said ( ) three languages.",
+  "choices": [
+   "that she speaks",
+   "to speak",
+   "speak",
+   "speaking"
+  ],
+  "answer": "to speak",
+  "ja": "彼女は3か国語を話すと言われている。",
+  "why": "人が主語なので S is said to do。",
+  "wrong": {
+   "that she speaks": "人が主語の is said の後ろに that 節は続けない。",
+   "speaking": "is said の後ろに ～ing は置かない。",
+   "speak": "is said の後ろに原形は置かない。to が必要。"
+  }
+ },
+ {
+  "id": "JU-K-057",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 6,
+  "card": "JU-15",
+  "type": "空所補充",
+  "stem": "The window was found ( ) the next morning.",
+  "choices": [
+   "broken",
+   "to break",
+   "breaking",
+   "break"
+  ],
+  "answer": "broken",
+  "ja": "翌朝、窓が割れているのが見つかった。",
+  "why": "find O C（O が C だとわかる）の受動態。窓は「割られた」状態なので broken。",
+  "wrong": {
+   "break": "be found の後ろに原形は置かない。",
+   "to break": "be found to break では「割れることがわかった」となり意味が通らない。",
+   "breaking": "breaking だと「窓が何かを割っている」になる。"
+  }
+ },
+ {
+  "id": "JU-K-058",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 6,
+  "card": "JU-16",
+  "type": "空所補充",
+  "stem": "The thief was seen ( ) over the wall by a neighbor.",
+  "choices": [
+   "climbs",
+   "climbed",
+   "climb",
+   "to climb"
+  ],
+  "answer": "to climb",
+  "ja": "泥棒がへいを乗り越えるのを近所の人が見ていた。",
+  "why": "知覚動詞 see の受動態では to が復活する。be seen to do。",
+  "wrong": {
+   "climb": "能動の see O 原形の形のまま to を落としている。",
+   "climbed": "was seen の後ろに過去形・過去分詞を置いても「乗り越える」の意味にならない。",
+   "climbs": "was seen の後ろに -s のついた動詞は置けない。"
+  }
+ },
+ {
+  "id": "JU-K-059",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 6,
+  "card": "JU-19",
+  "type": "空所補充",
+  "stem": "Let nothing ( ) in this room.",
+  "choices": [
+   "touch",
+   "is touched",
+   "be touched",
+   "touched"
+  ],
+  "answer": "be touched",
+  "ja": "この部屋の物には何も手を触れさせるな。",
+  "why": "命令文の受動態 Let O be p.p.。nothing は「触れられる」側。",
+  "wrong": {
+   "touch": "Let nothing touch だと「何も触れない」で、物が触れる側になってしまう。",
+   "touched": "Let O の後ろは原形なので、be を落とした touched は置けない。",
+   "is touched": "Let O の後ろは原形なので is は置けない。"
+  }
+ },
+ {
+  "id": "JU-K-060",
+  "unit": "受動態",
+  "level": "基礎",
+  "set": 6,
+  "card": "JU-20",
+  "type": "空所補充",
+  "stem": "We had our old piano ( ) before the concert.",
+  "choices": [
+   "tuning",
+   "to tune",
+   "tuned",
+   "tune"
+  ],
+  "answer": "tuned",
+  "ja": "コンサートの前に古いピアノを調律してもらった。",
+  "why": "ピアノは「調律される」側なので have O p.p.（使役）。",
+  "wrong": {
+   "tune": "have O 原形だと「ピアノが調律する」になる。",
+   "tuning": "have O ～ing だと「ピアノが調律している」になる。",
+   "to tune": "have O to do はこの意味では使わない。"
+  }
+ },
+ {
+  "id": "JU-H-001",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 1,
+  "card": "JU-01",
+  "type": "空所補充",
+  "stem": "A large number of trees ( ) down every year to make paper.",
+  "choices": [
+   "are cutting",
+   "is cut",
+   "are cut",
+   "cut"
+  ],
+  "answer": "are cut",
+  "ja": "紙を作るために、毎年たくさんの木が切り倒されている。",
+  "why": "a large number of ～ は「たくさんの～」で複数扱い。木は「切られる」側なので are cut。",
+  "wrong": {
+   "is cut": "a number of ～ は複数扱いなので is は合わない。",
+   "cut": "能動形だと「木が切る」になる。",
+   "are cutting": "能動の進行形で、木が切る側になってしまう。"
+  }
+ },
+ {
+  "id": "JU-H-002",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 1,
+  "card": "JU-02",
+  "type": "空所補充",
+  "stem": "The patient ( ) by two doctors when his family arrived.",
+  "choices": [
+   "had examined",
+   "is being examined",
+   "was being examined",
+   "was examining"
+  ],
+  "answer": "was being examined",
+  "ja": "家族が着いたとき、その患者は2人の医師に診察されているところだった。",
+  "why": "家族が着いた過去の時点で「診察されているところだった」ので was being examined。",
+  "wrong": {
+   "was examining": "能動の進行形で「患者が診察していた」になり by と合わない。",
+   "is being examined": "when 節が過去（arrived）なので現在形の is は合わない。",
+   "had examined": "能動の過去完了で、患者が診察する側になってしまう。"
+  }
+ },
+ {
+  "id": "JU-H-003",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 1,
+  "card": "JU-03",
+  "type": "空所補充",
+  "stem": "Since the town hall was built, it ( ) twice.",
+  "choices": [
+   "was repaired",
+   "has been repaired",
+   "has repaired",
+   "is repaired"
+  ],
+  "answer": "has been repaired",
+  "ja": "町役場は建てられてから2回修理されている。",
+  "why": "since（～以来）と twice（2回）で今までの経験を表すので現在完了の受動態。",
+  "wrong": {
+   "has repaired": "能動の現在完了で「役場が修理した」になる。",
+   "was repaired": "since ～ と組み合わせて今までの回数を言うときは過去形にしない。",
+   "is repaired": "現在形では since ～ 以来の回数を表せない。"
+  }
+ },
+ {
+  "id": "JU-H-004",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 1,
+  "card": "JU-03",
+  "type": "空所補充",
+  "stem": "By the end of this year, the new tunnel ( ).",
+  "choices": [
+   "has been completed",
+   "will have completed",
+   "will be completing",
+   "will have been completed"
+  ],
+  "answer": "will have been completed",
+  "ja": "今年の終わりまでには新しいトンネルが完成しているだろう。",
+  "why": "未来の時点（by the end of this year）までの完了で、トンネルは「完成させられる」側なので will have been completed。",
+  "wrong": {
+   "will have completed": "能動の未来完了で「トンネルが完成させる」になる。",
+   "will be completing": "能動の未来進行形で、トンネルが完成させる側になってしまう。",
+   "has been completed": "現在完了では未来の時点までの完了を表せない。"
+  }
+ },
+ {
+  "id": "JU-H-005",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 1,
+  "card": "JU-04",
+  "type": "空所補充",
+  "stem": "Plastic bottles should ( ) with other garbage.",
+  "choices": [
+   "not be thrown away",
+   "not thrown away",
+   "not throw away",
+   "be not thrown away"
+  ],
+  "answer": "not be thrown away",
+  "ja": "ペットボトルはほかのごみといっしょに捨ててはいけない。",
+  "why": "助動詞の否定は助動詞の直後に not。ボトルは「捨てられる」側なので should not be thrown away。",
+  "wrong": {
+   "not throw away": "能動形で「ボトルが捨てる」になる。",
+   "be not thrown away": "not の位置が違う。助動詞の直後に not を置く。",
+   "not thrown away": "助動詞の後ろに be が必要。"
+  }
+ },
+ {
+  "id": "JU-H-006",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 1,
+  "card": "JU-04",
+  "type": "空所補充",
+  "stem": "The concert may ( ) if it rains heavily.",
+  "choices": [
+   "be canceled",
+   "canceled",
+   "be canceling",
+   "cancel"
+  ],
+  "answer": "be canceled",
+  "ja": "大雨になったらコンサートは中止になるかもしれない。",
+  "why": "コンサートは「中止される」側。may の後ろは be canceled。",
+  "wrong": {
+   "cancel": "能動の原形で「コンサートが中止する」になる。",
+   "canceled": "助動詞の後ろに過去分詞だけを置くことはできない。",
+   "be canceling": "能動の進行形で、コンサートが中止する側になってしまう。"
+  }
+ },
+ {
+  "id": "JU-H-007",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 1,
+  "card": "JU-04",
+  "type": "空所補充",
+  "stem": "This work cannot ( ) in a day.",
+  "choices": [
+   "done",
+   "be doing",
+   "do",
+   "be done"
+  ],
+  "answer": "be done",
+  "ja": "この仕事は1日ではできない。",
+  "why": "仕事は「される」側。cannot の後ろは be done。",
+  "wrong": {
+   "do": "能動の原形で「仕事がする」になる。",
+   "be doing": "能動の進行形で、仕事がする側になってしまう。",
+   "done": "助動詞の後ろに過去分詞だけを置くことはできない。"
+  }
+ },
+ {
+  "id": "JU-H-008",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 1,
+  "card": "JU-09",
+  "type": "空所補充",
+  "stem": "Her uncle ( ) in the war seventy years ago.",
+  "choices": [
+   "has been killed",
+   "was killed",
+   "was dead",
+   "killed"
+  ],
+  "answer": "was killed",
+  "ja": "彼女のおじは70年前に戦争で亡くなった。",
+  "why": "戦争・事故で死ぬのは be killed。ago があるので過去形の was killed。",
+  "wrong": {
+   "killed": "能動の過去形で「おじが（誰かを）殺した」になる。",
+   "was dead": "was dead は「死んでいる状態だった」で、亡くなった出来事を表せない。",
+   "has been killed": "現在完了は ago といっしょに使えない。"
+  }
+ },
+ {
+  "id": "JU-H-009",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 1,
+  "card": "JU-11",
+  "type": "空所補充",
+  "stem": "A terrible accident ( ) on this road last night.",
+  "choices": [
+   "were happened",
+   "has been happened",
+   "was happened",
+   "happened"
+  ],
+  "answer": "happened",
+  "ja": "昨夜この道路でひどい事故が起きた。",
+  "why": "happen（起こる）は自動詞なので受動態にしない。能動の happened。",
+  "wrong": {
+   "was happened": "happen は自動詞なので受動態にしない。",
+   "were happened": "受動態にしないうえ、主語 accident は単数。",
+   "has been happened": "happen は自動詞なので受動態にしない。"
+  }
+ },
+ {
+  "id": "JU-H-010",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 1,
+  "card": "JU-21",
+  "type": "空所補充",
+  "stem": "Last night, a fire ( ) the old wooden school.",
+  "choices": [
+   "were destroyed",
+   "was destroyed",
+   "has been destroyed",
+   "destroyed"
+  ],
+  "answer": "destroyed",
+  "ja": "昨夜、火事で古い木造の校舎が焼けてしまった。",
+  "why": "火事が校舎を破壊した側で、後ろに目的語 the old wooden school があるので能動の destroyed。",
+  "wrong": {
+   "was destroyed": "受動だと「火事が破壊された」になり、後ろの目的語と合わない。",
+   "were destroyed": "受動態のうえ、主語 fire は単数。",
+   "has been destroyed": "受動態のうえ、last night と現在完了は合わない。"
+  }
+ },
+ {
+  "id": "JU-H-011",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 2,
+  "card": "JU-04",
+  "type": "空所補充",
+  "stem": "Something must ( ) about the noise from the factory.",
+  "choices": [
+   "be doing",
+   "do",
+   "have done",
+   "be done"
+  ],
+  "answer": "be done",
+  "ja": "工場からの騒音について何か手を打たなければならない。",
+  "why": "something は「される」側。must の後ろは be done。",
+  "wrong": {
+   "do": "能動の原形で「何かがする」になる。",
+   "be doing": "能動の進行形で意味が通らない。",
+   "have done": "must have done は「したにちがいない」で、能動の意味になる。"
+  }
+ },
+ {
+  "id": "JU-H-012",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 2,
+  "card": "JU-05",
+  "type": "空所補充",
+  "stem": "Everyone was ( ) to see the famous player at the airport.",
+  "choices": [
+   "exciting",
+   "excite",
+   "excited",
+   "excitement"
+  ],
+  "answer": "excited",
+  "ja": "空港でその有名選手を見て、みんな興奮した。",
+  "why": "excite は「興奮させる」。人が興奮するときは be excited (to do)。",
+  "wrong": {
+   "exciting": "exciting は「（物が）興奮させる」で、人が主語の文には合わない。",
+   "excite": "was の後ろに原形は置けない。",
+   "excitement": "excitement は名詞で、Everyone＝興奮という関係にならない。"
+  }
+ },
+ {
+  "id": "JU-H-013",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 2,
+  "card": "JU-05",
+  "type": "空所補充",
+  "stem": "I'm convinced ( ) our plan will succeed.",
+  "choices": [
+   "with",
+   "that",
+   "what",
+   "of"
+  ],
+  "answer": "that",
+  "ja": "私たちの計画は成功すると確信している。",
+  "why": "後ろに文が続くので be convinced that ～。",
+  "wrong": {
+   "of": "of の後ろには名詞が来る。文は続かない。",
+   "what": "what の後ろは何かが欠けた文になるが、この文は欠けていない。",
+   "with": "convinced with という言い方はしない。"
+  }
+ },
+ {
+  "id": "JU-H-014",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 2,
+  "card": "JU-05",
+  "type": "空所補充",
+  "stem": "The coach was pleased ( ) the way the team played.",
+  "choices": [
+   "for",
+   "to",
+   "on",
+   "with"
+  ],
+  "answer": "with",
+  "ja": "コーチはチームの試合ぶりに満足していた。",
+  "why": "「～に満足している・喜んでいる」は be pleased with。",
+  "wrong": {
+   "to": "to の後ろに名詞を置くと意味が通らない。to do なら可。",
+   "for": "pleased for は「（人）のために喜ぶ」で、試合ぶりには使わない。",
+   "on": "pleased on という言い方はしない。"
+  }
+ },
+ {
+  "id": "JU-H-015",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 2,
+  "card": "JU-06",
+  "type": "空所補充",
+  "stem": "Kyoto was once regarded ( ) the center of Japanese culture.",
+  "choices": [
+   "of",
+   "as",
+   "for",
+   "to"
+  ],
+  "answer": "as",
+  "ja": "京都はかつて日本文化の中心とみなされていた。",
+  "why": "regard A as B の受動態は A is regarded as B。",
+  "wrong": {
+   "for": "regard ～ for という言い方はしない。",
+   "to": "regard ～ to という言い方はしない。",
+   "of": "regarded of という言い方はしない。"
+  }
+ },
+ {
+  "id": "JU-H-016",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 2,
+  "card": "JU-07",
+  "type": "空所補充",
+  "stem": "He is known ( ) 'Mr. Baseball' in his town.",
+  "choices": [
+   "to",
+   "as",
+   "of",
+   "for"
+  ],
+  "answer": "as",
+  "ja": "彼は町では「ミスター野球」として知られている。",
+  "why": "彼＝ミスター野球の関係なので be known as。",
+  "wrong": {
+   "for": "for の後ろは有名な理由で、あだ名そのものは置かない。",
+   "to": "to の後ろは知っている人。",
+   "of": "known of という言い方はしない。"
+  }
+ },
+ {
+  "id": "JU-H-017",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 2,
+  "card": "JU-08",
+  "type": "空所補充",
+  "stem": "Glass is made ( ) sand.",
+  "choices": [
+   "from",
+   "for",
+   "by",
+   "into"
+  ],
+  "answer": "from",
+  "ja": "ガラスは砂から作られる。",
+  "why": "砂は見た目が変わってガラスになる原料なので be made from。",
+  "wrong": {
+   "into": "into の後ろは製品。主語がガラス（製品）なので合わない。",
+   "by": "by の後ろは作る人。砂は作る人ではない。",
+   "for": "for では原料を表せない。"
+  }
+ },
+ {
+  "id": "JU-H-018",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 2,
+  "card": "JU-08",
+  "type": "空所補充",
+  "stem": "The ring she lost was made ( ) pure gold.",
+  "choices": [
+   "into",
+   "for",
+   "of",
+   "at"
+  ],
+  "answer": "of",
+  "ja": "彼女がなくした指輪は純金でできていた。",
+  "why": "金は見てわかる材料なので be made of。",
+  "wrong": {
+   "into": "into の後ろは製品。主語が指輪（製品）なので合わない。",
+   "for": "for では材料を表せない。",
+   "at": "at では材料を表せない。"
+  }
+ },
+ {
+  "id": "JU-H-019",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 2,
+  "card": "JU-08",
+  "type": "空所補充",
+  "stem": "Some of the apples were made ( ) jam by my mother.",
+  "choices": [
+   "into",
+   "with",
+   "from",
+   "of"
+  ],
+  "answer": "into",
+  "ja": "りんごのいくつかは母がジャムにした。",
+  "why": "主語が材料（りんご）で、後ろが製品（ジャム）なので be made into。",
+  "wrong": {
+   "from": "from の後ろは原料。ジャムは原料ではない。",
+   "of": "of の後ろは材料。ジャムは材料ではない。",
+   "with": "with では製品を表せない。"
+  }
+ },
+ {
+  "id": "JU-H-020",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 2,
+  "card": "JU-10",
+  "type": "空所補充",
+  "stem": "The old man was robbed ( ) his savings by a fake bank clerk.",
+  "choices": [
+   "of",
+   "from",
+   "for",
+   "with"
+  ],
+  "answer": "of",
+  "ja": "その老人は偽の銀行員に貯金を奪われた。",
+  "why": "rob 人 of 物 の受動態なので、人が主語の後ろは of 物。",
+  "wrong": {
+   "from": "from は steal 物 from 人 で使う前置詞。rob とは組み合わせない。",
+   "for": "robbed for という言い方はしない。",
+   "with": "robbed with という言い方はしない。"
+  }
+ },
+ {
+  "id": "JU-H-021",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 3,
+  "card": "JU-05",
+  "type": "空所補充",
+  "stem": "The audience was deeply ( ) by her speech.",
+  "choices": [
+   "move",
+   "moved",
+   "to move",
+   "moving"
+  ],
+  "answer": "moved",
+  "ja": "聴衆は彼女のスピーチに深く感動した。",
+  "why": "move は「感動させる」。人が感動するときは be moved。",
+  "wrong": {
+   "moving": "moving は「（物が）感動的な」で、聴衆が主語の文に合わない。",
+   "move": "was の後ろに原形は置けない。",
+   "to move": "was to move では「動かすことになっていた」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "JU-H-022",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 3,
+  "card": "JU-10",
+  "type": "空所補充",
+  "stem": "Several paintings ( ) from the museum last week.",
+  "choices": [
+   "were stolen",
+   "robbed",
+   "stole",
+   "were robbed"
+  ],
+  "answer": "were stolen",
+  "ja": "先週、数点の絵画が美術館から盗まれた。",
+  "why": "物（paintings）が主語で from 場所 が続くので steal の受動態 were stolen。",
+  "wrong": {
+   "were robbed": "rob の受動態は人・場所が主語。物は主語にしない。",
+   "stole": "能動形で「絵が盗んだ」になる。",
+   "robbed": "能動形で「絵が奪った」になる。"
+  }
+ },
+ {
+  "id": "JU-H-023",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 3,
+  "card": "JU-14",
+  "type": "空所補充",
+  "stem": "We were ( ) two weeks to finish the project.",
+  "choices": [
+   "giving",
+   "give",
+   "gave",
+   "given"
+  ],
+  "answer": "given",
+  "ja": "私たちはその課題を仕上げるのに2週間を与えられた。",
+  "why": "give 人 物 の人を主語にした受動態 be given 物。",
+  "wrong": {
+   "give": "were の後ろに原形は置けない。",
+   "giving": "were giving だと「私たちが（誰かに）2週間を与えていた」になり意味が通らない。",
+   "gave": "were の後ろに過去形は置けない。"
+  }
+ },
+ {
+  "id": "JU-H-024",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 3,
+  "card": "JU-14",
+  "type": "空所補充",
+  "stem": "This watch was given ( ) me by my father.",
+  "choices": [
+   "for",
+   "with",
+   "at",
+   "to"
+  ],
+  "answer": "to",
+  "ja": "この腕時計は父が私にくれたものだ。",
+  "why": "物が主語の SVOO の受動態では、人の前に to を置く（give は to）。",
+  "wrong": {
+   "for": "give は人の前に to をとる。for をとるのは buy・make など。",
+   "with": "given with では「～に」の意味にならない。",
+   "at": "given at では「～に」の意味にならない。"
+  }
+ },
+ {
+  "id": "JU-H-025",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 3,
+  "card": "JU-15",
+  "type": "空所補充",
+  "stem": "The meeting room should be kept ( ).",
+  "choices": [
+   "tidily",
+   "tidy",
+   "to tidy",
+   "tidying"
+  ],
+  "answer": "tidy",
+  "ja": "会議室は整頓しておくべきだ。",
+  "why": "keep O C（O を C に保つ）の受動態。C は形容詞のまま残るので tidy。",
+  "wrong": {
+   "tidily": "C には副詞は置けない。",
+   "tidying": "tidying だと「部屋が片づけている」になる。",
+   "to tidy": "be kept to tidy という形はない。"
+  }
+ },
+ {
+  "id": "JU-H-026",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 3,
+  "card": "JU-15",
+  "type": "空所補充",
+  "stem": "Ken was elected ( ) of the student council.",
+  "choices": [
+   "presidency",
+   "president",
+   "presidential",
+   "to president"
+  ],
+  "answer": "president",
+  "ja": "ケンは生徒会長に選ばれた。",
+  "why": "elect O C の受動態 be elected C。役職名は無冠詞の名詞で置く。",
+  "wrong": {
+   "presidency": "presidency は「会長職」で、ケン＝会長職という関係にならない。",
+   "presidential": "presidential は形容詞で of ～ と続かない。",
+   "to president": "elect の C の前に to は置かない。"
+  }
+ },
+ {
+  "id": "JU-H-027",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 3,
+  "card": "JU-16",
+  "type": "空所補充",
+  "stem": "The suspect was seen ( ) a black car near the station.",
+  "choices": [
+   "to get into",
+   "got into",
+   "get into",
+   "gets into"
+  ],
+  "answer": "to get into",
+  "ja": "容疑者は駅の近くで黒い車に乗りこむところを目撃された。",
+  "why": "知覚動詞 see の受動態では to が復活する。be seen to do。",
+  "wrong": {
+   "get into": "能動の see O 原形の形のまま to を落としている。",
+   "got into": "was seen の後ろに過去形は置けない。",
+   "gets into": "was seen の後ろに -s のついた動詞は置けない。"
+  }
+ },
+ {
+  "id": "JU-H-028",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 3,
+  "card": "JU-16",
+  "type": "空所補充",
+  "stem": "The players were made ( ) around the field ten times.",
+  "choices": [
+   "ran",
+   "run",
+   "running",
+   "to run"
+  ],
+  "answer": "to run",
+  "ja": "選手たちはグラウンドを10周走らされた。",
+  "why": "使役の make の受動態では to が復活する。be made to do。",
+  "wrong": {
+   "run": "能動の make O 原形の形のまま to を落としている（run は過去分詞と同形だが、ここでは意味が通らない）。",
+   "ran": "were made の後ろに過去形は置けない。",
+   "running": "be made の後ろに ～ing は置かない。"
+  }
+ },
+ {
+  "id": "JU-H-029",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 3,
+  "card": "JU-16",
+  "type": "空所補充",
+  "stem": "The student was caught ( ) during the exam.",
+  "choices": [
+   "cheated",
+   "to cheat",
+   "cheating",
+   "cheat"
+  ],
+  "answer": "cheating",
+  "ja": "その生徒は試験中にカンニングしているところを見つかった。",
+  "why": "catch O ～ing（O が～しているところを見つける）の受動態 be caught ～ing。",
+  "wrong": {
+   "to cheat": "be caught の後ろに to do は置かない。",
+   "cheat": "be caught の後ろに原形は置かない。",
+   "cheated": "cheated だと「生徒がだまされた」の意味になり、見つかった場面と合わない。"
+  }
+ },
+ {
+  "id": "JU-H-030",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 3,
+  "card": "JU-17",
+  "type": "空所補充",
+  "stem": "Each student is allowed ( ) two books from the library at a time.",
+  "choices": [
+   "borrowed",
+   "borrow",
+   "borrowing",
+   "to borrow"
+  ],
+  "answer": "to borrow",
+  "ja": "生徒は一度に図書館から2冊借りることが許されている。",
+  "why": "allow O to do の受動態は be allowed to do。",
+  "wrong": {
+   "borrowing": "be allowed の後ろに ～ing は置かない。",
+   "borrow": "be allowed の後ろに原形は置かない。",
+   "borrowed": "is allowed borrowed という形はない。"
+  }
+ },
+ {
+  "id": "JU-H-031",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 4,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "The little boy was ( ) by a big dog in the park.",
+  "choices": [
+   "barked",
+   "barking at",
+   "barked at",
+   "bark at"
+  ],
+  "answer": "barked at",
+  "ja": "その男の子は公園で大きな犬にほえられた。",
+  "why": "bark at（～にほえる）の受動態 be barked at。at を残す。",
+  "wrong": {
+   "barked": "at を落とすと「ほえる」が他動詞として働かず受動態にならない。",
+   "barking at": "能動の進行形で「男の子がほえていた」になる。",
+   "bark at": "was の後ろに原形は置けない。"
+  }
+ },
+ {
+  "id": "JU-H-032",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 4,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "At first, his idea was laughed at ( ) everyone, but it worked.",
+  "choices": [
+   "by",
+   "of",
+   "at",
+   "to"
+  ],
+  "answer": "by",
+  "ja": "最初、彼のアイデアはみんなに笑われたが、うまくいった。",
+  "why": "be laughed at の後ろに動作主を表す by が続く（at と by が並ぶ）。",
+  "wrong": {
+   "at": "at がすでにあるので、動作主の前にさらに at を置かない。",
+   "to": "動作主は to では表さない。",
+   "of": "動作主は of では表さない。"
+  }
+ },
+ {
+  "id": "JU-H-033",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 4,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "The new rule was ( ) by many members.",
+  "choices": [
+   "objected",
+   "objected to",
+   "objecting to",
+   "object to"
+  ],
+  "answer": "objected to",
+  "ja": "新しい規則には多くの会員が反対した。",
+  "why": "object to（～に反対する）の受動態 be objected to。to を残す。",
+  "wrong": {
+   "objected": "to を落とすと「反対する」が他動詞として働かず受動態にならない。",
+   "objecting to": "能動の進行形で「規則が反対していた」になる。",
+   "object to": "was の後ろに原形は置けない。"
+  }
+ },
+ {
+  "id": "JU-H-034",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 4,
+  "card": "JU-13",
+  "type": "空所補充",
+  "stem": "Too much attention ( ) to his mistakes.",
+  "choices": [
+   "was paying",
+   "was paid",
+   "were paid",
+   "paid"
+  ],
+  "answer": "was paid",
+  "ja": "彼のミスにあまりにも注意が向けられすぎた。",
+  "why": "pay attention to の attention を主語にした受動態。attention は数えない名詞なので was paid。",
+  "wrong": {
+   "paid": "能動形で「注意が払った」になる。",
+   "was paying": "能動の進行形で、注意が払う側になってしまう。",
+   "were paid": "attention は単数扱いなので were は合わない。"
+  }
+ },
+ {
+  "id": "JU-H-035",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 4,
+  "card": "JU-13",
+  "type": "空所補充",
+  "stem": "He was ( ) in front of the whole class.",
+  "choices": [
+   "made fool of",
+   "making a fool of",
+   "made a fool",
+   "made a fool of"
+  ],
+  "answer": "made a fool of",
+  "ja": "彼はクラス全員の前で笑いものにされた。",
+  "why": "make a fool of（～を笑いものにする）の受動態 be made a fool of。",
+  "wrong": {
+   "made a fool": "of を落とすとまとまりがこわれる。",
+   "making a fool of": "能動の進行形で「彼が（誰かを）笑いものにしていた」になる。",
+   "made fool of": "make a fool of の a は落とせない。"
+  }
+ },
+ {
+  "id": "JU-H-036",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 4,
+  "card": "JU-13",
+  "type": "空所補充",
+  "stem": "The warning signs were not ( ) by the drivers.",
+  "choices": [
+   "take notice of",
+   "taking notice of",
+   "taken notice",
+   "taken notice of"
+  ],
+  "answer": "taken notice of",
+  "ja": "警告の標識は運転手たちに気づかれなかった。",
+  "why": "take notice of（～に気づく・注意を払う）の受動態 be taken notice of。",
+  "wrong": {
+   "taken notice": "of を落とすとまとまりがこわれる。",
+   "taking notice of": "能動の進行形で、標識が注意を払う側になってしまう。",
+   "take notice of": "were not の後ろに原形は置けない。"
+  }
+ },
+ {
+  "id": "JU-H-037",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 4,
+  "card": "JU-16",
+  "type": "空所補充",
+  "stem": "She was heard ( ) a beautiful song.",
+  "choices": [
+   "sang",
+   "to sing",
+   "sung",
+   "sing"
+  ],
+  "answer": "to sing",
+  "ja": "彼女が美しい歌を歌うのが聞こえた。",
+  "why": "知覚動詞 hear の受動態では to が復活する。be heard to do。",
+  "wrong": {
+   "sing": "能動の hear O 原形の形のまま to を落としている。",
+   "sung": "sung だと「彼女が歌われた」という意味のない形になる。",
+   "sang": "was heard の後ろに過去形は置けない。"
+  }
+ },
+ {
+  "id": "JU-H-038",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 4,
+  "card": "JU-16",
+  "type": "空所補充",
+  "stem": "The driver was made ( ) his car to the side of the road by the police.",
+  "choices": [
+   "move",
+   "moved",
+   "to move",
+   "moving"
+  ],
+  "answer": "to move",
+  "ja": "運転手は警察に車を道路のわきに寄せさせられた。",
+  "why": "使役の make の受動態では to が復活する。be made to do。",
+  "wrong": {
+   "move": "能動の make O 原形の形のまま to を落としている。",
+   "moved": "moved だと「運転手が動かされた」となり、his car と合わない。",
+   "moving": "be made の後ろに ～ing は置かない。"
+  }
+ },
+ {
+  "id": "JU-H-039",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 4,
+  "card": "JU-17",
+  "type": "空所補充",
+  "stem": "The new bridge is expected ( ) next spring.",
+  "choices": [
+   "to complete",
+   "completing",
+   "to be completed",
+   "be completed"
+  ],
+  "answer": "to be completed",
+  "ja": "新しい橋は来年の春に完成する予定だ。",
+  "why": "expect O to do の受動態 be expected to do。橋は「完成させられる」側なので to be completed。",
+  "wrong": {
+   "to complete": "to complete だと「橋が（何かを）完成させる」になる。",
+   "completing": "be expected の後ろに ～ing は置かない。",
+   "be completed": "be expected の後ろに to が必要。"
+  }
+ },
+ {
+  "id": "JU-H-040",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 4,
+  "card": "JU-17",
+  "type": "空所補充",
+  "stem": "The tourists were advised ( ) out alone at night.",
+  "choices": [
+   "not to go",
+   "not going",
+   "don't go",
+   "to not going"
+  ],
+  "answer": "not to go",
+  "ja": "観光客たちは夜一人で出歩かないよう忠告された。",
+  "why": "advise O to do の受動態 be advised to do。否定は to の前に not。",
+  "wrong": {
+   "not going": "be advised の後ろに ～ing は置かない。",
+   "to not going": "to の後ろは原形。～ing は置けない。",
+   "don't go": "be advised の後ろに命令文の形は置けない。"
+  }
+ },
+ {
+  "id": "JU-H-041",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 5,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "The problem will be ( ) at the next meeting.",
+  "choices": [
+   "talk about",
+   "talking about",
+   "talked about",
+   "talked"
+  ],
+  "answer": "talked about",
+  "ja": "その問題は次の会議で話し合われる。",
+  "why": "talk about（～について話す）の受動態 be talked about。about を残す。",
+  "wrong": {
+   "talked": "about を落とすと「話す」が他動詞として働かず受動態にならない。",
+   "talking about": "能動の進行形で「問題が話している」になる。",
+   "talk about": "be の後ろに原形は置けない。"
+  }
+ },
+ {
+  "id": "JU-H-042",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 5,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "This book is referred ( ) in many papers.",
+  "choices": [
+   "of",
+   "to",
+   "at",
+   "for"
+  ],
+  "answer": "to",
+  "ja": "この本は多くの論文で言及されている。",
+  "why": "refer to（～に言及する）の受動態 be referred to。",
+  "wrong": {
+   "at": "refer at という言い方はしない。",
+   "of": "refer of という言い方はしない。",
+   "for": "refer for という言い方はしない。"
+  }
+ },
+ {
+  "id": "JU-H-043",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 5,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "The singer was ( ) by many fans at the airport.",
+  "choices": [
+   "waited to",
+   "waiting for",
+   "waited for",
+   "waited"
+  ],
+  "answer": "waited for",
+  "ja": "その歌手を空港で多くのファンが待っていた。",
+  "why": "wait は自動詞なので、wait for（～を待つ）のまとまりで受動態 be waited for。",
+  "wrong": {
+   "waited": "wait は自動詞なので for がないと受動態にできない。",
+   "waiting for": "能動の進行形で「歌手が待っていた」になり by と合わない。",
+   "waited to": "wait to では「～を待つ」の意味にならない。"
+  }
+ },
+ {
+  "id": "JU-H-044",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 5,
+  "card": "JU-13",
+  "type": "空所補充",
+  "stem": "No notice ( ) of her advice.",
+  "choices": [
+   "were taken",
+   "was taking",
+   "was taken",
+   "took"
+  ],
+  "answer": "was taken",
+  "ja": "彼女の助言は誰にも気にとめられなかった。",
+  "why": "take notice of の notice を主語にした受動態。notice は単数扱いなので was taken。",
+  "wrong": {
+   "took": "能動の過去形で「注意がとった」になる。",
+   "was taking": "能動の進行形で、notice がとる側になってしまう。",
+   "were taken": "notice は単数扱いなので were は合わない。"
+  }
+ },
+ {
+  "id": "JU-H-045",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 5,
+  "card": "JU-13",
+  "type": "空所補充",
+  "stem": "Full advantage was ( ) of the good weather.",
+  "choices": [
+   "made",
+   "taken",
+   "taking",
+   "took"
+  ],
+  "answer": "taken",
+  "ja": "好天は十分に活用された。",
+  "why": "take advantage of の advantage を主語にした受動態 was taken。",
+  "wrong": {
+   "took": "was の後ろに過去形は置けない。",
+   "taking": "was taking は能動の進行形で意味が通らない。",
+   "made": "advantage は make ではなく take と組み合わせる。"
+  }
+ },
+ {
+  "id": "JU-H-046",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 5,
+  "card": "JU-18",
+  "type": "空所補充",
+  "stem": "The old castle is said ( ) a prison in the 18th century.",
+  "choices": [
+   "that it was",
+   "to be",
+   "being",
+   "to have been"
+  ],
+  "answer": "to have been",
+  "ja": "その古い城は18世紀には牢獄だったと言われている。",
+  "why": "言われているのは今、牢獄だったのは18世紀なので、時のずれを表す完了不定詞 to have been。",
+  "wrong": {
+   "to be": "to be では「今牢獄だ」となり in the 18th century と合わない。",
+   "that it was": "It 以外が主語の is said の後ろに that 節は続けない。",
+   "being": "is said の後ろに ～ing は置かない。"
+  }
+ },
+ {
+  "id": "JU-H-047",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 5,
+  "card": "JU-18",
+  "type": "空所補充",
+  "stem": "It ( ) that dinosaurs died out because of a huge meteorite.",
+  "choices": [
+   "has believed",
+   "is believed",
+   "is believing",
+   "believes"
+  ],
+  "answer": "is believed",
+  "ja": "恐竜は巨大いん石のせいで絶滅したと信じられている。",
+  "why": "It is believed that ～ で「～と信じられている」。",
+  "wrong": {
+   "believes": "能動の現在形で「それが信じている」になる。",
+   "is believing": "能動の進行形で意味が通らない。",
+   "has believed": "能動の現在完了で「それが信じてきた」になる。"
+  }
+ },
+ {
+  "id": "JU-H-048",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 5,
+  "card": "JU-19",
+  "type": "空所補充",
+  "stem": "( ) whom was this song written?",
+  "choices": [
+   "By",
+   "In",
+   "At",
+   "Of"
+  ],
+  "answer": "By",
+  "ja": "この歌は誰によって書かれたのですか。",
+  "why": "動作主をたずねるときは by whom を文頭に出す。",
+  "wrong": {
+   "Of": "動作主は of では表さない。",
+   "In": "動作主は in では表さない。",
+   "At": "動作主は at では表さない。"
+  }
+ },
+ {
+  "id": "JU-H-049",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 5,
+  "card": "JU-19",
+  "type": "空所補充",
+  "stem": "What was the city of Tokyo ( ) before 1868?",
+  "choices": [
+   "called",
+   "to call",
+   "call",
+   "calling"
+  ],
+  "answer": "called",
+  "ja": "1868年より前、東京の町は何と呼ばれていましたか。",
+  "why": "call O C の C をたずねる受動態の疑問文 What was X called?",
+  "wrong": {
+   "calling": "calling だと「町が呼んでいた」になる。",
+   "call": "was の後ろに原形は置けない。",
+   "to call": "was to call では「呼ぶことになっていた」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "JU-H-050",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 5,
+  "card": "JU-19",
+  "type": "空所補充",
+  "stem": "Don't let the children ( ) alone near the river.",
+  "choices": [
+   "are left",
+   "left",
+   "be left",
+   "being left"
+  ],
+  "answer": "be left",
+  "ja": "子どもたちを川の近くに置き去りにしてはいけない。",
+  "why": "命令文の受動態の否定 Don't let O be p.p.。子どもは「残される」側。",
+  "wrong": {
+   "left": "let O の後ろは原形なので、be を落とした形は置けない。",
+   "are left": "let O の後ろは原形なので are は置けない。",
+   "being left": "let O の後ろに ～ing は置けない。"
+  }
+ },
+ {
+  "id": "JU-H-051",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 6,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "The question was ( ) by scientists for many years.",
+  "choices": [
+   "arguing about",
+   "argue about",
+   "argued about",
+   "argued with"
+  ],
+  "answer": "argued about",
+  "ja": "その問題は長年科学者たちの間で議論された。",
+  "why": "argue about（～について議論する）の受動態 be argued about。about を残す。",
+  "wrong": {
+   "argued with": "argue with は「（人）と口論する」で、問題を主語にした受動態には合わない。",
+   "arguing about": "能動の進行形で「問題が議論していた」になり by と合わない。",
+   "argue about": "was の後ろに原形は置けない。"
+  }
+ },
+ {
+  "id": "JU-H-052",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 6,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "Her plan was ( ) by the boss.",
+  "choices": [
+   "turned down",
+   "turn down",
+   "turning down",
+   "turned"
+  ],
+  "answer": "turned down",
+  "ja": "彼女の計画は上司に却下された。",
+  "why": "turn down（却下する）の受動態 be turned down。",
+  "wrong": {
+   "turned": "down を落とすと「却下する」の意味にならない。",
+   "turning down": "能動の進行形で「計画が却下していた」になる。",
+   "turn down": "was の後ろに原形は置けない。"
+  }
+ },
+ {
+  "id": "JU-H-053",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 6,
+  "card": "JU-13",
+  "type": "空所補充",
+  "stem": "Her work is always ( ) by her boss.",
+  "choices": [
+   "found fault with",
+   "found a fault",
+   "found fault",
+   "finding fault with"
+  ],
+  "answer": "found fault with",
+  "ja": "彼女の仕事はいつも上司にけちをつけられる。",
+  "why": "find fault with（～にけちをつける）の受動態 be found fault with。",
+  "wrong": {
+   "found fault": "with を落とすとまとまりがこわれる。",
+   "finding fault with": "能動の進行形で、仕事がけちをつける側になってしまう。",
+   "found a fault": "find fault with の fault に a はつけず、with も必要。"
+  }
+ },
+ {
+  "id": "JU-H-054",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 6,
+  "card": "JU-13",
+  "type": "空所補充",
+  "stem": "Good use ( ) of the old building as a museum.",
+  "choices": [
+   "is made",
+   "are made",
+   "makes",
+   "is making"
+  ],
+  "answer": "is made",
+  "ja": "その古い建物は博物館として有効に利用されている。",
+  "why": "make use of の use を主語にした受動態。use は単数扱いなので is made。",
+  "wrong": {
+   "makes": "能動形で「利用が作る」になる。",
+   "are made": "use は単数扱いなので are は合わない。",
+   "is making": "能動の進行形で、use が作る側になってしまう。"
+  }
+ },
+ {
+  "id": "JU-H-055",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 6,
+  "card": "JU-18",
+  "type": "空所補充",
+  "stem": "She is believed ( ) the money last night.",
+  "choices": [
+   "having stolen",
+   "to steal",
+   "that she stole",
+   "to have stolen"
+  ],
+  "answer": "to have stolen",
+  "ja": "彼女は昨夜そのお金を盗んだと思われている。",
+  "why": "思われているのは今、盗んだのは昨夜なので完了不定詞 to have stolen。",
+  "wrong": {
+   "to steal": "to steal では last night（過去）と時が合わない。",
+   "that she stole": "人が主語の is believed の後ろに that 節は続けない。",
+   "having stolen": "is believed の後ろに ～ing は置かない。"
+  }
+ },
+ {
+  "id": "JU-H-056",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 6,
+  "card": "JU-19",
+  "type": "空所補充",
+  "stem": "Who was this cake baked ( )? It's delicious!",
+  "choices": [
+   "from",
+   "with",
+   "by",
+   "of"
+  ],
+  "answer": "by",
+  "ja": "このケーキは誰が焼いたのですか。とてもおいしいです。",
+  "why": "動作主をたずねる Who … ? では文末に by を残す。",
+  "wrong": {
+   "of": "動作主は of では表さない。",
+   "from": "動作主は from では表さない。",
+   "with": "with は道具や材料を表し、動作主にはならない。"
+  }
+ },
+ {
+  "id": "JU-H-057",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 6,
+  "card": "JU-19",
+  "type": "空所補充",
+  "stem": "Let the dishes ( ) before you go to bed.",
+  "choices": [
+   "are washed",
+   "washed",
+   "be washed",
+   "washing"
+  ],
+  "answer": "be washed",
+  "ja": "寝る前に皿を洗っておきなさい。",
+  "why": "命令文の受動態 Let O be p.p.。皿は「洗われる」側。",
+  "wrong": {
+   "washed": "Let O の後ろは原形なので、be を落とした形は置けない。",
+   "are washed": "Let O の後ろは原形なので are は置けない。",
+   "washing": "Let O の後ろに ～ing は置けない。"
+  }
+ },
+ {
+  "id": "JU-H-058",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 6,
+  "card": "JU-20",
+  "type": "空所補充",
+  "stem": "He had his leg ( ) in the soccer game.",
+  "choices": [
+   "to break",
+   "breaking",
+   "break",
+   "broken"
+  ],
+  "answer": "broken",
+  "ja": "彼はサッカーの試合で脚を折られた（骨折した）。",
+  "why": "脚は「折られる」側なので have O p.p.（被害）。",
+  "wrong": {
+   "break": "have O 原形だと「脚が折る」になる。",
+   "to break": "have O to do はこの意味では使わない。",
+   "breaking": "have O ～ing だと「脚が折っている」になる。"
+  }
+ },
+ {
+  "id": "JU-H-059",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 6,
+  "card": "JU-20",
+  "type": "空所補充",
+  "stem": "You should have your eyes ( ) by a doctor.",
+  "choices": [
+   "examined",
+   "to examine",
+   "examining",
+   "examine"
+  ],
+  "answer": "examined",
+  "ja": "医者に目を診てもらうべきだ。",
+  "why": "目は「診察される」側なので have O p.p.（使役）。by a doctor もヒント。",
+  "wrong": {
+   "examine": "have O 原形だと「目が診察する」になる。",
+   "examining": "have O ～ing だと「目が診察している」になる。",
+   "to examine": "have O to do はこの意味では使わない。"
+  }
+ },
+ {
+  "id": "JU-H-060",
+  "unit": "受動態",
+  "level": "標準",
+  "set": 6,
+  "card": "JU-20",
+  "type": "空所補充",
+  "stem": "I'm going to have my composition ( ) by my teacher.",
+  "choices": [
+   "to check",
+   "checked",
+   "checking",
+   "check"
+  ],
+  "answer": "checked",
+  "ja": "作文を先生に見てもらうつもりだ。",
+  "why": "作文は「チェックされる」側なので have O p.p.。",
+  "wrong": {
+   "check": "have O 原形だと「作文がチェックする」になる。",
+   "checking": "have O ～ing だと「作文がチェックしている」になる。",
+   "to check": "have O to do はこの意味では使わない。"
+  }
+ },
+ {
+  "id": "JU-O-001",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 1,
+  "card": "JU-01",
+  "type": "空所補充",
+  "stem": "Each of the rooms ( ) every day by the hotel staff.",
+  "choices": [
+   "cleans",
+   "are cleaned",
+   "is cleaned",
+   "clean"
+  ],
+  "answer": "is cleaned",
+  "ja": "部屋はどれも毎日ホテルの従業員がそうじしている。",
+  "why": "each of ～ は単数扱い。部屋は「そうじされる」側なので is cleaned。",
+  "wrong": {
+   "are cleaned": "each of ～ は単数扱いなので are は合わない。",
+   "cleans": "能動形で「部屋がそうじする」になる。",
+   "clean": "能動形のうえ、単数の主語に原形は合わない。"
+  }
+ },
+ {
+  "id": "JU-O-002",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 1,
+  "card": "JU-02",
+  "type": "空所補充",
+  "stem": "I couldn't use the copy machine because it ( ) at that time.",
+  "choices": [
+   "was being fixed",
+   "had fixed",
+   "fixed",
+   "was fixing"
+  ],
+  "answer": "was being fixed",
+  "ja": "そのときコピー機は修理中だったので使えなかった。",
+  "why": "at that time の時点で「修理されているところだった」ので was being fixed。",
+  "wrong": {
+   "was fixing": "能動の進行形で「コピー機が修理していた」になる。",
+   "had fixed": "能動の過去完了で、コピー機が修理する側になってしまう。",
+   "fixed": "能動の過去形で、コピー機が修理する側になってしまう。"
+  }
+ },
+ {
+  "id": "JU-O-003",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 1,
+  "card": "JU-03",
+  "type": "空所補充",
+  "stem": "We'll wait here until all the guests ( ) to their seats.",
+  "choices": [
+   "will have been shown",
+   "have been shown",
+   "have shown",
+   "will be shown"
+  ],
+  "answer": "have been shown",
+  "ja": "お客様が全員席に案内されるまで、私たちはここで待ちます。",
+  "why": "until は時の副詞節なので、未来のことでも現在（完了）形で表す。客は案内される側なので have been shown。",
+  "wrong": {
+   "have shown": "能動の現在完了で「客が案内した」になる。",
+   "will have been shown": "時の副詞節の中では will を使わない。",
+   "will be shown": "時の副詞節の中では will を使わない。"
+  }
+ },
+ {
+  "id": "JU-O-004",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 1,
+  "card": "JU-03",
+  "type": "空所補充",
+  "stem": "When we arrived, the bridge ( ) away by the flood.",
+  "choices": [
+   "has been washed",
+   "had been washed",
+   "had washed",
+   "was washing"
+  ],
+  "answer": "had been washed",
+  "ja": "私たちが着いたときには、橋は洪水で流されてしまっていた。",
+  "why": "着いた（過去）より前に流されていたので過去完了の受動態 had been washed。",
+  "wrong": {
+   "had washed": "能動の過去完了で「橋が洗い流した」になり by と合わない。",
+   "has been washed": "when 節が過去なので現在完了は合わない。",
+   "was washing": "能動の進行形で、橋が流す側になってしまう。"
+  }
+ },
+ {
+  "id": "JU-O-005",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 1,
+  "card": "JU-04",
+  "type": "空所補充",
+  "stem": "The accident could ( ) if the driver had been careful.",
+  "choices": [
+   "be avoided",
+   "have avoided",
+   "have been avoided",
+   "avoid"
+  ],
+  "answer": "have been avoided",
+  "ja": "運転手が注意していれば、その事故は避けられただろう。",
+  "why": "過去の事実に反する仮定の帰結で、事故は「避けられる」側なので could have been avoided。",
+  "wrong": {
+   "be avoided": "could be avoided は現在・未来のことで、if 節の過去完了と合わない。",
+   "have avoided": "能動形で「事故が避けた」になる。",
+   "avoid": "能動の原形で、事故が避ける側になってしまう。"
+  }
+ },
+ {
+  "id": "JU-O-006",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 1,
+  "card": "JU-09",
+  "type": "空所補充",
+  "stem": "Dozens of people ( ) when the bus went off the road.",
+  "choices": [
+   "injured",
+   "have died",
+   "were injured",
+   "were died"
+  ],
+  "answer": "were injured",
+  "ja": "バスが道路から飛び出して何十人もがけがをした。",
+  "why": "人がけがをするのは be injured。when 節が過去なので were injured。",
+  "wrong": {
+   "injured": "能動の過去形で「何十人もが（誰かに）けがをさせた」になる。",
+   "were died": "die は自動詞なので受動態にしない。",
+   "have died": "when 節が過去なので現在完了は合わない。"
+  }
+ },
+ {
+  "id": "JU-O-007",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 1,
+  "card": "JU-11",
+  "type": "空所補充",
+  "stem": "She ( ) in a small town near the sea.",
+  "choices": [
+   "grew up",
+   "grew up by",
+   "was grown up",
+   "had been grown up"
+  ],
+  "answer": "grew up",
+  "ja": "彼女は海の近くの小さな町で育った。",
+  "why": "grow up（育つ）は自動詞なので受動態にしない。",
+  "wrong": {
+   "was grown up": "grow up は自動詞なので受動態にしない。",
+   "had been grown up": "grow up は自動詞なので受動態にしない。",
+   "grew up by": "grew up の後ろに by を置くと場所を表せず、動作主のように見えてしまう。"
+  }
+ },
+ {
+  "id": "JU-O-008",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 1,
+  "card": "JU-11",
+  "type": "空所補充",
+  "stem": "The twins ( ) each other so closely that few people can tell them apart.",
+  "choices": [
+   "are resembled",
+   "resemble with",
+   "are resembled to",
+   "resemble"
+  ],
+  "answer": "resemble",
+  "ja": "その双子はとてもよく似ているので、見分けられる人はほとんどいない。",
+  "why": "resemble は状態を表す他動詞で受動態にせず、前置詞も不要。",
+  "wrong": {
+   "are resembled": "resemble は受動態にしない。",
+   "are resembled to": "resemble は受動態にせず、to も不要。",
+   "resemble with": "resemble は他動詞なので with は不要。"
+  }
+ },
+ {
+  "id": "JU-O-009",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 1,
+  "card": "JU-21",
+  "type": "空所補充",
+  "stem": "The heavy snow ( ) the roof of the old barn last winter.",
+  "choices": [
+   "crushed",
+   "had been crushed",
+   "were crushed",
+   "was crushed"
+  ],
+  "answer": "crushed",
+  "ja": "去年の冬、大雪で古い納屋の屋根がつぶれた。",
+  "why": "雪が屋根を押しつぶした側で、後ろに目的語 the roof があるので能動の crushed。",
+  "wrong": {
+   "was crushed": "受動だと「雪がつぶされた」になり、目的語 the roof と合わない。",
+   "were crushed": "受動態のうえ、主語 snow は単数。",
+   "had been crushed": "受動態だと目的語 the roof と合わない。"
+  }
+ },
+ {
+  "id": "JU-O-010",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 1,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "The noise from the construction site could hardly be put up ( ).",
+  "choices": [
+   "on",
+   "for",
+   "to",
+   "with"
+  ],
+  "answer": "with",
+  "ja": "工事現場からの騒音はとてもがまんできなかった。",
+  "why": "put up with（がまんする）の受動態 be put up with。with を残す。",
+  "wrong": {
+   "on": "put up on という言い方ではがまんの意味にならない。",
+   "to": "put up to は「そそのかす」で意味が合わない。",
+   "for": "put up for は「（売り物・候補）に出す」で意味が合わない。"
+  }
+ },
+ {
+  "id": "JU-O-011",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 2,
+  "card": "JU-05",
+  "type": "空所補充",
+  "stem": "Fans of the band were ( ) by the sudden news of its breakup.",
+  "choices": [
+   "shocked",
+   "to shock",
+   "shock",
+   "shocking"
+  ],
+  "answer": "shocked",
+  "ja": "バンドのファンたちは突然の解散の知らせにショックを受けた。",
+  "why": "shock は「ショックを与える」。人がショックを受けるのは be shocked。",
+  "wrong": {
+   "shocking": "shocking は「（物が）衝撃的な」で、ファンが主語の文に合わない。",
+   "shock": "were の後ろに原形は置けない。",
+   "to shock": "were to shock では「ショックを与えることになっていた」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "JU-O-012",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 2,
+  "card": "JU-05",
+  "type": "空所補充",
+  "stem": "The jury was finally ( ) of his innocence.",
+  "choices": [
+   "convinced",
+   "conviction",
+   "convince",
+   "convincing"
+  ],
+  "answer": "convinced",
+  "ja": "陪審員はついに彼の無実を確信した。",
+  "why": "convince は「確信させる」。人が確信するのは be convinced of ～。",
+  "wrong": {
+   "convincing": "convincing は「説得力のある」で、of ～ と続けて確信の意味にならない。",
+   "convince": "was の後ろに原形は置けない。",
+   "conviction": "conviction は名詞で、陪審員＝確信という関係にならない。"
+  }
+ },
+ {
+  "id": "JU-O-013",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 2,
+  "card": "JU-05",
+  "type": "空所補充",
+  "stem": "He was so absorbed ( ) the game that he didn't hear the phone.",
+  "choices": [
+   "with",
+   "at",
+   "for",
+   "in"
+  ],
+  "answer": "in",
+  "ja": "彼はゲームに夢中になっていて、電話に気づかなかった。",
+  "why": "「～に夢中になっている」は be absorbed in。",
+  "wrong": {
+   "with": "absorbed with とは言わない。",
+   "at": "absorbed at とは言わない。",
+   "for": "absorbed for とは言わない。"
+  }
+ },
+ {
+  "id": "JU-O-014",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 2,
+  "card": "JU-06",
+  "type": "空所補充",
+  "stem": "This poisonous mushroom is easily mistaken ( ) an edible one.",
+  "choices": [
+   "for",
+   "at",
+   "to",
+   "of"
+  ],
+  "answer": "for",
+  "ja": "この毒キノコは食用のキノコとまちがえられやすい。",
+  "why": "mistake A for B（A を B とまちがえる）の受動態 A is mistaken for B。",
+  "wrong": {
+   "to": "mistaken to とは言わない。",
+   "at": "mistaken at とは言わない。",
+   "of": "mistaken of とは言わない。"
+  }
+ },
+ {
+  "id": "JU-O-015",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 2,
+  "card": "JU-06",
+  "type": "空所補充",
+  "stem": "Whenever I hear this song, I am reminded ( ) my high school days.",
+  "choices": [
+   "to",
+   "of",
+   "from",
+   "with"
+  ],
+  "answer": "of",
+  "ja": "この歌を聞くたびに、高校時代を思い出す。",
+  "why": "remind A of B（A に B を思い出させる）の受動態 A is reminded of B。",
+  "wrong": {
+   "to": "remind A to do は「～するよう念を押す」で、名詞は続かない。",
+   "with": "reminded with とは言わない。",
+   "from": "reminded from とは言わない。"
+  }
+ },
+ {
+  "id": "JU-O-016",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 2,
+  "card": "JU-10",
+  "type": "空所補充",
+  "stem": "The house next door ( ) twice this year, so they put in security cameras.",
+  "choices": [
+   "has stolen",
+   "has been stolen",
+   "has been robbed",
+   "has robbed"
+  ],
+  "answer": "has been robbed",
+  "ja": "隣の家は今年2回も強盗に入られたので、防犯カメラを設置した。",
+  "why": "場所（家）が主語なので rob の受動態。twice this year で現在完了の has been robbed。",
+  "wrong": {
+   "has been stolen": "steal の受動態は盗まれた物が主語。家そのものは盗まれていない。",
+   "has robbed": "能動形で「家が襲った」になる。",
+   "has stolen": "能動形で「家が盗んだ」になる。"
+  }
+ },
+ {
+  "id": "JU-O-017",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 2,
+  "card": "JU-10",
+  "type": "空所補充",
+  "stem": "Not only his money but also his passport ( ) during the trip.",
+  "choices": [
+   "stole",
+   "were robbed",
+   "was robbed",
+   "was stolen"
+  ],
+  "answer": "was stolen",
+  "ja": "旅行中、彼はお金だけでなくパスポートまで盗まれた。",
+  "why": "not only A but also B は B に数を合わせる。物が主語なので steal の受動態 was stolen。",
+  "wrong": {
+   "was robbed": "rob の受動態は人・場所が主語。物は主語にしない。",
+   "stole": "能動形で「パスポートが盗んだ」になる。",
+   "were robbed": "rob の受動態は物を主語にしないうえ、B（passport）は単数。"
+  }
+ },
+ {
+  "id": "JU-O-018",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 2,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "This old school rule about hair color should be done away ( ).",
+  "choices": [
+   "for",
+   "from",
+   "to",
+   "with"
+  ],
+  "answer": "with",
+  "ja": "髪の色に関するこの古い校則は廃止されるべきだ。",
+  "why": "do away with（廃止する）の受動態 be done away with。",
+  "wrong": {
+   "from": "do away from とは言わない。",
+   "to": "do away to とは言わない。",
+   "for": "do away for とは言わない。"
+  }
+ },
+ {
+  "id": "JU-O-019",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 2,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "In the past, people with disabilities were often discriminated ( ) when looking for jobs.",
+  "choices": [
+   "against",
+   "with",
+   "from",
+   "to"
+  ],
+  "answer": "against",
+  "ja": "かつて、障害のある人は仕事を探すときにしばしば差別された。",
+  "why": "discriminate against（～を差別する）の受動態 be discriminated against。",
+  "wrong": {
+   "from": "discriminate from は「区別する」の意味で、差別される意味にならない。",
+   "to": "discriminate to とは言わない。",
+   "with": "discriminate with とは言わない。"
+  }
+ },
+ {
+  "id": "JU-O-020",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 2,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "Radio signals are sometimes interfered ( ) by bad weather.",
+  "choices": [
+   "for",
+   "with",
+   "to",
+   "against"
+  ],
+  "answer": "with",
+  "ja": "ラジオの電波は悪天候でじゃまされることがある。",
+  "why": "interfere with（～をじゃまする）の受動態 be interfered with。",
+  "wrong": {
+   "to": "interfere to とは言わない。",
+   "against": "interfere against とは言わない。",
+   "for": "interfere for とは言わない。"
+  }
+ },
+ {
+  "id": "JU-O-021",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 3,
+  "card": "JU-06",
+  "type": "空所補充",
+  "stem": "Space travel was once thought of ( ) an impossible dream.",
+  "choices": [
+   "as",
+   "for",
+   "to",
+   "by"
+  ],
+  "answer": "as",
+  "ja": "宇宙旅行はかつて不可能な夢だと考えられていた。",
+  "why": "think of A as B（A を B とみなす）の受動態 A is thought of as B。",
+  "wrong": {
+   "to": "thought of to とは言わない。",
+   "for": "thought of for とは言わない。",
+   "by": "an impossible dream は動作主ではないので by は合わない。"
+  }
+ },
+ {
+  "id": "JU-O-022",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 3,
+  "card": "JU-06",
+  "type": "空所補充",
+  "stem": "The streets were crowded ( ) tourists during the festival.",
+  "choices": [
+   "at",
+   "of",
+   "to",
+   "with"
+  ],
+  "answer": "with",
+  "ja": "祭りの間、通りは観光客で混雑していた。",
+  "why": "「～で混雑している」は be crowded with。",
+  "wrong": {
+   "of": "crowded of とは言わない。",
+   "to": "crowded to とは言わない。",
+   "at": "crowded at とは言わない。"
+  }
+ },
+ {
+  "id": "JU-O-023",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 3,
+  "card": "JU-14",
+  "type": "空所補充",
+  "stem": "No harm will be done ( ) you if you follow the rules.",
+  "choices": [
+   "with",
+   "for",
+   "to",
+   "at"
+  ],
+  "answer": "to",
+  "ja": "規則を守れば、あなたに害が及ぶことはない。",
+  "why": "do harm to 人 の harm を主語にした受動態 Harm is done to 人。",
+  "wrong": {
+   "for": "do harm の相手は for では表さない。",
+   "with": "do harm の相手は with では表さない。",
+   "at": "do harm の相手は at では表さない。"
+  }
+ },
+ {
+  "id": "JU-O-024",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 3,
+  "card": "JU-14",
+  "type": "空所補充",
+  "stem": "I was ( ) the way to the station by a tourist.",
+  "choices": [
+   "asking",
+   "to ask",
+   "ask",
+   "asked"
+  ],
+  "answer": "asked",
+  "ja": "観光客に駅への道をたずねられた。",
+  "why": "ask 人 物 の人を主語にした受動態 be asked 物。",
+  "wrong": {
+   "asking": "was asking だと「私がたずねていた」になり by と合わない。",
+   "ask": "was の後ろに原形は置けない。",
+   "to ask": "was to ask では「たずねることになっていた」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "JU-O-025",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 3,
+  "card": "JU-15",
+  "type": "空所補充",
+  "stem": "After the storm, many fish were found ( ) on the beach.",
+  "choices": [
+   "death",
+   "dead",
+   "to die",
+   "died"
+  ],
+  "answer": "dead",
+  "ja": "嵐のあと、たくさんの魚が浜辺で死んでいるのが見つかった。",
+  "why": "find O C の受動態で C は形容詞のまま残るので dead。",
+  "wrong": {
+   "death": "death は名詞で、魚＝死という関係にならない。",
+   "died": "die は自動詞なので受動の形にならない。",
+   "to die": "be found to die では「死ぬことがわかった」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "JU-O-026",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 3,
+  "card": "JU-15",
+  "type": "空所補充",
+  "stem": "The result of the election was made ( ) the next morning.",
+  "choices": [
+   "publicity",
+   "publicly",
+   "public",
+   "to public"
+  ],
+  "answer": "public",
+  "ja": "選挙結果は翌朝公表された。",
+  "why": "make O public（O を公表する）の受動態 be made public。C は形容詞のまま。",
+  "wrong": {
+   "publicly": "C には副詞は置けない。",
+   "to public": "make O public の public の前に to は置かない。",
+   "publicity": "publicity は「宣伝・評判」の名詞で、結果＝宣伝の関係にならない。"
+  }
+ },
+ {
+  "id": "JU-O-027",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 3,
+  "card": "JU-15",
+  "type": "空所補充",
+  "stem": "The engine was kept ( ) all night to keep the room warm.",
+  "choices": [
+   "to run",
+   "run",
+   "running",
+   "ran"
+  ],
+  "answer": "running",
+  "ja": "部屋を暖かく保つため、エンジンは一晩中かけたままにされた。",
+  "why": "keep O ～ing（O を～させておく）の受動態 be kept ～ing。",
+  "wrong": {
+   "to run": "be kept の後ろに to do は置かない。",
+   "run": "be kept の後ろに原形は置かない（run は過去分詞と同形だが、ここでは意味が通らない）。",
+   "ran": "was kept の後ろに過去形は置けない。"
+  }
+ },
+ {
+  "id": "JU-O-028",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 3,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "This custom has been ( ) from generation to generation.",
+  "choices": [
+   "handed",
+   "hand down",
+   "handing down",
+   "handed down"
+  ],
+  "answer": "handed down",
+  "ja": "この習慣は代々受け継がれてきた。",
+  "why": "hand down（伝える）の受動態 be handed down。down を残す。",
+  "wrong": {
+   "handed": "down を落とすと「受け継ぐ」の意味にならない。",
+   "handing down": "能動の完了進行形で「習慣が伝えている」になる。",
+   "hand down": "has been の後ろに原形は置けない。"
+  }
+ },
+ {
+  "id": "JU-O-029",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 3,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "The fire was ( ) by the firefighters.",
+  "choices": [
+   "put",
+   "put off",
+   "put out",
+   "putting out"
+  ],
+  "answer": "put out",
+  "ja": "火事は消防士たちによって消された。",
+  "why": "put out（火を消す）の受動態 be put out。",
+  "wrong": {
+   "put": "out を落とすと「消す」の意味にならない。",
+   "putting out": "能動の進行形で「火が消していた」になり by と合わない。",
+   "put off": "put off は「延期する」で火事には合わない。"
+  }
+ },
+ {
+  "id": "JU-O-030",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 3,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "This problem must be ( ) carefully.",
+  "choices": [
+   "looked",
+   "look into",
+   "looking into",
+   "looked into"
+  ],
+  "answer": "looked into",
+  "ja": "この問題は注意深く調べなければならない。",
+  "why": "look into（調べる）の受動態 be looked into。into を残す。",
+  "wrong": {
+   "looked": "into を落とすと「調べる」の意味にならない。",
+   "looking into": "能動の進行形で「問題が調べている」になる。",
+   "look into": "be の後ろに原形は置けない。"
+  }
+ },
+ {
+  "id": "JU-O-031",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 4,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "Being ( ) in front of the whole team made him angry.",
+  "choices": [
+   "shouted",
+   "shouted at",
+   "shout at",
+   "shouting at"
+  ],
+  "answer": "shouted at",
+  "ja": "チーム全員の前でどなられて、彼は腹を立てた。",
+  "why": "shout at（～にどなる）の受動態 be shouted at。主語の Being は動名詞。",
+  "wrong": {
+   "shouted": "at を落とすと「人にどなる」の意味の受動態にならない。",
+   "shouting at": "being shouting at では能動の進行形のような形になり意味が通らない。",
+   "shout at": "being の後ろに原形は置けない。"
+  }
+ },
+ {
+  "id": "JU-O-032",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 4,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "Who were these beautiful decorations ( )?",
+  "choices": [
+   "put up",
+   "putting up",
+   "put up by",
+   "put by"
+  ],
+  "answer": "put up by",
+  "ja": "このきれいな飾りつけは誰がしたのですか。",
+  "why": "Who が by の後ろの動作主なので、文末に by を残して put up by。",
+  "wrong": {
+   "put up": "by を落とすと、Who が文のどこにつながるかわからなくなる。",
+   "putting up": "能動の進行形で「飾りが飾りつけていた」になる。",
+   "put by": "up を落とすと「飾りつける」の意味にならない。"
+  }
+ },
+ {
+  "id": "JU-O-033",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 4,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "Such behavior is frowned ( ) in this country.",
+  "choices": [
+   "upon",
+   "off",
+   "for",
+   "to"
+  ],
+  "answer": "upon",
+  "ja": "そのようなふるまいはこの国では好ましくないとされている。",
+  "why": "frown upon / on（～に難色を示す）の受動態 be frowned upon。",
+  "wrong": {
+   "to": "frown to とは言わない。",
+   "for": "frown for とは言わない。",
+   "off": "frown off とは言わない。"
+  }
+ },
+ {
+  "id": "JU-O-034",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 4,
+  "card": "JU-13",
+  "type": "空所補充",
+  "stem": "Her complaints were taken no notice ( ) by the manager.",
+  "choices": [
+   "by",
+   "to",
+   "of",
+   "with"
+  ],
+  "answer": "of",
+  "ja": "彼女の苦情は店長に全く相手にされなかった。",
+  "why": "take no notice of（～を無視する）の受動態 be taken no notice of。",
+  "wrong": {
+   "to": "take notice to とは言わない。",
+   "by": "of を落として by を置くと、take no notice of のまとまりがこわれる。",
+   "with": "take notice with とは言わない。"
+  }
+ },
+ {
+  "id": "JU-O-035",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 4,
+  "card": "JU-13",
+  "type": "空所補充",
+  "stem": "The safety rules ( ) little attention to by the workers.",
+  "choices": [
+   "paid",
+   "were paying",
+   "were paid",
+   "was paid"
+  ],
+  "answer": "were paid",
+  "ja": "安全規則は作業員たちにほとんど注意を払われていなかった。",
+  "why": "pay little attention to the rules の rules を主語にした受動態。主語は複数なので were paid。",
+  "wrong": {
+   "paid": "能動の過去形で「規則が注意を払った」になる。",
+   "was paid": "主語 rules は複数なので was は合わない。",
+   "were paying": "能動の進行形で、規則が注意を払う側になってしまう。"
+  }
+ },
+ {
+  "id": "JU-O-036",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 4,
+  "card": "JU-13",
+  "type": "空所補充",
+  "stem": "An end was finally put ( ) the long war.",
+  "choices": [
+   "on",
+   "to",
+   "for",
+   "at"
+  ],
+  "answer": "to",
+  "ja": "長い戦争にようやく終止符が打たれた。",
+  "why": "put an end to（～を終わらせる）の end を主語にした受動態。to を残す。",
+  "wrong": {
+   "on": "put an end on とは言わない。",
+   "at": "put an end at とは言わない。",
+   "for": "put an end for とは言わない。"
+  }
+ },
+ {
+  "id": "JU-O-037",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 4,
+  "card": "JU-15",
+  "type": "空所補充",
+  "stem": "The suspect was declared ( ) by the court.",
+  "choices": [
+   "innocent",
+   "to innocent",
+   "innocently",
+   "innocence"
+  ],
+  "answer": "innocent",
+  "ja": "容疑者は裁判所によって無罪と宣告された。",
+  "why": "declare O C（O を C と宣言する）の受動態。C は形容詞のまま残るので innocent。",
+  "wrong": {
+   "innocently": "C には副詞は置けない。",
+   "innocence": "innocence は名詞で、容疑者＝無罪という状態の関係にならない。",
+   "to innocent": "declare O C の C の前に to は置かない。"
+  }
+ },
+ {
+  "id": "JU-O-038",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 4,
+  "card": "JU-15",
+  "type": "空所補充",
+  "stem": "The cake was kept ( ) in the refrigerator until the party.",
+  "choices": [
+   "to cool",
+   "coldness",
+   "coldly",
+   "cold"
+  ],
+  "answer": "cold",
+  "ja": "ケーキはパーティーまで冷蔵庫で冷やしておかれた。",
+  "why": "keep O C（O を C に保つ）の受動態。C は形容詞のまま残るので cold。",
+  "wrong": {
+   "coldly": "C には副詞は置けない。",
+   "coldness": "coldness は名詞で、ケーキ＝冷たさの関係にならない。",
+   "to cool": "be kept to cool という形はない。"
+  }
+ },
+ {
+  "id": "JU-O-039",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 4,
+  "card": "JU-16",
+  "type": "空所補充",
+  "stem": "The two leaders were seen ( ) hands at the start of the meeting.",
+  "choices": [
+   "shake",
+   "to shake",
+   "shaken",
+   "shook"
+  ],
+  "answer": "to shake",
+  "ja": "会談の冒頭で、2人の指導者が握手するのが見られた。",
+  "why": "知覚動詞 see の受動態では to が復活する。be seen to do。",
+  "wrong": {
+   "shake": "能動の see O 原形の形のまま to を落としている。",
+   "shook": "were seen の後ろに過去形は置けない。",
+   "shaken": "shaken だと「指導者が振られた」という意味のない形になる。"
+  }
+ },
+ {
+  "id": "JU-O-040",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 4,
+  "card": "JU-17",
+  "type": "空所補充",
+  "stem": "Robots are increasingly used ( ) dangerous work in factories.",
+  "choices": [
+   "done",
+   "to doing",
+   "doing",
+   "to do"
+  ],
+  "answer": "to do",
+  "ja": "ロボットは工場の危険な作業をするのにますます使われている。",
+  "why": "use O to do（O を～するのに使う）の受動態 be used to do。「慣れている」の be used to ～ing ではない。",
+  "wrong": {
+   "to doing": "be used to ～ing は「～に慣れている」で、ロボットが主語の文に合わない。",
+   "doing": "are used doing という形はない。",
+   "done": "are used done という形はない。"
+  }
+ },
+ {
+  "id": "JU-O-041",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 5,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "Many old houses in this area have been ( ) to build apartments.",
+  "choices": [
+   "torn",
+   "tearing down",
+   "torn down",
+   "tear down"
+  ],
+  "answer": "torn down",
+  "ja": "この地域の古い家の多くは、アパートを建てるために取り壊された。",
+  "why": "tear down（取り壊す）の受動態 be torn down。down を残す。",
+  "wrong": {
+   "torn": "down を落とすと「取り壊す」の意味にならない。",
+   "tearing down": "能動の完了進行形で「家が取り壊している」になる。",
+   "tear down": "have been の後ろに原形は置けない。"
+  }
+ },
+ {
+  "id": "JU-O-042",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 5,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "The traffic accident was ( ) by the driver's carelessness.",
+  "choices": [
+   "brought out",
+   "brought about",
+   "brought",
+   "bringing about"
+  ],
+  "answer": "brought about",
+  "ja": "その交通事故は運転手の不注意によって引き起こされた。",
+  "why": "bring about（引き起こす）の受動態 be brought about。",
+  "wrong": {
+   "brought": "about を落とすと「引き起こす」の意味にならない。",
+   "bringing about": "能動の進行形で、事故が引き起こす側になってしまう。",
+   "brought out": "bring out は「明らかにする・引き出す」で意味が合わない。"
+  }
+ },
+ {
+  "id": "JU-O-043",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 5,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "The plan was ( ) because of a lack of money.",
+  "choices": [
+   "given in",
+   "given up",
+   "giving up",
+   "give up"
+  ],
+  "answer": "given up",
+  "ja": "その計画は資金不足のためにあきらめられた。",
+  "why": "give up（あきらめる）の受動態 be given up。",
+  "wrong": {
+   "given in": "give in は「屈する」で自動詞として働き、受動態にならない。",
+   "giving up": "能動の進行形で「計画があきらめていた」になる。",
+   "give up": "was の後ろに原形は置けない。"
+  }
+ },
+ {
+  "id": "JU-O-044",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 5,
+  "card": "JU-13",
+  "type": "空所補充",
+  "stem": "Too much emphasis has been ( ) on test scores.",
+  "choices": [
+   "taken",
+   "placed",
+   "place",
+   "placing"
+  ],
+  "answer": "placed",
+  "ja": "テストの点数があまりにも重視されてきた。",
+  "why": "place emphasis on（～を重視する）の emphasis を主語にした受動態 has been placed。",
+  "wrong": {
+   "placing": "能動の完了進行形で、emphasis が置く側になってしまう。",
+   "place": "has been の後ろに原形は置けない。",
+   "taken": "emphasis は take とは組み合わせない。"
+  }
+ },
+ {
+  "id": "JU-O-045",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 5,
+  "card": "JU-13",
+  "type": "空所補充",
+  "stem": "The little girl was ( ) sight of in the crowd.",
+  "choices": [
+   "missed",
+   "lose",
+   "losing",
+   "lost"
+  ],
+  "answer": "lost",
+  "ja": "その女の子は人ごみの中で見失われた。",
+  "why": "lose sight of の受動態 be lost sight of。",
+  "wrong": {
+   "losing": "能動の進行形で、女の子が見失う側になってしまう。",
+   "lose": "was の後ろに原形は置けない。",
+   "missed": "miss sight of とは言わない。"
+  }
+ },
+ {
+  "id": "JU-O-046",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 5,
+  "card": "JU-13",
+  "type": "空所補充",
+  "stem": "Her efforts were ( ) light of by her coworkers.",
+  "choices": [
+   "made",
+   "taken",
+   "had",
+   "making"
+  ],
+  "answer": "made",
+  "ja": "彼女の努力は同僚に軽んじられた。",
+  "why": "make light of（～を軽んじる）の受動態 be made light of。",
+  "wrong": {
+   "making": "能動の進行形で、努力が軽んじる側になってしまう。",
+   "taken": "take light of とは言わない。",
+   "had": "have light of とは言わない。"
+  }
+ },
+ {
+  "id": "JU-O-047",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 5,
+  "card": "JU-17",
+  "type": "空所補充",
+  "stem": "He is used ( ) up early in the morning.",
+  "choices": [
+   "getting",
+   "get",
+   "to getting",
+   "to get"
+  ],
+  "answer": "to getting",
+  "ja": "彼は朝早く起きることに慣れている。",
+  "why": "人が主語で「～に慣れている」は be used to ～ing。to は前置詞。",
+  "wrong": {
+   "to get": "be used to do は「～するのに使われる」で、人が主語のこの文では意味が通らない。",
+   "getting": "be used の後ろに直接 ～ing は置かない。to が必要。",
+   "get": "is used get という形はない。"
+  }
+ },
+ {
+  "id": "JU-O-048",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 5,
+  "card": "JU-17",
+  "type": "空所補充",
+  "stem": "We were asked ( ) our phones off during the concert.",
+  "choices": [
+   "turned",
+   "turning",
+   "turn",
+   "to turn"
+  ],
+  "answer": "to turn",
+  "ja": "私たちはコンサート中は電話の電源を切るように求められた。",
+  "why": "ask O to do の受動態 be asked to do。",
+  "wrong": {
+   "turning": "be asked の後ろに ～ing は置かない。",
+   "turn": "be asked の後ろに原形は置かない。",
+   "turned": "were asked turned という形はない。"
+  }
+ },
+ {
+  "id": "JU-O-049",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 5,
+  "card": "JU-18",
+  "type": "空所補充",
+  "stem": "The castle is said ( ) by fire about three hundred years ago.",
+  "choices": [
+   "to have destroyed",
+   "being destroyed",
+   "that it was destroyed",
+   "to have been destroyed"
+  ],
+  "answer": "to have been destroyed",
+  "ja": "その城は約300年前に火事で焼け落ちたと言われている。",
+  "why": "言われているのは今、破壊されたのは過去で、城は「破壊される」側なので to have been destroyed。",
+  "wrong": {
+   "to have destroyed": "能動の完了不定詞で「城が破壊した」になり by と合わない。",
+   "being destroyed": "is said の後ろに ～ing は置かない。",
+   "that it was destroyed": "It 以外が主語の is said の後ろに that 節は続けない。"
+  }
+ },
+ {
+  "id": "JU-O-050",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 5,
+  "card": "JU-18",
+  "type": "空所補充",
+  "stem": "The Earth was once thought ( ) flat.",
+  "choices": [
+   "that it was",
+   "to be",
+   "be",
+   "being"
+  ],
+  "answer": "to be",
+  "ja": "地球はかつて平らだと考えられていた。",
+  "why": "考えられていた時と平らだと思われた時が同じなので to be。It 以外が主語なので to 不定詞。",
+  "wrong": {
+   "that it was": "It 以外が主語の was thought の後ろに that 節は続けない。",
+   "being": "was thought の後ろに ～ing は置かない。",
+   "be": "was thought の後ろに原形は置かない。to が必要。"
+  }
+ },
+ {
+  "id": "JU-O-051",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 6,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "The fire alarm was ( ) by a student as a joke.",
+  "choices": [
+   "set out",
+   "set off",
+   "setting off",
+   "set"
+  ],
+  "answer": "set off",
+  "ja": "火災報知器は生徒がいたずらで鳴らしたものだった。",
+  "why": "set off（作動させる）の受動態 be set off。",
+  "wrong": {
+   "set": "off を落とすと「鳴らす」の意味にならない。",
+   "setting off": "能動の進行形で「報知器が鳴らしていた」になり by と合わない。",
+   "set out": "set out は「出発する・並べる」で意味が合わない。"
+  }
+ },
+ {
+  "id": "JU-O-052",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 6,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "The missing child was ( ) all night.",
+  "choices": [
+   "looking for",
+   "look for",
+   "looked for",
+   "looked"
+  ],
+  "answer": "looked for",
+  "ja": "行方不明の子どもは一晩中捜索された。",
+  "why": "look for（捜す）の受動態 be looked for。for を残す。",
+  "wrong": {
+   "looked": "for を落とすと「捜す」の意味の受動態にならない。",
+   "looking for": "能動の進行形で「子どもが捜していた」になる。",
+   "look for": "was の後ろに原形は置けない。"
+  }
+ },
+ {
+  "id": "JU-O-053",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 6,
+  "card": "JU-12",
+  "type": "空所補充",
+  "stem": "The whole story was ( ) by the writer.",
+  "choices": [
+   "made",
+   "made up",
+   "making up",
+   "make up"
+  ],
+  "answer": "made up",
+  "ja": "その話はすべて作家のでっちあげだった。",
+  "why": "make up（でっちあげる）の受動態 be made up。",
+  "wrong": {
+   "made": "up を落とすと「でっちあげる」の意味にならない。",
+   "making up": "能動の進行形で「話がでっちあげていた」になる。",
+   "make up": "was の後ろに原形は置けない。"
+  }
+ },
+ {
+  "id": "JU-O-054",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 6,
+  "card": "JU-18",
+  "type": "空所補充",
+  "stem": "Ten people are reported ( ) injured in the explosion.",
+  "choices": [
+   "to have been",
+   "having been",
+   "to have",
+   "that they were"
+  ],
+  "answer": "to have been",
+  "ja": "その爆発で10人がけがをしたと報じられている。",
+  "why": "報じられているのは今、けがをしたのは過去なので、完了不定詞の受動 to have been injured。",
+  "wrong": {
+   "to have": "to have injured だと「10人がけがをさせた」になる。",
+   "that they were": "人が主語の are reported の後ろに that 節は続けない。",
+   "having been": "are reported の後ろに ～ing は置かない。"
+  }
+ },
+ {
+  "id": "JU-O-055",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 6,
+  "card": "JU-18",
+  "type": "空所補充",
+  "stem": "It ( ) that the plan will be carried out next year.",
+  "choices": [
+   "is expected",
+   "expects",
+   "is expecting",
+   "has expected"
+  ],
+  "answer": "is expected",
+  "ja": "その計画は来年実行される見込みだ。",
+  "why": "It is expected that ～ で「～と予想されている」。",
+  "wrong": {
+   "expects": "能動形で「それが予想する」になる。",
+   "has expected": "能動の現在完了で意味が通らない。",
+   "is expecting": "能動の進行形で意味が通らない。"
+  }
+ },
+ {
+  "id": "JU-O-056",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 6,
+  "card": "JU-19",
+  "type": "空所補充",
+  "stem": "By whom ( ) this famous novel written?",
+  "choices": [
+   "did",
+   "had",
+   "were",
+   "was"
+  ],
+  "answer": "was",
+  "ja": "この有名な小説は誰によって書かれたのですか。",
+  "why": "受動態の疑問文なので be動詞。主語 novel は単数なので was。",
+  "wrong": {
+   "did": "受動態の疑問文に did は使わない。",
+   "had": "had this novel written だと「書いてもらった」の形で、主語がない。",
+   "were": "主語 novel は単数なので were は合わない。"
+  }
+ },
+ {
+  "id": "JU-O-057",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 6,
+  "card": "JU-19",
+  "type": "空所補充",
+  "stem": "Don't let yourself ( ) by such an easy trick.",
+  "choices": [
+   "to be fooled",
+   "be fooled",
+   "fool",
+   "fooled"
+  ],
+  "answer": "be fooled",
+  "ja": "そんな簡単なわなにだまされないようにしなさい。",
+  "why": "Don't let O be p.p.。自分が「だまされる」側なので be fooled。",
+  "wrong": {
+   "fool": "let yourself fool だと「自分がだます」になる。",
+   "fooled": "let O の後ろは原形なので、be を落とした形は置けない。",
+   "to be fooled": "let O の後ろに to は置かない。"
+  }
+ },
+ {
+  "id": "JU-O-058",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 6,
+  "card": "JU-20",
+  "type": "空所補充",
+  "stem": "She had her request ( ) by the company.",
+  "choices": [
+   "turned down",
+   "turning down",
+   "turn down",
+   "to turn down"
+  ],
+  "answer": "turned down",
+  "ja": "彼女は会社に要望を却下された。",
+  "why": "要望は「却下される」側なので have O p.p.（被害）。",
+  "wrong": {
+   "turn down": "have O 原形だと「要望が却下する」になる。",
+   "turning down": "have O ～ing だと「要望が却下している」になる。",
+   "to turn down": "have O to do はこの意味では使わない。"
+  }
+ },
+ {
+  "id": "JU-O-059",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 6,
+  "card": "JU-20",
+  "type": "空所補充",
+  "stem": "You'd better have that tooth ( ) as soon as possible.",
+  "choices": [
+   "pulled out",
+   "pulling out",
+   "to pull out",
+   "pull out"
+  ],
+  "answer": "pulled out",
+  "ja": "その歯はできるだけ早く抜いてもらったほうがいい。",
+  "why": "歯は「抜かれる」側なので have O p.p.（使役）。",
+  "wrong": {
+   "pull out": "have O 原形だと「歯が抜く」になる。",
+   "pulling out": "have O ～ing だと「歯が抜いている」になる。",
+   "to pull out": "have O to do はこの意味では使わない。"
+  }
+ },
+ {
+  "id": "JU-O-060",
+  "unit": "受動態",
+  "level": "応用",
+  "set": 6,
+  "card": "JU-20",
+  "type": "空所補充",
+  "stem": "She had her suitcase ( ) at the airport.",
+  "choices": [
+   "search",
+   "searching",
+   "searched",
+   "to search"
+  ],
+  "answer": "searched",
+  "ja": "彼女は空港でスーツケースを調べられた。",
+  "why": "スーツケースは「調べられる」側なので have O p.p.。",
+  "wrong": {
+   "search": "have O 原形だと「スーツケースが調べる」になる。",
+   "searching": "have O ～ing だと「スーツケースが調べている」になる。",
+   "to search": "have O to do はこの意味では使わない。"
+  }
+ }
+]

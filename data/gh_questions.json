@@ -1,0 +1,4142 @@
+[
+ {
+  "id": "GH-K-001",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 1,
+  "card": "GH-02",
+  "type": "空所補充",
+  "stem": "Can you tell me what ( ) to the old bridge?",
+  "choices": [
+   "did it happen",
+   "was happened",
+   "it happened",
+   "happened"
+  ],
+  "answer": "happened",
+  "ja": "その古い橋に何が起きたのか教えてくれますか。",
+  "why": "what が主語なので「what＋V」のまま。happen は自動詞。",
+  "wrong": {
+   "it happened": "what が主語なので it は不要。",
+   "did it happen": "did を使った疑問文の語順で、主語も余計。",
+   "was happened": "happen は自動詞なので受け身にできない。"
+  }
+ },
+ {
+  "id": "GH-K-002",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 1,
+  "card": "GH-01",
+  "type": "空所補充",
+  "stem": "Do you know where ( )?",
+  "choices": [
+   "is the new library",
+   "the new library is",
+   "does the new library",
+   "the new library are"
+  ],
+  "answer": "the new library is",
+  "ja": "新しい図書館がどこにあるか知っていますか。",
+  "why": "know の目的語になる間接疑問なので「疑問詞＋S＋V」の語順にする。",
+  "wrong": {
+   "is the new library": "疑問文の語順（V＋S）のままになっている。",
+   "the new library are": "主語 the new library は単数なので are は使えない。",
+   "does the new library": "does を入れた疑問文の形で、動詞もない。"
+  }
+ },
+ {
+  "id": "GH-K-003",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 1,
+  "card": "GH-03",
+  "type": "空所補充",
+  "stem": "Can you guess ( ) this is?",
+  "choices": [
+   "bag whose",
+   "who's bag",
+   "whose the bag",
+   "whose bag"
+  ],
+  "answer": "whose bag",
+  "ja": "これがだれのかばんかわかりますか。",
+  "why": "whose bag で1つのかたまり。その後ろに this is（S＋V）。",
+  "wrong": {
+   "bag whose": "whose が名詞の後ろにきている。",
+   "who's bag": "who's は who is の短縮形で「だれの」にならない。",
+   "whose the bag": "whose＋名詞に the はつけない。"
+  }
+ },
+ {
+  "id": "GH-K-004",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 1,
+  "card": "GH-17",
+  "type": "空所補充",
+  "stem": "I didn't buy ( ) books at the bookstore.",
+  "choices": [
+   "no",
+   "neither",
+   "none",
+   "any"
+  ],
+  "answer": "any",
+  "ja": "その本屋では1冊も本を買わなかった。",
+  "why": "not ～ any ＝「1つも～ない」。",
+  "wrong": {
+   "no": "didn't と no を重ねると二重否定になる。",
+   "none": "none は名詞の前に置けない。",
+   "neither": "neither は単数名詞の前に置き、didn't とも重ねない。"
+  }
+ },
+ {
+  "id": "GH-K-005",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 1,
+  "card": "GH-13",
+  "type": "空所補充",
+  "stem": "A: Didn't you lock the door? B: ( ). I forgot.",
+  "choices": [
+   "Yes, I didn't",
+   "No, I didn't",
+   "No, I did",
+   "Yes, I did"
+  ],
+  "answer": "No, I didn't",
+  "ja": "A: ドアのかぎをかけなかったの？ B: うん、かけなかった。忘れたんだ。",
+  "why": "「かけなかった」という否定の内容なので No, I didn't。",
+  "wrong": {
+   "Yes, I didn't": "Yes の後ろに否定は続かない。",
+   "Yes, I did": "Yes, I did は「かけた」となり、I forgot と合わない。",
+   "No, I did": "No の後ろに肯定は続かない。"
+  }
+ },
+ {
+  "id": "GH-K-006",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 1,
+  "card": "GH-06",
+  "type": "空所補充",
+  "stem": "We talked about ( ) for the school trip.",
+  "choices": [
+   "where should we go",
+   "where we should go",
+   "where should go we",
+   "we should go where"
+  ],
+  "answer": "where we should go",
+  "ja": "修学旅行でどこへ行くべきかについて話し合った。",
+  "why": "前置詞 about の目的語の間接疑問。「where＋S＋V」の語順。",
+  "wrong": {
+   "where should we go": "助動詞が主語の前に出た疑問文の語順。",
+   "we should go where": "疑問詞が節の先頭にない。",
+   "where should go we": "主語が動詞の後ろにきている。"
+  }
+ },
+ {
+  "id": "GH-K-007",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 1,
+  "card": "GH-16",
+  "type": "空所補充",
+  "stem": "( ) the students passed the test; some of them failed.",
+  "choices": [
+   "None of",
+   "No",
+   "Not all",
+   "All"
+  ],
+  "answer": "Not all",
+  "ja": "生徒全員がテストに合格したわけではなく、何人かは不合格だった。",
+  "why": "後半で「何人かは落ちた」とあるので、部分否定 Not all。",
+  "wrong": {
+   "All": "All だと全員合格となり、後半と合わない。",
+   "None of": "None of だと全員不合格となり、some of them failed と合わない。",
+   "No": "No の後ろに the は続かない。"
+  }
+ },
+ {
+  "id": "GH-K-008",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 1,
+  "card": "GH-19",
+  "type": "空所補充",
+  "stem": "I was not ( ) surprised; I had expected the news.",
+  "choices": [
+   "few",
+   "a few",
+   "a little",
+   "a bit"
+  ],
+  "answer": "a bit",
+  "ja": "私は少しも驚かなかった。その知らせを予想していたからだ。",
+  "why": "not a bit ＝「少しも～ない」。予想していたので驚かなかった。",
+  "wrong": {
+   "a little": "not a little は「大いに」となり、予想していたことと合わない。",
+   "few": "few は数えられる名詞に使い、形容詞を修飾しない。",
+   "a few": "a few も数えられる名詞に使う。"
+  }
+ },
+ {
+  "id": "GH-K-009",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 1,
+  "card": "GH-11",
+  "type": "空所補充",
+  "stem": "This bridge was built a long time ago, ( )?",
+  "choices": [
+   "wasn't this",
+   "isn't it",
+   "wasn't it",
+   "didn't it"
+  ],
+  "answer": "wasn't it",
+  "ja": "この橋はずっと昔に建てられたんですよね。",
+  "why": "受け身の過去 was built なので wasn't it。主語 this bridge は it で受ける。",
+  "wrong": {
+   "didn't it": "受け身の文は be 動詞で受ける。",
+   "isn't it": "過去の話なので現在形は合わない。",
+   "wasn't this": "タグの主語は it にする。"
+  }
+ },
+ {
+  "id": "GH-K-010",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 1,
+  "card": "GH-07",
+  "type": "空所補充",
+  "stem": "Do you know who Ken went to the movies ( )?",
+  "choices": [
+   "and",
+   "with",
+   "along",
+   "together"
+  ],
+  "answer": "with",
+  "ja": "ケンがだれと映画に行ったのか知っていますか。",
+  "why": "「だれと」は who ～ with。前置詞 with が節の最後に残る。",
+  "wrong": {
+   "together": "together は副詞で、who を目的語にとれない。",
+   "and": "and の後ろに語がなく、文が成り立たない。",
+   "along": "along だけでは「だれと」の意味にならない（along with が必要）。"
+  }
+ },
+ {
+  "id": "GH-K-011",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 2,
+  "card": "GH-12",
+  "type": "空所補充",
+  "stem": "Let's take a break, ( )?",
+  "choices": [
+   "won't we",
+   "don't we",
+   "shall we",
+   "will you"
+  ],
+  "answer": "shall we",
+  "ja": "ひと休みしましょうよ。",
+  "why": "Let's ～ の付加疑問は shall we?。",
+  "wrong": {
+   "will you": "will you は命令文につけるタグ。",
+   "don't we": "Let's の文に don't we はつけない。",
+   "won't we": "Let's の文に won't we はつけない。"
+  }
+ },
+ {
+  "id": "GH-K-012",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 2,
+  "card": "GH-07",
+  "type": "空所補充",
+  "stem": "I'd like to know ( ) the weather is like in Okinawa in March.",
+  "choices": [
+   "which",
+   "why",
+   "how",
+   "what"
+  ],
+  "answer": "what",
+  "ja": "3月の沖縄の天気がどんな感じなのか知りたい。",
+  "why": "like の目的語が欠けているので what。what ～ like で「どんな～か」。",
+  "wrong": {
+   "how": "how は副詞なので、like の目的語になれない。",
+   "which": "which は選択肢の中から選ぶときに使い、ここでは合わない。",
+   "why": "why は副詞なので like の目的語になれない。"
+  }
+ },
+ {
+  "id": "GH-K-013",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 2,
+  "card": "GH-19",
+  "type": "空所補充",
+  "stem": "His story is ( ) no means true.",
+  "choices": [
+   "on",
+   "at",
+   "by",
+   "in"
+  ],
+  "answer": "by",
+  "ja": "彼の話は決して本当ではない。",
+  "why": "by no means ＝「決して～ない」。",
+  "wrong": {
+   "at": "at no means とは言わない。",
+   "in": "in no means とは言わない。",
+   "on": "on no means とは言わない。"
+  }
+ },
+ {
+  "id": "GH-K-014",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 2,
+  "card": "GH-04",
+  "type": "空所補充",
+  "stem": "( ) is still a mystery.",
+  "choices": [
+   "Why died the dinosaurs out",
+   "The dinosaurs why died out",
+   "Why did the dinosaurs die out",
+   "Why the dinosaurs died out"
+  ],
+  "answer": "Why the dinosaurs died out",
+  "ja": "恐竜がなぜ絶滅したのかはいまだに謎だ。",
+  "why": "文の主語になる間接疑問も「疑問詞＋S＋V」の語順。",
+  "wrong": {
+   "Why did the dinosaurs die out": "主語の中に疑問文の語順を使っている。",
+   "Why died the dinosaurs out": "V＋S の順になっている。",
+   "The dinosaurs why died out": "疑問詞が節の先頭にない。"
+  }
+ },
+ {
+  "id": "GH-K-015",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 2,
+  "card": "GH-06",
+  "type": "空所補充",
+  "stem": "I have no idea ( ) he lives.",
+  "choices": [
+   "where",
+   "which",
+   "what",
+   "that"
+  ],
+  "answer": "where",
+  "ja": "彼がどこに住んでいるのかまったくわからない。",
+  "why": "he lives の後ろに場所の語がないので、場所をたずねる where。",
+  "wrong": {
+   "that": "that だと「どこに」の意味が出ず、he lives だけでは内容にならない。",
+   "what": "what は名詞の働きなので、欠けた名詞のない he lives には使えない。",
+   "which": "which も名詞の働きで、ここでは欠けた名詞がない。"
+  }
+ },
+ {
+  "id": "GH-K-016",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 2,
+  "card": "GH-16",
+  "type": "空所補充",
+  "stem": "I don't know ( ) of his sisters; I have met only one of them.",
+  "choices": [
+   "none",
+   "neither",
+   "either",
+   "both"
+  ],
+  "answer": "both",
+  "ja": "彼の姉妹を2人とも知っているわけではない。1人にしか会ったことがない。",
+  "why": "not＋both ＝「両方とも～とは限らない」。1人だけ知っているので部分否定。",
+  "wrong": {
+   "either": "not ～ either は「どちらも知らない」となり、1人に会ったことと合わない。",
+   "neither": "don't と neither を重ねると二重否定になる。",
+   "none": "none は3人以上に使い、don't とも重ねない。"
+  }
+ },
+ {
+  "id": "GH-K-017",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 2,
+  "card": "GH-13",
+  "type": "空所補充",
+  "stem": "A: Isn't this your bag? B: ( ). Thank you for finding it.",
+  "choices": [
+   "No, it is",
+   "Yes, it is",
+   "No, it isn't",
+   "Yes, it isn't"
+  ],
+  "answer": "Yes, it is",
+  "ja": "A: これ、あなたのかばんじゃない？ B: ええ、私のです。見つけてくれてありがとう。",
+  "why": "「私のかばんだ」という肯定の内容なので Yes, it is。",
+  "wrong": {
+   "No, it is": "No の後ろに肯定は続かない。",
+   "No, it isn't": "No, it isn't は「私のではない」となり、お礼と合わない。",
+   "Yes, it isn't": "Yes の後ろに否定は続かない。"
+  }
+ },
+ {
+  "id": "GH-K-018",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 2,
+  "card": "GH-01",
+  "type": "空所補充",
+  "stem": "I can't remember why ( ) so angry yesterday.",
+  "choices": [
+   "she was",
+   "was she",
+   "she is",
+   "did she be"
+  ],
+  "answer": "she was",
+  "ja": "彼女が昨日なぜあんなに怒っていたのか思い出せない。",
+  "why": "間接疑問は S＋V の語順。yesterday があるので過去形 was。",
+  "wrong": {
+   "was she": "疑問文の語順が残っている。",
+   "she is": "yesterday の話なので現在形は合わない。",
+   "did she be": "be 動詞の文に did は使わない。"
+  }
+ },
+ {
+  "id": "GH-K-019",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 2,
+  "card": "GH-02",
+  "type": "空所補充",
+  "stem": "Nobody knows who ( ) the first prize.",
+  "choices": [
+   "will win",
+   "will he win",
+   "winning",
+   "he will win"
+  ],
+  "answer": "will win",
+  "ja": "だれが1等賞をとるのかだれにもわからない。",
+  "why": "who が主語なので、そのまま「who＋will＋V」。",
+  "wrong": {
+   "will he win": "疑問文の語順で、主語 he も余計。",
+   "he will win": "who が主語なので he は不要。",
+   "winning": "-ing だけでは動詞にならない。"
+  }
+ },
+ {
+  "id": "GH-K-020",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 2,
+  "card": "GH-17",
+  "type": "空所補充",
+  "stem": "My grandmother has ( ) been abroad.",
+  "choices": [
+   "never",
+   "ever",
+   "any",
+   "none"
+  ],
+  "answer": "never",
+  "ja": "祖母は一度も海外に行ったことがない。",
+  "why": "現在完了で「一度も～ない」は never。",
+  "wrong": {
+   "ever": "ever は肯定文の現在完了ではふつう使わず、否定の意味も出ない。",
+   "any": "any は副詞として been の前に置けない。",
+   "none": "none は代名詞なので、ここには置けない。"
+  }
+ },
+ {
+  "id": "GH-K-021",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 3,
+  "card": "GH-04",
+  "type": "空所補充",
+  "stem": "How the two accidents happened ( ) still under investigation.",
+  "choices": [
+   "were",
+   "is",
+   "does",
+   "are"
+  ],
+  "answer": "is",
+  "ja": "その2件の事故がどのように起きたのかは、まだ調査中だ。",
+  "why": "「How＋S＋V」のかたまりが主語なので単数扱い。accidents が複数でも動詞は is。",
+  "wrong": {
+   "are": "間接疑問の主語は単数扱いなので、accidents につられて are にしない。",
+   "does": "under investigation の前には be 動詞が必要。",
+   "were": "単数扱いで、still から現在の話なので were は合わない。"
+  }
+ },
+ {
+  "id": "GH-K-022",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 3,
+  "card": "GH-23",
+  "type": "空所補充",
+  "stem": "I ( ) he will come to the party.",
+  "choices": [
+   "not think",
+   "am not think",
+   "think not",
+   "don't think"
+  ],
+  "answer": "don't think",
+  "ja": "彼はパーティーに来ないと思う。",
+  "why": "「～しないと思う」は否定を前に出して I don't think S V。",
+  "wrong": {
+   "think not": "think not の後ろに文を続けることはできない。",
+   "not think": "一般動詞の否定には don't が必要。",
+   "am not think": "be 動詞と一般動詞を並べられない。"
+  }
+ },
+ {
+  "id": "GH-K-023",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 3,
+  "card": "GH-17",
+  "type": "空所補充",
+  "stem": "( ) student in the class could answer the question.",
+  "choices": [
+   "Nothing",
+   "Not",
+   "No",
+   "None"
+  ],
+  "answer": "No",
+  "ja": "クラスのどの生徒もその質問に答えられなかった。",
+  "why": "名詞 student の前に置けるのは形容詞の No。",
+  "wrong": {
+   "None": "None は代名詞で名詞の前に置けない。",
+   "Not": "Not は名詞の前に置いて主語を作れない。",
+   "Nothing": "Nothing は代名詞で名詞の前に置けない。"
+  }
+ },
+ {
+  "id": "GH-K-024",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 3,
+  "card": "GH-06",
+  "type": "空所補充",
+  "stem": "The committee argued as to ( ) the festival.",
+  "choices": [
+   "who should they host",
+   "who host should",
+   "who should host",
+   "should who host"
+  ],
+  "answer": "who should host",
+  "ja": "委員会は、だれが祭りの主催をすべきかについて議論した。",
+  "why": "as to（～について）の後ろの間接疑問。who が主語なので「who＋should＋V」。",
+  "wrong": {
+   "who should they host": "who が主語なので they は不要。",
+   "should who host": "助動詞が疑問詞の前に出ている。",
+   "who host should": "助動詞と動詞の順が逆。"
+  }
+ },
+ {
+  "id": "GH-K-025",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 3,
+  "card": "GH-11",
+  "type": "空所補充",
+  "stem": "Your sister plays the piano, ( )?",
+  "choices": [
+   "doesn't your sister",
+   "isn't she",
+   "don't she",
+   "doesn't she"
+  ],
+  "answer": "doesn't she",
+  "ja": "お姉さんはピアノをひくんですよね。",
+  "why": "一般動詞 plays（3人称単数・現在）の肯定文なので doesn't she。",
+  "wrong": {
+   "isn't she": "plays は一般動詞なので be 動詞では受けない。",
+   "don't she": "主語 she は3人称単数なので don't は使えない。",
+   "doesn't your sister": "タグの主語は代名詞にする。"
+  }
+ },
+ {
+  "id": "GH-K-026",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 3,
+  "card": "GH-13",
+  "type": "空所補充",
+  "stem": "A: Haven't you finished your report yet? B: ( ). I'll finish it tonight.",
+  "choices": [
+   "Yes, I haven't",
+   "No, I haven't",
+   "Yes, I have",
+   "No, I have"
+  ],
+  "answer": "No, I haven't",
+  "ja": "A: まだレポートを書き終えていないの？ B: うん、まだなんだ。今夜終わらせるよ。",
+  "why": "「終えていない」という否定の内容なので No, I haven't。",
+  "wrong": {
+   "Yes, I haven't": "Yes の後ろに否定は続かない。",
+   "Yes, I have": "Yes, I have は「終えた」となり、今夜終わらせると合わない。",
+   "No, I have": "No の後ろに肯定は続かない。"
+  }
+ },
+ {
+  "id": "GH-K-027",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 3,
+  "card": "GH-01",
+  "type": "空所補充",
+  "stem": "Please tell me what ( ) in your free time.",
+  "choices": [
+   "usually do you",
+   "do you usually do",
+   "you usually does",
+   "you usually do"
+  ],
+  "answer": "you usually do",
+  "ja": "ひまなときにふだん何をしているのか教えてください。",
+  "why": "tell me の後ろの間接疑問は「what＋S＋V」。do / does の疑問の形は消える。",
+  "wrong": {
+   "do you usually do": "疑問文の語順（do you）が残っている。",
+   "you usually does": "主語 you に does は使えない。",
+   "usually do you": "副詞と do you の順が崩れ、疑問文の語順になっている。"
+  }
+ },
+ {
+  "id": "GH-K-028",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 3,
+  "card": "GH-03",
+  "type": "空所補充",
+  "stem": "Do you know ( )?",
+  "choices": [
+   "that tree is how old",
+   "how old is that tree",
+   "how that tree is old",
+   "how old that tree is"
+  ],
+  "answer": "how old that tree is",
+  "ja": "あの木の樹齢がどれくらいか知っていますか。",
+  "why": "how old で1つのかたまり。その後ろを S＋V にする。",
+  "wrong": {
+   "how old is that tree": "疑問文の語順が残っている。",
+   "how that tree is old": "how と old を切り離している。",
+   "that tree is how old": "疑問詞が節の先頭にない。"
+  }
+ },
+ {
+  "id": "GH-K-029",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 3,
+  "card": "GH-12",
+  "type": "空所補充",
+  "stem": "There is a bank near here, ( )?",
+  "choices": [
+   "aren't there",
+   "isn't there",
+   "doesn't it",
+   "isn't it"
+  ],
+  "answer": "isn't there",
+  "ja": "この近くに銀行がありますよね。",
+  "why": "There is ～ の付加疑問は there を主語にして isn't there?。",
+  "wrong": {
+   "isn't it": "There is の文のタグの主語は it ではなく there。",
+   "doesn't it": "be 動詞の文なので does では受けない。",
+   "aren't there": "a bank は単数なので is で受ける。"
+  }
+ },
+ {
+  "id": "GH-K-030",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 3,
+  "card": "GH-16",
+  "type": "空所補充",
+  "stem": "What the newspapers say is not ( ) true.",
+  "choices": [
+   "need",
+   "necessarily",
+   "necessary",
+   "unnecessarily"
+  ],
+  "answer": "necessarily",
+  "ja": "新聞が言うことが必ずしも正しいとは限らない。",
+  "why": "not necessarily ＝「必ずしも～ない」。形容詞 true を修飾するので副詞。",
+  "wrong": {
+   "unnecessarily": "unnecessarily は「不必要に」で意味が合わない。",
+   "necessary": "necessary は形容詞なので、形容詞 true を修飾できない。",
+   "need": "need は動詞・名詞で、ここには置けない。"
+  }
+ },
+ {
+  "id": "GH-K-031",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 4,
+  "card": "GH-16",
+  "type": "空所補充",
+  "stem": "I'm not ( ) sure about the answer.",
+  "choices": [
+   "never",
+   "hardly",
+   "quite",
+   "no"
+  ],
+  "answer": "quite",
+  "ja": "その答えについて完全に自信があるわけではない。",
+  "why": "not quite ＝「完全には～ない」という部分否定。",
+  "wrong": {
+   "hardly": "hardly は否定語なので not と重ねない。",
+   "never": "never は否定語なので not と重ねない。",
+   "no": "no は形容詞 sure の前に置いて not と重ねられない。"
+  }
+ },
+ {
+  "id": "GH-K-032",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 4,
+  "card": "GH-11",
+  "type": "空所補充",
+  "stem": "You were at home last night, ( )?",
+  "choices": [
+   "didn't you",
+   "aren't you",
+   "weren't you",
+   "wasn't you"
+  ],
+  "answer": "weren't you",
+  "ja": "昨夜は家にいたんですよね。",
+  "why": "be 動詞の過去 were の肯定文なので weren't you。",
+  "wrong": {
+   "didn't you": "be 動詞の文なので did では受けない。",
+   "aren't you": "last night の話なので現在形は合わない。",
+   "wasn't you": "主語 you には was ではなく were を使う。"
+  }
+ },
+ {
+  "id": "GH-K-033",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 4,
+  "card": "GH-18",
+  "type": "空所補充",
+  "stem": "They never meet ( ) talking about soccer.",
+  "choices": [
+   "with",
+   "without",
+   "by",
+   "for"
+  ],
+  "answer": "without",
+  "ja": "彼らは会えば必ずサッカーの話をする。",
+  "why": "never A without B-ing ＝「A すると必ず B する」。",
+  "wrong": {
+   "with": "with では「必ず～する」という意味にならない。",
+   "for": "for では意味が通らない。",
+   "by": "by では「～によって」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "GH-K-034",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 4,
+  "card": "GH-04",
+  "type": "空所補充",
+  "stem": "( ) will be decided next week.",
+  "choices": [
+   "The captain who will be",
+   "Who the captain be",
+   "Who will the captain be",
+   "Who the captain will be"
+  ],
+  "answer": "Who the captain will be",
+  "ja": "だれがキャプテンになるかは来週決まる。",
+  "why": "主語の間接疑問は「Who＋S＋V」。主語は the captain、V は will be。",
+  "wrong": {
+   "Who will the captain be": "助動詞が主語の前に出た疑問文の語順。",
+   "The captain who will be": "関係詞の形になり、「だれがなるか」の意味にならない。",
+   "Who the captain be": "will がなく、be が動詞として働かない。"
+  }
+ },
+ {
+  "id": "GH-K-035",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 4,
+  "card": "GH-01",
+  "type": "空所補充",
+  "stem": "I'd like to know what ( ) for dinner tonight.",
+  "choices": [
+   "we are having",
+   "we having",
+   "having we",
+   "are we having"
+  ],
+  "answer": "we are having",
+  "ja": "今夜の夕食に何を食べるのか知りたい。",
+  "why": "know の目的語の間接疑問は「what＋S＋V」。be 動詞は主語の後ろにもどる。",
+  "wrong": {
+   "are we having": "be 動詞が主語の前に出た疑問文の語順。",
+   "we having": "be 動詞がなく、-ing だけでは動詞にならない。",
+   "having we": "be 動詞がなく、語順も崩れている。"
+  }
+ },
+ {
+  "id": "GH-K-036",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 4,
+  "card": "GH-23",
+  "type": "空所補充",
+  "stem": "A: Will it rain tomorrow? B: I hope ( ).",
+  "choices": [
+   "no",
+   "so not",
+   "not",
+   "don't"
+  ],
+  "answer": "not",
+  "ja": "A: 明日は雨かな。 B: 降らないといいな。",
+  "why": "I hope not ＝「そうでないといい」。not が that 節の代わり。",
+  "wrong": {
+   "no": "no は that 節の代わりにならない。",
+   "don't": "don't の後ろに動詞がなく、文にならない。",
+   "so not": "so と not を重ねることはできない。"
+  }
+ },
+ {
+  "id": "GH-K-037",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 4,
+  "card": "GH-12",
+  "type": "空所補充",
+  "stem": "Open the window, ( )?",
+  "choices": [
+   "aren't you",
+   "do you",
+   "shall we",
+   "will you"
+  ],
+  "answer": "will you",
+  "ja": "窓を開けてくれる？",
+  "why": "命令文の付加疑問は will you?。",
+  "wrong": {
+   "shall we": "shall we は Let's の文につける。",
+   "do you": "命令文に do you はつけない。",
+   "aren't you": "命令文に aren't you はつけない。"
+  }
+ },
+ {
+  "id": "GH-K-038",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 4,
+  "card": "GH-14",
+  "type": "空所補充",
+  "stem": "( ) you were late this morning?",
+  "choices": [
+   "What for",
+   "How did",
+   "Why did",
+   "How come"
+  ],
+  "answer": "How come",
+  "ja": "どうして今朝遅刻したの？",
+  "why": "後ろが you were と平叙文の語順なので How come。",
+  "wrong": {
+   "Why did": "Why did なら後ろは動詞の原形で、were とは合わない。",
+   "What for": "What ～ for? は for を文末に置く形。",
+   "How did": "How did の後ろに were は続かない。"
+  }
+ },
+ {
+  "id": "GH-K-039",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 4,
+  "card": "GH-03",
+  "type": "空所補充",
+  "stem": "Tell me ( ) you need for the recipe.",
+  "choices": [
+   "how much sugar",
+   "how many sugar",
+   "much sugar how",
+   "how sugar much"
+  ],
+  "answer": "how much sugar",
+  "ja": "そのレシピに砂糖がどれくらい必要か教えて。",
+  "why": "sugar は数えられない名詞なので how much sugar。かたまりを先頭に置く。",
+  "wrong": {
+   "how many sugar": "sugar は数えられないので many は使えない。",
+   "how sugar much": "how much のかたまりを崩している。",
+   "much sugar how": "疑問詞 how が先頭にない。"
+  }
+ },
+ {
+  "id": "GH-K-040",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 4,
+  "card": "GH-06",
+  "type": "空所補充",
+  "stem": "She asked me some questions ( ) I had learned Japanese.",
+  "choices": [
+   "how about",
+   "about how",
+   "that how",
+   "about that"
+  ],
+  "answer": "about how",
+  "ja": "彼女は私がどうやって日本語を学んだのかについていくつか質問した。",
+  "why": "前置詞 about の後ろに「how＋S＋V」を置く。",
+  "wrong": {
+   "how about": "how about は「～はどう？」という提案で、ここでは意味が通らない。",
+   "about that": "前置詞 about の後ろに that 節は置けない。",
+   "that how": "that と how を並べることはできない。"
+  }
+ },
+ {
+  "id": "GH-K-041",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 5,
+  "card": "GH-04",
+  "type": "空所補充",
+  "stem": "Where we hold the festival ( ) on the weather.",
+  "choices": [
+   "depends",
+   "depend",
+   "depending",
+   "is depend"
+  ],
+  "answer": "depends",
+  "ja": "どこで祭りを開くかは天気しだいだ。",
+  "why": "Where 節が主語で単数扱いなので depends。",
+  "wrong": {
+   "depend": "主語が単数扱いなので -s が必要。",
+   "is depend": "be 動詞と原形を並べることはできない。",
+   "depending": "-ing だけでは文の動詞にならない。"
+  }
+ },
+ {
+  "id": "GH-K-042",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 5,
+  "card": "GH-18",
+  "type": "空所補充",
+  "stem": "It is not ( ) for him to be late; he is late almost every day.",
+  "choices": [
+   "usually",
+   "unusually",
+   "unusual",
+   "usual"
+  ],
+  "answer": "unusual",
+  "ja": "彼が遅刻するのは珍しいことではない。ほとんど毎日遅れてくる。",
+  "why": "not unusual ＝「珍しくない」。後半の「ほとんど毎日」と合う。",
+  "wrong": {
+   "usual": "not usual だと「ふつうではない」となり、後半と合わない。",
+   "unusually": "is の補語には形容詞が必要で、副詞は置けない。",
+   "usually": "副詞なので is の補語にならない。"
+  }
+ },
+ {
+  "id": "GH-K-043",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 5,
+  "card": "GH-13",
+  "type": "空所補充",
+  "stem": "A: Don't you like carrots? B: ( ). I hate them.",
+  "choices": [
+   "No, I do",
+   "No, I don't",
+   "Yes, I don't",
+   "Yes, I do"
+  ],
+  "answer": "No, I don't",
+  "ja": "A: にんじん好きじゃないの？ B: うん、好きじゃない。大きらいなんだ。",
+  "why": "「好きではない」という否定の内容なので No, I don't。",
+  "wrong": {
+   "Yes, I don't": "Yes の後ろに否定は続かない。",
+   "Yes, I do": "Yes, I do は「好きだ」となり、I hate them と合わない。",
+   "No, I do": "No の後ろに肯定は続かない。"
+  }
+ },
+ {
+  "id": "GH-K-044",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 5,
+  "card": "GH-14",
+  "type": "空所補充",
+  "stem": "A: I'm tired. Let's go home. B: ( ) take a taxi?",
+  "choices": [
+   "What about",
+   "Why not",
+   "How about",
+   "Why don't"
+  ],
+  "answer": "Why not",
+  "ja": "A: 疲れた。家に帰ろう。 B: タクシーに乗ったらどう？",
+  "why": "Why not＋動詞の原形 ＝「～したらどう？」。",
+  "wrong": {
+   "Why don't": "Why don't なら主語 we / you が必要。",
+   "How about": "How about の後ろは ～ing（taking）。",
+   "What about": "What about の後ろも ～ing になる。"
+  }
+ },
+ {
+  "id": "GH-K-045",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 5,
+  "card": "GH-01",
+  "type": "空所補充",
+  "stem": "Nobody knew when ( ).",
+  "choices": [
+   "would the storm end",
+   "the storm would end",
+   "did the storm end",
+   "the storm ending"
+  ],
+  "answer": "the storm would end",
+  "ja": "嵐がいつおさまるのか、だれにもわからなかった。",
+  "why": "knew（過去）に合わせて will を would にし、S＋V の語順にする。",
+  "wrong": {
+   "would the storm end": "助動詞が主語の前に出た疑問文の語順。",
+   "did the storm end": "did を使った疑問文の語順。",
+   "the storm ending": "-ing だけでは動詞にならず、文にならない。"
+  }
+ },
+ {
+  "id": "GH-K-046",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 5,
+  "card": "GH-06",
+  "type": "空所補充",
+  "stem": "Nobody gave us any information ( ) the concert would start.",
+  "choices": [
+   "as to that",
+   "as what time to",
+   "what time as to",
+   "as to what time"
+  ],
+  "answer": "as to what time",
+  "ja": "コンサートが何時に始まるのかについて、だれも私たちに情報をくれなかった。",
+  "why": "information の内容を as to（～について）＋間接疑問で示す。what time のかたまり＋S＋V。",
+  "wrong": {
+   "what time as to": "as to は疑問詞の前に置く。",
+   "as to that": "as to の後ろに that 節は置けない。",
+   "as what time to": "as to のかたまりを崩している。"
+  }
+ },
+ {
+  "id": "GH-K-047",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 5,
+  "card": "GH-11",
+  "type": "空所補充",
+  "stem": "Tom can't swim, ( )?",
+  "choices": [
+   "can he",
+   "is he",
+   "can't he",
+   "does he"
+  ],
+  "answer": "can he",
+  "ja": "トムは泳げないんですよね。",
+  "why": "助動詞 can の否定文なので、肯定のタグ can he。",
+  "wrong": {
+   "can't he": "否定文には肯定のタグをつける。",
+   "does he": "助動詞 can の文なので does では受けない。",
+   "is he": "助動詞 can の文なので is では受けない。"
+  }
+ },
+ {
+  "id": "GH-K-048",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 5,
+  "card": "GH-17",
+  "type": "空所補充",
+  "stem": "( ) of my parents can speak English.",
+  "choices": [
+   "No",
+   "Neither",
+   "Not",
+   "Either"
+  ],
+  "answer": "Neither",
+  "ja": "両親のどちらも英語を話せない。",
+  "why": "2人について「どちらも～ない」は Neither of。",
+  "wrong": {
+   "Either": "Either だと「どちらかが話せる」となり、意味が合わない。",
+   "No": "No は名詞の前に置き、of は続かない。",
+   "Not": "Not だけを主語に置くことはできない。"
+  }
+ },
+ {
+  "id": "GH-K-049",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 5,
+  "card": "GH-23",
+  "type": "空所補充",
+  "stem": "A: Can you come tomorrow? B: I'm afraid ( ). I have to work.",
+  "choices": [
+   "so",
+   "no",
+   "don't",
+   "not"
+  ],
+  "answer": "not",
+  "ja": "A: 明日来られる？ B: 残念だけど無理なんだ。仕事があって。",
+  "why": "I'm afraid not ＝「残念ながらそうではない（来られない）」。",
+  "wrong": {
+   "no": "no は that 節の代わりにならない。",
+   "so": "I'm afraid so だと「来られる」となり、仕事があると合わない。",
+   "don't": "don't の後ろに動詞がなく、文にならない。"
+  }
+ },
+ {
+  "id": "GH-K-050",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 5,
+  "card": "GH-03",
+  "type": "空所補充",
+  "stem": "I asked the driver ( ) went to the stadium.",
+  "choices": [
+   "bus which",
+   "which bus",
+   "what a bus",
+   "which the bus"
+  ],
+  "answer": "which bus",
+  "ja": "運転手に、どのバスが競技場へ行くのか尋ねた。",
+  "why": "which bus で1つのかたまりの主語。後ろに動詞 went が続く。",
+  "wrong": {
+   "which the bus": "which＋名詞には冠詞 the をつけない。",
+   "bus which": "which が名詞の後ろにきている。",
+   "what a bus": "what a bus は感嘆の形で、ここでは使えない。"
+  }
+ },
+ {
+  "id": "GH-K-051",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 6,
+  "card": "GH-11",
+  "type": "空所補充",
+  "stem": "They have already finished lunch, ( )?",
+  "choices": [
+   "didn't they",
+   "haven't they",
+   "haven't them",
+   "don't they"
+  ],
+  "answer": "haven't they",
+  "ja": "彼らはもう昼食を食べ終えたんですよね。",
+  "why": "現在完了 have finished なので have で受けて haven't they。",
+  "wrong": {
+   "didn't they": "現在完了の文なので did では受けない。",
+   "don't they": "現在完了の have は助動詞なので don't では受けない。",
+   "haven't them": "タグの主語は主格 they にする。"
+  }
+ },
+ {
+  "id": "GH-K-052",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 6,
+  "card": "GH-16",
+  "type": "空所補充",
+  "stem": "Rich people are not ( ) happy.",
+  "choices": [
+   "never",
+   "hardly",
+   "seldom",
+   "always"
+  ],
+  "answer": "always",
+  "ja": "お金持ちがいつも幸せだとは限らない。",
+  "why": "not always ＝「いつも～とは限らない」という部分否定。",
+  "wrong": {
+   "never": "not と never を重ねると二重否定になり、意味が通らない。",
+   "hardly": "hardly は否定語なので not と重ねない。",
+   "seldom": "seldom も否定語なので not と重ねない。"
+  }
+ },
+ {
+  "id": "GH-K-053",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 6,
+  "card": "GH-07",
+  "type": "空所補充",
+  "stem": "I wonder what the new teacher is ( ).",
+  "choices": [
+   "how",
+   "such",
+   "alike",
+   "like"
+  ],
+  "answer": "like",
+  "ja": "新しい先生はどんな人なのだろう。",
+  "why": "「どんな～か」は what S is like。前置詞 like を最後に残す。",
+  "wrong": {
+   "such": "such は「そのような」で、この形では使えない。",
+   "alike": "alike は「似ている」という意味で、what とは結びつかない。",
+   "how": "what と how の2つの疑問詞は並べられない。"
+  }
+ },
+ {
+  "id": "GH-K-054",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 6,
+  "card": "GH-02",
+  "type": "空所補充",
+  "stem": "Do you know who ( ) this window?",
+  "choices": [
+   "he broke",
+   "broke",
+   "breaking",
+   "broken"
+  ],
+  "answer": "broke",
+  "ja": "だれがこの窓を割ったのか知っていますか。",
+  "why": "who が節の主語なので、すぐ後ろに動詞 broke を置く。",
+  "wrong": {
+   "broken": "過去分詞だけでは動詞にならない。",
+   "he broke": "who が主語なので he を補うと主語が2つになる。",
+   "breaking": "-ing だけでは動詞にならない。"
+  }
+ },
+ {
+  "id": "GH-K-055",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 6,
+  "card": "GH-19",
+  "type": "空所補充",
+  "stem": "I'm not tired ( ) all.",
+  "choices": [
+   "in",
+   "at",
+   "for",
+   "by"
+  ],
+  "answer": "at",
+  "ja": "私はまったく疲れていない。",
+  "why": "not ～ at all ＝「まったく～ない」。",
+  "wrong": {
+   "in": "in all は「全部で」で、否定の強調にならない。",
+   "by": "by all とは言わない。",
+   "for": "for all は「～にもかかわらず」で意味が合わない。"
+  }
+ },
+ {
+  "id": "GH-K-056",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 6,
+  "card": "GH-04",
+  "type": "空所補充",
+  "stem": "( ) doesn't matter to the buyers.",
+  "choices": [
+   "How old is the house",
+   "How the house is old",
+   "How old does the house",
+   "How old the house is"
+  ],
+  "answer": "How old the house is",
+  "ja": "その家が築何年かは、買い手にとって問題ではない。",
+  "why": "how old で1つのかたまり。主語の節の中は S＋V。",
+  "wrong": {
+   "How old is the house": "疑問文の語順が残っている。",
+   "How the house is old": "how と old を切り離している。",
+   "How old does the house": "does を入れた疑問文の形で、be 動詞もない。"
+  }
+ },
+ {
+  "id": "GH-K-057",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 6,
+  "card": "GH-26",
+  "type": "空所補充",
+  "stem": "What ( ) earth are you doing here?",
+  "choices": [
+   "in",
+   "of",
+   "on",
+   "at"
+  ],
+  "answer": "on",
+  "ja": "いったいここで何をしているの？",
+  "why": "疑問詞＋on earth ＝「いったい」。",
+  "wrong": {
+   "in": "in earth とは言わない（in the world なら可）。",
+   "at": "at earth とは言わない。",
+   "of": "of earth とは言わない。"
+  }
+ },
+ {
+  "id": "GH-K-058",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 6,
+  "card": "GH-13",
+  "type": "空所補充",
+  "stem": "A: Aren't you going to the party? B: ( ). I'm looking forward to it.",
+  "choices": [
+   "No, I am",
+   "Yes, I am",
+   "No, I'm not",
+   "Yes, I'm not"
+  ],
+  "answer": "Yes, I am",
+  "ja": "A: パーティーに行かないの？ B: いや、行くよ。楽しみにしているんだ。",
+  "why": "「行く」という肯定の内容なので Yes, I am。",
+  "wrong": {
+   "No, I am": "No の後ろに肯定は続かない。",
+   "No, I'm not": "No, I'm not は「行かない」となり、楽しみにしていると合わない。",
+   "Yes, I'm not": "Yes の後ろに否定は続かない。"
+  }
+ },
+ {
+  "id": "GH-K-059",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 6,
+  "card": "GH-03",
+  "type": "空所補充",
+  "stem": "I don't know ( ) she likes.",
+  "choices": [
+   "kind of what music",
+   "what music kind of",
+   "what kind of music",
+   "what kind music of"
+  ],
+  "answer": "what kind of music",
+  "ja": "彼女がどんな種類の音楽が好きなのか知らない。",
+  "why": "what kind of music で1つのかたまり。その後ろに S＋V を置く。",
+  "wrong": {
+   "what music kind of": "kind of の位置が崩れている。",
+   "kind of what music": "疑問詞 what が先頭にない。",
+   "what kind music of": "of の位置が崩れている。"
+  }
+ },
+ {
+  "id": "GH-K-060",
+  "unit": "疑問文と否定",
+  "level": "基礎",
+  "set": 6,
+  "card": "GH-17",
+  "type": "空所補充",
+  "stem": "There were five cakes, but ( ) of them were left.",
+  "choices": [
+   "nothing",
+   "no",
+   "none",
+   "neither"
+  ],
+  "answer": "none",
+  "ja": "ケーキが5つあったが、1つも残っていなかった。",
+  "why": "3つ以上について「どれも～ない」は none of。",
+  "wrong": {
+   "neither": "neither は2つのものに使う。",
+   "no": "no は名詞の前に置き、of は続かない。",
+   "nothing": "nothing of them とは言わない。"
+  }
+ },
+ {
+  "id": "GH-H-001",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 1,
+  "card": "GH-12",
+  "type": "空所補充",
+  "stem": "He hardly ever eats breakfast, ( )?",
+  "choices": [
+   "isn't he",
+   "doesn't he",
+   "is he",
+   "does he"
+  ],
+  "answer": "does he",
+  "ja": "彼はほとんど朝食を食べないよね。",
+  "why": "hardly は否定語なので文は否定。タグは肯定の does he。",
+  "wrong": {
+   "doesn't he": "hardly を含む文は否定文なので、否定のタグはつけない。",
+   "is he": "一般動詞の文なので be 動詞では受けない。",
+   "isn't he": "否定のタグで、しかも be 動詞なので合わない。"
+  }
+ },
+ {
+  "id": "GH-H-002",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 1,
+  "card": "GH-14",
+  "type": "空所補充",
+  "stem": "What do you say ( ) out for dinner tonight?",
+  "choices": [
+   "going",
+   "to going",
+   "for going",
+   "to go"
+  ],
+  "answer": "to going",
+  "ja": "今夜夕食を食べに出かけるのはどう？",
+  "why": "What do you say to ～ing? の to は前置詞なので後ろは動名詞。",
+  "wrong": {
+   "to go": "to は前置詞なので原形は置けない。",
+   "going": "前置詞 to が欠けている。",
+   "for going": "What do you say for とは言わない。"
+  }
+ },
+ {
+  "id": "GH-H-003",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 1,
+  "card": "GH-06",
+  "type": "空所補充",
+  "stem": "I have no idea ( ) to wear to the party.",
+  "choices": [
+   "that",
+   "as",
+   "what",
+   "if"
+  ],
+  "answer": "what",
+  "ja": "パーティーに何を着ていけばいいのかまったくわからない。",
+  "why": "wear の目的語が欠けているので what。「what to do」が idea の内容を表す。",
+  "wrong": {
+   "that": "that の後ろに to 不定詞は続かない。",
+   "if": "if の後ろに to 不定詞は続かない。",
+   "as": "as では意味が通らず、wear の目的語もない。"
+  }
+ },
+ {
+  "id": "GH-H-004",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 1,
+  "card": "GH-16",
+  "type": "空所補充",
+  "stem": "She did not buy ( ) dresses; she chose only the red one.",
+  "choices": [
+   "neither",
+   "either",
+   "none",
+   "both"
+  ],
+  "answer": "both",
+  "ja": "彼女はドレスを2着とも買ったわけではない。赤いほうだけを選んだ。",
+  "why": "not＋both ＝「両方とも～とは限らない」。1着は買った。",
+  "wrong": {
+   "either": "either の後ろは単数名詞で、not either なら「どちらも買わない」となり合わない。",
+   "neither": "neither は単数名詞の前に置き、not とも重ねない。",
+   "none": "none は名詞の前に置けない。"
+  }
+ },
+ {
+  "id": "GH-H-005",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 1,
+  "card": "GH-03",
+  "type": "空所補充",
+  "stem": "Please tell me ( ) the next flight leaves.",
+  "choices": [
+   "how time",
+   "what time",
+   "what time does",
+   "time what"
+  ],
+  "answer": "what time",
+  "ja": "次の便が何時に出発するのか教えてください。",
+  "why": "what time で1つのかたまり。後ろに S＋V。",
+  "wrong": {
+   "what time does": "does と leaves が重なり、疑問文の語順にもなる。",
+   "time what": "疑問詞 what が先頭にない。",
+   "how time": "how は名詞 time と結びつかない。"
+  }
+ },
+ {
+  "id": "GH-H-006",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 1,
+  "card": "GH-08",
+  "type": "空所補充",
+  "stem": "How long do you suppose ( ) to finish the work?",
+  "choices": [
+   "will it take",
+   "does it take",
+   "it will take",
+   "it take will"
+  ],
+  "answer": "it will take",
+  "ja": "その仕事を終えるのにどれくらいかかると思いますか。",
+  "why": "suppose は think 型。do you suppose の後ろは平叙文の語順 S＋V。",
+  "wrong": {
+   "will it take": "suppose の後ろに疑問文の語順を残している。",
+   "it take will": "助動詞と動詞の順が逆。",
+   "does it take": "suppose の後ろに does を使った疑問文の語順を残している。"
+  }
+ },
+ {
+  "id": "GH-H-007",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 1,
+  "card": "GH-23",
+  "type": "空所補充",
+  "stem": "A: Is your cat sick? B: I hope ( ). But she hasn't eaten anything since this morning.",
+  "choices": [
+   "not",
+   "not so",
+   "don't",
+   "no"
+  ],
+  "answer": "not",
+  "ja": "A: 猫は病気なの？ B: そうでないといいんだけど。でも朝から何も食べていないんだ。",
+  "why": "I hope not ＝「そうでないといい」。not が that 節の代わり。",
+  "wrong": {
+   "no": "no は that 節の代わりにならない。",
+   "don't": "don't の後ろに動詞がない。",
+   "not so": "not so は「それほど～ない」となり、that 節の代わりにならない。"
+  }
+ },
+ {
+  "id": "GH-H-008",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 1,
+  "card": "GH-18",
+  "type": "空所補充",
+  "stem": "She never fails ( ) her mother every Sunday.",
+  "choices": [
+   "to call",
+   "called",
+   "call",
+   "calling"
+  ],
+  "answer": "to call",
+  "ja": "彼女は毎週日曜日に必ず母親に電話する。",
+  "why": "never fail to do ＝「必ず～する」。fail の後ろは to 不定詞。",
+  "wrong": {
+   "calling": "fail は動名詞を目的語にとらない。",
+   "call": "fails の後ろに原形は続かない。",
+   "called": "過去分詞では意味が通らない。"
+  }
+ },
+ {
+  "id": "GH-H-009",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 1,
+  "card": "GH-20",
+  "type": "空所補充",
+  "stem": "The new rules are ( ) but fair; many people are angry about them.",
+  "choices": [
+   "anything",
+   "nothing",
+   "none",
+   "something"
+  ],
+  "answer": "anything",
+  "ja": "新しい規則は決して公平ではない。多くの人が怒っている。",
+  "why": "anything but ～ ＝「決して～ではない」。人々が怒っていることと合う。",
+  "wrong": {
+   "nothing": "nothing but fair は「公平なだけ」となり、怒っていることと合わない。",
+   "something": "something but とは言わない。",
+   "none": "none but は「～だけが」で人について使う。"
+  }
+ },
+ {
+  "id": "GH-H-010",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 1,
+  "card": "GH-01",
+  "type": "空所補充",
+  "stem": "She asked me when ( ) back from London.",
+  "choices": [
+   "had I come",
+   "I had come",
+   "did I come",
+   "I have come"
+  ],
+  "answer": "I had come",
+  "ja": "彼女は私に、いつロンドンから戻ったのかと尋ねた。",
+  "why": "asked（過去）より前のことなので過去完了。間接疑問なので S＋V の語順。",
+  "wrong": {
+   "had I come": "助動詞 had が主語の前に出た疑問文の語順。",
+   "did I come": "did を使った疑問文の語順。",
+   "I have come": "when で時点をたずねる節に現在完了は使えず、時制も合わない。"
+  }
+ },
+ {
+  "id": "GH-H-011",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 2,
+  "card": "GH-15",
+  "type": "空所補充",
+  "stem": "Who ( ) what will happen in the future?",
+  "choices": [
+   "know",
+   "knowing",
+   "knows",
+   "known"
+  ],
+  "answer": "knows",
+  "ja": "未来に何が起こるかなんてだれにもわからない。",
+  "why": "Who knows? ＝「だれにもわからない」という修辞疑問。who は3人称単数扱い。",
+  "wrong": {
+   "know": "who が主語のときは3人称単数の -s が必要。",
+   "knowing": "-ing だけでは動詞にならない。",
+   "known": "過去分詞だけでは動詞にならない。"
+  }
+ },
+ {
+  "id": "GH-H-012",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 2,
+  "card": "GH-17",
+  "type": "空所補充",
+  "stem": "I asked two people the way, but ( ) of them knew it.",
+  "choices": [
+   "both",
+   "none",
+   "either",
+   "neither"
+  ],
+  "answer": "neither",
+  "ja": "2人に道を尋ねたが、どちらも知らなかった。",
+  "why": "2人について「どちらも～ない」は neither。",
+  "wrong": {
+   "none": "none は3人以上に使う。",
+   "either": "either だと「どちらかは知っていた」となり、but と合わない。",
+   "both": "both だと「2人とも知っていた」となり、but と合わない。"
+  }
+ },
+ {
+  "id": "GH-H-013",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 2,
+  "card": "GH-19",
+  "type": "空所補充",
+  "stem": "I'm not in the ( ) interested in politics.",
+  "choices": [
+   "last",
+   "less",
+   "little",
+   "least"
+  ],
+  "answer": "least",
+  "ja": "私は政治にまったく興味がない。",
+  "why": "not ～ in the least ＝「まったく～ない」。",
+  "wrong": {
+   "less": "in the less とは言わない。",
+   "little": "in the little とは言わない。",
+   "last": "in the last では否定の強調にならない。"
+  }
+ },
+ {
+  "id": "GH-H-014",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 2,
+  "card": "GH-09",
+  "type": "空所補充",
+  "stem": "I asked my sister ( ) she thought of the new café.",
+  "choices": [
+   "what",
+   "that",
+   "which",
+   "how"
+  ],
+  "answer": "what",
+  "ja": "妹に、新しいカフェをどう思うか尋ねた。",
+  "why": "think of の目的語が欠けているので、名詞の働きをする what。",
+  "wrong": {
+   "how": "how は副詞なので think of の目的語になれない。",
+   "that": "that では「どう思うか」という問いにならず、of の目的語も欠けたまま。",
+   "which": "which は選ぶものが示されていないので合わない。"
+  }
+ },
+ {
+  "id": "GH-H-015",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 2,
+  "card": "GH-21",
+  "type": "空所補充",
+  "stem": "He did nothing ( ) complain all day.",
+  "choices": [
+   "but",
+   "without",
+   "only",
+   "than"
+  ],
+  "answer": "but",
+  "ja": "彼は一日中文句ばかり言っていた。",
+  "why": "do nothing but＋原形 ＝「～してばかりいる」。",
+  "wrong": {
+   "only": "nothing only とは言わない。",
+   "without": "without の後ろに原形は置けない。",
+   "than": "nothing than とは言わない。"
+  }
+ },
+ {
+  "id": "GH-H-016",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 2,
+  "card": "GH-24",
+  "type": "空所補充",
+  "stem": "It will not be long before the cherry blossoms ( ).",
+  "choices": [
+   "came out",
+   "coming out",
+   "will come out",
+   "come out"
+  ],
+  "answer": "come out",
+  "ja": "まもなく桜が咲くだろう。",
+  "why": "before 節は時の副詞節なので、未来のことでも現在形。",
+  "wrong": {
+   "will come out": "時の副詞節の中では will を使わない。",
+   "came out": "未来のことなので過去形は合わない。",
+   "coming out": "-ing だけでは動詞にならない。"
+  }
+ },
+ {
+  "id": "GH-H-017",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 2,
+  "card": "GH-01",
+  "type": "空所補充",
+  "stem": "The teacher wanted to know why ( ) absent the day before.",
+  "choices": [
+   "I have been",
+   "I had been",
+   "was I",
+   "had I been"
+  ],
+  "answer": "I had been",
+  "ja": "先生は、私がなぜその前日に休んだのかを知りたがった。",
+  "why": "wanted より前のことなので過去完了。語順は S＋V。",
+  "wrong": {
+   "had I been": "疑問文の語順が残っている。",
+   "I have been": "主節が過去なので現在完了は合わない。",
+   "was I": "V＋S の疑問文の語順。"
+  }
+ },
+ {
+  "id": "GH-H-018",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 2,
+  "card": "GH-05",
+  "type": "空所補充",
+  "stem": "The point is not ( ) but how much you understand.",
+  "choices": [
+   "how read you fast",
+   "how fast do you read",
+   "how fast you read",
+   "how you read fast"
+  ],
+  "answer": "how fast you read",
+  "ja": "大切なのは、どれだけ速く読むかではなく、どれだけ理解するかだ。",
+  "why": "is の補語になる間接疑問も「how fast＋S＋V」の語順。後ろの how much you understand と形をそろえる。",
+  "wrong": {
+   "how fast do you read": "疑問文の語順が残っている。",
+   "how you read fast": "how と fast を切り離している。",
+   "how read you fast": "V＋S の順になっている。"
+  }
+ },
+ {
+  "id": "GH-H-019",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 2,
+  "card": "GH-12",
+  "type": "空所補充",
+  "stem": "Nobody was hurt in the accident, ( )?",
+  "choices": [
+   "was it",
+   "weren't they",
+   "wasn't he",
+   "were they"
+  ],
+  "answer": "were they",
+  "ja": "その事故でけがをした人はいなかったんですよね。",
+  "why": "nobody は否定語なのでタグは肯定。nobody は they で受けて were they。",
+  "wrong": {
+   "weren't they": "nobody の文は否定文なので否定のタグはつけない。",
+   "was it": "nobody は it ではなく they で受ける。",
+   "wasn't he": "否定のタグになっている。"
+  }
+ },
+ {
+  "id": "GH-H-020",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 2,
+  "card": "GH-07",
+  "type": "空所補充",
+  "stem": "Nobody remembers what the old station looked ( ).",
+  "choices": [
+   "alike",
+   "like",
+   "so",
+   "as"
+  ],
+  "answer": "like",
+  "ja": "古い駅がどんな外観だったのか、だれも覚えていない。",
+  "why": "look like ～ の like の目的語が what。what S looked like ＝「～はどんなふうに見えたか」。",
+  "wrong": {
+   "as": "looked as では「どんなふうか」の意味にならない。",
+   "so": "so は what の目的語にならない。",
+   "alike": "alike は「似ている」で意味が合わない。"
+  }
+ },
+ {
+  "id": "GH-H-021",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 3,
+  "card": "GH-12",
+  "type": "空所補充",
+  "stem": "Don't forget to call me, ( )?",
+  "choices": [
+   "don't you",
+   "will you",
+   "shall we",
+   "do you"
+  ],
+  "answer": "will you",
+  "ja": "忘れずに電話してね。",
+  "why": "否定の命令文にも will you? をつける。",
+  "wrong": {
+   "do you": "命令文に do you はつけない。",
+   "shall we": "shall we は Let's の文につける。",
+   "don't you": "命令文に don't you はつけない。"
+  }
+ },
+ {
+  "id": "GH-H-022",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 3,
+  "card": "GH-07",
+  "type": "空所補充",
+  "stem": "Do you know what this tool is used ( )?",
+  "choices": [
+   "of",
+   "at",
+   "for",
+   "on"
+  ],
+  "answer": "for",
+  "ja": "この道具が何に使われるのか知っていますか。",
+  "why": "use A for B（A を B に使う）の受け身で、what ～ used for。",
+  "wrong": {
+   "of": "used of とは言わない。",
+   "at": "used at では「何のために」の意味にならない。",
+   "on": "used on では「何に使うか」の用途にならない。"
+  }
+ },
+ {
+  "id": "GH-H-023",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 3,
+  "card": "GH-21",
+  "type": "空所補充",
+  "stem": "The game was ( ) over when we arrived; only one minute was left.",
+  "choices": [
+   "not but",
+   "all but",
+   "nothing but",
+   "anything but"
+  ],
+  "answer": "all but",
+  "ja": "私たちが着いたとき、試合はほとんど終わっていた。残り1分だった。",
+  "why": "all but ～ ＝「ほとんど～」。残り1分なのでほぼ終わり。",
+  "wrong": {
+   "anything but": "anything but は「決して～ない」となり、残り1分と合わない。",
+   "nothing but": "nothing but over では意味が通らない。",
+   "not but": "not but とは言わない。"
+  }
+ },
+ {
+  "id": "GH-H-024",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 3,
+  "card": "GH-17",
+  "type": "空所補充",
+  "stem": "There isn't ( ) milk left in the fridge.",
+  "choices": [
+   "nothing",
+   "none",
+   "any",
+   "no"
+  ],
+  "answer": "any",
+  "ja": "冷蔵庫には牛乳が少しも残っていない。",
+  "why": "not ～ any ＝「少しも～ない」。",
+  "wrong": {
+   "no": "isn't と no を重ねると二重否定になる。",
+   "none": "none は名詞の前に置けない。",
+   "nothing": "nothing は名詞の前に置けない。"
+  }
+ },
+ {
+  "id": "GH-H-025",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 3,
+  "card": "GH-24",
+  "type": "空所補充",
+  "stem": "( ) long before he realized his mistake.",
+  "choices": [
+   "It did not",
+   "It is not",
+   "It was not",
+   "It will not"
+  ],
+  "answer": "It was not",
+  "ja": "まもなく彼は自分の間違いに気づいた。",
+  "why": "realized（過去）の話なので It was not long before ～。",
+  "wrong": {
+   "It is not": "過去の話なので is は合わない。",
+   "It will not": "will の後ろに be がなく、過去の話とも合わない。",
+   "It did not": "long は形容詞なので be 動詞が必要。"
+  }
+ },
+ {
+  "id": "GH-H-026",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 3,
+  "card": "GH-15",
+  "type": "空所補充",
+  "stem": "What is the use of ( ) about the past?",
+  "choices": [
+   "worrying",
+   "to worry",
+   "worried",
+   "worry"
+  ],
+  "answer": "worrying",
+  "ja": "過去のことをくよくよ考えて何になるのか。",
+  "why": "What is the use of ～ing? ＝「～しても何にもならない」。of の後ろは動名詞。",
+  "wrong": {
+   "worry": "前置詞 of の後ろに原形は置けない。",
+   "to worry": "前置詞 of の後ろに to 不定詞は置けない。",
+   "worried": "過去分詞では of の目的語にならない。"
+  }
+ },
+ {
+  "id": "GH-H-027",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 3,
+  "card": "GH-05",
+  "type": "空所補充",
+  "stem": "All I can tell you is ( ) last night.",
+  "choices": [
+   "what I saw",
+   "I saw what",
+   "what did I see",
+   "what saw I"
+  ],
+  "answer": "what I saw",
+  "ja": "私に言えるのは、昨夜自分が何を見たかということだけだ。",
+  "why": "is の後ろの間接疑問は「what＋S＋V」。",
+  "wrong": {
+   "what did I see": "疑問文の語順が残っている。",
+   "I saw what": "疑問詞が節の先頭にない。",
+   "what saw I": "V＋S の順になっている。"
+  }
+ },
+ {
+  "id": "GH-H-028",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 3,
+  "card": "GH-09",
+  "type": "空所補充",
+  "stem": "( ) did you do with my scissors?",
+  "choices": [
+   "How",
+   "What",
+   "Where",
+   "Why"
+  ],
+  "answer": "What",
+  "ja": "私のはさみをどうしたの？",
+  "why": "do の目的語が欠けているので What。「どうした」でも How にしない。",
+  "wrong": {
+   "How": "How は副詞なので do の目的語になれない。",
+   "Where": "Where は副詞で、do の目的語が欠けたままになる。",
+   "Why": "Why も副詞で、do の目的語が欠けたままになる。"
+  }
+ },
+ {
+  "id": "GH-H-029",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 3,
+  "card": "GH-19",
+  "type": "空所補充",
+  "stem": "He was not ( ) disappointed at the result; he cried all night.",
+  "choices": [
+   "in the least",
+   "a little",
+   "at all",
+   "a bit"
+  ],
+  "answer": "a little",
+  "ja": "彼はその結果に大いに落胆した。一晩中泣いていた。",
+  "why": "not a little ＝「少なからず・大いに」。一晩中泣いたことと合う。",
+  "wrong": {
+   "a bit": "not a bit は「少しも～ない」となり、泣いたことと合わない。",
+   "in the least": "not in the least は「まったく～ない」となり合わない。",
+   "at all": "not at all も「まったく～ない」となり合わない。"
+  }
+ },
+ {
+  "id": "GH-H-030",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 3,
+  "card": "GH-02",
+  "type": "空所補充",
+  "stem": "Do you know what ( ) him change his mind?",
+  "choices": [
+   "it made",
+   "making",
+   "made",
+   "did he make"
+  ],
+  "answer": "made",
+  "ja": "何が彼の考えを変えさせたのか知っていますか。",
+  "why": "what が主語なので「what＋V」。make＋O＋原形。",
+  "wrong": {
+   "did he make": "what が主語なので he を補えず、疑問文の語順にもなっている。",
+   "it made": "what が主語なので it は不要。",
+   "making": "-ing だけでは動詞にならない。"
+  }
+ },
+ {
+  "id": "GH-H-031",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 4,
+  "card": "GH-16",
+  "type": "空所補充",
+  "stem": "Not ( ) child likes sweets.",
+  "choices": [
+   "every",
+   "any",
+   "no",
+   "all"
+  ],
+  "answer": "every",
+  "ja": "子どもがみんな甘いものを好きだとは限らない。",
+  "why": "Not every＋単数名詞 ＝「すべての～が…とは限らない」。",
+  "wrong": {
+   "all": "all の後ろは複数名詞（all children）。",
+   "no": "Not と no を重ねると意味が通らない。",
+   "any": "Not any は文頭の主語には使わない。"
+  }
+ },
+ {
+  "id": "GH-H-032",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 4,
+  "card": "GH-08",
+  "type": "空所補充",
+  "stem": "Who ( ) is the best singer in our class?",
+  "choices": [
+   "think you",
+   "do you think",
+   "you think",
+   "do you know"
+  ],
+  "answer": "do you think",
+  "ja": "クラスでいちばん歌がうまいのはだれだと思いますか。",
+  "why": "think は Yes / No で答えられないので、疑問詞を文頭に出して Who do you think＋V ～?。",
+  "wrong": {
+   "you think": "疑問文なのに do がない。",
+   "do you know": "know は Yes / No で答えられるので、疑問詞を文頭に出さない。",
+   "think you": "think と you の語順が逆で、do もない。"
+  }
+ },
+ {
+  "id": "GH-H-033",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 4,
+  "card": "GH-05",
+  "type": "空所補充",
+  "stem": "The trouble was ( ) the piano up the narrow stairs.",
+  "choices": [
+   "to carry how",
+   "how to carry",
+   "how carry",
+   "how carrying"
+  ],
+  "answer": "how to carry",
+  "ja": "困ったのは、せまい階段でどうやってピアノを運び上げるかだった。",
+  "why": "「how to do」も間接疑問と同じく補語になる。how の後ろは to 不定詞。",
+  "wrong": {
+   "how carry": "how の後ろに原形だけは置けない。",
+   "to carry how": "疑問詞が先頭にない。",
+   "how carrying": "how の後ろに -ing は置けない。"
+  }
+ },
+ {
+  "id": "GH-H-034",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 4,
+  "card": "GH-22",
+  "type": "空所補充",
+  "stem": "She is very honest. She would be the ( ) person to tell a lie.",
+  "choices": [
+   "last",
+   "latest",
+   "least",
+   "first"
+  ],
+  "answer": "last",
+  "ja": "彼女はとても正直だ。決してうそをつくような人ではない。",
+  "why": "the last person to do ＝「最も～しそうにない人」。正直だという前の文と合う。",
+  "wrong": {
+   "first": "the first person だと「真っ先にうそをつく人」となり、正直と合わない。",
+   "least": "the least person とは言わない。",
+   "latest": "the latest は「最新の」で意味が合わない。"
+  }
+ },
+ {
+  "id": "GH-H-035",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 4,
+  "card": "GH-25",
+  "type": "空所補充",
+  "stem": "You cannot be ( ) careful when you drive.",
+  "choices": [
+   "very much",
+   "too",
+   "so much",
+   "enough"
+  ],
+  "answer": "too",
+  "ja": "運転するときはいくら注意してもしすぎることはない。",
+  "why": "cannot ～ too … ＝「いくら…してもしすぎることはない」。",
+  "wrong": {
+   "enough": "enough は形容詞の後ろに置く（careful enough）。",
+   "very much": "形容詞 careful の前に very much は置けない。",
+   "so much": "形容詞 careful の前に so much は置けない。"
+  }
+ },
+ {
+  "id": "GH-H-036",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 4,
+  "card": "GH-17",
+  "type": "空所補充",
+  "stem": "( ) of the three plans was accepted.",
+  "choices": [
+   "No",
+   "None",
+   "Neither",
+   "Nothing"
+  ],
+  "answer": "None",
+  "ja": "3つの計画のどれも採用されなかった。",
+  "why": "3つ以上について「どれも～ない」は None of。",
+  "wrong": {
+   "Neither": "Neither は2つのものに使う。",
+   "No": "No の後ろに of は続かない。",
+   "Nothing": "Nothing of とは言わない。"
+  }
+ },
+ {
+  "id": "GH-H-037",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 4,
+  "card": "GH-13",
+  "type": "空所補充",
+  "stem": "A: Don't you remember me? B: ( ). We were classmates in junior high.",
+  "choices": [
+   "No, I do",
+   "No, I don't",
+   "Yes, I do",
+   "Yes, I don't"
+  ],
+  "answer": "Yes, I do",
+  "ja": "A: 私のこと覚えていないの？ B: いや、覚えてるよ。中学で同級生だったよね。",
+  "why": "「覚えている」という肯定の内容なので Yes, I do。",
+  "wrong": {
+   "No, I do": "No の後ろに肯定は続かない。",
+   "No, I don't": "No, I don't は「覚えていない」となり、同級生だったと合わない。",
+   "Yes, I don't": "Yes の後ろに否定は続かない。"
+  }
+ },
+ {
+  "id": "GH-H-038",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 4,
+  "card": "GH-11",
+  "type": "空所補充",
+  "stem": "Your parents didn't come yesterday, ( )?",
+  "choices": [
+   "didn't they",
+   "do they",
+   "did they",
+   "were they"
+  ],
+  "answer": "did they",
+  "ja": "ご両親は昨日来なかったんですよね。",
+  "why": "一般動詞の過去の否定文なので、肯定のタグ did they。",
+  "wrong": {
+   "didn't they": "否定文には肯定のタグをつける。",
+   "do they": "yesterday の話なので現在形は合わない。",
+   "were they": "一般動詞の文なので be 動詞では受けない。"
+  }
+ },
+ {
+  "id": "GH-H-039",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 4,
+  "card": "GH-19",
+  "type": "空所補充",
+  "stem": "She is not a ( ) afraid of snakes; she even keeps one as a pet.",
+  "choices": [
+   "lot",
+   "few",
+   "bit",
+   "little"
+  ],
+  "answer": "bit",
+  "ja": "彼女はヘビを少しもこわがらない。ペットとして飼ってさえいる。",
+  "why": "not a bit ＝「少しも～ない」。ペットとして飼っていることと合う。",
+  "wrong": {
+   "little": "not a little は「大いに」となり、ペットとして飼っていることと合わない。",
+   "few": "a few は数えられる名詞に使う。",
+   "lot": "not a lot afraid とは言わない。"
+  }
+ },
+ {
+  "id": "GH-H-040",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 4,
+  "card": "GH-03",
+  "type": "空所補充",
+  "stem": "I don't know ( ) it takes to get to the airport.",
+  "choices": [
+   "how long time",
+   "how much long",
+   "what long",
+   "how long"
+  ],
+  "answer": "how long",
+  "ja": "空港までどれくらい時間がかかるのか知らない。",
+  "why": "時間の長さは how long。かたまりを先頭に置き、it takes（S＋V）を続ける。",
+  "wrong": {
+   "how much long": "much を間にはさむことはできない。",
+   "what long": "what は形容詞 long と結びつかない。",
+   "how long time": "how long の後ろに time は置かない。"
+  }
+ },
+ {
+  "id": "GH-H-041",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 5,
+  "card": "GH-17",
+  "type": "空所補充",
+  "stem": "I have read ( ) of his novels, so I can't tell you about them.",
+  "choices": [
+   "none",
+   "no",
+   "not",
+   "nothing"
+  ],
+  "answer": "none",
+  "ja": "彼の小説は1冊も読んでいないので、あなたに話すことはできない。",
+  "why": "代名詞として of の前に置けるのは none。",
+  "wrong": {
+   "no": "no の後ろに of は続かない。",
+   "not": "not を of の前に置いて目的語にすることはできない。",
+   "nothing": "nothing of とは言わない。"
+  }
+ },
+ {
+  "id": "GH-H-042",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 5,
+  "card": "GH-19",
+  "type": "空所補充",
+  "stem": "Tom is ( ) means a good swimmer; he can't swim even ten meters.",
+  "choices": [
+   "not by",
+   "by no",
+   "by not",
+   "no by"
+  ],
+  "answer": "by no",
+  "ja": "トムは決して泳ぎがうまくない。10メートルも泳げない。",
+  "why": "by no means ＝「決して～ない」。",
+  "wrong": {
+   "no by": "語順が逆。",
+   "not by": "not by means とは言わない。",
+   "by not": "by not means とは言わない。"
+  }
+ },
+ {
+  "id": "GH-H-043",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 5,
+  "card": "GH-03",
+  "type": "空所補充",
+  "stem": "The organizers couldn't count ( ) came to the festival.",
+  "choices": [
+   "how many people",
+   "how much people",
+   "many people how",
+   "how people many"
+  ],
+  "answer": "how many people",
+  "ja": "主催者は祭りに何人来たのか数えきれなかった。",
+  "why": "people は数えられる名詞なので how many people。これが節の主語で、すぐ後ろに came。",
+  "wrong": {
+   "how much people": "people は数えられるので much は使えない。",
+   "how people many": "how many のかたまりを崩している。",
+   "many people how": "疑問詞 how が先頭にない。"
+  }
+ },
+ {
+  "id": "GH-H-044",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 5,
+  "card": "GH-11",
+  "type": "空所補充",
+  "stem": "Mr. Sato has been to Canada, ( )?",
+  "choices": [
+   "wasn't he",
+   "isn't he",
+   "doesn't he",
+   "hasn't he"
+  ],
+  "answer": "hasn't he",
+  "ja": "佐藤さんはカナダに行ったことがあるんですよね。",
+  "why": "現在完了 has been なので has で受けて hasn't he。",
+  "wrong": {
+   "doesn't he": "現在完了の has は助動詞なので does では受けない。",
+   "isn't he": "has been の文を is では受けない。",
+   "wasn't he": "現在完了の文を was では受けない。"
+  }
+ },
+ {
+  "id": "GH-H-045",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 5,
+  "card": "GH-08",
+  "type": "空所補充",
+  "stem": "What do you think ( ) for her birthday?",
+  "choices": [
+   "does she want",
+   "she wanting",
+   "she wants",
+   "wants she"
+  ],
+  "answer": "she wants",
+  "ja": "彼女は誕生日に何をほしがっていると思いますか。",
+  "why": "do you think の後ろは平叙文の語順 S＋V。",
+  "wrong": {
+   "does she want": "think の後ろに疑問文の語順を残している。",
+   "wants she": "V＋S の順になっている。",
+   "she wanting": "-ing だけでは動詞にならない。"
+  }
+ },
+ {
+  "id": "GH-H-046",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 5,
+  "card": "GH-05",
+  "type": "空所補充",
+  "stem": "My biggest worry is ( ) say about my plan.",
+  "choices": [
+   "my parents will what",
+   "what my parents will they",
+   "what will my parents",
+   "what my parents will"
+  ],
+  "answer": "what my parents will",
+  "ja": "いちばんの心配は、両親が私の計画について何と言うかだ。",
+  "why": "補語の間接疑問は「what＋S＋V」。主語は my parents。",
+  "wrong": {
+   "what will my parents": "助動詞が主語の前に出た疑問文の語順。",
+   "my parents will what": "疑問詞が節の先頭にない。",
+   "what my parents will they": "主語 my parents があるので they は不要。"
+  }
+ },
+ {
+  "id": "GH-H-047",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 5,
+  "card": "GH-22",
+  "type": "空所補充",
+  "stem": "Many problems remain to ( ).",
+  "choices": [
+   "being solved",
+   "solve",
+   "be solved",
+   "solving"
+  ],
+  "answer": "be solved",
+  "ja": "多くの問題がまだ解決されていない。",
+  "why": "remain to be p.p. ＝「まだ～されていない」。問題は「解決される」側。",
+  "wrong": {
+   "solve": "problems は「解決される」ので受け身が必要。",
+   "solving": "remain to の to は不定詞の to なので -ing は置けず、意味も受け身が必要。",
+   "being solved": "remain to の to は不定詞の to なので、後ろは原形（be solved）。"
+  }
+ },
+ {
+  "id": "GH-H-048",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 5,
+  "card": "GH-16",
+  "type": "空所補充",
+  "stem": "Expensive watches do not ( ) keep better time than cheap ones.",
+  "choices": [
+   "no longer",
+   "necessarily",
+   "rarely",
+   "hardly"
+  ],
+  "answer": "necessarily",
+  "ja": "高い時計が安い時計より正確だとは限らない。",
+  "why": "not necessarily ＝「必ずしも～ない」。",
+  "wrong": {
+   "hardly": "hardly は否定語なので not と重ねない。",
+   "rarely": "rarely も否定語なので not と重ねない。",
+   "no longer": "not と no longer を重ねることはできない。"
+  }
+ },
+ {
+  "id": "GH-H-049",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 5,
+  "card": "GH-26",
+  "type": "空所補充",
+  "stem": "Who in the ( ) told you such a thing?",
+  "choices": [
+   "earth",
+   "life",
+   "world",
+   "universe"
+  ],
+  "answer": "world",
+  "ja": "いったいだれがそんなことを言ったの？",
+  "why": "疑問詞＋in the world ＝「いったい」。",
+  "wrong": {
+   "earth": "earth なら on earth で、in the earth とは言わない。",
+   "universe": "in the universe では疑問の強調にならない。",
+   "life": "in the life とは言わない。"
+  }
+ },
+ {
+  "id": "GH-H-050",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 5,
+  "card": "GH-13",
+  "type": "空所補充",
+  "stem": "A: Didn't you see the news? B: ( ). I was asleep then.",
+  "choices": [
+   "No, I didn't",
+   "No, I did",
+   "Yes, I didn't",
+   "Yes, I did"
+  ],
+  "answer": "No, I didn't",
+  "ja": "A: ニュースを見なかったの？ B: うん、見なかった。そのとき寝ていたんだ。",
+  "why": "「見なかった」という否定の内容なので No, I didn't。",
+  "wrong": {
+   "Yes, I didn't": "Yes の後ろに否定は続かない。",
+   "Yes, I did": "Yes, I did は「見た」となり、寝ていたと合わない。",
+   "No, I did": "No の後ろに肯定は続かない。"
+  }
+ },
+ {
+  "id": "GH-H-051",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 6,
+  "card": "GH-18",
+  "type": "空所補充",
+  "stem": "I never see this picture ( ) of my childhood.",
+  "choices": [
+   "without thinking",
+   "not thinking",
+   "without think",
+   "with thinking"
+  ],
+  "answer": "without thinking",
+  "ja": "この写真を見ると必ず子どものころを思い出す。",
+  "why": "never A without B-ing ＝「A すると必ず B する」。",
+  "wrong": {
+   "without think": "without は前置詞なので後ろは動名詞。",
+   "with thinking": "with では二重否定にならず、意味が通らない。",
+   "not thinking": "not thinking では接続できない。"
+  }
+ },
+ {
+  "id": "GH-H-052",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 6,
+  "card": "GH-14",
+  "type": "空所補充",
+  "stem": "( ) did you come to Japan for?",
+  "choices": [
+   "What",
+   "Where",
+   "Why",
+   "How"
+  ],
+  "answer": "What",
+  "ja": "何のために日本に来たのですか。",
+  "why": "文末に for があるので What ～ for?（何のために）。",
+  "wrong": {
+   "Why": "Why なら文末の for は不要。",
+   "How": "How と for は組み合わせない。",
+   "Where": "Where ～ for? では意味が通らない。"
+  }
+ },
+ {
+  "id": "GH-H-053",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 6,
+  "card": "GH-06",
+  "type": "空所補充",
+  "stem": "The question ( ) should pay for the repairs has not been settled.",
+  "choices": [
+   "who of",
+   "of who",
+   "that who",
+   "of whom"
+  ],
+  "answer": "of who",
+  "ja": "だれが修理代を払うべきかという問題は、まだ決着していない。",
+  "why": "名詞 question の内容を of＋間接疑問で示す。who は節の主語なので主格。",
+  "wrong": {
+   "of whom": "should pay の主語なので目的格 whom は使えない。",
+   "who of": "前置詞 of が疑問詞の後ろにきている。",
+   "that who": "that と who を並べることはできない。"
+  }
+ },
+ {
+  "id": "GH-H-054",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 6,
+  "card": "GH-12",
+  "type": "空所補充",
+  "stem": "I'm a member of this team, ( )?",
+  "choices": [
+   "aren't I",
+   "don't I",
+   "amn't I",
+   "am not I"
+  ],
+  "answer": "aren't I",
+  "ja": "私はこのチームのメンバーですよね。",
+  "why": "I am ～ の付加疑問は aren't I?。",
+  "wrong": {
+   "amn't I": "amn't という短縮形は使わない。",
+   "am not I": "タグでは短縮形を使い、am not I の語順にもしない。",
+   "don't I": "be 動詞の文なので do では受けない。"
+  }
+ },
+ {
+  "id": "GH-H-055",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 6,
+  "card": "GH-08",
+  "type": "空所補充",
+  "stem": "( ) how this machine works?",
+  "choices": [
+   "What do you think",
+   "Do you understand",
+   "How do you understand",
+   "Do you think"
+  ],
+  "answer": "Do you understand",
+  "ja": "この機械がどう動くのか理解していますか。",
+  "why": "understand は know と同じく Yes / No で答えられるので Do you understand＋疑問詞＋S＋V。",
+  "wrong": {
+   "How do you understand": "understand 型なのに疑問詞を文頭に出し、how が2つになる。",
+   "Do you think": "think 型の動詞の後ろに疑問詞の節は置けない。",
+   "What do you think": "what と how の2つの疑問詞は並べられない。"
+  }
+ },
+ {
+  "id": "GH-H-056",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 6,
+  "card": "GH-20",
+  "type": "空所補充",
+  "stem": "His answer was ( ) from perfect; it had many mistakes.",
+  "choices": [
+   "far",
+   "long",
+   "away",
+   "free"
+  ],
+  "answer": "far",
+  "ja": "彼の答えは決して完ぺきではなかった。たくさん間違いがあった。",
+  "why": "far from ～ ＝「決して～ではない」。",
+  "wrong": {
+   "free": "free from は「～がない」で、perfect と合わない。",
+   "away": "away from perfect とは言わない。",
+   "long": "long from とは言わない。"
+  }
+ },
+ {
+  "id": "GH-H-057",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 6,
+  "card": "GH-03",
+  "type": "空所補充",
+  "stem": "I wonder ( ) she visits her grandmother.",
+  "choices": [
+   "how often",
+   "how many",
+   "what often",
+   "how much often"
+  ],
+  "answer": "how often",
+  "ja": "彼女はどれくらいの頻度でおばあさんを訪ねているのだろう。",
+  "why": "回数・頻度は how often。後ろは S＋V。",
+  "wrong": {
+   "how many": "how many の後ろには名詞が必要。",
+   "how much often": "much を間にはさむことはできない。",
+   "what often": "what は often と結びつかない。"
+  }
+ },
+ {
+  "id": "GH-H-058",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 6,
+  "card": "GH-26",
+  "type": "空所補充",
+  "stem": "I have no interest ( ) in his offer.",
+  "choices": [
+   "however",
+   "whatever",
+   "wherever",
+   "whenever"
+  ],
+  "answer": "whatever",
+  "ja": "私は彼の申し出にまったく興味がない。",
+  "why": "no＋名詞の後ろの whatever で否定を強める。",
+  "wrong": {
+   "however": "however は名詞の後ろに置いて否定を強められない。",
+   "whenever": "whenever は時を表し、意味が通らない。",
+   "wherever": "wherever は場所を表し、意味が通らない。"
+  }
+ },
+ {
+  "id": "GH-H-059",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 6,
+  "card": "GH-16",
+  "type": "空所補充",
+  "stem": "I don't agree with ( ) of your opinions; some of them seem wrong.",
+  "choices": [
+   "neither",
+   "all",
+   "any",
+   "none"
+  ],
+  "answer": "all",
+  "ja": "あなたの意見すべてに賛成というわけではない。いくつかは間違っていると思う。",
+  "why": "not＋all ＝「すべてが～とは限らない」。一部に反対している。",
+  "wrong": {
+   "any": "not ～ any だと「1つも賛成しない」となり、some と合わない。",
+   "none": "don't と none を重ねると二重否定になる。",
+   "neither": "neither は2つのものに使い、don't とも重ねない。"
+  }
+ },
+ {
+  "id": "GH-H-060",
+  "unit": "疑問文と否定",
+  "level": "標準",
+  "set": 6,
+  "card": "GH-23",
+  "type": "空所補充",
+  "stem": "I ( ) you will need an umbrella today. It's sunny.",
+  "choices": [
+   "think don't",
+   "not think",
+   "don't think",
+   "don't hope"
+  ],
+  "answer": "don't think",
+  "ja": "今日はかさは必要ないと思うよ。晴れているから。",
+  "why": "「～ないと思う」は I don't think S V。",
+  "wrong": {
+   "not think": "一般動詞の否定には don't が必要。",
+   "think don't": "think の後ろに don't を置いて文を続けられない。",
+   "don't hope": "hope は否定を前に出さない。"
+  }
+ },
+ {
+  "id": "GH-O-001",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 1,
+  "card": "GH-23",
+  "type": "空所補充",
+  "stem": "A: Will the train be delayed because of the snow? B: I'm afraid ( ). It's already 20 minutes late.",
+  "choices": [
+   "so",
+   "that",
+   "not",
+   "it"
+  ],
+  "answer": "so",
+  "ja": "A: 雪で電車は遅れるかな。 B: 残念ながらそうみたいだ。もう20分遅れているよ。",
+  "why": "I'm afraid so ＝「残念ながらそうだと思う」。すでに遅れていることと合う。",
+  "wrong": {
+   "not": "I'm afraid not は「遅れない」となり、20分遅れていることと合わない。",
+   "it": "it は that 節の代わりにならない。",
+   "that": "that だけでは that 節の代わりにならない。"
+  }
+ },
+ {
+  "id": "GH-O-002",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 1,
+  "card": "GH-13",
+  "type": "空所補充",
+  "stem": "A: Haven't you ever been to Kyoto? B: ( ). I went there twice last year.",
+  "choices": [
+   "Yes, I haven't",
+   "No, I haven't",
+   "No, I have",
+   "Yes, I have"
+  ],
+  "answer": "Yes, I have",
+  "ja": "A: 京都に行ったことはないの？ B: いや、あるよ。去年2回行った。",
+  "why": "「行ったことがある」という肯定の内容なので Yes, I have。",
+  "wrong": {
+   "No, I haven't": "No, I haven't は「行ったことがない」となり、去年2回行ったと合わない。",
+   "No, I have": "No の後ろに肯定は続かない。",
+   "Yes, I haven't": "Yes の後ろに否定は続かない。"
+  }
+ },
+ {
+  "id": "GH-O-003",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 1,
+  "card": "GH-08",
+  "type": "空所補充",
+  "stem": "Tell me ( ) is the safest route to the summit.",
+  "choices": [
+   "do you think which way",
+   "which way do you think",
+   "you think which way",
+   "which way you think"
+  ],
+  "answer": "which way you think",
+  "ja": "山頂へのいちばん安全なルートはどれだと思うか教えて。",
+  "why": "tell me の後ろの間接疑問なので「which way＋you think＋V」と平叙文の語順になる。",
+  "wrong": {
+   "which way do you think": "間接疑問の中に疑問文の語順を残している。",
+   "do you think which way": "think 型の動詞の後ろに疑問詞を置いている。",
+   "you think which way": "疑問詞が節の先頭にない。"
+  }
+ },
+ {
+  "id": "GH-O-004",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 1,
+  "card": "GH-20",
+  "type": "空所補充",
+  "stem": "This dish is free ( ) artificial colors.",
+  "choices": [
+   "at",
+   "with",
+   "from",
+   "by"
+  ],
+  "answer": "from",
+  "ja": "この料理には人工着色料が使われていない。",
+  "why": "free from ～ ＝「～がない」。",
+  "wrong": {
+   "with": "free with では「～がない」の意味にならない。",
+   "by": "free by とは言わない。",
+   "at": "free at では意味が通らない。"
+  }
+ },
+ {
+  "id": "GH-O-005",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 1,
+  "card": "GH-15",
+  "type": "空所補充",
+  "stem": "What's the point of ( ) him? He never listens.",
+  "choices": [
+   "advising",
+   "advise",
+   "advised",
+   "to advise"
+  ],
+  "answer": "advising",
+  "ja": "彼に忠告して何になるのか。彼は決して聞かないのだから。",
+  "why": "What's the point of ～ing? ＝「～しても意味がない」。of の後ろは動名詞。",
+  "wrong": {
+   "advise": "前置詞 of の後ろに原形は置けない。",
+   "to advise": "前置詞 of の後ろに to 不定詞は置けない。",
+   "advised": "過去分詞では of の目的語にならない。"
+  }
+ },
+ {
+  "id": "GH-O-006",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 1,
+  "card": "GH-21",
+  "type": "空所補充",
+  "stem": "The task was ( ) impossible, but we managed it at last.",
+  "choices": [
+   "anything but",
+   "not but",
+   "all but",
+   "nothing but"
+  ],
+  "answer": "all but",
+  "ja": "その仕事はほとんど不可能だったが、私たちはついにやりとげた。",
+  "why": "all but ～ ＝「ほとんど～」。but 以下の「ついにやりとげた」と対比になる。",
+  "wrong": {
+   "anything but": "anything but impossible は「決して不可能ではない（簡単）」となり、at last と合わない。",
+   "nothing but": "nothing but impossible では、やりとげたことと矛盾する。",
+   "not but": "not but とは言わない。"
+  }
+ },
+ {
+  "id": "GH-O-007",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 1,
+  "card": "GH-01",
+  "type": "空所補充",
+  "stem": "The officer asked the man when ( ) his wallet.",
+  "choices": [
+   "he has lost",
+   "did he lose",
+   "he had lost",
+   "had he lost"
+  ],
+  "answer": "he had lost",
+  "ja": "警官はその男性に、いつ財布をなくしたのかと尋ねた。",
+  "why": "asked（過去）より前のことなので過去完了。間接疑問なので S＋V の語順。",
+  "wrong": {
+   "had he lost": "助動詞 had が主語の前に出た疑問文の語順。",
+   "he has lost": "when で時点をたずねる節に現在完了は使えず、主節の過去とも合わない。",
+   "did he lose": "did を使った疑問文の語順。"
+  }
+ },
+ {
+  "id": "GH-O-008",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 1,
+  "card": "GH-10",
+  "type": "空所補充",
+  "stem": "Nobody could explain why ( ) that the experiment failed.",
+  "choices": [
+   "it did",
+   "it was",
+   "was it",
+   "did it"
+  ],
+  "answer": "it was",
+  "ja": "実験が失敗したのはいったいなぜなのか、だれも説明できなかった。",
+  "why": "間接疑問の中の強調構文は「why＋it was＋that」の語順。主節が過去なので was。",
+  "wrong": {
+   "was it": "間接疑問の中に疑問文の語順を残している。",
+   "it did": "強調構文は be 動詞を使う。",
+   "did it": "疑問文の語順で、強調構文にもならない。"
+  }
+ },
+ {
+  "id": "GH-O-009",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 1,
+  "card": "GH-18",
+  "type": "空所補充",
+  "stem": "The scene was not ( ) to me; I had seen such sights before.",
+  "choices": [
+   "familiarity",
+   "unfamiliar",
+   "familiar",
+   "unfamiliarly"
+  ],
+  "answer": "unfamiliar",
+  "ja": "その光景は私にとって見慣れないものではなかった。以前にもそういう景色を見たことがあった。",
+  "why": "not unfamiliar ＝「見慣れなくはない」。以前に見たことと合う。",
+  "wrong": {
+   "familiar": "not familiar だと「見慣れない」となり、後半と合わない。",
+   "unfamiliarly": "副詞なので was の補語にならない。",
+   "familiarity": "名詞では意味が通らない。"
+  }
+ },
+ {
+  "id": "GH-O-010",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 1,
+  "card": "GH-03",
+  "type": "空所補充",
+  "stem": "Please tell the clerk ( ) you wear.",
+  "choices": [
+   "what a size shoes",
+   "what shoes size",
+   "size what shoes",
+   "what size shoes"
+  ],
+  "answer": "what size shoes",
+  "ja": "店員に何サイズの靴をはいているか伝えてください。",
+  "why": "what size shoes で1つのかたまり（wear の目的語）。後ろに S＋V。",
+  "wrong": {
+   "what shoes size": "size と shoes の順が逆。",
+   "size what shoes": "疑問詞 what が先頭にない。",
+   "what a size shoes": "what＋名詞のかたまりに a は入らない。"
+  }
+ },
+ {
+  "id": "GH-O-011",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 2,
+  "card": "GH-14",
+  "type": "空所補充",
+  "stem": "How come ( ) the meeting yesterday?",
+  "choices": [
+   "you missed",
+   "did you miss",
+   "you miss",
+   "missed you"
+  ],
+  "answer": "you missed",
+  "ja": "どうして昨日の会議に来なかったの？",
+  "why": "How come の後ろは平叙文の語順 S＋V。yesterday なので過去形。",
+  "wrong": {
+   "did you miss": "How come の後ろは疑問文の語順にしない。",
+   "missed you": "V＋S の順になっている。",
+   "you miss": "yesterday の話なので現在形は合わない。"
+  }
+ },
+ {
+  "id": "GH-O-012",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 2,
+  "card": "GH-18",
+  "type": "空所補充",
+  "stem": "You can't succeed in anything ( ) hard.",
+  "choices": [
+   "without working",
+   "without work",
+   "not working",
+   "unless working"
+  ],
+  "answer": "without working",
+  "ja": "一生懸命働かなければ何事にも成功できない。",
+  "why": "否定文＋without ～ing ＝「～しなければ…できない」。without の後ろは動名詞。",
+  "wrong": {
+   "without work": "work を名詞と取ると hard と結びつかない。",
+   "unless working": "unless の後ろには S＋V が必要。",
+   "not working": "not working では文とつながらない。"
+  }
+ },
+ {
+  "id": "GH-O-013",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 2,
+  "card": "GH-22",
+  "type": "空所補充",
+  "stem": "Some of the mysteries of the universe remain ( ) solved.",
+  "choices": [
+   "for being",
+   "to be",
+   "being",
+   "to"
+  ],
+  "answer": "to be",
+  "ja": "宇宙の謎のいくつかはまだ解かれていない。",
+  "why": "remain to be p.p. ＝「まだ～されていない」。",
+  "wrong": {
+   "being": "remain being とは言わない。",
+   "to": "to の後ろに be が必要。",
+   "for being": "remain for being とは言わない。"
+  }
+ },
+ {
+  "id": "GH-O-014",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 2,
+  "card": "GH-03",
+  "type": "空所補充",
+  "stem": "It's hard to say ( ) the two candidates is more suitable.",
+  "choices": [
+   "who of",
+   "which",
+   "what of",
+   "which of"
+  ],
+  "answer": "which of",
+  "ja": "2人の候補者のどちらがよりふさわしいか言うのは難しい。",
+  "why": "限られたものから選ぶときは which of＋名詞。これが節の主語。",
+  "wrong": {
+   "what of": "what of とは言わない。",
+   "which": "of がないと the two candidates とつながらない。",
+   "who of": "who of の形は使わず、which of を使う。"
+  }
+ },
+ {
+  "id": "GH-O-015",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 2,
+  "card": "GH-08",
+  "type": "空所補充",
+  "stem": "( ) do you think we should do about the noise?",
+  "choices": [
+   "What",
+   "Which way",
+   "How",
+   "Why"
+  ],
+  "answer": "What",
+  "ja": "その騒音についてどうすべきだと思いますか。",
+  "why": "do の目的語が欠けているので What。think 型なので What do you think＋S＋V。",
+  "wrong": {
+   "How": "How は副詞なので do の目的語になれない。",
+   "Which way": "Which way は副詞的に働き、do の目的語が欠けたままになる。",
+   "Why": "Why は副詞なので do の目的語が欠けたままになる。"
+  }
+ },
+ {
+  "id": "GH-O-016",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 2,
+  "card": "GH-11",
+  "type": "空所補充",
+  "stem": "You'd better see a doctor, ( )?",
+  "choices": [
+   "hadn't you",
+   "didn't you",
+   "wouldn't you",
+   "don't you"
+  ],
+  "answer": "hadn't you",
+  "ja": "医者に診てもらったほうがいいよね。",
+  "why": "You'd は You had の短縮形。had better は had で受けて hadn't you。",
+  "wrong": {
+   "wouldn't you": "You'd は would ではなく had の短縮形。",
+   "didn't you": "had better は did では受けない。",
+   "don't you": "had better は do では受けない。"
+  }
+ },
+ {
+  "id": "GH-O-017",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 2,
+  "card": "GH-16",
+  "type": "空所補充",
+  "stem": "The decision was not ( ) welcomed; some members strongly opposed it.",
+  "choices": [
+   "universally",
+   "seldom",
+   "hardly",
+   "never"
+  ],
+  "answer": "universally",
+  "ja": "その決定はみんなに歓迎されたわけではなかった。強く反対するメンバーもいた。",
+  "why": "not universally ＝「全員に～されたわけではない」という部分否定。",
+  "wrong": {
+   "never": "not と never を重ねると意味が通らない。",
+   "hardly": "hardly は否定語なので not と重ねない。",
+   "seldom": "seldom も否定語なので not と重ねない。"
+  }
+ },
+ {
+  "id": "GH-O-018",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 2,
+  "card": "GH-24",
+  "type": "空所補充",
+  "stem": "It will not be long ( ) the new library opens.",
+  "choices": [
+   "since",
+   "before",
+   "when",
+   "after"
+  ],
+  "answer": "before",
+  "ja": "まもなく新しい図書館が開館するだろう。",
+  "why": "It will not be long before ～ ＝「まもなく～」。",
+  "wrong": {
+   "after": "after では「まもなく」の意味にならない。",
+   "since": "since は「～以来」で未来の文と合わない。",
+   "when": "when ではこの構文にならない。"
+  }
+ },
+ {
+  "id": "GH-O-019",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 2,
+  "card": "GH-01",
+  "type": "空所補充",
+  "stem": "I wondered why the lights in the lab ( ) still on.",
+  "choices": [
+   "been",
+   "were",
+   "was",
+   "did"
+  ],
+  "answer": "were",
+  "ja": "研究室の明かりがなぜまだついているのだろうと思った。",
+  "why": "主語は the lights（複数）、主節が過去なので were。",
+  "wrong": {
+   "did": "on は副詞で、be 動詞が必要。",
+   "was": "主語 the lights は複数なので was は使えない。",
+   "been": "been だけでは動詞にならない。"
+  }
+ },
+ {
+  "id": "GH-O-020",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 2,
+  "card": "GH-20",
+  "type": "空所補充",
+  "stem": "The results of the survey were ( ) from satisfactory.",
+  "choices": [
+   "far",
+   "much",
+   "well",
+   "long"
+  ],
+  "answer": "far",
+  "ja": "その調査の結果は決して満足できるものではなかった。",
+  "why": "far from ～ ＝「決して～ではない」。",
+  "wrong": {
+   "much": "much from とは言わない。",
+   "long": "long from とは言わない。",
+   "well": "well from とは言わない。"
+  }
+ },
+ {
+  "id": "GH-O-021",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 3,
+  "card": "GH-18",
+  "type": "空所補充",
+  "stem": "Hardly a day goes by ( ) of my hometown.",
+  "choices": [
+   "without my thinking",
+   "unless my thinking",
+   "with my not thinking",
+   "without I think"
+  ],
+  "answer": "without my thinking",
+  "ja": "故郷のことを考えない日はほとんどない。",
+  "why": "hardly … without ～ing ＝「～しないで…することはほとんどない」。動名詞の意味上の主語は my。",
+  "wrong": {
+   "without I think": "前置詞 without の後ろに S＋V は置けない。",
+   "unless my thinking": "unless の後ろには S＋V が必要。",
+   "with my not thinking": "with では二重否定にならず、意味が通らない。"
+  }
+ },
+ {
+  "id": "GH-O-022",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 3,
+  "card": "GH-16",
+  "type": "空所補充",
+  "stem": "I haven't read ( ) of these three books; I've read only two.",
+  "choices": [
+   "any",
+   "all",
+   "none",
+   "both"
+  ],
+  "answer": "all",
+  "ja": "この3冊すべてを読んだわけではない。2冊だけ読んだ。",
+  "why": "not＋all ＝「すべてが～とは限らない」。3冊なので all。",
+  "wrong": {
+   "both": "both は2つのものに使う。",
+   "any": "not ～ any だと「1冊も読んでいない」となり、2冊読んだと合わない。",
+   "none": "haven't と none を重ねると二重否定になる。"
+  }
+ },
+ {
+  "id": "GH-O-023",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 3,
+  "card": "GH-20",
+  "type": "空所補充",
+  "stem": "The beauty of the sunset was ( ) description.",
+  "choices": [
+   "over",
+   "beyond",
+   "without",
+   "against"
+  ],
+  "answer": "beyond",
+  "ja": "夕日の美しさは言葉では言い表せないほどだった。",
+  "why": "beyond description ＝「言葉で表せない」。beyond は「～の範囲を超えて」。",
+  "wrong": {
+   "over": "over description とは言わない。",
+   "without": "without description では「説明なしで」となり意味が通らない。",
+   "against": "against は「～に反対して」で意味が合わない。"
+  }
+ },
+ {
+  "id": "GH-O-024",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 3,
+  "card": "GH-22",
+  "type": "空所補充",
+  "stem": "We have ( ) to receive a reply from the company.",
+  "choices": [
+   "ever",
+   "already",
+   "never",
+   "yet"
+  ],
+  "answer": "yet",
+  "ja": "私たちはまだその会社から返事を受け取っていない。",
+  "why": "have yet to do ＝「まだ～していない」。",
+  "wrong": {
+   "ever": "have ever to do とは言わない。",
+   "already": "have already to do とは言わない。",
+   "never": "have never to do とは言わない。"
+  }
+ },
+ {
+  "id": "GH-O-025",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 3,
+  "card": "GH-24",
+  "type": "空所補充",
+  "stem": "It won't be long before she ( ) from the hospital.",
+  "choices": [
+   "discharges",
+   "will discharge",
+   "will be discharged",
+   "is discharged"
+  ],
+  "answer": "is discharged",
+  "ja": "まもなく彼女は退院するだろう。",
+  "why": "before 節は時の副詞節なので現在形。彼女は「退院させられる」ので受け身。",
+  "wrong": {
+   "will be discharged": "時の副詞節の中では will を使わない。",
+   "discharges": "能動態だと「彼女が退院させる」となる。",
+   "will discharge": "will を使い、能動態にもなっている。"
+  }
+ },
+ {
+  "id": "GH-O-026",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 3,
+  "card": "GH-01",
+  "type": "空所補充",
+  "stem": "Do you remember what ( ) when you first met him?",
+  "choices": [
+   "he has said to you",
+   "said he to you",
+   "did he say to you",
+   "he said to you"
+  ],
+  "answer": "he said to you",
+  "ja": "彼に初めて会ったとき、彼があなたに何と言ったか覚えていますか。",
+  "why": "間接疑問は S＋V の語順。when you first met という過去の時点なので過去形。",
+  "wrong": {
+   "did he say to you": "疑問文の語順が残っている。",
+   "he has said to you": "過去の時点を示す when 節と現在完了は合わない。",
+   "said he to you": "V＋S の順になっている。"
+  }
+ },
+ {
+  "id": "GH-O-027",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 3,
+  "card": "GH-06",
+  "type": "空所補充",
+  "stem": "The debate centered on ( ) should bear the cost.",
+  "choices": [
+   "whom",
+   "which of",
+   "who",
+   "that"
+  ],
+  "answer": "who",
+  "ja": "議論の中心は、だれが費用を負担すべきかということだった。",
+  "why": "前置詞 on の後ろの間接疑問。should bear の主語なので主格 who。",
+  "wrong": {
+   "whom": "主語の位置なので目的格 whom は使えない。",
+   "that": "前置詞 on の後ろに that 節は置けない。",
+   "which of": "which of の後ろに名詞がない。"
+  }
+ },
+ {
+  "id": "GH-O-028",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 3,
+  "card": "GH-11",
+  "type": "空所補充",
+  "stem": "He used to live in Osaka, ( )?",
+  "choices": [
+   "doesn't he",
+   "didn't he",
+   "hadn't he",
+   "wasn't he"
+  ],
+  "answer": "didn't he",
+  "ja": "彼は以前大阪に住んでいたんですよね。",
+  "why": "used to は一般動詞の過去として did で受け、didn't he。",
+  "wrong": {
+   "wasn't he": "used to は be 動詞では受けない。",
+   "doesn't he": "過去の話なので現在形は合わない。",
+   "hadn't he": "used to は had では受けない。"
+  }
+ },
+ {
+  "id": "GH-O-029",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 3,
+  "card": "GH-14",
+  "type": "空所補充",
+  "stem": "What ( ) we miss the last train?",
+  "choices": [
+   "when",
+   "for",
+   "though",
+   "if"
+  ],
+  "answer": "if",
+  "ja": "終電に乗り遅れたらどうしよう。",
+  "why": "What if ～? ＝「もし～したらどうなるだろう」。",
+  "wrong": {
+   "when": "What when ～? とは言わない。",
+   "though": "What though では意味が通らない。",
+   "for": "What for は文末に置き、後ろに文は続かない。"
+  }
+ },
+ {
+  "id": "GH-O-030",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 3,
+  "card": "GH-08",
+  "type": "空所補充",
+  "stem": "Who do you suppose ( ) the window?",
+  "choices": [
+   "did he break",
+   "broken",
+   "broke",
+   "that broke"
+  ],
+  "answer": "broke",
+  "ja": "だれが窓を割ったと思いますか。",
+  "why": "who が broke の主語。do you suppose の後ろにすぐ動詞を置く。",
+  "wrong": {
+   "that broke": "疑問詞が主語のとき、suppose の後ろに that は置けない。",
+   "did he break": "who が主語なので he は不要で、疑問文の語順にもなっている。",
+   "broken": "過去分詞だけでは動詞にならない。"
+  }
+ },
+ {
+  "id": "GH-O-031",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 4,
+  "card": "GH-06",
+  "type": "空所補充",
+  "stem": "There is no telling ( ) will happen next.",
+  "choices": [
+   "that",
+   "which",
+   "it",
+   "what"
+  ],
+  "answer": "what",
+  "ja": "次に何が起こるかはまったくわからない。",
+  "why": "There is no telling＋間接疑問 ＝「～はわからない」。will happen の主語が欠けているので what。",
+  "wrong": {
+   "that": "that 節では will happen の主語が欠けたままになる。",
+   "which": "which は選ぶ対象が示されていない。",
+   "it": "it では間接疑問にならず、文がつながらない。"
+  }
+ },
+ {
+  "id": "GH-O-032",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 4,
+  "card": "GH-21",
+  "type": "空所補充",
+  "stem": "She is ( ) a good cook; her dishes are always terrible.",
+  "choices": [
+   "anything but",
+   "all but",
+   "nothing but",
+   "none but"
+  ],
+  "answer": "anything but",
+  "ja": "彼女は決して料理上手ではない。料理はいつもひどい。",
+  "why": "anything but ～ ＝「決して～ではない」。料理がひどいことと合う。",
+  "wrong": {
+   "nothing but": "nothing but は「～にすぎない」となり、料理がひどいことと合わない。",
+   "all but": "all but は「ほとんど～」となり、料理がひどいことと合わない。",
+   "none but": "none but は「～だけが」で人について使う。"
+  }
+ },
+ {
+  "id": "GH-O-033",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 4,
+  "card": "GH-19",
+  "type": "空所補充",
+  "stem": "She was not a ( ) pleased with the gift; she smiled all day.",
+  "choices": [
+   "few",
+   "little",
+   "lot",
+   "bit"
+  ],
+  "answer": "little",
+  "ja": "彼女はその贈り物を大いに喜んだ。一日中笑顔だった。",
+  "why": "not a little ＝「大いに」。一日中笑顔だったことと合う。",
+  "wrong": {
+   "bit": "not a bit は「少しも～ない」となり、笑顔と合わない。",
+   "few": "a few は数えられる名詞に使う。",
+   "lot": "not a lot pleased とは言わない。"
+  }
+ },
+ {
+  "id": "GH-O-034",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 4,
+  "card": "GH-25",
+  "type": "空所補充",
+  "stem": "We cannot praise him too ( ) for his courage.",
+  "choices": [
+   "many",
+   "very",
+   "so",
+   "much"
+  ],
+  "answer": "much",
+  "ja": "彼の勇気はいくらほめてもほめすぎることはない。",
+  "why": "cannot＋動詞＋too much ＝「いくら～してもしすぎることはない」。",
+  "wrong": {
+   "many": "many は数えられる名詞に使い、動詞を修飾しない。",
+   "very": "too very とは言わない。",
+   "so": "too so とは言わない。"
+  }
+ },
+ {
+  "id": "GH-O-035",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 4,
+  "card": "GH-14",
+  "type": "空所補充",
+  "stem": "What did you buy such an expensive camera ( )?",
+  "choices": [
+   "why",
+   "to",
+   "because",
+   "for"
+  ],
+  "answer": "for",
+  "ja": "何のためにそんな高いカメラを買ったの？",
+  "why": "What ～ for? ＝「何のために」。for は文末に残る。",
+  "wrong": {
+   "to": "to の目的語として what を使うと意味が通らない。",
+   "why": "What と why の2つの疑問詞は並べられない。",
+   "because": "because の後ろに文がない。"
+  }
+ },
+ {
+  "id": "GH-O-036",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 4,
+  "card": "GH-22",
+  "type": "空所補充",
+  "stem": "Honest as he is, he is the last man ( ) such a thing.",
+  "choices": [
+   "done",
+   "to do",
+   "doing",
+   "does"
+  ],
+  "answer": "to do",
+  "ja": "彼は正直なので、決してそんなことをするような人ではない。",
+  "why": "the last man to do ＝「最も～しそうにない人」。to 不定詞が man を修飾する。",
+  "wrong": {
+   "doing": "the last man の後ろは to 不定詞。",
+   "does": "動詞の形がそのまま名詞の後ろに続かない。",
+   "done": "過去分詞では「する人」の意味にならない。"
+  }
+ },
+ {
+  "id": "GH-O-037",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 4,
+  "card": "GH-01",
+  "type": "空所補充",
+  "stem": "The guide explained how long ( ) to build the castle.",
+  "choices": [
+   "it had taken",
+   "it has taken",
+   "had it taken",
+   "did it take"
+  ],
+  "answer": "it had taken",
+  "ja": "ガイドは、その城を建てるのにどれくらいの年月がかかったのかを説明した。",
+  "why": "explained（過去）より前のことなので過去完了。S＋V の語順。",
+  "wrong": {
+   "had it taken": "助動詞が主語の前に出た疑問文の語順。",
+   "did it take": "did を使った疑問文の語順。",
+   "it has taken": "主節が過去なので現在完了は合わない。"
+  }
+ },
+ {
+  "id": "GH-O-038",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 4,
+  "card": "GH-17",
+  "type": "空所補充",
+  "stem": "( ) of the two answers is correct; both contain errors.",
+  "choices": [
+   "Both",
+   "Either",
+   "Neither",
+   "None"
+  ],
+  "answer": "Neither",
+  "ja": "2つの答えのどちらも正しくない。どちらにも誤りがある。",
+  "why": "2つについて「どちらも～ない」は Neither of。",
+  "wrong": {
+   "None": "None は3つ以上に使う。",
+   "Either": "Either だと「どちらかは正しい」となり、両方に誤りがあることと合わない。",
+   "Both": "Both は複数扱いなので is と合わず、意味も合わない。"
+  }
+ },
+ {
+  "id": "GH-O-039",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 4,
+  "card": "GH-12",
+  "type": "空所補充",
+  "stem": "Neither of us could answer the question, ( )?",
+  "choices": [
+   "could they",
+   "could we",
+   "couldn't we",
+   "couldn't they"
+  ],
+  "answer": "could we",
+  "ja": "私たちのどちらもその質問に答えられなかったよね。",
+  "why": "neither は否定語なのでタグは肯定。neither of us は we で受ける。",
+  "wrong": {
+   "couldn't we": "neither の文は否定文なので否定のタグはつけない。",
+   "could they": "of us なので主語は we で受ける。",
+   "couldn't they": "否定のタグで、主語も they ではない。"
+  }
+ },
+ {
+  "id": "GH-O-040",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 4,
+  "card": "GH-08",
+  "type": "空所補充",
+  "stem": "Which of these dishes ( ) my grandmother would like best?",
+  "choices": [
+   "you suppose",
+   "suppose you",
+   "do you suppose",
+   "do you know"
+  ],
+  "answer": "do you suppose",
+  "ja": "これらの料理のうち、祖母がどれをいちばん気に入ると思いますか。",
+  "why": "suppose は think 型。Which of these dishes＋do you suppose＋S＋V。",
+  "wrong": {
+   "you suppose": "疑問文なのに do がない。",
+   "do you know": "know は Yes / No で答えられるので、疑問詞を文頭に出さない。",
+   "suppose you": "suppose と you の語順が逆で、do もない。"
+  }
+ },
+ {
+  "id": "GH-O-041",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 5,
+  "card": "GH-22",
+  "type": "空所補充",
+  "stem": "The cause of the fire is ( ) to be discovered.",
+  "choices": [
+   "just",
+   "yet",
+   "ever",
+   "so"
+  ],
+  "answer": "yet",
+  "ja": "火事の原因はまだわかっていない。",
+  "why": "be yet to be p.p. ＝「まだ～されていない」。",
+  "wrong": {
+   "ever": "be ever to とは言わない。",
+   "just": "be just to では「まだ～ない」の意味にならない。",
+   "so": "be so to とは言わない。"
+  }
+ },
+ {
+  "id": "GH-O-042",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 5,
+  "card": "GH-14",
+  "type": "空所補充",
+  "stem": "What do you say ( ) a picnic in the park this Sunday?",
+  "choices": [
+   "for have",
+   "to have",
+   "to having",
+   "having"
+  ],
+  "answer": "to having",
+  "ja": "今度の日曜日、公園でピクニックをするのはどう？",
+  "why": "What do you say to ～ing? の to は前置詞なので動名詞。",
+  "wrong": {
+   "to have": "to は前置詞なので原形は置けない。",
+   "having": "前置詞 to が欠けている。",
+   "for have": "for の後ろに原形は置けず、say for とも言わない。"
+  }
+ },
+ {
+  "id": "GH-O-043",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 5,
+  "card": "GH-17",
+  "type": "空所補充",
+  "stem": "I looked for my key everywhere, but it was ( ) to be found.",
+  "choices": [
+   "nowhere",
+   "anywhere",
+   "somewhere",
+   "everywhere"
+  ],
+  "answer": "nowhere",
+  "ja": "あちこちかぎを探したが、どこにも見つからなかった。",
+  "why": "nowhere ＝「どこにも～ない」という全体否定。but と合う。",
+  "wrong": {
+   "anywhere": "was anywhere to be found は否定語がないと使えない。",
+   "somewhere": "somewhere では「見つからない」の意味にならない。",
+   "everywhere": "everywhere では意味が通らない。"
+  }
+ },
+ {
+  "id": "GH-O-044",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 5,
+  "card": "GH-03",
+  "type": "空所補充",
+  "stem": "I didn't realize ( ) the project would be.",
+  "choices": [
+   "how big a challenge",
+   "how big challenge",
+   "what big a challenge",
+   "how a big challenge"
+  ],
+  "answer": "how big a challenge",
+  "ja": "その計画がどれほど大きな挑戦になるのか、私はわかっていなかった。",
+  "why": "how＋形容詞＋a＋名詞の語順でかたまりを作る。",
+  "wrong": {
+   "how a big challenge": "how と big を切り離している。",
+   "what big a challenge": "what は形容詞 big と結びつかない。",
+   "how big challenge": "数えられる名詞 challenge に a がない。"
+  }
+ },
+ {
+  "id": "GH-O-045",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 5,
+  "card": "GH-07",
+  "type": "空所補充",
+  "stem": "I'd like to know who you were talking ( ) on the phone.",
+  "choices": [
+   "to him",
+   "it",
+   "by",
+   "to"
+  ],
+  "answer": "to",
+  "ja": "あなたが電話でだれと話していたのか知りたい。",
+  "why": "talk to の to の目的語が who。前置詞 to が後ろに残る。",
+  "wrong": {
+   "to him": "who が to の目的語なので him は不要。",
+   "it": "talking の後ろに it を置くと who の入る場所がなくなる。",
+   "by": "talk by では意味が通らない。"
+  }
+ },
+ {
+  "id": "GH-O-046",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 5,
+  "card": "GH-26",
+  "type": "空所補充",
+  "stem": "Why ( ) did you say such a thing to her?",
+  "choices": [
+   "in earth",
+   "on the earth",
+   "at earth",
+   "on earth"
+  ],
+  "answer": "on earth",
+  "ja": "いったいなぜ彼女にそんなことを言ったの？",
+  "why": "疑問詞＋on earth ＝「いったい」。",
+  "wrong": {
+   "in earth": "in earth とは言わない。",
+   "at earth": "at earth とは言わない。",
+   "on the earth": "on the earth は「地球上で」となり、疑問の強調にならない。"
+  }
+ },
+ {
+  "id": "GH-O-047",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 5,
+  "card": "GH-21",
+  "type": "空所補充",
+  "stem": "He drinks ( ) water; he never touches juice or tea.",
+  "choices": [
+   "nothing but",
+   "all but",
+   "not but",
+   "anything but"
+  ],
+  "answer": "nothing but",
+  "ja": "彼は水しか飲まない。ジュースやお茶には決して手をつけない。",
+  "why": "nothing but ～ ＝「～だけ」。",
+  "wrong": {
+   "anything but": "anything but water だと「水以外なら何でも」となり、後半と合わない。",
+   "all but": "all but water では意味が通らない。",
+   "not but": "not but とは言わない。"
+  }
+ },
+ {
+  "id": "GH-O-048",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 5,
+  "card": "GH-19",
+  "type": "空所補充",
+  "stem": "Her explanation is by no ( ) convincing.",
+  "choices": [
+   "means",
+   "ways",
+   "way",
+   "mean"
+  ],
+  "answer": "means",
+  "ja": "彼女の説明は決して説得力があるとは言えない。",
+  "why": "by no means ＝「決して～ない」。means は単複同形。",
+  "wrong": {
+   "way": "by no way とは言わない（in no way なら可）。",
+   "mean": "means の s を落とさない。",
+   "ways": "by no ways とは言わない。"
+  }
+ },
+ {
+  "id": "GH-O-049",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 5,
+  "card": "GH-12",
+  "type": "空所補充",
+  "stem": "Let's not talk about it any more, ( )?",
+  "choices": [
+   "do we",
+   "don't we",
+   "shall we",
+   "will you"
+  ],
+  "answer": "shall we",
+  "ja": "もうその話はしないことにしようよ。",
+  "why": "Let's not ～ にも shall we? をつける。",
+  "wrong": {
+   "will you": "will you は命令文につける。",
+   "don't we": "Let's の文に don't we はつけない。",
+   "do we": "Let's の文に do we はつけない。"
+  }
+ },
+ {
+  "id": "GH-O-050",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 5,
+  "card": "GH-09",
+  "type": "空所補充",
+  "stem": "( ) do you call this flower in English?",
+  "choices": [
+   "What",
+   "Which",
+   "How",
+   "Who"
+  ],
+  "answer": "What",
+  "ja": "この花を英語で何と言いますか。",
+  "why": "call O C の C が欠けているので名詞の働きをする What。",
+  "wrong": {
+   "How": "How は副詞なので call の補語になれない。",
+   "Which": "Which は選ぶ対象がないので合わない。",
+   "Who": "Who は人をたずね、花の名前に合わない。"
+  }
+ },
+ {
+  "id": "GH-O-051",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 6,
+  "card": "GH-07",
+  "type": "空所補充",
+  "stem": "Nobody knows what the money was spent ( ).",
+  "choices": [
+   "with it",
+   "at",
+   "of",
+   "on"
+  ],
+  "answer": "on",
+  "ja": "そのお金が何に使われたのか、だれも知らない。",
+  "why": "spend A on B（A を B に使う）の受け身。on が後ろに残る。",
+  "wrong": {
+   "at": "spend の後ろに at は使わない。",
+   "with it": "the money があるので it は不要。",
+   "of": "spend の後ろに of は使わない。"
+  }
+ },
+ {
+  "id": "GH-O-052",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 6,
+  "card": "GH-03",
+  "type": "空所補充",
+  "stem": "Guess ( ) this jar holds.",
+  "choices": [
+   "what many coins",
+   "how coins many",
+   "how much coins",
+   "how many coins"
+  ],
+  "answer": "how many coins",
+  "ja": "このびんに硬貨が何枚入っているか当ててみて。",
+  "why": "coins は数えられる名詞の複数形なので how many coins。かたまりで先頭に置く。",
+  "wrong": {
+   "how much coins": "数えられる名詞 coins に much は使えない。",
+   "how coins many": "how many のかたまりを崩している。",
+   "what many coins": "what と many は結びつかない。"
+  }
+ },
+ {
+  "id": "GH-O-053",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 6,
+  "card": "GH-21",
+  "type": "空所補充",
+  "stem": "The old bridge was ( ) destroyed by the flood; only a few posts remained.",
+  "choices": [
+   "anything but",
+   "nothing but",
+   "none but",
+   "all but"
+  ],
+  "answer": "all but",
+  "ja": "その古い橋は洪水でほとんど壊れてしまった。数本の柱が残っただけだった。",
+  "why": "all but ～ ＝「ほとんど～」。柱が少し残ったのでほぼ全壊。",
+  "wrong": {
+   "nothing but": "nothing but destroyed では意味が通らない。",
+   "anything but": "anything but は「決して～ない」となり、柱しか残らなかったことと合わない。",
+   "none but": "none but は「～だけが」で人について使う。"
+  }
+ },
+ {
+  "id": "GH-O-054",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 6,
+  "card": "GH-18",
+  "type": "空所補充",
+  "stem": "There is no rule ( ) exceptions.",
+  "choices": [
+   "unless",
+   "without",
+   "with",
+   "except"
+  ],
+  "answer": "without",
+  "ja": "例外のない規則はない。",
+  "why": "no A without B ＝「B のない A はない」という二重否定。",
+  "wrong": {
+   "with": "with だと「例外のある規則はない」となり、意味が逆になる。",
+   "unless": "unless は接続詞で、名詞だけを続けられない。",
+   "except": "except だと「例外以外に規則はない」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "GH-O-055",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 6,
+  "card": "GH-15",
+  "type": "空所補充",
+  "stem": "Who ( ) have thought that he would become a famous writer?",
+  "choices": [
+   "had",
+   "would",
+   "is",
+   "does"
+  ],
+  "answer": "would",
+  "ja": "彼が有名な作家になるなんて、だれが思っただろうか（だれも思わなかった）。",
+  "why": "Who would have thought ～? ＝「だれが～と思っただろうか」という修辞疑問。",
+  "wrong": {
+   "does": "does の後ろに have thought は続かない。",
+   "is": "is の後ろに have は続かない。",
+   "had": "had の後ろに have は続かない。"
+  }
+ },
+ {
+  "id": "GH-O-056",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 6,
+  "card": "GH-13",
+  "type": "空所補充",
+  "stem": "A: Don't you think the movie was boring? B: ( ). I enjoyed every minute of it.",
+  "choices": [
+   "Yes, I do",
+   "No, I don't",
+   "No, I do",
+   "Yes, I don't"
+  ],
+  "answer": "No, I don't",
+  "ja": "A: その映画、退屈だったと思わない？ B: いや、思わないよ。最初から最後まで楽しめた。",
+  "why": "「退屈だと思わない」という否定の内容なので No, I don't。",
+  "wrong": {
+   "Yes, I do": "Yes, I do は「退屈だと思う」となり、楽しめたと合わない。",
+   "Yes, I don't": "Yes の後ろに否定は続かない。",
+   "No, I do": "No の後ろに肯定は続かない。"
+  }
+ },
+ {
+  "id": "GH-O-057",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 6,
+  "card": "GH-23",
+  "type": "空所補充",
+  "stem": "I ( ) he will ever forget your kindness.",
+  "choices": [
+   "not believe",
+   "don't hope",
+   "believe not",
+   "don't believe"
+  ],
+  "answer": "don't believe",
+  "ja": "彼があなたの親切を忘れることはないと思う。",
+  "why": "「～ないと思う」は I don't believe S V。ever は否定の文で使う。",
+  "wrong": {
+   "believe not": "believe not の後ろに文を続けられない。",
+   "not believe": "一般動詞の否定には don't が必要。",
+   "don't hope": "hope は否定を前に出さない。"
+  }
+ },
+ {
+  "id": "GH-O-058",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 6,
+  "card": "GH-26",
+  "type": "空所補充",
+  "stem": "Is there any hope ( ) of finding them alive?",
+  "choices": [
+   "wherever",
+   "whatever",
+   "however",
+   "whoever"
+  ],
+  "answer": "whatever",
+  "ja": "彼らが生きて見つかる望みは少しでもあるのだろうか。",
+  "why": "any＋名詞の後ろの whatever で意味を強める。",
+  "wrong": {
+   "whoever": "whoever は人を表し、名詞の後ろで強調に使えない。",
+   "however": "however は名詞の後ろで強調に使えない。",
+   "wherever": "wherever は場所を表し、意味が通らない。"
+  }
+ },
+ {
+  "id": "GH-O-059",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 6,
+  "card": "GH-09",
+  "type": "空所補充",
+  "stem": "( ) was the weather like during your trip?",
+  "choices": [
+   "How",
+   "Why",
+   "Which",
+   "What"
+  ],
+  "answer": "What",
+  "ja": "旅行中の天気はどうでしたか。",
+  "why": "前置詞 like の目的語が欠けているので What。What is S like? ＝「S はどんなふうか」。",
+  "wrong": {
+   "How": "How は副詞なので like の目的語になれない。",
+   "Which": "Which は選ぶ対象がないので合わない。",
+   "Why": "Why は副詞なので like の目的語になれない。"
+  }
+ },
+ {
+  "id": "GH-O-060",
+  "unit": "疑問文と否定",
+  "level": "応用",
+  "set": 6,
+  "card": "GH-20",
+  "type": "空所補充",
+  "stem": "His explanation was anything ( ) clear; nobody understood it.",
+  "choices": [
+   "only",
+   "but",
+   "without",
+   "than"
+  ],
+  "answer": "but",
+  "ja": "彼の説明は決してわかりやすくなかった。だれも理解できなかった。",
+  "why": "anything but ～ ＝「決して～ではない」。",
+  "wrong": {
+   "than": "anything than とは言わない。",
+   "only": "anything only とは言わない。",
+   "without": "anything without では意味が通らない。"
+  }
+ }
+]

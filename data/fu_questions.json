@@ -1,0 +1,4142 @@
+[
+ {
+  "id": "FU-K-001",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "FU-01",
+  "type": "空所補充",
+  "stem": "We decided ( ) the old bicycle instead of buying a new one.",
+  "choices": [
+   "to repairing",
+   "to repair",
+   "repair",
+   "repairing"
+  ],
+  "answer": "to repair",
+  "ja": "私たちは新しい自転車を買う代わりに、古い自転車を修理することに決めた。",
+  "why": "decide は目的語に to V をとる動詞。",
+  "wrong": {
+   "repairing": "decide は動名詞を目的語にとらない。",
+   "repair": "decide の後に原形をそのまま置くことはできない。",
+   "to repairing": "不定詞の to の後は動詞の原形。"
+  }
+ },
+ {
+  "id": "FU-K-002",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "FU-01",
+  "type": "空所補充",
+  "stem": "My sister hopes ( ) a nurse in the future.",
+  "choices": [
+   "to become",
+   "becoming",
+   "become",
+   "to becoming"
+  ],
+  "answer": "to become",
+  "ja": "姉は将来看護師になりたいと思っている。",
+  "why": "hope は to V を目的語にとり、「これから～したい」を表す。",
+  "wrong": {
+   "becoming": "hope は動名詞を目的語にとらない。",
+   "become": "hope の後に原形は続かない。",
+   "to becoming": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-K-003",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "FU-03",
+  "type": "空所補充",
+  "stem": "The new family is looking for a house ( ).",
+  "choices": [
+   "to live",
+   "to live in",
+   "to live in it",
+   "living"
+  ],
+  "answer": "to live in",
+  "ja": "新しくやってきた家族は住む家を探している。",
+  "why": "live in a house の関係なので、前置詞 in を残した to live in が正しい。",
+  "wrong": {
+   "to live": "live は自動詞なので in がないと house とつながらない。",
+   "living": "「住んでいる家」となり、探している家の意味にならない。前置詞もない。",
+   "to live in it": "house が in の目的語なので it を置くと重複する。"
+  }
+ },
+ {
+  "id": "FU-K-004",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "FU-04",
+  "type": "空所補充",
+  "stem": "After the long walk, the old man needed a bench ( ) which to sit.",
+  "choices": [
+   "in",
+   "on",
+   "by",
+   "at"
+  ],
+  "answer": "on",
+  "ja": "長い散歩の後、老人は座るベンチが必要だった。",
+  "why": "sit on a bench の関係なので、前置詞 on＋which＋to V。",
+  "wrong": {
+   "in": "ベンチは「中に」座るものではない。",
+   "at": "sit at はテーブルなどに着く意味で、ベンチに腰かける意味にならない。",
+   "by": "sit by は「そばに座る」でベンチに座ることにならない。"
+  }
+ },
+ {
+  "id": "FU-K-005",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "FU-10",
+  "type": "空所補充",
+  "stem": "This tea is too hot ( ) right now.",
+  "choices": [
+   "drinking",
+   "to drink",
+   "to drink it",
+   "for drinking it"
+  ],
+  "answer": "to drink",
+  "ja": "このお茶は熱すぎて今すぐには飲めない。",
+  "why": "too ～ to V で、主語 this tea が drink の目的語にあたるので it は置かない。",
+  "wrong": {
+   "to drink it": "主語の tea と it が重複する。",
+   "drinking": "too ～ の後は to V。",
+   "for drinking it": "too ～ to V の形にならず、it も重複する。"
+  }
+ },
+ {
+  "id": "FU-K-006",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "FU-12",
+  "type": "空所補充",
+  "stem": "It was polite ( ) the boy to give his seat to the old woman.",
+  "choices": [
+   "to",
+   "for",
+   "with",
+   "of"
+  ],
+  "answer": "of",
+  "ja": "お年寄りの女性に席をゆずるなんて、その少年は礼儀正しかった。",
+  "why": "polite は人の性質を表す形容詞なので、意味上の主語は of 人。",
+  "wrong": {
+   "for": "人の性質を表す形容詞では for を使わない。",
+   "to": "to では意味上の主語を表せない。",
+   "with": "with では意味上の主語を表せない。"
+  }
+ },
+ {
+  "id": "FU-K-007",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "FU-13",
+  "type": "空所補充",
+  "stem": "Emi seems ( ) a cold last week, but she's fine now.",
+  "choices": [
+   "having",
+   "to have had",
+   "having had",
+   "to have"
+  ],
+  "answer": "to have had",
+  "ja": "エミは先週かぜをひいていたようだが、今は元気だ。",
+  "why": "seems は現在、last week は過去なので、前の時を表す完了不定詞。",
+  "wrong": {
+   "to have": "今かぜをひいているという意味になり last week と合わない。",
+   "having": "seem の後は to V。",
+   "having had": "seem の後に完了形の動名詞は続かない。"
+  }
+ },
+ {
+  "id": "FU-K-008",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "FU-22",
+  "type": "空所補充",
+  "stem": "Mr. Tanaka never fails ( ) his plants every morning.",
+  "choices": [
+   "to water",
+   "watering",
+   "water",
+   "to watering"
+  ],
+  "answer": "to water",
+  "ja": "田中さんは毎朝必ず植物に水をやる。",
+  "why": "never fail to V で「必ず～する」。",
+  "wrong": {
+   "water": "fail の後に原形は続かない。",
+   "watering": "fail は動名詞を目的語にとらない。",
+   "to watering": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-K-009",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "FU-11",
+  "type": "空所補充",
+  "stem": "Are you able ( ) the top shelf?",
+  "choices": [
+   "reach",
+   "reaching",
+   "to reach",
+   "to reaching"
+  ],
+  "answer": "to reach",
+  "ja": "一番上の棚に手が届きますか。",
+  "why": "be able to V で「～できる」。",
+  "wrong": {
+   "reach": "able の後に原形は直接続かない。",
+   "reaching": "able の後は to V。",
+   "to reaching": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-K-010",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "FU-02",
+  "type": "空所補充",
+  "stem": "Could you tell me ( ) to get to the city library?",
+  "choices": [
+   "how",
+   "whom",
+   "what",
+   "which"
+  ],
+  "answer": "how",
+  "ja": "市立図書館への行き方を教えてもらえますか。",
+  "why": "get to the library で文がそろっているので、方法を表す副詞の how。",
+  "wrong": {
+   "what": "get to ～ に欠けている目的語がないので what は入らない。",
+   "which": "which の後に名詞もなく、欠けている要素もない。",
+   "whom": "人を表す目的語が欠けていない。"
+  }
+ },
+ {
+  "id": "FU-K-011",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "FU-01",
+  "type": "空所補充",
+  "stem": "Ken promised ( ) me back the money by Friday.",
+  "choices": [
+   "to paying",
+   "paying",
+   "to pay",
+   "pay"
+  ],
+  "answer": "to pay",
+  "ja": "ケンは金曜日までに私にお金を返すと約束した。",
+  "why": "promise は to V を目的語にとる。",
+  "wrong": {
+   "paying": "promise は動名詞を目的語にとらない。",
+   "pay": "promise の後に原形は続かない。",
+   "to paying": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-K-012",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "FU-01",
+  "type": "空所補充",
+  "stem": "The small school can't afford ( ) more teachers.",
+  "choices": [
+   "to hiring",
+   "hire",
+   "hiring",
+   "to hire"
+  ],
+  "answer": "to hire",
+  "ja": "その小さな学校には、これ以上先生を雇う余裕がない。",
+  "why": "can afford to V で「～する余裕がある」。",
+  "wrong": {
+   "hiring": "afford は動名詞を目的語にとらない。",
+   "hire": "afford の後に原形は続かない。",
+   "to hiring": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-K-013",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "FU-03",
+  "type": "空所補充",
+  "stem": "I have a lot of homework ( ) tonight.",
+  "choices": [
+   "doing",
+   "to do it",
+   "to do",
+   "to be doing"
+  ],
+  "answer": "to do",
+  "ja": "今夜はやるべき宿題がたくさんある。",
+  "why": "homework を後ろから説明する形容詞的用法の to V。",
+  "wrong": {
+   "doing": "「宿題がしている」の関係になり意味が通らない。",
+   "to do it": "homework が do の目的語なので it が重複する。",
+   "to be doing": "進行形の不定詞では「すべき宿題」の意味にならない。"
+  }
+ },
+ {
+  "id": "FU-K-014",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "FU-04",
+  "type": "空所補充",
+  "stem": "Mina had no one ( ) whom to discuss her plans.",
+  "choices": [
+   "about",
+   "to",
+   "for",
+   "with"
+  ],
+  "answer": "with",
+  "ja": "ミナには自分の計画を話し合える相手がいなかった。",
+  "why": "discuss A with 人 の関係なので with＋whom＋to V。",
+  "wrong": {
+   "about": "discuss は他動詞で、about は不要。人と話し合う意味にもならない。",
+   "to": "discuss A to 人 とは言わない。",
+   "for": "discuss A for 人 では「人と話し合う」の意味にならない。"
+  }
+ },
+ {
+  "id": "FU-K-015",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "FU-10",
+  "type": "空所補充",
+  "stem": "My little brother is ( ) to ride a bike alone.",
+  "choices": [
+   "old enough",
+   "enough old",
+   "very old",
+   "so old"
+  ],
+  "answer": "old enough",
+  "ja": "弟は一人で自転車に乗れる年齢だ。",
+  "why": "「～するほど…」は形容詞＋enough to V。enough は形容詞の後ろ。",
+  "wrong": {
+   "enough old": "enough は形容詞の前に置かない。",
+   "very old": "very の後に to V は続けられない。",
+   "so old": "so 形 to V という形はない（so ～ as to V）。"
+  }
+ },
+ {
+  "id": "FU-K-016",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "FU-12",
+  "type": "空所補充",
+  "stem": "It is dangerous ( ) small children to play near the pond.",
+  "choices": [
+   "for",
+   "of",
+   "to",
+   "by"
+  ],
+  "answer": "for",
+  "ja": "小さな子どもが池の近くで遊ぶのは危険だ。",
+  "why": "dangerous は人の性質ではないので、意味上の主語は for 人。",
+  "wrong": {
+   "of": "of は kind など人の性質を表す形容詞のときに使う。",
+   "to": "to では意味上の主語を表せない。",
+   "by": "by では意味上の主語を表せない。"
+  }
+ },
+ {
+  "id": "FU-K-017",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "FU-13",
+  "type": "空所補充",
+  "stem": "The poet is said ( ) this poem at the age of twelve.",
+  "choices": [
+   "to write",
+   "to have written",
+   "writing",
+   "that he wrote"
+  ],
+  "answer": "to have written",
+  "ja": "その詩人は12歳のときにこの詩を書いたと言われている。",
+  "why": "is said は現在、書いたのは過去なので完了不定詞。",
+  "wrong": {
+   "to write": "今（習慣的に）書くという意味になり、at the age of twelve と合わない。",
+   "writing": "be said の後は to V。",
+   "that he wrote": "S is said that ～ という形はない（It is said that ～ なら可）。"
+  }
+ },
+ {
+  "id": "FU-K-018",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "FU-22",
+  "type": "空所補充",
+  "stem": "Look at those dark clouds. It is ( ) to rain.",
+  "choices": [
+   "about",
+   "near",
+   "close",
+   "on"
+  ],
+  "answer": "about",
+  "ja": "あの黒い雲を見て。今にも雨が降りそうだ。",
+  "why": "be about to V で「まさに～しようとしている」。",
+  "wrong": {
+   "near": "be near to V という形はない。",
+   "on": "be on to V という形はない（on the point of ～ing なら可）。",
+   "close": "be close の後は to ～ing / 名詞で、to V は続かない。"
+  }
+ },
+ {
+  "id": "FU-K-019",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "FU-23",
+  "type": "空所補充",
+  "stem": "You had better ( ) a coat. It's cold outside.",
+  "choices": [
+   "took",
+   "take",
+   "taking",
+   "to take"
+  ],
+  "answer": "take",
+  "ja": "コートを持って行ったほうがいいよ。外は寒いから。",
+  "why": "had better の後は動詞の原形。",
+  "wrong": {
+   "to take": "had better の後に to は入らない。",
+   "taking": "had better の後に ～ing は置けない。",
+   "took": "had は過去形でも意味は現在で、後ろは原形。"
+  }
+ },
+ {
+  "id": "FU-K-020",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "FU-05",
+  "type": "空所補充",
+  "stem": "She got up early ( ) miss the first train.",
+  "choices": [
+   "as not so to",
+   "so as not to",
+   "not so as to",
+   "so not as to"
+  ],
+  "answer": "so as not to",
+  "ja": "彼女は始発電車に乗り遅れないように早起きした。",
+  "why": "「～しないように」は so as not to V。not は to の直前。",
+  "wrong": {
+   "not so as to": "not の位置が誤り。",
+   "so not as to": "so as の間に not は入らない。",
+   "as not so to": "語順がくずれている。"
+  }
+ },
+ {
+  "id": "FU-K-021",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "FU-01",
+  "type": "空所補充",
+  "stem": "The boy refused ( ) his room.",
+  "choices": [
+   "cleaning",
+   "to cleaning",
+   "to clean",
+   "clean"
+  ],
+  "answer": "to clean",
+  "ja": "少年は部屋を掃除するのを拒んだ。",
+  "why": "refuse は to V を目的語にとる。",
+  "wrong": {
+   "clean": "refuse の後に原形は続かない。",
+   "cleaning": "refuse は動名詞を目的語にとらない。",
+   "to cleaning": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-K-022",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "FU-01",
+  "type": "空所補充",
+  "stem": "Did you manage ( ) the problem by yourself?",
+  "choices": [
+   "solving",
+   "solve",
+   "to solve",
+   "to solving"
+  ],
+  "answer": "to solve",
+  "ja": "その問題を自分ひとりで何とか解決できましたか。",
+  "why": "manage to V で「何とか～する」。",
+  "wrong": {
+   "solving": "manage は動名詞を目的語にとらない。",
+   "solve": "manage の後に原形は続かない。",
+   "to solving": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-K-023",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "FU-03",
+  "type": "空所補充",
+  "stem": "Our town has no park ( ) in.",
+  "choices": [
+   "to play",
+   "playing",
+   "to playing",
+   "played"
+  ],
+  "answer": "to play",
+  "ja": "私たちの町には遊ぶ公園がない。",
+  "why": "play in a park の関係で、文末の in と合わせて to play in。",
+  "wrong": {
+   "playing": "「遊んでいる公園」となり意味が通らない。",
+   "to playing": "to の後は原形。",
+   "played": "「遊ばれた公園」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "FU-K-024",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "FU-06",
+  "type": "空所補充",
+  "stem": "I ran to the bus stop, only ( ) the bus leave.",
+  "choices": [
+   "to see",
+   "to seeing",
+   "see",
+   "saw"
+  ],
+  "answer": "to see",
+  "ja": "バス停まで走ったが、結局バスが出ていくのを見ただけだった。",
+  "why": "…, only to V で「～したが結局…だった」（期待外れの結果）。",
+  "wrong": {
+   "see": "only の後に原形だけでは結果を表せない。",
+   "saw": "接続詞がないので過去形を続けられない。",
+   "to seeing": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-K-025",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "FU-12",
+  "type": "空所補充",
+  "stem": "It was careless ( ) him to leave the door unlocked.",
+  "choices": [
+   "for",
+   "by",
+   "to",
+   "of"
+  ],
+  "answer": "of",
+  "ja": "ドアにかぎをかけずにおくなんて、彼は不注意だった。",
+  "why": "careless は人の性質を表すので of 人。",
+  "wrong": {
+   "for": "人の性質を表す形容詞では for を使わない。",
+   "to": "to では意味上の主語を表せない。",
+   "by": "by では意味上の主語を表せない。"
+  }
+ },
+ {
+  "id": "FU-K-026",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "FU-13",
+  "type": "空所補充",
+  "stem": "The window is broken. Someone seems ( ) a ball through it.",
+  "choices": [
+   "to throw",
+   "having thrown",
+   "to have thrown",
+   "throwing"
+  ],
+  "answer": "to have thrown",
+  "ja": "窓が割れている。だれかがボールを投げこんだようだ。",
+  "why": "今の様子（割れている）から、それより前のことを推測しているので完了不定詞。",
+  "wrong": {
+   "to throw": "今投げているように見えるという意味になり、割れた窓と合わない。",
+   "throwing": "seem の後は to V。",
+   "having thrown": "seem の後に完了形の動名詞は続かない。"
+  }
+ },
+ {
+  "id": "FU-K-027",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "FU-21",
+  "type": "空所補充",
+  "stem": "Through the volunteer work, Takeshi came ( ) the importance of helping others.",
+  "choices": [
+   "to realizing",
+   "to realize",
+   "realize",
+   "realizing"
+  ],
+  "answer": "to realize",
+  "ja": "ボランティア活動を通して、タケシは人を助けることの大切さに気づくようになった。",
+  "why": "come to V で「～するようになる」。",
+  "wrong": {
+   "realize": "came の後に原形は続かない。",
+   "realizing": "come ～ing では「～するようになる」の意味にならない。",
+   "to realizing": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-K-028",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "FU-22",
+  "type": "空所補充",
+  "stem": "The last bus had left, so we had no choice ( ) to walk home.",
+  "choices": [
+   "than",
+   "only",
+   "except for",
+   "but"
+  ],
+  "answer": "but",
+  "ja": "最終バスが出てしまったので、歩いて帰るしかなかった。",
+  "why": "have no choice but to V で「～するしかない」。",
+  "wrong": {
+   "than": "no choice than という形はない。",
+   "except for": "except for の後は名詞で、to V は続かない。",
+   "only": "no choice only to という形はない。"
+  }
+ },
+ {
+  "id": "FU-K-029",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "FU-11",
+  "type": "空所補充",
+  "stem": "She is likely ( ) the contest.",
+  "choices": [
+   "to winning",
+   "winning",
+   "win",
+   "to win"
+  ],
+  "answer": "to win",
+  "ja": "彼女はコンテストで優勝しそうだ。",
+  "why": "be likely to V で「～しそうだ」。",
+  "wrong": {
+   "winning": "likely の後に ～ing は続かない。",
+   "win": "likely の後に原形は直接続かない。",
+   "to winning": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-K-030",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "FU-07",
+  "type": "空所補充",
+  "stem": "I was surprised ( ) him at the concert.",
+  "choices": [
+   "to see",
+   "see",
+   "saw",
+   "to seeing"
+  ],
+  "answer": "to see",
+  "ja": "コンサートで彼に会って驚いた。",
+  "why": "感情の原因「～して」を表す副詞的用法の to V。",
+  "wrong": {
+   "see": "surprised の後に原形は続かない。",
+   "to seeing": "to の後は原形。",
+   "saw": "過去形を続けると文が二つの動詞でくずれる。"
+  }
+ },
+ {
+  "id": "FU-K-031",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "FU-01",
+  "type": "空所補充",
+  "stem": "We expect ( ) the test results next week.",
+  "choices": [
+   "to receive",
+   "to receiving",
+   "receiving",
+   "receive"
+  ],
+  "answer": "to receive",
+  "ja": "来週テストの結果を受け取る見込みだ。",
+  "why": "expect は to V を目的語にとる。",
+  "wrong": {
+   "receiving": "expect は動名詞を目的語にとらない。",
+   "receive": "expect の後に原形は続かない。",
+   "to receiving": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-K-032",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "FU-01",
+  "type": "空所補充",
+  "stem": "I wish ( ) to the manager, please.",
+  "choices": [
+   "speak",
+   "to speak",
+   "to speaking",
+   "speaking"
+  ],
+  "answer": "to speak",
+  "ja": "支配人と話したいのですが。",
+  "why": "wish to V で「～したい」（want to V のていねいな言い方）。",
+  "wrong": {
+   "speak": "wish の後に原形は続かない。",
+   "speaking": "wish は動名詞を目的語にとらない。",
+   "to speaking": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-K-033",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "FU-03",
+  "type": "空所補充",
+  "stem": "They made a decision ( ) the meeting.",
+  "choices": [
+   "of postpone",
+   "postpone",
+   "to postpone",
+   "postponing"
+  ],
+  "answer": "to postpone",
+  "ja": "彼らは会議を延期するという決定をした。",
+  "why": "decision の内容を表す同格の to V。",
+  "wrong": {
+   "postponing": "decision の後に ～ing を直接続けられない。",
+   "postpone": "名詞の後に原形は続かない。",
+   "of postpone": "前置詞 of の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "FU-K-034",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "FU-04",
+  "type": "空所補充",
+  "stem": "We need a large room ( ) which to hold the party.",
+  "choices": [
+   "by",
+   "in",
+   "on",
+   "with"
+  ],
+  "answer": "in",
+  "ja": "パーティーを開く広い部屋が必要だ。",
+  "why": "hold the party in a room の関係なので in＋which＋to V。",
+  "wrong": {
+   "by": "by a room では「部屋のそばで」になり、会場を表せない。",
+   "with": "with a room では「部屋を使って」になり不自然。",
+   "on": "on a room では部屋の「上で」になる。"
+  }
+ },
+ {
+  "id": "FU-K-035",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "FU-10",
+  "type": "空所補充",
+  "stem": "The box was too heavy ( ) me to lift.",
+  "choices": [
+   "to",
+   "by",
+   "of",
+   "for"
+  ],
+  "answer": "for",
+  "ja": "その箱は重すぎて私には持ち上げられなかった。",
+  "why": "too ～ for 人 to V で、for 人 が to V の意味上の主語。",
+  "wrong": {
+   "of": "heavy は人の性質ではないので of は使わない。",
+   "to": "to では意味上の主語を表せない。",
+   "by": "by では意味上の主語を表せない。"
+  }
+ },
+ {
+  "id": "FU-K-036",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "FU-13",
+  "type": "空所補充",
+  "stem": "The castle is thought ( ) built about 400 years ago.",
+  "choices": [
+   "to be",
+   "being",
+   "having",
+   "to have been"
+  ],
+  "answer": "to have been",
+  "ja": "その城は約400年前に建てられたと考えられている。",
+  "why": "is thought は現在、建てられたのは過去なので to have been p.p.。",
+  "wrong": {
+   "to be": "今建てられるという意味になり 400 years ago と合わない。",
+   "being": "be thought の後は to V。",
+   "having": "be thought の後に having は続かない。"
+  }
+ },
+ {
+  "id": "FU-K-037",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "FU-21",
+  "type": "空所補充",
+  "stem": "Little by little, the students came ( ) their new teacher.",
+  "choices": [
+   "trusted",
+   "trusting",
+   "to trust",
+   "trust"
+  ],
+  "answer": "to trust",
+  "ja": "少しずつ、生徒たちは新しい先生を信頼するようになった。",
+  "why": "come to V で「～するようになる」。",
+  "wrong": {
+   "trust": "came の後に原形は続かない。",
+   "trusting": "come ～ing では「～するようになる」の意味にならない。",
+   "trusted": "came の後に過去分詞を置くと意味が通らない。"
+  }
+ },
+ {
+  "id": "FU-K-038",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "FU-22",
+  "type": "空所補充",
+  "stem": "You should know better ( ) to swim in that river.",
+  "choices": [
+   "but",
+   "to",
+   "than",
+   "as"
+  ],
+  "answer": "than",
+  "ja": "あの川で泳ぐほどばかなまねはしないはずだ。",
+  "why": "know better than to V で「～するほどばかではない」。",
+  "wrong": {
+   "as": "know better as to という形はない。",
+   "but": "know better but to という形はない。",
+   "to": "to が重なり文が成り立たない。"
+  }
+ },
+ {
+  "id": "FU-K-039",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "FU-23",
+  "type": "空所補充",
+  "stem": "I could not ( ) laugh at his joke.",
+  "choices": [
+   "avoid",
+   "stop",
+   "help",
+   "but"
+  ],
+  "answer": "but",
+  "ja": "彼の冗談に笑わずにはいられなかった。",
+  "why": "cannot but＋原形で「～せずにはいられない」。",
+  "wrong": {
+   "help": "cannot help の後は ～ing（help laughing）。",
+   "stop": "stop の後は ～ing で、意味も逆になる。",
+   "avoid": "avoid の後は ～ing。"
+  }
+ },
+ {
+  "id": "FU-K-040",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "FU-08",
+  "type": "空所補充",
+  "stem": "He must be rich ( ) such an expensive car.",
+  "choices": [
+   "bought",
+   "to buy",
+   "buying",
+   "for buying"
+  ],
+  "answer": "to buy",
+  "ja": "あんな高い車を買うなんて、彼は金持ちに違いない。",
+  "why": "判断の根拠「～するなんて」を表す副詞的用法の to V。",
+  "wrong": {
+   "buying": "判断の根拠は to V で表す。",
+   "bought": "過去形を続けると文の形がくずれる。",
+   "for buying": "for ～ing では判断の根拠にならない。"
+  }
+ },
+ {
+  "id": "FU-K-041",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "FU-01",
+  "type": "空所補充",
+  "stem": "Kaori offered ( ) the dishes after dinner.",
+  "choices": [
+   "washing",
+   "wash",
+   "to washing",
+   "to wash"
+  ],
+  "answer": "to wash",
+  "ja": "カオリは夕食後に皿洗いをすると申し出た。",
+  "why": "offer to V で「～しようと申し出る」。",
+  "wrong": {
+   "wash": "offer の後に原形は続かない。",
+   "washing": "offer は動名詞を目的語にとらない。",
+   "to washing": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-K-042",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "FU-01",
+  "type": "空所補充",
+  "stem": "Mike pretended ( ) asleep when his mother came in.",
+  "choices": [
+   "to be",
+   "be",
+   "to being",
+   "being"
+  ],
+  "answer": "to be",
+  "ja": "母親が入ってきたとき、マイクは眠っているふりをした。",
+  "why": "pretend to V で「～するふりをする」。",
+  "wrong": {
+   "being": "pretend は動名詞を目的語にとらない。",
+   "be": "pretend の後に原形は続かない。",
+   "to being": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-K-043",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "FU-03",
+  "type": "空所補充",
+  "stem": "Kyoto has many temples ( ).",
+  "choices": [
+   "to visit them",
+   "visiting",
+   "visit",
+   "to visit"
+  ],
+  "answer": "to visit",
+  "ja": "京都には訪れるべき寺がたくさんある。",
+  "why": "temples を説明する形容詞的用法の to V。temples は visit の目的語。",
+  "wrong": {
+   "visiting": "「訪れている寺」となり意味が通らない。",
+   "to visit them": "temples と them が重複する。",
+   "visit": "名詞の後に原形は続かない。"
+  }
+ },
+ {
+  "id": "FU-K-044",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "FU-12",
+  "type": "空所補充",
+  "stem": "It is necessary ( ) you to wear a helmet here.",
+  "choices": [
+   "for",
+   "of",
+   "with",
+   "by"
+  ],
+  "answer": "for",
+  "ja": "ここではヘルメットをかぶる必要がある。",
+  "why": "necessary は人の性質ではないので for 人。",
+  "wrong": {
+   "of": "of は人の性質を表す形容詞のときに使う。",
+   "with": "with では意味上の主語を表せない。",
+   "by": "by では意味上の主語を表せない。"
+  }
+ },
+ {
+  "id": "FU-K-045",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "FU-13",
+  "type": "空所補充",
+  "stem": "Mr. Ito appears ( ) a lot of books when he was a student.",
+  "choices": [
+   "to read",
+   "to have read",
+   "have read",
+   "reading"
+  ],
+  "answer": "to have read",
+  "ja": "伊藤さんは学生時代にたくさんの本を読んだようだ。",
+  "why": "appears は現在、when he was a student は過去なので完了不定詞。",
+  "wrong": {
+   "to read": "今（習慣的に）読むという意味になり、when he was a student と合わない。",
+   "have read": "appear の後に to のない完了形は続かない。",
+   "reading": "appear の後は to V。"
+  }
+ },
+ {
+  "id": "FU-K-046",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "FU-22",
+  "type": "空所補充",
+  "stem": "This new tablet leaves nothing to be ( ).",
+  "choices": [
+   "desiring",
+   "to desire",
+   "desire",
+   "desired"
+  ],
+  "answer": "desired",
+  "ja": "この新しいタブレットは申し分ない。",
+  "why": "leave nothing to be desired で「望まれることを何も残さない＝申し分ない」。",
+  "wrong": {
+   "desire": "to be の後に原形は置けない。",
+   "desiring": "「望まれる」という受け身にならない。",
+   "to desire": "to be to と to が重なる。"
+  }
+ },
+ {
+  "id": "FU-K-047",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "FU-11",
+  "type": "空所補充",
+  "stem": "Our team is sure ( ) the game tomorrow.",
+  "choices": [
+   "winning",
+   "to winning",
+   "to win",
+   "win"
+  ],
+  "answer": "to win",
+  "ja": "私たちのチームは明日の試合にきっと勝つ。",
+  "why": "be sure to V で「きっと～する」。",
+  "wrong": {
+   "winning": "sure の後に ～ing は直接続かない。",
+   "win": "sure の後に原形は続かない。",
+   "to winning": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-K-048",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "FU-06",
+  "type": "空所補充",
+  "stem": "The old ship sank in the storm, never ( ) found.",
+  "choices": [
+   "been",
+   "be",
+   "to be",
+   "to being"
+  ],
+  "answer": "to be",
+  "ja": "その古い船は嵐で沈み、二度と見つからなかった。",
+  "why": "…, never to V で「そして二度と～しなかった」（結果用法）。「見つけられる」なので to be p.p.。",
+  "wrong": {
+   "be": "never の後に原形だけでは文がつながらない。",
+   "been": "been だけでは形が成り立たない。",
+   "to being": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-K-049",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "FU-09",
+  "type": "空所補充",
+  "stem": "( ) at him, you would never think he was eighty.",
+  "choices": [
+   "To look",
+   "Looked",
+   "Look",
+   "Being looked"
+  ],
+  "answer": "To look",
+  "ja": "彼を見れば、80歳だとはとても思わないだろう。",
+  "why": "文頭の To V が「もし～すれば」という条件を表す。主節に would。",
+  "wrong": {
+   "Look": "命令文の形になり、後ろの節とつながらない。",
+   "Looked": "過去分詞では「見られる」の意味になり、at him と合わない。",
+   "Being looked": "受け身の分詞構文になり意味が通らない。"
+  }
+ },
+ {
+  "id": "FU-K-050",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "FU-17",
+  "type": "空所補充",
+  "stem": "The doctor told me ( ) too much sugar.",
+  "choices": [
+   "not eating",
+   "don't eat",
+   "not to eat",
+   "to don't eat"
+  ],
+  "answer": "not to eat",
+  "ja": "医者は私に砂糖をとりすぎないように言った。",
+  "why": "tell 人 to V の否定は tell 人 not to V。not は to の直前。",
+  "wrong": {
+   "don't eat": "tell 人 の後に don't を直接置けない。",
+   "to don't eat": "to の後に don't は置けない。",
+   "not eating": "tell 人 の後は to V。"
+  }
+ },
+ {
+  "id": "FU-K-051",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "FU-01",
+  "type": "空所補充",
+  "stem": "Tom agreed ( ) the meeting on Monday.",
+  "choices": [
+   "attending",
+   "attend",
+   "to attending",
+   "to attend"
+  ],
+  "answer": "to attend",
+  "ja": "トムは月曜日の会議に出席することに同意した。",
+  "why": "agree to V で「～することに同意する」。",
+  "wrong": {
+   "attending": "agree は動名詞を目的語にとらない。",
+   "attend": "agree の後に原形は続かない。",
+   "to attending": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-K-052",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "FU-01",
+  "type": "空所補充",
+  "stem": "The rocket failed ( ) space.",
+  "choices": [
+   "to reaching",
+   "reach",
+   "reaching",
+   "to reach"
+  ],
+  "answer": "to reach",
+  "ja": "そのロケットは宇宙に届かなかった。",
+  "why": "fail to V で「～しそこなう」。",
+  "wrong": {
+   "reaching": "fail は動名詞を目的語にとらない。",
+   "reach": "fail の後に原形は続かない。",
+   "to reaching": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-K-053",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "FU-04",
+  "type": "空所補充",
+  "stem": "The writer needed a desk ( ) which to put her computer.",
+  "choices": [
+   "with",
+   "at",
+   "on",
+   "from"
+  ],
+  "answer": "on",
+  "ja": "その作家にはパソコンを置く机が必要だった。",
+  "why": "put her computer on a desk の関係なので on＋which＋to V。",
+  "wrong": {
+   "at": "put ～ at a desk では机の上に置く意味にならない。",
+   "with": "with a desk では「机を使って」になる。",
+   "from": "from では置く場所を表せない。"
+  }
+ },
+ {
+  "id": "FU-K-054",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "FU-10",
+  "type": "空所補充",
+  "stem": "The question was easy ( ) for everyone to answer.",
+  "choices": [
+   "very",
+   "so",
+   "enough",
+   "too"
+  ],
+  "answer": "enough",
+  "ja": "その問題はだれでも答えられるほど簡単だった。",
+  "why": "形容詞＋enough for 人 to V で「人が～できるほど…」。",
+  "wrong": {
+   "too": "too は形容詞の前に置く。",
+   "so": "so は形容詞の前に置き、後ろは as to か that。",
+   "very": "very は形容詞の前に置き、to V は続かない。"
+  }
+ },
+ {
+  "id": "FU-K-055",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "FU-12",
+  "type": "空所補充",
+  "stem": "It was honest ( ) Ken to tell the teacher about his mistake.",
+  "choices": [
+   "for",
+   "at",
+   "of",
+   "to"
+  ],
+  "answer": "of",
+  "ja": "自分のまちがいを先生に話すなんて、ケンは正直だった。",
+  "why": "honest は人の性質を表すので of 人。",
+  "wrong": {
+   "for": "人の性質を表す形容詞では for を使わない。",
+   "at": "at では意味上の主語を表せない。",
+   "to": "to では意味上の主語を表せない。"
+  }
+ },
+ {
+  "id": "FU-K-056",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "FU-13",
+  "type": "空所補充",
+  "stem": "She seems ( ) her keys on the bus yesterday.",
+  "choices": [
+   "lost",
+   "to have lost",
+   "to lose",
+   "losing"
+  ],
+  "answer": "to have lost",
+  "ja": "彼女は昨日バスの中でかぎをなくしたようだ。",
+  "why": "seems は現在、yesterday は過去なので完了不定詞。",
+  "wrong": {
+   "to lose": "現在のことになり yesterday と合わない。",
+   "losing": "seem の後は to V。",
+   "lost": "seem の後に過去形は続かない。"
+  }
+ },
+ {
+  "id": "FU-K-057",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "FU-21",
+  "type": "空所補充",
+  "stem": "Kenta learned ( ) the guitar by watching videos.",
+  "choices": [
+   "play",
+   "to play",
+   "playing",
+   "to playing"
+  ],
+  "answer": "to play",
+  "ja": "ケンタは動画を見てギターを弾けるようになった。",
+  "why": "learn to V で「（練習して）～できるようになる」。",
+  "wrong": {
+   "playing": "learn ～ing では「～できるようになる」の意味にならない。",
+   "play": "learn の後に原形は続かない。",
+   "to playing": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-K-058",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "FU-22",
+  "type": "空所補充",
+  "stem": "The cat stretched out its paw as if ( ) the toy.",
+  "choices": [
+   "to catch",
+   "caught",
+   "catches",
+   "catch"
+  ],
+  "answer": "to catch",
+  "ja": "猫はまるでおもちゃをつかまえようとするかのように前足を伸ばした。",
+  "why": "as if to V で「まるで～するかのように」。",
+  "wrong": {
+   "catches": "as if の後に主語なしで動詞は置けない。",
+   "catch": "as if の後に原形だけは置けない。",
+   "caught": "as if の後に主語なしで過去形・過去分詞を置くと意味が通らない。"
+  }
+ },
+ {
+  "id": "FU-K-059",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "FU-22",
+  "type": "空所補充",
+  "stem": "You have ( ) to press this button to start the machine.",
+  "choices": [
+   "only",
+   "never",
+   "all",
+   "ever"
+  ],
+  "answer": "only",
+  "ja": "機械を動かすには、このボタンを押しさえすればよい。",
+  "why": "have only to V で「～しさえすればよい」。",
+  "wrong": {
+   "ever": "have ever to という形はない。",
+   "all": "have all to という形はない。",
+   "never": "have never to という形は不自然で、意味も合わない。"
+  }
+ },
+ {
+  "id": "FU-K-060",
+  "unit": "不定詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "FU-23",
+  "type": "空所補充",
+  "stem": "You had better ( ) the stove on when you go out.",
+  "choices": [
+   "don't leave",
+   "leave not",
+   "not to leave",
+   "not leave"
+  ],
+  "answer": "not leave",
+  "ja": "出かけるときはコンロをつけっぱなしにしないほうがいい。",
+  "why": "had better の否定は had better not＋原形。",
+  "wrong": {
+   "not to leave": "had better の後に to は入らない。",
+   "don't leave": "had better の後に don't は置けない。",
+   "leave not": "not は動詞の前（better の直後）に置く。"
+  }
+ },
+ {
+  "id": "FU-H-001",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 1,
+  "card": "FU-15",
+  "type": "空所補充",
+  "stem": "The coach made the players ( ) around the field ten times.",
+  "choices": [
+   "ran",
+   "run",
+   "running",
+   "to run"
+  ],
+  "answer": "run",
+  "ja": "コーチは選手たちにグラウンドを10周走らせた。",
+  "why": "使役動詞 make＋O＋原形で「O に～させる」。",
+  "wrong": {
+   "to run": "能動態の make＋O の後に to は入れない。",
+   "running": "make＋O の後は原形。",
+   "ran": "make＋O の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "FU-H-002",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 1,
+  "card": "FU-15",
+  "type": "空所補充",
+  "stem": "I'll get my brother ( ) me with the move.",
+  "choices": [
+   "helps",
+   "to help",
+   "helped",
+   "help"
+  ],
+  "answer": "to help",
+  "ja": "弟に引っ越しを手伝ってもらうつもりだ。",
+  "why": "get＋O＋to V で「O に～してもらう」。get は to が必要。",
+  "wrong": {
+   "help": "get は make / have と違い、O の後に原形をとらない。",
+   "helped": "弟が「手伝われる」ことになり意味が逆。",
+   "helps": "O の後に3単現の動詞は置けない。"
+  }
+ },
+ {
+  "id": "FU-H-003",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 1,
+  "card": "FU-06",
+  "type": "空所補充",
+  "stem": "I called her three times, only ( ) that she had changed her number.",
+  "choices": [
+   "learn",
+   "to have learned",
+   "to learn",
+   "learned"
+  ],
+  "answer": "to learn",
+  "ja": "彼女に3回電話したが、結局番号を変えていたことがわかっただけだった。",
+  "why": "…, only to V で「～したが結局…だった」（期待外れの結果）。",
+  "wrong": {
+   "learn": "only の後に原形だけでは結果を表せない。",
+   "learned": "接続詞がないので過去形を続けられない。",
+   "to have learned": "完了不定詞では、電話した後の結果を表せない。"
+  }
+ },
+ {
+  "id": "FU-H-004",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 1,
+  "card": "FU-10",
+  "type": "空所補充",
+  "stem": "The handwriting was too messy ( ).",
+  "choices": [
+   "for me to read",
+   "for me to read it",
+   "so I could read",
+   "that I read"
+  ],
+  "answer": "for me to read",
+  "ja": "その字は汚すぎて私には読めなかった。",
+  "why": "too ～ for 人 to V。主語 the handwriting が read の目的語にあたるので it は不要。",
+  "wrong": {
+   "for me to read it": "主語の handwriting と it が重複する。",
+   "that I read": "too ～ の後に that 節は続かない。",
+   "so I could read": "too と so を同時に使う形はなく、意味も逆になる。"
+  }
+ },
+ {
+  "id": "FU-H-005",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 1,
+  "card": "FU-03",
+  "type": "空所補充",
+  "stem": "The scientists had no place ( ) their samples in.",
+  "choices": [
+   "for store",
+   "storing",
+   "to store",
+   "stored"
+  ],
+  "answer": "to store",
+  "ja": "科学者たちには試料を保管する場所がなかった。",
+  "why": "store samples in a place の関係。文末の in と合わせて to store ～ in。",
+  "wrong": {
+   "storing": "「保管している場所」となり in が浮いてしまう。",
+   "stored": "「保管された場所」となり意味が通らない。",
+   "for store": "for の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "FU-H-006",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 1,
+  "card": "FU-22",
+  "type": "空所補充",
+  "stem": "Surely you know better than ( ) your password with strangers.",
+  "choices": [
+   "share",
+   "to share",
+   "shared",
+   "sharing"
+  ],
+  "answer": "to share",
+  "ja": "まさか知らない人にパスワードを教えるほどばかではないでしょう。",
+  "why": "know better than to V で「～するほどばかではない」。than の後は to V。",
+  "wrong": {
+   "share": "than の後に原形だけは続かない。to が必要。",
+   "sharing": "know better than の後は to V。",
+   "shared": "than の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "FU-H-007",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 1,
+  "card": "FU-07",
+  "type": "空所補充",
+  "stem": "The fans were delighted ( ) their team win the championship.",
+  "choices": [
+   "to seeing",
+   "see",
+   "seen",
+   "to see"
+  ],
+  "answer": "to see",
+  "ja": "ファンはチームが優勝するのを見て大喜びした。",
+  "why": "感情の原因「～して」を表す副詞的用法の to V。",
+  "wrong": {
+   "see": "delighted の後に原形は続かない。",
+   "seen": "過去分詞では「見られる」になり意味が通らない。",
+   "to seeing": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-H-008",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 1,
+  "card": "FU-08",
+  "type": "空所補充",
+  "stem": "How lucky you are ( ) such kind parents!",
+  "choices": [
+   "to have",
+   "have",
+   "had",
+   "to having"
+  ],
+  "answer": "to have",
+  "ja": "あんなに優しい両親がいるなんて、あなたは何て幸運なんだろう。",
+  "why": "判断の根拠「～するなんて」を表す to V。",
+  "wrong": {
+   "have": "感嘆文の後に原形は続かない。",
+   "had": "過去形を続けると文の形がくずれる。",
+   "to having": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-H-009",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 1,
+  "card": "FU-01",
+  "type": "空所補充",
+  "stem": "The baby tends ( ) when she is hungry.",
+  "choices": [
+   "cry",
+   "to crying",
+   "to cry",
+   "crying"
+  ],
+  "answer": "to cry",
+  "ja": "その赤ちゃんはおなかがすくと泣く傾向がある。",
+  "why": "tend to V で「～する傾向がある」。",
+  "wrong": {
+   "crying": "tend は動名詞を目的語にとらない。",
+   "cry": "tend の後に原形は続かない。",
+   "to crying": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-H-010",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 1,
+  "card": "FU-18",
+  "type": "空所補充",
+  "stem": "I missed the bus, and to make matters ( ), I left my wallet at home.",
+  "choices": [
+   "bad",
+   "badly",
+   "worst",
+   "worse"
+  ],
+  "answer": "worse",
+  "ja": "バスに乗り遅れ、さらに悪いことに財布を家に忘れた。",
+  "why": "to make matters worse で「さらに悪いことに」（独立不定詞）。",
+  "wrong": {
+   "worst": "最上級ではなく比較級 worse を使う決まった形。",
+   "bad": "原級では「さらに悪く」の意味にならない。",
+   "badly": "make O C の C に副詞は置けない。"
+  }
+ },
+ {
+  "id": "FU-H-011",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 2,
+  "card": "FU-15",
+  "type": "空所補充",
+  "stem": "My mother let me ( ) up late on Saturday.",
+  "choices": [
+   "stay",
+   "stayed",
+   "staying",
+   "to stay"
+  ],
+  "answer": "stay",
+  "ja": "母は土曜日に私が夜ふかしするのを許してくれた。",
+  "why": "let＋O＋原形で「O に～させてやる」。",
+  "wrong": {
+   "to stay": "let＋O の後に to は入れない。",
+   "staying": "let＋O の後は原形。",
+   "stayed": "let＋O の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "FU-H-012",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 2,
+  "card": "FU-15",
+  "type": "空所補充",
+  "stem": "I had my bicycle ( ) at the shop near the station.",
+  "choices": [
+   "repair",
+   "to repair",
+   "repairing",
+   "repaired"
+  ],
+  "answer": "repaired",
+  "ja": "駅の近くの店で自転車を修理してもらった。",
+  "why": "自転車は「修理される」側なので have＋O＋p.p.。",
+  "wrong": {
+   "repair": "原形だと自転車が修理する側になる。",
+   "to repair": "have＋O の後に to V は置かない。",
+   "repairing": "自転車が修理している意味になる。"
+  }
+ },
+ {
+  "id": "FU-H-013",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 2,
+  "card": "FU-06",
+  "type": "空所補充",
+  "stem": "The family returned from their trip ( ) their garden full of weeds.",
+  "choices": [
+   "and finding",
+   "find",
+   "to find",
+   "found"
+  ],
+  "answer": "to find",
+  "ja": "家族が旅行から戻ると、庭は雑草だらけになっていた。",
+  "why": "return to find ～ で「戻ると～だった」（結果用法）。",
+  "wrong": {
+   "find": "returned の後に原形だけは続かない。",
+   "found": "接続詞がないので過去形を続けられない。",
+   "and finding": "過去形 returned と ～ing を and で並べられない。"
+  }
+ },
+ {
+  "id": "FU-H-014",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 2,
+  "card": "FU-10",
+  "type": "空所補充",
+  "stem": "The storm was so strong ( ) knock down several trees.",
+  "choices": [
+   "as to",
+   "for",
+   "enough to",
+   "that"
+  ],
+  "answer": "as to",
+  "ja": "嵐は木を何本も倒すほど強かった。",
+  "why": "so ～ as to V で「…するほど～」。",
+  "wrong": {
+   "that": "so ～ that の後は S V で、原形 knock は続かない。",
+   "enough to": "so と enough を同時には使わない。",
+   "for": "so strong for knock という形はない。"
+  }
+ },
+ {
+  "id": "FU-H-015",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 2,
+  "card": "FU-03",
+  "type": "空所補充",
+  "stem": "Jim was looking for a topic ( ) his essay on.",
+  "choices": [
+   "to writing",
+   "written",
+   "to write",
+   "writing"
+  ],
+  "answer": "to write",
+  "ja": "ジムは作文を書くためのテーマを探していた。",
+  "why": "write an essay on a topic の関係。文末の on と合わせて to write ～ on。",
+  "wrong": {
+   "writing": "「書いているテーマ」となり意味が通らない。",
+   "written": "「書かれたテーマ」となり his essay とつながらない。",
+   "to writing": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-H-016",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 2,
+  "card": "FU-22",
+  "type": "空所補充",
+  "stem": "The dog looked up at me as if ( ) for food.",
+  "choices": [
+   "to ask",
+   "ask",
+   "asked",
+   "for asking"
+  ],
+  "answer": "to ask",
+  "ja": "犬はまるでえさをねだるかのように私を見上げた。",
+  "why": "as if to V で「まるで～するかのように」。",
+  "wrong": {
+   "asked": "as if の後に主語なしで過去形は置けない。",
+   "ask": "as if の後に原形だけは置けない。",
+   "for asking": "as if の後に前置詞句は続かない。"
+  }
+ },
+ {
+  "id": "FU-H-017",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 2,
+  "card": "FU-23",
+  "type": "空所補充",
+  "stem": "You had better ( ) him about the party. It's a surprise.",
+  "choices": [
+   "not tell",
+   "to not tell",
+   "don't tell",
+   "not to tell"
+  ],
+  "answer": "not tell",
+  "ja": "パーティーのことは彼に言わないほうがいい。サプライズだから。",
+  "why": "had better の否定は had better not＋原形。",
+  "wrong": {
+   "not to tell": "had better の後に to は入らない。",
+   "don't tell": "had better の後に don't は置けない。",
+   "to not tell": "had better の後に to は入らない。"
+  }
+ },
+ {
+  "id": "FU-H-018",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 2,
+  "card": "FU-05",
+  "type": "空所補充",
+  "stem": "The museum stays open late ( ) foreign visitors to enjoy it at night.",
+  "choices": [
+   "in order for",
+   "so that",
+   "in order to",
+   "so as"
+  ],
+  "answer": "in order for",
+  "ja": "外国人観光客が夜も楽しめるように、その博物館は遅くまで開いている。",
+  "why": "to V の動作をする人（visitors）が主語と違うので in order for 人 to V。",
+  "wrong": {
+   "in order to": "to の後に名詞 visitors は置けない。",
+   "so that": "so that の後は S V で、to V は続かない。",
+   "so as": "so as の後に名詞を置く形はない。"
+  }
+ },
+ {
+  "id": "FU-H-019",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 2,
+  "card": "FU-12",
+  "type": "空所補充",
+  "stem": "It is impossible ( ) anyone to finish this work in a day.",
+  "choices": [
+   "of",
+   "to",
+   "by",
+   "for"
+  ],
+  "answer": "for",
+  "ja": "この仕事を1日で終えることはだれにもできない。",
+  "why": "impossible は人の性質ではないので for 人。",
+  "wrong": {
+   "of": "of は人の性質を表す形容詞のときに使う。",
+   "to": "to では意味上の主語を表せない。",
+   "by": "by では意味上の主語を表せない。"
+  }
+ },
+ {
+  "id": "FU-H-020",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 2,
+  "card": "FU-19",
+  "type": "空所補充",
+  "stem": "The prime minister is ( ) visit China next month.",
+  "choices": [
+   "going",
+   "about",
+   "due",
+   "to"
+  ],
+  "answer": "to",
+  "ja": "首相は来月中国を訪問する予定だ。",
+  "why": "be to V で「～する予定だ」。",
+  "wrong": {
+   "going": "be going の後は to V が必要。",
+   "about": "be about の後は to V が必要で、意味も「まさに～しようとしている」。",
+   "due": "be due の後は to V が必要。"
+  }
+ },
+ {
+  "id": "FU-H-021",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 3,
+  "card": "FU-15",
+  "type": "空所補充",
+  "stem": "Mr. Kato was made ( ) the report again.",
+  "choices": [
+   "to write",
+   "writing",
+   "write",
+   "written"
+  ],
+  "answer": "to write",
+  "ja": "加藤さんは報告書を書き直させられた。",
+  "why": "make＋O＋原形を受け身にすると be made to V（to が必要）。",
+  "wrong": {
+   "write": "受け身の be made の後は to V。",
+   "writing": "be made の後に ～ing は置かない。",
+   "written": "be made written では意味が通らない。"
+  }
+ },
+ {
+  "id": "FU-H-022",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 3,
+  "card": "FU-06",
+  "type": "空所補充",
+  "stem": "The old soldier lived ( ) the end of the war.",
+  "choices": [
+   "to see",
+   "for seeing",
+   "see",
+   "seeing"
+  ],
+  "answer": "to see",
+  "ja": "その老兵は戦争の終わりを見届けるまで生きた。",
+  "why": "live to see ～ で「生きて～を見る」（結果用法）。",
+  "wrong": {
+   "seeing": "lived の後に ～ing を置いても結果の意味にならない。",
+   "see": "lived の後に原形は続かない。",
+   "for seeing": "for ～ing では結果を表せない。"
+  }
+ },
+ {
+  "id": "FU-H-023",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 3,
+  "card": "FU-06",
+  "type": "空所補充",
+  "stem": "They worked hard to save the company, only ( ).",
+  "choices": [
+   "to failing",
+   "failed",
+   "failing",
+   "to fail"
+  ],
+  "answer": "to fail",
+  "ja": "彼らは会社を救おうと懸命に働いたが、結局失敗した。",
+  "why": "…, only to V で「結局～しただけだった」。",
+  "wrong": {
+   "failing": "only の後は to V で結果を表す。",
+   "failed": "接続詞がないので過去形を続けられない。",
+   "to failing": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-H-024",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 3,
+  "card": "FU-10",
+  "type": "空所補充",
+  "stem": "These shoes are too small for my son to ( ).",
+  "choices": [
+   "wearing",
+   "be worn them",
+   "wear",
+   "wear them"
+  ],
+  "answer": "wear",
+  "ja": "この靴は小さすぎて息子にははけない。",
+  "why": "主語 these shoes が wear の目的語にあたるので them を置かない。",
+  "wrong": {
+   "wear them": "主語の shoes と them が重複する。",
+   "wearing": "to の後は原形。",
+   "be worn them": "受け身の後に目的語は置けない。"
+  }
+ },
+ {
+  "id": "FU-H-025",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 3,
+  "card": "FU-03",
+  "type": "空所補充",
+  "stem": "Our plan ( ) the mountain failed because of the storm.",
+  "choices": [
+   "of climb",
+   "climbing",
+   "to climbing",
+   "to climb"
+  ],
+  "answer": "to climb",
+  "ja": "山に登るという私たちの計画は嵐のため失敗に終わった。",
+  "why": "plan の内容を表す同格の to V。",
+  "wrong": {
+   "climbing": "plan の後に ～ing を直接続けられない。",
+   "of climb": "前置詞 of の後に原形は置けない。",
+   "to climbing": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-H-026",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 3,
+  "card": "FU-22",
+  "type": "空所補充",
+  "stem": "You have only ( ) the form and send it to us.",
+  "choices": [
+   "filled out",
+   "to fill out",
+   "filling out",
+   "fill out"
+  ],
+  "answer": "to fill out",
+  "ja": "その用紙に記入して送ってくださりさえすればよい。",
+  "why": "have only to V で「～しさえすればよい」。",
+  "wrong": {
+   "filling out": "have only の後は to V。",
+   "fill out": "have only の後に原形だけは続かない。",
+   "filled out": "have only filled out では「記入しただけ」になり意味が変わる。"
+  }
+ },
+ {
+  "id": "FU-H-027",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 3,
+  "card": "FU-23",
+  "type": "空所補充",
+  "stem": "When I heard the news, I could not help ( ).",
+  "choices": [
+   "laughed",
+   "laugh",
+   "laughing",
+   "to laughing"
+  ],
+  "answer": "laughing",
+  "ja": "その知らせを聞いて、笑わずにはいられなかった。",
+  "why": "cannot help ～ing で「～せずにはいられない」。help の後は動名詞。",
+  "wrong": {
+   "laugh": "cannot help の後に原形は続かない（cannot but laugh なら可）。",
+   "laughed": "help の後に過去形は置けない。",
+   "to laughing": "help の後に to ～ing は置かない。"
+  }
+ },
+ {
+  "id": "FU-H-028",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 3,
+  "card": "FU-07",
+  "type": "空所補充",
+  "stem": "We were shocked ( ) the price of the tickets.",
+  "choices": [
+   "learn",
+   "learned",
+   "to learn",
+   "to learning"
+  ],
+  "answer": "to learn",
+  "ja": "チケットの値段を知って私たちはショックを受けた。",
+  "why": "感情の原因「～して」を表す to V。",
+  "wrong": {
+   "learn": "shocked の後に原形は続かない。",
+   "learned": "過去形を続けると文の形がくずれる。",
+   "to learning": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-H-029",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 3,
+  "card": "FU-08",
+  "type": "空所補充",
+  "stem": "She must be very patient ( ) with such noisy neighbors.",
+  "choices": [
+   "to living",
+   "lived",
+   "lives",
+   "to live"
+  ],
+  "answer": "to live",
+  "ja": "あんなにうるさい隣人と暮らしているなんて、彼女はとても我慢強いに違いない。",
+  "why": "判断の根拠「～するなんて」を表す to V。",
+  "wrong": {
+   "lived": "過去形・過去分詞では判断の根拠を表せない。",
+   "lives": "主語のない動詞は置けない。",
+   "to living": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-H-030",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 3,
+  "card": "FU-16",
+  "type": "空所補充",
+  "stem": "I heard a car ( ) suddenly outside my window.",
+  "choices": [
+   "stop",
+   "to stop",
+   "stops",
+   "stopped"
+  ],
+  "answer": "stop",
+  "ja": "窓の外で車が急に止まる音が聞こえた。",
+  "why": "知覚動詞 hear＋O＋原形で「O が～するのを聞く」。",
+  "wrong": {
+   "to stop": "能動態の hear＋O の後に to は入れない。",
+   "stopped": "車が「止められる」ことになり、suddenly 止まった意味にならない。",
+   "stops": "O の後に3単現の動詞は置けない。"
+  }
+ },
+ {
+  "id": "FU-H-031",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 4,
+  "card": "FU-15",
+  "type": "空所補充",
+  "stem": "The teacher had the students ( ) their essays aloud.",
+  "choices": [
+   "have read",
+   "read",
+   "be read",
+   "to read"
+  ],
+  "answer": "read",
+  "ja": "先生は生徒たちに作文を音読させた。",
+  "why": "have＋O＋原形で「O に～させる・してもらう」。",
+  "wrong": {
+   "to read": "have＋O の後に to は入れない。",
+   "be read": "生徒が「読まれる」ことになり意味が通らない。",
+   "have read": "have＋O＋完了形という形はない。"
+  }
+ },
+ {
+  "id": "FU-H-032",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 4,
+  "card": "FU-06",
+  "type": "空所補充",
+  "stem": "The famous singer retired in 2010, never ( ) on stage again.",
+  "choices": [
+   "to appear",
+   "to appearing",
+   "appeared",
+   "appear"
+  ],
+  "answer": "to appear",
+  "ja": "その有名な歌手は2010年に引退し、二度と舞台に立つことはなかった。",
+  "why": "…, never to V で「そして二度と～しなかった」。",
+  "wrong": {
+   "appeared": "接続詞がないので過去形を続けられない。",
+   "appear": "never の後に原形だけでは文がつながらない。",
+   "to appearing": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-H-033",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 4,
+  "card": "FU-10",
+  "type": "空所補充",
+  "stem": "The novel was so long that I couldn't ( ) in a week.",
+  "choices": [
+   "to finish it",
+   "finishing it",
+   "finish it",
+   "finish"
+  ],
+  "answer": "finish it",
+  "ja": "その小説はとても長くて、1週間では読み終えられなかった。",
+  "why": "so ～ that 節は完全な文なので、finish の目的語 it が必要。",
+  "wrong": {
+   "finish": "that 節の中では目的語を省けない（too ～ to V とは違う）。",
+   "finishing it": "couldn't の後は原形。",
+   "to finish it": "助動詞の後に to は入らない。"
+  }
+ },
+ {
+  "id": "FU-H-034",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 4,
+  "card": "FU-03",
+  "type": "空所補充",
+  "stem": "The rooms ( ) by the guests are on the second floor.",
+  "choices": [
+   "to use them",
+   "to be using",
+   "using",
+   "to be used"
+  ],
+  "answer": "to be used",
+  "ja": "客が使う部屋は2階にある。",
+  "why": "rooms は「使われる」側なので to be p.p.。",
+  "wrong": {
+   "to use them": "rooms と them が重複し、by the guests ともつながらない。",
+   "using": "「部屋が使っている」ことになり意味が通らない。",
+   "to be using": "進行形では部屋が使う側になる。"
+  }
+ },
+ {
+  "id": "FU-H-035",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 4,
+  "card": "FU-22",
+  "type": "空所補充",
+  "stem": "The concert is ( ) to begin. Please take your seats.",
+  "choices": [
+   "on",
+   "about",
+   "close",
+   "near"
+  ],
+  "answer": "about",
+  "ja": "コンサートがまもなく始まります。席におつきください。",
+  "why": "be about to V で「まさに～しようとしている」。",
+  "wrong": {
+   "near": "be near to V という形はない。",
+   "on": "be on to V という形はない。",
+   "close": "be close の後は to ～ing / 名詞で、to V は続かない。"
+  }
+ },
+ {
+  "id": "FU-H-036",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 4,
+  "card": "FU-23",
+  "type": "空所補充",
+  "stem": "We did nothing ( ) complain about the weather.",
+  "choices": [
+   "without",
+   "unless",
+   "than",
+   "but"
+  ],
+  "answer": "but",
+  "ja": "私たちは天気について文句を言ってばかりいた。",
+  "why": "do nothing but＋原形で「～してばかりいる」。",
+  "wrong": {
+   "than": "do nothing than という形はない。",
+   "without": "without の後は名詞・動名詞。",
+   "unless": "unless の後は S V。"
+  }
+ },
+ {
+  "id": "FU-H-037",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 4,
+  "card": "FU-12",
+  "type": "空所補充",
+  "stem": "It was considerate ( ) him to send me flowers when I was sick.",
+  "choices": [
+   "with",
+   "of",
+   "to",
+   "for"
+  ],
+  "answer": "of",
+  "ja": "私が病気のときに花を送ってくれるなんて、彼は思いやりがあった。",
+  "why": "considerate は人の性質を表すので of 人。",
+  "wrong": {
+   "for": "人の性質を表す形容詞では for を使わない。",
+   "to": "to では意味上の主語を表せない。",
+   "with": "with では意味上の主語を表せない。"
+  }
+ },
+ {
+  "id": "FU-H-038",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 4,
+  "card": "FU-01",
+  "type": "空所補充",
+  "stem": "Many students hesitate ( ) questions in class.",
+  "choices": [
+   "ask",
+   "to ask",
+   "to asking",
+   "asking"
+  ],
+  "answer": "to ask",
+  "ja": "授業中に質問するのをためらう生徒は多い。",
+  "why": "hesitate to V で「～するのをためらう」。",
+  "wrong": {
+   "asking": "hesitate は動名詞を目的語にとらない。",
+   "ask": "hesitate の後に原形は続かない。",
+   "to asking": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-H-039",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 4,
+  "card": "FU-14",
+  "type": "空所補充",
+  "stem": "I happened ( ) the TV just as my favorite singer appeared.",
+  "choices": [
+   "turn on",
+   "to turn on",
+   "turning on",
+   "turned on"
+  ],
+  "answer": "to turn on",
+  "ja": "たまたまテレビをつけたら、ちょうど大好きな歌手が出てきた。",
+  "why": "happen to V で「たまたま～する」。",
+  "wrong": {
+   "turn on": "happen の後に原形は続かない。",
+   "turning on": "happen の後に ～ing は続かない。",
+   "turned on": "happened の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "FU-H-040",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 4,
+  "card": "FU-18",
+  "type": "空所補充",
+  "stem": "( ) the truth, I didn't read the book.",
+  "choices": [
+   "Telling",
+   "To tell",
+   "Tell",
+   "Told"
+  ],
+  "answer": "To tell",
+  "ja": "実を言うと、その本は読まなかった。",
+  "why": "to tell the truth で「実を言うと」（独立不定詞）。",
+  "wrong": {
+   "Telling": "決まった形は to tell the truth。",
+   "Told": "「言われた」の意味になり成り立たない。",
+   "Tell": "命令文の形になり後ろとつながらない。"
+  }
+ },
+ {
+  "id": "FU-H-041",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 5,
+  "card": "FU-15",
+  "type": "空所補充",
+  "stem": "Please let me ( ) if you need any help.",
+  "choices": [
+   "knowing",
+   "to know",
+   "know",
+   "known"
+  ],
+  "answer": "know",
+  "ja": "手助けが必要なら知らせてください。",
+  "why": "let＋O＋原形。let me know で「知らせて」。",
+  "wrong": {
+   "to know": "let＋O の後に to は入れない。",
+   "knowing": "let＋O の後は原形。",
+   "known": "私が「知られる」ことになり意味が通らない。"
+  }
+ },
+ {
+  "id": "FU-H-042",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 5,
+  "card": "FU-15",
+  "type": "空所補充",
+  "stem": "I had the mechanic ( ) the brakes on my car.",
+  "choices": [
+   "checked",
+   "checks",
+   "to check",
+   "check"
+  ],
+  "answer": "check",
+  "ja": "整備士に車のブレーキを点検してもらった。",
+  "why": "整備士が点検する側なので have＋O＋原形。",
+  "wrong": {
+   "checked": "整備士が「点検される」ことになる。",
+   "to check": "have＋O の後に to は入れない。",
+   "checks": "O の後に3単現の動詞は置けない。"
+  }
+ },
+ {
+  "id": "FU-H-043",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 5,
+  "card": "FU-06",
+  "type": "空所補充",
+  "stem": "The young athlete trained for years, only ( ) injured just before the Olympics.",
+  "choices": [
+   "to get",
+   "get",
+   "got",
+   "to getting"
+  ],
+  "answer": "to get",
+  "ja": "その若い選手は何年も練習を積んだが、結局オリンピック直前にけがをしてしまった。",
+  "why": "…, only to V で「～したが結局…しただけだった」。",
+  "wrong": {
+   "got": "接続詞がないので過去形を続けられない。",
+   "get": "only の後に原形だけでは結果を表せない。",
+   "to getting": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-H-044",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 5,
+  "card": "FU-10",
+  "type": "空所補充",
+  "stem": "This bag is ( ) to carry on the plane.",
+  "choices": [
+   "enough large",
+   "too large",
+   "so large",
+   "large too"
+  ],
+  "answer": "too large",
+  "ja": "このかばんは大きすぎて機内に持ち込めない。",
+  "why": "too 形 to V で「～すぎて…できない」。",
+  "wrong": {
+   "enough large": "enough は形容詞の後ろに置く。",
+   "so large": "so 形 の後は as to V か that 節。",
+   "large too": "too は形容詞の前に置く。"
+  }
+ },
+ {
+  "id": "FU-H-045",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 5,
+  "card": "FU-03",
+  "type": "空所補充",
+  "stem": "He was the first student ( ) the test.",
+  "choices": [
+   "to finishing",
+   "finishing",
+   "finished",
+   "to finish"
+  ],
+  "answer": "to finish",
+  "ja": "彼はテストを終えた最初の生徒だった。",
+  "why": "the first＋名詞＋to V で「最初に～した…」。",
+  "wrong": {
+   "finishing": "the first student の後は to V で表す。",
+   "finished": "「終えられた生徒」になり意味が通らない。",
+   "to finishing": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-H-046",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 5,
+  "card": "FU-22",
+  "type": "空所補充",
+  "stem": "Ms. Ito never fails ( ) everyone a warm smile.",
+  "choices": [
+   "giving",
+   "give",
+   "to giving",
+   "to give"
+  ],
+  "answer": "to give",
+  "ja": "伊藤さんは必ずだれにでも温かい笑顔を向ける。",
+  "why": "never fail to V で「必ず～する」。",
+  "wrong": {
+   "giving": "fail は動名詞を目的語にとらない。",
+   "give": "fail の後に原形は続かない。",
+   "to giving": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-H-047",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 5,
+  "card": "FU-23",
+  "type": "空所補充",
+  "stem": "Hearing her sad story, we could not ( ) cry.",
+  "choices": [
+   "help",
+   "stop",
+   "but",
+   "choose"
+  ],
+  "answer": "but",
+  "ja": "彼女の悲しい話を聞いて、私たちは泣かずにはいられなかった。",
+  "why": "cannot but＋原形で「～せずにはいられない」。",
+  "wrong": {
+   "help": "help の後は ～ing（help crying）。",
+   "stop": "stop の後は ～ing で、意味も逆になる。",
+   "choose": "choose の後に but がないと「～せずにいられない」の意味にならない。"
+  }
+ },
+ {
+  "id": "FU-H-048",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 5,
+  "card": "FU-07",
+  "type": "空所補充",
+  "stem": "She was glad ( ) a letter from her old friend.",
+  "choices": [
+   "to receive",
+   "receive",
+   "to receiving",
+   "received"
+  ],
+  "answer": "to receive",
+  "ja": "彼女は旧友から手紙をもらって喜んだ。",
+  "why": "感情の原因「～して」を表す to V。",
+  "wrong": {
+   "receive": "glad の後に原形は続かない。",
+   "received": "過去形を続けると文の形がくずれる。",
+   "to receiving": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-H-049",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 5,
+  "card": "FU-05",
+  "type": "空所補充",
+  "stem": "He saved money ( ) to buy a car.",
+  "choices": [
+   "in case",
+   "so that",
+   "for",
+   "in order"
+  ],
+  "answer": "in order",
+  "ja": "彼は車を買うためにお金をためた。",
+  "why": "in order to V で「～するために」。",
+  "wrong": {
+   "so that": "so that の後は S V で、to V は続かない。",
+   "for": "for to V という形はない。",
+   "in case": "in case の後は S V。"
+  }
+ },
+ {
+  "id": "FU-H-050",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 5,
+  "card": "FU-13",
+  "type": "空所補充",
+  "stem": "The suspect is reported ( ) the country last night.",
+  "choices": [
+   "to leave",
+   "leaving",
+   "having left",
+   "to have left"
+  ],
+  "answer": "to have left",
+  "ja": "容疑者は昨夜国外へ出たと報じられている。",
+  "why": "is reported は現在、出国は昨夜（過去）なので完了不定詞。",
+  "wrong": {
+   "to leave": "今（これから）出国するという意味になり last night と合わない。",
+   "leaving": "be reported の後は to V。",
+   "having left": "be reported の後に完了形の動名詞は続かない。"
+  }
+ },
+ {
+  "id": "FU-H-051",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 6,
+  "card": "FU-15",
+  "type": "空所補充",
+  "stem": "He had his bike ( ) in front of the station last week.",
+  "choices": [
+   "stolen",
+   "stealing",
+   "to steal",
+   "steal"
+  ],
+  "answer": "stolen",
+  "ja": "彼は先週、駅前で自転車を盗まれた。",
+  "why": "自転車は「盗まれる」側なので have＋O＋p.p.（被害）。",
+  "wrong": {
+   "steal": "自転車が「盗む」側になり意味が通らない。",
+   "to steal": "have＋O の後に to V は置かない。",
+   "stealing": "自転車が盗んでいることになる。"
+  }
+ },
+ {
+  "id": "FU-H-052",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 6,
+  "card": "FU-06",
+  "type": "空所補充",
+  "stem": "Thousands of birds flew south, never ( ) to the lake again.",
+  "choices": [
+   "returned",
+   "return",
+   "to return",
+   "to returning"
+  ],
+  "answer": "to return",
+  "ja": "何千羽もの鳥が南へ飛び去り、二度とその湖に戻らなかった。",
+  "why": "…, never to V で「そして二度と～しなかった」。",
+  "wrong": {
+   "returned": "接続詞がないので過去形を続けられない。",
+   "return": "never の後に原形だけでは文がつながらない。",
+   "to returning": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-H-053",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 6,
+  "card": "FU-10",
+  "type": "空所補充",
+  "stem": "The ice was not thick ( ) for us to walk on.",
+  "choices": [
+   "enough",
+   "very",
+   "too",
+   "so"
+  ],
+  "answer": "enough",
+  "ja": "氷は私たちが上を歩けるほど厚くはなかった。",
+  "why": "形容詞＋enough for 人 to V。",
+  "wrong": {
+   "too": "too は形容詞の前に置く。",
+   "so": "so は形容詞の前に置く。",
+   "very": "very は形容詞の前に置き、to V は続かない。"
+  }
+ },
+ {
+  "id": "FU-H-054",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 6,
+  "card": "FU-04",
+  "type": "空所補充",
+  "stem": "The scientist needed a quiet lab ( ) which to carry out her experiments.",
+  "choices": [
+   "on",
+   "from",
+   "in",
+   "by"
+  ],
+  "answer": "in",
+  "ja": "その科学者には実験を行う静かな研究室が必要だった。",
+  "why": "carry out experiments in a lab の関係なので in＋which＋to V。",
+  "wrong": {
+   "on": "on a lab では研究室の「上で」になる。",
+   "by": "by a lab では「研究室のそばで」になる。",
+   "from": "from a lab では「研究室から」になり、実験の場所を表せない。"
+  }
+ },
+ {
+  "id": "FU-H-055",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 6,
+  "card": "FU-08",
+  "type": "空所補充",
+  "stem": "How rude she was ( ) the door in my face!",
+  "choices": [
+   "to shutting",
+   "to shut",
+   "shuts",
+   "shut"
+  ],
+  "answer": "to shut",
+  "ja": "目の前でドアをバタンと閉めるなんて、彼女は何て失礼なんだ。",
+  "why": "判断の根拠「～するなんて」を表す to V。",
+  "wrong": {
+   "shuts": "主語のない動詞は置けない。",
+   "shut": "she was の後に shut を置くと受け身になり、the door とつながらない。",
+   "to shutting": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-H-056",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 6,
+  "card": "FU-12",
+  "type": "空所補充",
+  "stem": "It is natural ( ) parents to worry about their children.",
+  "choices": [
+   "of",
+   "for",
+   "to",
+   "by"
+  ],
+  "answer": "for",
+  "ja": "親が子どものことを心配するのは当然だ。",
+  "why": "natural は人の性質ではないので for 人。",
+  "wrong": {
+   "of": "of は人の性質を表す形容詞のときに使う。",
+   "to": "to では意味上の主語を表せない。",
+   "by": "by では意味上の主語を表せない。"
+  }
+ },
+ {
+  "id": "FU-H-057",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 6,
+  "card": "FU-01",
+  "type": "空所補充",
+  "stem": "They arranged ( ) at the cafe at noon.",
+  "choices": [
+   "meet",
+   "to meeting",
+   "to meet",
+   "meeting"
+  ],
+  "answer": "to meet",
+  "ja": "彼らは正午にカフェで会う手はずを整えた。",
+  "why": "arrange to V で「～する手はずを整える」。",
+  "wrong": {
+   "meeting": "arrange は動名詞を目的語にとらない。",
+   "meet": "arrange の後に原形は続かない。",
+   "to meeting": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-H-058",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 6,
+  "card": "FU-16",
+  "type": "空所補充",
+  "stem": "I heard someone ( ) my name from the back of the hall.",
+  "choices": [
+   "called",
+   "call",
+   "to call",
+   "calls"
+  ],
+  "answer": "call",
+  "ja": "会場の後ろから誰かが私の名前を呼ぶのが聞こえた。",
+  "why": "知覚動詞 hear＋O＋原形で「O が～するのが聞こえる」。",
+  "wrong": {
+   "called": "called だと「名前が呼ばれる」の受け身の意味になり、someone が主語の動作と合わない。",
+   "to call": "能動態の hear＋O の後に to は入れない。",
+   "calls": "hear O の後に人称変化した動詞は置けない。"
+  }
+ },
+ {
+  "id": "FU-H-059",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 6,
+  "card": "FU-19",
+  "type": "空所補充",
+  "stem": "If we are ( ) arrive before dark, we must leave now.",
+  "choices": [
+   "about",
+   "willing",
+   "to",
+   "going"
+  ],
+  "answer": "to",
+  "ja": "暗くなる前に着きたいなら、今出発しなければならない。",
+  "why": "if 節の be to V は「～したいなら」（意図）。",
+  "wrong": {
+   "going": "be going の後は to V が必要。",
+   "about": "be about の後は to V が必要。",
+   "willing": "be willing の後は to V が必要。"
+  }
+ },
+ {
+  "id": "FU-H-060",
+  "unit": "不定詞",
+  "level": "標準",
+  "set": 6,
+  "card": "FU-21",
+  "type": "空所補充",
+  "stem": "After living in London, she came ( ) British humor.",
+  "choices": [
+   "enjoy",
+   "to enjoy",
+   "to enjoying",
+   "enjoying"
+  ],
+  "answer": "to enjoy",
+  "ja": "ロンドンで暮らしてから、彼女はイギリス流のユーモアを楽しむようになった。",
+  "why": "come to V で「～するようになる」。",
+  "wrong": {
+   "enjoying": "come ～ing では「～するようになる」の意味にならない。",
+   "enjoy": "came の後に原形は続かない。",
+   "to enjoying": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-O-001",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 1,
+  "card": "FU-16",
+  "type": "空所補充",
+  "stem": "I have never heard that song ( ) in English.",
+  "choices": [
+   "sung",
+   "sing",
+   "singing",
+   "to sing"
+  ],
+  "answer": "sung",
+  "ja": "その歌が英語で歌われるのを聞いたことがない。",
+  "why": "歌は「歌われる」側なので知覚動詞 hear＋O＋p.p.。",
+  "wrong": {
+   "sing": "歌が「歌う」側になり意味が通らない。",
+   "singing": "歌が歌っていることになる。",
+   "to sing": "能動態の hear＋O の後に to は入れない。"
+  }
+ },
+ {
+  "id": "FU-O-002",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 1,
+  "card": "FU-16",
+  "type": "空所補充",
+  "stem": "The boy was seen ( ) out of the classroom.",
+  "choices": [
+   "slips",
+   "slipped",
+   "to slip",
+   "slip"
+  ],
+  "answer": "to slip",
+  "ja": "その少年は教室からこっそり出ていくところを見られた。",
+  "why": "知覚動詞 see＋O＋原形を受け身にすると be seen to V（to が必要）。",
+  "wrong": {
+   "slip": "受け身 be seen の後は to V。",
+   "slipped": "was seen slipped では二重の受け身になり意味が通らない。",
+   "slips": "be seen の後に3単現の動詞は置けない。"
+  }
+ },
+ {
+  "id": "FU-O-003",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 1,
+  "card": "FU-03",
+  "type": "空所補充",
+  "stem": "Without a map, the travelers had nothing ( ).",
+  "choices": [
+   "to rely on it",
+   "to rely on",
+   "to rely",
+   "relying on"
+  ],
+  "answer": "to rely on",
+  "ja": "地図がなく、旅人たちには頼れるものが何もなかった。",
+  "why": "rely on ～ の関係なので前置詞 on を残す。",
+  "wrong": {
+   "to rely": "rely は自動詞なので on がないと nothing とつながらない。",
+   "relying on": "「（何かに）頼っているもの」となり意味が通らない。",
+   "to rely on it": "nothing と it が重複する。"
+  }
+ },
+ {
+  "id": "FU-O-004",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 1,
+  "card": "FU-06",
+  "type": "空所補充",
+  "stem": "She survived the accident and lived ( ) the story to her grandchildren.",
+  "choices": [
+   "to tell",
+   "telling",
+   "for telling",
+   "told"
+  ],
+  "answer": "to tell",
+  "ja": "彼女は事故を生きのび、その話を孫たちに語るまで長生きした。",
+  "why": "live to V で「生きて～する（ところまで生きる）」（結果用法）。",
+  "wrong": {
+   "telling": "lived の後に ～ing を置いても結果の意味にならない。",
+   "told": "lived の後に過去形・過去分詞は続かない。",
+   "for telling": "for ～ing では結果を表せない。"
+  }
+ },
+ {
+  "id": "FU-O-005",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 1,
+  "card": "FU-10",
+  "type": "空所補充",
+  "stem": "The children were sensible ( ) the strange dog.",
+  "choices": [
+   "not enough to touch",
+   "not to touch enough",
+   "enough not to touch",
+   "enough to touch not"
+  ],
+  "answer": "enough not to touch",
+  "ja": "子どもたちは分別があって、見知らぬ犬に触らなかった。",
+  "why": "形＋enough to V の否定は enough not to V。not は to の直前。",
+  "wrong": {
+   "not enough to touch": "sensible の後に not enough を置く語順はない。",
+   "enough to touch not": "not を動詞の後に置くことはできない。",
+   "not to touch enough": "enough の位置が崩れ、「十分には触らない」になる。"
+  }
+ },
+ {
+  "id": "FU-O-006",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 1,
+  "card": "FU-12",
+  "type": "空所補充",
+  "stem": "It was cruel ( ) them to leave the puppy in the rain.",
+  "choices": [
+   "of",
+   "for",
+   "on",
+   "to"
+  ],
+  "answer": "of",
+  "ja": "子犬を雨の中に置き去りにするなんて、彼らは残酷だった。",
+  "why": "cruel は人の性質を表すので of 人。",
+  "wrong": {
+   "for": "人の性質を表す形容詞では for を使わない。",
+   "on": "on では意味上の主語を表せない。",
+   "to": "to では意味上の主語を表せない。"
+  }
+ },
+ {
+  "id": "FU-O-007",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 1,
+  "card": "FU-13",
+  "type": "空所補充",
+  "stem": "The ancient city is believed ( ) by a huge earthquake.",
+  "choices": [
+   "to be destroyed",
+   "to have destroyed",
+   "having been destroyed",
+   "to have been destroyed"
+  ],
+  "answer": "to have been destroyed",
+  "ja": "その古代都市は大地震で破壊されたと信じられている。",
+  "why": "過去に「破壊された」ので受け身の完了不定詞 to have been p.p.。",
+  "wrong": {
+   "to be destroyed": "今（またはこれから）破壊されるという意味になる。",
+   "to have destroyed": "都市が「破壊した」側になり、by と合わない。",
+   "having been destroyed": "be believed の後は to V。"
+  }
+ },
+ {
+  "id": "FU-O-008",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 1,
+  "card": "FU-17",
+  "type": "空所補充",
+  "stem": "\"Would you like to come with us?\" \"Yes, I'd love ( ).\"",
+  "choices": [
+   "so",
+   "as",
+   "for",
+   "to"
+  ],
+  "answer": "to",
+  "ja": "「一緒に来ませんか。」「ええ、ぜひ行きたいです。」",
+  "why": "I'd love to (come with you) の繰り返しを避けた代不定詞。to だけを残す。",
+  "wrong": {
+   "for": "love for の後には名詞が必要。",
+   "so": "I'd love so という形はない。",
+   "as": "I'd love as という形はない。"
+  }
+ },
+ {
+  "id": "FU-O-009",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 1,
+  "card": "FU-18",
+  "type": "空所補充",
+  "stem": "The museum has thousands of paintings, ( ) its huge collection of sculptures.",
+  "choices": [
+   "to say nothing of",
+   "not to say",
+   "needless to say",
+   "so to speak"
+  ],
+  "answer": "to say nothing of",
+  "ja": "その美術館には何千点もの絵画がある。彫刻の膨大なコレクションは言うまでもない。",
+  "why": "to say nothing of ～ で「～は言うまでもなく」。後ろに名詞が続く。",
+  "wrong": {
+   "not to say": "not to say は「～とは言わないまでも」で、意味が合わない。",
+   "needless to say": "needless to say は文全体を修飾し、後ろに名詞を直接とらない。",
+   "so to speak": "「いわば」の意味で、後ろの名詞と結びつかない。"
+  }
+ },
+ {
+  "id": "FU-O-010",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 1,
+  "card": "FU-19",
+  "type": "空所補充",
+  "stem": "You are not ( ) use your phones during the test.",
+  "choices": [
+   "about",
+   "to",
+   "going",
+   "for"
+  ],
+  "answer": "to",
+  "ja": "テスト中は携帯電話を使ってはいけない。",
+  "why": "be to V の否定で「～してはならない」（義務・禁止）。",
+  "wrong": {
+   "for": "be for の後に原形は続かない。",
+   "going": "be going の後は to V が必要。",
+   "about": "be about の後は to V が必要。"
+  }
+ },
+ {
+  "id": "FU-O-011",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 2,
+  "card": "FU-16",
+  "type": "空所補充",
+  "stem": "I felt something ( ) up my leg.",
+  "choices": [
+   "crawls",
+   "crawled",
+   "to crawl",
+   "crawl"
+  ],
+  "answer": "crawl",
+  "ja": "何かが足をはい上がってくるのを感じた。",
+  "why": "知覚動詞 feel＋O＋原形。",
+  "wrong": {
+   "to crawl": "能動態の feel＋O の後に to は入れない。",
+   "crawled": "何かが「はわれる」ことになり意味が通らない。",
+   "crawls": "O の後に3単現の動詞は置けない。"
+  }
+ },
+ {
+  "id": "FU-O-012",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 2,
+  "card": "FU-03",
+  "type": "空所補充",
+  "stem": "The poor man had no one ( ) the money from.",
+  "choices": [
+   "borrowing",
+   "borrowed",
+   "for borrowing",
+   "to borrow"
+  ],
+  "answer": "to borrow",
+  "ja": "その貧しい男にはお金を借りられる相手がいなかった。",
+  "why": "borrow the money from 人 の関係。文末の from と合わせて to borrow ～ from。",
+  "wrong": {
+   "borrowing": "「お金を借りている人」となり from が浮く。",
+   "borrowed": "「借りられた人」となり意味が通らない。",
+   "for borrowing": "for ～ing では人を説明する形にならない。"
+  }
+ },
+ {
+  "id": "FU-O-013",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 2,
+  "card": "FU-03",
+  "type": "空所補充",
+  "stem": "Her decision ( ) a job abroad surprised her family.",
+  "choices": [
+   "for taking",
+   "of take",
+   "taking",
+   "to take"
+  ],
+  "answer": "to take",
+  "ja": "海外で仕事に就くという彼女の決断は家族を驚かせた。",
+  "why": "decision の内容を表す同格の to V。",
+  "wrong": {
+   "taking": "decision の後に ～ing を直接続けられない。",
+   "for taking": "decision for ～ では決断の内容を表せない。",
+   "of take": "前置詞 of の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "FU-O-014",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 2,
+  "card": "FU-06",
+  "type": "空所補充",
+  "stem": "She studied hard for the exam, ( ) to fail it.",
+  "choices": [
+   "but",
+   "as",
+   "even",
+   "only"
+  ],
+  "answer": "only",
+  "ja": "彼女は試験のために一生懸命勉強したが、結局落ちてしまった。",
+  "why": "…, only to V で「～したが結局…しただけだった」。",
+  "wrong": {
+   "even": "even to V では期待外れの結果を表せない。",
+   "as": "as to V では「～については」になり文が成り立たない。",
+   "but": "but to fail という形では結果を表せない。"
+  }
+ },
+ {
+  "id": "FU-O-015",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 2,
+  "card": "FU-15",
+  "type": "空所補充",
+  "stem": "Shall I have your baggage ( ) up to your room?",
+  "choices": [
+   "carry",
+   "carried",
+   "carrying",
+   "to carry"
+  ],
+  "answer": "carried",
+  "ja": "お荷物をお部屋まで運ばせましょうか。",
+  "why": "荷物は「運ばれる」側なので have＋O＋p.p.。",
+  "wrong": {
+   "carry": "荷物が「運ぶ」側になり意味が通らない。",
+   "to carry": "have＋O の後に to V は置かない。",
+   "carrying": "荷物が運んでいることになる。"
+  }
+ },
+ {
+  "id": "FU-O-016",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 2,
+  "card": "FU-12",
+  "type": "空所補充",
+  "stem": "It is unusual ( ) there to be so much snow in April.",
+  "choices": [
+   "that",
+   "for",
+   "with",
+   "of"
+  ],
+  "answer": "for",
+  "ja": "4月にこれほど雪が降るのは珍しい。",
+  "why": "There is 構文の不定詞は for there to be。",
+  "wrong": {
+   "of": "unusual は人の性質ではないので of は使わない。",
+   "that": "that の後は S V で、to be は続かない。",
+   "with": "with there to be という形はない。"
+  }
+ },
+ {
+  "id": "FU-O-017",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 2,
+  "card": "FU-20",
+  "type": "空所補充",
+  "stem": "The new manager is hard to ( ).",
+  "choices": [
+   "work with him",
+   "working with",
+   "work with",
+   "work"
+  ],
+  "answer": "work with",
+  "ja": "新しい部長は一緒に働きにくい。",
+  "why": "主語 the new manager が work with の目的語。前置詞 with を残す。",
+  "wrong": {
+   "work": "work は自動詞なので with がないと主語とつながらない。",
+   "work with him": "主語と him が重複する。",
+   "working with": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-O-018",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 2,
+  "card": "FU-21",
+  "type": "空所補充",
+  "stem": "Over the years, the old castle came ( ) known as a symbol of the city.",
+  "choices": [
+   "being",
+   "to have",
+   "be",
+   "to be"
+  ],
+  "answer": "to be",
+  "ja": "長い年月の間に、その古い城は町の象徴として知られるようになった。",
+  "why": "come to be p.p. で「～されるようになる」。",
+  "wrong": {
+   "being": "come ～ing では「～するようになる」の意味にならない。",
+   "to have": "to have known では城が「知っている」ことになる。",
+   "be": "came の後に原形は続かない。"
+  }
+ },
+ {
+  "id": "FU-O-019",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 2,
+  "card": "FU-22",
+  "type": "空所補充",
+  "stem": "The service at this hotel leaves ( ) to be desired.",
+  "choices": [
+   "none",
+   "nothing",
+   "anything",
+   "no"
+  ],
+  "answer": "nothing",
+  "ja": "このホテルのサービスは申し分ない。",
+  "why": "leave nothing to be desired で「申し分ない」。",
+  "wrong": {
+   "anything": "肯定文で anything を使うと「何でも残す」となり意味が通らない。",
+   "none": "leave none to be desired という決まった形はない。",
+   "no": "no は形容詞なので後ろに名詞が必要。"
+  }
+ },
+ {
+  "id": "FU-O-020",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 2,
+  "card": "FU-23",
+  "type": "空所補充",
+  "stem": "All he did during the vacation was ( ) video games.",
+  "choices": [
+   "to playing",
+   "plays",
+   "play",
+   "played"
+  ],
+  "answer": "play",
+  "ja": "休暇中、彼はテレビゲームばかりしていた。",
+  "why": "All S did was＋原形で「～してばかりいた」。do の内容を原形で示す。",
+  "wrong": {
+   "to playing": "to の後は原形。",
+   "played": "was の後に過去形は置けない。",
+   "plays": "was の後に3単現の動詞は置けない。"
+  }
+ },
+ {
+  "id": "FU-O-021",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 3,
+  "card": "FU-16",
+  "type": "空所補充",
+  "stem": "I saw the old building ( ) down last year.",
+  "choices": [
+   "pulling",
+   "pull",
+   "pulled",
+   "to pull"
+  ],
+  "answer": "pulled",
+  "ja": "去年その古い建物が取り壊されるのを見た。",
+  "why": "建物は「取り壊される」側なので see＋O＋p.p.。",
+  "wrong": {
+   "pull": "建物が「引き倒す」側になり意味が通らない。",
+   "pulling": "建物が何かを引いていることになる。",
+   "to pull": "能動態の see＋O の後に to は入れない。"
+  }
+ },
+ {
+  "id": "FU-O-022",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 3,
+  "card": "FU-03",
+  "type": "空所補充",
+  "stem": "Is there anything ( ) to the post office?",
+  "choices": [
+   "to be taken",
+   "taking",
+   "to take it",
+   "to be taking"
+  ],
+  "answer": "to be taken",
+  "ja": "郵便局に持っていく物は何かありますか。",
+  "why": "anything は「持っていかれる」側なので to be p.p.。",
+  "wrong": {
+   "to take it": "anything と it が重複する。",
+   "taking": "「物が持っていく」ことになり意味が通らない。",
+   "to be taking": "進行形では物が運ぶ側になる。"
+  }
+ },
+ {
+  "id": "FU-O-023",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 3,
+  "card": "FU-06",
+  "type": "空所補充",
+  "stem": "We climbed all the way to the top, ( ) the view completely hidden by fog.",
+  "choices": [
+   "only to find",
+   "in order to find",
+   "enough to find",
+   "so as to find"
+  ],
+  "answer": "only to find",
+  "ja": "頂上まではるばる登ったが、結局景色は霧ですっかり隠れていた。",
+  "why": "期待外れの結果は only to V。",
+  "wrong": {
+   "so as to find": "「霧に隠れた景色を見つけるために登った」という目的になり意味が合わない。",
+   "in order to find": "同じく目的の意味になり不自然。",
+   "enough to find": "enough の前に形容詞・副詞がなく形が成り立たない。"
+  }
+ },
+ {
+  "id": "FU-O-024",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 3,
+  "card": "FU-10",
+  "type": "空所補充",
+  "stem": "The pain was not so bad ( ) keep me from sleeping.",
+  "choices": [
+   "that",
+   "enough to",
+   "as to",
+   "to"
+  ],
+  "answer": "as to",
+  "ja": "痛みは眠れなくなるほどひどくはなかった。",
+  "why": "not so 形 as to V で「～するほど…ではない」。",
+  "wrong": {
+   "that": "so ～ that の後は S V で、原形は続かない。",
+   "enough to": "so と enough を同時には使わない。",
+   "to": "so 形 to V という形はない。"
+  }
+ },
+ {
+  "id": "FU-O-025",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 3,
+  "card": "FU-15",
+  "type": "空所補充",
+  "stem": "I must get this report ( ) by tomorrow.",
+  "choices": [
+   "finished",
+   "finish",
+   "finishing",
+   "to finish"
+  ],
+  "answer": "finished",
+  "ja": "明日までにこの報告書を仕上げなければならない。",
+  "why": "報告書は「仕上げられる」側なので get＋O＋p.p.。",
+  "wrong": {
+   "finish": "get＋O＋原形という形はない。",
+   "to finish": "報告書が「仕上げる」側になる。",
+   "finishing": "報告書が何かを仕上げていることになる。"
+  }
+ },
+ {
+  "id": "FU-O-026",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 3,
+  "card": "FU-13",
+  "type": "空所補充",
+  "stem": "She is said ( ) for this company for thirty years before she retired.",
+  "choices": [
+   "having worked",
+   "to have worked",
+   "to work",
+   "to be working"
+  ],
+  "answer": "to have worked",
+  "ja": "彼女は退職するまでこの会社で30年間働いたと言われている。",
+  "why": "is said は現在、働いたのは退職前の過去なので完了不定詞。",
+  "wrong": {
+   "to work": "今働いているという意味になり before she retired と合わない。",
+   "to be working": "今働いている最中という意味になる。",
+   "having worked": "be said の後は to V。"
+  }
+ },
+ {
+  "id": "FU-O-027",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 3,
+  "card": "FU-17",
+  "type": "空所補充",
+  "stem": "Be careful ( ) the vase.",
+  "choices": [
+   "not to break",
+   "to break not",
+   "not breaking",
+   "don't break"
+  ],
+  "answer": "not to break",
+  "ja": "花瓶を割らないように気をつけなさい。",
+  "why": "be careful not to V で「～しないように気をつける」。not は to の直前。",
+  "wrong": {
+   "not breaking": "careful の後は to V。",
+   "to break not": "not を動詞の後に置くことはできない。",
+   "don't break": "careful の後に命令文は続かない。"
+  }
+ },
+ {
+  "id": "FU-O-028",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 3,
+  "card": "FU-18",
+  "type": "空所補充",
+  "stem": "My grandmother is, ( ), the heart of our family.",
+  "choices": [
+   "speaking to so",
+   "so to speak",
+   "to speak so",
+   "so as to speak"
+  ],
+  "answer": "so to speak",
+  "ja": "祖母はいわば私たち家族の心臓だ。",
+  "why": "so to speak で「いわば」（独立不定詞）。",
+  "wrong": {
+   "so as to speak": "目的「話すために」の形になり意味が通らない。",
+   "to speak so": "語順が崩れ「そのように話す」になる。",
+   "speaking to so": "そのような表現はない。"
+  }
+ },
+ {
+  "id": "FU-O-029",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 3,
+  "card": "FU-19",
+  "type": "空所補充",
+  "stem": "He said goodbye to his family, but he was never ( ) them again.",
+  "choices": [
+   "to see",
+   "see",
+   "to seeing",
+   "seen"
+  ],
+  "answer": "to see",
+  "ja": "彼は家族に別れを告げたが、二度と彼らに会うことのない運命だった。",
+  "why": "be to V で「～する運命だった」。never とともに「二度と～しなかった」。",
+  "wrong": {
+   "see": "was の後に原形は続かない。",
+   "seen": "受け身になり them とつながらない。",
+   "to seeing": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-O-030",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 3,
+  "card": "FU-01",
+  "type": "空所補充",
+  "stem": "The witness declined ( ) any questions.",
+  "choices": [
+   "to answering",
+   "answering",
+   "to answer",
+   "answer"
+  ],
+  "answer": "to answer",
+  "ja": "証人はどんな質問にも答えることを断った。",
+  "why": "decline to V で「～することを断る」。",
+  "wrong": {
+   "answering": "decline は動名詞を目的語にとらない。",
+   "answer": "decline の後に原形は続かない。",
+   "to answering": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-O-031",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 4,
+  "card": "FU-16",
+  "type": "空所補充",
+  "stem": "I could feel my face ( ) red with embarrassment.",
+  "choices": [
+   "turn",
+   "turns",
+   "to turn",
+   "turned"
+  ],
+  "answer": "turn",
+  "ja": "恥ずかしさで顔が赤くなるのを感じた。",
+  "why": "知覚動詞 feel＋O＋原形。",
+  "wrong": {
+   "to turn": "能動態の feel＋O の後に to は入れない。",
+   "turned": "顔が「回される」ことになり意味が通らない。",
+   "turns": "O の後に3単現の動詞は置けない。"
+  }
+ },
+ {
+  "id": "FU-O-032",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 4,
+  "card": "FU-03",
+  "type": "空所補充",
+  "stem": "We need a box ( ) these books in.",
+  "choices": [
+   "put",
+   "putting",
+   "to put",
+   "to putting"
+  ],
+  "answer": "to put",
+  "ja": "これらの本を入れる箱が必要だ。",
+  "why": "put these books in a box の関係。文末の in と合わせて to put ～ in。",
+  "wrong": {
+   "putting": "「本を入れている箱」となり意味が通らない。",
+   "put": "名詞の後に原形は続かない。",
+   "to putting": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-O-033",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 4,
+  "card": "FU-03",
+  "type": "空所補充",
+  "stem": "Ms. Lee is not a person ( ).",
+  "choices": [
+   "to trust her",
+   "to be trusted",
+   "trusting",
+   "to have trusted"
+  ],
+  "answer": "to be trusted",
+  "ja": "リーさんは信頼できる人ではない。",
+  "why": "person は「信頼される」側なので to be p.p.。",
+  "wrong": {
+   "to trust her": "person と her が重複する。",
+   "trusting": "「人を信じている人」となり意味が変わる。",
+   "to have trusted": "完了の能動形では「信頼される人」の意味にならない。"
+  }
+ },
+ {
+  "id": "FU-O-034",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 4,
+  "card": "FU-06",
+  "type": "空所補充",
+  "stem": "The old clock stopped at midnight, ( ) to tick again.",
+  "choices": [
+   "never",
+   "ever",
+   "nor",
+   "no"
+  ],
+  "answer": "never",
+  "ja": "その古時計は真夜中に止まり、二度と時を刻まなかった。",
+  "why": "…, never to V で「そして二度と～しなかった」。",
+  "wrong": {
+   "ever": "ever to tick では否定の結果にならない。",
+   "no": "no は名詞の前に置く語で、to V の前には置かない。",
+   "nor": "nor は前に否定文が必要。"
+  }
+ },
+ {
+  "id": "FU-O-035",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 4,
+  "card": "FU-15",
+  "type": "空所補充",
+  "stem": "The children were made ( ) the classroom after school.",
+  "choices": [
+   "cleaning",
+   "to clean",
+   "clean",
+   "cleaned"
+  ],
+  "answer": "to clean",
+  "ja": "子どもたちは放課後、教室を掃除させられた。",
+  "why": "make＋O＋原形の受け身は be made to V。",
+  "wrong": {
+   "clean": "受け身の be made の後は to V。",
+   "cleaning": "be made の後に ～ing は置かない。",
+   "cleaned": "were made cleaned では意味が通らない。"
+  }
+ },
+ {
+  "id": "FU-O-036",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 4,
+  "card": "FU-12",
+  "type": "空所補充",
+  "stem": "It was thoughtless ( ) the driver to park in front of the hospital entrance.",
+  "choices": [
+   "to",
+   "for",
+   "with",
+   "of"
+  ],
+  "answer": "of",
+  "ja": "病院の入り口の前に車を停めるなんて、その運転手は思慮が足りなかった。",
+  "why": "thoughtless は人の性質を表すので of 人。",
+  "wrong": {
+   "for": "人の性質を表す形容詞では for を使わない。",
+   "to": "to では意味上の主語を表せない。",
+   "with": "with では意味上の主語を表せない。"
+  }
+ },
+ {
+  "id": "FU-O-037",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 4,
+  "card": "FU-21",
+  "type": "空所補充",
+  "stem": "Living alone, he learned ( ) his own meals.",
+  "choices": [
+   "to cook",
+   "to cooking",
+   "cook",
+   "cooking"
+  ],
+  "answer": "to cook",
+  "ja": "一人暮らしをして、彼は自分で食事を作れるようになった。",
+  "why": "learn to V で「（経験を通して）～できるようになる」。",
+  "wrong": {
+   "cooking": "learn ～ing では「～できるようになる」の意味にならない。",
+   "cook": "learn の後に原形は続かない。",
+   "to cooking": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-O-038",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 4,
+  "card": "FU-23",
+  "type": "空所補充",
+  "stem": "I cannot ( ) but feel sorry for him.",
+  "choices": [
+   "choose",
+   "avoid",
+   "stop",
+   "keep"
+  ],
+  "answer": "choose",
+  "ja": "彼を気の毒に思わずにはいられない。",
+  "why": "cannot choose but＋原形で「～せずにはいられない」。",
+  "wrong": {
+   "stop": "cannot stop but という形はない。",
+   "avoid": "cannot avoid but という形はない。",
+   "keep": "cannot keep but という形はない。"
+  }
+ },
+ {
+  "id": "FU-O-039",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 4,
+  "card": "FU-14",
+  "type": "空所補充",
+  "stem": "It seemed ( ) nobody had noticed the mistake.",
+  "choices": [
+   "which",
+   "whether",
+   "that",
+   "what"
+  ],
+  "answer": "that",
+  "ja": "だれもそのまちがいに気づいていなかったようだった。",
+  "why": "It seems that S V。that の後は完全な文（Nobody seemed to have noticed ～ と書きかえられる）。",
+  "wrong": {
+   "what": "what の後は不完全な文になるが、ここは完全な文。",
+   "which": "which は先行詞が必要。",
+   "whether": "It seemed whether という形はない。"
+  }
+ },
+ {
+  "id": "FU-O-040",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 4,
+  "card": "FU-07",
+  "type": "空所補充",
+  "stem": "I was relieved ( ) that everyone was safe.",
+  "choices": [
+   "heard",
+   "to hearing",
+   "hear",
+   "to hear"
+  ],
+  "answer": "to hear",
+  "ja": "全員が無事だと聞いて安心した。",
+  "why": "感情の原因「～して」を表す to V。",
+  "wrong": {
+   "hear": "relieved の後に原形は続かない。",
+   "heard": "過去形を続けると文の形がくずれる。",
+   "to hearing": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-O-041",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 5,
+  "card": "FU-16",
+  "type": "空所補充",
+  "stem": "We watched the sun ( ) behind the mountains.",
+  "choices": [
+   "been set",
+   "set",
+   "to set",
+   "sets"
+  ],
+  "answer": "set",
+  "ja": "私たちは太陽が山の向こうに沈むのを見守った。",
+  "why": "知覚動詞 watch＋O＋原形。",
+  "wrong": {
+   "to set": "能動態の watch＋O の後に to は入れない。",
+   "sets": "O の後に3単現の動詞は置けない。",
+   "been set": "been だけでは形が成り立たない。"
+  }
+ },
+ {
+  "id": "FU-O-042",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 5,
+  "card": "FU-03",
+  "type": "空所補充",
+  "stem": "She has an ability ( ) people feel relaxed.",
+  "choices": [
+   "making",
+   "to making",
+   "to make",
+   "made"
+  ],
+  "answer": "to make",
+  "ja": "彼女には人をくつろがせる能力がある。",
+  "why": "ability の内容を表す同格の to V。",
+  "wrong": {
+   "making": "ability の後に ～ing を直接続けられない。",
+   "made": "「作られた能力」となり意味が通らない。",
+   "to making": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-O-043",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 5,
+  "card": "FU-06",
+  "type": "空所補充",
+  "stem": "She opened the envelope ( ) that she had won first prize.",
+  "choices": [
+   "find",
+   "for finding",
+   "to find",
+   "found"
+  ],
+  "answer": "to find",
+  "ja": "彼女が封筒を開けると、1等賞を取ったことがわかった。",
+  "why": "V to find ～ で「～すると…だとわかった」（結果用法）。",
+  "wrong": {
+   "found": "接続詞がないので過去形を続けられない。",
+   "find": "opened の後に原形だけは続かない。",
+   "for finding": "for ～ing では結果を表せない。"
+  }
+ },
+ {
+  "id": "FU-O-044",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 5,
+  "card": "FU-10",
+  "type": "空所補充",
+  "stem": "The music was so loud as ( ) the neighbors.",
+  "choices": [
+   "wake",
+   "waking",
+   "woke",
+   "to wake"
+  ],
+  "answer": "to wake",
+  "ja": "その音楽は近所の人を起こすほど大きかった。",
+  "why": "so 形 as to V で「～するほど…」。",
+  "wrong": {
+   "waking": "as の後は to V。",
+   "wake": "as の後に原形だけは置けない。",
+   "woke": "as の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "FU-O-045",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 5,
+  "card": "FU-15",
+  "type": "空所補充",
+  "stem": "I'll have him ( ) you as soon as he gets back.",
+  "choices": [
+   "to call",
+   "calls",
+   "called",
+   "call"
+  ],
+  "answer": "call",
+  "ja": "彼が戻り次第、あなたに電話させます。",
+  "why": "彼が電話する側なので have＋O＋原形。",
+  "wrong": {
+   "called": "彼が「呼ばれる」ことになり you とつながらない。",
+   "to call": "have＋O の後に to は入れない。",
+   "calls": "O の後に3単現の動詞は置けない。"
+  }
+ },
+ {
+  "id": "FU-O-046",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 5,
+  "card": "FU-13",
+  "type": "空所補充",
+  "stem": "The documents appear ( ) before we arrived.",
+  "choices": [
+   "to be stolen",
+   "having been stolen",
+   "to have been stolen",
+   "to have stolen"
+  ],
+  "answer": "to have been stolen",
+  "ja": "書類は私たちが着く前に盗まれたらしい。",
+  "why": "appear は現在、盗まれたのは過去。受け身なので to have been p.p.。",
+  "wrong": {
+   "to be stolen": "今盗まれるという意味になり before we arrived と合わない。",
+   "to have stolen": "書類が「盗んだ」側になる。",
+   "having been stolen": "appear の後は to V。"
+  }
+ },
+ {
+  "id": "FU-O-047",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 5,
+  "card": "FU-17",
+  "type": "空所補充",
+  "stem": "The teacher warned us ( ) the lab equipment without permission.",
+  "choices": [
+   "never to touch",
+   "never touching",
+   "not touch",
+   "to touch never"
+  ],
+  "answer": "never to touch",
+  "ja": "先生は許可なく実験器具に絶対に触れないよう私たちに注意した。",
+  "why": "warn 人 to V の否定は never / not を to の直前に置く。",
+  "wrong": {
+   "to touch never": "never を動詞の後に置くことはできない。",
+   "never touching": "warn 人 の後は to V。",
+   "not touch": "to がないので不定詞の形にならない。"
+  }
+ },
+ {
+  "id": "FU-O-048",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 5,
+  "card": "FU-20",
+  "type": "空所補充",
+  "stem": "This frying pan is easy to ( ).",
+  "choices": [
+   "cook",
+   "cooking with",
+   "cook with",
+   "cook with it"
+  ],
+  "answer": "cook with",
+  "ja": "このフライパンは料理しやすい。",
+  "why": "主語 this frying pan が cook with の目的語。前置詞 with を残す。",
+  "wrong": {
+   "cook": "「フライパンを料理する」ことになり意味が通らない。",
+   "cook with it": "主語と it が重複する。",
+   "cooking with": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-O-049",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 5,
+  "card": "FU-22",
+  "type": "空所補充",
+  "stem": "She nodded as if ( ) that she agreed.",
+  "choices": [
+   "showed",
+   "to show",
+   "show",
+   "to showing"
+  ],
+  "answer": "to show",
+  "ja": "彼女は賛成だと示すかのようにうなずいた。",
+  "why": "as if to V で「まるで～するかのように」。",
+  "wrong": {
+   "showed": "as if の後に主語なしで過去形は置けない。",
+   "show": "as if の後に原形だけは置けない。",
+   "to showing": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-O-050",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 5,
+  "card": "FU-05",
+  "type": "空所補充",
+  "stem": "The rules were changed ( ) for women to join the club.",
+  "choices": [
+   "so as",
+   "so that",
+   "in case",
+   "in order"
+  ],
+  "answer": "in order",
+  "ja": "女性がそのクラブに入れるように規則が変更された。",
+  "why": "to V の主語が文の主語と違うので in order for 人 to V。",
+  "wrong": {
+   "so that": "so that の後は S V で、for 人 to V は続かない。",
+   "so as": "so as for 人 to V という形はない。",
+   "in case": "in case の後は S V。"
+  }
+ },
+ {
+  "id": "FU-O-051",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 6,
+  "card": "FU-16",
+  "type": "空所補充",
+  "stem": "Have you ever heard this word ( ) in everyday conversation?",
+  "choices": [
+   "use",
+   "used",
+   "to use",
+   "using"
+  ],
+  "answer": "used",
+  "ja": "この単語が日常会話で使われるのを聞いたことがありますか。",
+  "why": "単語は「使われる」側なので hear＋O＋p.p.。",
+  "wrong": {
+   "use": "単語が「使う」側になり意味が通らない。",
+   "using": "単語が何かを使っていることになる。",
+   "to use": "能動態の hear＋O の後に to は入れない。"
+  }
+ },
+ {
+  "id": "FU-O-052",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 6,
+  "card": "FU-03",
+  "type": "空所補充",
+  "stem": "I can't think of anyone ( ) for advice.",
+  "choices": [
+   "to turn to him",
+   "to turn",
+   "turning to it",
+   "to turn to"
+  ],
+  "answer": "to turn to",
+  "ja": "助言を求めて頼れる人が思いつかない。",
+  "why": "turn to 人（人に頼る）の関係なので前置詞 to を残す。",
+  "wrong": {
+   "to turn": "前置詞 to がないと turn to 人（人に頼る）の形にならない。",
+   "turning to it": "人を it で受けており、anyone とも重複する。",
+   "to turn to him": "anyone と him が重複する。"
+  }
+ },
+ {
+  "id": "FU-O-053",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 6,
+  "card": "FU-10",
+  "type": "空所補充",
+  "stem": "The room was too dark for us ( ) in.",
+  "choices": [
+   "to read it",
+   "to read",
+   "reading",
+   "read"
+  ],
+  "answer": "to read",
+  "ja": "その部屋は暗すぎて私たちは中で本を読めなかった。",
+  "why": "too ～ for 人 to V。主語 the room は read in の目的語なので it は不要。",
+  "wrong": {
+   "reading": "too ～ for 人 の後は to V。",
+   "to read it": "it が加わると in が浮き、意味が通らない。",
+   "read": "for 人 の後に原形は続かない。"
+  }
+ },
+ {
+  "id": "FU-O-054",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 6,
+  "card": "FU-12",
+  "type": "空所補充",
+  "stem": "It was generous ( ) your uncle to pay for the dinner.",
+  "choices": [
+   "for",
+   "from",
+   "by",
+   "of"
+  ],
+  "answer": "of",
+  "ja": "夕食代を払ってくれるなんて、あなたのおじさんは気前がよかった。",
+  "why": "generous は人の性質を表すので of 人。",
+  "wrong": {
+   "for": "人の性質を表す形容詞では for を使わない。",
+   "by": "by では意味上の主語を表せない。",
+   "from": "from では意味上の主語を表せない。"
+  }
+ },
+ {
+  "id": "FU-O-055",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 6,
+  "card": "FU-18",
+  "type": "空所補充",
+  "stem": "( ) it mildly, the meal was not very good.",
+  "choices": [
+   "Put",
+   "To be put",
+   "Having put",
+   "To put"
+  ],
+  "answer": "To put",
+  "ja": "控えめに言っても、その食事はあまりおいしくなかった。",
+  "why": "to put it mildly で「控えめに言っても」（独立不定詞）。",
+  "wrong": {
+   "Put": "命令文の形になり後ろとつながらない。",
+   "To be put": "受け身では it を目的語にとれない。",
+   "Having put": "完了の分詞構文では「控えめに言うと」の決まった意味にならない。"
+  }
+ },
+ {
+  "id": "FU-O-056",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 6,
+  "card": "FU-19",
+  "type": "空所補充",
+  "stem": "Tickets for the final were not to ( ) for love or money.",
+  "choices": [
+   "be having",
+   "be had",
+   "had",
+   "have"
+  ],
+  "answer": "be had",
+  "ja": "決勝戦のチケットはどうやっても手に入らなかった。",
+  "why": "be not to be p.p. で「～されえない」。be had で「手に入る」。",
+  "wrong": {
+   "have": "チケットが「持つ」側になり意味が通らない。",
+   "be having": "進行形ではチケットが持つ側になる。",
+   "had": "to の後に過去分詞だけは置けない。"
+  }
+ },
+ {
+  "id": "FU-O-057",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 6,
+  "card": "FU-21",
+  "type": "空所補充",
+  "stem": "Over time, the town came ( ) on tourism for most of its income.",
+  "choices": [
+   "to depending",
+   "depend",
+   "to depend",
+   "depending"
+  ],
+  "answer": "to depend",
+  "ja": "時がたつにつれて、その町は収入の大部分を観光に頼るようになった。",
+  "why": "come to V で「～するようになる」。",
+  "wrong": {
+   "depending": "come ～ing では「～するようになる」の意味にならない。",
+   "depend": "came の後に原形は続かない。",
+   "to depending": "to の後は原形。"
+  }
+ },
+ {
+  "id": "FU-O-058",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 6,
+  "card": "FU-23",
+  "type": "空所補充",
+  "stem": "You had better not ( ) anything you'll regret later.",
+  "choices": [
+   "to say",
+   "said",
+   "say",
+   "saying"
+  ],
+  "answer": "say",
+  "ja": "後で後悔するようなことは言わないほうがいい。",
+  "why": "had better not＋原形。",
+  "wrong": {
+   "to say": "had better (not) の後に to は入らない。",
+   "saying": "had better の後に ～ing は置けない。",
+   "said": "had better の後は原形。"
+  }
+ },
+ {
+  "id": "FU-O-059",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 6,
+  "card": "FU-04",
+  "type": "空所補充",
+  "stem": "She needed a friend ( ) whom to share her secret.",
+  "choices": [
+   "of",
+   "with",
+   "to",
+   "for"
+  ],
+  "answer": "with",
+  "ja": "彼女には秘密を打ち明けられる友だちが必要だった。",
+  "why": "share A with 人 の関係なので with＋whom＋to V。",
+  "wrong": {
+   "to": "share A to 人 とは言わない。",
+   "of": "share A of 人 とは言わない。",
+   "for": "share A for 人 では「人と共有する」の意味にならない。"
+  }
+ },
+ {
+  "id": "FU-O-060",
+  "unit": "不定詞",
+  "level": "応用",
+  "set": 6,
+  "card": "FU-08",
+  "type": "空所補充",
+  "stem": "You must be out of your mind ( ) your job without another one lined up.",
+  "choices": [
+   "to quit",
+   "to quitting",
+   "quit",
+   "quits"
+  ],
+  "answer": "to quit",
+  "ja": "次の仕事も決めずに今の仕事を辞めるなんて、正気じゃないに違いない。",
+  "why": "判断の根拠「～するなんて」を表す to V。",
+  "wrong": {
+   "quits": "主語のない動詞は置けない。",
+   "quit": "mind の後に原形を続けると文が成り立たない。",
+   "to quitting": "to の後は原形。"
+  }
+ }
+]

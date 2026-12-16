@@ -1,0 +1,348 @@
+[
+ {
+  "id": "TO-01",
+  "unit": "特殊構文",
+  "title": "So / Neither＋(助)動詞＋S（～もそうだ／そうでない）",
+  "level": "基礎",
+  "pattern": "肯定への同意：So＋(助)動詞＋S ／ 否定への同意：Neither[Nor]＋(助)動詞＋S",
+  "points": [
+   "前の文と同じことが別の人・物にも当てはまるとき、So（肯定）・Neither / Nor（否定）を文頭に置き、(助)動詞と主語を倒置する。",
+   "(助)動詞は前の文に合わせる：be動詞→be、一般動詞→do / does / did、助動詞→同じ助動詞、完了形→have / has / had。",
+   "時制は前の文に、数・人称は後ろの主語に合わせる（and so does my brother／and neither were my parents）。",
+   "used to・have to は一般動詞扱いで did / do で受ける。否定文に「～も」を文末で付けるなら either（I can't, either）。"
+  ],
+  "examples": [
+   {
+    "en": "Our coach likes jazz, and so do the players.",
+    "ja": "コーチはジャズが好きで、選手たちもそうだ。"
+   },
+   {
+    "en": "I couldn't sleep last night.  ―  Neither could I.",
+    "ja": "昨夜は眠れなかった。 ― 私も眠れなかった。"
+   }
+  ],
+  "steps": [
+   "前の文が肯定か否定かを見て So か Neither かを決める（never・hardly なども否定）",
+   "前の文の動詞の種類と時制から、使う(助)動詞を決める",
+   "後ろの主語に合わせて数をそろえ、(助)動詞＋S の語順にする"
+  ],
+  "pitfalls": [
+   "So I do／Neither I am のように倒置しない（So I do は「その通り」の意味になる）。",
+   "一般動詞の文を be動詞で受ける（He plays tennis. → So am I は誤り）。",
+   "Neither won't I のように否定語を重ねる。否定文への同意で So / too を使う。"
+  ],
+  "related": [
+   "TO-02"
+  ]
+ },
+ {
+  "id": "TO-02",
+  "unit": "特殊構文",
+  "title": "So＋S＋(助)動詞（確かにそうだ）",
+  "level": "基礎",
+  "pattern": "So＋S＋(助)動詞　＊倒置しない",
+  "points": [
+   "相手が言ったことを「確かにその通りだ」と認めるときは So＋S＋(助)動詞の語順（倒置しない）。",
+   "主語は相手の発言と同じ人・物。別の人・物について「～も」なら TO-01 の倒置。",
+   "(助)動詞の選び方は TO-01 と同じ（be→be、一般動詞→do/did、完了→have）。"
+  ],
+  "examples": [
+   {
+    "en": "Look, the river is very high today.  ―  So it is.",
+    "ja": "見て、今日は川の水位がとても高いよ。 ― 本当だね。"
+   },
+   {
+    "en": "You left the gas on!  ―  Oh, so I did.",
+    "ja": "ガスをつけっぱなしにしたよ！ ― あ、本当だ。"
+   }
+  ],
+  "steps": [
+   "主語が相手の文の主語と同じ人・物か、別の人・物かを確かめる",
+   "同じなら So＋S＋V（その通り）、別なら So＋V＋S（～も）",
+   "前の文の動詞・時制に合う(助)動詞を選ぶ"
+  ],
+  "pitfalls": [
+   "同じ人のことなのに So is he のように倒置してしまう。",
+   "前の文が過去なのに現在形で受ける。"
+  ],
+  "related": [
+   "TO-01"
+  ]
+ },
+ {
+  "id": "TO-03",
+  "unit": "特殊構文",
+  "title": "否定の副詞（句）文頭による倒置",
+  "level": "基礎",
+  "pattern": "否定の副詞（句）＋疑問文の語順（(助)動詞＋S＋V）",
+  "points": [
+   "Never / Little / Seldom / Rarely / No longer / Not only / Not once などの否定語が文頭に出ると、後ろは疑問文と同じ語順になる。",
+   "On no account / Under no circumstances / At no time / By no means / In no way / Nowhere など no を含む副詞句も同じ。",
+   "一般動詞は do / does / did＋S＋原形、be動詞・助動詞・完了はそのまま S の前へ。",
+   "On any account / At any time など否定語を含まない句では倒置しない。"
+  ],
+  "examples": [
+   {
+    "en": "Rarely does our cat leave the garden.",
+    "ja": "うちの猫はめったに庭から出ない。"
+   },
+   {
+    "en": "Under no circumstances should you touch the wires.",
+    "ja": "どんな場合でもその電線に触れてはいけない。"
+   }
+  ],
+  "steps": [
+   "文頭の語句に否定語（never, little, no, not など）があるか見る",
+   "あれば後ろを疑問文の語順にする",
+   "一般動詞なら do / does / did を補い、後ろの動詞を原形にする"
+  ],
+  "pitfalls": [
+   "否定語が文頭にあるのに S＋V のままにする。",
+   "did＋S の後ろの動詞を過去形にする（did she broke）。",
+   "倒置した文にさらに not を入れて二重否定にする。"
+  ],
+  "related": [
+   "TO-04",
+   "TO-05"
+  ]
+ },
+ {
+  "id": "TO-04",
+  "unit": "特殊構文",
+  "title": "Hardly / Scarcely / No sooner 文頭の倒置",
+  "level": "基礎",
+  "pattern": "Hardly[Scarcely]＋had＋S＋p.p. ～ when[before] … ／ No sooner＋had＋S＋p.p. ～ than …",
+  "points": [
+   "「～するとすぐに…」。先に起きたことを had p.p.（過去完了）、後に起きたことを過去形で表す。",
+   "Hardly・Scarcely・No sooner は否定語なので、文頭に出ると had＋S＋p.p. の倒置になる。",
+   "相方は決まっている：hardly / scarcely → when（before）、no sooner → than（比較級 sooner だから than）。"
+  ],
+  "examples": [
+   {
+    "en": "No sooner had the concert ended than the fans rushed to the stage.",
+    "ja": "コンサートが終わるとすぐ、ファンがステージに押し寄せた。"
+   },
+   {
+    "en": "Scarcely had I opened the window when a bee flew in.",
+    "ja": "窓を開けたとたん、ハチが飛び込んできた。"
+   }
+  ],
+  "steps": [
+   "文頭の語が hardly / scarcely か no sooner かを見る",
+   "直後を had＋S＋p.p. の語順にする",
+   "相方を選ぶ：no sooner → than、hardly / scarcely → when"
+  ],
+  "pitfalls": [
+   "No sooner ～ when、Hardly ～ than のように相方を取り違える。",
+   "had を使わず S＋過去形のままにする。"
+  ],
+  "related": [
+   "TO-03"
+  ]
+ },
+ {
+  "id": "TO-05",
+  "unit": "特殊構文",
+  "title": "Not until / Only＋副詞要素 文頭の倒置",
+  "level": "基礎",
+  "pattern": "Not until ～＋(助)動詞＋S＋V ／ Only＋副詞（句・節）＋(助)動詞＋S＋V",
+  "points": [
+   "Not until ～（～して初めて）、Only＋副詞要素（only then / only after ～ / only when ～ / only by ～ / only if ～）が文頭に来ると、主節が倒置する。",
+   "倒置するのは主節だけ。until 節・when 節などの中は普通の語順のまま。",
+   "It is not until ～ that … / It is only when ～ that … の強調構文にすると倒置しない（TO-09）。"
+  ],
+  "examples": [
+   {
+    "en": "Only after the storm passed did the boats return to the port.",
+    "ja": "嵐が過ぎ去ってやっと、船は港に戻った。"
+   },
+   {
+    "en": "Not until he lost his voice did the singer take a rest.",
+    "ja": "声が出なくなって初めて、その歌手は休みを取った。"
+   }
+  ],
+  "steps": [
+   "文頭の Not until ～ / Only ～ のまとまりがどこで終わるかを見つける",
+   "そのまとまりの中は普通の語順のまま",
+   "後ろの主節を疑問文の語順にする"
+  ],
+  "pitfalls": [
+   "主節を S＋V のままにする。",
+   "until 節・when 節の中まで倒置してしまう。"
+  ],
+  "related": [
+   "TO-03",
+   "TO-09"
+  ]
+ },
+ {
+  "id": "TO-06",
+  "unit": "特殊構文",
+  "title": "So ～ / Such ～ 文頭の倒置（that 節を伴う）",
+  "level": "基礎",
+  "pattern": "So＋形容詞[副詞]＋(助)動詞＋S＋V that … ／ Such＋be＋S that …",
+  "points": [
+   "so ～ that …（とても～なので…）の So＋形容詞・副詞が文頭に出ると、後ろが倒置する。",
+   "So＋形容詞なら be＋S、So＋副詞なら do / does / did＋S＋原形。",
+   "Such is[was]＋S that … は「S は非常なものなので…」。S が長いので be の後ろに回る。"
+  ],
+  "examples": [
+   {
+    "en": "So bright was the moon that we could read a map outside.",
+    "ja": "月がとても明るかったので、外で地図が読めた。"
+   },
+   {
+    "en": "Such was his anger that nobody dared to speak.",
+    "ja": "彼の怒りがすさまじかったので、誰も口をきけなかった。"
+   }
+  ],
+  "steps": [
+   "文頭が So＋形容詞・副詞か、Such か見る",
+   "形容詞なら be＋S、副詞なら do / did＋S＋原形、Such なら be＋S",
+   "後ろの that 節につなぐ"
+  ],
+  "pitfalls": [
+   "So heavy the box was that … のように倒置しない。",
+   "Such を So と取り違える（Such の後ろはすぐ be＋S）。"
+  ],
+  "related": [
+   "TO-03"
+  ]
+ },
+ {
+  "id": "TO-07",
+  "unit": "特殊構文",
+  "title": "長い目的語の後置（make possible O など）",
+  "level": "基礎",
+  "pattern": "S＋make＋C（possible など）＋長い O",
+  "points": [
+   "SVOC の O が長いと、文の最後に回して S＋V＋C＋O の順にすることがある。",
+   "make possible ～（～を可能にする）、make clear ～（～を明らかにする）がよく出る。",
+   "形式目的語 it を使う make it possible to do / that ～ とは別の形。後ろに to不定詞・that 節がなければ it は入らない。"
+  ],
+  "examples": [
+   {
+    "en": "The new road made possible a quick trip to the coast.",
+    "ja": "新しい道路のおかげで海岸まですぐに行けるようになった。"
+   },
+   {
+    "en": "The report made clear the cause of the accident.",
+    "ja": "報告書は事故の原因を明らかにした。"
+   }
+  ],
+  "steps": [
+   "make の直後の形容詞が C、その後ろの名詞のまとまりが O だと見抜く",
+   "後ろが名詞なら it は不要、to do / that 節なら make it possible"
+  ],
+  "pitfalls": [
+   "名詞の O の前に it を入れる（made it possible the trip）。",
+   "C の位置に副詞（possibly）を置く。"
+  ],
+  "related": [
+   "TO-08"
+  ]
+ },
+ {
+  "id": "TO-08",
+  "unit": "特殊構文",
+  "title": "挿入による語句の分離（前置詞句の挿入）",
+  "level": "基礎",
+  "pattern": "different ＜in ～＞ from ／ depend ＜for ～＞ on ／ explain ＜to 人＞ 事柄",
+  "points": [
+   "語と語の間に前置詞句が割り込み、本来セットになる語が離れることがある。",
+   "different in many ways from ～、depend for ～ on …（…に～を頼る）など、間の句をカッコでくくるとセットが見える。",
+   "空所の前の語だけでなく、離れた所にある本来の相方（different, depend など）を探す。"
+  ],
+  "examples": [
+   {
+    "en": "This version is different in several points from the old one.",
+    "ja": "この版はいくつかの点で旧版と違う。"
+   },
+   {
+    "en": "Many towns depend for their water on a single river.",
+    "ja": "多くの町が水を一本の川に頼っている。"
+   }
+  ],
+  "steps": [
+   "空所の前の前置詞句（in ～ / for ～）をカッコでくくる",
+   "カッコの前の語（different / depend など）と結びつく前置詞を選ぶ"
+  ],
+  "pitfalls": [
+   "空所直前の名詞だけを見て前置詞を選んでしまう。"
+  ],
+  "related": [
+   "TO-07"
+  ]
+ },
+ {
+  "id": "TO-09",
+  "unit": "特殊構文",
+  "title": "強調構文 It is ～ that（形・欠落の判断）",
+  "level": "標準",
+  "pattern": "It is[was]＋強調する語句＋that＋残りの部分",
+  "points": [
+   "文の一部を It is と that ではさんで強調する。It is と that を取り去ると元の文に戻る。",
+   "強調したのが主語・目的語なら that 以下はその要素が欠けた不完全な文。副詞（句・節）なら that 以下は完全な文。",
+   "強調するのが人なら that の代わりに who も使える。主語を強調したとき、後ろの動詞は強調した語に一致させる（It is you that are ～）。",
+   "It is not until ～ that …／It is only when ～ that …／It is not A but B that … の形もある。これらの that 以下は倒置しない。"
+  ],
+  "examples": [
+   {
+    "en": "It was in this park that my parents first met.",
+    "ja": "両親が初めて出会ったのはこの公園だった。"
+   },
+   {
+    "en": "It is not money but time that we need now.",
+    "ja": "今私たちに必要なのはお金ではなく時間だ。"
+   }
+  ],
+  "steps": [
+   "It is と that を消して元の文に戻るか確かめる",
+   "強調されたのが主語・目的語なら that 以下に欠落、副詞なら完全文",
+   "副詞の強調でも that を使う（where / when / why / which にしない）"
+  ],
+  "pitfalls": [
+   "that 以下に it や he などを足して欠落を埋めてしまう。",
+   "that を which / where / what などに置き換えてしまう。",
+   "It is only when ～ that の that 以下を倒置する。"
+  ],
+  "related": [
+   "TO-10",
+   "TO-05"
+  ]
+ },
+ {
+  "id": "TO-10",
+  "unit": "特殊構文",
+  "title": "疑問詞の強調構文（Wh＋is it that ～）",
+  "level": "標準",
+  "pattern": "疑問詞＋is[was]＋it＋that＋残り ／ 間接疑問：疑問詞＋it＋is[was]＋that ～",
+  "points": [
+   "強調構文の強調部分を疑問詞にして文頭に出した形。Who was it that ～? は「～したのはいったい誰か」。",
+   "that 以下の語順は平叙文。疑問詞が主語・目的語なら that 以下にその欠落があり、副詞（when / where / why / how）なら完全文。",
+   "文の一部（間接疑問）になると 疑問詞＋it＋was＋that の語順になる。"
+  ],
+  "examples": [
+   {
+    "en": "Where was it that you found this old coin?",
+    "ja": "この古い硬貨を見つけたのはいったいどこなの？"
+   },
+   {
+    "en": "I want to know who it was that called me.",
+    "ja": "私に電話してきたのがいったい誰だったのか知りたい。"
+   }
+  ],
+  "steps": [
+   "that 以下の欠落の有無で疑問詞の種類（名詞か副詞か）を決める",
+   "直接疑問なら Wh＋was it that、間接疑問なら Wh＋it was that",
+   "that 以下は平叙文の語順のまま"
+  ],
+  "pitfalls": [
+   "that 以下を did you find のように疑問文の語順にする。",
+   "間接疑問なのに was it の語順のままにする。"
+  ],
+  "related": [
+   "TO-09"
+  ]
+ }
+]

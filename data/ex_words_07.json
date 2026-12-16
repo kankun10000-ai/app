@@ -1,0 +1,4907 @@
+{
+ "abide|v": {
+  "ja": "従う・我慢する",
+  "note": "abide by〜＝(規則など)に従う",
+  "ex": {
+   "en": "Every member of the hiking club must ( ) by the safety rules on the mountain.",
+   "ans": "abide",
+   "ch": [
+    "abide",
+    "doze",
+    "flutter",
+    "glitter"
+   ],
+   "ja": "登山部の部員は全員、山では安全規則を守らなければならない。"
+  }
+ },
+ "acquaint|v": {
+  "ja": "熟知させる・知らせる",
+  "note": "be acquainted with〜＝〜をよく知っている",
+  "ex": {
+   "en": "The new teacher spent a week trying to ( ) herself with the students' names.",
+   "ans": "acquaint",
+   "ch": [
+    "acquaint",
+    "adjoin",
+    "cling",
+    "doze"
+   ],
+   "ja": "新任の先生は生徒の名前を覚えようと1週間を費やした。"
+  }
+ },
+ "adjoin|v": {
+  "ja": "隣接する",
+  "note": "形容詞 adjoining＝隣の",
+  "ex": {
+   "en": "The library is in a building that ( ) the town's main park.",
+   "ans": "adjoins",
+   "ch": [
+    "adjoins",
+    "aspires",
+    "dozes",
+    "starves"
+   ],
+   "ja": "図書館は町の中央公園に隣接する建物の中にある。"
+  }
+ },
+ "administer|v": {
+  "ja": "管理する・(薬を)投与する",
+  "note": "administration＝管理・行政",
+  "ex": {
+   "en": "A trained nurse ( ) the vaccine to each student in the gym.",
+   "ans": "administered",
+   "ch": [
+    "administered",
+    "aspired",
+    "boasted",
+    "starved"
+   ],
+   "ja": "訓練を受けた看護師が体育館で生徒一人ひとりにワクチンを接種した。"
+  }
+ },
+ "aggravate|v": {
+  "ja": "悪化させる",
+  "note": "同 worsen",
+  "ex": {
+   "en": "Scratching the mosquito bite will only ( ) the itching.",
+   "ans": "aggravate",
+   "ch": [
+    "aggravate",
+    "commemorate",
+    "cherish",
+    "comprehend"
+   ],
+   "ja": "蚊に刺されたところをかくと、かゆみが悪化するだけだ。"
+  }
+ },
+ "agitate|v": {
+  "ja": "扇動する・動揺させる",
+  "note": "agitated＝動揺した",
+  "ex": {
+   "en": "The news of the sudden exam ( ) many students in the class.",
+   "ans": "agitated",
+   "ch": [
+    "agitated",
+    "commemorated",
+    "cultivated",
+    "erected"
+   ],
+   "ja": "突然の試験の知らせはクラスの多くの生徒を動揺させた。"
+  }
+ },
+ "alienate|v": {
+  "ja": "疎遠にする",
+  "note": "alien＝異質な・外国人",
+  "ex": {
+   "en": "His rude jokes began to ( ) him from his old teammates.",
+   "ans": "alienate",
+   "ch": [
+    "alienate",
+    "furnish",
+    "excavate",
+    "illuminate"
+   ],
+   "ja": "彼の失礼な冗談のせいで、彼は昔のチームメイトから疎遠になり始めた。"
+  }
+ },
+ "allege|v": {
+  "ja": "(証拠なしに)主張する",
+  "note": "allegedly＝伝えられるところでは",
+  "ex": {
+   "en": "The newspaper ( ) that the mayor had used public money for a private trip.",
+   "ans": "alleged",
+   "ch": [
+    "alleged",
+    "erected",
+    "soaked",
+    "glittered"
+   ],
+   "ja": "新聞は市長が公金を私的な旅行に使ったと主張した。"
+  }
+ },
+ "amend|v": {
+  "ja": "修正する",
+  "note": "amendment＝修正(案)",
+  "ex": {
+   "en": "The student council voted to ( ) the school rule on phone use.",
+   "ans": "amend",
+   "ch": [
+    "amend",
+    "doze",
+    "starve",
+    "leap"
+   ],
+   "ja": "生徒会は携帯電話の使用に関する校則を修正することを投票で決めた。"
+  }
+ },
+ "ascertain|v": {
+  "ja": "確かめる",
+  "note": "同 find out, make sure",
+  "ex": {
+   "en": "Scientists are trying to ( ) the cause of the sudden fish deaths in the lake.",
+   "ans": "ascertain",
+   "ch": [
+    "ascertain",
+    "abide",
+    "adjoin",
+    "boast"
+   ],
+   "ja": "科学者たちは湖で魚が突然死んだ原因を突き止めようとしている。"
+  }
+ },
+ "aspire|v": {
+  "ja": "熱望する",
+  "note": "aspire to〜／aspiration＝熱望",
+  "ex": {
+   "en": "The small company ( ) to be the leader in solar energy.",
+   "ans": "aspires",
+   "ch": [
+    "aspires",
+    "adjoins",
+    "erects",
+    "furnishes"
+   ],
+   "ja": "その小さな会社は太陽エネルギーの分野で首位になることを目指している。"
+  }
+ },
+ "assault|v": {
+  "ja": "襲撃する・暴行する",
+  "note": "名詞も同形「暴行・襲撃」",
+  "ex": {
+   "en": "A man was arrested for ( ) a taxi driver late last night.",
+   "ans": "assaulting",
+   "ch": [
+    "assaulting",
+    "aspiring",
+    "dozing",
+    "glittering"
+   ],
+   "ja": "昨夜遅く、タクシー運転手に暴行したとして男が逮捕された。"
+  }
+ },
+ "augment|v": {
+  "ja": "増大させる",
+  "note": "同 increase",
+  "ex": {
+   "en": "She works part-time at a café to ( ) her small income.",
+   "ans": "augment",
+   "ch": [
+    "augment",
+    "adjoin",
+    "doze",
+    "starve"
+   ],
+   "ja": "彼女は少ない収入を増やすためにカフェでアルバイトをしている。"
+  }
+ },
+ "avert|v": {
+  "ja": "回避する・(目を)そらす",
+  "note": "avert one's eyes＝目をそらす",
+  "ex": {
+   "en": "Quick action by the pilot ( ) a serious accident at the airport.",
+   "ans": "averted",
+   "ch": [
+    "averted",
+    "aspired",
+    "dozed",
+    "glittered"
+   ],
+   "ja": "パイロットのすばやい行動が空港での重大事故を回避した。"
+  }
+ },
+ "betray|v": {
+  "ja": "裏切る・(秘密を)漏らす",
+  "note": "betrayal＝裏切り",
+  "ex": {
+   "en": "I trusted him completely, so I was shocked when he ( ) my secret to others.",
+   "ans": "betrayed",
+   "ch": [
+    "betrayed",
+    "dozed",
+    "starved",
+    "clung"
+   ],
+   "ja": "彼を完全に信頼していたので、彼が私の秘密を他人に漏らしたときはショックだった。"
+  }
+ },
+ "bind|v": {
+  "ja": "縛る・義務づける",
+  "note": "活用 bind-bound-bound",
+  "ex": {
+   "en": "The agreement ( ) both countries to reduce their carbon emissions.",
+   "ans": "binds",
+   "ch": [
+    "binds",
+    "boasts",
+    "dozes",
+    "gazes"
+   ],
+   "ja": "その協定は両国に二酸化炭素排出量の削減を義務づけている。"
+  }
+ },
+ "boast|v": {
+  "ja": "自慢する",
+  "note": "boast of/about〜",
+  "ex": {
+   "en": "My uncle always ( ) about the big fish he caught last summer.",
+   "ans": "boasts",
+   "ch": [
+    "boasts",
+    "dozes",
+    "adjoins",
+    "starves"
+   ],
+   "ja": "おじはいつも去年の夏に釣った大きな魚のことを自慢する。"
+  }
+ },
+ "boycott|v": {
+  "ja": "ボイコットする",
+  "note": "名詞も同形「不買運動」",
+  "ex": {
+   "en": "Many consumers decided to ( ) the company after the pollution scandal.",
+   "ans": "boycott",
+   "ch": [
+    "boycott",
+    "doze",
+    "cling",
+    "aspire"
+   ],
+   "ja": "多くの消費者が汚染の不祥事の後、その会社の不買運動をすることにした。"
+  }
+ },
+ "breach|v": {
+  "ja": "(約束・法を)破る",
+  "note": "名詞「違反・破れ目」",
+  "ex": {
+   "en": "The company was fined for ( ) its contract with the city.",
+   "ans": "breaching",
+   "ch": [
+    "breaching",
+    "dozing",
+    "starving",
+    "aspiring"
+   ],
+   "ja": "その会社は市との契約に違反したとして罰金を科された。"
+  }
+ },
+ "bypass|v": {
+  "ja": "迂回する・回避する",
+  "note": "名詞「バイパス道路」",
+  "ex": {
+   "en": "To avoid the heavy traffic, we ( ) the city center and took the river road.",
+   "ans": "bypassed",
+   "ch": [
+    "bypassed",
+    "boasted",
+    "dozed",
+    "starved"
+   ],
+   "ja": "渋滞を避けるため、私たちは市の中心部を迂回して川沿いの道を通った。"
+  }
+ },
+ "capitalize|v": {
+  "ja": "利用する・資本化する",
+  "note": "capitalize on〜＝〜を利用する",
+  "ex": {
+   "en": "The small shop ( ) on the town festival by selling cold drinks.",
+   "ans": "capitalized",
+   "ch": [
+    "capitalized",
+    "dozed",
+    "starved",
+    "aspired"
+   ],
+   "ja": "その小さな店は冷たい飲み物を売って町の祭りをうまく利用した。"
+  }
+ },
+ "cater|v": {
+  "ja": "要求に応える・料理を提供",
+  "note": "cater to/for〜",
+  "ex": {
+   "en": "This summer camp ( ) to children who love science and nature.",
+   "ans": "caters",
+   "ch": [
+    "caters",
+    "adjoins",
+    "boasts",
+    "starves"
+   ],
+   "ja": "このサマーキャンプは科学と自然が大好きな子どもたちに向けたものだ。"
+  }
+ },
+ "cherish|v": {
+  "ja": "大事にする",
+  "note": "同 treasure",
+  "ex": {
+   "en": "Our town ( ) its clean river and works hard to protect it.",
+   "ans": "cherishes",
+   "ch": [
+    "cherishes",
+    "dozes",
+    "starves",
+    "dilutes"
+   ],
+   "ja": "私たちの町はきれいな川を大切にしていて、それを守るために懸命に努力している。"
+  }
+ },
+ "cling|v": {
+  "ja": "しがみつく・固執する",
+  "note": "cling to〜／活用 cling-clung-clung",
+  "ex": {
+   "en": "Even after the evidence was shown, he ( ) to his old belief.",
+   "ans": "clung",
+   "ch": [
+    "clung",
+    "dozed",
+    "erected",
+    "soaked"
+   ],
+   "ja": "証拠を示された後でも、彼は古い考えに固執した。"
+  }
+ },
+ "coerce|v": {
+  "ja": "強要する",
+  "note": "coerce A into doing",
+  "ex": {
+   "en": "No one should be ( ) into signing a contract they do not understand.",
+   "ans": "coerced",
+   "ch": [
+    "coerced",
+    "cherished",
+    "adjoined",
+    "soaked"
+   ],
+   "ja": "理解していない契約に署名するよう強要されるべき人はいない。"
+  }
+ },
+ "commemorate|v": {
+  "ja": "記念する・祝う",
+  "note": "commemoration＝記念",
+  "ex": {
+   "en": "A statue was built to ( ) the scientist who was born in this village.",
+   "ans": "commemorate",
+   "ch": [
+    "commemorate",
+    "aggravate",
+    "alienate",
+    "excavate"
+   ],
+   "ja": "この村で生まれた科学者を記念して像が建てられた。"
+  }
+ },
+ "comprehend|v": {
+  "ja": "理解する",
+  "note": "comprehension＝理解(力)",
+  "ex": {
+   "en": "Young children cannot fully ( ) the value of money.",
+   "ans": "comprehend",
+   "ch": [
+    "comprehend",
+    "commemorate",
+    "adjoin",
+    "doze"
+   ],
+   "ja": "幼い子どもはお金の価値を十分に理解できない。"
+  }
+ },
+ "concede|v": {
+  "ja": "(しぶしぶ)認める・譲る",
+  "note": "concession＝譲歩",
+  "ex": {
+   "en": "Our team ( ) two goals in the first ten minutes of the match.",
+   "ans": "conceded",
+   "ch": [
+    "conceded",
+    "dozed",
+    "adjoined",
+    "starved"
+   ],
+   "ja": "私たちのチームは試合開始10分で2点を失った。"
+  }
+ },
+ "conceive|v": {
+  "ja": "思いつく・想像する",
+  "note": "conceive of〜＝〜を想像する／concept",
+  "ex": {
+   "en": "The idea for the cleaning robot was first ( ) by a high school student.",
+   "ans": "conceived",
+   "ch": [
+    "conceived",
+    "adjoined",
+    "dozed",
+    "starved"
+   ],
+   "ja": "その掃除ロボットのアイデアは、最初はある高校生が思いついたものだった。"
+  }
+ },
+ "concur|v": {
+  "ja": "一致する・同意する",
+  "note": "concur with 人",
+  "ex": {
+   "en": "All three judges ( ) that the young dancer deserved first prize.",
+   "ans": "concurred",
+   "ch": [
+    "concurred",
+    "dozed",
+    "adjoined",
+    "starved"
+   ],
+   "ja": "3人の審査員全員が、その若いダンサーが1位にふさわしいという点で一致した。"
+  }
+ },
+ "confine|v": {
+  "ja": "制限する・閉じ込める",
+  "note": "be confined to〜",
+  "ex": {
+   "en": "Please ( ) your speech to five minutes so that everyone has a turn.",
+   "ans": "confine",
+   "ch": [
+    "confine",
+    "cherish",
+    "soak",
+    "erect"
+   ],
+   "ja": "全員に順番が回るよう、スピーチは5分以内にしてください。"
+  }
+ },
+ "confiscate|v": {
+  "ja": "没収する",
+  "note": "confiscation＝没収",
+  "ex": {
+   "en": "The teacher ( ) the student's phone because it rang during the test.",
+   "ans": "confiscated",
+   "ch": [
+    "confiscated",
+    "commemorated",
+    "cultivated",
+    "erected"
+   ],
+   "ja": "テスト中に鳴ったので、先生はその生徒の携帯電話を没収した。"
+  }
+ },
+ "conform|v": {
+  "ja": "従う・一致する",
+  "note": "conform to〜／conformity",
+  "ex": {
+   "en": "New buildings in the old town must ( ) to strict rules about height and color.",
+   "ans": "conform",
+   "ch": [
+    "conform",
+    "doze",
+    "starve",
+    "leap"
+   ],
+   "ja": "旧市街の新しい建物は高さと色に関する厳しい規則に従わなければならない。"
+  }
+ },
+ "consent|v": {
+  "ja": "同意する",
+  "note": "consent to〜／名詞も同形",
+  "ex": {
+   "en": "Patients must ( ) to the operation before doctors can begin.",
+   "ans": "consent",
+   "ch": [
+    "consent",
+    "doze",
+    "glitter",
+    "starve"
+   ],
+   "ja": "医師が始める前に、患者は手術に同意しなければならない。"
+  }
+ },
+ "consolidate|v": {
+  "ja": "強化する・統合する",
+  "note": "consolidation＝統合",
+  "ex": {
+   "en": "The two small banks were ( ) into one large bank last year.",
+   "ans": "consolidated",
+   "ch": [
+    "consolidated",
+    "commemorated",
+    "cultivated",
+    "illuminated"
+   ],
+   "ja": "2つの小さな銀行は昨年、1つの大きな銀行に統合された。"
+  }
+ },
+ "constrain|v": {
+  "ja": "制約する・強いる",
+  "note": "constraint＝制約",
+  "ex": {
+   "en": "A lack of money ( ) the city's plans to build a new library.",
+   "ans": "constrained",
+   "ch": [
+    "constrained",
+    "cherished",
+    "boasted",
+    "soaked"
+   ],
+   "ja": "資金不足が新しい図書館を建てるという市の計画を制約した。"
+  }
+ },
+ "contend|v": {
+  "ja": "争う・主張する",
+  "note": "contend with〜＝〜と戦う",
+  "ex": {
+   "en": "Farmers in this area have to ( ) with very dry summers.",
+   "ans": "contend",
+   "ch": [
+    "contend",
+    "adjoin",
+    "aspire",
+    "doze"
+   ],
+   "ja": "この地域の農家はとても乾燥した夏と闘わなければならない。"
+  }
+ },
+ "contrive|v": {
+  "ja": "考案する・なんとか〜する",
+  "note": "contrive to do＝なんとか〜する",
+  "ex": {
+   "en": "The engineers ( ) a simple device for collecting rainwater.",
+   "ans": "contrived",
+   "ch": [
+    "contrived",
+    "adjoined",
+    "dozed",
+    "starved"
+   ],
+   "ja": "技術者たちは雨水を集める簡単な装置を考案した。"
+  }
+ },
+ "correspond|v": {
+  "ja": "一致する・文通する",
+  "note": "correspond with/to〜",
+  "ex": {
+   "en": "Your answer does not ( ) with the information in the passage.",
+   "ans": "correspond",
+   "ch": [
+    "correspond",
+    "doze",
+    "aspire",
+    "starve"
+   ],
+   "ja": "あなたの答えは本文の情報と一致していない。"
+  }
+ },
+ "corroborate|v": {
+  "ja": "裏付ける",
+  "note": "同 confirm",
+  "ex": {
+   "en": "New evidence ( ) the witness's story about the robbery.",
+   "ans": "corroborated",
+   "ch": [
+    "corroborated",
+    "commemorated",
+    "cultivated",
+    "excavated"
+   ],
+   "ja": "新しい証拠が強盗についての目撃者の話を裏付けた。"
+  }
+ },
+ "culminate|v": {
+  "ja": "最高潮に達する",
+  "note": "culminate in〜＝ついに〜となる",
+  "ex": {
+   "en": "Months of practice ( ) in the band's first concert at the city hall.",
+   "ans": "culminated",
+   "ch": [
+    "culminated",
+    "dozed",
+    "adjoined",
+    "starved"
+   ],
+   "ja": "何か月もの練習は、市民会館でのバンド初のコンサートで最高潮に達した。"
+  }
+ },
+ "cultivate|v": {
+  "ja": "耕す・栽培する・養う",
+  "note": "cultivation＝耕作・育成",
+  "ex": {
+   "en": "The villagers ( ) rice and vegetables on the hillside.",
+   "ans": "cultivate",
+   "ch": [
+    "cultivate",
+    "commemorate",
+    "alienate",
+    "aggravate"
+   ],
+   "ja": "村人たちは丘の斜面で米と野菜を栽培している。"
+  }
+ },
+ "debunk|v": {
+  "ja": "誤りを暴く",
+  "note": "同 expose",
+  "ex": {
+   "en": "The science teacher ( ) the myth that we use only ten percent of our brains.",
+   "ans": "debunked",
+   "ch": [
+    "debunked",
+    "cherished",
+    "dozed",
+    "adjoined"
+   ],
+   "ja": "理科の先生は、人は脳の10%しか使っていないという俗説の誤りを暴いた。"
+  }
+ },
+ "decipher|v": {
+  "ja": "解読する",
+  "note": "同 decode",
+  "ex": {
+   "en": "Historians spent years trying to ( ) the ancient writing on the stone.",
+   "ans": "decipher",
+   "ch": [
+    "decipher",
+    "cherish",
+    "adjoin",
+    "starve"
+   ],
+   "ja": "歴史家たちは石に刻まれた古代の文字を解読しようと何年も費やした。"
+  }
+ },
+ "defer|v": {
+  "ja": "延期する・(〜に)従う",
+  "note": "defer to〜＝〜に従う",
+  "ex": {
+   "en": "The meeting was ( ) until next week because the manager was sick.",
+   "ans": "deferred",
+   "ch": [
+    "deferred",
+    "dozed",
+    "clung",
+    "starved"
+   ],
+   "ja": "部長が病気だったので、会議は来週まで延期された。"
+  }
+ },
+ "defy|v": {
+  "ja": "反抗する・拒む",
+  "note": "defy description＝筆舌に尽くしがたい",
+  "ex": {
+   "en": "The beauty of the sunrise from the mountaintop ( ) description.",
+   "ans": "defied",
+   "ch": [
+    "defied",
+    "adjoined",
+    "dozed",
+    "starved"
+   ],
+   "ja": "山頂からの日の出の美しさは言葉では言い表せなかった。"
+  }
+ },
+ "degrade|v": {
+  "ja": "品位を下げる・劣化させる",
+  "note": "degradation＝低下・劣化",
+  "ex": {
+   "en": "Air pollution has ( ) the quality of the soil in this region.",
+   "ans": "degraded",
+   "ch": [
+    "degraded",
+    "commemorated",
+    "cherished",
+    "acquainted"
+   ],
+   "ja": "大気汚染がこの地域の土壌の質を低下させた。"
+  }
+ },
+ "delegate|v": {
+  "ja": "委任する",
+  "note": "名詞「代表(者)」",
+  "ex": {
+   "en": "A good leader knows how to ( ) tasks to other members of the team.",
+   "ans": "delegate",
+   "ch": [
+    "delegate",
+    "doze",
+    "starve",
+    "aspire"
+   ],
+   "ja": "よいリーダーはチームの他のメンバーに仕事を任せる方法を知っている。"
+  }
+ },
+ "denounce|v": {
+  "ja": "(公然と)非難する",
+  "note": "同 condemn",
+  "ex": {
+   "en": "World leaders strongly ( ) the attack on the peaceful protesters.",
+   "ans": "denounced",
+   "ch": [
+    "denounced",
+    "cherished",
+    "cultivated",
+    "commemorated"
+   ],
+   "ja": "世界の指導者たちは平和的な抗議者への攻撃を強く非難した。"
+  }
+ },
+ "deploy|v": {
+  "ja": "配備する・活用する",
+  "note": "deployment＝配備",
+  "ex": {
+   "en": "The government ( ) soldiers to help people after the earthquake.",
+   "ans": "deployed",
+   "ch": [
+    "deployed",
+    "dozed",
+    "starved",
+    "adjoined"
+   ],
+   "ja": "政府は地震の後、人々を助けるために兵士を派遣した。"
+  }
+ },
+ "deport|v": {
+  "ja": "国外追放する",
+  "note": "deportation＝国外追放",
+  "ex": {
+   "en": "The man was ( ) to his home country because his visa had expired.",
+   "ans": "deported",
+   "ch": [
+    "deported",
+    "cherished",
+    "cultivated",
+    "deciphered"
+   ],
+   "ja": "ビザの期限が切れていたため、その男は母国へ強制送還された。"
+  }
+ },
+ "descend|v": {
+  "ja": "下る・降りる",
+  "note": "descendant＝子孫",
+  "ex": {
+   "en": "The plane began to ( ) as it approached the airport.",
+   "ans": "descend",
+   "ch": [
+    "descend",
+    "doze",
+    "boast",
+    "starve"
+   ],
+   "ja": "空港に近づくにつれ、飛行機は降下し始めた。"
+  }
+ },
+ "detain|v": {
+  "ja": "拘留する・引き止める",
+  "note": "detention＝拘留・居残り",
+  "ex": {
+   "en": "The police ( ) two suspects for questioning at the station.",
+   "ans": "detained",
+   "ch": [
+    "detained",
+    "cherished",
+    "cultivated",
+    "deciphered"
+   ],
+   "ja": "警察は取り調べのため2人の容疑者を署に拘留した。"
+  }
+ },
+ "dilute|v": {
+  "ja": "薄める",
+  "note": "形容詞も同形「薄めた」",
+  "ex": {
+   "en": "This juice is too sweet, so you should ( ) it with some cold water.",
+   "ans": "dilute",
+   "ch": [
+    "dilute",
+    "decipher",
+    "descend",
+    "defy"
+   ],
+   "ja": "このジュースは甘すぎるので、冷たい水で薄めるといい。"
+  }
+ },
+ "discard|v": {
+  "ja": "捨てる",
+  "note": "同 throw away",
+  "ex": {
+   "en": "Please ( ) used batteries in the special box near the entrance.",
+   "ans": "discard",
+   "ch": [
+    "discard",
+    "descend",
+    "defy",
+    "aspire"
+   ],
+   "ja": "使用済みの電池は入口近くの専用の箱に捨ててください。"
+  }
+ },
+ "discharge|v": {
+  "ja": "放出する・退院させる",
+  "note": "名詞「放出・退院」",
+  "ex": {
+   "en": "The hospital ( ) my grandfather after a week of treatment.",
+   "ans": "discharged",
+   "ch": [
+    "discharged",
+    "descended",
+    "cherished",
+    "aspired"
+   ],
+   "ja": "1週間の治療の後、病院は祖父を退院させた。"
+  }
+ },
+ "disguise|v": {
+  "ja": "変装させる・偽る",
+  "note": "disguise oneself as〜",
+  "ex": {
+   "en": "She tried to ( ) her disappointment with a big smile.",
+   "ans": "disguise",
+   "ch": [
+    "disguise",
+    "descend",
+    "defer",
+    "concur"
+   ],
+   "ja": "彼女は満面の笑みで落胆を隠そうとした。"
+  }
+ },
+ "disorient|v": {
+  "ja": "方向感覚を失わせる",
+  "note": "disoriented＝混乱した",
+  "ex": {
+   "en": "The thick fog completely ( ) the hikers on the mountain trail.",
+   "ans": "disoriented",
+   "ch": [
+    "disoriented",
+    "deferred",
+    "concurred",
+    "aspired"
+   ],
+   "ja": "濃い霧で山道のハイカーたちは完全に方向感覚を失った。"
+  }
+ },
+ "dispel|v": {
+  "ja": "(不安などを)払いのける",
+  "note": "同 drive away",
+  "ex": {
+   "en": "The doctor's kind words helped ( ) the patient's fears about the operation.",
+   "ans": "dispel",
+   "ch": [
+    "dispel",
+    "descend",
+    "aspire",
+    "concur"
+   ],
+   "ja": "医師の優しい言葉は手術に対する患者の不安を払いのけるのに役立った。"
+  }
+ },
+ "dispose|v": {
+  "ja": "処分する・配置する",
+  "note": "dispose of〜＝〜を処分する",
+  "ex": {
+   "en": "How should we ( ) of old computers safely?",
+   "ans": "dispose",
+   "ch": [
+    "dispose",
+    "descend",
+    "concur",
+    "aspire"
+   ],
+   "ja": "古いパソコンはどうやって安全に処分すべきだろうか。"
+  }
+ },
+ "disregard|v": {
+  "ja": "無視する",
+  "note": "同 ignore",
+  "ex": {
+   "en": "The driver ( ) the red light and caused an accident.",
+   "ans": "disregarded",
+   "ch": [
+    "disregarded",
+    "deciphered",
+    "commemorated",
+    "cultivated"
+   ],
+   "ja": "その運転手は赤信号を無視して事故を起こした。"
+  }
+ },
+ "disseminate|v": {
+  "ja": "広める",
+  "note": "同 spread",
+  "ex": {
+   "en": "The internet allows us to ( ) information around the world in seconds.",
+   "ans": "disseminate",
+   "ch": [
+    "disseminate",
+    "degrade",
+    "descend",
+    "defer"
+   ],
+   "ja": "インターネットのおかげで私たちは数秒で世界中に情報を広められる。"
+  }
+ },
+ "distress|v": {
+  "ja": "悩ませる・苦しめる",
+  "note": "名詞「苦悩・遭難」",
+  "ex": {
+   "en": "The pictures of the starving animals deeply ( ) the young viewers.",
+   "ans": "distressed",
+   "ch": [
+    "distressed",
+    "deciphered",
+    "descended",
+    "deferred"
+   ],
+   "ja": "飢えた動物たちの写真は若い視聴者たちを深く悩ませた。"
+  }
+ },
+ "doze|v": {
+  "ja": "うたた寝する",
+  "note": "doze off＝居眠りする",
+  "ex": {
+   "en": "Several students ( ) during the long, boring film in the hot gym.",
+   "ans": "dozed",
+   "ch": [
+    "dozed",
+    "erected",
+    "adjoined",
+    "diluted"
+   ],
+   "ja": "暑い体育館での長くて退屈な映画の間、何人かの生徒がうとうとした。"
+  }
+ },
+ "dwell|v": {
+  "ja": "住む・くよくよ考える",
+  "note": "dwell on〜＝〜をくよくよ考える",
+  "ex": {
+   "en": "Many rare birds ( ) in the forests of this island.",
+   "ans": "dwell",
+   "ch": [
+    "dwell",
+    "adjoin",
+    "boast",
+    "dilute"
+   ],
+   "ja": "この島の森には多くの珍しい鳥が住んでいる。"
+  }
+ },
+ "enclose|v": {
+  "ja": "囲む・同封する",
+  "note": "enclosure＝囲い・同封物",
+  "ex": {
+   "en": "A tall stone wall ( ) the garden of the old temple.",
+   "ans": "encloses",
+   "ch": [
+    "encloses",
+    "descends",
+    "dozes",
+    "aspires"
+   ],
+   "ja": "高い石の塀が古い寺の庭を囲んでいる。"
+  }
+ },
+ "envision|v": {
+  "ja": "心に描く",
+  "note": "同 envisage, imagine",
+  "ex": {
+   "en": "The architect ( ) a park where children and elderly people could play together.",
+   "ans": "envisioned",
+   "ch": [
+    "envisioned",
+    "dozed",
+    "descended",
+    "deferred"
+   ],
+   "ja": "建築家は子どもとお年寄りが一緒に遊べる公園を思い描いた。"
+  }
+ },
+ "erect|v": {
+  "ja": "建てる・直立させる",
+  "note": "形容詞「直立した」",
+  "ex": {
+   "en": "The town ( ) a monument in memory of the flood victims.",
+   "ans": "erected",
+   "ch": [
+    "erected",
+    "dozed",
+    "deferred",
+    "starved"
+   ],
+   "ja": "町は洪水の犠牲者をしのんで記念碑を建てた。"
+  }
+ },
+ "esteem|v": {
+  "ja": "尊重する・〜と考える",
+  "note": "esteem O C＝OをCと考える",
+  "ex": {
+   "en": "I ( ) it a great honor to be invited to your wedding.",
+   "ans": "esteem",
+   "ch": [
+    "esteem",
+    "descend",
+    "doze",
+    "starve"
+   ],
+   "ja": "あなたの結婚式に招待されたことをたいへん光栄に思います。"
+  }
+ },
+ "evade|v": {
+  "ja": "逃れる・回避する",
+  "note": "evasion＝回避",
+  "ex": {
+   "en": "The politician tried to ( ) the reporter's difficult question.",
+   "ans": "evade",
+   "ch": [
+    "evade",
+    "descend",
+    "doze",
+    "aspire"
+   ],
+   "ja": "その政治家は記者の難しい質問をかわそうとした。"
+  }
+ },
+ "evict|v": {
+  "ja": "立ち退かせる",
+  "note": "eviction＝立ち退き",
+  "ex": {
+   "en": "The landlord ( ) the family because they had not paid rent for months.",
+   "ans": "evicted",
+   "ch": [
+    "evicted",
+    "descended",
+    "dozed",
+    "aspired"
+   ],
+   "ja": "家主は何か月も家賃を払っていなかったその家族を立ち退かせた。"
+  }
+ },
+ "evoke|v": {
+  "ja": "呼び起こす",
+  "note": "同 call up",
+  "ex": {
+   "en": "The film's ending ( ) strong feelings of sadness among the audience.",
+   "ans": "evoked",
+   "ch": [
+    "evoked",
+    "dozed",
+    "descended",
+    "aspired"
+   ],
+   "ja": "その映画の結末は観客に強い悲しみを呼び起こした。"
+  }
+ },
+ "excavate|v": {
+  "ja": "発掘する",
+  "note": "excavation＝発掘",
+  "ex": {
+   "en": "Archaeologists ( ) an ancient village near the river last year.",
+   "ans": "excavated",
+   "ch": [
+    "excavated",
+    "dozed",
+    "aspired",
+    "concurred"
+   ],
+   "ja": "考古学者たちは昨年、川の近くで古代の村を発掘した。"
+  }
+ },
+ "excel|v": {
+  "ja": "秀でている",
+  "note": "excel in/at〜／excellent",
+  "ex": {
+   "en": "The small company ( ) at making high-quality kitchen knives.",
+   "ans": "excelled",
+   "ch": [
+    "excelled",
+    "dozed",
+    "adjoined",
+    "starved"
+   ],
+   "ja": "その小さな会社は高品質な包丁作りに秀でていた。"
+  }
+ },
+ "exempt|v": {
+  "ja": "免除する",
+  "note": "be exempt from〜",
+  "ex": {
+   "en": "Students with a doctor's note are ( ) from the swimming class.",
+   "ans": "exempted",
+   "ch": [
+    "exempted",
+    "dozed",
+    "descended",
+    "aspired"
+   ],
+   "ja": "医師の診断書がある生徒は水泳の授業を免除される。"
+  }
+ },
+ "exert|v": {
+  "ja": "(力を)用いる・及ぼす",
+  "note": "exert oneself＝努力する",
+  "ex": {
+   "en": "You will have to ( ) yourself if you want to pass the entrance exam.",
+   "ans": "exert",
+   "ch": [
+    "exert",
+    "descend",
+    "doze",
+    "aspire"
+   ],
+   "ja": "入試に合格したいなら、努力しなければならない。"
+  }
+ },
+ "expel|v": {
+  "ja": "追い出す・排出する",
+  "note": "expulsion＝追放",
+  "ex": {
+   "en": "When you breathe out, your lungs ( ) carbon dioxide from your body.",
+   "ans": "expel",
+   "ch": [
+    "expel",
+    "descend",
+    "doze",
+    "aspire"
+   ],
+   "ja": "息を吐くとき、肺は体から二酸化炭素を排出する。"
+  }
+ },
+ "fling|v": {
+  "ja": "投げつける",
+  "note": "活用 fling-flung-flung",
+  "ex": {
+   "en": "The children ( ) snowballs at each other in the schoolyard.",
+   "ans": "flung",
+   "ch": [
+    "flung",
+    "dozed",
+    "clung",
+    "descended"
+   ],
+   "ja": "子どもたちは校庭で雪玉を投げ合った。"
+  }
+ },
+ "flutter|v": {
+  "ja": "はためく・羽ばたく",
+  "note": "名詞「はためき」",
+  "ex": {
+   "en": "Colorful flags ( ) in the wind above the stadium.",
+   "ans": "fluttered",
+   "ch": [
+    "fluttered",
+    "dozed",
+    "starved",
+    "boasted"
+   ],
+   "ja": "競技場の上で色とりどりの旗が風にはためいた。"
+  }
+ },
+ "foresee|v": {
+  "ja": "予見する",
+  "note": "foreseeable＝予測できる",
+  "ex": {
+   "en": "Experts ( ) a shortage of nurses in rural areas within ten years.",
+   "ans": "foresee",
+   "ch": [
+    "foresee",
+    "doze",
+    "descend",
+    "starve"
+   ],
+   "ja": "専門家たちは10年以内に地方で看護師不足が起こると予見している。"
+  }
+ },
+ "foretell|v": {
+  "ja": "予言する・前兆となる",
+  "note": "同 predict",
+  "ex": {
+   "en": "Dark clouds over the hills often ( ) a storm in this valley.",
+   "ans": "foretell",
+   "ch": [
+    "foretell",
+    "descend",
+    "doze",
+    "adjoin"
+   ],
+   "ja": "この谷では、丘の上の黒い雲がしばしば嵐の前触れとなる。"
+  }
+ },
+ "furnish|v": {
+  "ja": "備え付ける・提供する",
+  "note": "furnish A with B＝AにBを提供する",
+  "ex": {
+   "en": "The hotel ( ) every guest with a free map of the old town.",
+   "ans": "furnishes",
+   "ch": [
+    "furnishes",
+    "dozes",
+    "descends",
+    "starves"
+   ],
+   "ja": "そのホテルは宿泊客全員に旧市街の無料地図を提供している。"
+  }
+ },
+ "garner|v": {
+  "ja": "集める・獲得する",
+  "note": "同 gather, win",
+  "ex": {
+   "en": "Her short film ( ) praise from critics at the festival.",
+   "ans": "garnered",
+   "ch": [
+    "garnered",
+    "dozed",
+    "descended",
+    "starved"
+   ],
+   "ja": "彼女の短編映画は映画祭で批評家たちの称賛を集めた。"
+  }
+ },
+ "gaze|v": {
+  "ja": "じっと見つめる",
+  "note": "gaze at〜",
+  "ex": {
+   "en": "The puppy ( ) up at me, waiting for a piece of my sandwich.",
+   "ans": "gazed",
+   "ch": [
+    "gazed",
+    "boasted",
+    "starved",
+    "adjoined"
+   ],
+   "ja": "子犬はサンドイッチを一切れもらえるのを待って、私をじっと見上げた。"
+  }
+ },
+ "glitter|v": {
+  "ja": "ぴかぴか光る",
+  "note": "同 sparkle",
+  "ex": {
+   "en": "The lake ( ) in the morning sun like a mirror.",
+   "ans": "glittered",
+   "ch": [
+    "glittered",
+    "dozed",
+    "boasted",
+    "starved"
+   ],
+   "ja": "湖は朝日を受けて鏡のようにきらきら輝いた。"
+  }
+ },
+ "grasp|v": {
+  "ja": "つかむ・理解する",
+  "note": "名詞「把握・理解」",
+  "ex": {
+   "en": "The little girl ( ) her father's hand tightly in the crowd.",
+   "ans": "grasped",
+   "ch": [
+    "grasped",
+    "dozed",
+    "adjoined",
+    "starved"
+   ],
+   "ja": "小さな女の子は人混みの中で父親の手をしっかり握った。"
+  }
+ },
+ "hoard|v": {
+  "ja": "買いだめする・蓄える",
+  "note": "名詞「蓄え」",
+  "ex": {
+   "en": "Before the typhoon, some people ( ) bottled water and instant noodles.",
+   "ans": "hoarded",
+   "ch": [
+    "hoarded",
+    "dozed",
+    "starved",
+    "adjoined"
+   ],
+   "ja": "台風の前に、ペットボトルの水やインスタント麺を買いだめする人もいた。"
+  }
+ },
+ "illuminate|v": {
+  "ja": "照らす・解明する",
+  "note": "illumination＝照明",
+  "ex": {
+   "en": "This new book ( ) the daily life of ordinary people in ancient Rome.",
+   "ans": "illuminates",
+   "ch": [
+    "illuminates",
+    "alienates",
+    "dozes",
+    "starves"
+   ],
+   "ja": "この新しい本は古代ローマの一般の人々の日常生活を明らかにしている。"
+  }
+ },
+ "immerse|v": {
+  "ja": "浸す・没頭させる",
+  "note": "be immersed in〜＝〜に没頭する",
+  "ex": {
+   "en": "He was so ( ) in his novel that he missed his train stop.",
+   "ans": "immersed",
+   "ch": [
+    "immersed",
+    "adjoined",
+    "starved",
+    "dozed"
+   ],
+   "ja": "彼は小説に没頭しすぎて、降りる駅を乗り過ごした。"
+  }
+ },
+ "imprison|v": {
+  "ja": "投獄する",
+  "note": "imprisonment＝投獄",
+  "ex": {
+   "en": "The writer was ( ) for criticizing the government.",
+   "ans": "imprisoned",
+   "ch": [
+    "imprisoned",
+    "dozed",
+    "descended",
+    "aspired"
+   ],
+   "ja": "その作家は政府を批判したために投獄された。"
+  }
+ },
+ "incline|v": {
+  "ja": "〜したい気にさせる・傾ける",
+  "note": "be inclined to do＝〜したい気がする",
+  "ex": {
+   "en": "The news of the cheap tickets ( ) me to travel to Okinawa this winter.",
+   "ans": "inclined",
+   "ch": [
+    "inclined",
+    "dozed",
+    "adjoined",
+    "starved"
+   ],
+   "ja": "格安チケットの知らせで、この冬は沖縄へ旅行したい気になった。"
+  }
+ },
+ "indulge|v": {
+  "ja": "ふける・甘やかす",
+  "note": "indulge in〜＝〜にふける",
+  "ex": {
+   "en": "On weekends, I ( ) in a big bowl of ice cream.",
+   "ans": "indulge",
+   "ch": [
+    "indulge",
+    "adjoin",
+    "doze",
+    "starve"
+   ],
+   "ja": "週末には、大きな器のアイスクリームを思う存分楽しむ。"
+  }
+ },
+ "inflate|v": {
+  "ja": "膨らませる",
+  "note": "inflation＝インフレ",
+  "ex": {
+   "en": "We used a pump to ( ) the balloons for the party.",
+   "ans": "inflate",
+   "ch": [
+    "inflate",
+    "dilute",
+    "descend",
+    "defy"
+   ],
+   "ja": "私たちはパーティー用の風船を膨らませるのにポンプを使った。"
+  }
+ },
+ "inflict|v": {
+  "ja": "(損害などを)与える",
+  "note": "inflict A on B",
+  "ex": {
+   "en": "The typhoon ( ) heavy damage on the rice fields.",
+   "ans": "inflicted",
+   "ch": [
+    "inflicted",
+    "deferred",
+    "descended",
+    "dozed"
+   ],
+   "ja": "台風は田んぼに大きな被害を与えた。"
+  }
+ },
+ "infringe|v": {
+  "ja": "侵害する",
+  "note": "infringe on〜／infringement",
+  "ex": {
+   "en": "Copying the songs without permission ( ) on the artist's rights.",
+   "ans": "infringes",
+   "ch": [
+    "infringes",
+    "dozes",
+    "descends",
+    "aspires"
+   ],
+   "ja": "許可なく曲をコピーすることはアーティストの権利を侵害する。"
+  }
+ },
+ "insert|v": {
+  "ja": "挿入する",
+  "note": "insertion＝挿入",
+  "ex": {
+   "en": "You can ( ) photos and charts into your presentation slides.",
+   "ans": "insert",
+   "ch": [
+    "insert",
+    "descend",
+    "doze",
+    "aspire"
+   ],
+   "ja": "プレゼンのスライドに写真やグラフを挿入できる。"
+  }
+ },
+ "interfere|v": {
+  "ja": "干渉する・妨げる",
+  "note": "interfere in/with〜",
+  "ex": {
+   "en": "Please don't ( ) in my private affairs; I can solve this myself.",
+   "ans": "interfere",
+   "ch": [
+    "interfere",
+    "doze",
+    "descend",
+    "aspire"
+   ],
+   "ja": "私の個人的なことに干渉しないで。自分で解決できるから。"
+  }
+ },
+ "intervene|v": {
+  "ja": "介入する・仲裁する",
+  "note": "intervention＝介入",
+  "ex": {
+   "en": "The teacher had to ( ) when the two boys started fighting.",
+   "ans": "intervene",
+   "ch": [
+    "intervene",
+    "descend",
+    "boast",
+    "starve"
+   ],
+   "ja": "2人の男の子がけんかを始めたので、先生が仲裁に入らなければならなかった。"
+  }
+ },
+ "inundate|v": {
+  "ja": "殺到させる・水浸しにする",
+  "note": "be inundated with〜",
+  "ex": {
+   "en": "After the TV show, the shop was ( ) with orders.",
+   "ans": "inundated",
+   "ch": [
+    "inundated",
+    "descended",
+    "aspired",
+    "dozed"
+   ],
+   "ja": "テレビ番組の後、その店には注文が殺到した。"
+  }
+ },
+ "irritate|v": {
+  "ja": "いらいらさせる",
+  "note": "irritating＝いらいらさせる",
+  "ex": {
+   "en": "The constant noise from the construction site ( ) everyone in the office.",
+   "ans": "irritated",
+   "ch": [
+    "irritated",
+    "descended",
+    "dozed",
+    "aspired"
+   ],
+   "ja": "工事現場からの絶え間ない騒音が事務所の全員をいらいらさせた。"
+  }
+ },
+ "lament|v": {
+  "ja": "嘆き悲しむ",
+  "note": "同 mourn",
+  "ex": {
+   "en": "Local people ( ) the loss of the old forest to new housing.",
+   "ans": "lamented",
+   "ch": [
+    "lamented",
+    "dozed",
+    "descended",
+    "aspired"
+   ],
+   "ja": "地元の人々は古い森が新しい住宅地に変わったことを嘆いた。"
+  }
+ },
+ "leak|v": {
+  "ja": "漏れる・漏らす",
+  "note": "leakage＝漏れ",
+  "ex": {
+   "en": "Someone ( ) the test questions to students before the exam.",
+   "ans": "leaked",
+   "ch": [
+    "leaked",
+    "boasted",
+    "starved",
+    "aspired"
+   ],
+   "ja": "誰かが試験の前に問題を生徒に漏らした。"
+  }
+ },
+ "linger|v": {
+  "ja": "長引く・ぐずぐずする",
+  "note": "同 remain",
+  "ex": {
+   "en": "The smell of curry ( ) in the kitchen long after dinner.",
+   "ans": "lingered",
+   "ch": [
+    "lingered",
+    "boasted",
+    "aspired",
+    "descended"
+   ],
+   "ja": "夕食が終わってからも長い間、台所にはカレーのにおいが残っていた。"
+  }
+ },
+ "loom|v": {
+  "ja": "ぼんやり現れる・迫りくる",
+  "note": "loom large＝大きく立ちはだかる",
+  "ex": {
+   "en": "With the final exams ( ), the library was full of students.",
+   "ans": "looming",
+   "ch": [
+    "looming",
+    "boasting",
+    "dozing",
+    "starving"
+   ],
+   "ja": "期末試験が迫っていたので、図書館は生徒でいっぱいだった。"
+  }
+ },
+ "lure|v": {
+  "ja": "誘惑する・おびき寄せる",
+  "note": "名詞「魅力・おとり」",
+  "ex": {
+   "en": "The shop uses big discounts to ( ) customers inside.",
+   "ans": "lure",
+   "ch": [
+    "lure",
+    "doze",
+    "descend",
+    "aspire"
+   ],
+   "ja": "その店は大幅な割引で客を店内に誘い込む。"
+  }
+ },
+ "manipulate|v": {
+  "ja": "操作する・巧みに扱う",
+  "note": "manipulation＝操作",
+  "ex": {
+   "en": "Some ads ( ) people into buying things they don't need.",
+   "ans": "manipulate",
+   "ch": [
+    "manipulate",
+    "descend",
+    "aspire",
+    "doze"
+   ],
+   "ja": "広告の中には人々を操って不要な物を買わせるものもある。"
+  }
+ },
+ "merge|v": {
+  "ja": "合併する・合流する",
+  "note": "merger＝合併",
+  "ex": {
+   "en": "The two rivers ( ) just south of the city.",
+   "ans": "merge",
+   "ch": [
+    "merge",
+    "boast",
+    "starve",
+    "aspire"
+   ],
+   "ja": "その2本の川は市のすぐ南で合流する。"
+  }
+ },
+ "mobilize|v": {
+  "ja": "動員する",
+  "note": "mobilization＝動員",
+  "ex": {
+   "en": "The mayor ( ) hundreds of volunteers to clean the beach.",
+   "ans": "mobilized",
+   "ch": [
+    "mobilized",
+    "dozed",
+    "descended",
+    "aspired"
+   ],
+   "ja": "市長は浜辺を清掃するために何百人ものボランティアを動員した。"
+  }
+ },
+ "mock|v": {
+  "ja": "あざける・ばかにする",
+  "note": "同 make fun of",
+  "ex": {
+   "en": "Some critics ( ) the idea of electric cars when it first appeared.",
+   "ans": "mocked",
+   "ch": [
+    "mocked",
+    "dozed",
+    "descended",
+    "aspired"
+   ],
+   "ja": "電気自動車という考えが最初に出たとき、一部の評論家はそれをあざ笑った。"
+  }
+ },
+ "neglect|v": {
+  "ja": "怠る・放置する",
+  "note": "negligence＝怠慢",
+  "ex": {
+   "en": "The old house had been ( ) for years, and the garden was full of weeds.",
+   "ans": "neglected",
+   "ch": [
+    "neglected",
+    "dozed",
+    "descended",
+    "aspired"
+   ],
+   "ja": "その古い家は何年も放置されていて、庭は雑草だらけだった。"
+  }
+ },
+ "nurture|v": {
+  "ja": "育てる・はぐくむ",
+  "note": "名詞「養育」",
+  "ex": {
+   "en": "Good teachers ( ) their students' curiosity in many small ways.",
+   "ans": "nurture",
+   "ch": [
+    "nurture",
+    "doze",
+    "descend",
+    "aspire"
+   ],
+   "ja": "よい教師はさまざまな小さな工夫で生徒の好奇心をはぐくむ。"
+  }
+ },
+ "outsource|v": {
+  "ja": "外部委託する",
+  "note": "outsourcing＝外部委託",
+  "ex": {
+   "en": "Many companies ( ) their customer service to other countries.",
+   "ans": "outsource",
+   "ch": [
+    "outsource",
+    "doze",
+    "descend",
+    "aspire"
+   ],
+   "ja": "多くの企業が顧客サービスを他国に外部委託している。"
+  }
+ },
+ "overestimate|v": {
+  "ja": "過大評価する",
+  "note": "⇔ underestimate",
+  "ex": {
+   "en": "We ( ) our speed and arrived at the campsite after dark.",
+   "ans": "overestimated",
+   "ch": [
+    "overestimated",
+    "dozed",
+    "descended",
+    "aspired"
+   ],
+   "ja": "私たちは自分たちの速さを過大評価して、暗くなってからキャンプ場に着いた。"
+  }
+ },
+ "overlook|v": {
+  "ja": "見落とす・見渡す",
+  "note": "同 miss",
+  "ex": {
+   "en": "The editor ( ) a small spelling mistake on the first page.",
+   "ans": "overlooked",
+   "ch": [
+    "overlooked",
+    "dozed",
+    "descended",
+    "aspired"
+   ],
+   "ja": "編集者は最初のページの小さなつづりの誤りを見落とした。"
+  }
+ },
+ "overtake|v": {
+  "ja": "追い越す",
+  "note": "overtake-overtook-overtaken",
+  "ex": {
+   "en": "The runner in red ( ) the leader just before the finish line.",
+   "ans": "overtook",
+   "ch": [
+    "overtook",
+    "dozed",
+    "boasted",
+    "aspired"
+   ],
+   "ja": "赤い服のランナーがゴール直前で先頭の選手を追い越した。"
+  }
+ },
+ "overturn|v": {
+  "ja": "覆す・ひっくり返す",
+  "note": "同 reverse",
+  "ex": {
+   "en": "The higher court ( ) the earlier decision.",
+   "ans": "overturned",
+   "ch": [
+    "overturned",
+    "dozed",
+    "aspired",
+    "boasted"
+   ],
+   "ja": "上級裁判所は以前の判決を覆した。"
+  }
+ },
+ "overwhelm|v": {
+  "ja": "圧倒する",
+  "note": "overwhelming＝圧倒的な",
+  "ex": {
+   "en": "She was ( ) by the kindness of the strangers who helped her.",
+   "ans": "overwhelmed",
+   "ch": [
+    "overwhelmed",
+    "dozed",
+    "descended",
+    "aspired"
+   ],
+   "ja": "彼女は助けてくれた見知らぬ人たちの親切に圧倒された。"
+  }
+ },
+ "perceive|v": {
+  "ja": "知覚する・気づく",
+  "note": "perception＝知覚",
+  "ex": {
+   "en": "Dogs can ( ) sounds that humans cannot hear.",
+   "ans": "perceive",
+   "ch": [
+    "perceive",
+    "descend",
+    "doze",
+    "aspire"
+   ],
+   "ja": "犬は人間には聞こえない音を知覚できる。"
+  }
+ },
+ "perpetuate|v": {
+  "ja": "永続させる",
+  "note": "perpetual＝永久の",
+  "ex": {
+   "en": "Jokes like that only ( ) unfair images of women.",
+   "ans": "perpetuate",
+   "ch": [
+    "perpetuate",
+    "descend",
+    "doze",
+    "aspire"
+   ],
+   "ja": "そのような冗談は女性に対する不公平なイメージを長引かせるだけだ。"
+  }
+ },
+ "persist|v": {
+  "ja": "固執する・持続する",
+  "note": "persist in〜／persistent",
+  "ex": {
+   "en": "He ( ) in asking questions until the teacher gave him a clear answer.",
+   "ans": "persisted",
+   "ch": [
+    "persisted",
+    "boasted",
+    "aspired",
+    "descended"
+   ],
+   "ja": "彼は先生がはっきり答えてくれるまでしつこく質問し続けた。"
+  }
+ },
+ "ponder|v": {
+  "ja": "熟考する",
+  "note": "同 consider",
+  "ex": {
+   "en": "She ( ) the question for a long time before answering.",
+   "ans": "pondered",
+   "ch": [
+    "pondered",
+    "dozed",
+    "descended",
+    "aspired"
+   ],
+   "ja": "彼女は答える前にその質問を長い間じっくり考えた。"
+  }
+ },
+ "precede|v": {
+  "ja": "先行する",
+  "note": "precedent＝前例",
+  "ex": {
+   "en": "A short speech by the principal ( ) the concert.",
+   "ans": "preceded",
+   "ch": [
+    "preceded",
+    "dozed",
+    "aspired",
+    "starved"
+   ],
+   "ja": "コンサートの前に校長の短いスピーチがあった。"
+  }
+ },
+ "presume|v": {
+  "ja": "推定する・思う",
+  "note": "presumably＝たぶん",
+  "ex": {
+   "en": "In law, a person is ( ) innocent until proven guilty.",
+   "ans": "presumed",
+   "ch": [
+    "presumed",
+    "descended",
+    "dozed",
+    "aspired"
+   ],
+   "ja": "法律では、有罪が証明されるまで人は無罪と推定される。"
+  }
+ },
+ "prevail|v": {
+  "ja": "普及する・打ち勝つ",
+  "note": "prevalent＝普及した",
+  "ex": {
+   "en": "Fortunately, common sense ( ) and the dangerous plan was canceled.",
+   "ans": "prevailed",
+   "ch": [
+    "prevailed",
+    "dozed",
+    "starved",
+    "aspired"
+   ],
+   "ja": "幸い良識が勝って、その危険な計画は中止された。"
+  }
+ },
+ "proliferate|v": {
+  "ja": "急増する",
+  "note": "proliferation＝急増",
+  "ex": {
+   "en": "Fast-food restaurants have ( ) in the city over the past decade.",
+   "ans": "proliferated",
+   "ch": [
+    "proliferated",
+    "descended",
+    "aspired",
+    "dozed"
+   ],
+   "ja": "この10年でファストフード店が市内に急増した。"
+  }
+ },
+ "prolong|v": {
+  "ja": "延長する・長引かせる",
+  "note": "prolonged＝長引いた",
+  "ex": {
+   "en": "Many doctors believe that regular exercise may ( ) your life by several years.",
+   "ans": "prolong",
+   "ch": [
+    "prolong",
+    "descend",
+    "doze",
+    "aspire"
+   ],
+   "ja": "多くの医師は定期的な運動で寿命が数年延びるかもしれないと考えている。"
+  }
+ },
+ "prosecute|v": {
+  "ja": "起訴する",
+  "note": "prosecutor＝検察官",
+  "ex": {
+   "en": "The company was ( ) for selling unsafe toys.",
+   "ans": "prosecuted",
+   "ch": [
+    "prosecuted",
+    "dozed",
+    "descended",
+    "aspired"
+   ],
+   "ja": "その会社は安全でないおもちゃを販売したとして起訴された。"
+  }
+ },
+ "provoke|v": {
+  "ja": "引き起こす・怒らせる",
+  "note": "provocative＝挑発的な",
+  "ex": {
+   "en": "The new tax ( ) angry protests across the country.",
+   "ans": "provoked",
+   "ch": [
+    "provoked",
+    "dozed",
+    "descended",
+    "aspired"
+   ],
+   "ja": "新しい税金は国中で怒りの抗議を引き起こした。"
+  }
+ },
+ "pursue|v": {
+  "ja": "追求する・追う",
+  "note": "pursuit＝追求",
+  "ex": {
+   "en": "After graduation, she plans to ( ) a career in medicine.",
+   "ans": "pursue",
+   "ch": [
+    "pursue",
+    "doze",
+    "descend",
+    "aspire"
+   ],
+   "ja": "卒業後、彼女は医療の道に進むつもりだ。"
+  }
+ },
+ "quote|v": {
+  "ja": "引用する・見積もる",
+  "note": "quotation＝引用・見積もり",
+  "ex": {
+   "en": "The price the shop ( ) for repairing my bike was surprisingly low.",
+   "ans": "quoted",
+   "ch": [
+    "quoted",
+    "dozed",
+    "descended",
+    "aspired"
+   ],
+   "ja": "店が提示した自転車の修理見積もりは驚くほど安かった。"
+  }
+ },
+ "reconcile|v": {
+  "ja": "和解させる・両立させる",
+  "note": "be reconciled with〜",
+  "ex": {
+   "en": "It is hard to ( ) work and family life.",
+   "ans": "reconcile",
+   "ch": [
+    "reconcile",
+    "descend",
+    "doze",
+    "aspire"
+   ],
+   "ja": "仕事と家庭生活を両立させるのは難しい。"
+  }
+ },
+ "rectify|v": {
+  "ja": "是正する",
+  "note": "同 correct",
+  "ex": {
+   "en": "The company promised to ( ) the error in my bill.",
+   "ans": "rectify",
+   "ch": [
+    "rectify",
+    "descend",
+    "doze",
+    "aspire"
+   ],
+   "ja": "会社は私の請求書の誤りを訂正すると約束した。"
+  }
+ },
+ "reform|v": {
+  "ja": "改革する",
+  "note": "reformation＝改革",
+  "ex": {
+   "en": "The new manager hopes to ( ) the way the hospital handles patient records.",
+   "ans": "reform",
+   "ch": [
+    "reform",
+    "descend",
+    "doze",
+    "aspire"
+   ],
+   "ja": "新しい管理者は病院が患者の記録を扱う方法を改革したいと考えている。"
+  }
+ },
+ "refute|v": {
+  "ja": "反論する・論駁する",
+  "note": "同 disprove",
+  "ex": {
+   "en": "The scientist used new data to ( ) the old theory.",
+   "ans": "refute",
+   "ch": [
+    "refute",
+    "descend",
+    "doze",
+    "aspire"
+   ],
+   "ja": "その科学者は新しいデータを使って古い理論に反論した。"
+  }
+ },
+ "reimburse|v": {
+  "ja": "払い戻す・弁済する",
+  "note": "reimbursement＝払い戻し",
+  "ex": {
+   "en": "The company will ( ) you for your travel expenses.",
+   "ans": "reimburse",
+   "ch": [
+    "reimburse",
+    "descend",
+    "doze",
+    "aspire"
+   ],
+   "ja": "会社があなたの旅費を払い戻します。"
+  }
+ },
+ "relinquish|v": {
+  "ja": "手放す・放棄する",
+  "note": "同 give up",
+  "ex": {
+   "en": "The old king refused to ( ) his power.",
+   "ans": "relinquish",
+   "ch": [
+    "relinquish",
+    "descend",
+    "doze",
+    "aspire"
+   ],
+   "ja": "老王は権力を手放すことを拒んだ。"
+  }
+ },
+ "replenish|v": {
+  "ja": "補充する",
+  "note": "同 refill",
+  "ex": {
+   "en": "Please ( ) the paper in the printer when it runs low.",
+   "ans": "replenish",
+   "ch": [
+    "replenish",
+    "descend",
+    "doze",
+    "aspire"
+   ],
+   "ja": "残り少なくなったら、プリンターの用紙を補充してください。"
+  }
+ },
+ "reproduce|v": {
+  "ja": "繁殖する・再現する",
+  "note": "reproduction＝繁殖・複製",
+  "ex": {
+   "en": "Some plants ( ) without seeds, using their roots or leaves instead.",
+   "ans": "reproduce",
+   "ch": [
+    "reproduce",
+    "descend",
+    "boast",
+    "aspire"
+   ],
+   "ja": "種子を使わず、根や葉で繁殖する植物もある。"
+  }
+ },
+ "resign|v": {
+  "ja": "辞職する",
+  "note": "resignation／resign oneself to〜",
+  "ex": {
+   "en": "The coach ( ) after the team lost ten games in a row.",
+   "ans": "resigned",
+   "ch": [
+    "resigned",
+    "adjoined",
+    "inflated",
+    "diluted"
+   ],
+   "ja": "チームが10連敗した後、監督は辞任した。"
+  }
+ },
+ "resolve|v": {
+  "ja": "解決する・決心する",
+  "note": "resolution＝決意・解決",
+  "ex": {
+   "en": "The two neighbors finally ( ) their argument over the noisy dog.",
+   "ans": "resolved",
+   "ch": [
+    "resolved",
+    "adjoined",
+    "dozed",
+    "descended"
+   ],
+   "ja": "2人の隣人は、うるさい犬をめぐる言い争いをようやく解決した。"
+  }
+ },
+ "resume|v": {
+  "ja": "再開する",
+  "note": "resumption＝再開",
+  "ex": {
+   "en": "The game will ( ) as soon as the rain stops.",
+   "ans": "resume",
+   "ch": [
+    "resume",
+    "adjoin",
+    "boast",
+    "aspire"
+   ],
+   "ja": "雨がやみ次第、試合は再開される。"
+  }
+ },
+ "retain|v": {
+  "ja": "保持する",
+  "note": "retention＝保持",
+  "ex": {
+   "en": "This thick pot ( ) heat well, so the soup stays warm.",
+   "ans": "retains",
+   "ch": [
+    "retains",
+    "adjoins",
+    "boasts",
+    "aspires"
+   ],
+   "ja": "この厚手の鍋は熱をよく保つので、スープが冷めない。"
+  }
+ },
+ "retaliate|v": {
+  "ja": "報復する",
+  "note": "retaliation＝報復",
+  "ex": {
+   "en": "The country ( ) by raising taxes on imported cars.",
+   "ans": "retaliated",
+   "ch": [
+    "retaliated",
+    "adjoined",
+    "dozed",
+    "aspired"
+   ],
+   "ja": "その国は輸入車への税を引き上げて報復した。"
+  }
+ },
+ "retrieve|v": {
+  "ja": "取り戻す・回収する",
+  "note": "retrieval＝回収",
+  "ex": {
+   "en": "Divers ( ) the black box from the bottom of the sea.",
+   "ans": "retrieved",
+   "ch": [
+    "retrieved",
+    "adjoined",
+    "boasted",
+    "aspired"
+   ],
+   "ja": "ダイバーたちは海底からブラックボックスを回収した。"
+  }
+ },
+ "revamp|v": {
+  "ja": "刷新する・改装する",
+  "note": "同 renovate",
+  "ex": {
+   "en": "The station was ( ) with new shops and a café.",
+   "ans": "revamped",
+   "ch": [
+    "revamped",
+    "dozed",
+    "aspired",
+    "adjoined"
+   ],
+   "ja": "駅は新しい店やカフェが入って一新された。"
+  }
+ },
+ "reverse|v": {
+  "ja": "逆にする・覆す",
+  "note": "reversible＝裏返せる",
+  "ex": {
+   "en": "Scientists hope to ( ) the damage caused by pollution.",
+   "ans": "reverse",
+   "ch": [
+    "reverse",
+    "adjoin",
+    "doze",
+    "aspire"
+   ],
+   "ja": "科学者たちは汚染による被害を元に戻したいと望んでいる。"
+  }
+ },
+ "revise|v": {
+  "ja": "改訂する・修正する",
+  "note": "revision＝改訂",
+  "ex": {
+   "en": "The textbook was ( ) to include the latest research.",
+   "ans": "revised",
+   "ch": [
+    "revised",
+    "dozed",
+    "aspired",
+    "adjoined"
+   ],
+   "ja": "その教科書は最新の研究を含めるために改訂された。"
+  }
+ },
+ "scatter|v": {
+  "ja": "まき散らす・散らばる",
+  "note": "同 spread",
+  "ex": {
+   "en": "The farmer ( ) seeds across the field by hand.",
+   "ans": "scattered",
+   "ch": [
+    "scattered",
+    "dozed",
+    "aspired",
+    "adjoined"
+   ],
+   "ja": "農夫は手で畑一面に種をまいた。"
+  }
+ },
+ "scrap|v": {
+  "ja": "廃止する・捨てる",
+  "note": "名詞「くず・切れ端」",
+  "ex": {
+   "en": "The city ( ) its plan to build a new stadium due to rising costs.",
+   "ans": "scrapped",
+   "ch": [
+    "scrapped",
+    "dozed",
+    "aspired",
+    "boasted"
+   ],
+   "ja": "市は費用の高騰により新しい競技場の建設計画を廃止した。"
+  }
+ },
+ "scrutinize|v": {
+  "ja": "綿密に調べる",
+  "note": "scrutiny＝精査",
+  "ex": {
+   "en": "The judges ( ) every detail of the dancers' performances.",
+   "ans": "scrutinized",
+   "ch": [
+    "scrutinized",
+    "dozed",
+    "aspired",
+    "adjoined"
+   ],
+   "ja": "審査員たちはダンサーの演技を細部まで綿密に調べた。"
+  }
+ },
+ "shed|v": {
+  "ja": "流す・落とす",
+  "note": "shed light on〜＝〜を解明する",
+  "ex": {
+   "en": "The new study ( ) light on how birds find their way home.",
+   "ans": "sheds",
+   "ch": [
+    "sheds",
+    "dozes",
+    "aspires",
+    "adjoins"
+   ],
+   "ja": "その新しい研究は鳥がどうやって帰り道を見つけるのかを明らかにしている。"
+  }
+ },
+ "shrink|v": {
+  "ja": "縮む",
+  "note": "shrink-shrank-shrunk",
+  "ex": {
+   "en": "My wool sweater ( ) after I washed it in hot water.",
+   "ans": "shrank",
+   "ch": [
+    "shrank",
+    "boasted",
+    "aspired",
+    "adjoined"
+   ],
+   "ja": "お湯で洗ったら、ウールのセーターが縮んだ。"
+  }
+ },
+ "shun|v": {
+  "ja": "避ける",
+  "note": "同 avoid",
+  "ex": {
+   "en": "After the scandal, the actor was ( ) by his former friends.",
+   "ans": "shunned",
+   "ch": [
+    "shunned",
+    "dozed",
+    "aspired",
+    "adjoined"
+   ],
+   "ja": "不祥事の後、その俳優はかつての友人たちから避けられた。"
+  }
+ },
+ "simulate|v": {
+  "ja": "模擬実験する・まねる",
+  "note": "simulation＝模擬実験",
+  "ex": {
+   "en": "The computer program can ( ) the effects of a major earthquake.",
+   "ans": "simulate",
+   "ch": [
+    "simulate",
+    "doze",
+    "aspire",
+    "adjoin"
+   ],
+   "ja": "そのコンピュータープログラムは大地震の影響を再現できる。"
+  }
+ },
+ "slash|v": {
+  "ja": "大幅に削減する",
+  "note": "名詞「斜線」",
+  "ex": {
+   "en": "The store ( ) prices by fifty percent during the sale.",
+   "ans": "slashed",
+   "ch": [
+    "slashed",
+    "dozed",
+    "aspired",
+    "adjoined"
+   ],
+   "ja": "その店はセール期間中に価格を50%引き下げた。"
+  }
+ },
+ "smuggle|v": {
+  "ja": "密輸する",
+  "note": "smuggler＝密輸業者",
+  "ex": {
+   "en": "The men were caught trying to ( ) ivory out of the country.",
+   "ans": "smuggle",
+   "ch": [
+    "smuggle",
+    "doze",
+    "aspire",
+    "adjoin"
+   ],
+   "ja": "男たちは象牙を国外へ密輸しようとして捕まった。"
+  }
+ },
+ "soak|v": {
+  "ja": "浸す・ずぶぬれにする",
+  "note": "get soaked＝ずぶぬれになる",
+  "ex": {
+   "en": "You should ( ) the dried beans in water overnight before cooking.",
+   "ans": "soak",
+   "ch": [
+    "soak",
+    "doze",
+    "aspire",
+    "boast"
+   ],
+   "ja": "乾燥豆は調理の前に一晩水に浸すとよい。"
+  }
+ },
+ "speculate|v": {
+  "ja": "推測する・投機する",
+  "note": "speculation＝推測",
+  "ex": {
+   "en": "Experts ( ) that the price of rice will rise next year.",
+   "ans": "speculate",
+   "ch": [
+    "speculate",
+    "doze",
+    "aspire",
+    "adjoin"
+   ],
+   "ja": "専門家たちは米の価格が来年上がると推測している。"
+  }
+ },
+ "starve|v": {
+  "ja": "飢える",
+  "note": "starvation＝飢餓",
+  "ex": {
+   "en": "Without help, many animals will ( ) during the long winter.",
+   "ans": "starve",
+   "ch": [
+    "starve",
+    "boast",
+    "adjoin",
+    "aspire"
+   ],
+   "ja": "助けがなければ、多くの動物が長い冬の間に飢えるだろう。"
+  }
+ },
+ "stifle|v": {
+  "ja": "抑える・息苦しくさせる",
+  "note": "stifling＝息苦しい",
+  "ex": {
+   "en": "She tried to ( ) a yawn during the long meeting.",
+   "ans": "stifle",
+   "ch": [
+    "stifle",
+    "adjoin",
+    "aspire",
+    "boast"
+   ],
+   "ja": "彼女は長い会議の間、あくびをかみ殺そうとした。"
+  }
+ },
+ "stimulate|v": {
+  "ja": "刺激する",
+  "note": "stimulus＝刺激",
+  "ex": {
+   "en": "Reading picture books can ( ) a child's imagination.",
+   "ans": "stimulate",
+   "ch": [
+    "stimulate",
+    "adjoin",
+    "aspire",
+    "doze"
+   ],
+   "ja": "絵本を読むことは子どもの想像力を刺激する。"
+  }
+ },
+ "streamline|v": {
+  "ja": "合理化する",
+  "note": "名詞「流線」",
+  "ex": {
+   "en": "The city hall ( ) the process for getting a passport.",
+   "ans": "streamlined",
+   "ch": [
+    "streamlined",
+    "dozed",
+    "aspired",
+    "adjoined"
+   ],
+   "ja": "市役所はパスポート取得の手続きを合理化した。"
+  }
+ },
+ "discredit|v": {
+  "ja": "信用を失わせる",
+  "note": "credit＝信用 に否定の dis-",
+  "ex": {
+   "en": "The lawyer tried to ( ) the witness by pointing out his lies.",
+   "ans": "discredit",
+   "ch": [
+    "discredit",
+    "descend",
+    "doze",
+    "aspire"
+   ],
+   "ja": "弁護士は証人のうそを指摘して、その信用を失わせようとした。"
+  }
+ },
+ "reinforce|v": {
+  "ja": "補強する・強化する",
+  "note": "reinforcement＝補強",
+  "ex": {
+   "en": "The second experiment ( ) the results of the first one.",
+   "ans": "reinforced",
+   "ch": [
+    "reinforced",
+    "descended",
+    "dozed",
+    "aspired"
+   ],
+   "ja": "2回目の実験は1回目の結果を補強した。"
+  }
+ },
+ "strive|v": {
+  "ja": "努力する",
+  "note": "strive for〜＝〜を目指して努力する",
+  "ex": {
+   "en": "Our school ( ) to create a safe place for every student.",
+   "ans": "strives",
+   "ch": [
+    "strives",
+    "dozes",
+    "adjoins",
+    "boasts"
+   ],
+   "ja": "私たちの学校はすべての生徒にとって安全な場所を作ろうと努めている。"
+  }
+ },
+ "subscribe|v": {
+  "ja": "定期購読する・登録する",
+  "note": "subscribe to〜／subscription",
+  "ex": {
+   "en": "More than a million people ( ) to her video channel.",
+   "ans": "subscribe",
+   "ch": [
+    "subscribe",
+    "adjoin",
+    "aspire",
+    "doze"
+   ],
+   "ja": "100万人以上が彼女の動画チャンネルを登録している。"
+  }
+ },
+ "substitute|v": {
+  "ja": "代わりをする・代用する",
+  "note": "substitute A for B＝Bの代わりにAを使う",
+  "ex": {
+   "en": "When our teacher was sick, Mr. Ito ( ) for her in the science class.",
+   "ans": "substituted",
+   "ch": [
+    "substituted",
+    "adjoined",
+    "aspired",
+    "dozed"
+   ],
+   "ja": "先生が病気のとき、伊藤先生が理科の授業で代わりを務めた。"
+  }
+ },
+ "sue|v": {
+  "ja": "訴える",
+  "note": "sue A for B＝AをBのことで訴える",
+  "ex": {
+   "en": "If the shop refuses to return your money, you have the right to ( ) it.",
+   "ans": "sue",
+   "ch": [
+    "sue",
+    "doze",
+    "adjoin",
+    "aspire"
+   ],
+   "ja": "店が返金を拒んだら、あなたにはその店を訴える権利がある。"
+  }
+ },
+ "suppress|v": {
+  "ja": "鎮圧する・抑える",
+  "note": "suppression＝鎮圧・抑制",
+  "ex": {
+   "en": "The government tried to ( ) news about the disease to avoid panic.",
+   "ans": "suppress",
+   "ch": [
+    "suppress",
+    "adjoin",
+    "doze",
+    "aspire"
+   ],
+   "ja": "政府はパニックを避けるため、その病気に関するニュースを抑え込もうとした。"
+  }
+ },
+ "surpass|v": {
+  "ja": "まさる・超える",
+  "note": "同 exceed",
+  "ex": {
+   "en": "This year's sales have ( ) all our expectations.",
+   "ans": "surpassed",
+   "ch": [
+    "surpassed",
+    "dozed",
+    "aspired",
+    "adjoined"
+   ],
+   "ja": "今年の売り上げは私たちの予想をすべて上回った。"
+  }
+ },
+ "suspend|v": {
+  "ja": "一時停止する・つるす",
+  "note": "suspension＝一時停止",
+  "ex": {
+   "en": "Train services were ( ) because of the heavy snow.",
+   "ans": "suspended",
+   "ch": [
+    "suspended",
+    "dozed",
+    "aspired",
+    "boasted"
+   ],
+   "ja": "大雪のため列車の運行が一時停止された。"
+  }
+ },
+ "thwart|v": {
+  "ja": "阻止する・くじく",
+  "note": "同 frustrate",
+  "ex": {
+   "en": "Heavy rain ( ) our plans for a picnic by the river.",
+   "ans": "thwarted",
+   "ch": [
+    "thwarted",
+    "dozed",
+    "aspired",
+    "adjoined"
+   ],
+   "ja": "大雨で川辺でのピクニックの計画がだめになった。"
+  }
+ },
+ "tolerate|v": {
+  "ja": "我慢する・許容する",
+  "note": "tolerance＝寛容",
+  "ex": {
+   "en": "The teacher will not ( ) bullying in her classroom.",
+   "ans": "tolerate",
+   "ch": [
+    "tolerate",
+    "adjoin",
+    "doze",
+    "aspire"
+   ],
+   "ja": "その先生は自分のクラスでのいじめを許さない。"
+  }
+ },
+ "trace|v": {
+  "ja": "たどる・突き止める",
+  "note": "名詞「跡・痕跡」",
+  "ex": {
+   "en": "The police ( ) the stolen car to a garage near the port.",
+   "ans": "traced",
+   "ch": [
+    "traced",
+    "dozed",
+    "aspired",
+    "adjoined"
+   ],
+   "ja": "警察は盗難車を追跡して港の近くのガレージを突き止めた。"
+  }
+ },
+ "transmit|v": {
+  "ja": "伝える・送信する",
+  "note": "transmission＝伝達・送信",
+  "ex": {
+   "en": "Mosquitoes can ( ) serious diseases to humans.",
+   "ans": "transmit",
+   "ch": [
+    "transmit",
+    "adjoin",
+    "doze",
+    "aspire"
+   ],
+   "ja": "蚊は人間に深刻な病気を媒介することがある。"
+  }
+ },
+ "undergo|v": {
+  "ja": "経験する・受ける",
+  "note": "undergo-underwent-undergone",
+  "ex": {
+   "en": "The city ( ) great changes after the new railway opened.",
+   "ans": "underwent",
+   "ch": [
+    "underwent",
+    "dozed",
+    "aspired",
+    "adjoined"
+   ],
+   "ja": "新しい鉄道が開通した後、その町は大きな変化を経験した。"
+  }
+ },
+ "underlie|v": {
+  "ja": "根底にある",
+  "note": "underlying＝根本的な",
+  "ex": {
+   "en": "Poverty ( ) many of the problems in the area.",
+   "ans": "underlies",
+   "ch": [
+    "underlies",
+    "dozes",
+    "aspires",
+    "adjoins"
+   ],
+   "ja": "貧困がその地域の多くの問題の根底にある。"
+  }
+ },
+ "undermine|v": {
+  "ja": "徐々に弱める",
+  "note": "同 weaken",
+  "ex": {
+   "en": "Lack of sleep can ( ) your health over time.",
+   "ans": "undermine",
+   "ch": [
+    "undermine",
+    "adjoin",
+    "doze",
+    "aspire"
+   ],
+   "ja": "睡眠不足は時間とともに健康をむしばむことがある。"
+  }
+ },
+ "undertake|v": {
+  "ja": "引き受ける",
+  "note": "undertaking＝事業・仕事",
+  "ex": {
+   "en": "The students ( ) the task of cleaning the whole park.",
+   "ans": "undertook",
+   "ch": [
+    "undertook",
+    "dozed",
+    "aspired",
+    "adjoined"
+   ],
+   "ja": "生徒たちは公園全体を清掃する仕事を引き受けた。"
+  }
+ },
+ "unearth|v": {
+  "ja": "発掘する・明るみに出す",
+  "note": "同 dig up",
+  "ex": {
+   "en": "Workers ( ) old coins while building the new road.",
+   "ans": "unearthed",
+   "ch": [
+    "unearthed",
+    "dozed",
+    "aspired",
+    "adjoined"
+   ],
+   "ja": "作業員たちは新しい道路の建設中に古い硬貨を掘り出した。"
+  }
+ },
+ "unravel|v": {
+  "ja": "解明する・ほどく",
+  "note": "同 solve",
+  "ex": {
+   "en": "Detectives worked hard to ( ) the mystery of the missing painting.",
+   "ans": "unravel",
+   "ch": [
+    "unravel",
+    "adjoin",
+    "doze",
+    "aspire"
+   ],
+   "ja": "刑事たちは消えた絵画の謎を解明しようと懸命に働いた。"
+  }
+ },
+ "uphold|v": {
+  "ja": "支持する・維持する",
+  "note": "uphold-upheld-upheld",
+  "ex": {
+   "en": "The court ( ) the ban on smoking in public places.",
+   "ans": "upheld",
+   "ch": [
+    "upheld",
+    "dozed",
+    "aspired",
+    "adjoined"
+   ],
+   "ja": "裁判所は公共の場での喫煙禁止を支持した。"
+  }
+ },
+ "verify|v": {
+  "ja": "確かめる・立証する",
+  "note": "verification＝確認",
+  "ex": {
+   "en": "Please ( ) your email address by clicking the link.",
+   "ans": "verify",
+   "ch": [
+    "verify",
+    "adjoin",
+    "doze",
+    "aspire"
+   ],
+   "ja": "リンクをクリックしてメールアドレスを確認してください。"
+  }
+ },
+ "violate|v": {
+  "ja": "違反する・侵害する",
+  "note": "violation＝違反・侵害",
+  "ex": {
+   "en": "Taking photos of people without permission may ( ) their privacy.",
+   "ans": "violate",
+   "ch": [
+    "violate",
+    "adjoin",
+    "doze",
+    "aspire"
+   ],
+   "ja": "許可なく人の写真を撮ることはプライバシーの侵害になりうる。"
+  }
+ },
+ "vow|v": {
+  "ja": "誓う",
+  "note": "名詞「誓い」",
+  "ex": {
+   "en": "The team ( ) to win the championship next year.",
+   "ans": "vowed",
+   "ch": [
+    "vowed",
+    "adjoined",
+    "dozed",
+    "inflated"
+   ],
+   "ja": "チームは来年の優勝を誓った。"
+  }
+ },
+ "withdraw|v": {
+  "ja": "引っ込める・撤退する",
+  "note": "withdrawal＝撤回・引き出し",
+  "ex": {
+   "en": "The company decided to ( ) its products from the market after safety problems were found.",
+   "ans": "withdraw",
+   "ch": [
+    "withdraw",
+    "adjoin",
+    "doze",
+    "aspire"
+   ],
+   "ja": "安全上の問題が見つかった後、その会社は製品を市場から回収することにした。"
+  }
+ },
+ "withstand|v": {
+  "ja": "耐える",
+  "note": "同 endure",
+  "ex": {
+   "en": "This bridge was designed to ( ) strong earthquakes.",
+   "ans": "withstand",
+   "ch": [
+    "withstand",
+    "adjoin",
+    "doze",
+    "aspire"
+   ],
+   "ja": "この橋は強い地震に耐えられるよう設計された。"
+  }
+ },
+ "witness|v": {
+  "ja": "目撃する",
+  "note": "名詞「目撃者」",
+  "ex": {
+   "en": "My grandparents ( ) huge changes in Japanese society during their lives.",
+   "ans": "witnessed",
+   "ch": [
+    "witnessed",
+    "dozed",
+    "aspired",
+    "adjoined"
+   ],
+   "ja": "祖父母は生涯で日本社会の大きな変化を目の当たりにした。"
+  }
+ },
+ "abstain|v": {
+  "ja": "控える・棄権する",
+  "note": "abstain from〜",
+  "ex": {
+   "en": "Five members ( ) from voting on the new school rule.",
+   "ans": "abstained",
+   "ch": [
+    "abstained",
+    "adjoined",
+    "dozed",
+    "aspired"
+   ],
+   "ja": "5人の委員が新しい校則についての投票を棄権した。"
+  }
+ },
+ "adhere|v": {
+  "ja": "くっつく・固守する",
+  "note": "adhere to〜／adherence",
+  "ex": {
+   "en": "This tape will ( ) to almost any smooth surface.",
+   "ans": "adhere",
+   "ch": [
+    "adhere",
+    "doze",
+    "boast",
+    "starve"
+   ],
+   "ja": "このテープはほとんどどんな滑らかな表面にもくっつく。"
+  }
+ },
+ "adore|v": {
+  "ja": "大好きである・崇拝する",
+  "note": "adorable＝かわいらしい",
+  "ex": {
+   "en": "My little sister ( ) her new puppy and plays with it every day.",
+   "ans": "adores",
+   "ch": [
+    "adores",
+    "sneezes",
+    "shivers",
+    "dozes"
+   ],
+   "ja": "妹は新しい子犬が大好きで、毎日一緒に遊んでいる。"
+  }
+ },
+ "ally|v": {
+  "ja": "同盟させる・連合する",
+  "note": "be allied with〜／名詞「同盟国」",
+  "ex": {
+   "en": "The two clubs ( ) to organize a large charity event for the hospital.",
+   "ans": "allied",
+   "ch": [
+    "allied",
+    "sneezed",
+    "shivered",
+    "dozed"
+   ],
+   "ja": "2つのクラブは病院のための大規模なチャリティーイベントを開くために手を組んだ。"
+  }
+ },
+ "amplify|v": {
+  "ja": "増幅する・拡大する",
+  "note": "amplifier＝アンプ",
+  "ex": {
+   "en": "The reporter's article ( ) public fears about the new virus.",
+   "ans": "amplified",
+   "ch": [
+    "amplified",
+    "sneezed",
+    "shivered",
+    "dozed"
+   ],
+   "ja": "その記者の記事は新型ウイルスに対する人々の不安を増幅させた。"
+  }
+ },
+ "ascend|v": {
+  "ja": "登る・上昇する",
+  "note": "⇔ descend",
+  "ex": {
+   "en": "The hot-air balloon slowly ( ) into the clear morning sky.",
+   "ans": "ascended",
+   "ch": [
+    "ascended",
+    "sneezed",
+    "devoured",
+    "boasted"
+   ],
+   "ja": "熱気球は澄んだ朝の空へゆっくりと上昇した。"
+  }
+ },
+ "astound|v": {
+  "ja": "びっくりさせる",
+  "note": "astounding＝驚くべき",
+  "ex": {
+   "en": "The young pianist's amazing skill ( ) the audience at the concert hall.",
+   "ans": "astounded",
+   "ch": [
+    "astounded",
+    "sneezed",
+    "shivered",
+    "dozed"
+   ],
+   "ja": "若いピアニストの見事な技術はコンサートホールの聴衆を驚かせた。"
+  }
+ },
+ "banish|v": {
+  "ja": "追放する",
+  "note": "banishment＝追放",
+  "ex": {
+   "en": "The king ( ) the traitor from the country forever.",
+   "ans": "banished",
+   "ch": [
+    "banished",
+    "sneezed",
+    "shivered",
+    "dozed"
+   ],
+   "ja": "王は裏切り者を国から永久に追放した。"
+  }
+ },
+ "bewilder|v": {
+  "ja": "当惑させる",
+  "note": "bewildering＝当惑させる",
+  "ex": {
+   "en": "The complicated subway map ( ) the tourists from overseas.",
+   "ans": "bewildered",
+   "ch": [
+    "bewildered",
+    "sneezed",
+    "shivered",
+    "dozed"
+   ],
+   "ja": "複雑な地下鉄の路線図は海外からの観光客を当惑させた。"
+  }
+ },
+ "blush|v": {
+  "ja": "顔を赤らめる",
+  "note": "同 flush",
+  "ex": {
+   "en": "He ( ) with embarrassment when he realized he was wearing two different socks.",
+   "ans": "blushed",
+   "ch": [
+    "blushed",
+    "devoured",
+    "deducted",
+    "censored"
+   ],
+   "ja": "左右違う靴下をはいていることに気づいて、彼は恥ずかしさで顔を赤らめた。"
+  }
+ },
+ "bump|v": {
+  "ja": "ぶつかる・ぶつける",
+  "note": "bump into〜＝〜に偶然出会う",
+  "ex": {
+   "en": "In the dark, I ( ) my head on the low ceiling of the attic.",
+   "ans": "bumped",
+   "ch": [
+    "bumped",
+    "devoured",
+    "deducted",
+    "censored"
+   ],
+   "ja": "暗がりで、屋根裏部屋の低い天井に頭をぶつけた。"
+  }
+ },
+ "censor|v": {
+  "ja": "検閲する",
+  "note": "censorship＝検閲",
+  "ex": {
+   "en": "Some parts of the movie were ( ) before it was shown on TV.",
+   "ans": "censored",
+   "ch": [
+    "censored",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "その映画はテレビで放送される前に一部が検閲でカットされた。"
+  }
+ },
+ "collide|v": {
+  "ja": "衝突する",
+  "note": "collision＝衝突",
+  "ex": {
+   "en": "Scientists believe a huge rock ( ) with the earth millions of years ago.",
+   "ans": "collided",
+   "ch": [
+    "collided",
+    "devoured",
+    "deducted",
+    "censored"
+   ],
+   "ja": "科学者たちは何百万年も前に巨大な岩が地球に衝突したと考えている。"
+  }
+ },
+ "commence|v": {
+  "ja": "開始する",
+  "note": "commencement＝開始・卒業式",
+  "ex": {
+   "en": "The ceremony will ( ) at ten o'clock sharp.",
+   "ans": "commence",
+   "ch": [
+    "commence",
+    "devour",
+    "deduct",
+    "censor"
+   ],
+   "ja": "式は10時ちょうどに始まる。"
+  }
+ },
+ "conquer|v": {
+  "ja": "征服する・克服する",
+  "note": "conquest＝征服",
+  "ex": {
+   "en": "With practice, she finally ( ) her fear of speaking in public.",
+   "ans": "conquered",
+   "ch": [
+    "conquered",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "練習を重ねて、彼女はついに人前で話す恐怖を克服した。"
+  }
+ },
+ "curse|v": {
+  "ja": "のろう・ののしる",
+  "note": "名詞「のろい」",
+  "ex": {
+   "en": "The angry driver ( ) loudly at the traffic jam.",
+   "ans": "cursed",
+   "ch": [
+    "cursed",
+    "devoured",
+    "deducted",
+    "censored"
+   ],
+   "ja": "怒った運転手は渋滞に向かって大声で悪態をついた。"
+  }
+ },
+ "dazzle|v": {
+  "ja": "目をくらませる・感嘆させる",
+  "note": "dazzling＝まばゆい",
+  "ex": {
+   "en": "The bright headlights of the truck ( ) me for a moment.",
+   "ans": "dazzled",
+   "ch": [
+    "dazzled",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "トラックのまぶしいヘッドライトで一瞬目がくらんだ。"
+  }
+ },
+ "deduct|v": {
+  "ja": "差し引く",
+  "note": "deduction＝控除・推論",
+  "ex": {
+   "en": "Income tax is automatically ( ) from your monthly salary.",
+   "ans": "deducted",
+   "ch": [
+    "deducted",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "所得税は毎月の給料から自動的に差し引かれる。"
+  }
+ },
+ "devour|v": {
+  "ja": "むさぼり食う・むさぼり読む",
+  "note": "同 gobble",
+  "ex": {
+   "en": "She ( ) the whole mystery novel in one night.",
+   "ans": "devoured",
+   "ch": [
+    "devoured",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "彼女はその推理小説を一晩でむさぼるように読み終えた。"
+  }
+ },
+ "discern|v": {
+  "ja": "見分ける・聞き分ける",
+  "note": "discernible＝識別できる",
+  "ex": {
+   "en": "Young babies can ( ) their mother's voice from other voices.",
+   "ans": "discern",
+   "ch": [
+    "discern",
+    "sneeze",
+    "shiver",
+    "blush"
+   ],
+   "ja": "幼い赤ちゃんは母親の声をほかの声と聞き分けることができる。"
+  }
+ },
+ "dispense|v": {
+  "ja": "分配する・調剤する",
+  "note": "dispense with〜＝〜なしで済ます",
+  "ex": {
+   "en": "This machine ( ) hot and cold drinks.",
+   "ans": "dispenses",
+   "ch": [
+    "dispenses",
+    "sneezes",
+    "shivers",
+    "blushes"
+   ],
+   "ja": "この機械は温かい飲み物と冷たい飲み物を出す。"
+  }
+ },
+ "disperse|v": {
+  "ja": "散らす・解散させる",
+  "note": "dispersal＝分散",
+  "ex": {
+   "en": "The morning sun slowly ( ) the fog over the lake.",
+   "ans": "dispersed",
+   "ch": [
+    "dispersed",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "朝日が湖の上の霧をゆっくりと消し去った。"
+  }
+ },
+ "embody|v": {
+  "ja": "具体化する・体現する",
+  "note": "embodiment＝具体化",
+  "ex": {
+   "en": "The new library ( ) the town's love of learning.",
+   "ans": "embodies",
+   "ch": [
+    "embodies",
+    "sneezes",
+    "shivers",
+    "blushes"
+   ],
+   "ja": "新しい図書館は町の学問への愛を体現している。"
+  }
+ },
+ "enchant|v": {
+  "ja": "魅了する",
+  "note": "enchanting＝魅力的な",
+  "ex": {
+   "en": "The fairy tale ( ) the children from beginning to end.",
+   "ans": "enchanted",
+   "ch": [
+    "enchanted",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "そのおとぎ話は最初から最後まで子どもたちを魅了した。"
+  }
+ },
+ "enrich|v": {
+  "ja": "豊かにする",
+  "note": "enrichment＝豊かにすること",
+  "ex": {
+   "en": "Travel can ( ) your life in many ways.",
+   "ans": "enrich",
+   "ch": [
+    "enrich",
+    "sneeze",
+    "shiver",
+    "blush"
+   ],
+   "ja": "旅はさまざまな形で人生を豊かにしてくれる。"
+  }
+ },
+ "exclaim|v": {
+  "ja": "叫ぶ",
+  "note": "exclamation＝叫び・感嘆",
+  "ex": {
+   "en": "The fans ( ) in delight when their team scored the winning goal.",
+   "ans": "exclaimed",
+   "ch": [
+    "exclaimed",
+    "deducted",
+    "censored",
+    "devoured"
+   ],
+   "ja": "チームが決勝ゴールを決めると、ファンたちは歓喜の声を上げた。"
+  }
+ },
+ "fabricate|v": {
+  "ja": "製造する・でっちあげる",
+  "note": "fabrication＝捏造・製造",
+  "ex": {
+   "en": "This factory ( ) steel parts for bridges and ships.",
+   "ans": "fabricates",
+   "ch": [
+    "fabricates",
+    "sneezes",
+    "shivers",
+    "blushes"
+   ],
+   "ja": "この工場は橋や船のための鋼鉄部品を製造している。"
+  }
+ },
+ "fetch|v": {
+  "ja": "取って来る・呼んで来る",
+  "note": "同 go and get",
+  "ex": {
+   "en": "The nurse went to ( ) a doctor when the patient suddenly fainted.",
+   "ans": "fetch",
+   "ch": [
+    "fetch",
+    "sneeze",
+    "shiver",
+    "blush"
+   ],
+   "ja": "患者が突然気を失ったので、看護師は医者を呼びに行った。"
+  }
+ },
+ "flatter|v": {
+  "ja": "お世辞を言う",
+  "note": "be flattered＝うれしく思う／flattery",
+  "ex": {
+   "en": "I was ( ) to be asked to give a speech at the ceremony.",
+   "ans": "flattered",
+   "ch": [
+    "flattered",
+    "sneezed",
+    "shivered",
+    "devoured"
+   ],
+   "ja": "式典でのスピーチを頼まれて光栄に思った。"
+  }
+ },
+ "flush|v": {
+  "ja": "赤面する・(水で)流す",
+  "note": "同 blush",
+  "ex": {
+   "en": "Don't forget to ( ) the toilet after using it.",
+   "ans": "flush",
+   "ch": [
+    "flush",
+    "sneeze",
+    "shiver",
+    "blush"
+   ],
+   "ja": "使用後はトイレの水を流すのを忘れないで。"
+  }
+ },
+ "forbear|v": {
+  "ja": "控える・我慢する",
+  "note": "forbear from doing",
+  "ex": {
+   "en": "She could not ( ) from laughing at his strange hat.",
+   "ans": "forbear",
+   "ch": [
+    "forbear",
+    "sneeze",
+    "devour",
+    "deduct"
+   ],
+   "ja": "彼女は彼の変な帽子を見て笑わずにはいられなかった。"
+  }
+ },
+ "frown|v": {
+  "ja": "まゆをひそめる",
+  "note": "frown on〜＝〜に難色を示す",
+  "ex": {
+   "en": "Many parents ( ) on letting young children use smartphones.",
+   "ans": "frown",
+   "ch": [
+    "frown",
+    "deduct",
+    "censor",
+    "devour"
+   ],
+   "ja": "多くの親は幼い子どもにスマートフォンを使わせることに難色を示す。"
+  }
+ },
+ "gasp|v": {
+  "ja": "はっと息をのむ・あえぐ",
+  "note": "名詞「息をのむこと」",
+  "ex": {
+   "en": "The audience ( ) when the magician suddenly disappeared.",
+   "ans": "gasped",
+   "ch": [
+    "gasped",
+    "deducted",
+    "censored",
+    "devoured"
+   ],
+   "ja": "手品師が突然消えると、観客ははっと息をのんだ。"
+  }
+ },
+ "glare|v": {
+  "ja": "ぎらぎら光る・にらむ",
+  "note": "名詞「まぶしい光」",
+  "ex": {
+   "en": "The summer sun ( ) down on the dry fields all afternoon.",
+   "ans": "glared",
+   "ch": [
+    "glared",
+    "deducted",
+    "censored",
+    "devoured"
+   ],
+   "ja": "夏の太陽が午後中ずっと乾いた畑にぎらぎらと照りつけた。"
+  }
+ },
+ "grin|v": {
+  "ja": "にっこり笑う",
+  "note": "名詞「満面の笑み」",
+  "ex": {
+   "en": "He ( ) from ear to ear when he heard the good news.",
+   "ans": "grinned",
+   "ch": [
+    "grinned",
+    "deducted",
+    "censored",
+    "devoured"
+   ],
+   "ja": "良い知らせを聞いて、彼は満面の笑みを浮かべた。"
+  }
+ },
+ "grumble|v": {
+  "ja": "不平を言う",
+  "note": "同 complain",
+  "ex": {
+   "en": "My brother always ( ) when he has to get up early on Sundays.",
+   "ans": "grumbles",
+   "ch": [
+    "grumbles",
+    "deducts",
+    "censors",
+    "devours"
+   ],
+   "ja": "兄は日曜に早起きしなければならないといつも文句を言う。"
+  }
+ },
+ "haunt|v": {
+  "ja": "つきまとう・(幽霊が)出る",
+  "note": "haunted house＝幽霊屋敷",
+  "ex": {
+   "en": "The memory of the accident ( ) him for many years.",
+   "ans": "haunted",
+   "ch": [
+    "haunted",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "その事故の記憶は何年も彼につきまとった。"
+  }
+ },
+ "heed|v": {
+  "ja": "注意を払う",
+  "note": "名詞「注意」",
+  "ex": {
+   "en": "The climbers did not ( ) the warning about the coming storm.",
+   "ans": "heed",
+   "ch": [
+    "heed",
+    "sneeze",
+    "shiver",
+    "blush"
+   ],
+   "ja": "登山者たちは近づく嵐についての警告に注意を払わなかった。"
+  }
+ },
+ "intoxicate|v": {
+  "ja": "酔わせる・夢中にさせる",
+  "note": "intoxicated＝酔った・夢中になった",
+  "ex": {
+   "en": "Just one glass of wine is enough to ( ) him.",
+   "ans": "intoxicate",
+   "ch": [
+    "intoxicate",
+    "sneeze",
+    "shiver",
+    "blush"
+   ],
+   "ja": "ワイン1杯で彼は酔ってしまう。"
+  }
+ },
+ "intrude|v": {
+  "ja": "侵入する・じゃまをする",
+  "note": "intruder＝侵入者",
+  "ex": {
+   "en": "A bear ( ) into the campsite looking for food.",
+   "ans": "intruded",
+   "ch": [
+    "intruded",
+    "deducted",
+    "censored",
+    "devoured"
+   ],
+   "ja": "クマが食べ物を探してキャンプ場に侵入した。"
+  }
+ },
+ "leap|v": {
+  "ja": "跳ぶ",
+  "note": "leap-leapt(leaped)",
+  "ex": {
+   "en": "The cat ( ) onto the kitchen table to steal a fish.",
+   "ans": "leapt",
+   "ch": [
+    "leapt",
+    "deducted",
+    "censored",
+    "devoured"
+   ],
+   "ja": "猫は魚を盗もうと台所のテーブルに跳び乗った。"
+  }
+ },
+ "lessen|v": {
+  "ja": "減らす・軽くする",
+  "note": "同 reduce",
+  "ex": {
+   "en": "Wearing a helmet can ( ) the risk of serious injury.",
+   "ans": "lessen",
+   "ch": [
+    "lessen",
+    "sneeze",
+    "shiver",
+    "blush"
+   ],
+   "ja": "ヘルメットをかぶると大けがの危険を減らせる。"
+  }
+ },
+ "loathe|v": {
+  "ja": "ひどく嫌う",
+  "note": "loathsome＝ひどくいやな",
+  "ex": {
+   "en": "Most cats ( ) water and run away when you try to bathe them.",
+   "ans": "loathe",
+   "ch": [
+    "loathe",
+    "sneeze",
+    "shiver",
+    "blush"
+   ],
+   "ja": "たいていの猫は水がひどく嫌いで、お風呂に入れようとすると逃げ出す。"
+  }
+ },
+ "marvel|v": {
+  "ja": "驚嘆する",
+  "note": "marvel at〜／marvelous",
+  "ex": {
+   "en": "Visitors ( ) at the size of the ancient temple.",
+   "ans": "marveled",
+   "ch": [
+    "marveled",
+    "deducted",
+    "censored",
+    "devoured"
+   ],
+   "ja": "訪問者たちはその古代寺院の大きさに驚嘆した。"
+  }
+ },
+ "mingle|v": {
+  "ja": "混ざる・交わる",
+  "note": "mingle with〜＝〜と交流する",
+  "ex": {
+   "en": "In this dish, sweet and sour flavors ( ) perfectly.",
+   "ans": "mingle",
+   "ch": [
+    "mingle",
+    "deduct",
+    "censor",
+    "devour"
+   ],
+   "ja": "この料理では甘味と酸味が完ぺきに混ざり合っている。"
+  }
+ },
+ "mold|v": {
+  "ja": "形成する・型で作る",
+  "note": "名詞「型・カビ」",
+  "ex": {
+   "en": "Experiences in childhood help ( ) a person's character.",
+   "ans": "mold",
+   "ch": [
+    "mold",
+    "sneeze",
+    "shiver",
+    "blush"
+   ],
+   "ja": "子ども時代の経験は人の性格を形づくる助けとなる。"
+  }
+ },
+ "mourn|v": {
+  "ja": "悲しむ・悼む",
+  "note": "mourn for〜／mourning＝哀悼",
+  "ex": {
+   "en": "The villagers still ( ) for the fishermen who were lost at sea.",
+   "ans": "mourn",
+   "ch": [
+    "mourn",
+    "sneeze",
+    "shiver",
+    "blush"
+   ],
+   "ja": "村人たちは海で行方不明になった漁師たちを今も悼んでいる。"
+  }
+ },
+ "multiply|v": {
+  "ja": "増やす・掛け算する",
+  "note": "multiplication＝掛け算・増加",
+  "ex": {
+   "en": "If you ( ) 6 by 7, you get 42.",
+   "ans": "multiply",
+   "ch": [
+    "multiply",
+    "sneeze",
+    "shiver",
+    "blush"
+   ],
+   "ja": "6に7を掛けると42になる。"
+  }
+ },
+ "muse|v": {
+  "ja": "物思いにふける",
+  "note": "muse on/about〜",
+  "ex": {
+   "en": "The poet ( ) on the meaning of life while walking by the sea.",
+   "ans": "mused",
+   "ch": [
+    "mused",
+    "deducted",
+    "censored",
+    "devoured"
+   ],
+   "ja": "詩人は海辺を歩きながら人生の意味について思いを巡らせた。"
+  }
+ },
+ "mutter|v": {
+  "ja": "つぶやく",
+  "note": "同 murmur",
+  "ex": {
+   "en": "The old man ( ) to himself as he searched for his glasses.",
+   "ans": "muttered",
+   "ch": [
+    "muttered",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "老人は眼鏡を探しながらぶつぶつ独り言を言った。"
+  }
+ },
+ "nourish|v": {
+  "ja": "養う・育てる",
+  "note": "nourishment＝栄養",
+  "ex": {
+   "en": "Healthy food ( ) both the body and the mind.",
+   "ans": "nourishes",
+   "ch": [
+    "nourishes",
+    "sneezes",
+    "shivers",
+    "blushes"
+   ],
+   "ja": "健康的な食べ物は体と心の両方を養う。"
+  }
+ },
+ "oblige|v": {
+  "ja": "義務づける・余儀なくさせる",
+  "note": "be obliged to do＝〜せざるをえない",
+  "ex": {
+   "en": "Bad weather ( ) us to cancel the school trip to the mountains.",
+   "ans": "obliged",
+   "ch": [
+    "obliged",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "悪天候のため、私たちは山への遠足を中止せざるをえなかった。"
+  }
+ },
+ "obsess|v": {
+  "ja": "取りつく・夢中にさせる",
+  "note": "be obsessed with〜＝〜に取りつかれる",
+  "ex": {
+   "en": "The fear of failure ( ) him so much that he could not sleep.",
+   "ans": "obsessed",
+   "ch": [
+    "obsessed",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "失敗への恐怖が頭から離れず、彼は眠れなかった。"
+  }
+ },
+ "obstruct|v": {
+  "ja": "妨げる・ふさぐ",
+  "note": "obstruction＝妨害",
+  "ex": {
+   "en": "Tall buildings now ( ) the view of the mountains from our window.",
+   "ans": "obstruct",
+   "ch": [
+    "obstruct",
+    "sneeze",
+    "shiver",
+    "blush"
+   ],
+   "ja": "今では高い建物が窓からの山の眺めをさえぎっている。"
+  }
+ },
+ "offend|v": {
+  "ja": "怒らせる・感情を害する",
+  "note": "offense／offensive＝不快な",
+  "ex": {
+   "en": "I hope my comment about your painting didn't ( ) you.",
+   "ans": "offend",
+   "ch": [
+    "offend",
+    "sneeze",
+    "shiver",
+    "blush"
+   ],
+   "ja": "あなたの絵についての私の発言で気分を害していなければよいのですが。"
+  }
+ },
+ "overhear|v": {
+  "ja": "ふと耳にする",
+  "note": "overhear-overheard-overheard",
+  "ex": {
+   "en": "I ( ) two girls talking about the school festival on the bus.",
+   "ans": "overheard",
+   "ch": [
+    "overheard",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "バスの中で2人の女の子が文化祭の話をしているのをふと耳にした。"
+  }
+ },
+ "pant|v": {
+  "ja": "あえぐ",
+  "note": "同 gasp",
+  "ex": {
+   "en": "The runners crossed the finish line, ( ) for breath.",
+   "ans": "panting",
+   "ch": [
+    "panting",
+    "deducting",
+    "censoring",
+    "devouring"
+   ],
+   "ja": "ランナーたちは息を切らしながらゴールラインを越えた。"
+  }
+ },
+ "paralyze|v": {
+  "ja": "まひさせる",
+  "note": "paralysis＝まひ",
+  "ex": {
+   "en": "The strike ( ) the city's bus and train services.",
+   "ans": "paralyzed",
+   "ch": [
+    "paralyzed",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "ストライキで市のバスと電車がまひした。"
+  }
+ },
+ "peer|v": {
+  "ja": "じっと見る",
+  "note": "peer at/into〜",
+  "ex": {
+   "en": "The child ( ) into the fish tank, looking for the tiny shrimp.",
+   "ans": "peered",
+   "ch": [
+    "peered",
+    "deducted",
+    "censored",
+    "devoured"
+   ],
+   "ja": "その子は小さなエビを探して水槽の中をじっとのぞきこんだ。"
+  }
+ },
+ "penetrate|v": {
+  "ja": "貫通する・浸透する",
+  "note": "penetration＝貫通・浸透",
+  "ex": {
+   "en": "The sunlight could not ( ) the thick forest.",
+   "ans": "penetrate",
+   "ch": [
+    "penetrate",
+    "sneeze",
+    "shiver",
+    "blush"
+   ],
+   "ja": "日光はその深い森を通り抜けることができなかった。"
+  }
+ },
+ "perish|v": {
+  "ja": "死ぬ・滅びる・腐る",
+  "note": "perishable＝腐りやすい",
+  "ex": {
+   "en": "Fresh fruit will quickly ( ) if you leave it in a hot room.",
+   "ans": "perish",
+   "ch": [
+    "perish",
+    "deduct",
+    "censor",
+    "devour"
+   ],
+   "ja": "暑い部屋に置いておくと、新鮮な果物はすぐに傷んでしまう。"
+  }
+ },
+ "perplex|v": {
+  "ja": "当惑させる",
+  "note": "perplexed＝当惑した",
+  "ex": {
+   "en": "The strange results of the experiment ( ) the scientists.",
+   "ans": "perplexed",
+   "ch": [
+    "perplexed",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "実験の奇妙な結果は科学者たちを当惑させた。"
+  }
+ },
+ "persecute|v": {
+  "ja": "迫害する",
+  "note": "persecution＝迫害",
+  "ex": {
+   "en": "Scientists who disagreed with the king were ( ) and forced to leave the country.",
+   "ans": "persecuted",
+   "ch": [
+    "persecuted",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "王に反対した科学者たちは迫害され、国外へ追われた。"
+  }
+ },
+ "persevere|v": {
+  "ja": "辛抱する・やり抜く",
+  "note": "perseverance＝忍耐",
+  "ex": {
+   "en": "The rescue team ( ) through the night and finally found the lost hikers.",
+   "ans": "persevered",
+   "ch": [
+    "persevered",
+    "deducted",
+    "censored",
+    "devoured"
+   ],
+   "ja": "救助隊は夜通し粘り強く捜索を続け、ついに行方不明のハイカーたちを見つけた。"
+  }
+ },
+ "pierce|v": {
+  "ja": "貫く・穴をあける",
+  "note": "piercing＝鋭い",
+  "ex": {
+   "en": "She had her ears ( ) on her sixteenth birthday.",
+   "ans": "pierced",
+   "ch": [
+    "pierced",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "彼女は16歳の誕生日に耳にピアスの穴をあけた。"
+  }
+ },
+ "plead|v": {
+  "ja": "嘆願する",
+  "note": "plead with 人 to do",
+  "ex": {
+   "en": "The lawyer ( ) for mercy on behalf of the young driver.",
+   "ans": "pleaded",
+   "ch": [
+    "pleaded",
+    "deducted",
+    "censored",
+    "devoured"
+   ],
+   "ja": "弁護士は若い運転手のために寛大な処置を嘆願した。"
+  }
+ },
+ "plunge|v": {
+  "ja": "突っ込む・飛び込む",
+  "note": "名詞「飛び込み・急落」",
+  "ex": {
+   "en": "He ( ) into the cold river to save the drowning child.",
+   "ans": "plunged",
+   "ch": [
+    "plunged",
+    "deducted",
+    "censored",
+    "sneezed"
+   ],
+   "ja": "彼はおぼれている子どもを助けるために冷たい川に飛び込んだ。"
+  }
+ },
+ "preach|v": {
+  "ja": "説教する",
+  "note": "preacher＝説教者",
+  "ex": {
+   "en": "My father always ( ) about the importance of saving money.",
+   "ans": "preaches",
+   "ch": [
+    "preaches",
+    "sneezes",
+    "shivers",
+    "deducts"
+   ],
+   "ja": "父はいつも貯金の大切さについて説教する。"
+  }
+ },
+ "proclaim|v": {
+  "ja": "宣言する",
+  "note": "proclamation＝宣言",
+  "ex": {
+   "en": "The poster ( ) that the festival would be the biggest in the town's history.",
+   "ans": "proclaimed",
+   "ch": [
+    "proclaimed",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "ポスターはその祭りが町の歴史上最大のものになると宣言していた。"
+  }
+ },
+ "rattle|v": {
+  "ja": "ガタガタ音を立てる",
+  "note": "名詞「ガラガラ(おもちゃ)」",
+  "ex": {
+   "en": "The old bus ( ) along the bumpy mountain road.",
+   "ans": "rattled",
+   "ch": [
+    "rattled",
+    "deducted",
+    "censored",
+    "devoured"
+   ],
+   "ja": "古いバスはでこぼこの山道をガタガタ音を立てて走った。"
+  }
+ },
+ "reap|v": {
+  "ja": "刈り取る・(報いを)受ける",
+  "note": "reap the benefits＝恩恵を受ける",
+  "ex": {
+   "en": "Farmers in the village ( ) the wheat at the end of summer.",
+   "ans": "reap",
+   "ch": [
+    "reap",
+    "sneeze",
+    "shiver",
+    "blush"
+   ],
+   "ja": "村の農家は夏の終わりに小麦を刈り取る。"
+  }
+ },
+ "rear|v": {
+  "ja": "育てる",
+  "note": "同 raise, bring up",
+  "ex": {
+   "en": "She ( ) three children by herself after her husband died.",
+   "ans": "reared",
+   "ch": [
+    "reared",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "夫が亡くなった後、彼女は1人で3人の子どもを育てた。"
+  }
+ },
+ "rebel|v": {
+  "ja": "反抗する・反乱を起こす",
+  "note": "rebellion＝反乱／rebellious",
+  "ex": {
+   "en": "The people ( ) against the cruel king and took over the castle.",
+   "ans": "rebelled",
+   "ch": [
+    "rebelled",
+    "deducted",
+    "censored",
+    "devoured"
+   ],
+   "ja": "人々は残酷な王に反抗して城を占拠した。"
+  }
+ },
+ "rebuke|v": {
+  "ja": "強く非難する・叱責する",
+  "note": "同 scold",
+  "ex": {
+   "en": "The minister was publicly ( ) for his careless remarks about women.",
+   "ans": "rebuked",
+   "ch": [
+    "rebuked",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "その大臣は女性についての軽率な発言で公に非難された。"
+  }
+ },
+ "recede|v": {
+  "ja": "後退する・引く",
+  "note": "recession＝景気後退",
+  "ex": {
+   "en": "His hair began to ( ) when he was in his thirties.",
+   "ans": "recede",
+   "ch": [
+    "recede",
+    "deduct",
+    "censor",
+    "devour"
+   ],
+   "ja": "彼の髪は30代で後退し始めた。"
+  }
+ },
+ "reckon|v": {
+  "ja": "思う・計算する",
+  "note": "reckon on〜＝〜を当てにする",
+  "ex": {
+   "en": "The cost of the repairs was ( ) at about two million yen.",
+   "ans": "reckoned",
+   "ch": [
+    "reckoned",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "修理費は約200万円と見積もられた。"
+  }
+ },
+ "recollect|v": {
+  "ja": "思い出す",
+  "note": "recollection＝記憶・回想",
+  "ex": {
+   "en": "My grandmother likes to ( ) her school days during the war.",
+   "ans": "recollect",
+   "ch": [
+    "recollect",
+    "sneeze",
+    "shiver",
+    "blush"
+   ],
+   "ja": "祖母は戦時中の学生時代を思い出すのが好きだ。"
+  }
+ },
+ "refine|v": {
+  "ja": "精製する・洗練する",
+  "note": "refined＝洗練された",
+  "ex": {
+   "en": "The writer spent months ( ) her story before sending it to the publisher.",
+   "ans": "refining",
+   "ch": [
+    "refining",
+    "sneezing",
+    "shivering",
+    "blushing"
+   ],
+   "ja": "その作家は出版社に送る前に何か月もかけて物語に磨きをかけた。"
+  }
+ },
+ "reign|v": {
+  "ja": "君臨する・支配する",
+  "note": "名詞「治世」",
+  "ex": {
+   "en": "Silence ( ) in the classroom as the teacher handed out the test.",
+   "ans": "reigned",
+   "ch": [
+    "reigned",
+    "deducted",
+    "censored",
+    "devoured"
+   ],
+   "ja": "先生がテストを配る間、教室は静まり返っていた。"
+  }
+ },
+ "render|v": {
+  "ja": "〜にする・与える・訳す",
+  "note": "render O C＝OをCにする",
+  "ex": {
+   "en": "The translator ( ) the old poem into modern Japanese.",
+   "ans": "rendered",
+   "ch": [
+    "rendered",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "翻訳者はその古い詩を現代の日本語に訳した。"
+  }
+ },
+ "renounce|v": {
+  "ja": "放棄する",
+  "note": "renunciation＝放棄",
+  "ex": {
+   "en": "He ( ) his right to the family fortune.",
+   "ans": "renounced",
+   "ch": [
+    "renounced",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "彼は一家の財産を受け継ぐ権利を放棄した。"
+  }
+ },
+ "repel|v": {
+  "ja": "追い払う・はじく",
+  "note": "repellent＝虫よけ",
+  "ex": {
+   "en": "This spray ( ) mosquitoes for up to eight hours.",
+   "ans": "repels",
+   "ch": [
+    "repels",
+    "sneezes",
+    "shivers",
+    "blushes"
+   ],
+   "ja": "このスプレーは最大8時間、蚊を寄せつけない。"
+  }
+ },
+ "repent|v": {
+  "ja": "後悔する",
+  "note": "repentance＝後悔",
+  "ex": {
+   "en": "The thief said he deeply ( ) his crimes.",
+   "ans": "repented",
+   "ch": [
+    "repented",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "泥棒は自分の罪を深く悔いていると言った。"
+  }
+ },
+ "reproach|v": {
+  "ja": "非難する・とがめる",
+  "note": "reproach A for B",
+  "ex": {
+   "en": "Don't ( ) yourself for something you couldn't control.",
+   "ans": "reproach",
+   "ch": [
+    "reproach",
+    "sneeze",
+    "shiver",
+    "blush"
+   ],
+   "ja": "自分ではどうにもできなかったことで自分を責めてはいけない。"
+  }
+ },
+ "restrain|v": {
+  "ja": "抑える・制止する",
+  "note": "restraint＝抑制",
+  "ex": {
+   "en": "Two security guards had to ( ) the angry customer at the counter.",
+   "ans": "restrain",
+   "ch": [
+    "restrain",
+    "sneeze",
+    "shiver",
+    "blush"
+   ],
+   "ja": "2人の警備員がカウンターで怒った客を取り押さえなければならなかった。"
+  }
+ },
+ "retort|v": {
+  "ja": "言い返す",
+  "note": "名詞「口答え」",
+  "ex": {
+   "en": "\"That's not my fault!\" she ( ) angrily.",
+   "ans": "retorted",
+   "ch": [
+    "retorted",
+    "deducted",
+    "censored",
+    "devoured"
+   ],
+   "ja": "「私のせいじゃない！」と彼女は怒って言い返した。"
+  }
+ },
+ "retract|v": {
+  "ja": "引っ込める・撤回する",
+  "note": "retraction＝撤回",
+  "ex": {
+   "en": "A turtle can ( ) its head into its shell when it is in danger.",
+   "ans": "retract",
+   "ch": [
+    "retract",
+    "sneeze",
+    "shiver",
+    "blush"
+   ],
+   "ja": "カメは危険なとき頭を甲羅の中に引っ込めることができる。"
+  }
+ },
+ "retreat|v": {
+  "ja": "退却する・引きこもる",
+  "note": "名詞「退却・隠れ家」",
+  "ex": {
+   "en": "When the dog barked, the cat ( ) under the sofa.",
+   "ans": "retreated",
+   "ch": [
+    "retreated",
+    "deducted",
+    "censored",
+    "devoured"
+   ],
+   "ja": "犬がほえると、猫はソファの下に逃げ込んだ。"
+  }
+ },
+ "revenge|v": {
+  "ja": "復讐する",
+  "note": "revenge oneself on〜",
+  "ex": {
+   "en": "The hero of the story swore to ( ) his brother's death.",
+   "ans": "revenge",
+   "ch": [
+    "revenge",
+    "sneeze",
+    "shiver",
+    "blush"
+   ],
+   "ja": "物語の主人公は兄の死の復讐をすると誓った。"
+  }
+ },
+ "revoke|v": {
+  "ja": "取り消す・無効にする",
+  "note": "revocation＝取り消し",
+  "ex": {
+   "en": "The school ( ) its decision after many parents complained.",
+   "ans": "revoked",
+   "ch": [
+    "revoked",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "多くの保護者が苦情を言った後、学校は決定を取り消した。"
+  }
+ },
+ "ridicule|v": {
+  "ja": "あざける",
+  "note": "ridiculous＝ばかげた",
+  "ex": {
+   "en": "The new singer's strange outfit was ( ) on social media.",
+   "ans": "ridiculed",
+   "ch": [
+    "ridiculed",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "その新人歌手の奇妙な衣装はSNSで笑いものにされた。"
+  }
+ },
+ "roam|v": {
+  "ja": "歩き回る",
+  "note": "同 wander",
+  "ex": {
+   "en": "Wild deer ( ) freely in this national park.",
+   "ans": "roam",
+   "ch": [
+    "roam",
+    "deduct",
+    "censor",
+    "devour"
+   ],
+   "ja": "この国立公園では野生のシカが自由に歩き回っている。"
+  }
+ },
+ "rotate|v": {
+  "ja": "回転する・交代させる",
+  "note": "rotation＝回転・交代",
+  "ex": {
+   "en": "Farmers ( ) their crops each year to keep the soil healthy.",
+   "ans": "rotate",
+   "ch": [
+    "rotate",
+    "sneeze",
+    "blush",
+    "deduct"
+   ],
+   "ja": "農家は土壌を健康に保つため、毎年作物を輪作する。"
+  }
+ },
+ "scorn|v": {
+  "ja": "軽蔑する",
+  "note": "scornful＝軽蔑した",
+  "ex": {
+   "en": "He ( ) anyone who did not share his opinions.",
+   "ans": "scorned",
+   "ch": [
+    "scorned",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "彼は自分と意見を同じくしない人を誰であれ軽蔑した。"
+  }
+ },
+ "seize|v": {
+  "ja": "つかむ・押収する",
+  "note": "seize the chance＝機会をつかむ",
+  "ex": {
+   "en": "You should ( ) this chance to study abroad.",
+   "ans": "seize",
+   "ch": [
+    "seize",
+    "sneeze",
+    "shiver",
+    "blush"
+   ],
+   "ja": "この留学の機会をつかむべきだ。"
+  }
+ },
+ "shiver|v": {
+  "ja": "震える",
+  "note": "shiver with cold＝寒さで震える",
+  "ex": {
+   "en": "Just thinking about the ghost story made the children ( ).",
+   "ans": "shiver",
+   "ch": [
+    "shiver",
+    "deduct",
+    "censor",
+    "devour"
+   ],
+   "ja": "怪談のことを考えただけで子どもたちは震えた。"
+  }
+ },
+ "shove|v": {
+  "ja": "押す・押し込む",
+  "note": "同 push",
+  "ex": {
+   "en": "He ( ) his clothes into the bag and ran out.",
+   "ans": "shoved",
+   "ch": [
+    "shoved",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "彼は服をかばんに押し込んで走って出て行った。"
+  }
+ },
+ "shrug|v": {
+  "ja": "肩をすくめる",
+  "note": "shrug off〜＝〜を受け流す",
+  "ex": {
+   "en": "The champion ( ) off the criticism and focused on his next fight.",
+   "ans": "shrugged",
+   "ch": [
+    "shrugged",
+    "deducted",
+    "censored",
+    "devoured"
+   ],
+   "ja": "チャンピオンは批判を受け流して次の試合に集中した。"
+  }
+ },
+ "shudder|v": {
+  "ja": "身震いする・揺れる",
+  "note": "shudder at〜＝〜にぞっとする",
+  "ex": {
+   "en": "The whole building ( ) as the heavy train passed by.",
+   "ans": "shuddered",
+   "ch": [
+    "shuddered",
+    "deducted",
+    "censored",
+    "devoured"
+   ],
+   "ja": "重い列車が通り過ぎると建物全体が揺れた。"
+  }
+ },
+ "sigh|v": {
+  "ja": "ため息をつく",
+  "note": "名詞「ため息」",
+  "ex": {
+   "en": "She ( ) with relief when she found her lost passport.",
+   "ans": "sighed",
+   "ch": [
+    "sighed",
+    "deducted",
+    "censored",
+    "devoured"
+   ],
+   "ja": "なくしたパスポートが見つかって、彼女は安堵のため息をついた。"
+  }
+ },
+ "signify|v": {
+  "ja": "示す・意味する",
+  "note": "significance＝重要性・意味",
+  "ex": {
+   "en": "A red flag on the beach ( ) that swimming is dangerous.",
+   "ans": "signifies",
+   "ch": [
+    "signifies",
+    "sneezes",
+    "shivers",
+    "blushes"
+   ],
+   "ja": "浜辺の赤い旗は遊泳が危険であることを示している。"
+  }
+ },
+ "sneer|v": {
+  "ja": "冷笑する",
+  "note": "sneer at〜",
+  "ex": {
+   "en": "Some people ( ) at his dream of becoming an astronaut, but he never gave up.",
+   "ans": "sneered",
+   "ch": [
+    "sneered",
+    "deducted",
+    "censored",
+    "devoured"
+   ],
+   "ja": "宇宙飛行士になるという彼の夢を冷笑する人もいたが、彼は決してあきらめなかった。"
+  }
+ },
+ "sneeze|v": {
+  "ja": "くしゃみをする",
+  "note": "名詞も同形",
+  "ex": {
+   "en": "The dust in the old storeroom made me ( ) many times.",
+   "ans": "sneeze",
+   "ch": [
+    "sneeze",
+    "deduct",
+    "censor",
+    "devour"
+   ],
+   "ja": "古い物置のほこりで何度もくしゃみが出た。"
+  }
+ },
+ "sniff|v": {
+  "ja": "くんくんかぐ",
+  "note": "名詞「においをかぐこと」",
+  "ex": {
+   "en": "She ( ) the milk to check whether it had gone bad.",
+   "ans": "sniffed",
+   "ch": [
+    "sniffed",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "彼女は牛乳が腐っていないか確かめるためににおいをかいだ。"
+  }
+ },
+ "soothe|v": {
+  "ja": "なだめる・和らげる",
+  "note": "soothing＝心を落ち着かせる",
+  "ex": {
+   "en": "This cream will ( ) the pain of your sunburn.",
+   "ans": "soothe",
+   "ch": [
+    "soothe",
+    "sneeze",
+    "shiver",
+    "deduct"
+   ],
+   "ja": "このクリームは日焼けの痛みを和らげてくれる。"
+  }
+ },
+ "spill|v": {
+  "ja": "こぼす",
+  "note": "名詞「こぼれること」",
+  "ex": {
+   "en": "Be careful not to ( ) your coffee on the computer.",
+   "ans": "spill",
+   "ch": [
+    "spill",
+    "sneeze",
+    "shiver",
+    "blush"
+   ],
+   "ja": "パソコンにコーヒーをこぼさないように気をつけて。"
+  }
+ },
+ "split|v": {
+  "ja": "裂く・割れる",
+  "note": "split-split-split",
+  "ex": {
+   "en": "The wooden board ( ) in two when the karate student hit it.",
+   "ans": "split",
+   "ch": [
+    "split",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "空手の生徒がたたくと、木の板は2つに割れた。"
+  }
+ },
+ "squeeze|v": {
+  "ja": "絞る・押し込む",
+  "note": "名詞「圧搾・ひと絞り」",
+  "ex": {
+   "en": "Please ( ) some lemon juice over the grilled fish.",
+   "ans": "squeeze",
+   "ch": [
+    "squeeze",
+    "sneeze",
+    "shiver",
+    "blush"
+   ],
+   "ja": "焼き魚にレモン汁を少し絞ってください。"
+  }
+ },
+ "startle|v": {
+  "ja": "びっくりさせる",
+  "note": "startling＝驚くべき",
+  "ex": {
+   "en": "A loud knock at the door ( ) everyone in the room.",
+   "ans": "startled",
+   "ch": [
+    "startled",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "ドアを大きくノックする音に部屋の全員がびっくりした。"
+  }
+ },
+ "steer|v": {
+  "ja": "操縦する・導く",
+  "note": "steering wheel＝ハンドル",
+  "ex": {
+   "en": "He carefully ( ) the boat between the rocks.",
+   "ans": "steered",
+   "ch": [
+    "steered",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "彼は岩の間を慎重にボートを操縦した。"
+  }
+ },
+ "stink|v": {
+  "ja": "悪臭を放つ",
+  "note": "stink-stank-stunk",
+  "ex": {
+   "en": "The garbage ( ) after sitting in the sun all day.",
+   "ans": "stank",
+   "ch": [
+    "stank",
+    "deducted",
+    "censored",
+    "devoured"
+   ],
+   "ja": "一日中日なたに置かれていたごみはひどいにおいがした。"
+  }
+ },
+ "stir|v": {
+  "ja": "かき混ぜる・かき立てる",
+  "note": "stir up〜＝〜をかき立てる",
+  "ex": {
+   "en": "Keep ( ) the soup so that it doesn't burn.",
+   "ans": "stirring",
+   "ch": [
+    "stirring",
+    "sneezing",
+    "shivering",
+    "blushing"
+   ],
+   "ja": "焦げないようにスープをかき混ぜ続けなさい。"
+  }
+ },
+ "stoop|v": {
+  "ja": "かがむ・身を落とす",
+  "note": "stoop to〜＝〜するまで落ちぶれる",
+  "ex": {
+   "en": "I can't believe he would ( ) to cheating in a game with children.",
+   "ans": "stoop",
+   "ch": [
+    "stoop",
+    "deduct",
+    "censor",
+    "devour"
+   ],
+   "ja": "子ども相手のゲームで彼がずるをするまでに落ちぶれるなんて信じられない。"
+  }
+ },
+ "strip|v": {
+  "ja": "はぎ取る・服を脱ぐ",
+  "note": "名詞「細長い一片」",
+  "ex": {
+   "en": "Strong winds ( ) the leaves from the trees.",
+   "ans": "stripped",
+   "ch": [
+    "stripped",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "強風で木々の葉がはぎ取られた。"
+  }
+ },
+ "stumble|v": {
+  "ja": "つまずく",
+  "note": "stumble on/across〜＝〜に偶然出くわす",
+  "ex": {
+   "en": "I ( ) over a tree root while jogging in the park.",
+   "ans": "stumbled",
+   "ch": [
+    "stumbled",
+    "deducted",
+    "censored",
+    "devoured"
+   ],
+   "ja": "公園でジョギング中に木の根につまずいた。"
+  }
+ },
+ "stun|v": {
+  "ja": "気絶させる・唖然とさせる",
+  "note": "stunning＝すばらしい",
+  "ex": {
+   "en": "The boxer was ( ) by a hard punch in the first round.",
+   "ans": "stunned",
+   "ch": [
+    "stunned",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "そのボクサーは第1ラウンドの強烈なパンチで気絶した。"
+  }
+ },
+ "subdue|v": {
+  "ja": "抑える・征服する",
+  "note": "subdued＝控えめな",
+  "ex": {
+   "en": "The firefighters finally ( ) the flames after six hours.",
+   "ans": "subdued",
+   "ch": [
+    "subdued",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "消防士たちは6時間後にようやく火を鎮めた。"
+  }
+ },
+ "subside|v": {
+  "ja": "静まる・おさまる",
+  "note": "subsidence＝沈下・鎮静",
+  "ex": {
+   "en": "We waited in the café until the storm ( ).",
+   "ans": "subsided",
+   "ch": [
+    "subsided",
+    "deducted",
+    "censored",
+    "devoured"
+   ],
+   "ja": "私たちは嵐がおさまるまでカフェで待った。"
+  }
+ },
+ "subtract|v": {
+  "ja": "引く・減じる",
+  "note": "subtraction＝引き算",
+  "ex": {
+   "en": "When you ( ) the cost of the ticket, the trip was actually quite cheap.",
+   "ans": "subtract",
+   "ch": [
+    "subtract",
+    "sneeze",
+    "shiver",
+    "blush"
+   ],
+   "ja": "チケット代を差し引くと、その旅行は実際にはかなり安かった。"
+  }
+ },
+ "succumb|v": {
+  "ja": "屈する",
+  "note": "succumb to〜",
+  "ex": {
+   "en": "Tired after a long day, he finally ( ) to sleep on the sofa.",
+   "ans": "succumbed",
+   "ch": [
+    "succumbed",
+    "deducted",
+    "censored",
+    "devoured"
+   ],
+   "ja": "長い一日で疲れて、彼はついにソファで眠りに落ちた。"
+  }
+ },
+ "summon|v": {
+  "ja": "呼び出す・召喚する",
+  "note": "summons＝召喚状",
+  "ex": {
+   "en": "The principal ( ) the two students to her office.",
+   "ans": "summoned",
+   "ch": [
+    "summoned",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "校長は2人の生徒を校長室に呼び出した。"
+  }
+ },
+ "supersede|v": {
+  "ja": "取って代わる",
+  "note": "同 replace",
+  "ex": {
+   "en": "Smartphones have largely ( ) digital cameras in recent years.",
+   "ans": "superseded",
+   "ch": [
+    "superseded",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "近年、スマートフォンがデジタルカメラにほぼ取って代わった。"
+  }
+ },
+ "surrender|v": {
+  "ja": "降伏する・引き渡す",
+  "note": "surrender to〜＝〜に降伏する",
+  "ex": {
+   "en": "The thief finally ( ) his gun to the police officer.",
+   "ans": "surrendered",
+   "ch": [
+    "surrendered",
+    "deducted",
+    "censored",
+    "devoured"
+   ],
+   "ja": "泥棒はついに警察官に銃を引き渡した。"
+  }
+ },
+ "swear|v": {
+  "ja": "誓う・ののしる",
+  "note": "swear-swore-sworn",
+  "ex": {
+   "en": "In court, witnesses must ( ) to tell the whole truth.",
+   "ans": "swear",
+   "ch": [
+    "swear",
+    "deduct",
+    "censor",
+    "devour"
+   ],
+   "ja": "法廷では、証人はすべて真実を述べると誓わなければならない。"
+  }
+ },
+ "swell|v": {
+  "ja": "ふくらむ・増える",
+  "note": "swell-swelled-swollen",
+  "ex": {
+   "en": "The river began to ( ) after three days of heavy rain.",
+   "ans": "swell",
+   "ch": [
+    "swell",
+    "deduct",
+    "censor",
+    "devour"
+   ],
+   "ja": "3日間の大雨の後、川が増水し始めた。"
+  }
+ },
+ "tempt|v": {
+  "ja": "誘惑する・〜する気にさせる",
+  "note": "temptation＝誘惑",
+  "ex": {
+   "en": "The cool sea ( ) us to go for a swim.",
+   "ans": "tempted",
+   "ch": [
+    "tempted",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "涼しげな海を見て、私たちは泳ぎに行きたくなった。"
+  }
+ },
+ "terminate|v": {
+  "ja": "終わらせる・終点となる",
+  "note": "termination／terminal＝終点",
+  "ex": {
+   "en": "This train ( ) at the next station, so all passengers must get off.",
+   "ans": "terminates",
+   "ch": [
+    "terminates",
+    "sneezes",
+    "shivers",
+    "blushes"
+   ],
+   "ja": "この電車は次の駅で終点となるので、乗客は全員降りなければならない。"
+  }
+ },
+ "testify|v": {
+  "ja": "証言する・証明する",
+  "note": "testify to〜＝〜を証明する",
+  "ex": {
+   "en": "Her shaking hands ( ) to how nervous she was.",
+   "ans": "testified",
+   "ch": [
+    "testified",
+    "deducted",
+    "censored",
+    "devoured"
+   ],
+   "ja": "震える手が、彼女がどれほど緊張していたかを物語っていた。"
+  }
+ },
+ "thaw|v": {
+  "ja": "解ける・解凍する",
+  "note": "⇔ freeze",
+  "ex": {
+   "en": "Take the meat out of the freezer and let it ( ).",
+   "ans": "thaw",
+   "ch": [
+    "thaw",
+    "deduct",
+    "censor",
+    "devour"
+   ],
+   "ja": "肉を冷凍庫から出して解凍しなさい。"
+  }
+ },
+ "thrust|v": {
+  "ja": "押しつける・突き刺す",
+  "note": "thrust-thrust-thrust",
+  "ex": {
+   "en": "She ( ) a map into my hands and hurried away.",
+   "ans": "thrust",
+   "ch": [
+    "thrust",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "彼女は私の手に地図を押しつけて急いで去った。"
+  }
+ },
+ "torture|v": {
+  "ja": "拷問にかける・苦しめる",
+  "note": "名詞「拷問・苦痛」",
+  "ex": {
+   "en": "He was ( ) by guilt after lying to his best friend.",
+   "ans": "tortured",
+   "ch": [
+    "tortured",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "親友にうそをついた後、彼は罪悪感に苦しんだ。"
+  }
+ },
+ "transplant|v": {
+  "ja": "移植する",
+  "note": "名詞「移植」",
+  "ex": {
+   "en": "Doctors ( ) a new heart into the young patient.",
+   "ans": "transplanted",
+   "ch": [
+    "transplanted",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "医師たちは若い患者に新しい心臓を移植した。"
+  }
+ },
+ "tremble|v": {
+  "ja": "震える",
+  "note": "trembling＝震える",
+  "ex": {
+   "en": "Her hands ( ) as she opened the envelope with her exam results.",
+   "ans": "trembled",
+   "ch": [
+    "trembled",
+    "deducted",
+    "censored",
+    "devoured"
+   ],
+   "ja": "試験結果の入った封筒を開けるとき、彼女の手は震えた。"
+  }
+ },
+ "undo|v": {
+  "ja": "元に戻す・ほどく",
+  "note": "undo-undid-undone",
+  "ex": {
+   "en": "Once you send the message, you cannot ( ) it.",
+   "ans": "undo",
+   "ch": [
+    "undo",
+    "sneeze",
+    "shiver",
+    "blush"
+   ],
+   "ja": "一度メッセージを送ってしまうと、取り消すことはできない。"
+  }
+ },
+ "utter|v": {
+  "ja": "口に出す・発する",
+  "note": "形容詞「まったくの」",
+  "ex": {
+   "en": "She ( ) a cry of joy when she saw her name on the list.",
+   "ans": "uttered",
+   "ch": [
+    "uttered",
+    "sneezed",
+    "shivered",
+    "blushed"
+   ],
+   "ja": "名簿に自分の名前を見つけて、彼女は喜びの声を上げた。"
+  }
+ },
+ "vanish|v": {
+  "ja": "消える",
+  "note": "同 disappear",
+  "ex": {
+   "en": "The plane ( ) from the radar screen without warning.",
+   "ans": "vanished",
+   "ch": [
+    "vanished",
+    "deducted",
+    "censored",
+    "devoured"
+   ],
+   "ja": "その飛行機は何の前触れもなくレーダー画面から消えた。"
+  }
+ },
+ "wail|v": {
+  "ja": "泣き叫ぶ",
+  "note": "名詞「泣き声」",
+  "ex": {
+   "en": "The lost child was ( ) loudly in the middle of the mall.",
+   "ans": "wailing",
+   "ch": [
+    "wailing",
+    "deducting",
+    "censoring",
+    "devouring"
+   ],
+   "ja": "迷子の子どもがショッピングモールの真ん中で大声で泣き叫んでいた。"
+  }
+ },
+ "wander|v": {
+  "ja": "歩き回る・さまよう",
+  "note": "wander off＝はぐれる",
+  "ex": {
+   "en": "We spent the afternoon ( ) around the old streets of Kyoto.",
+   "ans": "wandering",
+   "ch": [
+    "wandering",
+    "deducting",
+    "censoring",
+    "devouring"
+   ],
+   "ja": "私たちは京都の古い通りをぶらぶら歩いて午後を過ごした。"
+  }
+ },
+ "wane|v": {
+  "ja": "衰える・(月が)欠ける",
+  "note": "⇔ wax",
+  "ex": {
+   "en": "The moon begins to ( ) a few days after the full moon.",
+   "ans": "wane",
+   "ch": [
+    "wane",
+    "deduct",
+    "censor",
+    "devour"
+   ],
+   "ja": "満月の数日後から月は欠け始める。"
+  }
+ }
+}

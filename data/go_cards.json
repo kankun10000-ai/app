@@ -1,0 +1,1022 @@
+[
+ {
+  "id": "GO-01",
+  "unit": "動詞の語法",
+  "title": "say / tell / speak / talk",
+  "level": "基礎",
+  "pattern": "say＋発言内容／tell＋人（＋内容）／speak＋言語・自動詞／talk to・with・about",
+  "points": [
+   "say は「言葉・発言内容」を目的語にとる。人は to A で示す（say to him）。",
+   "tell は「人」を目的語にとり、tell A B（人に話・道などを伝える）の形もとる。tell a lie / tell the truth / tell a story は人なしでも使う。",
+   "speak は言語（speak French）や「話す・声を出す」の自動詞。talk は自動詞中心で talk to / with A、talk about B。"
+  ],
+  "examples": [
+   {
+    "en": "Grandma told us a story about her childhood.",
+    "ja": "祖母は子どものころの話を私たちにしてくれた。"
+   },
+   {
+    "en": "My cousin speaks three languages.",
+    "ja": "いとこは3か国語を話す。"
+   }
+  ],
+  "steps": [
+   "空所の直後を見る：人なら tell、発言内容（言葉・what）なら say、言語なら speak。",
+   "直後が to / with / about なら talk（または speak）。"
+  ],
+  "pitfalls": [
+   "say me ～ は×（say to me ／ tell me）。",
+   "talk the truth は×（tell the truth）。",
+   "speak me / talk me のように人を直接目的語にしない。"
+  ],
+  "related": [
+   "GO-02",
+   "BUN-11"
+  ]
+ },
+ {
+  "id": "GO-02",
+  "unit": "動詞の語法",
+  "title": "伝達動詞の文型（tell A that / tell A to do / say that）",
+  "level": "基礎",
+  "pattern": "tell A that ～／tell A to do／say (to A) that ～",
+  "points": [
+   "tell は「人＋that 節」「人＋to do」の形をとる。",
+   "say は人を直接目的語にとれない。人を入れるなら say to A that ～。",
+   "指示・命令を伝えるのは tell A to do。say A to do は×。",
+   "speak / talk は that 節も「人＋to do」もとらない。"
+  ],
+  "examples": [
+   {
+    "en": "The coach told the players to drink more water.",
+    "ja": "コーチは選手たちにもっと水を飲むように言った。"
+   },
+   {
+    "en": "He said to me that the shop was closed.",
+    "ja": "彼は私に店は閉まっていると言った。"
+   }
+  ],
+  "steps": [
+   "空所の後ろが「人＋that 節」「人＋to do」なら tell。",
+   "後ろがいきなり that 節、または to＋人＋that 節なら say。"
+  ],
+  "pitfalls": [
+   "say him that ～ ／ say him to do は×。",
+   "tell that ～（人がない）は×。"
+  ],
+  "related": [
+   "GO-01",
+   "BUN-13",
+   "BUN-16"
+  ]
+ },
+ {
+  "id": "GO-03",
+  "unit": "動詞の語法",
+  "title": "talk A into / out of ～ing と persuade",
+  "level": "標準",
+  "pattern": "talk A into ～ing（説得して～させる）／talk A out of ～ing（説得してやめさせる）／persuade A to do",
+  "points": [
+   "talk A into ～ing＝説得して A に～させる。into の後ろは動名詞。",
+   "talk A out of ～ing＝説得して A に～をやめさせる。",
+   "persuade A to do＝説得して A に～させる（persuade A into ～ing も可）。",
+   "前置詞＋動名詞の型そのものは動名詞-17で確認する。"
+  ],
+  "examples": [
+   {
+    "en": "My sister talked me into joining the drama club.",
+    "ja": "姉に説得されて演劇部に入った。"
+   },
+   {
+    "en": "We talked Dad out of buying a new car.",
+    "ja": "私たちは父を説得して新車を買うのをやめさせた。"
+   }
+  ],
+  "steps": [
+   "into / out of の直後は ～ing。",
+   "後ろが to do なら persuade（talk は to do をとらない）。",
+   "「させる」なら into、「やめさせる」なら out of。"
+  ],
+  "pitfalls": [
+   "talk A to do は×。",
+   "into to do は×（into の後ろは名詞・動名詞）。"
+  ],
+  "related": [
+   "DO-17",
+   "GO-14"
+  ]
+ },
+ {
+  "id": "GO-04",
+  "unit": "動詞の語法",
+  "title": "rob A of B / steal B (from A)",
+  "level": "基礎",
+  "pattern": "rob A（人・場所）of B（物）／steal B（物）(from A)",
+  "points": [
+   "rob の目的語は「人・場所」。奪われた物は of B で示す。",
+   "steal の目的語は「物」。人・場所からは from A。",
+   "受動態は rob 型＝人が主語（be robbed of）、steal 型＝物が主語（be stolen）。態の問題は受動態-10で扱う。"
+  ],
+  "examples": [
+   {
+    "en": "Two men robbed the bank of a large amount of cash.",
+    "ja": "2人の男が銀行から大金を奪った。"
+   },
+   {
+    "en": "Someone stole my umbrella from the rack.",
+    "ja": "誰かが傘立てから私の傘を盗んだ。"
+   }
+  ],
+  "steps": [
+   "動詞の直後が人・場所なら rob、物なら steal。",
+   "rob は of、steal は from とセットで覚える。"
+  ],
+  "pitfalls": [
+   "rob money from him は×。",
+   "steal him of ～ は×。"
+  ],
+  "related": [
+   "JU-10",
+   "GO-05"
+  ]
+ },
+ {
+  "id": "GO-05",
+  "unit": "動詞の語法",
+  "title": "「奪う・取り除く」の A of B",
+  "level": "標準",
+  "pattern": "deprive / rid / clear / cure / relieve A of B（A から B を奪う・取り除く）",
+  "points": [
+   "「奪う・取り除く」の動詞は A（人・場所）＋of＋B（取り去る物）。of は「分離」を表す。",
+   "deprive＝奪う、rid＝取り除く、clear＝片づける、cure＝（病気を）治す、relieve＝（苦痛・負担を）やわらげる。",
+   "A と B の語順を逆にしない。"
+  ],
+  "examples": [
+   {
+    "en": "The doctor cured the boy of his cough.",
+    "ja": "医者は少年のせきを治した。"
+   },
+   {
+    "en": "The noise deprived us of sleep.",
+    "ja": "騒音で私たちは眠れなかった。"
+   }
+  ],
+  "steps": [
+   "空所の後ろの前置詞は of。",
+   "動詞の直後に「人・場所」、of の後ろに「取り去る物」が来ているか確認。"
+  ],
+  "pitfalls": [
+   "cure A from B は×（cure A of B）。",
+   "deprive B of A のような語順の逆転は×。"
+  ],
+  "related": [
+   "GO-04"
+  ]
+ },
+ {
+  "id": "GO-06",
+  "unit": "動詞の語法",
+  "title": "「伝える・思い出させる」の A of B",
+  "level": "基礎",
+  "pattern": "remind / inform / convince / warn / assure / notify A of B ／ A that ～",
+  "points": [
+   "「伝える・思い出させる・納得させる」の動詞は「人＋of＋内容」。",
+   "that 節もとれる：remind A that ～、inform A that ～、assure A that ～。",
+   "remind A to do＝A に～するのを忘れないよう言う。",
+   "主語が物でもよい：This song reminds me of ～（この歌で～を思い出す）。"
+  ],
+  "examples": [
+   {
+    "en": "This song reminds me of my school days.",
+    "ja": "この歌を聞くと学生時代を思い出す。"
+   },
+   {
+    "en": "The school informed parents of the schedule change.",
+    "ja": "学校は保護者に予定の変更を知らせた。"
+   }
+  ],
+  "steps": [
+   "動詞の直後は人、その後に of＋内容（または that 節）。",
+   "remind の後ろが行為なら A to do。"
+  ],
+  "pitfalls": [
+   "remind B of A のように人と内容を逆にしない。",
+   "remind A about B なども実際に使われるので誤りと決めつけない（前置詞を選ぶ問題の正解は of）。"
+  ],
+  "related": [
+   "GO-02"
+  ]
+ },
+ {
+  "id": "GO-07",
+  "unit": "動詞の語法",
+  "title": "紛らわしい自動詞・他動詞（lie / lay・rise / raise・sit / seat）",
+  "level": "基礎",
+  "pattern": "lie-lay-lain（自：横たわる）／lay-laid-laid（他：横たえる・置く）／rise-rose-risen（自）／raise-raised-raised（他）／seat oneself",
+  "points": [
+   "自動詞（目的語なし）：lie・rise・sit。他動詞（目的語あり）：lay・raise・seat。",
+   "lay は lie の過去形でもあり、lay（置く）の原形でもある。",
+   "seat は「座らせる」なので「座る」は be seated / seat oneself。",
+   "lie（うそをつく）は lie-lied-lied と別の活用。"
+  ],
+  "examples": [
+   {
+    "en": "The cat lay on the sofa all afternoon.",
+    "ja": "猫は午後ずっとソファーで寝そべっていた。"
+   },
+   {
+    "en": "Please raise your hand if you have a question.",
+    "ja": "質問があれば手を挙げてください。"
+   }
+  ],
+  "steps": [
+   "空所の後ろに目的語があるかを見る（あり→他動詞）。",
+   "時制を決めてから活用表で形を選ぶ。"
+  ],
+  "pitfalls": [
+   "lie の過去形 lay と、lay の原形の混同。",
+   "raise を自動詞に使う（×Prices raised.）。",
+   "lied（うそをついた）と lay（横になった）の混同。"
+  ],
+  "related": [
+   "DA-21"
+  ]
+ },
+ {
+  "id": "GO-08",
+  "unit": "動詞の語法",
+  "title": "活用・形の紛らわしい動詞（found / fell / wound）",
+  "level": "標準",
+  "pattern": "find-found-found ／ found-founded-founded（設立する）／fall-fell-fallen ／ fell-felled-felled（切り倒す）／wind-wound-wound ／ wound-wounded-wounded（傷つける）",
+  "points": [
+   "found は find の過去形・過去分詞であり、同時に「設立する」という別の動詞の原形でもある。",
+   "fell は fall の過去形であり、「（木を）切り倒す」という動詞の原形でもある。",
+   "wound［waʊnd］は wind（巻く・曲がりくねる）の過去形、wound［wuːnd］は「傷つける」の原形。"
+  ],
+  "examples": [
+   {
+    "en": "The school was founded in 1890.",
+    "ja": "その学校は1890年に創立された。"
+   },
+   {
+    "en": "The path wound along the river.",
+    "ja": "小道は川に沿って曲がりくねっていた。"
+   }
+  ],
+  "steps": [
+   "まず意味を決める（見つける？設立する？）。",
+   "時制・態に合わせて、その動詞の活用形を選ぶ。"
+  ],
+  "pitfalls": [
+   "「設立された」に was found は×（was founded）。",
+   "felled（切り倒した）と fell（倒れた）の取り違え。"
+  ],
+  "related": [
+   "GO-07"
+  ]
+ },
+ {
+  "id": "GO-09",
+  "unit": "動詞の語法",
+  "title": "borrow / lend / rent / use",
+  "level": "基礎",
+  "pattern": "borrow B (from A)／lend A B・lend B to A／rent（有料で借りる・貸す）／use（その場で使わせてもらう）",
+  "points": [
+   "borrow＝無料で借りる（持ち出す）。SVOO にはならない。",
+   "lend＝貸す。lend A B / lend B to A。",
+   "rent＝料金を払って借りる（貸す）：部屋・車・ボートなど。",
+   "トイレなどその場で使わせてもらうものは use（May I use the bathroom?）。"
+  ],
+  "examples": [
+   {
+    "en": "Could you lend me your dictionary?",
+    "ja": "辞書を貸してくれますか。"
+   },
+   {
+    "en": "We rented a car for the trip.",
+    "ja": "旅行のために車を借りた。"
+   }
+  ],
+  "steps": [
+   "「借りる」か「貸す」かを決める。",
+   "持ち出すのか、その場で使うのか、料金を払うのかを見る。"
+  ],
+  "pitfalls": [
+   "borrow me ～ は×（lend me ～）。",
+   "「トイレを借りる」に borrow は×。"
+  ],
+  "related": [
+   "BUN-11"
+  ]
+ },
+ {
+  "id": "GO-10",
+  "unit": "動詞の語法",
+  "title": "cost / take / spend",
+  "level": "基礎",
+  "pattern": "It costs (人) 金額 to do／It takes (人) 時間 to do／人 spend 時間・金額 on 物・(in) ～ing",
+  "points": [
+   "cost は「お金・犠牲」がかかる（物・行為・It が主語）。",
+   "take は「時間」がかかる（It takes ～ to do）。",
+   "spend は人が主語で、時間・お金を「使う・費やす」。on＋名詞、または ～ing（spend ～ing の型は動名詞-20）。"
+  ],
+  "examples": [
+   {
+    "en": "It took me two hours to clean my room.",
+    "ja": "部屋の掃除に2時間かかった。"
+   },
+   {
+    "en": "This jacket cost me 8,000 yen.",
+    "ja": "このジャケットは8,000円した。"
+   }
+  ],
+  "steps": [
+   "主語を見る：It・物なら cost / take、人なら spend。",
+   "かかるのがお金なら cost、時間なら take。"
+  ],
+  "pitfalls": [
+   "It spends ～ は×。",
+   "cost を人主語で使う（×I cost 1,000 yen.）。",
+   "spend to do は×。"
+  ],
+  "related": [
+   "DO-20",
+   "DA-03"
+  ]
+ },
+ {
+  "id": "GO-11",
+  "unit": "動詞の語法",
+  "title": "suit / fit / match / go with / become",
+  "level": "基礎",
+  "pattern": "suit A（似合う・都合に合う）／fit A（サイズ・形が合う）／match・go with A（物と物が調和する）",
+  "points": [
+   "suit＝色・服装・髪型が人に似合う。予定などが都合に合う（Does Friday suit you?）。",
+   "fit＝寸法・サイズ・形がぴったり合う。",
+   "match / go with＝物と物が調和する（ネクタイがシャツに合う）。",
+   "become＝似合う（やや硬い言い方）。"
+  ],
+  "examples": [
+   {
+    "en": "These shoes don't fit me. They're too small.",
+    "ja": "この靴は私には合わない。小さすぎる。"
+   },
+   {
+    "en": "That scarf goes with your coat.",
+    "ja": "そのスカーフはあなたのコートに合っている。"
+   }
+  ],
+  "steps": [
+   "サイズの話か、見た目・好みの話かを決める。",
+   "目的語が人なら suit / fit、物なら match / go with。"
+  ],
+  "pitfalls": [
+   "サイズの話に suit を使う。",
+   "match / go with を「人に似合う」に使う。"
+  ],
+  "related": []
+ },
+ {
+  "id": "GO-12",
+  "unit": "動詞の語法",
+  "title": "前置詞をつけない他動詞",
+  "level": "基礎",
+  "pattern": "discuss / marry / enter / approach / attend / resemble / reach / mention / answer / contact＋O（前置詞なし）",
+  "points": [
+   "日本語の「～について」「～と」「～に」につられて前置詞を入れない。",
+   "discuss the plan、marry him、enter the room、reach the station、resemble her mother。",
+   "名詞形は前置詞をとる：a discussion about ～、an answer to ～。",
+   "受動態にできる：The plan was discussed.（受動態-11）"
+  ],
+  "examples": [
+   {
+    "en": "We discussed the problem for an hour.",
+    "ja": "私たちは1時間その問題について話し合った。"
+   },
+   {
+    "en": "Ken resembles his grandfather.",
+    "ja": "健は祖父に似ている。"
+   }
+  ],
+  "steps": [
+   "動詞の直後に前置詞を入れる選択肢があれば、このリストの動詞かどうか確認。",
+   "名詞形なら前置詞が必要。"
+  ],
+  "pitfalls": [
+   "discuss about ×、marry with ×、enter into the room ×。",
+   "be married to と marry の混同（marry to ×）。"
+  ],
+  "related": [
+   "BUN-08",
+   "JU-11",
+   "GO-13",
+   "GO-30"
+  ]
+ },
+ {
+  "id": "GO-13",
+  "unit": "動詞の語法",
+  "title": "前置詞が必要な自動詞",
+  "level": "基礎",
+  "pattern": "apologize to 人 for 事／complain about・of／graduate from／reply to／object to／agree with 人・to 提案・on 事柄",
+  "points": [
+   "自動詞は前置詞を介して目的語をとる。",
+   "apologize to A for B：人は to、理由は for。",
+   "agree with＋人・意見、agree to＋提案・計画、agree on＋話し合って決める事柄。",
+   "object to の to は前置詞なので、後ろは名詞・動名詞。"
+  ],
+  "examples": [
+   {
+    "en": "I apologized to my friend for being late.",
+    "ja": "友達に遅れたことを謝った。"
+   },
+   {
+    "en": "My brother graduated from college last year.",
+    "ja": "兄は去年大学を卒業した。"
+   }
+  ],
+  "steps": [
+   "動詞の直後に名詞が来ているか、前置詞が入るかを見る。",
+   "前置詞の種類は、後ろが人か案か事柄かで決める。"
+  ],
+  "pitfalls": [
+   "apologize him ×、graduate the school ×。",
+   "agree the plan ×（agree to the plan）。",
+   "object to do ×（object to ～ing）。"
+  ],
+  "related": [
+   "GO-12",
+   "ZE-19"
+  ]
+ },
+ {
+  "id": "GO-14",
+  "unit": "動詞の語法",
+  "title": "妨げる・禁じる動詞の選択",
+  "level": "基礎",
+  "pattern": "prevent / keep / stop / prohibit / discourage / ban A from ～ing ／ forbid A to do",
+  "points": [
+   "「A が～するのを妨げる・禁じる」は A from ～ing が基本。",
+   "forbid は A to do をとる（A from ～ing も使われる）。",
+   "allow / encourage / let は反対の意味で、from をとらない。",
+   "from ～ing の型は動名詞-17、無生物主語の訳し方は MK-20 で確認。"
+  ],
+  "examples": [
+   {
+    "en": "The heavy snow prevented the train from leaving on time.",
+    "ja": "大雪のため電車は定刻に出発できなかった。"
+   },
+   {
+    "en": "The rules prohibit students from using phones in class.",
+    "ja": "規則で生徒は授業中に携帯を使うことを禁じられている。"
+   }
+  ],
+  "steps": [
+   "後ろが from ～ing か to do かで動詞を選ぶ。",
+   "意味が「妨げる・禁じる」か「許す・促す」かを確認。"
+  ],
+  "pitfalls": [
+   "prohibit A to do ×、prevent A to do ×。",
+   "forbid A from ～ing は使われる形なので誤りと決めつけない。"
+  ],
+  "related": [
+   "DO-17",
+   "MK-20",
+   "GO-15"
+  ]
+ },
+ {
+  "id": "GO-15",
+  "unit": "動詞の語法",
+  "title": "V＋O＋to do（させる・可能にする）",
+  "level": "基礎",
+  "pattern": "enable / allow / force / cause / encourage / urge / compel A to do ／ let・make A＋原形",
+  "points": [
+   "「A に～させる・できるようにする」の多くは A to do。",
+   "let / make（使役）は A＋原形。",
+   "無生物主語でよく使う：The scholarship enabled her to study abroad.（物主構文 MK-20）",
+   "型そのものは文型-16で確認。ここでは動詞の選び分けを練習する。"
+  ],
+  "examples": [
+   {
+    "en": "The scholarship enabled her to study abroad.",
+    "ja": "その奨学金のおかげで彼女は留学できた。"
+   },
+   {
+    "en": "The rain forced us to cancel the picnic.",
+    "ja": "雨のため私たちはピクニックを中止せざるをえなかった。"
+   }
+  ],
+  "steps": [
+   "空所の後ろが A to do か A＋原形かを確認。",
+   "to do なら enable / allow / force 系、原形なら let / make。"
+  ],
+  "pitfalls": [
+   "enable A doing ×。",
+   "make A to do ×、let A to do ×（能動態）。"
+  ],
+  "related": [
+   "BUN-16",
+   "FU-15",
+   "MK-20",
+   "GO-14"
+  ]
+ },
+ {
+  "id": "GO-16",
+  "unit": "動詞の語法",
+  "title": "help の語法",
+  "level": "基礎",
+  "pattern": "help A (to) do／help A with B／help oneself to B／cannot help ～ing",
+  "points": [
+   "help A do / help A to do はどちらも正しい。",
+   "手伝う内容が名詞なら help A with B（help me with my homework）。help A's homework は×。",
+   "help oneself to B＝B を自由に取って食べる・飲む。",
+   "cannot help ～ing（～せずにいられない）は動名詞-14で確認。"
+  ],
+  "examples": [
+   {
+    "en": "Can you help me carry these boxes?",
+    "ja": "この箱を運ぶのを手伝ってくれる？"
+   },
+   {
+    "en": "Please help yourself to the cookies.",
+    "ja": "クッキーをご自由にどうぞ。"
+   }
+  ],
+  "steps": [
+   "help の目的語は「人」。",
+   "手伝う内容は with＋名詞、または原形・to do。"
+  ],
+  "pitfalls": [
+   "help my homework ×。",
+   "help A doing ×（help A (to) do）。"
+  ],
+  "related": [
+   "DO-14",
+   "DA-21"
+  ]
+ },
+ {
+  "id": "GO-17",
+  "unit": "動詞の語法",
+  "title": "依頼・要求の動詞",
+  "level": "基礎",
+  "pattern": "ask A for B／ask A to do／ask a favor of A／require・request A to do／demand to do・demand B from A",
+  "points": [
+   "ask A for B＝A に B を求める。ask A to do＝A に～するよう頼む。",
+   "ask a favor of A＝A に頼みごとをする（of に注意）。",
+   "require / request A to do（受動態 be required to do も多い）。",
+   "demand は人を目的語にとらない：demand to do、demand B from A。"
+  ],
+  "examples": [
+   {
+    "en": "I asked my teacher for some advice.",
+    "ja": "先生に助言を求めた。"
+   },
+   {
+    "en": "May I ask a favor of you?",
+    "ja": "お願いがあるのですが。"
+   }
+  ],
+  "steps": [
+   "求めるものが名詞なら for、行為なら to do。",
+   "demand の直後に人が来ていたら×。"
+  ],
+  "pitfalls": [
+   "ask a favor to A ×。",
+   "demand him to do ×。"
+  ],
+  "related": [
+   "BUN-16"
+  ]
+ },
+ {
+  "id": "GO-18",
+  "unit": "動詞の語法",
+  "title": "suggest / propose / recommend / insist の語法",
+  "level": "基礎",
+  "pattern": "suggest ～ing／suggest (to A) that ～／recommend ～ing／insist on ～ing・insist that ～",
+  "points": [
+   "suggest は to do も「人＋to do」もとらない。目的語は ～ing か that 節。",
+   "人に提案するなら suggest to A that ～（suggest A that は×）。",
+   "that 節の中の (should)＋原形は仮定法-14で学ぶ。ここでは動詞の型だけを問う。",
+   "insist は on ～ing か that 節（insist to do は×）。"
+  ],
+  "examples": [
+   {
+    "en": "My father suggested eating out tonight.",
+    "ja": "父は今夜外食しようと提案した。"
+   },
+   {
+    "en": "He insisted on paying for lunch.",
+    "ja": "彼は昼食代を払うと言ってきかなかった。"
+   }
+  ],
+  "steps": [
+   "suggest の直後が to do、人＋to do になっていないか確認。",
+   "動詞を続けるなら ～ing を選ぶ。"
+  ],
+  "pitfalls": [
+   "suggest him to do ×、suggest to do ×。",
+   "insist to do ×。"
+  ],
+  "related": [
+   "KT-14",
+   "KT-15",
+   "JD-09"
+  ]
+ },
+ {
+  "id": "GO-19",
+  "unit": "動詞の語法",
+  "title": "賞罰の A for B",
+  "level": "基礎",
+  "pattern": "thank / blame / praise / punish / scold / criticize A for B ／ blame B on A",
+  "points": [
+   "「A を B のことでほめる・責める・感謝する」は理由を for で示す。",
+   "blame A for B＝B を A のせいにする。blame B on A でも同じ意味。",
+   "for の後ろは名詞・動名詞（thank you for helping）。"
+  ],
+  "examples": [
+   {
+    "en": "She thanked me for helping her move.",
+    "ja": "彼女は引っ越しを手伝ったことを私に感謝した。"
+   },
+   {
+    "en": "They blamed the delay on the weather.",
+    "ja": "彼らは遅れを天候のせいにした。"
+   }
+  ],
+  "steps": [
+   "理由を表す前置詞は for。",
+   "blame の直後が「事柄」なら on＋人。"
+  ],
+  "pitfalls": [
+   "thank A about ×。",
+   "blame A to B ×。"
+  ],
+  "related": [
+   "GO-28"
+  ]
+ },
+ {
+  "id": "GO-20",
+  "unit": "動詞の語法",
+  "title": "供給の A with B",
+  "level": "基礎",
+  "pattern": "provide / supply / present / equip / furnish A with B ／ provide・supply B for A",
+  "points": [
+   "「A に B を与える」は A（受け取る人・場所）with B（物）。",
+   "provide / supply は B for A の語順もある。",
+   "be equipped with / be furnished with（～が備え付けられている）は受け身でよく使う。",
+   "provide A B（SVOO）は入試では×。"
+  ],
+  "examples": [
+   {
+    "en": "The school provides students with free lunches.",
+    "ja": "学校は生徒に無料の昼食を提供している。"
+   },
+   {
+    "en": "The new hospital is equipped with the latest machines.",
+    "ja": "新しい病院には最新の機械が備わっている。"
+   }
+  ],
+  "steps": [
+   "動詞の直後が人・場所なら with、物なら for。",
+   "受け身 be equipped / furnished / supplied の後ろも with。"
+  ],
+  "pitfalls": [
+   "provide A B ×。",
+   "provide B with A のように語順と前置詞をちぐはぐにする。"
+  ],
+  "related": []
+ },
+ {
+  "id": "GO-21",
+  "unit": "動詞の語法",
+  "title": "「みなす」の A as B",
+  "level": "基礎",
+  "pattern": "regard / look on / think of / see / refer to A as B ／ consider A (to be) B",
+  "points": [
+   "「A を B とみなす」は A as B。",
+   "think of A as B、look on A as B、refer to A as B（of・on・to を忘れない）。",
+   "consider は A (to be) B の形（consider A as B も使われる）。"
+  ],
+  "examples": [
+   {
+    "en": "Many people regard him as a genius.",
+    "ja": "多くの人が彼を天才とみなしている。"
+   },
+   {
+    "en": "I consider this book the best of the series.",
+    "ja": "この本がシリーズで最高だと思う。"
+   }
+  ],
+  "steps": [
+   "空所の後ろに as があれば regard / look on / think of など。",
+   "as がなく A B、A to be B なら consider。"
+  ],
+  "pitfalls": [
+   "regard A to be B ×（regard A as B）。",
+   "think A as B ×（think of A as B）。",
+   "consider A as B は使われる表現なので誤答にしない。"
+  ],
+  "related": [
+   "BUN-15"
+  ]
+ },
+ {
+  "id": "GO-22",
+  "unit": "動詞の語法",
+  "title": "区別する（A from B / between A and B）",
+  "level": "基礎",
+  "pattern": "distinguish / tell / know A from B ／ distinguish between A and B ／ differ from",
+  "points": [
+   "「A と B を区別する」は A from B。",
+   "distinguish between A and B（between が必要）。",
+   "tell A from B の tell は「見分ける」。",
+   "differ from＝～と異なる。"
+  ],
+  "examples": [
+   {
+    "en": "Can you tell a crow from a raven?",
+    "ja": "カラスとワタリガラスを見分けられますか。"
+   },
+   {
+    "en": "Young children can't always distinguish between dreams and reality.",
+    "ja": "幼い子どもは夢と現実の区別がつかないことがある。"
+   }
+  ],
+  "steps": [
+   "A from B か、between A and B かを見る。",
+   "動詞は tell / know / distinguish。"
+  ],
+  "pitfalls": [
+   "tell A with B ×。",
+   "distinguish A and B（between なし）×。"
+  ],
+  "related": []
+ },
+ {
+  "id": "GO-23",
+  "unit": "動詞の語法",
+  "title": "doubt / suspect",
+  "level": "標準",
+  "pattern": "doubt that ～（～ではないと思う）／suspect that ～（～ではないかと思う）／suspect A of B",
+  "points": [
+   "doubt that ～ ≒ don't think that ～（そうではないだろうと疑う）。",
+   "suspect that ～ ≒ think that ～（そうではないかと怪しむ）。",
+   "doubt whether / if ～（～かどうか疑わしい）。suspect A of B＝A に B の疑いをかける。"
+  ],
+  "examples": [
+   {
+    "en": "I doubt that he will come; he's always busy.",
+    "ja": "彼が来るとは思えない。いつも忙しいから。"
+   },
+   {
+    "en": "The police suspect that the fire was started on purpose.",
+    "ja": "警察はその火事が放火ではないかと疑っている。"
+   }
+  ],
+  "steps": [
+   "文脈が内容を「否定」したいなら doubt、「肯定」したいなら suspect。",
+   "whether / if が続けば doubt。"
+  ],
+  "pitfalls": [
+   "日本語の「疑う」だけで選ぶと意味が逆になる。"
+  ],
+  "related": []
+ },
+ {
+  "id": "GO-24",
+  "unit": "動詞の語法",
+  "title": "hope / wish / want / expect",
+  "level": "基礎",
+  "pattern": "hope to do・hope that ～／wish A B／want・expect A to do",
+  "points": [
+   "hope は to do か that 節。「人＋to do」はとらない（×hope him to come）。",
+   "wish A B＝A に B を祈る（wish you luck）。",
+   "want A to do、expect A to do。want は that 節をとらない。",
+   "I wish＋仮定法は仮定法-07で確認。"
+  ],
+  "examples": [
+   {
+    "en": "I hope that you will enjoy the concert.",
+    "ja": "コンサートを楽しんでほしい。"
+   },
+   {
+    "en": "We wish you a happy new year.",
+    "ja": "よいお年を。"
+   }
+  ],
+  "steps": [
+   "後ろが「人＋to do」なら want / expect。",
+   "後ろが that 節なら hope。"
+  ],
+  "pitfalls": [
+   "hope him to come ×。",
+   "want that ～ ×。"
+  ],
+  "related": [
+   "KT-07"
+  ]
+ },
+ {
+  "id": "GO-25",
+  "unit": "動詞の語法",
+  "title": "win / beat",
+  "level": "基礎",
+  "pattern": "win＋試合・賞・選挙・尊敬／beat・defeat＋相手",
+  "points": [
+   "win の目的語は試合・賞・選挙など「勝ち取るもの」。",
+   "相手を負かすのは beat / defeat。"
+  ],
+  "examples": [
+   {
+    "en": "Our team won the final.",
+    "ja": "私たちのチームは決勝で勝った。"
+   },
+   {
+    "en": "She beat her brother at chess.",
+    "ja": "彼女はチェスで兄を負かした。"
+   }
+  ],
+  "steps": [
+   "目的語が相手（人・チーム）なら beat / defeat。",
+   "試合・賞・選挙・尊敬など「勝ち取るもの」なら win。"
+  ],
+  "pitfalls": [
+   "win the other team ×。",
+   "defeat the prize ×。"
+  ],
+  "related": []
+ },
+ {
+  "id": "GO-26",
+  "unit": "動詞の語法",
+  "title": "do / make の名詞コロケーション",
+  "level": "基礎",
+  "pattern": "do harm / good / damage / one's best / A a favor ／ make a mistake / an effort / progress / a decision",
+  "points": [
+   "do は「害・益・行為」の名詞と：do harm / good / damage / one's best / A a favor。",
+   "make は「作り出す」名詞と：make a mistake / an effort / progress / a decision。",
+   "日本語の「する」に引かれず、名詞ごとに組み合わせを覚える。"
+  ],
+  "examples": [
+   {
+    "en": "Too much sun can do harm to your skin.",
+    "ja": "日光に当たりすぎると肌に害を与えることがある。"
+   },
+   {
+    "en": "She has made great progress in Spanish.",
+    "ja": "彼女はスペイン語がとても上達した。"
+   }
+  ],
+  "steps": [
+   "空所の後ろの名詞を見て、決まった組み合わせを思い出す。",
+   "害・益・行為なら do、生み出す・作り出すものなら make と考える。"
+  ],
+  "pitfalls": [
+   "make harm ×、do a mistake ×。"
+  ],
+  "related": []
+ },
+ {
+  "id": "GO-27",
+  "unit": "動詞の語法",
+  "title": "見る・聞く・気づく（see / look / watch / hear / listen / notice）",
+  "level": "基礎",
+  "pattern": "see（自然に見える）／look at（目を向ける）／watch（動きを見守る）／hear（聞こえる）／listen to（耳を傾ける）／notice（気づく）",
+  "points": [
+   "look・listen は自動詞なので、目的語の前に at・to が必要。",
+   "see・hear は自然に目・耳に入る。watch は動くものをじっと見る（watch TV / a game）。",
+   "notice＝気づく（notice that ～）。",
+   "知覚動詞＋O＋原形・分詞は不定詞-16で確認。"
+  ],
+  "examples": [
+   {
+    "en": "Look at this old photo.",
+    "ja": "この古い写真を見て。"
+   },
+   {
+    "en": "I listened to the radio while cooking.",
+    "ja": "料理しながらラジオを聞いた。"
+   }
+  ],
+  "steps": [
+   "直後に at / to が続けば look / listen。前置詞がなければ see / watch / hear。",
+   "意図して見る・聞くのか、自然に入るのかを考える。"
+  ],
+  "pitfalls": [
+   "look the picture ×、listen the radio ×。"
+  ],
+  "related": [
+   "FU-16"
+  ]
+ },
+ {
+  "id": "GO-28",
+  "unit": "動詞の語法",
+  "title": "owe / attribute / devote A to B",
+  "level": "標準",
+  "pattern": "owe A to B（A は B のおかげ）／owe 人 金額（借りがある）／attribute A to B（A を B のせいと考える）／devote A to B",
+  "points": [
+   "owe A to B＝A は B のおかげだ。owe it to B that ～ の形もある。",
+   "owe 人 金額＝人に金額を借りている。",
+   "attribute A to B＝A の原因を B に帰する。",
+   "devote A to B＝A を B にささげる（devote oneself to ～ing は動名詞-12）。"
+  ],
+  "examples": [
+   {
+    "en": "I owe my success to my parents.",
+    "ja": "私の成功は両親のおかげだ。"
+   },
+   {
+    "en": "He attributed his failure to bad luck.",
+    "ja": "彼は失敗を運が悪かったせいにした。"
+   }
+  ],
+  "steps": [
+   "前置詞はどれも to。",
+   "owe の後ろが「人＋金額」なら「借りがある」。"
+  ],
+  "pitfalls": [
+   "owe A for B ×。",
+   "attribute A on B ×（blame B on A と混同しない）。"
+  ],
+  "related": [
+   "DA-21",
+   "DO-12",
+   "GO-19"
+  ]
+ },
+ {
+  "id": "GO-29",
+  "unit": "動詞の語法",
+  "title": "afford / manage / fail",
+  "level": "基礎",
+  "pattern": "can afford to do・名詞／manage to do／fail to do",
+  "points": [
+   "afford（～する余裕がある）は can / could とともに、to do か名詞をとる。",
+   "manage to do＝なんとか～する。",
+   "fail to do＝～しない・できない。never fail to do＝必ず～する。",
+   "どれも ～ing をとらない（to do をとる動詞は不定詞-01）。"
+  ],
+  "examples": [
+   {
+    "en": "We can't afford a new computer.",
+    "ja": "新しいパソコンを買う余裕はない。"
+   },
+   {
+    "en": "He managed to finish the report on time.",
+    "ja": "彼はなんとか期限までにレポートを終えた。"
+   }
+  ],
+  "steps": [
+   "後ろは to do。",
+   "「なんとか～した」は managed to do。"
+  ],
+  "pitfalls": [
+   "afford ～ing ×、manage ～ing ×。",
+   "succeed to do ×（succeed in ～ing）。"
+  ],
+  "related": [
+   "FU-01",
+   "GH-18"
+  ]
+ },
+ {
+  "id": "GO-30",
+  "unit": "動詞の語法",
+  "title": "日本語に引かれる動詞（meet / see / reach / arrive / get to）",
+  "level": "基礎",
+  "pattern": "meet（会う・出迎える）／see（会う・診てもらう）／reach＋場所／arrive at・in＋場所／get to＋場所",
+  "points": [
+   "reach は他動詞（前置詞なし）。arrive は at（地点）・in（国・都市など広い場所）、get は to が必要。",
+   "医者に診てもらうは see a doctor。",
+   "look forward to ～ing は動名詞-12で確認。"
+  ],
+  "examples": [
+   {
+    "en": "We reached the summit before noon.",
+    "ja": "正午前に山頂に着いた。"
+   },
+   {
+    "en": "You should see a doctor about that cough.",
+    "ja": "そのせきは医者に診てもらうべきだ。"
+   }
+  ],
+  "steps": [
+   "後ろに前置詞なしで場所が来れば reach。",
+   "at / in があれば arrive、to があれば get。"
+  ],
+  "pitfalls": [
+   "reach to ×、arrive to ×、get the station ×。"
+  ],
+  "related": [
+   "GO-12",
+   "DO-12"
+  ]
+ }
+]

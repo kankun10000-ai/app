@@ -1,0 +1,811 @@
+[
+ {
+  "id": "MK-01",
+  "unit": "名詞・冠詞",
+  "title": "不可算名詞の基本",
+  "level": "基礎",
+  "pattern": "a も -s もつけない：advice / information / furniture / baggage / news / homework / equipment / scenery",
+  "points": [
+   "advice, information, furniture, baggage(luggage), news, homework, equipment, scenery は数えられない名詞（不可算名詞）。",
+   "不可算名詞には a / an をつけず、複数形にもしない。主語なら動詞は単数で受ける。",
+   "量は much / little / a lot of / some で表す（many / few は使えない）。"
+  ],
+  "examples": [
+   {
+    "en": "My uncle gave me some useful advice about saving money.",
+    "ja": "おじはお金の貯め方について役に立つ助言をくれた。"
+   },
+   {
+    "en": "There is a lot of new equipment in the gym.",
+    "ja": "体育館には新しい器具がたくさんある。"
+   }
+  ],
+  "steps": [
+   "空所の名詞が「ひとまとまりの種類」を表す語（家具・情報・荷物など）か確かめる。",
+   "不可算名詞なら a / -s / many を含む選択肢を消す。"
+  ],
+  "pitfalls": [
+   "日本語で「1つの助言」「たくさんの情報」と数えられるので、an advice / many informations としてしまう。",
+   "furniture は「家具類」全体。furnitures とはしない。"
+  ],
+  "related": [
+   "MK-02",
+   "MK-24",
+   "KF-03"
+  ]
+ },
+ {
+  "id": "MK-02",
+  "unit": "名詞・冠詞",
+  "title": "不可算名詞の数え方",
+  "level": "基礎",
+  "pattern": "a piece of ～ / a sheet of ～ / a loaf of ～ / a glass of ～（複数は pieces / sheets / loaves / glasses）",
+  "points": [
+   "不可算名詞を数えるときは、単位になる名詞を前に置く：a piece of advice / a sheet of paper / a loaf of bread / a glass of milk。",
+   "複数にするのは単位の名詞のほう：two pieces of furniture / three loaves of bread。",
+   "a piece of は advice / information / furniture / baggage など多くの不可算名詞に使える万能の単位。"
+  ],
+  "examples": [
+   {
+    "en": "She handed each student a sheet of paper.",
+    "ja": "彼女は生徒一人ひとりに紙を1枚配った。"
+   },
+   {
+    "en": "We carried four pieces of furniture upstairs.",
+    "ja": "私たちは家具を4点2階へ運んだ。"
+   }
+  ],
+  "steps": [
+   "名詞が不可算かを確かめる。",
+   "数が2以上なら、単位の名詞（piece / loaf など）を複数形にする。"
+  ],
+  "pitfalls": [
+   "two advices / three breads のように不可算名詞そのものを複数形にする。",
+   "two piece of ～ のように単位の名詞を単数のままにする。"
+  ],
+  "related": [
+   "MK-01"
+  ]
+ },
+ {
+  "id": "MK-03",
+  "unit": "名詞・冠詞",
+  "title": "集合名詞と数（police / people / cattle）",
+  "level": "基礎",
+  "pattern": "the police / people / cattle ＋ 複数動詞（are / have）",
+  "points": [
+   "police（警察）・people（人々）・cattle（牛）は形は単数でも常に複数扱い。動詞は are / have で受ける。",
+   "police には a をつけない。警官1人は a police officer。",
+   "family / class は「まとまり」なら単数、「構成員」なら複数で、どちらも使われる。"
+  ],
+  "examples": [
+   {
+    "en": "The police are checking every car on this road.",
+    "ja": "警察はこの道路のすべての車を調べている。"
+   },
+   {
+    "en": "Cattle are kept on the hill behind the school.",
+    "ja": "学校の裏の丘で牛が飼われている。"
+   }
+  ],
+  "steps": [
+   "主語が police / people / cattle なら複数動詞を選ぶ。",
+   "「警官1人」なら a police officer を選ぶ。"
+  ],
+  "pitfalls": [
+   "The police is ～ と単数で受ける。",
+   "a police / polices とする。"
+  ],
+  "related": [
+   "MK-01",
+   "MK-24"
+  ]
+ },
+ {
+  "id": "MK-04",
+  "unit": "名詞・冠詞",
+  "title": "常に複数形・相互複数",
+  "level": "基礎",
+  "pattern": "a pair of glasses / scissors / trousers ／ make friends with ／ shake hands with ／ change trains",
+  "points": [
+   "2つの部分が対になった道具や衣類（glasses, scissors, trousers, jeans）は常に複数形。数えるときは a pair of。",
+   "相手とお互いに行う動作は名詞を複数形にする：make friends with / shake hands with / change trains / change seats with / be on good terms with。",
+   "主語の scissors / glasses は複数動詞で受ける（a pair of ～ なら単数）。"
+  ],
+  "examples": [
+   {
+    "en": "I became friends with a student from Brazil.",
+    "ja": "私はブラジル出身の生徒と友達になった。"
+   },
+   {
+    "en": "These trousers are too long for me.",
+    "ja": "このズボンは私には長すぎる。"
+   }
+  ],
+  "steps": [
+   "動作に「相手」がいるか（with ～）を見る → 名詞は複数形。",
+   "対になった物なら -s の形・a pair of を選ぶ。"
+  ],
+  "pitfalls": [
+   "make friend with / shake hand with のように単数にする。",
+   "change a train のように a をつける。"
+  ],
+  "related": [
+   "MK-01"
+  ]
+ },
+ {
+  "id": "MK-05",
+  "unit": "名詞・冠詞",
+  "title": "単複同形・-s で終わる単数名詞",
+  "level": "基礎",
+  "pattern": "sheep / fish / means / series / species（単複同形）／ news / mathematics / economics（単数扱い）",
+  "points": [
+   "sheep, fish, deer, means, series, species は単数も複数も同じ形。",
+   "news（知らせ）や学問名 mathematics / physics / economics は -s で終わるが単数扱い。",
+   "means / series / species は前に every / a があれば単数、many があれば複数として扱う。"
+  ],
+  "examples": [
+   {
+    "en": "Physics is my weakest subject.",
+    "ja": "物理は私の一番苦手な科目だ。"
+   },
+   {
+    "en": "Three sheep are standing near the fence.",
+    "ja": "3頭の羊が柵のそばに立っている。"
+   }
+  ],
+  "steps": [
+   "名詞の形（-s の有無）ではなく、単数か複数かの扱いで動詞を決める。",
+   "単複同形の名詞には -s をつけない。"
+  ],
+  "pitfalls": [
+   "The news are ～ と複数で受ける。",
+   "sheeps / fishes（種類を言う場合を除く）とする。"
+  ],
+  "related": [
+   "MK-01"
+  ]
+ },
+ {
+  "id": "MK-06",
+  "unit": "名詞・冠詞",
+  "title": "数詞＋名詞の形容詞化",
+  "level": "基礎",
+  "pattern": "a ten-minute walk / a five-year-old girl（ハイフンで結んだ名詞は単数）",
+  "points": [
+   "「数詞-名詞」をハイフンで結んで名詞の前に置くと形容詞になる。このとき名詞は単数形（-minute, -year）。",
+   "a five-year-old girl は名詞の前、The girl is five years old は補語（ハイフンなし・複数形）。",
+   "a five-year-old（5歳児）のように名詞としても使える。"
+  ],
+  "examples": [
+   {
+    "en": "It is a two-hour flight from Tokyo to Seoul.",
+    "ja": "東京からソウルまでは飛行機で2時間だ。"
+   },
+   {
+    "en": "My cousin has a three-year-old daughter.",
+    "ja": "いとこには3歳の娘がいる。"
+   }
+  ],
+  "steps": [
+   "空所の後に名詞が続くか（名詞の前＝ハイフン・単数）を見る。",
+   "be 動詞の後の補語なら years old の形。"
+  ],
+  "pitfalls": [
+   "a ten-minutes walk / five-years-old と複数形にする。",
+   "補語の位置で She is five-year-old とする。"
+  ],
+  "related": [
+   "KF-23"
+  ]
+ },
+ {
+  "id": "MK-07",
+  "unit": "名詞・冠詞",
+  "title": "意味で可算/不可算が変わる名詞",
+  "level": "基礎",
+  "pattern": "paper（紙）/ a paper（新聞・論文）、glass（ガラス）/ a glass（コップ）、room（余地）/ a room（部屋）、experience（経験・知識）/ an experience（体験）、time（時間）/ ～ times（回）",
+  "points": [
+   "同じ名詞でも、素材・抽象的な意味では不可算、個々の物・出来事なら可算になる。",
+   "room は「余地・空間」なら不可算（no room / room for ～）、「部屋」なら可算。",
+   "experience は積み重ねた「経験・知識」なら不可算、1回1回の「体験」なら可算。paper は「新聞・論文」で可算。"
+  ],
+  "examples": [
+   {
+    "en": "There is no room in the car for another suitcase.",
+    "ja": "車にはもう1つスーツケースを入れる余地はない。"
+   },
+   {
+    "en": "The professor wrote a paper on ocean pollution.",
+    "ja": "教授は海洋汚染についての論文を書いた。"
+   }
+  ],
+  "steps": [
+   "文の中でその名詞がどの意味かを訳して決める。",
+   "素材・抽象（ガラス・紙・余地・経験）なら無冠詞・単数形、個々の物・出来事なら a / -s。"
+  ],
+  "pitfalls": [
+   "「改善の余地」に a room / rooms を使う。",
+   "「教える経験が豊富」に many experiences を使う。"
+  ],
+  "related": [
+   "MK-01"
+  ]
+ },
+ {
+  "id": "MK-08",
+  "unit": "名詞・冠詞",
+  "title": "「客」を表す名詞",
+  "level": "基礎",
+  "pattern": "guest（招待客・宿泊客）/ customer（店の客）/ passenger（乗客）/ client（依頼人）/ audience（聴衆）",
+  "points": [
+   "guest＝招かれた客・ホテルの宿泊客、customer＝店で買い物をする客、passenger＝乗り物の乗客、client＝弁護士などの依頼人。",
+   "audience（聴衆・観客）は集合名詞。多い・少ないは large / small で表し、many audiences とはしない。",
+   "visitor＝訪問者・見学者、spectator＝スポーツの観客。"
+  ],
+  "examples": [
+   {
+    "en": "The airline gave every passenger a free drink.",
+    "ja": "航空会社は乗客全員に無料の飲み物を出した。"
+   },
+   {
+    "en": "The lecture drew a large audience.",
+    "ja": "その講演には多くの聴衆が集まった。"
+   }
+  ],
+  "steps": [
+   "どこにいる客か（店・乗り物・家やホテル・事務所・会場）を確かめる。",
+   "聴衆の多さは large / small＋audience。"
+  ],
+  "pitfalls": [
+   "店の客に guest、乗客に customer を使う。",
+   "many audiences / a lot of audience とする。"
+  ],
+  "related": [
+   "MK-09",
+   "KF-04"
+  ]
+ },
+ {
+  "id": "MK-09",
+  "unit": "名詞・冠詞",
+  "title": "「料金」「仕事」を表す名詞",
+  "level": "基礎",
+  "pattern": "fare（運賃）/ fee（謝礼・入場料・授業料）/ fine（罰金）/ charge（サービス料・手数料）／ work（不可算）・job（可算）",
+  "points": [
+   "fare＝バス・電車・タクシーなどの運賃、fee＝専門職への謝礼や入場料・授業料、fine＝罰金、charge＝サービスに対する料金。",
+   "work（仕事・作業）は不可算で a work / works としない（works は「作品」）。job（職・仕事）は可算で a job。",
+   "cost＝費用、salary＝給料、tip＝チップ。"
+  ],
+  "examples": [
+   {
+    "en": "The fine for littering in this park is 10,000 yen.",
+    "ja": "この公園でのごみのポイ捨ての罰金は1万円だ。"
+   },
+   {
+    "en": "My brother finally found a job at a bank.",
+    "ja": "兄はやっと銀行での仕事を見つけた。"
+   }
+  ],
+  "steps": [
+   "何に払うお金か（乗り物・専門職/入場・違反・サービス）で語を決める。",
+   "「仕事」の前に a があれば job、量なら work。"
+  ],
+  "pitfalls": [
+   "バス代に fee、罰金に fare を使う。",
+   "a work / many works で「仕事」の意味にする。"
+  ],
+  "related": [
+   "MK-08"
+  ]
+ },
+ {
+  "id": "MK-10",
+  "unit": "名詞・冠詞",
+  "title": "不定冠詞 a / an の意味",
+  "level": "基礎",
+  "pattern": "a ＝ one（1つの）/ per（～につき）/ a certain（ある～）/ the same（同じ）",
+  "points": [
+   "a / an は「1つの」のほか、「～につき」（twice a week, 1,000 yen an hour）の意味を表す。",
+   "a＋人名は「～という人」（a Mr. Sato）。of a ～ は「同じ～の」（Birds of a feather）。",
+   "母音の音で始まる語の前は an（an hour, an e-mail）。"
+  ],
+  "examples": [
+   {
+    "en": "I go to the dentist once a month.",
+    "ja": "私は月に1回歯医者に行く。"
+   },
+   {
+    "en": "A Ms. Kato called while you were at lunch.",
+    "ja": "昼食中に加藤さんという方から電話がありました。"
+   }
+  ],
+  "steps": [
+   "回数・料金の後の a ＝「～につき」。前置詞は不要。",
+   "後ろの語の最初の音（hour, e-mail）で a / an を決める。"
+  ],
+  "pitfalls": [
+   "twice in a week のように前置詞を入れる。",
+   "a hour のように文字のつづりで判断する。"
+  ],
+  "related": [
+   "MK-11",
+   "MK-12"
+  ]
+ },
+ {
+  "id": "MK-11",
+  "unit": "名詞・冠詞",
+  "title": "定冠詞 the の基本",
+  "level": "基礎",
+  "pattern": "前に出た名詞・唯一のもの・後ろの語句で限定される名詞 → the",
+  "points": [
+   "一度話に出た名詞をもう一度言うときは the。",
+   "the sun / the moon / the earth のように1つしかないものには the。",
+   "of ～ や関係詞節などで「どの～か」が決まる名詞、only / same / 序数の前にも the（the capital of ～, the only ～）。"
+  ],
+  "examples": [
+   {
+    "en": "I ordered a sandwich and a salad. The salad was fresh.",
+    "ja": "サンドイッチとサラダを注文した。サラダは新鮮だった。"
+   },
+   {
+    "en": "She is the only member who can speak Chinese.",
+    "ja": "彼女は中国語を話せるただ一人のメンバーだ。"
+   }
+  ],
+  "steps": [
+   "聞き手が「どれのことか」わかる名詞か考える → わかれば the。",
+   "後ろの of ～ / 関係詞節 / only で限定されていないか見る。"
+  ],
+  "pitfalls": [
+   "後ろの語句で限定されているのに a を選ぶ。",
+   "唯一のもの（the earth）に a をつける。"
+  ],
+  "related": [
+   "MK-10",
+   "MK-16"
+  ]
+ },
+ {
+  "id": "MK-12",
+  "unit": "名詞・冠詞",
+  "title": "by the＋単位",
+  "level": "基礎",
+  "pattern": "be paid by the hour / sell by the kilo / rent by the day（～単位で）",
+  "points": [
+   "「～単位で」は by the＋単位を表す名詞（単数）。",
+   "by the hour（時間単位で）、by the dozen（ダース単位で）、by the liter（リットル単位で）。",
+   "「～につき」の a（1,000 yen an hour）との区別に注意。by の後は the。"
+  ],
+  "examples": [
+   {
+    "en": "Rice is sold by the kilo at this market.",
+    "ja": "この市場では米はキロ単位で売られている。"
+   },
+   {
+    "en": "You can rent this room by the day.",
+    "ja": "この部屋は日単位で借りられる。"
+   }
+  ],
+  "steps": [
+   "by の後ろが単位（hour / kilo / week）なら the＋単数。",
+   "数字＋a＋単位（～につき）との形の違いを確かめる。"
+  ],
+  "pitfalls": [
+   "by an hour / by hours とする。",
+   "by the hours と単位を複数にする。"
+  ],
+  "related": [
+   "MK-10",
+   "ZE-10"
+  ]
+ },
+ {
+  "id": "MK-13",
+  "unit": "名詞・冠詞",
+  "title": "動詞＋人＋前置詞＋the＋身体部位",
+  "level": "基礎",
+  "pattern": "catch A by the arm ／ look A in the eye ／ tap A on the shoulder ／ hit A in the face",
+  "points": [
+   "「人の～（体の部分）を…する」は、まず人を目的語にし、前置詞＋the＋身体部位で場所を示す。所有格ではなく the。",
+   "by ＝つかむ（catch / take / seize / pull A by the ～）。",
+   "on ＝表面に触れる（tap / pat A on the shoulder / head / back）、in ＝内側・やわらかい部分（look A in the eye, hit A in the face / stomach）。"
+  ],
+  "examples": [
+   {
+    "en": "The mother took her son by the hand.",
+    "ja": "母親は息子の手を取った。"
+   },
+   {
+    "en": "A stranger tapped me on the shoulder.",
+    "ja": "見知らぬ人が私の肩をたたいた。"
+   }
+  ],
+  "steps": [
+   "身体部位の前は the を選ぶ（his / my は誤り）。",
+   "動詞の意味で前置詞を決める：つかむ＝by、触れる＝on、目・顔・腹など＝in。"
+  ],
+  "pitfalls": [
+   "by his arm / on my shoulder と所有格にする。",
+   "look A at the eye / tap A in the shoulder と前置詞を誤る。"
+  ],
+  "related": [
+   "ZE-03"
+  ]
+ },
+ {
+  "id": "MK-14",
+  "unit": "名詞・冠詞",
+  "title": "the＋形容詞＝～な人々",
+  "level": "基礎",
+  "pattern": "the young ＝ young people（複数扱い）／ the rich / the poor / the elderly / the injured",
+  "points": [
+   "the＋形容詞で「～な人々」を表す。the young ＝ young people。",
+   "複数扱いなので動詞は are / have。形容詞に -s はつけない（× the youngs）。",
+   "the injured（けが人）、the unemployed（失業者）のように過去分詞も使える。"
+  ],
+  "examples": [
+   {
+    "en": "The elderly need more support in winter.",
+    "ja": "お年寄りは冬にはより多くの支援を必要とする。"
+   },
+   {
+    "en": "The injured were taken to the hospital.",
+    "ja": "けが人たちは病院へ運ばれた。"
+   }
+  ],
+  "steps": [
+   "the＋形容詞の後に名詞がなければ「～な人々」。",
+   "動詞は複数形で受ける。"
+  ],
+  "pitfalls": [
+   "the rich is ～ と単数で受ける。",
+   "the youngs / the poors と -s をつける。"
+  ],
+  "related": [
+   "MK-11"
+  ]
+ },
+ {
+  "id": "MK-15",
+  "unit": "名詞・冠詞",
+  "title": "無冠詞①：by＋交通・通信手段",
+  "level": "基礎",
+  "pattern": "by bus / by train / by car / by e-mail / by phone（無冠詞）↔ on the bus / in my car",
+  "points": [
+   "交通・通信の「手段」は by＋無冠詞の名詞：by bus / by bike / by taxi / by e-mail / by phone。",
+   "冠詞や所有格がつくと by は使えない：on the bus / on the first train / in my car / in a taxi。",
+   "電車・バス・船などには on、車・タクシー・小さな舟には in を使う。"
+  ],
+  "examples": [
+   {
+    "en": "I sent the photos to her by e-mail.",
+    "ja": "私は写真をメールで彼女に送った。"
+   },
+   {
+    "en": "She came here in her brother's car.",
+    "ja": "彼女は兄の車でここに来た。"
+   }
+  ],
+  "steps": [
+   "名詞の前に a / the / 所有格があるか見る。ない → by、ある → on / in。",
+   "on か in かは乗り物の種類で決める。"
+  ],
+  "pitfalls": [
+   "by the bus / by my car とする。",
+   "on train / in car と冠詞なしで on / in を使う。"
+  ],
+  "related": [
+   "MK-16",
+   "ZE-10"
+  ]
+ },
+ {
+  "id": "MK-16",
+  "unit": "名詞・冠詞",
+  "title": "無冠詞②：本来の目的の場所・役職・食事・スポーツ・教科",
+  "level": "基礎",
+  "pattern": "go to school / bed / church ／ elect A captain ／ have breakfast ／ play tennis ／ study history",
+  "points": [
+   "建物を本来の目的で使うときは無冠詞：go to school（勉強しに）/ go to bed（寝る）/ go to church（礼拝に）。建物そのものに行くなら the school。",
+   "唯一の役職が補語になるときは無冠詞：be elected captain / be appointed chairperson / as president。",
+   "食事（breakfast / lunch）・スポーツ（tennis / chess）・教科（history）にはふつう冠詞をつけない。"
+  ],
+  "examples": [
+   {
+    "en": "Most students in this village go to school on foot.",
+    "ja": "この村の生徒のほとんどは歩いて通学する。"
+   },
+   {
+    "en": "She was elected captain of the volleyball team.",
+    "ja": "彼女はバレーボール部のキャプテンに選ばれた。"
+   }
+  ],
+  "steps": [
+   "その場所へ行く目的が本来の目的（勉強・睡眠・礼拝）か、建物を訪ねるだけかを考える。",
+   "役職名が補語なら無冠詞を選ぶ。"
+  ],
+  "pitfalls": [
+   "寝るのに go to the bed とする。",
+   "be elected a captain と a をつける。",
+   "保護者が学校を訪ねるのに go to school とする。"
+  ],
+  "related": [
+   "MK-15",
+   "JU-15"
+  ]
+ },
+ {
+  "id": "MK-17",
+  "unit": "名詞・冠詞",
+  "title": "冠詞の位置",
+  "level": "基礎",
+  "pattern": "such a＋形＋名 ／ quite a ／ half an hour ／ all the＋名 ／ both the（my）＋名",
+  "points": [
+   "such / quite / rather は a の前に出る：such a hot day / quite a few ～。",
+   "half は a の前：half an hour（「30分」）。",
+   "all / both は the や所有格の前：all the money / both my sisters（× the all / × my both）。",
+   "so / as / too / how＋形容詞＋a＋名詞の語順は比較（HI-03）で扱う。"
+  ],
+  "examples": [
+   {
+    "en": "It was such a quiet night that I could hear the river.",
+    "ja": "とても静かな夜だったので、川の音が聞こえた。"
+   },
+   {
+    "en": "All the windows in the classroom were open.",
+    "ja": "教室の窓はすべて開いていた。"
+   }
+  ],
+  "steps": [
+   "such / half / all / both が出てきたら、冠詞（所有格）より前に置く。",
+   "冠詞・所有格は形容詞・名詞の直前に置く。"
+  ],
+  "pitfalls": [
+   "a such ～ / an half hour / the all ～ / my both ～ と冠詞を前に出す。"
+  ],
+  "related": [
+   "HI-03",
+   "SE-18"
+  ]
+ },
+ {
+  "id": "MK-18",
+  "unit": "名詞・冠詞",
+  "title": "固有名詞と冠詞",
+  "level": "基礎",
+  "pattern": "the＋川・海・山脈・船・複数形の国名 ／ 無冠詞：湖・単独の山・駅・空港",
+  "points": [
+   "川・海・運河・山脈・船の名前には the：the Thames / the Pacific Ocean / the Alps。",
+   "複数形や連合の国名にも the：the United States / the Netherlands。",
+   "湖（Lake Biwa）・単独の山（Mt. Fuji）・駅（Tokyo Station）・空港には冠詞をつけない。"
+  ],
+  "examples": [
+   {
+    "en": "The Shinano is the longest river in Japan.",
+    "ja": "信濃川は日本で一番長い川だ。"
+   },
+   {
+    "en": "We took a photo in front of Mt. Fuji.",
+    "ja": "私たちは富士山の前で写真を撮った。"
+   }
+  ],
+  "steps": [
+   "固有名詞が何の名前（川・海・山脈 / 湖・単独の山）かを確かめる。",
+   "Mt. / Lake が前につく名前は無冠詞。"
+  ],
+  "pitfalls": [
+   "the Mt. Fuji と the をつける。",
+   "川・海の名前に the をつけ忘れる。"
+  ],
+  "related": [
+   "MK-11"
+  ]
+ },
+ {
+  "id": "MK-19",
+  "unit": "名詞・冠詞",
+  "title": "名詞構文",
+  "level": "基礎",
+  "pattern": "He is a fast runner. ＝ He runs fast. ／ his sudden arrival ＝ he arrived suddenly",
+  "points": [
+   "動詞＋副詞の内容を「形容詞＋名詞」で言いかえることができる：swims well → a good swimmer。",
+   "名詞を修飾するのは形容詞。副詞（well / fastly / suddenly）は名詞の前に置けない。",
+   "所有格＋形容詞＋名詞は「主語＋動詞＋副詞」に訳すと自然：his careful driving ＝ he drives carefully。"
+  ],
+  "examples": [
+   {
+    "en": "My sister is an excellent cook.",
+    "ja": "姉は料理がとても上手だ。"
+   },
+   {
+    "en": "Her quick reply pleased the customer.",
+    "ja": "彼女がすぐに返事をしたので客は喜んだ。"
+   }
+  ],
+  "steps": [
+   "空所の後ろが名詞なら形容詞を選ぶ。",
+   "動詞＋副詞の文に直して意味を確かめる（good swimmer ＝ swim well）。"
+  ],
+  "pitfalls": [
+   "a well swimmer / a fastly runner と副詞を名詞の前に置く。",
+   "fast は形容詞・副詞同形で fastly という語はない。"
+  ],
+  "related": [
+   "KF-13"
+  ]
+ },
+ {
+  "id": "MK-20",
+  "unit": "名詞・冠詞",
+  "title": "無生物主語構文（物主構文）",
+  "level": "標準",
+  "pattern": "This bus takes you to ～ ／ What brought you here? ／ The noise kept me awake ／ A glance told me ～",
+  "points": [
+   "物・出来事を主語にし、人を目的語にする文。訳すときは主語を「原因・手段」にして「～すると」「～のせいで」と訳す。",
+   "take / bring A to ～（A を～に連れていく・連れてくる）、keep A ～（A を～のままにする）、keep A from ～ing（A が～できない）、make A do（A に～させる）、tell A that ～（～でわかる）。",
+   "人が主語の文につられて go / come / arrive を選ばない。"
+  ],
+  "examples": [
+   {
+    "en": "A short ride on the train will take you to the castle.",
+    "ja": "電車に少し乗れば城に着く。"
+   },
+   {
+    "en": "The bad weather kept us inside all day.",
+    "ja": "悪天候のせいで私たちは一日中家の中にいた。"
+   }
+  ],
+  "steps": [
+   "主語が物で、空所の後ろに人（目的語）があるか見る → 他動詞を選ぶ。",
+   "後ろの形（to ～ / 形容詞 / 原形 / that 節）で動詞を決める。"
+  ],
+  "pitfalls": [
+   "This road goes you to ～ のように自動詞を選ぶ。",
+   "What made you to come here? と to を入れる。"
+  ],
+  "related": [
+   "MK-19",
+   "GO-14",
+   "GO-15",
+   "DO-17",
+   "KT-11"
+  ]
+ },
+ {
+  "id": "MK-21",
+  "unit": "名詞・冠詞",
+  "title": "所有格と二重所有",
+  "level": "基礎",
+  "pattern": "a friend of mine（× a my friend）／ this camera of Tom's ／ the roof of the house",
+  "points": [
+   "a / this / that / some などと所有格は並べて使えない。a friend of mine / this bag of Ken's の形にする（二重所有）。",
+   "of の後は所有代名詞（mine / yours）や名詞's。of me / of Ken とはしない。",
+   "人・動物は 's、無生物はふつう of ～（the door of the room）。"
+  ],
+  "examples": [
+   {
+    "en": "A cousin of mine lives in Okinawa.",
+    "ja": "私のいとこの一人が沖縄に住んでいる。"
+   },
+   {
+    "en": "The legs of the table are made of steel.",
+    "ja": "そのテーブルの脚は鋼鉄製だ。"
+   }
+  ],
+  "steps": [
+   "名詞の前に a / this / that があるのに所有の意味も入れたい → 名詞＋of＋所有代名詞。",
+   "所有するのが物なら of ～ を選ぶ。"
+  ],
+  "pitfalls": [
+   "a my friend / my a friend と並べる。",
+   "a friend of me とする。"
+  ],
+  "related": [
+   "MK-22",
+   "DA-23"
+  ]
+ },
+ {
+  "id": "MK-22",
+  "unit": "名詞・冠詞",
+  "title": "独立所有格",
+  "level": "基礎",
+  "pattern": "at my aunt's（家）／ the baker's（パン屋）／ It's my sister's.（後の名詞を省略）",
+  "points": [
+   "名詞's の後の house / shop / office などは省略できる：at my uncle's（おじの家で）/ the baker's（パン屋）/ the chemist's（薬局）。",
+   "前に出た名詞のくり返しも省略できる：This umbrella is my sister's.",
+   "店名・家を表す 's を落とすと「人」の意味になってしまう。"
+  ],
+  "examples": [
+   {
+    "en": "We spent New Year's Eve at my grandmother's.",
+    "ja": "私たちは大みそかを祖母の家で過ごした。"
+   },
+   {
+    "en": "This pen isn't mine. It's Mika's.",
+    "ja": "このペンは私のではない。美香のだ。"
+   }
+  ],
+  "steps": [
+   "場所（家・店）を表しているのに人の名前しかない → 's をつける。",
+   "名詞のくり返しを避けているときも 's だけを残す。"
+  ],
+  "pitfalls": [
+   "at my aunt house / at my aunt とする。",
+   "The baker was closed のように人を店の意味で使う。"
+  ],
+  "related": [
+   "MK-21"
+  ]
+ },
+ {
+  "id": "MK-23",
+  "unit": "名詞・冠詞",
+  "title": "to one's＋感情名詞",
+  "level": "基礎",
+  "pattern": "to my surprise / to our relief / much to her disappointment / to everyone's joy",
+  "points": [
+   "「～したことには」は to＋所有格＋感情を表す名詞。文頭に置くことが多い。",
+   "感情は名詞（surprise / relief / disappointment / joy / sorrow）を使う。形容詞・分詞は不可。",
+   "強めるときは much to ～ / to one's great ～。to the ～ of 人 の形もある。"
+  ],
+  "examples": [
+   {
+    "en": "To my delight, my favorite band announced a new album.",
+    "ja": "うれしいことに、大好きなバンドが新しいアルバムを発表した。"
+   },
+   {
+    "en": "Much to our surprise, the old castle was open to the public.",
+    "ja": "とても驚いたことに、その古い城は一般公開されていた。"
+   }
+  ],
+  "steps": [
+   "「～したことに」なら前置詞は to。",
+   "所有格の後は名詞の形を選ぶ。"
+  ],
+  "pitfalls": [
+   "for my surprise / with my surprise と前置詞を誤る。",
+   "to my disappointed と形容詞にする。"
+  ],
+  "related": [
+   "ZE-16"
+  ]
+ },
+ {
+  "id": "MK-24",
+  "unit": "名詞・冠詞",
+  "title": "a number of / the number of ほか数量名詞",
+  "level": "基礎",
+  "pattern": "a number of＋複数名詞 → 複数扱い ／ the number of＋複数名詞 → 単数扱い ／ a great deal of＋不可算",
+  "points": [
+   "a number of ～ ＝「たくさんの～・いくつかの～」で、主語なら複数動詞。",
+   "the number of ～ ＝「～の数」で、主語の中心は number なので単数動詞。",
+   "a great deal of / a large amount of は不可算名詞（money, time）、a large number of / a great many は可算名詞の複数に使う。"
+  ],
+  "examples": [
+   {
+    "en": "A number of students have joined the volunteer club.",
+    "ja": "多くの生徒がボランティア部に入った。"
+   },
+   {
+    "en": "The number of bookstores in town is getting smaller.",
+    "ja": "町の書店の数は減ってきている。"
+   }
+  ],
+  "steps": [
+   "a number of か the number of かを見て、動詞の数を決める。",
+   "後ろの名詞が可算か不可算かで数量表現を選ぶ。"
+  ],
+  "pitfalls": [
+   "The number of ～ are ～ と複数で受ける。",
+   "a great deal of books / a large number of money とする。"
+  ],
+  "related": [
+   "MK-01",
+   "KF-03"
+  ]
+ }
+]

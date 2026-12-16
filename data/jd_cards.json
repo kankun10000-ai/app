@@ -1,0 +1,431 @@
+[
+ {
+  "id": "JD-01",
+  "unit": "助動詞",
+  "title": "推量の助動詞（現在）：must／can't",
+  "level": "基礎",
+  "pattern": "S＋must be ～（～に違いない）／S＋can't be ～（～のはずがない）",
+  "points": [
+   "must は「～に違いない」という強い確信、can't（cannot）は「～のはずがない」という強い否定の推量。",
+   "どちらを使うかは、文の中にある根拠（疲れている理由・別の場所にいる事実など）の向きで決める。",
+   "「～に違いない」の否定は must not ではなく can't。must not は「～してはいけない」（禁止）になる。",
+   "S must be ～ to have p.p.「…したなんて～に違いない」の to have p.p. は判断の根拠を表す。"
+  ],
+  "examples": [
+   {
+    "en": "You have been studying since this morning. You must be hungry.",
+    "ja": "朝からずっと勉強しているね。おなかがすいているに違いない。"
+   },
+   {
+    "en": "That can't be our bus. Ours is green, not red.",
+    "ja": "あれが私たちのバスのはずがない。私たちのは赤ではなく緑だ。"
+   }
+  ],
+  "steps": [
+   "文中の根拠を探し、「そうに違いない」か「そうのはずがない」かを決める。",
+   "肯定の確信なら must、否定の確信なら can't を選ぶ。",
+   "推量の対象が今のことか過去のことかを確かめる（過去なら JD-02 の have p.p.）。"
+  ],
+  "pitfalls": [
+   "「～のはずがない」に must not を使う（禁止の意味になる）。",
+   "根拠と逆向きの助動詞を選んでしまう（must と can't の取り違え）。"
+  ],
+  "related": [
+   "JD-02",
+   "JD-04"
+  ]
+ },
+ {
+  "id": "JD-02",
+  "unit": "助動詞",
+  "title": "助動詞＋have p.p.：過去のことの推量",
+  "level": "基礎",
+  "pattern": "must have p.p.（～したに違いない）／may (might) have p.p.（～したかもしれない）／can't (couldn't) have p.p.（～したはずがない）",
+  "points": [
+   "過去のことを今の時点から推量するときは、助動詞の後ろを have p.p. にする。",
+   "must have p.p.＝確信、may have p.p.＝五分五分、can't／couldn't have p.p.＝否定の確信。",
+   "「～したはずがない」は can't have p.p.。mustn't have p.p. はこの意味にならない。",
+   "yesterday・last night・at the time などの過去の語句や、今の状態の「原因」を述べている文脈が手がかり。"
+  ],
+  "examples": [
+   {
+    "en": "Your shoes are covered in mud. You must have walked through the field.",
+    "ja": "靴が泥だらけだ。畑の中を歩いてきたに違いない。"
+   },
+   {
+    "en": "She couldn't have written this letter. She was abroad all last month.",
+    "ja": "彼女がこの手紙を書いたはずがない。先月はずっと外国にいた。"
+   }
+  ],
+  "steps": [
+   "推量している出来事が過去か現在かを確かめる。過去なら have p.p.。",
+   "根拠の向きと確信の度合いから must／may／can't を選ぶ。",
+   "not の入る位置と助動詞の種類（mustn't ではなく can't）を確認する。"
+  ],
+  "pitfalls": [
+   "過去の推量なのに助動詞＋原形（must take など）を選ぶ。",
+   "「～したはずがない」に mustn't have p.p. を使う。",
+   "have to（義務）や had to を推量の must と混同する。"
+  ],
+  "related": [
+   "JD-01",
+   "JD-03"
+  ]
+ },
+ {
+  "id": "JD-03",
+  "unit": "助動詞",
+  "title": "後悔・非難：should have p.p.／need not have p.p.",
+  "level": "標準",
+  "pattern": "should (ought to) have p.p.（～すべきだったのに）／shouldn't (ought not to) have p.p.（～すべきではなかったのに）／need not have p.p.（～する必要はなかったのに）",
+  "points": [
+   "should have p.p. は「（実際にはしなかったが）～すべきだった」という後悔・非難。",
+   "shouldn't have p.p. は「（実際にしてしまったが）～すべきではなかった」。",
+   "ought to have p.p. は should have p.p. とほぼ同じ意味。否定は ought not to have p.p.（not は to の前）。",
+   "need not have p.p. は「（実際にはしたが）～する必要はなかった」。"
+  ],
+  "examples": [
+   {
+    "en": "I failed the test. I should have reviewed my notes.",
+    "ja": "テストに落ちた。ノートを見直しておくべきだった。"
+   },
+   {
+    "en": "You needn't have brought an umbrella. It stopped raining an hour ago.",
+    "ja": "傘を持ってくる必要はなかったのに。1時間前に雨はやんだよ。"
+   }
+  ],
+  "steps": [
+   "実際にしたのか、しなかったのかを文脈から読み取る。",
+   "しなかったことを悔やむ→should have p.p.、してしまったことを悔やむ→shouldn't have p.p.、しなくてよかった→needn't have p.p.。",
+   "推量の must have p.p. と混同していないか確かめる。"
+  ],
+  "pitfalls": [
+   "後悔なのに推量の must have p.p. を選ぶ。",
+   "ought not to の not を to の後ろに置く（ought to not）。",
+   "need not have p.p. を「しなかった」と訳してしまう（実際にはしている）。"
+  ],
+  "related": [
+   "JD-02",
+   "JD-04"
+  ]
+ },
+ {
+  "id": "JD-04",
+  "unit": "助動詞",
+  "title": "義務・必要・禁止：must／have to／need／ought to",
+  "level": "基礎",
+  "pattern": "must＝have to（～しなければならない）／must not（～してはいけない）／don't have to＝need not（～する必要はない）",
+  "points": [
+   "must には過去形・未来形がないので、過去は had to、未来は will have to で表す。",
+   "must not は禁止、don't have to／need not は「必要がない」。否定にすると意味が大きく変わる。",
+   "助動詞の need は主に否定文・疑問文で使う（You needn't go.）。肯定文では need to V を使う。",
+   "ought to の否定は ought not to。助動詞を2つ並べる（will must など）ことはできない。"
+  ],
+  "examples": [
+   {
+    "en": "The library will close soon, so we will have to leave in ten minutes.",
+    "ja": "図書館はまもなく閉まるので、あと10分で出なければならないだろう。"
+   },
+   {
+    "en": "You don't have to bring lunch tomorrow. It will be served at school.",
+    "ja": "明日は弁当を持ってくる必要はない。学校で出るから。"
+   }
+  ],
+  "steps": [
+   "「しなければならない」「してはいけない」「しなくてよい」のどれかを文脈で決める。",
+   "時制を確かめる（未来なら will have to、過去なら had to）。",
+   "need・ought の形（needn't／ought not to）を確認する。"
+  ],
+  "pitfalls": [
+   "助動詞を2つ重ねる（will must／can be able to）。",
+   "「必要がない」に must not を使う。",
+   "肯定文で助動詞の need を使う（×You need come.）。"
+  ],
+  "related": [
+   "JD-01",
+   "JD-03"
+  ]
+ },
+ {
+  "id": "JD-05",
+  "unit": "助動詞",
+  "title": "had better／would rather の語順と否定",
+  "level": "基礎",
+  "pattern": "had better (not) V（～したほうがいい／～しないほうがいい）／would rather (not) V（むしろ～したい／～したくない）／would rather A than B",
+  "points": [
+   "had better・would rather の後ろは原形。to は付けない。",
+   "否定の not は better・rather の後ろ：had better not V／would rather not V。",
+   "would rather A than B は「B するよりむしろ A したい」。A・B ともに原形をそろえる。",
+   "would rather have p.p. は「（実際はしなかったが）～したほうがよかった」。would rather S＋過去形は仮定法の単元で扱う。"
+  ],
+  "examples": [
+   {
+    "en": "It's getting dark. We had better not stay in the park.",
+    "ja": "暗くなってきた。公園にいないほうがいい。"
+   },
+   {
+    "en": "I would rather read a book than watch that movie.",
+    "ja": "あの映画を見るより本を読みたい。"
+   }
+  ],
+  "steps": [
+   "空所の後ろが原形か、to が続いていないかを確かめる。",
+   "否定文なら not が better／rather の直後にあるかを確認する。",
+   "than があれば would rather A than B の形を思い出す。"
+  ],
+  "pitfalls": [
+   "had better to V／would rather to V のように to を入れる。",
+   "had not better／would not rather と not の位置を誤る。",
+   "had better の後ろに don't を置く。"
+  ],
+  "related": [
+   "JD-06"
+  ]
+ },
+ {
+  "id": "JD-06",
+  "unit": "助動詞",
+  "title": "may well／might as well の慣用表現",
+  "level": "基礎",
+  "pattern": "may well V（～するのももっともだ）／Well may S V／might (may) as well V（～したほうがいい・～するのも同然だ）／might as well A as B（B するくらいなら A するほうがましだ）",
+  "points": [
+   "may well V は「～するのももっともだ」。強調して Well may S V という倒置の形もある。",
+   "might as well V は「（ほかにいい手もないので）～したほうがいい」。控えめな提案。",
+   "might as well A as B は「B するのは A するのと同じだ（A するほうがまし）」。A・B ともに原形。",
+   "well と as well の位置（may well／might as well）を語順ごと覚える。"
+  ],
+  "examples": [
+   {
+    "en": "He may well be angry. You kept him waiting for an hour.",
+    "ja": "彼が怒るのももっともだ。1時間も待たせたのだから。"
+   },
+   {
+    "en": "The shop is closed today. We might as well go home.",
+    "ja": "店は今日休みだ。帰ったほうがいい。"
+   }
+  ],
+  "steps": [
+   "「もっともだ」なら may well、「～したほうがいい（しかたなく）」なら might as well。",
+   "as ～ as の形があれば might as well A as B を考える。",
+   "語順（may well／might as well／Well may S V）を確かめる。"
+  ],
+  "pitfalls": [
+   "may well と might as well の意味を取り違える。",
+   "might well as／as well might のように語順を崩す。"
+  ],
+  "related": [
+   "JD-05",
+   "JD-07"
+  ]
+ },
+ {
+  "id": "JD-07",
+  "unit": "助動詞",
+  "title": "譲歩・祈願の may",
+  "level": "基礎",
+  "pattern": "However (No matter how) ～ S may V／Whatever S may V／V as S may／Come what may／May S V!",
+  "points": [
+   "However＋形容詞・副詞＋S may V は「どんなに～しても」。No matter how も同じ。",
+   "Whatever (No matter what) S may V は「何を～しても」。",
+   "Try as S may (might) は「どんなに～しても」。Come what may は「何が起ころうとも」の決まり文句。",
+   "文頭の May S＋原形 ...! は「～しますように」という祈願。主語が三人称単数でも動詞は原形。"
+  ],
+  "examples": [
+   {
+    "en": "However late you may be, please call me when you get home.",
+    "ja": "どんなに遅くなっても、家に着いたら電話してね。"
+   },
+   {
+    "en": "May all your dreams come true!",
+    "ja": "あなたの夢がすべてかないますように！"
+   }
+  ],
+  "steps": [
+   "文頭や節の頭に However／Whatever／No matter があれば譲歩の may を考える。",
+   "may の後ろは原形かどうかを確かめる。",
+   "文末が ! で、文頭に空所があれば祈願の May を考える。"
+  ],
+  "pitfalls": [
+   "may の後ろに過去形・to 不定詞を置く。",
+   "祈願の文で動詞に三単現の s を付ける。"
+  ],
+  "related": [
+   "JD-06"
+  ]
+ },
+ {
+  "id": "JD-08",
+  "unit": "助動詞",
+  "title": "過去の習慣・状態：would／used to",
+  "level": "基礎",
+  "pattern": "would (often) V（よく～したものだ：動作）／used to V（以前は～した・～だった：動作も状態も）／be used to ～ing（～に慣れている）",
+  "points": [
+   "would (often) は過去の「動作」のくり返しだけに使う。状態（be・live・have など）には使わない。",
+   "used to V は「今はそうではないが以前は～だった」と現在との対比を含む。状態にも動作にも使える。",
+   "be used to ～ing（名詞）は「～に慣れている」。to は前置詞なので後ろは動名詞・名詞。",
+   "used to は後ろの動詞を省略して I used to. と言える（代不定詞）。付加疑問は didn't を使う。"
+  ],
+  "examples": [
+   {
+    "en": "When we were students, we would often talk until midnight.",
+    "ja": "学生の頃、私たちはよく真夜中まで話をしたものだ。"
+   },
+   {
+    "en": "My uncle used to run a bookstore on this corner.",
+    "ja": "おじは以前この角で本屋を営んでいた。"
+   }
+  ],
+  "steps": [
+   "空所の後ろの動詞が「動作」か「状態」かを確かめる。状態なら used to。",
+   "後ろが原形なら used to／would、～ing や名詞なら be used to。",
+   "今との対比（but now ～）があれば used to を考える。"
+  ],
+  "pitfalls": [
+   "状態動詞に would を使う（×There would be a tree.）。",
+   "used to と be used to ～ing を混同する。"
+  ],
+  "related": [
+   "JD-04"
+  ]
+ },
+ {
+  "id": "JD-09",
+  "unit": "助動詞",
+  "title": "that 節の should：感情・判断",
+  "level": "基礎",
+  "pattern": "It is natural／strange／surprising／a pity that S should V／S should have p.p.",
+  "points": [
+   "natural・strange・surprising・a pity・odd など、話し手の感情や判断を表す語の後の that 節で should を使うことがある。",
+   "この should は「～するなんて」という驚き・意外さを表し、「～すべき」とは訳さない。",
+   "that 節の内容が過去のことなら should have p.p. を使う。",
+   "suggest／demand など要求・提案の that 節（S (should) 原形）は仮定法の単元で詳しく扱う。"
+  ],
+  "examples": [
+   {
+    "en": "It is surprising that a young child should know so many bird names.",
+    "ja": "小さな子どもがそんなに多くの鳥の名前を知っているなんて驚きだ。"
+   },
+   {
+    "en": "It is a pity that the festival should have been canceled.",
+    "ja": "祭りが中止になったとは残念だ。"
+   }
+  ],
+  "steps": [
+   "It is＋感情・判断の語＋that ～の形かどうかを確かめる。",
+   "that 節の中に should があるか、後ろが原形か have p.p. かを確認する。"
+  ],
+  "pitfalls": [
+   "should の後ろを過去形や to 不定詞にする。",
+   "感情の should を「～すべき」と訳してしまう。"
+  ],
+  "related": [
+   "JD-01"
+  ]
+ },
+ {
+  "id": "JD-10",
+  "unit": "助動詞",
+  "title": "cannot ～ too／enough",
+  "level": "基礎",
+  "pattern": "cannot be too ～（いくら～してもしすぎることはない）／cannot V ～ enough（いくら～しても足りない）",
+  "points": [
+   "cannot be too careful は「いくら注意してもしすぎることはない」＝できるだけ注意せよ。",
+   "cannot thank you enough は「いくら感謝しても足りない」。enough は動詞句の後ろに置く。",
+   "「～しすぎてはいけない」という意味ではない点に注意。"
+  ],
+  "examples": [
+   {
+    "en": "You cannot be too careful when you cross this busy street.",
+    "ja": "この交通量の多い道を渡るときは、いくら気をつけても気をつけすぎることはない。"
+   },
+   {
+    "en": "We cannot praise her enough for her hard work.",
+    "ja": "彼女の努力はいくらほめても足りない。"
+   }
+  ],
+  "steps": [
+   "cannot の後ろに too や enough があれば、この慣用表現を考える。",
+   "be＋too＋形容詞、動詞＋目的語＋enough の語順を確かめる。"
+  ],
+  "pitfalls": [
+   "「～しすぎてはいけない」と訳してしまう。",
+   "enough careful のように enough を形容詞の前に置く。"
+  ],
+  "related": [
+   "JD-01"
+  ]
+ },
+ {
+  "id": "JD-11",
+  "unit": "助動詞",
+  "title": "その他の用法：was able to・拒絶の will・Shall I・dare・Why should",
+  "level": "基礎",
+  "pattern": "was able to V（1回の達成）／won't・wouldn't（どうしても～しない）／Shall I ～?（～しましょうか）／How dare you ～!／dare not V／Why should I ～?（なぜ～しなければならないのか）",
+  "points": [
+   "過去に1回実際にできたことは was (were) able to V で表す。could は後ろに to を取らない。",
+   "will not／would not は「どうしても～しようとしない」（拒絶）。ドアやエンジンなど物が主語でも使う。",
+   "Shall I ～? は「（私が）～しましょうか」という申し出。答えは Yes, please. など。",
+   "How dare you ～! は「よくも～できるね」。dare not V（～する勇気がない）は助動詞の dare。Why should I ～? は「なぜ私が～しなければならないのか（いや、ない）」という反語。"
+  ],
+  "examples": [
+   {
+    "en": "The window wouldn't close, so I asked my father for help.",
+    "ja": "窓がどうしても閉まらなかったので、父に手伝ってもらった。"
+   },
+   {
+    "en": "Shall I carry your bag? — Yes, please.",
+    "ja": "かばんを持ちましょうか。— ええ、お願いします。"
+   }
+  ],
+  "steps": [
+   "空所の前後の形（to の有無・原形かどうか）を確かめる。",
+   "「どうしても～しない」なら won't／wouldn't、「～しましょうか」なら Shall I。",
+   "疑問文の形だが反論の気持ちを表していれば Why should I を考える。"
+  ],
+  "pitfalls": [
+   "could の後ろに to を置く（×could to swim）。",
+   "can be able to のように助動詞を2つ重ねる。",
+   "申し出に Will I ～? を使う。"
+  ],
+  "related": [
+   "JD-04",
+   "JD-12"
+  ]
+ },
+ {
+  "id": "JD-12",
+  "unit": "助動詞",
+  "title": "関連慣用表現：have only to／All you have to do／会話の応答",
+  "level": "基礎",
+  "pattern": "have only to V（～しさえすればよい）／All you have to do is (to) V（～しさえすればよい）／Go ahead.（どうぞ）／Why not?（いいね・もちろん）",
+  "points": [
+   "have only to V は「～しさえすればよい」。only は have と to の間に置く。",
+   "All you have to do is (to) V も同じ意味。All が主語なので be 動詞は is。",
+   "Can I ～? と許可を求められたときの「どうぞ」は Go ahead.。",
+   "Let's ～. などの誘いに「いいね、そうしよう」と応じるときは Why not?。"
+  ],
+  "examples": [
+   {
+    "en": "You have only to show this card at the gate.",
+    "ja": "門でこのカードを見せさえすればよい。"
+   },
+   {
+    "en": "All you have to do is wait here until I come back.",
+    "ja": "私が戻るまでここで待っていさえすればいい。"
+   }
+  ],
+  "steps": [
+   "have と to の間の only、All you have to do の後の is を確かめる。",
+   "会話問題では、相手の発言が許可を求めているのか誘っているのかを見る。"
+  ],
+  "pitfalls": [
+   "have only の後ろの to を落とす。",
+   "All you have to do are ～ と複数扱いにする。",
+   "誘いへの返事に You're welcome. などを選ぶ。"
+  ],
+  "related": [
+   "JD-04",
+   "JD-11"
+  ]
+ }
+]

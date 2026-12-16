@@ -1,0 +1,797 @@
+[
+ {
+  "id": "ZE-01",
+  "unit": "前置詞",
+  "title": "時の at / on / in",
+  "level": "基礎",
+  "pattern": "at＋時刻・点／on＋日・曜日・特定の日の朝夕／in＋月・年・季節・午前午後",
+  "points": [
+   "at は「時の一点」：at six, at noon, at night, at the age of ～。",
+   "on は「特定の日」：on Monday, on May 5, on Christmas Day。",
+   "in は「幅のある期間」：in April, in 2020, in summer, in the morning。",
+   "朝・夕でも特定の日がつくと on：on the morning of May 5, on a cold night。"
+  ],
+  "examples": [
+   {
+    "en": "Our school festival begins at nine on Saturday.",
+    "ja": "私たちの文化祭は土曜日の9時に始まる。"
+   },
+   {
+    "en": "The bridge was built in the 1960s.",
+    "ja": "その橋は1960年代に建てられた。"
+   }
+  ],
+  "steps": [
+   "時の語が「点（時刻）」「日」「期間（月・年・季節）」のどれかを見る",
+   "morning / night などに日付や形容詞がついて特定の日になっていれば on"
+  ],
+  "pitfalls": [
+   "in the morning の感覚で on the morning of ～ を in にしてしまう。",
+   "曜日に in をつける（in Sunday morning）→ 曜日は on。"
+  ],
+  "related": [
+   "ZE-02",
+   "ZE-06"
+  ]
+ },
+ {
+  "id": "ZE-02",
+  "unit": "前置詞",
+  "title": "前置詞のつかない時の語句",
+  "level": "基礎",
+  "pattern": "this / last / next / every＋時の名詞、today / tomorrow / yesterday は前置詞なし",
+  "points": [
+   "this / last / next / every がつくと、その語句全体が副詞の働きをするので前置詞は不要。",
+   "today, tomorrow, yesterday, tonight もそれだけで副詞。",
+   "yesterday afternoon, tomorrow morning なども前置詞なし。"
+  ],
+  "examples": [
+   {
+    "en": "We are going to have a test next Tuesday.",
+    "ja": "私たちは来週の火曜日にテストがある。"
+   },
+   {
+    "en": "My cousin visited us yesterday evening.",
+    "ja": "いとこが昨日の夕方うちに来た。"
+   }
+  ],
+  "steps": [
+   "時の名詞の前に this / last / next / every があるか見る",
+   "あれば前置詞をつけない形を選ぶ"
+  ],
+  "pitfalls": [
+   "on next Monday / in this week のように前置詞をつけてしまう。",
+   "at last Thursday とすると at last（ついに）と混同する。"
+  ],
+  "related": [
+   "ZE-01"
+  ]
+ },
+ {
+  "id": "ZE-03",
+  "unit": "前置詞",
+  "title": "場所の at / on / in",
+  "level": "基礎",
+  "pattern": "at＝地点／on＝接触（面に接している）／in＝内部・広がりの中",
+  "points": [
+   "at は「地点」としてとらえる場所：at the station, at the bus stop, at the corner。",
+   "on は表面への接触。壁や天井でも、くっついていれば on：on the wall, on the ceiling。",
+   "in は空間の中：in the room, in the picture, in the sky, a hole in the sock。"
+  ],
+  "examples": [
+   {
+    "en": "There is a calendar on the kitchen wall.",
+    "ja": "台所の壁にカレンダーがかかっている。"
+   },
+   {
+    "en": "The children are playing in the yard.",
+    "ja": "子どもたちは庭で遊んでいる。"
+   }
+  ],
+  "steps": [
+   "その場所を「点」「面」「中」のどれとして見ているかを考える",
+   "写真・絵・空・穴は「中」→ in、壁・天井・紙の線は「面」→ on"
+  ],
+  "pitfalls": [
+   "絵の中の人物を on the picture とする → in the picture。",
+   "壁に掛かっている物を in the wall とする → on the wall（穴やひびは in）。"
+  ],
+  "related": [
+   "ZE-09"
+  ]
+ },
+ {
+  "id": "ZE-04",
+  "unit": "前置詞",
+  "title": "乗り物と on / in",
+  "level": "基礎",
+  "pattern": "バス・電車・飛行機・船は on（get on / off）、乗用車・タクシーは in（get in / into / out of）",
+  "points": [
+   "大型・公共の乗り物（立って歩ける乗り物）は on：on the bus, get on the train, get off the bus。",
+   "乗用車・タクシーなど小型の乗り物は in：in my car, get into a taxi, get out of the car。",
+   "冠詞や所有格がつくと by は使えない：by car だが in his car。"
+  ],
+  "examples": [
+   {
+    "en": "Many people were sleeping on the night bus.",
+    "ja": "夜行バスでは多くの人が眠っていた。"
+   },
+   {
+    "en": "She got out of the taxi in front of the hotel.",
+    "ja": "彼女はホテルの前でタクシーを降りた。"
+   }
+  ],
+  "steps": [
+   "乗り物が大型・公共のものか、乗用車・タクシーかを見る",
+   "a / the / 所有格がついていれば by ではなく on / in"
+  ],
+  "pitfalls": [
+   "試験では乗用車に on を使わない（get on a car は不可として扱う）。",
+   "by the bus / by my car のように冠詞・所有格つきに by を使う。"
+  ],
+  "related": [
+   "ZE-10"
+  ]
+ },
+ {
+  "id": "ZE-05",
+  "unit": "前置詞",
+  "title": "by（期限）／ until（継続）",
+  "level": "基礎",
+  "pattern": "by＋時＝～までに（その時までに完了）／until＋時＝～までずっと（その時まで継続）",
+  "points": [
+   "by は「締め切り」：その時までに1回の動作が終わっていればよい（hand in, finish, arrive, return）。",
+   "until は「継続の終点」：その時までずっと同じ状態・動作が続く（wait, stay, be open, keep ～ing）。",
+   "not ～ until … は「…まで～しない」＝「…になって初めて～する」。"
+  ],
+  "examples": [
+   {
+    "en": "You have to send the e-mail by five.",
+    "ja": "5時までにそのメールを送らなければならない。"
+   },
+   {
+    "en": "The baby slept until ten this morning.",
+    "ja": "赤ちゃんは今朝10時まで眠っていた。"
+   }
+  ],
+  "steps": [
+   "動詞が「1回で終わる動作」か「続く状態・動作」かを見る",
+   "完了なら by、継続なら until"
+  ],
+  "pitfalls": [
+   "「金曜までに提出」に until を選ぶ → 提出は1回の動作なので by。",
+   "日本語の「まで」だけで判断してしまう。"
+  ],
+  "related": [
+   "ZE-06",
+   "ZE-08"
+  ]
+ },
+ {
+  "id": "ZE-06",
+  "unit": "前置詞",
+  "title": "for / during / through（期間）",
+  "level": "基礎",
+  "pattern": "for＋数字の期間（どれだけ）／during＋特定の期間名詞（いつ）／through＝始めから終わりまでずっと",
+  "points": [
+   "for は「どれくらいの長さか」：for three days, for two hours。",
+   "during は「何の期間中か」：during the summer vacation, during the meal。",
+   "through は「期間を通してずっと」：all through the year, through the night。",
+   "while は接続詞なので後ろに S V。名詞だけなら during。"
+  ],
+  "examples": [
+   {
+    "en": "We camped by the lake for four nights.",
+    "ja": "私たちは湖のそばで4晩キャンプをした。"
+   },
+   {
+    "en": "My phone rang during the lesson.",
+    "ja": "授業中に私の電話が鳴った。"
+   }
+  ],
+  "steps": [
+   "後ろが「数字＋時間の単位」なら for",
+   "後ろが「出来事・行事など期間の名前」なら during",
+   "「最初から最後までずっと」を強調していれば through"
+  ],
+  "pitfalls": [
+   "during three days とする → 数字の期間は for。",
+   "while the meal のように接続詞を名詞の前に置く。"
+  ],
+  "related": [
+   "ZE-05",
+   "ZE-13"
+  ]
+ },
+ {
+  "id": "ZE-07",
+  "unit": "前置詞",
+  "title": "in / after / within（～後・～以内）",
+  "level": "基礎",
+  "pattern": "in＋期間＝（今から）～後に／after＋期間＝（過去の基準から）～後に／within＋期間＝～以内に",
+  "points": [
+   "今を基準にした未来の「～後」は in：The bus will come in five minutes.",
+   "過去の出来事を基準にした「～後」は after：after two hours of discussion。",
+   "「～以内」で期限内であることを言うのは within：within a week, within ten minutes of ～。"
+  ],
+  "examples": [
+   {
+    "en": "The movie will start in twenty minutes.",
+    "ja": "映画は20分後に始まる。"
+   },
+   {
+    "en": "Please reply within three days.",
+    "ja": "3日以内に返事をください。"
+   }
+  ],
+  "steps": [
+   "文が未来のことか、過去のことかを見る",
+   "「～以内」の意味なら within"
+  ],
+  "pitfalls": [
+   "未来の「10分後」に after ten minutes を選ぶ → 今からの「～後」は in。"
+  ],
+  "related": [
+   "ZE-05"
+  ]
+ },
+ {
+  "id": "ZE-08",
+  "unit": "前置詞",
+  "title": "since / from（起点）",
+  "level": "基礎",
+  "pattern": "since＋起点（現在完了とともに）／from A to B・from now on",
+  "points": [
+   "since は「～以来ずっと今まで」：現在完了（進行形）とともに使う。",
+   "from は単なる起点：from Monday to Friday, from now on（今後は）。",
+   "未来の起点「～から」も from：from April 1。"
+  ],
+  "examples": [
+   {
+    "en": "She has played the piano since she was five.",
+    "ja": "彼女は5歳のときからピアノを弾いている。"
+   },
+   {
+    "en": "The bank is open from nine to three.",
+    "ja": "その銀行は9時から3時まで開いている。"
+   }
+  ],
+  "steps": [
+   "現在完了で「～以来ずっと」なら since",
+   "to と組になる・未来の起点・from now on なら from"
+  ],
+  "pitfalls": [
+   "現在完了の文で from 2015 とする → since 2015。",
+   "since now on とする → from now on。"
+  ],
+  "related": [
+   "ZE-05"
+  ]
+ },
+ {
+  "id": "ZE-09",
+  "unit": "前置詞",
+  "title": "位置関係 over / above / under / below・across / along / through",
+  "level": "基礎",
+  "pattern": "over＝真上・覆う／above＝上方／below＝下方／across＝横切って／along＝沿って／through＝貫いて",
+  "points": [
+   "over は真上や覆いかぶさる感じ：put a blanket over the baby。",
+   "above / below は基準より上・下（離れていてもよい）：above the horizon, above average。",
+   "across は向こう側へ横切る、along は線に沿って、through は中を通り抜ける。"
+  ],
+  "examples": [
+   {
+    "en": "A cat ran across the street.",
+    "ja": "1匹の猫が通りを横切って走っていった。"
+   },
+   {
+    "en": "The water came through a hole in the roof.",
+    "ja": "水が屋根の穴から入ってきた。"
+   }
+  ],
+  "steps": [
+   "上下の関係か、動きの向き（横切る・沿う・通り抜ける）かを見る",
+   "「向こう側へ」なら across、「～沿いに」なら along、「中を通って」なら through"
+  ],
+  "pitfalls": [
+   "川を「横切って」泳ぐのに along を選ぶ。",
+   "平均より上（above average）に over を使う。"
+  ],
+  "related": [
+   "ZE-03"
+  ]
+ },
+ {
+  "id": "ZE-10",
+  "unit": "前置詞",
+  "title": "手段の by / with / in",
+  "level": "基礎",
+  "pattern": "by＋交通・通信手段（無冠詞）／with＋道具／in＋言語・インク・素材",
+  "points": [
+   "by は交通・通信・支払いの手段で、名詞に冠詞をつけない：by bus, by e-mail, by credit card。",
+   "with は手に持って使う道具：with a knife, with a pen。",
+   "in は言語・インク・鉛筆などの「表現の材料」：in English, in black ink, in pencil。",
+   "徒歩は on foot。冠詞・所有格があると by は使えない（in his car）。"
+  ],
+  "examples": [
+   {
+    "en": "I'll send you the map by e-mail.",
+    "ja": "地図をメールで送ります。"
+   },
+   {
+    "en": "She cut the paper with scissors.",
+    "ja": "彼女ははさみで紙を切った。"
+   }
+  ],
+  "steps": [
+   "手段が交通・通信か、手に持つ道具か、言語・材料かを見る",
+   "冠詞や所有格の有無を確かめる"
+  ],
+  "pitfalls": [
+   "write with English とする → 言語は in。",
+   "cut by a knife とする → 道具は with。",
+   "by his car のように所有格つきに by を使う。"
+  ],
+  "related": [
+   "ZE-04",
+   "ZE-20"
+  ]
+ },
+ {
+  "id": "ZE-11",
+  "unit": "前置詞",
+  "title": "差の by",
+  "level": "基礎",
+  "pattern": "比較級・増減の動詞＋by＋差（数量）",
+  "points": [
+   "比べたときの差や増減の幅は by で表す：older by three years, win by two points。",
+   "miss the train by a minute（1分差で乗り遅れる）、go up by 10 percent（10％上がる）。",
+   "by a head（頭ひとつ分）、by a narrow margin（僅差で）も同じ by。"
+  ],
+  "examples": [
+   {
+    "en": "Our class beat theirs by just one goal.",
+    "ja": "私たちのクラスはたった1点差で彼らのクラスに勝った。"
+   },
+   {
+    "en": "The price of rice rose by 20 percent.",
+    "ja": "米の値段が20％上がった。"
+   }
+  ],
+  "steps": [
+   "比較級・win / lose / miss・増減の動詞があるか見る",
+   "後ろが「差・幅」なら by"
+  ],
+  "pitfalls": [
+   "win with two points / older in three years のように別の前置詞を選ぶ。"
+  ],
+  "related": [
+   "ZE-10"
+  ]
+ },
+ {
+  "id": "ZE-12",
+  "unit": "前置詞",
+  "title": "between / among",
+  "level": "基礎",
+  "pattern": "between＋2者（明確に区別される複数）／among＋3者以上の集団",
+  "points": [
+   "between は2つのものの間：between you and me, between the two cities。",
+   "among は3つ以上のまとまった集団の中：popular among young people。",
+   "国名などはっきり区別された複数の間は3つ以上でも between を使う。"
+  ],
+  "examples": [
+   {
+    "en": "The cat sat between the two boys.",
+    "ja": "猫は2人の男の子の間に座った。"
+   },
+   {
+    "en": "This app is popular among high school students.",
+    "ja": "このアプリは高校生の間で人気がある。"
+   }
+  ],
+  "steps": [
+   "後ろの名詞が2者か、3者以上の集団かを見る",
+   "A and B の形なら between"
+  ],
+  "pitfalls": [
+   "2人・2つのものに among を使う。",
+   "「～の間に」という日本語だけで between を選ぶ。"
+  ],
+  "related": []
+ },
+ {
+  "id": "ZE-13",
+  "unit": "前置詞",
+  "title": "前置詞と接続詞の区別",
+  "level": "基礎",
+  "pattern": "前置詞（because of / despite / in spite of / during）＋名詞／接続詞（because / although / while）＋S V",
+  "points": [
+   "前置詞の後ろは名詞（句）・動名詞。接続詞の後ろは S V（節）。",
+   "理由：because of＋名詞／because＋S V。譲歩：despite・in spite of＋名詞／although・even though＋S V。",
+   "期間中：during＋名詞／while＋S V。",
+   "despite of とは言わない（in spite of と混同しない）。"
+  ],
+  "examples": [
+   {
+    "en": "We canceled the picnic because of the strong wind.",
+    "ja": "強風のためにピクニックを中止した。"
+   },
+   {
+    "en": "Although he was tired, he helped me with my homework.",
+    "ja": "彼は疲れていたが、私の宿題を手伝ってくれた。"
+   }
+  ],
+  "steps": [
+   "空所の後ろに動詞（S V）があるか、名詞だけかを見る",
+   "意味（理由・譲歩・期間）を確かめて選ぶ"
+  ],
+  "pitfalls": [
+   "despite S V ／ during S V のように前置詞の後ろに節を置く。",
+   "because＋名詞のように接続詞の後ろに名詞だけを置く。"
+  ],
+  "related": [
+   "ZE-06",
+   "ZE-14"
+  ]
+ },
+ {
+  "id": "ZE-14",
+  "unit": "前置詞",
+  "title": "原因・理由の前置詞",
+  "level": "基礎",
+  "pattern": "die of / from、suffer from、tremble with fear、because of / due to / owing to / thanks to",
+  "points": [
+   "die of＋病気、suffer from＋病気・飢え など。",
+   "感情が原因の身体反応は with：tremble with fear, shake with anger。",
+   "thanks to は「～のおかげで」（主に良い結果）、due to / owing to は「～のために」（中立・悪い結果にも）。"
+  ],
+  "examples": [
+   {
+    "en": "Many people suffer from hay fever in spring.",
+    "ja": "春には多くの人が花粉症に苦しむ。"
+   },
+   {
+    "en": "The train was late due to an accident.",
+    "ja": "事故のために電車が遅れた。"
+   }
+  ],
+  "steps": [
+   "原因になっている名詞（病気・感情・出来事）を確かめる",
+   "結果が良いか悪いか、動詞との決まった組み合わせかを見る"
+  ],
+  "pitfalls": [
+   "thanks to を悪い結果に使う。",
+   "die by illness とする → 病気は of。"
+  ],
+  "related": [
+   "ZE-13"
+  ]
+ },
+ {
+  "id": "ZE-15",
+  "unit": "前置詞",
+  "title": "賛成・反対・超越（for / against / beyond / above）",
+  "level": "標準",
+  "pattern": "for＝賛成／against＝反対／beyond＋名詞＝～の範囲を超えて／above ～ing＝～するような人ではない",
+  "points": [
+   "for は「～に賛成して」、against は「～に反対して」：Are you for or against the plan?",
+   "beyond は「範囲・限界を超えて」：beyond description（言葉で表せない）、beyond me（私には理解できない）。",
+   "above ～ing は「～するようなことはしない（そんなことをするには立派すぎる）」。"
+  ],
+  "examples": [
+   {
+    "en": "Most students are against the new rule.",
+    "ja": "ほとんどの生徒が新しい規則に反対している。"
+   },
+   {
+    "en": "Why he quit is beyond me.",
+    "ja": "なぜ彼が辞めたのか私には理解できない。"
+   }
+  ],
+  "steps": [
+   "賛成・反対の文脈なら for / against を意味で選ぶ",
+   "「範囲を超える」なら beyond、「～するような人ではない」なら above ～ing"
+  ],
+  "pitfalls": [
+   "for と against を取り違える。",
+   "beyond description を「説明の向こう」と直訳して意味をとれない。"
+  ],
+  "related": [
+   "ZE-16"
+  ]
+ },
+ {
+  "id": "ZE-16",
+  "unit": "前置詞",
+  "title": "前置詞＋抽象名詞",
+  "level": "基礎",
+  "pattern": "of＋抽象名詞＝形容詞（of use＝useful）／with・in・by＋抽象名詞＝副詞（with ease＝easily）",
+  "points": [
+   "of＋抽象名詞は形容詞の働き：of use＝useful、of importance＝important、of no use＝useless。",
+   "with＋抽象名詞は副詞：with ease＝easily、with confidence＝confidently、with care＝carefully。",
+   "in haste＝hastily、in silence＝silently、by chance / by accident＝偶然に。"
+  ],
+  "examples": [
+   {
+    "en": "Your advice was of great help to me.",
+    "ja": "あなたの助言は私にとても役立った。"
+   },
+   {
+    "en": "He carried the eggs with care.",
+    "ja": "彼は卵を注意深く運んだ。"
+   }
+  ],
+  "steps": [
+   "be 動詞の後ろ（補語）なら of＋名詞",
+   "動詞を修飾する（どのように）なら with / in / by＋名詞"
+  ],
+  "pitfalls": [
+   "of use を「使用の」と直訳して意味をとり違える。",
+   "with easy のように形容詞を置く → with の後ろは名詞 ease。"
+  ],
+  "related": [
+   "ZE-17"
+  ]
+ },
+ {
+  "id": "ZE-17",
+  "unit": "前置詞",
+  "title": "前置詞の慣用句",
+  "level": "基礎",
+  "pattern": "at a loss / at random / on purpose / on duty / in public / in a hurry / out of order / out of date / under construction",
+  "points": [
+   "at：at a loss（途方に暮れて）、at random（無作為に）。",
+   "on：on purpose（わざと）、on duty（勤務中）、on the whole（全体として）。",
+   "in：in public（人前で）、in a hurry（急いで）。out of：out of order（故障して）、out of date（時代遅れの）。",
+   "under：under construction（工事中）。"
+  ],
+  "examples": [
+   {
+    "en": "He made the mistake on purpose.",
+    "ja": "彼はわざとその間違いをした。"
+   },
+   {
+    "en": "The machine has been out of order since Monday.",
+    "ja": "その機械は月曜から故障している。"
+   }
+  ],
+  "steps": [
+   "前置詞と名詞のまとまりで1つの意味になっているか見る",
+   "まとまりで覚えた形と照らして選ぶ"
+  ],
+  "pitfalls": [
+   "on random ／ in purpose のように前置詞を入れ替える。"
+  ],
+  "related": [
+   "ZE-16"
+  ]
+ },
+ {
+  "id": "ZE-18",
+  "unit": "前置詞",
+  "title": "形容詞＋前置詞",
+  "level": "基礎",
+  "pattern": "be familiar with（人が物を）/ to（物が人に）、be different from、be proud of、be aware of、be anxious about、be rich in",
+  "points": [
+   "familiar は主語で前置詞が変わる：人 is familiar with 物（よく知っている）／物 is familiar to 人（よく知られている）。",
+   "be different from、be proud of、be aware of、be anxious about（～を心配して）。",
+   "be rich in（～が豊富な）、be particular about（～にこだわる）。"
+  ],
+  "examples": [
+   {
+    "en": "I'm not familiar with this part of town.",
+    "ja": "私は町のこのあたりには詳しくない。"
+   },
+   {
+    "en": "Her face is familiar to me.",
+    "ja": "彼女の顔には見覚えがある。"
+   }
+  ],
+  "steps": [
+   "形容詞を見て、決まった前置詞を思い出す",
+   "familiar は主語が「人」か「物」かで with / to を決める"
+  ],
+  "pitfalls": [
+   "familiar to と with の主語を取り違える。"
+  ],
+  "related": [
+   "ZE-19"
+  ]
+ },
+ {
+  "id": "ZE-19",
+  "unit": "前置詞",
+  "title": "動詞＋前置詞の区別",
+  "level": "基礎",
+  "pattern": "result in（結果）/ result from（原因）、consist of / consist in、depend on、look into / after / for",
+  "points": [
+   "A result in B＝A の結果 B になる／B result from A＝B は A から生じる（因果の向きが逆）。",
+   "consist of＝～から成る（材料）／consist in＝～にある（本質）。",
+   "look into＝調べる、look after＝世話をする、look for＝探す。depend on＝～次第だ。"
+  ],
+  "examples": [
+   {
+    "en": "Careless driving can result in serious accidents.",
+    "ja": "不注意な運転は重大な事故につながりうる。"
+   },
+   {
+    "en": "Our team consists of eleven players.",
+    "ja": "私たちのチームは11人の選手から成る。"
+   }
+  ],
+  "steps": [
+   "主語と目的語のどちらが原因でどちらが結果かを確かめる",
+   "動詞と前置詞の組み合わせごとの意味で選ぶ"
+  ],
+  "pitfalls": [
+   "result in と result from の因果を逆にする。",
+   "consist of と consist in の意味を混同する。"
+  ],
+  "related": [
+   "ZE-18"
+  ]
+ },
+ {
+  "id": "ZE-20",
+  "unit": "前置詞",
+  "title": "群前置詞",
+  "level": "基礎",
+  "pattern": "instead of / according to / in addition to / on behalf of / regardless of / in terms of / by means of / thanks to",
+  "points": [
+   "2語以上で1つの前置詞として働く：instead of（～の代わりに）、according to（～によれば）。",
+   "in addition to（～に加えて）、on behalf of（～を代表して）、regardless of（～に関係なく）。",
+   "in terms of（～の点で）、by means of（～によって）。"
+  ],
+  "examples": [
+   {
+    "en": "According to the news, the road is closed.",
+    "ja": "ニュースによると、その道路は通行止めだ。"
+   },
+   {
+    "en": "She went to the meeting on behalf of her boss.",
+    "ja": "彼女は上司の代理で会議に出た。"
+   }
+  ],
+  "steps": [
+   "空所の前後の語（of / to など）とのつながりを見る",
+   "意味が文脈に合う群前置詞を選ぶ"
+  ],
+  "pitfalls": [
+   "instead to ／ according with のように後ろの前置詞を誤る。"
+  ],
+  "related": [
+   "ZE-13",
+   "ZE-22"
+  ]
+ },
+ {
+  "id": "ZE-21",
+  "unit": "前置詞",
+  "title": "like / unlike / as（前置詞）",
+  "level": "基礎",
+  "pattern": "like＝～のような・～のように／unlike＝～と違って／as＝～として（役割・資格）",
+  "points": [
+   "like は「似ている」：swim like a fish（魚のように泳ぐ）。",
+   "unlike は「～と違って」：Unlike his sister, he is quiet.",
+   "as は「～として（実際にその役割・立場）」：work as a nurse, As a child（子どものころ）。",
+   "試験では like の後ろに S V を置く形は正解にしない（接続詞用法は接続詞の単元）。"
+  ],
+  "examples": [
+   {
+    "en": "He talks like a teacher.",
+    "ja": "彼は先生のような話し方をする。"
+   },
+   {
+    "en": "She works as a guide at the museum.",
+    "ja": "彼女は博物館でガイドとして働いている。"
+   }
+  ],
+  "steps": [
+   "本当にその役割・立場なら as、似ているだけなら like",
+   "前後で違いを述べていれば unlike"
+  ],
+  "pitfalls": [
+   "「教師として働く」に like を選ぶ。"
+  ],
+  "related": []
+ },
+ {
+  "id": "ZE-22",
+  "unit": "前置詞",
+  "title": "except / besides / beside / but",
+  "level": "基礎",
+  "pattern": "except＝～を除いて／besides＝～に加えて／beside＝～のそばに／but＝except（no / nobody / all の後）",
+  "points": [
+   "except は「～を除いて」：except that ～（～ということを除けば）。",
+   "besides（s あり）は「～に加えて・～のほかに」：Besides English, he speaks French.",
+   "beside（s なし）は場所「～のそばに」：sit beside me。",
+   "but は no one / nobody / nothing / all などの後で「～以外」。"
+  ],
+  "examples": [
+   {
+    "en": "Besides music, she loves painting.",
+    "ja": "音楽のほかに彼女は絵も大好きだ。"
+   },
+   {
+    "en": "A small dog was lying beside the door.",
+    "ja": "小さな犬がドアのそばに寝そべっていた。"
+   }
+  ],
+  "steps": [
+   "「除く」のか「加える」のか、場所なのかを意味で判断する",
+   "besides と beside はつづりの s で区別する"
+  ],
+  "pitfalls": [
+   "besides と beside を混同する。",
+   "except と besides の意味を逆にする。"
+  ],
+  "related": [
+   "ZE-20"
+  ]
+ },
+ {
+  "id": "ZE-23",
+  "unit": "前置詞",
+  "title": "前置詞の目的語の形",
+  "level": "基礎",
+  "pattern": "前置詞＋名詞・動名詞・wh 節（to do・that 節は原則不可。except that / in that は例外）",
+  "points": [
+   "前置詞の後ろの動詞は動名詞（～ing）：thank you for helping, without saying。",
+   "前置詞の後ろに疑問詞の節は置ける：talk about where we should go。",
+   "to 不定詞や that 節は前置詞の後ろに置けない。ただし in that（～という点で）、except that は例外。"
+  ],
+  "examples": [
+   {
+    "en": "She is good at making speeches.",
+    "ja": "彼女はスピーチをするのが得意だ。"
+   },
+   {
+    "en": "We argued about what we should do next.",
+    "ja": "私たちは次に何をすべきか議論した。"
+   }
+  ],
+  "steps": [
+   "空所の前が前置詞かどうかを確かめる",
+   "前置詞の後ろなら動名詞か名詞・wh 節を選ぶ"
+  ],
+  "pitfalls": [
+   "前置詞の後ろに to do や原形を置く。",
+   "前置詞の後ろに that 節を置く（in that / except that 以外）。"
+  ],
+  "related": [
+   "ZE-22"
+  ]
+ },
+ {
+  "id": "ZE-24",
+  "unit": "前置詞",
+  "title": "with（所有・付帯の基本）",
+  "level": "基礎",
+  "pattern": "名詞＋with＋名詞＝～を持った／with＋O＋前置詞句＝O が～の状態で",
+  "points": [
+   "with は「～を持った・～のある」：a girl with long hair, a room with a view。",
+   "with＋O＋前置詞句で「O を～の状態にして」：with his hands in his pockets。",
+   "分詞を伴う with O ～ing / p.p. は分詞の単元で扱う。"
+  ],
+  "examples": [
+   {
+    "en": "I'd like a room with a balcony.",
+    "ja": "バルコニーつきの部屋がいいです。"
+   },
+   {
+    "en": "She was sitting with a book on her lap.",
+    "ja": "彼女はひざに本をのせて座っていた。"
+   }
+  ],
+  "steps": [
+   "名詞のあとで「～を持った」と説明していれば with",
+   "O の後ろに場所の前置詞句が続く形なら with O＋前置詞句"
+  ],
+  "pitfalls": [
+   "has / having を使って名詞を修飾しようとする。",
+   "with を省いて名詞を並べる。"
+  ],
+  "related": []
+ }
+]

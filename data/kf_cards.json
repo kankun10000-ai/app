@@ -1,0 +1,776 @@
+[
+ {
+  "id": "KF-01",
+  "unit": "形容詞・副詞",
+  "title": "few / a few / little / a little",
+  "level": "基礎",
+  "pattern": "few / a few＋可算名詞の複数形　little / a little＋不可算名詞",
+  "points": [
+   "数えられる名詞には few / a few、数えられない名詞には little / a little を使う。",
+   "a がつくと「少しある」（肯定的）、a がないと「ほとんどない」（否定的）。",
+   "very few / very little も「ほとんどない」の意味。"
+  ],
+  "examples": [
+   {
+    "en": "We have a few eggs, so I can make an omelet.",
+    "ja": "卵が少しあるので、オムレツが作れる。"
+   },
+   {
+    "en": "There was little water in the pond after the long dry season.",
+    "ja": "長い乾季のあと、池にはほとんど水がなかった。"
+   }
+  ],
+  "steps": [
+   "後ろの名詞が数えられるかどうかを確かめる",
+   "文の流れが「少しある」か「ほとんどない」かを読む"
+  ],
+  "pitfalls": [
+   "water・time・money など不可算名詞に few を使う。",
+   "a few（少しある）と few（ほとんどない）の意味を取り違える。"
+  ],
+  "related": [
+   "KF-02",
+   "KF-03",
+   "MK-01"
+  ]
+ },
+ {
+  "id": "KF-02",
+  "unit": "形容詞・副詞",
+  "title": "quite a few / not a few / only a few",
+  "level": "基礎",
+  "pattern": "quite a few / not a few＝かなり多くの　only a few＝ほんの少しの",
+  "points": [
+   "quite a few・not a few は「かなり多くの」。a few があっても意味は「多い」。",
+   "only a few は「ほんの少しの（しかない）」で、否定的な意味になる。",
+   "不可算名詞なら quite a little / only a little。"
+  ],
+  "examples": [
+   {
+    "en": "Quite a few runners joined the marathon despite the rain.",
+    "ja": "雨にもかかわらず、かなり多くのランナーがマラソンに参加した。"
+   },
+   {
+    "en": "Only a few seats were left, so we sat apart.",
+    "ja": "ほんの少ししか席が残っていなかったので、私たちは離れて座った。"
+   }
+  ],
+  "steps": [
+   "quite / not / only のどれがついているかを見る",
+   "文の流れが「多い」か「少ない」かと照らし合わせる"
+  ],
+  "pitfalls": [
+   "quite few と a を落とす。",
+   "only a few を「かなり多い」と読む。"
+  ],
+  "related": [
+   "KF-01",
+   "GH-19"
+  ]
+ },
+ {
+  "id": "KF-03",
+  "unit": "形容詞・副詞",
+  "title": "many / much / a lot of / plenty of / a great deal of",
+  "level": "基礎",
+  "pattern": "many＋可算名詞　much / a great deal of＋不可算名詞　a lot of / plenty of＋どちらも",
+  "points": [
+   "many は可算名詞の複数形、much は不可算名詞につく。",
+   "a lot of・plenty of は可算・不可算のどちらにも使える（of を落とさない）。",
+   "a great deal of は不可算名詞だけ。数えられる名詞なら a great many / a large number of。",
+   "advice・furniture・information・money などは不可算名詞。"
+  ],
+  "examples": [
+   {
+    "en": "How many languages can your teacher speak?",
+    "ja": "あなたの先生は何か国語を話せますか。"
+   },
+   {
+    "en": "The scientist spent a great deal of time on the experiment.",
+    "ja": "その科学者は実験に多くの時間を費やした。"
+   }
+  ],
+  "steps": [
+   "後ろの名詞が可算か不可算かを判断する",
+   "a lot / plenty の後ろに of があるかを確認する"
+  ],
+  "pitfalls": [
+   "much books・many furniture のように可算・不可算を取り違える。",
+   "a great deal of の後ろに可算名詞を置く。"
+  ],
+  "related": [
+   "KF-01",
+   "MK-01",
+   "MK-24"
+  ]
+ },
+ {
+  "id": "KF-04",
+  "unit": "形容詞・副詞",
+  "title": "large / small・high / low をとる名詞",
+  "level": "基礎",
+  "pattern": "population / audience / number / amount → large・small　price / salary / income / wage → high・low",
+  "points": [
+   "population・audience・number・amount の大小は large / small で表す（many / few は使わない）。",
+   "price・salary・income・wage・cost の高低は high / low で表す。",
+   "expensive / cheap は「物」が高い・安いときに使う。price is expensive とは言わない。"
+  ],
+  "examples": [
+   {
+    "en": "This city has a small population, but many tourists visit it.",
+    "ja": "この市は人口が少ないが、多くの観光客が訪れる。"
+   },
+   {
+    "en": "Rents are high in the center of the city.",
+    "ja": "市の中心部は家賃が高い。"
+   }
+  ],
+  "steps": [
+   "主語や修飾される名詞が「数・量」か「価格・給料」かを見る",
+   "数・量なら large / small、価格なら high / low を選ぶ"
+  ],
+  "pitfalls": [
+   "many population・much audience としてしまう。",
+   "The price is expensive / cheap としてしまう。"
+  ],
+  "related": [
+   "MK-08",
+   "KF-03"
+  ]
+ },
+ {
+  "id": "KF-05",
+  "unit": "形容詞・副詞",
+  "title": "most / almost / mostly",
+  "level": "基礎",
+  "pattern": "most＋名詞／most of the＋名詞　almost all (of the)＋名詞／almost every～　mostly＝主に",
+  "points": [
+   "almost は副詞なので名詞を直接修飾できない。almost all / almost every / almost always の形で使う。",
+   "most は形容詞・代名詞。most＋名詞（一般）、most of the（特定）＋名詞。",
+   "mostly は「主に・たいてい」の意味の副詞。"
+  ],
+  "examples": [
+   {
+    "en": "Almost all the shops were closed on New Year's Day.",
+    "ja": "元日にはほとんどすべての店が閉まっていた。"
+   },
+   {
+    "en": "Most people in the town work at the factory.",
+    "ja": "その町のほとんどの人は工場で働いている。"
+   }
+  ],
+  "steps": [
+   "空所の直後が名詞か、all / every / always などかを見る",
+   "名詞なら most、all / every などなら almost、「主に」なら mostly"
+  ],
+  "pitfalls": [
+   "almost students・most every のように品詞を取り違える。",
+   "most of students と the を落とす。"
+  ],
+  "related": [
+   "DA-17"
+  ]
+ },
+ {
+  "id": "KF-06",
+  "unit": "形容詞・副詞",
+  "title": "限定用法のみ・叙述用法のみの形容詞",
+  "level": "基礎",
+  "pattern": "名詞の前だけ：main / elder / only / mere / live / drunken　補語だけ：afraid / alive / asleep / awake / alike / aware",
+  "points": [
+   "a- で始まる afraid・alive・asleep・awake・alike・aware は補語にしか使えない（名詞の前に置かない）。",
+   "名詞の前に置くときは別の語に換える：asleep → sleeping、alive → live / living。",
+   "main・elder・only・mere・live（生の・生きている）は名詞の前だけで使う。"
+  ],
+  "examples": [
+   {
+    "en": "The firefighters found the cat alive under the bed.",
+    "ja": "消防士はベッドの下で生きている猫を見つけた。"
+   },
+   {
+    "en": "This is the main entrance of the hospital.",
+    "ja": "ここが病院の正面玄関です。"
+   }
+  ],
+  "steps": [
+   "空所が名詞の前か、be 動詞などの後ろ（補語）かを見る",
+   "a- で始まる形容詞は補語、main / live などは名詞の前と覚えて選ぶ"
+  ],
+  "pitfalls": [
+   "an asleep baby・an alive fish と名詞の前に置く。",
+   "My brother is elder. と補語に使う。"
+  ],
+  "related": [
+   "KF-07",
+   "文型-04"
+  ]
+ },
+ {
+  "id": "KF-07",
+  "unit": "形容詞・副詞",
+  "title": "用法で意味が変わる形容詞（present / certain / late / ill）",
+  "level": "標準",
+  "pattern": "the present＋名詞＝現在の／名詞＋present＝出席している　a certain＝ある／be certain＝確信している",
+  "points": [
+   "present：名詞の前で「現在の」、名詞の後ろ・補語で「出席している」。",
+   "certain：a certain＋名詞で「ある～」、be certain (that) で「確信している」。",
+   "late：the late＋人名で「故～」。ill：補語で「病気の」、名詞の前で「悪い」（ill health・ill effects）。"
+  ],
+  "examples": [
+   {
+    "en": "The people present at the meeting voted for the plan.",
+    "ja": "会議に出席していた人々はその案に賛成した。"
+   },
+   {
+    "en": "A certain student left this notebook in the classroom.",
+    "ja": "ある生徒がこのノートを教室に置き忘れた。"
+   }
+  ],
+  "steps": [
+   "形容詞が名詞の前にあるか後ろにあるかを確認する",
+   "位置に合った意味で文が通るかを確かめる"
+  ],
+  "pitfalls": [
+   "「出席者」を present people としてしまう。",
+   "a certain を「確かな」と訳してしまう。"
+  ],
+  "related": [
+   "KF-06",
+   "DA-08"
+  ]
+ },
+ {
+  "id": "KF-08",
+  "unit": "形容詞・副詞",
+  "title": "人を主語にしない形容詞（convenient / possible / necessary）",
+  "level": "基礎",
+  "pattern": "It is convenient / possible / necessary for 人 to do",
+  "points": [
+   "convenient・possible・necessary・impossible は人を主語にしない。",
+   "「～にとって都合がよい」は It is convenient for you。you are convenient とは言わない。",
+   "It は形式主語で、本当の主語は後ろの to do。"
+  ],
+  "examples": [
+   {
+    "en": "Is it possible for you to send the file today?",
+    "ja": "今日そのファイルを送ってもらうことはできますか。"
+   },
+   {
+    "en": "It is necessary for every visitor to wear a helmet here.",
+    "ja": "ここでは訪問者全員がヘルメットをかぶる必要がある。"
+   }
+  ],
+  "steps": [
+   "形容詞が convenient / possible / necessary かを確認する",
+   "主語が人になっていたら It is ～ for 人 の形に直す"
+  ],
+  "pitfalls": [
+   "If you are convenient, … としてしまう。",
+   "You are necessary to ～ / I am possible to ～ としてしまう。"
+  ],
+  "related": [
+   "DA-03"
+  ]
+ },
+ {
+  "id": "KF-09",
+  "unit": "形容詞・副詞",
+  "title": "紛らわしい形容詞①（sensible / considerable / respectable / economic）",
+  "level": "基礎",
+  "pattern": "sensible 賢明な／sensitive 敏感な　considerable かなりの／considerate 思いやりのある　respectable 立派な／respectful 礼儀正しい／respective それぞれの　economic 経済の／economical 節約になる",
+  "points": [
+   "sensible＝分別のある・賢明な、sensitive＝敏感な・傷つきやすい（to ～）。",
+   "considerable＝（数量が）かなりの、considerate＝思いやりのある。",
+   "respectable＝立派な、respectful＝敬意を払う（to ～）、respective＝それぞれの（複数名詞と）。",
+   "economic＝経済（上）の、economical＝節約になる・経済的な。"
+  ],
+  "examples": [
+   {
+    "en": "It was considerate of you to call me when I was sick.",
+    "ja": "私が病気のとき電話をくれるなんて思いやりがあったね。"
+   },
+   {
+    "en": "Taking the bus is more economical than taking a taxi.",
+    "ja": "バスに乗るほうがタクシーより安上がりだ。"
+   }
+  ],
+  "steps": [
+   "空所の名詞・主語との組み合わせで意味を考える",
+   "似た語の意味の違いから一つに決める"
+  ],
+  "pitfalls": [
+   "語尾の似た別の語を選ぶ（considerable と considerate など）。",
+   "「経済的な（安い）」を economic としてしまう。"
+  ],
+  "related": [
+   "KF-10"
+  ]
+ },
+ {
+  "id": "KF-10",
+  "unit": "形容詞・副詞",
+  "title": "紛らわしい形容詞②（imaginary / industrial / successful / literary）",
+  "level": "標準",
+  "pattern": "imaginable 想像できる／imaginary 想像上の／imaginative 想像力豊かな　industrial 産業の／industrious 勤勉な　successful 成功した／successive 連続の　literal 文字どおりの／literary 文学の／literate 読み書きのできる",
+  "points": [
+   "imaginable＝考えうる限りの（最上級・every などと）、imaginary＝架空の、imaginative＝想像力に富む。",
+   "industrial＝産業の・工業の、industrious＝勤勉な。",
+   "successful＝成功した、successive＝連続した。",
+   "literal＝文字どおりの、literary＝文学の、literate＝読み書きができる。"
+  ],
+  "examples": [
+   {
+    "en": "The child drew an imaginary city full of flying cars.",
+    "ja": "その子は空飛ぶ車でいっぱいの架空の都市を描いた。"
+   },
+   {
+    "en": "It rained for five successive days.",
+    "ja": "5日連続で雨が降った。"
+   }
+  ],
+  "steps": [
+   "修飾する名詞や主語との意味の組み合わせを考える",
+   "語尾（-ary / -ive / -able など）ごとの意味を当てはめて一つに決める"
+  ],
+  "pitfalls": [
+   "語尾の似た別の語を選ぶ（industrial と industrious など）。",
+   "successive を「成功した」と訳してしまう。"
+  ],
+  "related": [
+   "KF-09"
+  ]
+ },
+ {
+  "id": "KF-11",
+  "unit": "形容詞・副詞",
+  "title": "-ly で終わる形容詞（friendly / lonely / likely / costly）",
+  "level": "基礎",
+  "pattern": "friendly / lovely / lonely / costly / likely＝形容詞　副詞の意味は in a friendly way など",
+  "points": [
+   "friendly・lovely・lonely・costly・likely・lively は -ly で終わるが形容詞。",
+   "動詞を修飾したいときは in a friendly way / in a lively manner のように言い換える。",
+   "be likely to do＝～しそうだ、It is likely that ～＝～しそうだ。"
+  ],
+  "examples": [
+   {
+    "en": "The hotel staff were friendly and helpful.",
+    "ja": "ホテルの従業員は親しみやすく親切だった。"
+   },
+   {
+    "en": "Prices are likely to rise next year.",
+    "ja": "物価は来年上がりそうだ。"
+   }
+  ],
+  "steps": [
+   "-ly の語が形容詞か副詞かを確認する",
+   "動詞を修飾する位置なら in a ～ way の形を選ぶ"
+  ],
+  "pitfalls": [
+   "She spoke friendly. と副詞として使う。",
+   "lonely と alone を同じと考える（alone は叙述用法・副詞）。"
+  ],
+  "related": [
+   "KF-13"
+  ]
+ },
+ {
+  "id": "KF-12",
+  "unit": "形容詞・副詞",
+  "title": "-ing / -ed の感情形容詞（識別）",
+  "level": "基礎",
+  "pattern": "物・事が感情を与える → -ing　人が感情を感じる → -ed",
+  "points": [
+   "surprising・boring・exciting は「（人を）～させる」側を表す。",
+   "surprised・bored・excited は「（人が）～させられる＝感じる」側を表す。",
+   "詳しくは分詞-15（本拠）で学ぶ。"
+  ],
+  "examples": [
+   {
+    "en": "The ending of the movie was shocking.",
+    "ja": "その映画の結末は衝撃的だった。"
+   },
+   {
+    "en": "The fans were excited when the team scored.",
+    "ja": "チームが得点したとき、ファンは興奮した。"
+   }
+  ],
+  "steps": [
+   "主語（修飾される名詞）が人か、物・事かを見る",
+   "物・事なら -ing、人なら -ed を選ぶ"
+  ],
+  "pitfalls": [
+   "人が主語なのに I was boring. とする（「私は退屈な人間だった」の意味になる）。"
+  ],
+  "related": [
+   "分詞-15"
+  ]
+ },
+ {
+  "id": "KF-13",
+  "unit": "形容詞・副詞",
+  "title": "形容詞と副詞の品詞選択",
+  "level": "基礎",
+  "pattern": "補語 → 形容詞（look / taste / smell＋形容詞）　動詞・形容詞・副詞を修飾 → 副詞",
+  "points": [
+   "look・seem・sound・taste・smell・feel の後ろの補語には形容詞を置く。",
+   "動詞を修飾するのは副詞（drive carefully / speak English well）。",
+   "good は形容詞、well は副詞（「健康な」の意味では形容詞）。"
+  ],
+  "examples": [
+   {
+    "en": "The flowers smell sweet.",
+    "ja": "その花は甘い香りがする。"
+   },
+   {
+    "en": "The children listened quietly to the story.",
+    "ja": "子どもたちは静かにその話を聞いた。"
+   }
+  ],
+  "steps": [
+   "空所が主語を説明する補語か、動詞を修飾する語かを判断する",
+   "補語なら形容詞、修飾語なら副詞を選ぶ"
+  ],
+  "pitfalls": [
+   "look happily・taste well のように補語に副詞を置く。",
+   "speak English good のように動詞の修飾に形容詞を置く。"
+  ],
+  "related": [
+   "KF-11",
+   "MK-19"
+  ]
+ },
+ {
+  "id": "KF-14",
+  "unit": "形容詞・副詞",
+  "title": "形が紛らわしい副詞（hard / hardly、late / lately ほか）",
+  "level": "基礎",
+  "pattern": "hard 熱心に／hardly ほとんど～ない　late 遅く／lately 最近　near 近くに／nearly ほとんど　high 高く／highly 大いに　short 急に／shortly まもなく　close 近くに／closely 綿密に",
+  "points": [
+   "-ly がつくと意味が変わる副詞がある。hard（熱心に・激しく）と hardly（ほとんど～ない）は特に注意。",
+   "late＝遅く、lately＝最近（現在完了とよく使う）。",
+   "nearly＝ほとんど、highly＝大いに・非常に、shortly＝まもなく、closely＝綿密に・密接に。"
+  ],
+  "examples": [
+   {
+    "en": "It rained hard all night.",
+    "ja": "一晩中激しく雨が降った。"
+   },
+   {
+    "en": "The plan was highly praised by the committee.",
+    "ja": "その計画は委員会から高く評価された。"
+   }
+  ],
+  "steps": [
+   "文の意味（「一生懸命」か「ほとんど～ない」か等）を考える",
+   "-ly のあり・なしで意味が変わる組を思い出して選ぶ"
+  ],
+  "pitfalls": [
+   "「一生懸命働く」に work hardly を使う。",
+   "「最近」に late を使う。",
+   "「空高く飛ぶ」に fly highly を使う。"
+  ],
+  "related": [
+   "KF-15",
+   "GH-12"
+  ]
+ },
+ {
+  "id": "KF-15",
+  "unit": "形容詞・副詞",
+  "title": "準否定の副詞（hardly / scarcely / seldom / rarely）",
+  "level": "基礎",
+  "pattern": "hardly / scarcely＝ほとんど～ない（程度）　seldom / rarely＝めったに～ない（頻度）",
+  "points": [
+   "hardly・scarcely は程度が「ほとんど～ない」、seldom・rarely は頻度が「めったに～ない」。",
+   "これらは否定語なので not・never と重ねない（×can't hardly）。",
+   "位置は一般動詞の前、be 動詞・助動詞の後ろ。文頭に出すと倒置が起きる（特殊構文が本拠）。"
+  ],
+  "examples": [
+   {
+    "en": "I could hardly sleep because of the storm.",
+    "ja": "嵐のせいでほとんど眠れなかった。"
+   },
+   {
+    "en": "My father seldom eats breakfast.",
+    "ja": "父はめったに朝食を食べない。"
+   }
+  ],
+  "steps": [
+   "文の意味が「程度」か「頻度」かを見る",
+   "not と重ねていないか、位置は正しいかを確認する"
+  ],
+  "pitfalls": [
+   "can't hardly / don't seldom と否定を重ねる。",
+   "hard と hardly を混同する。"
+  ],
+  "related": [
+   "KF-14",
+   "GH-12"
+  ]
+ },
+ {
+  "id": "KF-16",
+  "unit": "形容詞・副詞",
+  "title": "enough の位置",
+  "level": "基礎",
+  "pattern": "形容詞・副詞＋enough　enough＋名詞",
+  "points": [
+   "形容詞・副詞を修飾するときは後ろに置く：old enough / fast enough。",
+   "名詞を修飾するときは前に置く：enough money / enough time。",
+   "enough to do の形は不定詞-10（本拠）でも学ぶ。"
+  ],
+  "examples": [
+   {
+    "en": "The water is warm enough for swimming.",
+    "ja": "その水は泳げるくらい温かい。"
+   },
+   {
+    "en": "We brought enough food for everyone.",
+    "ja": "全員分の十分な食べ物を持ってきた。"
+   }
+  ],
+  "steps": [
+   "enough が修飾するのが形容詞・副詞か名詞かを見る",
+   "形容詞・副詞なら後ろ、名詞なら前に置く"
+  ],
+  "pitfalls": [
+   "enough old / enough fast と形容詞・副詞の前に置く。",
+   "enough of money と of を入れる。"
+  ],
+  "related": [
+   "不定詞-10"
+  ]
+ },
+ {
+  "id": "KF-17",
+  "unit": "形容詞・副詞",
+  "title": "ago / before / since",
+  "level": "基礎",
+  "pattern": "期間＋ago（過去形）　期間＋before（過去完了）・単独の before（～前に）　since＋起点（現在完了）",
+  "points": [
+   "ago は「今から～前」で過去形と使う。現在完了とは使わない。",
+   "before は「（過去のある時から）～前」や単独で「以前に」。",
+   "since は「～以来（ずっと）」で現在完了と使う。後ろに起点（年・出来事）が来る。"
+  ],
+  "examples": [
+   {
+    "en": "The museum opened two years ago.",
+    "ja": "その博物館は2年前に開館した。"
+   },
+   {
+    "en": "I have known her since we were children.",
+    "ja": "子どものころから彼女を知っている。"
+   }
+  ],
+  "steps": [
+   "文の時制（過去形・現在完了・過去完了）を確認する",
+   "後ろが期間か起点かを見て ago / before / since を選ぶ"
+  ],
+  "pitfalls": [
+   "現在完了と ago を一緒に使う。",
+   "since の後ろに期間（three years）を置く。"
+  ],
+  "related": [
+   "時制-09",
+   "時制-19"
+  ]
+ },
+ {
+  "id": "KF-18",
+  "unit": "形容詞・副詞",
+  "title": "already / yet / still",
+  "level": "基礎",
+  "pattern": "already＝もう（肯定）　yet＝もう（疑問）・まだ（否定）　still＝まだ（続いている）",
+  "points": [
+   "already は肯定文で「もう・すでに」。",
+   "yet は疑問文で「もう」、否定文で「まだ（～ない）」。文末に置くことが多い。",
+   "still は「まだ（続いている）」。否定文では否定語の前に置く（still don't）。have yet to do＝まだ～していない。"
+  ],
+  "examples": [
+   {
+    "en": "The concert has already started.",
+    "ja": "コンサートはもう始まっている。"
+   },
+   {
+    "en": "The package still hasn't arrived.",
+    "ja": "荷物はまだ届いていない。"
+   }
+  ],
+  "steps": [
+   "肯定文・否定文・疑問文のどれかを確認する",
+   "「もう」か「まだ」か、位置はどこかを見て選ぶ"
+  ],
+  "pitfalls": [
+   "肯定文に yet を使う。",
+   "not still と still を否定語の後ろに置く。"
+  ],
+  "related": [
+   "時制-11"
+  ]
+ },
+ {
+  "id": "KF-19",
+  "unit": "形容詞・副詞",
+  "title": "too / either / neither（「～も」）",
+  "level": "基礎",
+  "pattern": "肯定文＋, too　否定文＋, either　Me neither. / Neither＋V＋S",
+  "points": [
+   "肯定文の「～も」は too、否定文の「～も（…ない）」は either。",
+   "相手の否定文に「私も」と応じるときは Me neither. / I don't, either.",
+   "Neither do I. のような倒置は特殊構文-01（本拠）で学ぶ。"
+  ],
+  "examples": [
+   {
+    "en": "My sister plays the piano, and I play it, too.",
+    "ja": "姉はピアノを弾くし、私も弾く。"
+   },
+   {
+    "en": "He didn't call me, and he didn't send an email, either.",
+    "ja": "彼は電話もしてこなかったし、メールも送ってこなかった。"
+   }
+  ],
+  "steps": [
+   "その文が肯定か否定かを確認する",
+   "肯定なら too、否定なら either（Me の後ろなら neither）"
+  ],
+  "pitfalls": [
+   "否定文に too を使う。",
+   "I don't, neither. と否定を重ねる。"
+  ],
+  "related": [
+   "特殊構文-01"
+  ]
+ },
+ {
+  "id": "KF-20",
+  "unit": "形容詞・副詞",
+  "title": "very / much / so / such",
+  "level": "基礎",
+  "pattern": "very＋原級　much＋比較級・過去分詞　so＋形容詞（＋that）　such＋(a)＋形容詞＋名詞（＋that）",
+  "points": [
+   "very は形容詞・副詞の原級を強める。比較級は much / far で強める（比較-21が本拠）。",
+   "much は過去分詞（受け身の意味）も強める：much admired。",
+   "so＋形容詞・副詞、such＋(a)＋形容詞＋名詞。後ろに名詞があれば such。"
+  ],
+  "examples": [
+   {
+    "en": "This road is much wider than the old one.",
+    "ja": "この道は古い道よりずっと広い。"
+   },
+   {
+    "en": "It was such a long speech that some people left.",
+    "ja": "とても長い演説だったので、帰ってしまう人もいた。"
+   }
+  ],
+  "steps": [
+   "強める語が原級・比較級・過去分詞・名詞のどれかを確認する",
+   "原級→very、比較級→much、名詞を含む→such"
+  ],
+  "pitfalls": [
+   "very better と比較級を very で強める。",
+   "so a good game / such good a game と語順を誤る。"
+  ],
+  "related": [
+   "比較-21",
+   "比較-03"
+  ]
+ },
+ {
+  "id": "KF-21",
+  "unit": "形容詞・副詞",
+  "title": "前置詞のつかない場所の副詞（home / abroad / overseas ほか）",
+  "level": "基礎",
+  "pattern": "go / come / get＋home / abroad / overseas / upstairs / downstairs / here / there",
+  "points": [
+   "home・abroad・overseas・upstairs・downstairs・here・there は副詞なので、前に to をつけない。",
+   "go home / go abroad / come here / get home のように動詞のすぐ後ろに置く。",
+   "on one's way home（家に帰る途中）も to をつけない。"
+  ],
+  "examples": [
+   {
+    "en": "My cousin moved abroad last spring.",
+    "ja": "いとこは去年の春に海外へ引っ越した。"
+   },
+   {
+    "en": "Please wait downstairs for a moment.",
+    "ja": "少しの間、下の階で待っていてください。"
+   }
+  ],
+  "steps": [
+   "空所の語が場所を表す副詞かを確認する",
+   "副詞なら前置詞をつけない形を選ぶ"
+  ],
+  "pitfalls": [
+   "go to abroad / come to home と to をつける。",
+   "go to there / come to here とする。"
+  ],
+  "related": [
+   "KF-13"
+  ]
+ },
+ {
+  "id": "KF-22",
+  "unit": "形容詞・副詞",
+  "title": "文修飾の副詞（Honestly, / Fortunately, など）",
+  "level": "標準",
+  "pattern": "文頭の副詞,＋文 ＝ 文全体に対する話し手の判断",
+  "points": [
+   "文頭に置いてコンマで区切った副詞は文全体を修飾する：Honestly, ～＝正直に言うと。",
+   "動詞の後ろに置くと動詞だけを修飾する：He answered honestly.＝正直に答えた。",
+   "Fortunately・Naturally・Clearly・Luckily なども文修飾によく使う。"
+  ],
+  "examples": [
+   {
+    "en": "Luckily, the rain stopped before the game.",
+    "ja": "運よく、試合の前に雨がやんだ。"
+   },
+   {
+    "en": "She explained the rules clearly.",
+    "ja": "彼女はルールをはっきりと説明した。"
+   }
+  ],
+  "steps": [
+   "副詞が文頭（コンマあり）か、動詞の後ろかを見る",
+   "文頭なら話し手の判断、動詞の後ろなら動作の様子として訳す"
+  ],
+  "pitfalls": [
+   "文修飾の副詞を動作の様子として訳してしまう。"
+  ],
+  "related": [
+   "不定詞-18"
+  ]
+ },
+ {
+  "id": "KF-23",
+  "unit": "形容詞・副詞",
+  "title": "数を表す形容詞の形（hundred / hundreds of）",
+  "level": "基礎",
+  "pattern": "数詞＋hundred / thousand / million＋複数名詞（s なし）　hundreds / thousands / millions of＋複数名詞",
+  "points": [
+   "具体的な数がつくと hundred・thousand・million に s をつけない：two hundred students。",
+   "数が決まっていない「何百もの」は hundreds of / thousands of / millions of（s と of が必要）。",
+   "dozens of＝何十もの。"
+  ],
+  "examples": [
+   {
+    "en": "The school has eight hundred students.",
+    "ja": "その学校には800人の生徒がいる。"
+   },
+   {
+    "en": "Thousands of birds stop at this lake in winter.",
+    "ja": "冬には何千羽もの鳥がこの湖に立ち寄る。"
+   }
+  ],
+  "steps": [
+   "前に具体的な数詞があるかを確認する",
+   "数詞があれば s も of もなし、なければ ～s of"
+  ],
+  "pitfalls": [
+   "two hundreds students と s をつける。",
+   "hundred of / hundreds people と s か of の片方を落とす。"
+  ],
+  "related": [
+   "MK-06"
+  ]
+ }
+]

@@ -1,0 +1,4142 @@
+[
+ {
+  "id": "DO-K-001",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "DO-02",
+  "type": "空所補充",
+  "stem": "My little brother forgot ( ) the dog this morning, so it barked all day.",
+  "choices": [
+   "feed",
+   "fed",
+   "to feed",
+   "feeding"
+  ],
+  "answer": "to feed",
+  "ja": "弟が今朝犬にえさをやり忘れたので、犬は一日中ほえていた。",
+  "why": "えさをもらえなかったので一日中ほえた。「し忘れた」は forget to do。",
+  "wrong": {
+   "feeding": "feeding だと「えさをやったことを忘れた」になり、ほえていた理由にならない。",
+   "feed": "forgot の後に原形は置けない。",
+   "fed": "forgot の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-K-002",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "DO-01",
+  "type": "空所補充",
+  "stem": "I clearly remember ( ) this castle when I was a child.",
+  "choices": [
+   "to have visited",
+   "to visit",
+   "visit",
+   "visiting"
+  ],
+  "answer": "visiting",
+  "ja": "子どものころにこの城を訪れたことをはっきり覚えている。",
+  "why": "when I was a child とあり、過去にしたことを覚えているので remember ～ing。",
+  "wrong": {
+   "to visit": "remember to do は「忘れずに～する」でこれからのこと。子どものころの話と合わない。",
+   "visit": "remember の後に動詞の原形は置けない。",
+   "to have visited": "remember の目的語に完了不定詞は使わない。過去の行為は ～ing で表す。"
+  }
+ },
+ {
+  "id": "DO-K-003",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "DO-03",
+  "type": "空所補充",
+  "stem": "I tried ( ) asleep, but the noise outside kept me awake.",
+  "choices": [
+   "to fall",
+   "fell",
+   "falling",
+   "fall"
+  ],
+  "answer": "to fall",
+  "ja": "眠ろうとしたが、外の騒音で眠れなかった。",
+  "why": "眠ろうと努力したが眠れなかった。fall asleep は試しにやれる動作ではないので try to do。",
+  "wrong": {
+   "falling": "try ～ing は「試しにやってみる」。眠りに落ちることは試しにできる動作ではない。",
+   "fall": "tried の後に原形は置けない。",
+   "fell": "tried の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-K-004",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "DO-17",
+  "type": "空所補充",
+  "stem": "My sister talked me ( ) my long hair.",
+  "choices": [
+   "to not cut",
+   "out of cutting",
+   "from cut",
+   "out of cut"
+  ],
+  "answer": "out of cutting",
+  "ja": "姉に説得されて、私は長い髪を切るのをやめた。",
+  "why": "talk O out of ～ing＝O を説得して～するのをやめさせる。",
+  "wrong": {
+   "out of cut": "前置詞 of の後に原形は置けない。",
+   "to not cut": "talk は O＋to do の形をとらない。",
+   "from cut": "talk O from の形はなく、from の後の原形も誤り。"
+  }
+ },
+ {
+  "id": "DO-K-005",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "DO-12",
+  "type": "空所補充",
+  "stem": "The museum is dedicated to ( ) the history of the town.",
+  "choices": [
+   "preserve",
+   "preserved",
+   "preserving",
+   "be preserved"
+  ],
+  "answer": "preserving",
+  "ja": "その博物館は町の歴史を保存することに力を注いでいる。",
+  "why": "be dedicated to ～ing＝～に専念している。to は前置詞。",
+  "wrong": {
+   "preserve": "to は前置詞なので原形は置けない。",
+   "preserved": "前置詞の後に過去形は置けない。",
+   "be preserved": "博物館が保存する側なので受け身は不可。"
+  }
+ },
+ {
+  "id": "DO-K-006",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "DO-05",
+  "type": "空所補充",
+  "stem": "The bus driver was fined for ( ) at the red light.",
+  "choices": [
+   "no stopping",
+   "not stopping",
+   "not to stop",
+   "stopping not"
+  ],
+  "answer": "not stopping",
+  "ja": "そのバスの運転手は赤信号で止まらなかったので罰金を科された。",
+  "why": "前置詞 for の後は動名詞。否定の not は動名詞の直前に置く。",
+  "wrong": {
+   "stopping not": "not を ～ing の後に置く形はない。",
+   "not to stop": "前置詞 for の後に不定詞は置けない。",
+   "no stopping": "動名詞を否定するのは no ではなく not。"
+  }
+ },
+ {
+  "id": "DO-K-007",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "DO-14",
+  "type": "空所補充",
+  "stem": "We cannot but ( ) her courage.",
+  "choices": [
+   "to admire",
+   "admired",
+   "admiring",
+   "admire"
+  ],
+  "answer": "admire",
+  "ja": "私たちは彼女の勇気に感心せずにはいられない。",
+  "why": "cannot but の後は動詞の原形。",
+  "wrong": {
+   "admiring": "～ing をとるのは cannot help。cannot but の後は原形。",
+   "to admire": "but の後に不定詞は置かない。",
+   "admired": "but の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-K-008",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "DO-19",
+  "type": "空所補充",
+  "stem": "That movie is not worth ( ) again.",
+  "choices": [
+   "watching",
+   "watched",
+   "watch",
+   "to watch"
+  ],
+  "answer": "watching",
+  "ja": "その映画はもう一度見る価値はない。",
+  "why": "be worth ～ing の否定。worth の後は動名詞。",
+  "wrong": {
+   "to watch": "worth の後に不定詞は置けない。",
+   "watched": "worth の後に過去分詞は置けない。",
+   "watch": "worth の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "DO-K-009",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "DO-12",
+  "type": "空所補充",
+  "stem": "I'm looking forward to ( ) the new science museum.",
+  "choices": [
+   "visited",
+   "visit",
+   "visiting",
+   "be visited"
+  ],
+  "answer": "visiting",
+  "ja": "新しい科学博物館に行くのを楽しみにしている。",
+  "why": "look forward to の to は前置詞なので後ろは動名詞。",
+  "wrong": {
+   "visit": "to を不定詞と考えて原形を選ぶのは誤り。",
+   "visited": "前置詞の後に過去形は置けない。",
+   "be visited": "to の後に原形は不可。私が訪れる側なので受け身でもない。"
+  }
+ },
+ {
+  "id": "DO-K-010",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "DO-06",
+  "type": "空所補充",
+  "stem": "The boy was afraid of ( ) by his teacher.",
+  "choices": [
+   "scolded",
+   "being scolded",
+   "scolding",
+   "to be scolded"
+  ],
+  "answer": "being scolded",
+  "ja": "少年は先生にしかられるのを恐れていた。",
+  "why": "by his teacher から少年は「しかられる」側。前置詞 of の後なので being scolded。",
+  "wrong": {
+   "scolding": "scolding だと少年が「しかる」側になる。",
+   "to be scolded": "前置詞 of の後に不定詞は置けない。",
+   "scolded": "前置詞 of の後に過去分詞だけは置けない。"
+  }
+ },
+ {
+  "id": "DO-K-011",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "DO-12",
+  "type": "空所補充",
+  "stem": "My grandfather objected to ( ) the old house.",
+  "choices": [
+   "be sold",
+   "sell",
+   "sold",
+   "selling"
+  ],
+  "answer": "selling",
+  "ja": "祖父は古い家を売ることに反対した。",
+  "why": "object to ～ing＝～することに反対する。to は前置詞。",
+  "wrong": {
+   "sell": "object to の to は前置詞なので原形は置けない。",
+   "sold": "前置詞の後に過去形は置けない。",
+   "be sold": "to が前置詞なので原形は不可。意味も受け身ではない。"
+  }
+ },
+ {
+  "id": "DO-K-012",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "DO-07",
+  "type": "空所補充",
+  "stem": "He never mentioned ( ) in France as a child.",
+  "choices": [
+   "has lived",
+   "having been lived",
+   "having lived",
+   "to have lived"
+  ],
+  "answer": "having lived",
+  "ja": "彼は子どものころフランスに住んでいたことを一度も口にしなかった。",
+  "why": "住んでいたのは口にするより前のこと。mention は動名詞をとるので having lived。",
+  "wrong": {
+   "having been lived": "live は自動詞なので受け身にならない。",
+   "to have lived": "mention は不定詞を目的語にとらない。",
+   "has lived": "mentioned の後に has lived は続けられない。"
+  }
+ },
+ {
+  "id": "DO-K-013",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "DO-20",
+  "type": "空所補充",
+  "stem": "My father spent three hours ( ) the car.",
+  "choices": [
+   "wash",
+   "washed",
+   "to wash",
+   "washing"
+  ],
+  "answer": "washing",
+  "ja": "父は車を洗うのに3時間かけた。",
+  "why": "spend＋時間＋～ing＝～して時間を過ごす。",
+  "wrong": {
+   "to wash": "spend 時間 の後に不定詞は使わない。",
+   "washed": "spent three hours washed では意味が通らない。",
+   "wash": "原形は置けない。"
+  }
+ },
+ {
+  "id": "DO-K-014",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "DO-03",
+  "type": "空所補充",
+  "stem": "I tried hard ( ) the last bus, but I missed it.",
+  "choices": [
+   "caught",
+   "catch",
+   "catching",
+   "to catch"
+  ],
+  "answer": "to catch",
+  "ja": "最終バスに乗ろうと懸命に努力したが、乗り遅れた。",
+  "why": "tried hard と努力を表し、結局乗れなかったので try to do（～しようとする）。",
+  "wrong": {
+   "catching": "try ～ing は「試しにやってみる」で、努力したのに失敗した場面には合わない。",
+   "catch": "tried hard の後に原形は置けない。",
+   "caught": "tried hard の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-K-015",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "DO-05",
+  "type": "空所補充",
+  "stem": "She was angry with her son for ( ) her the truth.",
+  "choices": [
+   "telling not",
+   "not telling",
+   "don't tell",
+   "not to tell"
+  ],
+  "answer": "not telling",
+  "ja": "彼女は息子が本当のことを言わなかったので怒っていた。",
+  "why": "前置詞 for の後は動名詞。否定の not は動名詞の直前に置く。",
+  "wrong": {
+   "telling not": "not は動名詞の前に置く。後ろではない。",
+   "not to tell": "前置詞の後に不定詞は置けない。",
+   "don't tell": "前置詞の後に don't＋原形は置けない。"
+  }
+ },
+ {
+  "id": "DO-K-016",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "DO-15",
+  "type": "空所補充",
+  "stem": "I don't feel like ( ) out tonight. I'm too tired.",
+  "choices": [
+   "going",
+   "go",
+   "to go",
+   "went"
+  ],
+  "answer": "going",
+  "ja": "今夜は出かける気になれない。疲れすぎている。",
+  "why": "feel like ～ing＝～したい気がする。like は前置詞。",
+  "wrong": {
+   "to go": "like は前置詞なので不定詞は置けない。",
+   "go": "like の後に原形は置けない。",
+   "went": "like の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-K-017",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "DO-12",
+  "type": "空所補充",
+  "stem": "The students look forward to ( ) on the school trip next month.",
+  "choices": [
+   "go",
+   "going",
+   "have gone",
+   "went"
+  ],
+  "answer": "going",
+  "ja": "生徒たちは来月の修学旅行に行くのを楽しみにしている。",
+  "why": "look forward to の to は前置詞なので後ろは動名詞。",
+  "wrong": {
+   "go": "to を不定詞と考えて原形を選ぶのは誤り。",
+   "went": "前置詞の後に過去形は置けない。",
+   "have gone": "来月のことなので完了形は合わず、to の後の原形も誤り。"
+  }
+ },
+ {
+  "id": "DO-K-018",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "DO-01",
+  "type": "空所補充",
+  "stem": "While I'm away next week, please remember ( ) the plants.",
+  "choices": [
+   "watering",
+   "water",
+   "to water",
+   "watered"
+  ],
+  "answer": "to water",
+  "ja": "来週私がいない間、忘れずに植物に水をやってください。",
+  "why": "next week のこれからする動作なので remember to do。",
+  "wrong": {
+   "watering": "watering だと「水をやったことを覚えている」になり、これからの依頼にならない。",
+   "water": "remember の後に原形は置けない。",
+   "watered": "remember の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-K-019",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "DO-02",
+  "type": "空所補充",
+  "stem": "I will never forget ( ) the beautiful sunrise from the top of Mt. Fuji last summer.",
+  "choices": [
+   "seeing",
+   "to see",
+   "see",
+   "saw"
+  ],
+  "answer": "seeing",
+  "ja": "去年の夏、富士山の頂上から美しい日の出を見たことを決して忘れないだろう。",
+  "why": "last summer の過去の体験。never forget ～ing＝～したことを決して忘れない。",
+  "wrong": {
+   "to see": "never forget to do は「必ず～する」で、last summer の思い出にならない。",
+   "see": "forget の後に原形は置けない。",
+   "saw": "forget の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-K-020",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "DO-18",
+  "type": "空所補充",
+  "stem": "He left the room without ( ) a word.",
+  "choices": [
+   "say",
+   "to say",
+   "saying",
+   "said"
+  ],
+  "answer": "saying",
+  "ja": "彼は一言も言わずに部屋を出た。",
+  "why": "without は前置詞なので後ろは動名詞。",
+  "wrong": {
+   "say": "前置詞の後に原形は置けない。",
+   "to say": "前置詞の後に不定詞は置けない。",
+   "said": "前置詞の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-K-021",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "DO-03",
+  "type": "空所補充",
+  "stem": "This soup tastes a little plain. Why don't you try ( ) some salt?",
+  "choices": [
+   "add",
+   "adding",
+   "added",
+   "to adding"
+  ],
+  "answer": "adding",
+  "ja": "このスープは少し味が薄い。塩を加えてみたらどう？",
+  "why": "塩を加えるのは簡単にできることで、どうなるか試してみる意味なので try ～ing。",
+  "wrong": {
+   "to adding": "to の後に ～ing を続ける形はない。",
+   "add": "try の後に原形は置けない。",
+   "added": "try の後に過去分詞は置けない。"
+  }
+ },
+ {
+  "id": "DO-K-022",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "DO-02",
+  "type": "空所補充",
+  "stem": "She forgot ( ) the door, so a thief got into her house.",
+  "choices": [
+   "to lock",
+   "lock",
+   "locking",
+   "locked"
+  ],
+  "answer": "to lock",
+  "ja": "彼女はドアに鍵をかけ忘れたので、泥棒が家に入った。",
+  "why": "泥棒が入ったのは鍵をかけていなかったから。「し忘れた」は forget to do。",
+  "wrong": {
+   "locking": "locking だと「鍵をかけたことを忘れた」になり、泥棒が入った理由にならない。",
+   "lock": "forgot の後に原形は置けない。",
+   "locked": "forgot の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-K-023",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "DO-07",
+  "type": "空所補充",
+  "stem": "She denied ( ) the window.",
+  "choices": [
+   "having broken",
+   "having been broken",
+   "to have broken",
+   "has broken"
+  ],
+  "answer": "having broken",
+  "ja": "彼女は窓を割ったことを否定した。",
+  "why": "deny は動名詞をとる。割ったのは否定するより前なので having broken。",
+  "wrong": {
+   "having been broken": "having been broken は受け身で、彼女が「割られた」になる。",
+   "to have broken": "deny は不定詞を目的語にとらない。",
+   "has broken": "denied の後に has broken は続けられない。"
+  }
+ },
+ {
+  "id": "DO-K-024",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "DO-05",
+  "type": "空所補充",
+  "stem": "( ) enough sleep is bad for your health.",
+  "choices": [
+   "Don't getting",
+   "Getting not",
+   "Not to getting",
+   "Not getting"
+  ],
+  "answer": "Not getting",
+  "ja": "十分な睡眠をとらないことは健康に悪い。",
+  "why": "主語になる動名詞を否定するので Not getting（not は動名詞の直前）。",
+  "wrong": {
+   "Getting not": "not は動名詞の前に置く。",
+   "Not to getting": "to の後に ～ing を続ける形はない。",
+   "Don't getting": "don't は動名詞の否定には使わない。"
+  }
+ },
+ {
+  "id": "DO-K-025",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "DO-18",
+  "type": "空所補充",
+  "stem": "Of course you need a ticket to get in. That goes without ( ).",
+  "choices": [
+   "to say",
+   "say",
+   "saying",
+   "said"
+  ],
+  "answer": "saying",
+  "ja": "もちろん入場にはチケットが必要だ。それは言うまでもない。",
+  "why": "go without saying＝言うまでもない。without の後は動名詞。",
+  "wrong": {
+   "say": "without の後に原形は置けない。",
+   "to say": "without の後に不定詞は置けない。",
+   "said": "without の後に過去分詞は置かない。決まった形は saying。"
+  }
+ },
+ {
+  "id": "DO-K-026",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "DO-12",
+  "type": "空所補充",
+  "stem": "In addition to ( ) English, she can speak Chinese.",
+  "choices": [
+   "speak",
+   "spoke",
+   "be spoken",
+   "speaking"
+  ],
+  "answer": "speaking",
+  "ja": "英語を話すことに加えて、彼女は中国語も話せる。",
+  "why": "in addition to の to は前置詞。後ろは動名詞。",
+  "wrong": {
+   "speak": "to は前置詞なので原形は置けない。",
+   "spoke": "前置詞の後に過去形は置けない。",
+   "be spoken": "彼女が話す側なので受け身は不可。"
+  }
+ },
+ {
+  "id": "DO-K-027",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "DO-01",
+  "type": "空所補充",
+  "stem": "Remember ( ) your grandmother a birthday card next week.",
+  "choices": [
+   "send",
+   "to send",
+   "sending",
+   "sent"
+  ],
+  "answer": "to send",
+  "ja": "来週、忘れずにおばあちゃんに誕生日カードを送りなさい。",
+  "why": "next week のことなので「忘れずに～する」の remember to do。",
+  "wrong": {
+   "sending": "～ing だと「送ったことを覚えている」になり、next week と合わない。",
+   "send": "Remember の後に原形を続ける形はない。",
+   "sent": "Remember の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-K-028",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "DO-20",
+  "type": "空所補充",
+  "stem": "I had difficulty ( ) the small letters without my glasses.",
+  "choices": [
+   "to read",
+   "reads",
+   "to reading",
+   "reading"
+  ],
+  "answer": "reading",
+  "ja": "めがねなしでは小さな文字を読むのに苦労した。",
+  "why": "have difficulty (in) ～ing＝～するのに苦労する。",
+  "wrong": {
+   "to read": "have difficulty の後に不定詞は使わない。",
+   "reads": "difficulty の後に三人称単数形は置けない。",
+   "to reading": "to の後に ～ing を続ける形はない。"
+  }
+ },
+ {
+  "id": "DO-K-029",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "DO-16",
+  "type": "空所補充",
+  "stem": "( ) home, I took a hot shower.",
+  "choices": [
+   "On getting",
+   "Got",
+   "To getting",
+   "On get"
+  ],
+  "answer": "On getting",
+  "ja": "家に帰るとすぐ、私は熱いシャワーを浴びた。",
+  "why": "On ～ing＝～するとすぐに。前置詞 on の後は動名詞。",
+  "wrong": {
+   "On get": "前置詞 on の後に原形は置けない。",
+   "Got": "過去形だけで文頭に置く形はない。",
+   "To getting": "to の後に ～ing を続ける形はない。"
+  }
+ },
+ {
+  "id": "DO-K-030",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "DO-12",
+  "type": "空所補充",
+  "stem": "What do you say to ( ) a walk along the river?",
+  "choices": [
+   "took",
+   "be taken",
+   "taking",
+   "take"
+  ],
+  "answer": "taking",
+  "ja": "川沿いを散歩するのはどうですか。",
+  "why": "What do you say to ～ing?＝～しませんか。to は前置詞。",
+  "wrong": {
+   "take": "to を不定詞と考えて原形を選ぶのは誤り。",
+   "took": "前置詞の後に過去形は置けない。",
+   "be taken": "to の後に原形は不可。意味も受け身ではない。"
+  }
+ },
+ {
+  "id": "DO-K-031",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "DO-16",
+  "type": "空所補充",
+  "stem": "In ( ) a speech, try to look at your audience.",
+  "choices": [
+   "giving",
+   "given",
+   "give",
+   "to give"
+  ],
+  "answer": "giving",
+  "ja": "スピーチをする際には、聞き手を見るようにしなさい。",
+  "why": "in ～ing＝～する際に。前置詞 in の後は動名詞。",
+  "wrong": {
+   "give": "前置詞の後に原形は置けない。",
+   "to give": "前置詞の後に不定詞は置けない。",
+   "given": "前置詞の後に過去分詞は置けない。"
+  }
+ },
+ {
+  "id": "DO-K-032",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "DO-08",
+  "type": "空所補充",
+  "stem": "Do you mind ( ) your dictionary?",
+  "choices": [
+   "my borrowing",
+   "me to borrow",
+   "I borrow",
+   "my borrow"
+  ],
+  "answer": "my borrowing",
+  "ja": "あなたの辞書をお借りしてもかまいませんか。",
+  "why": "借りるのは「私」。動名詞の意味上の主語は所有格で前に置く。",
+  "wrong": {
+   "I borrow": "mind の後に S＋V の節をそのまま置けない。",
+   "me to borrow": "mind は O＋to do の形をとらない。",
+   "my borrow": "所有格の後は動名詞にする。原形は置けない。"
+  }
+ },
+ {
+  "id": "DO-K-033",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "DO-18",
+  "type": "空所補充",
+  "stem": "She answered all the questions without ( ) a single mistake.",
+  "choices": [
+   "made",
+   "make",
+   "making",
+   "to make"
+  ],
+  "answer": "making",
+  "ja": "彼女は1つもミスをせずに全問に答えた。",
+  "why": "前置詞 without の後は動名詞。without ～ing＝～せずに。",
+  "wrong": {
+   "make": "前置詞の後に原形は置けない。",
+   "to make": "前置詞の後に不定詞は置けない。",
+   "made": "前置詞の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-K-034",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "DO-04",
+  "type": "空所補充",
+  "stem": "We regret ( ) the cancellation of tonight's concert.",
+  "choices": [
+   "to announce",
+   "announced",
+   "announce",
+   "announcing"
+  ],
+  "answer": "to announce",
+  "ja": "残念ながら、今夜のコンサートの中止をお知らせいたします。",
+  "why": "今夜の中止を告げる知らせなので regret to announce（残念ながら～をお知らせします）。",
+  "wrong": {
+   "announcing": "announcing だと「発表したことを後悔している」になり、知らせの文にならない。",
+   "announce": "regret の後に原形は置けない。",
+   "announced": "regret の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-K-035",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "DO-01",
+  "type": "空所補充",
+  "stem": "Does your grandmother still remember ( ) at this school seventy years ago?",
+  "choices": [
+   "to study",
+   "studied",
+   "study",
+   "studying"
+  ],
+  "answer": "studying",
+  "ja": "あなたのおばあさんは、70年前にこの学校で学んだことを今も覚えていますか。",
+  "why": "seventy years ago の過去の出来事を覚えているかをたずねているので remember ～ing。",
+  "wrong": {
+   "to study": "to study は「忘れずに勉強する」でこれからのこと。seventy years ago と合わない。",
+   "study": "remember の後に原形は置けない。",
+   "studied": "remember の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-K-036",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "DO-21",
+  "type": "空所補充",
+  "stem": "Far from ( ) angry, the teacher smiled at our mistake.",
+  "choices": [
+   "to be",
+   "being",
+   "been",
+   "be"
+  ],
+  "answer": "being",
+  "ja": "先生は怒るどころか、私たちの間違いにほほえんだ。",
+  "why": "far from ～ing＝～するどころか・決して～ではない。from は前置詞なので being。",
+  "wrong": {
+   "be": "前置詞の後に原形は置けない。",
+   "to be": "前置詞の後に不定詞は置けない。",
+   "been": "前置詞の後に過去分詞 been だけは置けない。"
+  }
+ },
+ {
+  "id": "DO-K-037",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "DO-12",
+  "type": "空所補充",
+  "stem": "When it comes to ( ) fish, my grandfather knows every trick.",
+  "choices": [
+   "be caught",
+   "caught",
+   "catch",
+   "catching"
+  ],
+  "answer": "catching",
+  "ja": "魚をとることになると、祖父はあらゆるコツを知っている。",
+  "why": "When it comes to ～ing＝～のことになると。to は前置詞。",
+  "wrong": {
+   "catch": "to は前置詞なので原形は置けない。",
+   "caught": "前置詞の後に過去形は置けない。",
+   "be caught": "to の後に原形は不可。祖父がとる側なので受け身でもない。"
+  }
+ },
+ {
+  "id": "DO-K-038",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "DO-13",
+  "type": "空所補充",
+  "stem": "There is no ( ) how long the meeting will last.",
+  "choices": [
+   "know",
+   "knowing",
+   "to knowing",
+   "known"
+  ],
+  "answer": "knowing",
+  "ja": "会議がどのくらい続くかはわからない。",
+  "why": "There is no ～ing＝～できない。There is no knowing＝わからない。",
+  "wrong": {
+   "know": "no の後に動詞の原形は置けない。",
+   "to knowing": "to の後に ～ing を続ける形はない。",
+   "known": "no known では意味が通らない。"
+  }
+ },
+ {
+  "id": "DO-K-039",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "DO-02",
+  "type": "空所補充",
+  "stem": "Have you forgotten ( ) this book from me? You said you would return it.",
+  "choices": [
+   "borrow",
+   "borrowing",
+   "to borrow",
+   "borrowed"
+  ],
+  "answer": "borrowing",
+  "ja": "私からこの本を借りたことを忘れたの？ 返すって言ったでしょ。",
+  "why": "すでに借りている本の話なので「借りたことを忘れる」の forget ～ing。",
+  "wrong": {
+   "to borrow": "to borrow だと「借りるのを忘れる」になり、返すという話と合わない。",
+   "borrow": "forgotten の後に原形は置けない。",
+   "borrowed": "forgotten の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-K-040",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "DO-06",
+  "type": "空所補充",
+  "stem": "My cat doesn't like ( ) by strangers.",
+  "choices": [
+   "been touched",
+   "touching",
+   "being touched",
+   "to touching"
+  ],
+  "answer": "being touched",
+  "ja": "うちの猫は知らない人にさわられるのが好きではない。",
+  "why": "by strangers から猫は「さわられる」側。受け身の動名詞 being p.p.。",
+  "wrong": {
+   "touching": "touching だと猫が「さわる」側になる。",
+   "to touching": "to の後に ～ing を続ける形はない。",
+   "been touched": "been だけでは形にならない。being が必要。"
+  }
+ },
+ {
+  "id": "DO-K-041",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "DO-06",
+  "type": "空所補充",
+  "stem": "He avoided ( ) by the reporters by leaving through the back door.",
+  "choices": [
+   "been seen",
+   "being seen",
+   "to be seen",
+   "seeing"
+  ],
+  "answer": "being seen",
+  "ja": "彼は裏口から出て、記者たちに見られるのを避けた。",
+  "why": "by the reporters から「見られる」側。avoid は動名詞をとるので being seen。",
+  "wrong": {
+   "seeing": "seeing だと彼が「見る」側になる。",
+   "to be seen": "avoid は不定詞を目的語にとらない。",
+   "been seen": "being がないと動名詞にならない。"
+  }
+ },
+ {
+  "id": "DO-K-042",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "DO-04",
+  "type": "空所補充",
+  "stem": "He regrets ( ) so much time playing video games when he was a student.",
+  "choices": [
+   "spending",
+   "spent",
+   "to spend",
+   "spend"
+  ],
+  "answer": "spending",
+  "ja": "彼は学生時代にテレビゲームに多くの時間を使ったことを後悔している。",
+  "why": "when he was a student の過去の行為を後悔しているので regret ～ing。",
+  "wrong": {
+   "to spend": "regret to spend は「残念ながら使う」となり意味が通らない。",
+   "spend": "regrets の後に原形は置けない。",
+   "spent": "regrets の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-K-043",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "DO-19",
+  "type": "空所補充",
+  "stem": "This recipe is worth ( ).",
+  "choices": [
+   "tried",
+   "trying",
+   "being tried",
+   "to try"
+  ],
+  "answer": "trying",
+  "ja": "このレシピは試してみる価値がある。",
+  "why": "be worth ～ing＝～する価値がある。能動形の動名詞で「試される価値」を表す。",
+  "wrong": {
+   "to try": "worth の後に不定詞は置けない。",
+   "tried": "worth の後に過去分詞は置けない。",
+   "being tried": "worth の後は能動形の ～ing で受け身の意味を表す。being p.p. にはしない。"
+  }
+ },
+ {
+  "id": "DO-K-044",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "DO-13",
+  "type": "空所補充",
+  "stem": "There is no ( ) that smartphones have changed our lives.",
+  "choices": [
+   "denied",
+   "deny",
+   "denying",
+   "to deny"
+  ],
+  "answer": "denying",
+  "ja": "スマートフォンが私たちの生活を変えたことは否定できない。",
+  "why": "There is no denying that ～＝～は否定できない。",
+  "wrong": {
+   "deny": "no の後に動詞の原形は置けない。",
+   "to deny": "There is no の後に不定詞は置かない。",
+   "denied": "no の後に過去分詞を置いても意味が通らない。"
+  }
+ },
+ {
+  "id": "DO-K-045",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "DO-01",
+  "type": "空所補充",
+  "stem": "I remember ( ) the light off, but it is on now.",
+  "choices": [
+   "turned",
+   "turning",
+   "turn",
+   "to turn"
+  ],
+  "answer": "turning",
+  "ja": "明かりを消した覚えがあるのに、今ついている。",
+  "why": "「消したはずなのに今ついている」と過去にした動作を覚えているので remember ～ing。",
+  "wrong": {
+   "to turn": "to turn だと「忘れずに消す」になり、but it is on now とつながらない。",
+   "turn": "remember の後に原形は置けない。",
+   "turned": "remember の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-K-046",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "DO-02",
+  "type": "空所補充",
+  "stem": "I had forgotten ( ) him the money, so I paid him again by mistake.",
+  "choices": [
+   "paid",
+   "pay",
+   "to pay",
+   "paying"
+  ],
+  "answer": "paying",
+  "ja": "彼にお金を払ったことを忘れていて、間違えてもう一度払ってしまった。",
+  "why": "again by mistake から、すでに払っていたことを忘れていたとわかる。forget ～ing。",
+  "wrong": {
+   "to pay": "to pay だと「払い忘れた」になり、もう一度払ったことと合わない。",
+   "pay": "forgotten の後に原形は置けない。",
+   "paid": "had forgotten の後に過去形は続けられない。"
+  }
+ },
+ {
+  "id": "DO-K-047",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "DO-17",
+  "type": "空所補充",
+  "stem": "A sore throat prevented the singer from ( ) at the concert.",
+  "choices": [
+   "performing",
+   "perform",
+   "performed",
+   "to perform"
+  ],
+  "answer": "performing",
+  "ja": "のどの痛みのため、その歌手はコンサートで歌えなかった。",
+  "why": "prevent O from ～ing＝O が～するのを妨げる。from の後は動名詞。",
+  "wrong": {
+   "perform": "前置詞 from の後に原形は置けない。",
+   "to perform": "from の後に不定詞は置けない。",
+   "performed": "from の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-K-048",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "DO-22",
+  "type": "空所補充",
+  "stem": "I'm used to ( ) up early in the morning.",
+  "choices": [
+   "have got",
+   "got",
+   "get",
+   "getting"
+  ],
+  "answer": "getting",
+  "ja": "私は朝早く起きることに慣れている。",
+  "why": "be used to ～ing＝～するのに慣れている。to は前置詞。",
+  "wrong": {
+   "get": "be used to の to は前置詞なので原形は置けない。",
+   "got": "前置詞の後に過去形は置けない。",
+   "have got": "to の後に have got を置く形は誤り。"
+  }
+ },
+ {
+  "id": "DO-K-049",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "DO-12",
+  "type": "空所補充",
+  "stem": "She went to London with a view to ( ) art.",
+  "choices": [
+   "studied",
+   "study",
+   "studying",
+   "be studied"
+  ],
+  "answer": "studying",
+  "ja": "彼女は美術を学ぶ目的でロンドンへ行った。",
+  "why": "with a view to ～ing＝～する目的で。to は前置詞。",
+  "wrong": {
+   "study": "to は前置詞なので原形は置けない。",
+   "studied": "前置詞の後に過去形は置けない。",
+   "be studied": "to の後に原形は不可。彼女が学ぶので受け身でもない。"
+  }
+ },
+ {
+  "id": "DO-K-050",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "DO-08",
+  "type": "空所補充",
+  "stem": "My mother is worried about ( ) out late at night.",
+  "choices": [
+   "me to stay",
+   "my stay",
+   "my staying",
+   "I stay"
+  ],
+  "answer": "my staying",
+  "ja": "母は私が夜遅くまで外出していることを心配している。",
+  "why": "外出するのは「私」で、母ではない。about の後に意味上の主語 my＋～ing。",
+  "wrong": {
+   "I stay": "前置詞の後に S＋V の節は置けない。",
+   "me to stay": "前置詞の後に O＋to do は置けない。",
+   "my stay": "my stay（名詞）の後に out late を続けるとおかしな文になる。動名詞が必要。"
+  }
+ },
+ {
+  "id": "DO-K-051",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "DO-08",
+  "type": "空所補充",
+  "stem": "The coach was pleased with ( ) so hard.",
+  "choices": [
+   "Ken to practice",
+   "Ken practiced",
+   "Ken practices",
+   "Ken's practicing"
+  ],
+  "answer": "Ken's practicing",
+  "ja": "コーチはケンが熱心に練習していることを喜んだ。",
+  "why": "練習するのはケン。前置詞 with の後に所有格＋動名詞。",
+  "wrong": {
+   "Ken practices": "前置詞の後に S＋V の節は置けない。",
+   "Ken to practice": "前置詞の後に O＋to do は置けない。",
+   "Ken practiced": "前置詞の後に S＋V の節は置けない。"
+  }
+ },
+ {
+  "id": "DO-K-052",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "DO-02",
+  "type": "空所補充",
+  "stem": "He forgot ( ) his name on the test paper, so he got zero.",
+  "choices": [
+   "to write",
+   "writing",
+   "write",
+   "wrote"
+  ],
+  "answer": "to write",
+  "ja": "彼は答案用紙に名前を書き忘れたので0点になった。",
+  "why": "名前を書いていなかったから0点。「し忘れた」は forget to do。",
+  "wrong": {
+   "writing": "writing だと「書いたことを忘れた」になり、0点の理由にならない。",
+   "write": "forgot の後に原形は置けない。",
+   "wrote": "forgot の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-K-053",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "DO-12",
+  "type": "空所補充",
+  "stem": "The doctor devoted himself to ( ) a new medicine for the disease.",
+  "choices": [
+   "developed",
+   "developing",
+   "develop",
+   "be developed"
+  ],
+  "answer": "developing",
+  "ja": "その医師はその病気の新薬を開発することに打ち込んだ。",
+  "why": "devote oneself to ～ing＝～に打ち込む。to は前置詞。",
+  "wrong": {
+   "develop": "to は前置詞なので原形は置けない。",
+   "developed": "前置詞の後に過去形は置けない。",
+   "be developed": "医師が開発する側なので受け身は不可。"
+  }
+ },
+ {
+  "id": "DO-K-054",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "DO-04",
+  "type": "空所補充",
+  "stem": "Ken deeply regrets ( ) his best friend's secret to the whole class.",
+  "choices": [
+   "told",
+   "to tell",
+   "telling",
+   "tell"
+  ],
+  "answer": "telling",
+  "ja": "ケンは親友の秘密をクラス中に話してしまったことを深く後悔している。",
+  "why": "すでにしてしまった行為への後悔なので regret ～ing。",
+  "wrong": {
+   "to tell": "regret to tell は「残念ながらお伝えします」の意味で、秘密をばらした後悔にならない。",
+   "tell": "regrets の後に原形は置けない。",
+   "told": "regrets の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-K-055",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "DO-22",
+  "type": "空所補充",
+  "stem": "My father used to ( ) to work by bus, but now he drives.",
+  "choices": [
+   "went",
+   "going",
+   "gone",
+   "go"
+  ],
+  "answer": "go",
+  "ja": "父は以前はバスで通勤していたが、今は車で行く。",
+  "why": "but now から「以前は～した」の used to do。be 動詞がないので後ろは原形。",
+  "wrong": {
+   "going": "be 動詞のない used to の後は原形。～ing は be used to の形。",
+   "gone": "used to の後に過去分詞は置けない。",
+   "went": "used to の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-K-056",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "DO-19",
+  "type": "空所補充",
+  "stem": "Your hair needs ( ).",
+  "choices": [
+   "cut",
+   "to cut",
+   "cutting",
+   "to cutting"
+  ],
+  "answer": "cutting",
+  "ja": "君の髪は切ったほうがいい（散髪が必要だ）。",
+  "why": "髪は「切られる」側。need ～ing＝need to be p.p.。",
+  "wrong": {
+   "to cut": "to cut だと髪が「切る」側になる。",
+   "cut": "need の後に過去分詞だけを置く形は標準的でない。",
+   "to cutting": "to の後に ～ing を続ける形はない。"
+  }
+ },
+ {
+  "id": "DO-K-057",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "DO-01",
+  "type": "空所補充",
+  "stem": "Remember ( ) your swimsuit; we're going to the pool after lunch.",
+  "choices": [
+   "pack",
+   "packed",
+   "to pack",
+   "packing"
+  ],
+  "answer": "to pack",
+  "ja": "忘れずに水着を荷物に入れてね。お昼の後にプールに行くから。",
+  "why": "これから昼食後にプールへ行くので、これからする動作。remember to do（忘れずに～する）。",
+  "wrong": {
+   "packing": "packing だと「入れたことを覚えている」になり、これからの準備と合わない。",
+   "pack": "Remember の後に原形を続ける形はない。",
+   "packed": "Remember の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-K-058",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "DO-14",
+  "type": "空所補充",
+  "stem": "I couldn't help ( ) when I watched the sad ending of the movie.",
+  "choices": [
+   "cries",
+   "crying",
+   "to cry",
+   "cried"
+  ],
+  "answer": "crying",
+  "ja": "映画の悲しい結末を見て、泣かずにはいられなかった。",
+  "why": "cannot help ～ing＝～せずにはいられない。",
+  "wrong": {
+   "to cry": "cannot help の後は動名詞。不定詞は使わない。",
+   "cried": "help の後に過去形は置けない。",
+   "cries": "help の後に三人称単数形は置けない。"
+  }
+ },
+ {
+  "id": "DO-K-059",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "DO-06",
+  "type": "空所補充",
+  "stem": "The new student was nervous about ( ) to the class.",
+  "choices": [
+   "introduced",
+   "to be introduced",
+   "introducing",
+   "being introduced"
+  ],
+  "answer": "being introduced",
+  "ja": "転校生はクラスに紹介されることに緊張していた。",
+  "why": "転校生は「紹介される」側。前置詞 about の後なので being introduced。",
+  "wrong": {
+   "introducing": "introducing だと転校生が「紹介する」側になり、目的語もない。",
+   "to be introduced": "前置詞 about の後に不定詞は置けない。",
+   "introduced": "前置詞の後に過去分詞だけは置けない。"
+  }
+ },
+ {
+  "id": "DO-K-060",
+  "unit": "動名詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "DO-17",
+  "type": "空所補充",
+  "stem": "My friend talked me ( ) the tennis club.",
+  "choices": [
+   "into joining",
+   "into join",
+   "to join",
+   "joining"
+  ],
+  "answer": "into joining",
+  "ja": "友だちに説得されて、私はテニス部に入った。",
+  "why": "talk O into ～ing＝O を説得して～させる。",
+  "wrong": {
+   "to join": "talk は O＋to do の形をとらない。",
+   "into join": "前置詞 into の後に原形は置けない。",
+   "joining": "into がないと「説得して～させる」の意味にならない。"
+  }
+ },
+ {
+  "id": "DO-H-001",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 1,
+  "card": "DO-17",
+  "type": "空所補充",
+  "stem": "The doctor talked my uncle ( ) going on a long trip so soon after his surgery.",
+  "choices": [
+   "out of",
+   "to",
+   "from",
+   "into"
+  ],
+  "answer": "out of",
+  "ja": "医者は、手術後まもないのに長旅に出るのをやめるよう叔父を説得した。",
+  "why": "手術直後の長旅はやめさせる内容。talk O out of ～ing。",
+  "wrong": {
+   "into": "talk O into ～ing は「説得して～させる」で、医者の判断として意味が逆。",
+   "from": "talk O from の形はない。",
+   "to": "talk O to ～ing の形はない。"
+  }
+ },
+ {
+  "id": "DO-H-002",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 1,
+  "card": "DO-15",
+  "type": "空所補充",
+  "stem": "I feel like ( ) something cold.",
+  "choices": [
+   "drink",
+   "drinking",
+   "to drink",
+   "drunk"
+  ],
+  "answer": "drinking",
+  "ja": "何か冷たいものが飲みたい。",
+  "why": "feel like ～ing＝～したい気がする。like は前置詞。",
+  "wrong": {
+   "to drink": "like の後に不定詞は置けない。would like to do と混同しないこと。",
+   "drink": "like の後に原形は置けない。",
+   "drunk": "like の後に過去分詞は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-003",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 1,
+  "card": "DO-05",
+  "type": "空所補充",
+  "stem": "Our teacher warned us about the danger of ( ) the instructions.",
+  "choices": [
+   "no following",
+   "following not",
+   "not follow",
+   "not following"
+  ],
+  "answer": "not following",
+  "ja": "先生は指示に従わないことの危険について私たちに注意した。",
+  "why": "前置詞 of の後は動名詞。否定の not は動名詞の直前。",
+  "wrong": {
+   "following not": "not は動名詞の前に置く。",
+   "not follow": "前置詞の後に原形は置けない。",
+   "no following": "動名詞の否定は no ではなく not。"
+  }
+ },
+ {
+  "id": "DO-H-004",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 1,
+  "card": "DO-11",
+  "type": "空所補充",
+  "stem": "Thank you for ( ) me to the party.",
+  "choices": [
+   "to invite",
+   "inviting",
+   "invited",
+   "invite"
+  ],
+  "answer": "inviting",
+  "ja": "パーティーに招待してくれてありがとう。",
+  "why": "thank A for ～ing。前置詞の後は動名詞。",
+  "wrong": {
+   "invite": "前置詞の後に原形は置けない。",
+   "to invite": "前置詞の後に不定詞は置けない。",
+   "invited": "前置詞の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-005",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 1,
+  "card": "DO-19",
+  "type": "空所補充",
+  "stem": "The proposal is worth ( ).",
+  "choices": [
+   "being considered",
+   "to be considered",
+   "considering",
+   "considering it"
+  ],
+  "answer": "considering",
+  "ja": "その提案は検討する価値がある。",
+  "why": "be worth ～ing。主語が consider の目的語にあたるので、後ろに目的語を置かない。",
+  "wrong": {
+   "considering it": "主語の The proposal が目的語にあたるので it を重ねない。",
+   "to be considered": "worth の後に不定詞は置けない。",
+   "being considered": "worth の後は能動形の ～ing で受け身の意味を表す。"
+  }
+ },
+ {
+  "id": "DO-H-006",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 1,
+  "card": "DO-01",
+  "type": "空所補充",
+  "stem": "I remember my father ( ) me to the zoo when I was small.",
+  "choices": [
+   "to take",
+   "take",
+   "taking",
+   "took"
+  ],
+  "answer": "taking",
+  "ja": "小さいころ、父が動物園に連れて行ってくれたことを覚えている。",
+  "why": "when I was small の過去の出来事。remember O ～ing＝O が～したことを覚えている（my father は意味上の主語）。",
+  "wrong": {
+   "to take": "remember O to do の形はなく、過去の出来事にも合わない。",
+   "take": "remember O の後に原形は置けない。",
+   "took": "remember my father took は節の形になっておらず誤り。"
+  }
+ },
+ {
+  "id": "DO-H-007",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 1,
+  "card": "DO-03",
+  "type": "空所補充",
+  "stem": "The firefighters tried ( ) the fire, but the strong wind made it impossible.",
+  "choices": [
+   "having put out",
+   "to put out",
+   "putting out",
+   "put out"
+  ],
+  "answer": "to put out",
+  "ja": "消防士たちは火を消そうとしたが、強風のためにそれはできなかった。",
+  "why": "強風で不可能だった＝努力しても実現しなかった。try to do（～しようとする）。",
+  "wrong": {
+   "putting out": "try ～ing は「試しにやってみる」で、懸命な消火活動が失敗した場面に合わない。",
+   "put out": "tried の後に原形は置けない。",
+   "having put out": "try の後に完了動名詞は置かない。"
+  }
+ },
+ {
+  "id": "DO-H-008",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 1,
+  "card": "DO-08",
+  "type": "空所補充",
+  "stem": "My parents are proud of ( ) a doctor.",
+  "choices": [
+   "my being",
+   "I am",
+   "me to be",
+   "my be"
+  ],
+  "answer": "my being",
+  "ja": "両親は私が医師であることを誇りに思っている。",
+  "why": "医師なのは「私」で、主語の両親ではない。of の後に所有格＋動名詞。",
+  "wrong": {
+   "I am": "前置詞の後に S＋V の節は置けない。",
+   "me to be": "前置詞の後に O＋to do は置けない。",
+   "my be": "所有格の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-009",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 1,
+  "card": "DO-07",
+  "type": "空所補充",
+  "stem": "The building is famous for ( ) by a well-known architect a century ago.",
+  "choices": [
+   "being designing",
+   "to have been designed",
+   "having designed",
+   "having been designed"
+  ],
+  "answer": "having been designed",
+  "ja": "その建物は、100年前に有名な建築家によって設計されたことで知られている。",
+  "why": "建物は「設計された」側で、それは100年前。having been p.p.。",
+  "wrong": {
+   "having designed": "能動だと建物が「設計した」ことになる。",
+   "being designing": "being designing という形はない。",
+   "to have been designed": "前置詞 for の後に不定詞は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-010",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 1,
+  "card": "DO-12",
+  "type": "空所補充",
+  "stem": "What do you say to ( ) the meeting until next week?",
+  "choices": [
+   "be put off",
+   "have put off",
+   "putting off",
+   "put off"
+  ],
+  "answer": "putting off",
+  "ja": "会議を来週まで延期するのはどうですか。",
+  "why": "What do you say to ～ing?＝～しませんか。to は前置詞。",
+  "wrong": {
+   "put off": "to は前置詞なので原形は置けない。",
+   "have put off": "これからの提案なので完了形は合わない。",
+   "be put off": "to の後に原形は不可。受け身の意味でもない。"
+  }
+ },
+ {
+  "id": "DO-H-011",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 2,
+  "card": "DO-03",
+  "type": "空所補充",
+  "stem": "I couldn't open the jar, so I tried ( ) it under hot water, and it opened easily.",
+  "choices": [
+   "to holding",
+   "hold",
+   "to have held",
+   "holding"
+  ],
+  "answer": "holding",
+  "ja": "びんのふたが開かなかったので、お湯に当ててみたら簡単に開いた。",
+  "why": "お湯に当てるのはすぐできること。効果を確かめるために「試しにやってみた」ので try ～ing。",
+  "wrong": {
+   "to holding": "to の後に ～ing を続ける形はない。",
+   "hold": "tried の後に原形は置けない。",
+   "to have held": "try の後に完了不定詞は置かない。"
+  }
+ },
+ {
+  "id": "DO-H-012",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 2,
+  "card": "DO-17",
+  "type": "空所補充",
+  "stem": "My friends talked me ( ) for class president, and I won!",
+  "choices": [
+   "into running",
+   "to run",
+   "into run",
+   "out of running"
+  ],
+  "answer": "into running",
+  "ja": "友だちに説得されて学級委員長に立候補し、当選した！",
+  "why": "and I won から立候補したとわかる。talk O into ～ing＝説得して～させる。",
+  "wrong": {
+   "out of running": "out of だと「立候補をやめさせた」になり、当選したことと合わない。",
+   "to run": "talk は O＋to do の形をとらない。",
+   "into run": "前置詞 into の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-013",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 2,
+  "card": "DO-20",
+  "type": "空所補充",
+  "stem": "We had trouble ( ) a taxi in the rain.",
+  "choices": [
+   "got",
+   "getting",
+   "get",
+   "to get"
+  ],
+  "answer": "getting",
+  "ja": "雨の中でタクシーをつかまえるのに苦労した。",
+  "why": "have trouble (in) ～ing＝～するのに苦労する。",
+  "wrong": {
+   "to get": "have trouble の後に不定詞は使わない。",
+   "get": "trouble の後に原形は置けない。",
+   "got": "trouble の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-014",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 2,
+  "card": "DO-01",
+  "type": "空所補充",
+  "stem": "Did you remember ( ) Mr. Kato? He has been waiting for your call.",
+  "choices": [
+   "having called",
+   "to call",
+   "call",
+   "calling"
+  ],
+  "answer": "to call",
+  "ja": "忘れずに加藤さんに電話しましたか。彼はずっとあなたの電話を待っていますよ。",
+  "why": "電話を待っている相手に「忘れずに電話したか」をたずねている。remember to do。",
+  "wrong": {
+   "calling": "calling だと「電話したことを覚えているか」になり、待っている話とつながらない。",
+   "call": "remember の後に原形は置けない。",
+   "having called": "having called も「電話したことを覚えている」の意味で、文脈に合わない。"
+  }
+ },
+ {
+  "id": "DO-H-015",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 2,
+  "card": "DO-15",
+  "type": "空所補充",
+  "stem": "She didn't feel like ( ) to anyone after she lost the game.",
+  "choices": [
+   "talked",
+   "talk",
+   "to talk",
+   "talking"
+  ],
+  "answer": "talking",
+  "ja": "試合に負けた後、彼女はだれとも話す気になれなかった。",
+  "why": "don't feel like ～ing＝～する気になれない。",
+  "wrong": {
+   "to talk": "like の後に不定詞は置けない。",
+   "talk": "like の後に原形は置けない。",
+   "talked": "like の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-016",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 2,
+  "card": "DO-07",
+  "type": "空所補充",
+  "stem": "I'm sure of his ( ) the truth yesterday.",
+  "choices": [
+   "having told",
+   "having been told",
+   "to have told",
+   "had told"
+  ],
+  "answer": "having told",
+  "ja": "彼が昨日本当のことを話したと確信している。",
+  "why": "確信しているのは今、話したのは yesterday。所有格 his＋完了動名詞。",
+  "wrong": {
+   "having been told": "受け身だと彼が「話された」側になる。",
+   "to have told": "所有格の後に不定詞は置けない。",
+   "had told": "所有格の後に過去完了は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-017",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 2,
+  "card": "DO-08",
+  "type": "空所補充",
+  "stem": "My parents are looking forward to ( ) home for the holidays.",
+  "choices": [
+   "my sister comes",
+   "my sister to come",
+   "my sister's coming",
+   "my sister come"
+  ],
+  "answer": "my sister's coming",
+  "ja": "両親は姉が休暇で帰省するのを楽しみにしている。",
+  "why": "帰省するのは姉。look forward to の to は前置詞で、意味上の主語＋動名詞が続く。",
+  "wrong": {
+   "my sister comes": "前置詞の後に S＋V の節は置けない。",
+   "my sister to come": "前置詞の後に O＋to do は置けない。",
+   "my sister come": "前置詞の後に名詞＋原形は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-018",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 2,
+  "card": "DO-11",
+  "type": "空所補充",
+  "stem": "He was blamed for ( ) the accident.",
+  "choices": [
+   "cause",
+   "caused",
+   "to cause",
+   "causing"
+  ],
+  "answer": "causing",
+  "ja": "彼は事故を起こしたことで責められた。",
+  "why": "blame A for ～ing の受け身。前置詞 for の後は動名詞。",
+  "wrong": {
+   "cause": "前置詞の後に原形は置けない。",
+   "to cause": "前置詞の後に不定詞は置けない。",
+   "caused": "前置詞の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-019",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 2,
+  "card": "DO-12",
+  "type": "空所補充",
+  "stem": "The professor is dedicated to ( ) his students think for themselves.",
+  "choices": [
+   "be helped",
+   "helped",
+   "helping",
+   "help"
+  ],
+  "answer": "helping",
+  "ja": "その教授は学生が自分で考えられるよう手助けすることに力を注いでいる。",
+  "why": "be dedicated to ～ing＝～に専念している。to は前置詞。",
+  "wrong": {
+   "help": "to は前置詞なので原形は置けない。",
+   "helped": "前置詞の後に過去形は置けない。",
+   "be helped": "教授が手助けする側なので受け身は不可。"
+  }
+ },
+ {
+  "id": "DO-H-020",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 2,
+  "card": "DO-05",
+  "type": "空所補充",
+  "stem": "Her biggest regret is ( ) more time with her grandparents.",
+  "choices": [
+   "not to spending",
+   "spending not",
+   "not spending",
+   "don't spend"
+  ],
+  "answer": "not spending",
+  "ja": "彼女のいちばんの後悔は、祖父母ともっと時間を過ごさなかったことだ。",
+  "why": "補語の動名詞を否定するので not spending。",
+  "wrong": {
+   "spending not": "not は動名詞の前に置く。",
+   "not to spending": "to の後に ～ing を続ける形はない。",
+   "don't spend": "is の後に don't＋原形は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-021",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 3,
+  "card": "DO-16",
+  "type": "空所補充",
+  "stem": "On ( ) the train, he realized he had left his bag on the platform.",
+  "choices": [
+   "boarded",
+   "board",
+   "boarding",
+   "to board"
+  ],
+  "answer": "boarding",
+  "ja": "電車に乗るとすぐ、彼はかばんをホームに置き忘れたことに気づいた。",
+  "why": "On ～ing＝～するとすぐに。前置詞の後は動名詞。",
+  "wrong": {
+   "board": "前置詞の後に原形は置けない。",
+   "boarded": "前置詞の後に過去形は置けない。",
+   "to board": "前置詞の後に不定詞は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-022",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 3,
+  "card": "DO-20",
+  "type": "空所補充",
+  "stem": "The farmers are busy ( ) rice at this time of year.",
+  "choices": [
+   "harvest",
+   "harvested",
+   "harvesting",
+   "to harvest"
+  ],
+  "answer": "harvesting",
+  "ja": "農家の人たちは一年のこの時期、米の収穫で忙しい。",
+  "why": "be busy (in) ～ing＝～するのに忙しい。",
+  "wrong": {
+   "to harvest": "be busy の後に不定詞は使わない。",
+   "harvest": "busy の後に原形は置けない。",
+   "harvested": "busy の後に過去分詞は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-023",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 3,
+  "card": "DO-13",
+  "type": "空所補充",
+  "stem": "With such a stubborn boss, there is no ( ) him to change his mind.",
+  "choices": [
+   "persuaded",
+   "to persuade",
+   "persuade",
+   "persuading"
+  ],
+  "answer": "persuading",
+  "ja": "あんなに頑固な上司では、考えを変えるよう説得することはできない。",
+  "why": "There is no ～ing＝～することはできない。",
+  "wrong": {
+   "persuade": "no の後に原形は置けない。",
+   "to persuade": "There is no の後に不定詞は置かない。",
+   "persuaded": "no の後に過去分詞を置いても意味が通らない。"
+  }
+ },
+ {
+  "id": "DO-H-024",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 3,
+  "card": "DO-04",
+  "type": "空所補充",
+  "stem": "The airline regrets ( ) passengers of a two-hour delay.",
+  "choices": [
+   "to inform",
+   "inform",
+   "informing",
+   "having informed"
+  ],
+  "answer": "to inform",
+  "ja": "航空会社は、残念ながら2時間の遅れが出ることを乗客にお知らせします。",
+  "why": "悪い知らせを伝える場面。regret to inform A of B＝残念ながら A に B を知らせる。",
+  "wrong": {
+   "informing": "informing だと「知らせたことを後悔する」になる。",
+   "having informed": "having informed も「知らせたことを後悔する」で、今知らせる文にならない。",
+   "inform": "regret の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-025",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 3,
+  "card": "DO-05",
+  "type": "空所補充",
+  "stem": "There is a risk in ( ) the medicine as directed.",
+  "choices": [
+   "not taking",
+   "not take",
+   "taking not",
+   "no taking"
+  ],
+  "answer": "not taking",
+  "ja": "指示どおりに薬を飲まないことには危険がある。",
+  "why": "前置詞 in の後は動名詞。否定の not は動名詞の直前に置く。",
+  "wrong": {
+   "taking not": "not は動名詞の前に置く。",
+   "not take": "前置詞の後に原形は置けない。",
+   "no taking": "動名詞の否定は not を使う。"
+  }
+ },
+ {
+  "id": "DO-H-026",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 3,
+  "card": "DO-12",
+  "type": "空所補充",
+  "stem": "The famous actor objected to ( ) without permission.",
+  "choices": [
+   "photographing",
+   "photograph",
+   "be photographed",
+   "being photographed"
+  ],
+  "answer": "being photographed",
+  "ja": "その有名な俳優は無断で写真を撮られることに抗議した。",
+  "why": "object to の to は前置詞。俳優は「撮られる」側なので being p.p.。",
+  "wrong": {
+   "photograph": "to の後に原形は置けない。",
+   "be photographed": "to が前置詞なので be photographed は不可。being にする。",
+   "photographing": "能動だと俳優が「撮る」側になり、目的語もない。"
+  }
+ },
+ {
+  "id": "DO-H-027",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 3,
+  "card": "DO-18",
+  "type": "空所補充",
+  "stem": "It should go ( ) saying that you must not cheat on exams.",
+  "choices": [
+   "without",
+   "for",
+   "by",
+   "with"
+  ],
+  "answer": "without",
+  "ja": "試験で不正をしてはいけないことは言うまでもないはずだ。",
+  "why": "go without saying＝言うまでもない。",
+  "wrong": {
+   "with": "go with saying という表現はない。",
+   "for": "go for saying という表現はない。",
+   "by": "go by saying という表現はない。"
+  }
+ },
+ {
+  "id": "DO-H-028",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 3,
+  "card": "DO-01",
+  "type": "空所補充",
+  "stem": "I don't remember ( ) this umbrella here. Whose is it?",
+  "choices": [
+   "having been left",
+   "leaving",
+   "to leave",
+   "leave"
+  ],
+  "answer": "leaving",
+  "ja": "この傘をここに置いた覚えはない。だれのだろう。",
+  "why": "「置いた覚えがない」と過去の行為についての記憶なので remember ～ing。",
+  "wrong": {
+   "to leave": "to leave だと「忘れずに置く」になり、だれの傘かという話と合わない。",
+   "having been left": "受け身だと「私が置かれた」になってしまう。",
+   "leave": "remember の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-029",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 3,
+  "card": "DO-08",
+  "type": "空所補充",
+  "stem": "I'm tired of ( ) my things without asking.",
+  "choices": [
+   "my sister to use",
+   "my sister using",
+   "my sister used",
+   "my sister uses"
+  ],
+  "answer": "my sister using",
+  "ja": "妹が私の物を勝手に使うのにはうんざりだ。",
+  "why": "使うのは妹。前置詞 of の後に意味上の主語＋動名詞。",
+  "wrong": {
+   "my sister uses": "前置詞の後に S＋V の節は置けない。",
+   "my sister to use": "前置詞の後に O＋to do は置けない。",
+   "my sister used": "前置詞の後に過去形の節は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-030",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 3,
+  "card": "DO-07",
+  "type": "空所補充",
+  "stem": "The politician denies ( ) money from the company.",
+  "choices": [
+   "receive",
+   "to have received",
+   "having been received",
+   "having received"
+  ],
+  "answer": "having received",
+  "ja": "その政治家は会社からお金を受け取ったことを否定している。",
+  "why": "否定しているのは今、受け取ったのはそれ以前。deny having p.p.。",
+  "wrong": {
+   "having been received": "受け身だと政治家が「受け取られた」ことになる。",
+   "to have received": "deny は不定詞を目的語にとらない。",
+   "receive": "denies の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-031",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 4,
+  "card": "DO-22",
+  "type": "空所補充",
+  "stem": "There used to ( ) a big tree in front of the school.",
+  "choices": [
+   "have",
+   "been",
+   "being",
+   "be"
+  ],
+  "answer": "be",
+  "ja": "以前は学校の前に大きな木があった。",
+  "why": "There used to be ～＝以前は～があった。used to の後は原形。",
+  "wrong": {
+   "being": "be 動詞のない used to の後に ～ing は置けない。",
+   "been": "used to の後に過去分詞は置けない。",
+   "have": "There ＋ have の形はない。"
+  }
+ },
+ {
+  "id": "DO-H-032",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 4,
+  "card": "DO-04",
+  "type": "空所補充",
+  "stem": "She regretted ( ) the job offer, because the company later became very successful.",
+  "choices": [
+   "having been turned down",
+   "having turned down",
+   "to turn down",
+   "turn down"
+  ],
+  "answer": "having turned down",
+  "ja": "その会社が後に大成功したので、彼女は仕事の誘いを断ったことを後悔した。",
+  "why": "断ったのは後悔より前。regret having p.p.＝～したことを後悔する。",
+  "wrong": {
+   "to turn down": "regret to turn down は「残念ながら断る」で、過去の後悔にならない。",
+   "having been turned down": "受け身だと彼女が「断られた」になる。",
+   "turn down": "regretted の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-033",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 4,
+  "card": "DO-12",
+  "type": "空所補充",
+  "stem": "When it comes to ( ) computers, my brother is an expert.",
+  "choices": [
+   "repairing",
+   "repaired",
+   "repair",
+   "be repaired"
+  ],
+  "answer": "repairing",
+  "ja": "コンピューターの修理のことになると、兄は専門家だ。",
+  "why": "When it comes to ～ing＝～のことになると。to は前置詞。",
+  "wrong": {
+   "repair": "to は前置詞なので原形は置けない。",
+   "repaired": "前置詞の後に過去形は置けない。",
+   "be repaired": "to の後に原形は不可。兄が修理する側なので受け身でもない。"
+  }
+ },
+ {
+  "id": "DO-H-034",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 4,
+  "card": "DO-09",
+  "type": "空所補充",
+  "stem": "Would you mind ( ) your voice down a little? The baby is sleeping.",
+  "choices": [
+   "keeping",
+   "to keep",
+   "kept",
+   "keep"
+  ],
+  "answer": "keeping",
+  "ja": "少し声を小さくしていただけますか。赤ちゃんが寝ているので。",
+  "why": "mind は動名詞だけを目的語にとる。",
+  "wrong": {
+   "to keep": "mind は不定詞を目的語にとらない。",
+   "keep": "mind の後に原形は置けない。",
+   "kept": "mind の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-035",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 4,
+  "card": "DO-13",
+  "type": "空所補充",
+  "stem": "There is no ( ) with him when he is angry.",
+  "choices": [
+   "argued",
+   "arguing",
+   "argue",
+   "to argue"
+  ],
+  "answer": "arguing",
+  "ja": "彼が怒っているときは、言い争っても無理だ。",
+  "why": "There is no ～ing＝～することはできない。",
+  "wrong": {
+   "argue": "no の後に原形は置けない。",
+   "to argue": "There is no の後に不定詞は置かない。",
+   "argued": "no argued では意味が通らない。"
+  }
+ },
+ {
+  "id": "DO-H-036",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 4,
+  "card": "DO-05",
+  "type": "空所補充",
+  "stem": "The young player was disappointed at ( ) for the national team.",
+  "choices": [
+   "being not selected",
+   "not selecting",
+   "not having selected",
+   "not being selected"
+  ],
+  "answer": "not being selected",
+  "ja": "その若い選手は代表チームに選ばれなかったことにがっかりした。",
+  "why": "選手は「選ばれる」側。受け身の動名詞を否定して not being selected。",
+  "wrong": {
+   "being not selected": "not は being の前に置く。",
+   "not selecting": "能動だと選手が「選ぶ」側になる。",
+   "not having selected": "能動の完了形で、選手が選ぶ側になってしまう。"
+  }
+ },
+ {
+  "id": "DO-H-037",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 4,
+  "card": "DO-18",
+  "type": "空所補充",
+  "stem": "He went out ( ) the door.",
+  "choices": [
+   "without lock",
+   "without locking",
+   "without to lock",
+   "with not locking"
+  ],
+  "answer": "without locking",
+  "ja": "彼はドアに鍵をかけずに出かけた。",
+  "why": "without ～ing＝～せずに。前置詞の後は動名詞。",
+  "wrong": {
+   "without lock": "前置詞の後に原形は置けない。",
+   "without to lock": "前置詞の後に不定詞は置けない。",
+   "with not locking": "「～せずに」は without で表す。with not ～ing という形はない。"
+  }
+ },
+ {
+  "id": "DO-H-038",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 4,
+  "card": "DO-08",
+  "type": "空所補充",
+  "stem": "I can't imagine ( ) such a rude thing.",
+  "choices": [
+   "he saying",
+   "his say",
+   "his saying",
+   "him to say"
+  ],
+  "answer": "his saying",
+  "ja": "彼がそんな失礼なことを言うなんて想像できない。",
+  "why": "言うのは「彼」。imagine の目的語の動名詞に、意味上の主語の所有格を付ける。",
+  "wrong": {
+   "his say": "所有格の後は動名詞にする。原形は置けない。",
+   "him to say": "imagine は O＋to do の形をとらない。",
+   "he saying": "意味上の主語に主格 he は使えない。"
+  }
+ },
+ {
+  "id": "DO-H-039",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 4,
+  "card": "DO-16",
+  "type": "空所補充",
+  "stem": "In ( ) a letter of application, you should be careful about spelling.",
+  "choices": [
+   "write",
+   "to write",
+   "writing",
+   "written"
+  ],
+  "answer": "writing",
+  "ja": "願書を書く際には、つづりに注意すべきだ。",
+  "why": "in ～ing＝～する際に。前置詞の後は動名詞。",
+  "wrong": {
+   "write": "前置詞の後に原形は置けない。",
+   "written": "前置詞の後に過去分詞は置けない。",
+   "to write": "前置詞の後に不定詞は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-040",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 4,
+  "card": "DO-01",
+  "type": "空所補充",
+  "stem": "I remember ( ) by a dog when I was five, so I'm still afraid of dogs.",
+  "choices": [
+   "being bitten",
+   "to be bitten",
+   "having bitten",
+   "biting"
+  ],
+  "answer": "being bitten",
+  "ja": "5歳のときに犬にかまれたことを覚えているので、今でも犬がこわい。",
+  "why": "過去の体験で、私は「かまれた」側。remember being p.p.。",
+  "wrong": {
+   "biting": "biting だと私が「かむ」側になる。",
+   "to be bitten": "to be bitten だと「忘れずにかまれる」になり意味が通らない。",
+   "having bitten": "having bitten は能動で、私がかんだことになる。"
+  }
+ },
+ {
+  "id": "DO-H-041",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 5,
+  "card": "DO-07",
+  "type": "空所補充",
+  "stem": "He is ashamed of ( ) lazy in his youth.",
+  "choices": [
+   "having been",
+   "to have been",
+   "having",
+   "being been"
+  ],
+  "answer": "having been",
+  "ja": "彼は若いころ怠けていたことを恥じている。",
+  "why": "恥じているのは今、怠けていたのは若いころ。前のことなので having been。",
+  "wrong": {
+   "having": "having lazy では形容詞をつなぐ be 動詞がない。",
+   "to have been": "前置詞 of の後に不定詞は置けない。",
+   "being been": "being been という形はない。"
+  }
+ },
+ {
+  "id": "DO-H-042",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 5,
+  "card": "DO-05",
+  "type": "空所補充",
+  "stem": "( ) a single class in three years earned her a special award.",
+  "choices": [
+   "Having missed never",
+   "Never to having missed",
+   "Having never been missed",
+   "Never having missed"
+  ],
+  "answer": "Never having missed",
+  "ja": "3年間一度も授業を休まなかったことで、彼女は特別賞をもらった。",
+  "why": "主語の完了動名詞を否定するので never を having の前に置く。",
+  "wrong": {
+   "Having missed never": "never を最後に置く形はない。",
+   "Never to having missed": "to の後に ～ing を続ける形はない。",
+   "Having never been missed": "受け身だと a single class を目的語にとれず、意味も通らない。"
+  }
+ },
+ {
+  "id": "DO-H-043",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 5,
+  "card": "DO-12",
+  "type": "空所補充",
+  "stem": "He saved money with a view to ( ) his own business.",
+  "choices": [
+   "start",
+   "starting",
+   "be started",
+   "started"
+  ],
+  "answer": "starting",
+  "ja": "彼は自分の事業を始める目的で貯金した。",
+  "why": "with a view to ～ing＝～する目的で。to は前置詞。",
+  "wrong": {
+   "start": "to は前置詞なので原形は置けない。",
+   "started": "前置詞の後に過去形は置けない。",
+   "be started": "彼が始める側なので受け身は不可。"
+  }
+ },
+ {
+  "id": "DO-H-044",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 5,
+  "card": "DO-22",
+  "type": "空所補充",
+  "stem": "Having lived in Hokkaido for years, he is used to ( ) in cold weather.",
+  "choices": [
+   "have lived",
+   "live",
+   "lived",
+   "living"
+  ],
+  "answer": "living",
+  "ja": "何年も北海道に住んでいたので、彼は寒い気候で暮らすのに慣れている。",
+  "why": "be used to ～ing＝～に慣れている。to は前置詞。",
+  "wrong": {
+   "live": "be used to の後に原形を置くと「～するのに使われる」になり、人が主語の文に合わない。",
+   "lived": "前置詞の後に過去形は置けない。",
+   "have lived": "to の後に have lived は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-045",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 5,
+  "card": "DO-14",
+  "type": "空所補充",
+  "stem": "Whenever I hear that song, I can't help ( ) along.",
+  "choices": [
+   "to sing",
+   "singing",
+   "sings",
+   "sang"
+  ],
+  "answer": "singing",
+  "ja": "あの歌を聞くといつも、一緒に歌わずにはいられない。",
+  "why": "cannot help ～ing＝～せずにはいられない。",
+  "wrong": {
+   "to sing": "cannot help の後は動名詞。不定詞は使わない。",
+   "sang": "help の後に過去形は置けない。",
+   "sings": "help の後に三人称単数形は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-046",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 5,
+  "card": "DO-02",
+  "type": "空所補充",
+  "stem": "Don't forget ( ) the receipt; you'll need it if you want to return the shirt.",
+  "choices": [
+   "keep",
+   "having kept",
+   "to keep",
+   "keeping"
+  ],
+  "answer": "to keep",
+  "ja": "レシートを忘れずに取っておいてね。シャツを返品したいときに必要になるから。",
+  "why": "これからすることなので Don't forget to do（忘れずに～して）。",
+  "wrong": {
+   "keeping": "keeping は「取っておいたことを忘れる」になり、命令文の内容と合わない。",
+   "having kept": "having kept も過去のことを表し、これからの行為に使えない。",
+   "keep": "forget の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-047",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 5,
+  "card": "DO-17",
+  "type": "空所補充",
+  "stem": "Bad weather prevented the plane ( ) on time.",
+  "choices": [
+   "to take off",
+   "for taking off",
+   "from taking off",
+   "from take off"
+  ],
+  "answer": "from taking off",
+  "ja": "悪天候のため、飛行機は定刻に離陸できなかった。",
+  "why": "prevent O from ～ing＝O が～するのを妨げる。",
+  "wrong": {
+   "to take off": "prevent は O＋to do の形をとらない。",
+   "from take off": "前置詞 from の後に原形は置けない。",
+   "for taking off": "prevent と組むのは for ではなく from。"
+  }
+ },
+ {
+  "id": "DO-H-048",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 5,
+  "card": "DO-08",
+  "type": "空所補充",
+  "stem": "There is little chance of the train ( ) on time.",
+  "choices": [
+   "arriving",
+   "arrived",
+   "to arrive",
+   "arrives"
+  ],
+  "answer": "arriving",
+  "ja": "電車が時間どおりに着く見込みはほとんどない。",
+  "why": "of の後の the train が意味上の主語。人以外の名詞はそのまま置き、後ろは動名詞。",
+  "wrong": {
+   "arrives": "前置詞の後に S＋V の節は置けない。",
+   "to arrive": "前置詞 of の後に不定詞は置けない。",
+   "arrived": "the train arrived では文の中で形が合わない。"
+  }
+ },
+ {
+  "id": "DO-H-049",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 5,
+  "card": "DO-09",
+  "type": "空所補充",
+  "stem": "He finally admitted ( ) the mistake.",
+  "choices": [
+   "made",
+   "make",
+   "making",
+   "to make"
+  ],
+  "answer": "making",
+  "ja": "彼はついにその間違いをしたことを認めた。",
+  "why": "admit は動名詞を目的語にとる。",
+  "wrong": {
+   "to make": "admit は不定詞を目的語にとらない。",
+   "make": "admitted の後に原形は置けない。",
+   "made": "admitted の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-050",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 5,
+  "card": "DO-19",
+  "type": "空所補充",
+  "stem": "That issue is worth ( ) about carefully.",
+  "choices": [
+   "thinking it",
+   "thinking",
+   "to think",
+   "being thought"
+  ],
+  "answer": "thinking",
+  "ja": "その問題は慎重に考える価値がある。",
+  "why": "be worth ～ing。主語が think about の目的語にあたるので、about を残して thinking about。",
+  "wrong": {
+   "thinking it": "主語 That issue が目的語にあたるので it を重ねない。",
+   "to think": "worth の後に不定詞は置けない。",
+   "being thought": "worth の後は能動形の ～ing。being p.p. にはしない。"
+  }
+ },
+ {
+  "id": "DO-H-051",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 6,
+  "card": "DO-19",
+  "type": "空所補充",
+  "stem": "That old roof will need ( ) before winter.",
+  "choices": [
+   "to fixing",
+   "to fix",
+   "fixed",
+   "fixing"
+  ],
+  "answer": "fixing",
+  "ja": "あの古い屋根は冬が来る前に修理する必要があるだろう。",
+  "why": "屋根は「修理される」側。need ～ing＝need to be p.p.。",
+  "wrong": {
+   "to fix": "to fix だと屋根が「修理する」側になる。",
+   "fixed": "need の後に過去分詞だけを置く形は標準的でない。",
+   "to fixing": "to の後に ～ing を続ける形はない。"
+  }
+ },
+ {
+  "id": "DO-H-052",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 6,
+  "card": "DO-22",
+  "type": "空所補充",
+  "stem": "She soon got used to ( ) on the left side of the road.",
+  "choices": [
+   "drove",
+   "driving",
+   "drive",
+   "have driven"
+  ],
+  "answer": "driving",
+  "ja": "彼女はすぐに道路の左側を運転することに慣れた。",
+  "why": "get used to ～ing＝～に慣れる。to は前置詞。",
+  "wrong": {
+   "drive": "get used to の to は前置詞なので原形は置けない。",
+   "drove": "前置詞の後に過去形は置けない。",
+   "have driven": "to の後に have driven は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-053",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 6,
+  "card": "DO-08",
+  "type": "空所補充",
+  "stem": "The coach was unhappy about ( ) the ball so often.",
+  "choices": [
+   "the players lose",
+   "the players lost",
+   "the players losing",
+   "the players to lose"
+  ],
+  "answer": "the players losing",
+  "ja": "コーチは選手たちがしょっちゅうボールを奪われることが不満だった。",
+  "why": "ボールを失うのは選手たち。前置詞 about の後に意味上の主語＋動名詞。",
+  "wrong": {
+   "the players lose": "前置詞の後に S＋V の節は置けない。",
+   "the players to lose": "前置詞の後に O＋to do は置けない。",
+   "the players lost": "前置詞の後に過去形の節は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-054",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 6,
+  "card": "DO-09",
+  "type": "空所補充",
+  "stem": "We enjoyed ( ) in the lake last summer.",
+  "choices": [
+   "to swim",
+   "swam",
+   "swim",
+   "swimming"
+  ],
+  "answer": "swimming",
+  "ja": "私たちは去年の夏、湖で泳ぐのを楽しんだ。",
+  "why": "enjoy は動名詞だけを目的語にとる。",
+  "wrong": {
+   "to swim": "enjoy は不定詞を目的語にとらない。",
+   "swim": "enjoyed の後に原形は置けない。",
+   "swam": "enjoyed の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-055",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 6,
+  "card": "DO-02",
+  "type": "空所補充",
+  "stem": "She will never forget ( ) the prize in front of her family.",
+  "choices": [
+   "receive",
+   "to receive",
+   "receiving",
+   "being received"
+  ],
+  "answer": "receiving",
+  "ja": "彼女は家族の前で賞を受け取ったことを決して忘れないだろう。",
+  "why": "賞を受け取ったのは過去の体験。never forget ～ing。",
+  "wrong": {
+   "to receive": "never forget to do は「必ず～する」で、思い出の意味にならない。",
+   "being received": "受け身だと彼女が「受け取られる」ことになる。",
+   "receive": "forget の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-056",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 6,
+  "card": "DO-07",
+  "type": "空所補充",
+  "stem": "The man confessed to ( ) the money from the safe.",
+  "choices": [
+   "having stolen",
+   "having been stolen",
+   "have stolen",
+   "steal"
+  ],
+  "answer": "having stolen",
+  "ja": "その男は金庫からお金を盗んだことを白状した。",
+  "why": "confess to ～ing の to は前置詞。盗んだのは白状するより前なので having stolen。",
+  "wrong": {
+   "having been stolen": "受け身だと男が「盗まれた」ことになる。",
+   "have stolen": "to は前置詞なので have stolen は置けない。",
+   "steal": "to は前置詞なので原形は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-057",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 6,
+  "card": "DO-17",
+  "type": "空所補充",
+  "stem": "We were prevented ( ) the river by the flood.",
+  "choices": [
+   "from crossing",
+   "to cross",
+   "of crossing",
+   "from cross"
+  ],
+  "answer": "from crossing",
+  "ja": "洪水のため、私たちは川を渡れなかった。",
+  "why": "prevent O from ～ing の受け身 be prevented from ～ing。",
+  "wrong": {
+   "to cross": "be prevented to do の形はない。",
+   "from cross": "前置詞 from の後に原形は置けない。",
+   "of crossing": "prevent と組むのは of ではなく from。"
+  }
+ },
+ {
+  "id": "DO-H-058",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 6,
+  "card": "DO-14",
+  "type": "空所補充",
+  "stem": "Seeing the photo, she could not but ( ) of her hometown.",
+  "choices": [
+   "thinking",
+   "thought",
+   "think",
+   "to think"
+  ],
+  "answer": "think",
+  "ja": "その写真を見て、彼女は故郷のことを思わずにはいられなかった。",
+  "why": "cannot but＋原形＝～せずにはいられない。",
+  "wrong": {
+   "thinking": "～ing をとるのは cannot help。but の後は原形。",
+   "to think": "but の後に不定詞は置かない。",
+   "thought": "but の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-059",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 6,
+  "card": "DO-12",
+  "type": "空所補充",
+  "stem": "The children are looking forward to ( ) to the amusement park.",
+  "choices": [
+   "taking",
+   "take",
+   "be taken",
+   "being taken"
+  ],
+  "answer": "being taken",
+  "ja": "子どもたちは遊園地に連れて行ってもらうのを楽しみにしている。",
+  "why": "look forward to の to は前置詞。子どもは「連れて行かれる」側なので being taken。",
+  "wrong": {
+   "taking": "taking だと子どもが「連れて行く」側になる。",
+   "be taken": "to が前置詞なので be taken は不可。",
+   "take": "to の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "DO-H-060",
+  "unit": "動名詞",
+  "level": "標準",
+  "set": 6,
+  "card": "DO-05",
+  "type": "空所補充",
+  "stem": "He felt guilty about ( ) his grandmother more often.",
+  "choices": [
+   "having visited not",
+   "not having visited",
+   "not having been visited",
+   "not to have visited"
+  ],
+  "answer": "not having visited",
+  "ja": "彼は祖母をもっと頻繁に訪ねなかったことに罪悪感を覚えた。",
+  "why": "訪ねなかったのは罪悪感より前。否定の not を完了動名詞の前に置く。",
+  "wrong": {
+   "having visited not": "not を最後に置く形はない。",
+   "not to have visited": "前置詞 about の後に不定詞は置けない。",
+   "not having been visited": "受け身だと彼が「訪ねられる」側になり、意味が逆。"
+  }
+ },
+ {
+  "id": "DO-O-001",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 1,
+  "card": "DO-11",
+  "type": "空所補充",
+  "stem": "Looking back, she felt ashamed of ( ) so rude to the waiter.",
+  "choices": [
+   "having been",
+   "have been",
+   "being been",
+   "to have been"
+  ],
+  "answer": "having been",
+  "ja": "振り返ってみて、彼女はウエーターにあんなに失礼な態度をとったことを恥ずかしく思った。",
+  "why": "be ashamed of ～ing。失礼だったのは恥じるより前なので having been。",
+  "wrong": {
+   "being been": "being been という形はない。",
+   "to have been": "前置詞 of の後に不定詞は置けない。",
+   "have been": "前置詞の後に have＋過去分詞の形は置けない。"
+  }
+ },
+ {
+  "id": "DO-O-002",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 1,
+  "card": "DO-20",
+  "type": "空所補充",
+  "stem": "He spent most of his savings ( ) a new house.",
+  "choices": [
+   "buy",
+   "on buy",
+   "bought",
+   "buying"
+  ],
+  "answer": "buying",
+  "ja": "彼は貯金の大半を新しい家を買うのに使った。",
+  "why": "spend＋お金＋(in) ～ing＝～してお金を使う。",
+  "wrong": {
+   "buy": "原形は置けない。",
+   "on buy": "前置詞 on の後に原形は置けない。",
+   "bought": "his savings bought では文の形にならない。"
+  }
+ },
+ {
+  "id": "DO-O-003",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 1,
+  "card": "DO-05",
+  "type": "空所補充",
+  "stem": "The manager blamed himself for ( ) the problem earlier.",
+  "choices": [
+   "not having noticed",
+   "noticing not",
+   "having noticed not",
+   "not having been noticed"
+  ],
+  "answer": "not having noticed",
+  "ja": "部長は、もっと早くその問題に気づかなかったことで自分を責めた。",
+  "why": "気づかなかったのは責めるより前。否定の not は完了動名詞の前に置く。",
+  "wrong": {
+   "having noticed not": "not を最後に置く形はない。",
+   "not having been noticed": "受け身だと部長が「気づかれる」側になり、the problem を目的語にとれない。",
+   "noticing not": "not は動名詞の前に置く。"
+  }
+ },
+ {
+  "id": "DO-O-004",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 1,
+  "card": "DO-16",
+  "type": "空所補充",
+  "stem": "( ) on hearing that their daughter had won the gold medal.",
+  "choices": [
+   "Tears came to her parents' eyes",
+   "Her parents' eyes filled with tears",
+   "Her parents burst into tears",
+   "Tears were shed by her parents"
+  ],
+  "answer": "Her parents burst into tears",
+  "ja": "娘が金メダルを取ったと聞くとすぐ、両親はわっと泣き出した。",
+  "why": "on hearing の意味上の主語は主節の主語と同じ。聞いたのは両親なので主語が Her parents の文。",
+  "wrong": {
+   "Tears came to her parents' eyes": "主語が Tears になり、涙が知らせを聞いたことになる。",
+   "Her parents' eyes filled with tears": "主語が eyes になり、目が知らせを聞いたことになる。",
+   "Tears were shed by her parents": "主語が Tears の受け身で、hearing の動作主と一致しない。"
+  }
+ },
+ {
+  "id": "DO-O-005",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 1,
+  "card": "DO-01",
+  "type": "空所補充",
+  "stem": "I distinctly remember ( ) not to touch the machine, so it wasn't my fault that it broke.",
+  "choices": [
+   "having told",
+   "to be told",
+   "telling",
+   "being told"
+  ],
+  "answer": "being told",
+  "ja": "その機械に触るなと言われたことをはっきり覚えているので、壊れたのは私のせいではない。",
+  "why": "言われたのは過去のことで、私は「言われた」側。remember being p.p.。",
+  "wrong": {
+   "telling": "telling だと私が「言った」側になる。",
+   "to be told": "to be told だと「忘れずに言われる」になり意味が通らない。",
+   "having told": "having told は能動で、私が言ったことになる。"
+  }
+ },
+ {
+  "id": "DO-O-006",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 1,
+  "card": "DO-10",
+  "type": "空所補充",
+  "stem": "\"Do you mind my smoking here?\" \"( ) There's a no-smoking sign.\"",
+  "choices": [
+   "No, I don't.",
+   "I'm afraid I do.",
+   "Not at all.",
+   "Of course not."
+  ],
+  "answer": "I'm afraid I do.",
+  "ja": "「ここでたばこを吸ってもかまいませんか」「悪いけど困ります。禁煙の掲示がありますよ」",
+  "why": "禁煙の掲示を示して断っている。mind する（いやだ）側の答え I'm afraid I do. が正解。",
+  "wrong": {
+   "Of course not.": "「もちろんかまわない」という承諾の答えで、禁煙の掲示と矛盾する。",
+   "Not at all.": "「まったくかまわない」という承諾の答えで、後の発言と矛盾する。",
+   "No, I don't.": "「いやではない」という承諾の答えで、後の発言と矛盾する。"
+  }
+ },
+ {
+  "id": "DO-O-007",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 1,
+  "card": "DO-08",
+  "type": "空所補充",
+  "stem": "I don't remember ( ) such a promise.",
+  "choices": [
+   "my mother to make",
+   "my mother to making",
+   "my mother making",
+   "my mother make"
+  ],
+  "answer": "my mother making",
+  "ja": "母がそんな約束をした覚えはない。",
+  "why": "約束したのは母。remember の後に意味上の主語＋～ing。",
+  "wrong": {
+   "my mother make": "remember O の後に原形は置けない。動名詞にする。",
+   "my mother to make": "remember は O＋to do の形をとらない。",
+   "my mother to making": "to の後に ～ing を続ける形はない。"
+  }
+ },
+ {
+  "id": "DO-O-008",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 1,
+  "card": "DO-07",
+  "type": "空所補充",
+  "stem": "The suspect denied ( ) at the scene of the crime that night.",
+  "choices": [
+   "to have been",
+   "having been",
+   "be",
+   "having"
+  ],
+  "answer": "having been",
+  "ja": "容疑者はその夜犯行現場にいたことを否定した。",
+  "why": "現場にいたのは否定するより前。deny having been。",
+  "wrong": {
+   "having": "having だけでは「いた」の意味にならない。",
+   "to have been": "deny は不定詞を目的語にとらない。",
+   "be": "denied の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "DO-O-009",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 1,
+  "card": "DO-12",
+  "type": "空所補充",
+  "stem": "We look forward to ( ) you at the ceremony.",
+  "choices": [
+   "be welcomed",
+   "welcome",
+   "welcoming",
+   "welcomed"
+  ],
+  "answer": "welcoming",
+  "ja": "式典であなたをお迎えできることを楽しみにしております。",
+  "why": "look forward to ～ing。to は前置詞。",
+  "wrong": {
+   "welcome": "to を不定詞と考えて原形を選ぶのは誤り。",
+   "welcomed": "前置詞の後に過去形は置けない。",
+   "be welcomed": "私たちが迎える側なので受け身は不可。"
+  }
+ },
+ {
+  "id": "DO-O-010",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 1,
+  "card": "DO-21",
+  "type": "空所補充",
+  "stem": "I see no sense in ( ) about things you can't change.",
+  "choices": [
+   "worry",
+   "worrying",
+   "to worry",
+   "worried"
+  ],
+  "answer": "worrying",
+  "ja": "変えられないことを心配しても意味がないと思う。",
+  "why": "see no sense in ～ing＝～するのは無意味だと思う。in の後は動名詞。",
+  "wrong": {
+   "worry": "前置詞の後に原形は置けない。",
+   "to worry": "前置詞の後に不定詞は置けない。",
+   "worried": "前置詞の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-O-011",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 2,
+  "card": "DO-12",
+  "type": "空所補充",
+  "stem": "With a view to ( ) energy, the city replaced all its street lights with LEDs.",
+  "choices": [
+   "saved",
+   "being saved",
+   "saving",
+   "save"
+  ],
+  "answer": "saving",
+  "ja": "エネルギーを節約する目的で、市はすべての街灯を LED に取り替えた。",
+  "why": "with a view to ～ing＝～する目的で。to は前置詞。",
+  "wrong": {
+   "save": "to は前置詞なので原形は置けない。",
+   "saved": "前置詞の後に過去形は置けない。",
+   "being saved": "市が節約する側なので受け身は不可。"
+  }
+ },
+ {
+  "id": "DO-O-012",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 2,
+  "card": "DO-05",
+  "type": "空所補充",
+  "stem": "I'm ashamed of ( ) to my parents' advice when I was young.",
+  "choices": [
+   "having listened never",
+   "never having been listened",
+   "never to have listened",
+   "never having listened"
+  ],
+  "answer": "never having listened",
+  "ja": "若いころ両親の忠告に一度も耳を貸さなかったことを恥じている。",
+  "why": "過去のことなので完了動名詞。never は having の前に置く。",
+  "wrong": {
+   "having listened never": "never を最後に置く形はない。",
+   "never having been listened": "受け身だと私が「聞かれる」側になる。",
+   "never to have listened": "前置詞 of の後に不定詞は置けない。"
+  }
+ },
+ {
+  "id": "DO-O-013",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 2,
+  "card": "DO-07",
+  "type": "空所補充",
+  "stem": "The old hotel is proud of ( ) many famous guests over the years.",
+  "choices": [
+   "having been welcomed",
+   "had welcomed",
+   "having welcomed",
+   "to have welcomed"
+  ],
+  "answer": "having welcomed",
+  "ja": "その古いホテルは、長年にわたり多くの有名人を迎えてきたことを誇りにしている。",
+  "why": "誇りに思うのは今、迎えてきたのはそれまでのこと。完了動名詞 having welcomed。",
+  "wrong": {
+   "having been welcomed": "受け身だとホテルが「迎えられた」ことになり、guests を目的語にとれない。",
+   "to have welcomed": "前置詞 of の後に不定詞は置けない。",
+   "had welcomed": "前置詞の後に過去完了は置けない。"
+  }
+ },
+ {
+  "id": "DO-O-014",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 2,
+  "card": "DO-20",
+  "type": "空所補充",
+  "stem": "The new manager had a hard time ( ) the trust of his team.",
+  "choices": [
+   "won",
+   "winning",
+   "win",
+   "to win"
+  ],
+  "answer": "winning",
+  "ja": "新しい部長はチームの信頼を得るのに苦労した。",
+  "why": "have a hard time (in) ～ing＝～するのに苦労する。",
+  "wrong": {
+   "to win": "have a hard time の後に不定詞は使わない。",
+   "win": "time の後に原形は置けない。",
+   "won": "time の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-O-015",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 2,
+  "card": "DO-16",
+  "type": "空所補充",
+  "stem": "( ) seeing the police officer, the thief ran away.",
+  "choices": [
+   "Of",
+   "On",
+   "By",
+   "For"
+  ],
+  "answer": "On",
+  "ja": "警官を見るとすぐ、泥棒は逃げ出した。",
+  "why": "On ～ing＝～するとすぐに。",
+  "wrong": {
+   "By": "By ～ing は「～することによって」で手段を表し、ここでは意味が通らない。",
+   "For": "For ～ing を文頭に置いて「～するとすぐ」の意味にする用法はない。",
+   "Of": "Of ～ing を文頭に置く用法はない。"
+  }
+ },
+ {
+  "id": "DO-O-016",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 2,
+  "card": "DO-08",
+  "type": "空所補充",
+  "stem": "Everyone was surprised at ( ) the marathon at the age of seventy.",
+  "choices": [
+   "the old man finishes",
+   "the old man to finish",
+   "the old man finished",
+   "the old man finishing"
+  ],
+  "answer": "the old man finishing",
+  "ja": "その老人が70歳でマラソンを完走したことにだれもが驚いた。",
+  "why": "前置詞 at の後に意味上の主語＋動名詞。",
+  "wrong": {
+   "the old man finished": "前置詞の後に S＋V の節は置けない。",
+   "the old man to finish": "前置詞の後に O＋to do は置けない。",
+   "the old man finishes": "前置詞の後に S＋V の節は置けない。"
+  }
+ },
+ {
+  "id": "DO-O-017",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 2,
+  "card": "DO-10",
+  "type": "空所補充",
+  "stem": "\"Would you mind turning down the music?\" \"( ) I'll do it right away.\"",
+  "choices": [
+   "Certainly not.",
+   "I'm afraid I would.",
+   "Yes, I would.",
+   "Yes, I do."
+  ],
+  "answer": "Certainly not.",
+  "ja": "「音楽の音量を下げてもらえますか」「いいですよ。すぐにやります」",
+  "why": "すぐやると引き受けているので「いやではない」＝Certainly not.。",
+  "wrong": {
+   "Yes, I would.": "「いやだ」という答えで、すぐにやるという発言と矛盾する。",
+   "Yes, I do.": "Would you mind に対して do で答えるのは形が合わず、意味も「いやだ」になる。",
+   "I'm afraid I would.": "「悪いけどいやだ」と断る答えで、後の発言と矛盾する。"
+  }
+ },
+ {
+  "id": "DO-O-018",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 2,
+  "card": "DO-02",
+  "type": "空所補充",
+  "stem": "My grandmother had forgotten ( ) the soup already, so it became far too salty.",
+  "choices": [
+   "having salted",
+   "to salt",
+   "to have salted",
+   "having been salted"
+  ],
+  "answer": "having salted",
+  "ja": "祖母はすでにスープに塩を入れたことを忘れていたので、スープはひどくしょっぱくなった。",
+  "why": "塩を入れたのは忘れていた時点より前。2回入れたのでしょっぱくなった。forget having p.p.。",
+  "wrong": {
+   "to salt": "to salt だと「塩を入れ忘れた」になり、しょっぱくなったことと合わない。",
+   "having been salted": "受け身だと祖母が「塩を入れられた」ことになる。",
+   "to have salted": "forget の目的語に完了不定詞は使わない。"
+  }
+ },
+ {
+  "id": "DO-O-019",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 2,
+  "card": "DO-21",
+  "type": "空所補充",
+  "stem": "Far from ( ) me, the medicine made me feel worse.",
+  "choices": [
+   "helped",
+   "help",
+   "to help",
+   "helping"
+  ],
+  "answer": "helping",
+  "ja": "その薬は私の役に立つどころか、かえって気分を悪くさせた。",
+  "why": "far from ～ing＝～するどころか。from は前置詞。",
+  "wrong": {
+   "help": "前置詞の後に原形は置けない。",
+   "to help": "前置詞の後に不定詞は置けない。",
+   "helped": "前置詞の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-O-020",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 2,
+  "card": "DO-12",
+  "type": "空所補充",
+  "stem": "Regular exercise contributes to ( ) healthy.",
+  "choices": [
+   "be stayed",
+   "stayed",
+   "staying",
+   "stay"
+  ],
+  "answer": "staying",
+  "ja": "定期的な運動は健康を保つことに役立つ。",
+  "why": "contribute to ～ing＝～に貢献する。to は前置詞。",
+  "wrong": {
+   "stay": "to は前置詞なので原形は置けない。",
+   "stayed": "前置詞の後に過去形は置けない。",
+   "be stayed": "stay は受け身にならない。"
+  }
+ },
+ {
+  "id": "DO-O-021",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 3,
+  "card": "DO-20",
+  "type": "空所補充",
+  "stem": "The chef was busy ( ) vegetables when we arrived.",
+  "choices": [
+   "chopping",
+   "chop",
+   "to chop",
+   "chopped"
+  ],
+  "answer": "chopping",
+  "ja": "私たちが着いたとき、シェフは野菜を刻むのに忙しかった。",
+  "why": "be busy (in) ～ing＝～するのに忙しい。",
+  "wrong": {
+   "to chop": "be busy の後に不定詞は使わない。",
+   "chop": "busy の後に原形は置けない。",
+   "chopped": "busy の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-O-022",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 3,
+  "card": "DO-03",
+  "type": "空所補充",
+  "stem": "Kate tried her best ( ) calm during the interview, but her voice was shaking.",
+  "choices": [
+   "staying",
+   "stay",
+   "to stay",
+   "having stayed"
+  ],
+  "answer": "to stay",
+  "ja": "ケイトは面接の間落ち着いていようと全力をつくしたが、声は震えていた。",
+  "why": "tried her best と努力を表し、結果はうまくいかなかったので try to do。",
+  "wrong": {
+   "staying": "try ～ing は「試しにやってみる」で、努力したのに失敗した場面に合わない。",
+   "stay": "tried her best の後に原形は置けない。",
+   "having stayed": "try の後に完了動名詞は置かない。"
+  }
+ },
+ {
+  "id": "DO-O-023",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 3,
+  "card": "DO-06",
+  "type": "空所補充",
+  "stem": "She couldn't stand ( ) by her coworkers.",
+  "choices": [
+   "being looked down on",
+   "to look down on",
+   "looking down on",
+   "being looked down"
+  ],
+  "answer": "being looked down on",
+  "ja": "彼女は同僚に見下されることに耐えられなかった。",
+  "why": "look down on（～を見下す）の受け身の動名詞。群動詞は前置詞 on まで残す。",
+  "wrong": {
+   "being looked down": "on がないと「～を見下す」の受け身にならない。",
+   "looking down on": "能動だと彼女が「見下す」側になり、目的語もない。",
+   "to look down on": "能動の不定詞で彼女が見下す側になり、by her coworkers とも合わない。"
+  }
+ },
+ {
+  "id": "DO-O-024",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 3,
+  "card": "DO-07",
+  "type": "空所補充",
+  "stem": "He is sure of ( ) innocent.",
+  "choices": [
+   "her having",
+   "she was",
+   "she having been",
+   "her having been"
+  ],
+  "answer": "her having been",
+  "ja": "彼は彼女が無実だったと確信している。",
+  "why": "He is sure that she was innocent の言い換え。意味上の主語は所有格（her）で、時が前なので having been。",
+  "wrong": {
+   "she having been": "意味上の主語に主格 she は使えない。",
+   "her having": "having だけでは「～だった」の意味にならない。",
+   "she was": "前置詞の後に S＋V の節は置けない。"
+  }
+ },
+ {
+  "id": "DO-O-025",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 3,
+  "card": "DO-08",
+  "type": "空所補充",
+  "stem": "She was angry about ( ) her about the change of plans.",
+  "choices": [
+   "having nobody told",
+   "nobody having told",
+   "nobody told having",
+   "nobody to have told"
+  ],
+  "answer": "nobody having told",
+  "ja": "予定の変更についてだれも知らせてくれなかったことに、彼女は腹を立てた。",
+  "why": "知らせなかったのは nobody。意味上の主語＋完了動名詞の語順。",
+  "wrong": {
+   "nobody told having": "having は動名詞のかたまりの先頭に置く。",
+   "having nobody told": "意味上の主語は having の前に置く。",
+   "nobody to have told": "前置詞の後に不定詞は置けない。"
+  }
+ },
+ {
+  "id": "DO-O-026",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 3,
+  "card": "DO-17",
+  "type": "空所補充",
+  "stem": "The new law will keep people ( ) in public parks.",
+  "choices": [
+   "to smoke",
+   "from smoking",
+   "of smoking",
+   "smoking"
+  ],
+  "answer": "from smoking",
+  "ja": "新しい法律によって、人々は公園でたばこを吸えなくなるだろう。",
+  "why": "keep O from ～ing＝O に～させない。",
+  "wrong": {
+   "to smoke": "keep は O＋to do の形をとらない。",
+   "smoking": "keep O ～ing は「O に～し続けさせる」で、意味が逆になる。",
+   "of smoking": "keep と組むのは of ではなく from。"
+  }
+ },
+ {
+  "id": "DO-O-027",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 3,
+  "card": "DO-12",
+  "type": "空所補充",
+  "stem": "The runner came close to ( ) the world record.",
+  "choices": [
+   "be broken",
+   "broke",
+   "breaking",
+   "break"
+  ],
+  "answer": "breaking",
+  "ja": "そのランナーはもう少しで世界記録を破るところだった。",
+  "why": "come close to ～ing＝もう少しで～するところだ。to は前置詞。",
+  "wrong": {
+   "break": "to は前置詞なので原形は置けない。",
+   "broke": "前置詞の後に過去形は置けない。",
+   "be broken": "ランナーが破る側なので受け身は不可。"
+  }
+ },
+ {
+  "id": "DO-O-028",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 3,
+  "card": "DO-12",
+  "type": "空所補充",
+  "stem": "When it comes to ( ) decisions, she is always quick and confident.",
+  "choices": [
+   "made",
+   "be made",
+   "make",
+   "making"
+  ],
+  "answer": "making",
+  "ja": "決断を下すことになると、彼女はいつも素早く自信に満ちている。",
+  "why": "When it comes to ～ing＝～のことになると。to は前置詞。",
+  "wrong": {
+   "make": "to は前置詞なので原形は置けない。",
+   "made": "前置詞の後に過去形は置けない。",
+   "be made": "to の後に原形は不可。彼女が決断する側なので受け身でもない。"
+  }
+ },
+ {
+  "id": "DO-O-029",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 3,
+  "card": "DO-21",
+  "type": "空所補充",
+  "stem": "It is no use ( ) him; he never listens to anyone.",
+  "choices": [
+   "persuading",
+   "to persuading",
+   "persuaded",
+   "persuade"
+  ],
+  "answer": "persuading",
+  "ja": "彼を説得してもむだだ。だれの言うことも聞かないのだから。",
+  "why": "It is no use ～ing＝～してもむだだ。",
+  "wrong": {
+   "persuade": "no use の後に原形は置けない。",
+   "persuaded": "no use の後に過去形は置けない。",
+   "to persuading": "to の後に ～ing を続ける形はない。"
+  }
+ },
+ {
+  "id": "DO-O-030",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 3,
+  "card": "DO-11",
+  "type": "空所補充",
+  "stem": "He was accused of ( ) state secrets to a foreign country.",
+  "choices": [
+   "sold",
+   "sell",
+   "to sell",
+   "selling"
+  ],
+  "answer": "selling",
+  "ja": "彼は国家機密を外国に売ったとして告発された。",
+  "why": "accuse A of ～ing の受け身。前置詞 of の後は動名詞。",
+  "wrong": {
+   "sell": "前置詞の後に原形は置けない。",
+   "to sell": "前置詞の後に不定詞は置けない。",
+   "sold": "前置詞の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-O-031",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 4,
+  "card": "DO-11",
+  "type": "空所補充",
+  "stem": "She went to the library for the purpose of ( ) information about her ancestors.",
+  "choices": [
+   "gathered",
+   "to gather",
+   "gathering",
+   "gather"
+  ],
+  "answer": "gathering",
+  "ja": "彼女は先祖についての情報を集める目的で図書館へ行った。",
+  "why": "for the purpose of ～ing＝～する目的で。of の後は動名詞。",
+  "wrong": {
+   "gather": "前置詞の後に原形は置けない。",
+   "to gather": "前置詞の後に不定詞は置けない。",
+   "gathered": "前置詞の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-O-032",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 4,
+  "card": "DO-12",
+  "type": "空所補充",
+  "stem": "Many residents are opposed to ( ) a new airport near the town.",
+  "choices": [
+   "be built",
+   "built",
+   "build",
+   "building"
+  ],
+  "answer": "building",
+  "ja": "多くの住民が町の近くに新しい空港を建設することに反対している。",
+  "why": "be opposed to ～ing＝～に反対する。to は前置詞。",
+  "wrong": {
+   "build": "to は前置詞なので原形は置けない。",
+   "built": "前置詞の後に過去形は置けない。",
+   "be built": "to の後に原形は不可。a new airport を目的語にとるので能動形。"
+  }
+ },
+ {
+  "id": "DO-O-033",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 4,
+  "card": "DO-20",
+  "type": "空所補充",
+  "stem": "Many tourists have trouble ( ) their way around the old city.",
+  "choices": [
+   "find",
+   "found",
+   "to find",
+   "finding"
+  ],
+  "answer": "finding",
+  "ja": "多くの観光客が旧市街で道を見つけるのに苦労している。",
+  "why": "have trouble (in) ～ing＝～するのに苦労する。",
+  "wrong": {
+   "to find": "have trouble の後に不定詞は使わない。",
+   "find": "trouble の後に原形は置けない。",
+   "found": "trouble の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-O-034",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 4,
+  "card": "DO-03",
+  "type": "空所補充",
+  "stem": "If you can't remember the password, try ( ) the one you used for your old account.",
+  "choices": [
+   "having entered",
+   "entering",
+   "enter",
+   "to entering"
+  ],
+  "answer": "entering",
+  "ja": "パスワードが思い出せないなら、古いアカウントで使っていたものを入力してみて。",
+  "why": "入力すること自体は簡単で、うまくいくか試してみる意味なので try ～ing。",
+  "wrong": {
+   "to entering": "to の後に ～ing を続ける形はない。",
+   "enter": "try の後に原形は置けない。",
+   "having entered": "これからの行為なので完了動名詞は合わない。"
+  }
+ },
+ {
+  "id": "DO-O-035",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 4,
+  "card": "DO-17",
+  "type": "空所補充",
+  "stem": "His friends tried to talk him ( ) the dangerous plan, but he went ahead with it anyway.",
+  "choices": [
+   "out of carry out",
+   "from carrying out",
+   "out of carrying out",
+   "into carrying out"
+  ],
+  "answer": "out of carrying out",
+  "ja": "友人たちは彼を説得してその危険な計画をやめさせようとしたが、彼はそれでも実行した。",
+  "why": "but he went ahead（それでも実行した）から、友人はやめさせようとした。talk O out of ～ing。",
+  "wrong": {
+   "into carrying out": "into だと「説得して実行させる」になり、but とつながらない。",
+   "out of carry out": "前置詞 of の後に原形は置けない。",
+   "from carrying out": "talk O from の形はない。"
+  }
+ },
+ {
+  "id": "DO-O-036",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 4,
+  "card": "DO-06",
+  "type": "空所補充",
+  "stem": "The singer is tired of ( ) by photographers wherever she goes.",
+  "choices": [
+   "being followed",
+   "to be followed",
+   "following",
+   "followed"
+  ],
+  "answer": "being followed",
+  "ja": "その歌手はどこへ行ってもカメラマンに追いかけられることにうんざりしている。",
+  "why": "by photographers から歌手は「追いかけられる」側。of の後なので being p.p.。",
+  "wrong": {
+   "following": "following だと歌手が「追いかける」側になる。",
+   "to be followed": "前置詞 of の後に不定詞は置けない。",
+   "followed": "前置詞の後に過去分詞だけは置けない。"
+  }
+ },
+ {
+  "id": "DO-O-037",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 4,
+  "card": "DO-08",
+  "type": "空所補充",
+  "stem": "Would you object to ( ) the meeting room this afternoon?",
+  "choices": [
+   "our using",
+   "we use",
+   "we using",
+   "us to use"
+  ],
+  "answer": "our using",
+  "ja": "今日の午後、私たちが会議室を使うことに反対されますか。",
+  "why": "object to の to は前置詞。使うのは「私たち」なので所有格＋動名詞。",
+  "wrong": {
+   "us to use": "前置詞の後に O＋to do は置けない。",
+   "we use": "前置詞の後に S＋V の節は置けない。",
+   "we using": "意味上の主語に主格 we は使えない。"
+  }
+ },
+ {
+  "id": "DO-O-038",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 4,
+  "card": "DO-14",
+  "type": "空所補充",
+  "stem": "I couldn't help ( ) that something was wrong.",
+  "choices": [
+   "feeling",
+   "to feeling",
+   "to feel",
+   "felt"
+  ],
+  "answer": "feeling",
+  "ja": "何かがおかしいと感じずにはいられなかった。",
+  "why": "cannot help ～ing＝～せずにはいられない。",
+  "wrong": {
+   "to feel": "cannot help の後は動名詞。不定詞は使わない。",
+   "felt": "help の後に過去形は置けない。",
+   "to feeling": "to の後に ～ing を続ける形はない。"
+  }
+ },
+ {
+  "id": "DO-O-039",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 4,
+  "card": "DO-07",
+  "type": "空所補充",
+  "stem": "After ( ) twice, the boy finally passed the driving test.",
+  "choices": [
+   "have failed",
+   "having failed",
+   "had failed",
+   "to have failed"
+  ],
+  "answer": "having failed",
+  "ja": "2回落ちた後、少年はついに運転免許試験に合格した。",
+  "why": "落ちたのは合格より前。前置詞 After の後に完了動名詞。",
+  "wrong": {
+   "to have failed": "前置詞の後に不定詞は置けない。",
+   "had failed": "前置詞の後に過去完了形は置けない。",
+   "have failed": "前置詞の後に have＋過去分詞の形は置けない。"
+  }
+ },
+ {
+  "id": "DO-O-040",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 4,
+  "card": "DO-22",
+  "type": "空所補充",
+  "stem": "Bamboo has long been used to ( ) baskets in this region.",
+  "choices": [
+   "have made",
+   "make",
+   "being made",
+   "making"
+  ],
+  "answer": "make",
+  "ja": "この地域では、竹は昔からかごを作るのに使われてきた。",
+  "why": "主語が竹なので「～するのに使われる」の be used to do（use の受け身＋不定詞）。",
+  "wrong": {
+   "making": "be used to ～ing は「～に慣れている」で、竹が主語では意味が通らない。",
+   "being made": "受け身だと竹が「作られる」側になり、baskets を目的語にとれない。",
+   "have made": "使われる目的を表すので完了不定詞は合わない。"
+  }
+ },
+ {
+  "id": "DO-O-041",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 5,
+  "card": "DO-12",
+  "type": "空所補充",
+  "stem": "What do you say to ( ) our own website for the club?",
+  "choices": [
+   "have created",
+   "be creating",
+   "creating",
+   "create"
+  ],
+  "answer": "creating",
+  "ja": "部のために自分たちのウェブサイトを作るのはどう？",
+  "why": "What do you say to ～ing?＝～しませんか。to は前置詞。",
+  "wrong": {
+   "create": "to を不定詞と考えて原形を選ぶのは誤り。",
+   "have created": "これからの提案なので完了形は合わず、to の後の原形も誤り。",
+   "be creating": "to の後に be creating を置く形はない。"
+  }
+ },
+ {
+  "id": "DO-O-042",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 5,
+  "card": "DO-09",
+  "type": "空所補充",
+  "stem": "She suggested ( ) the meeting until the following week.",
+  "choices": [
+   "to postpone",
+   "postponed",
+   "postpone",
+   "postponing"
+  ],
+  "answer": "postponing",
+  "ja": "彼女は会議を翌週まで延期することを提案した。",
+  "why": "suggest は動名詞を目的語にとり、不定詞はとらない。",
+  "wrong": {
+   "to postpone": "suggest は不定詞を目的語にとらない。",
+   "postpone": "suggested の後に原形だけを続けることはできない。",
+   "postponed": "suggested の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-O-043",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 5,
+  "card": "DO-08",
+  "type": "空所補充",
+  "stem": "The teacher insisted on ( ) the essay again.",
+  "choices": [
+   "our rewrite",
+   "we should rewrite",
+   "us to rewrite",
+   "our rewriting"
+  ],
+  "answer": "our rewriting",
+  "ja": "先生は私たちが作文を書き直すよう強く求めた。",
+  "why": "insisted that we (should) rewrite の言い換え。on の後に所有格＋動名詞。",
+  "wrong": {
+   "we should rewrite": "that 節の形を前置詞 on の後には置けない。",
+   "us to rewrite": "前置詞の後に O＋to do は置けない。",
+   "our rewrite": "所有格の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "DO-O-044",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 5,
+  "card": "DO-22",
+  "type": "空所補充",
+  "stem": "Having grown up in the countryside, she was not accustomed to ( ) in crowded trains.",
+  "choices": [
+   "travel",
+   "traveling",
+   "be traveled",
+   "have traveled"
+  ],
+  "answer": "traveling",
+  "ja": "田舎で育ったので、彼女は満員電車で移動することに慣れていなかった。",
+  "why": "be accustomed to ～ing＝～に慣れている。to は前置詞。",
+  "wrong": {
+   "travel": "to は前置詞なので原形は置けない。",
+   "be traveled": "travel は受け身にならず、to の後の原形も誤り。",
+   "have traveled": "to の後に have＋過去分詞は置けない。"
+  }
+ },
+ {
+  "id": "DO-O-045",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 5,
+  "card": "DO-06",
+  "type": "空所補充",
+  "stem": "Small children usually enjoy ( ) by their grandparents.",
+  "choices": [
+   "being taken care",
+   "being taken care of",
+   "to take care of",
+   "taking care of"
+  ],
+  "answer": "being taken care of",
+  "ja": "小さな子どもはたいてい祖父母に面倒を見てもらうのが好きだ。",
+  "why": "take care of の受け身の動名詞。enjoy は動名詞をとり、群動詞は of まで残す。",
+  "wrong": {
+   "being taken care": "of がないと take care of の受け身にならない。",
+   "taking care of": "能動だと子どもが「世話をする」側になり、目的語もない。",
+   "to take care of": "enjoy は不定詞を目的語にとらない。"
+  }
+ },
+ {
+  "id": "DO-O-046",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 5,
+  "card": "DO-14",
+  "type": "空所補充",
+  "stem": "The audience could not but ( ) at his skillful performance.",
+  "choices": [
+   "to marvel",
+   "marveled",
+   "marvel",
+   "marveling"
+  ],
+  "answer": "marvel",
+  "ja": "観客は彼の見事な演技に驚嘆せずにはいられなかった。",
+  "why": "cannot but＋原形＝～せずにはいられない。",
+  "wrong": {
+   "marveling": "～ing をとるのは cannot help。but の後は原形。",
+   "to marvel": "but の後に不定詞は置かない。",
+   "marveled": "but の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-O-047",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 5,
+  "card": "DO-18",
+  "type": "空所補充",
+  "stem": "She left the house without ( ) by anyone.",
+  "choices": [
+   "being noticed",
+   "noticed",
+   "to be noticed",
+   "noticing"
+  ],
+  "answer": "being noticed",
+  "ja": "彼女はだれにも気づかれずに家を出た。",
+  "why": "without の後は動名詞。彼女は「気づかれる」側なので being p.p.。",
+  "wrong": {
+   "noticing": "noticing だと彼女が「気づく」側になる。",
+   "to be noticed": "前置詞の後に不定詞は置けない。",
+   "noticed": "前置詞の後に過去分詞だけは置けない。"
+  }
+ },
+ {
+  "id": "DO-O-048",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 5,
+  "card": "DO-05",
+  "type": "空所補充",
+  "stem": "( ) the rules carefully caused him a lot of trouble later.",
+  "choices": [
+   "Not having read",
+   "Not having been read",
+   "Having read not",
+   "Not to having read"
+  ],
+  "answer": "Not having read",
+  "ja": "規則を注意深く読んでいなかったことが、後で彼に多くの面倒を引き起こした。",
+  "why": "主語の動名詞。読まなかったのは面倒が起きる前なので完了形、否定の not は先頭に置く。",
+  "wrong": {
+   "Having read not": "not を最後に置く形はない。",
+   "Not to having read": "to の後に ～ing を続ける形はない。",
+   "Not having been read": "受け身だと rules を目的語にとれず、意味も通らない。"
+  }
+ },
+ {
+  "id": "DO-O-049",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 5,
+  "card": "DO-11",
+  "type": "空所補充",
+  "stem": "How about ( ) a break? You look tired.",
+  "choices": [
+   "took",
+   "taking",
+   "take",
+   "to take"
+  ],
+  "answer": "taking",
+  "ja": "休憩してはどう？ 疲れているみたいだよ。",
+  "why": "How about ～ing?＝～してはどうですか。about は前置詞。",
+  "wrong": {
+   "take": "前置詞の後に原形は置けない。",
+   "to take": "前置詞の後に不定詞は置けない。",
+   "took": "前置詞の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-O-050",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 5,
+  "card": "DO-21",
+  "type": "空所補充",
+  "stem": "A man of his character would be above ( ) his friends.",
+  "choices": [
+   "to betray",
+   "betrayed",
+   "betraying",
+   "betray"
+  ],
+  "answer": "betraying",
+  "ja": "彼のような人柄の人なら、友人を裏切るようなことはしないだろう。",
+  "why": "above ～ing＝～するようなことはしない。above は前置詞なので動名詞。",
+  "wrong": {
+   "betray": "前置詞の後に原形は置けない。",
+   "to betray": "前置詞の後に不定詞は置けない。",
+   "betrayed": "前置詞の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-O-051",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 6,
+  "card": "DO-22",
+  "type": "空所補充",
+  "stem": "I used to ( ) coffee, but now I can't start my day without it.",
+  "choices": [
+   "hating",
+   "hate",
+   "hated",
+   "be hating"
+  ],
+  "answer": "hate",
+  "ja": "以前はコーヒーが大嫌いだったが、今ではそれなしでは一日が始まらない。",
+  "why": "but now から「以前は～だった」の used to do。be 動詞がないので原形。",
+  "wrong": {
+   "hating": "be 動詞のない used to の後に ～ing は置けない。",
+   "be hating": "hate は進行形にしない状態動詞なので be hating の形は使わない。",
+   "hated": "used to の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-O-052",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 6,
+  "card": "DO-11",
+  "type": "空所補充",
+  "stem": "The coach praised the players for ( ) until the very end.",
+  "choices": [
+   "not give up",
+   "not to give up",
+   "giving not up",
+   "not giving up"
+  ],
+  "answer": "not giving up",
+  "ja": "コーチは最後まであきらめなかったことで選手たちをほめた。",
+  "why": "praise A for ～ing。否定の not は動名詞の直前に置く。",
+  "wrong": {
+   "giving not up": "not は動名詞の前に置く。",
+   "not to give up": "前置詞の後に不定詞は置けない。",
+   "not give up": "前置詞の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "DO-O-053",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 6,
+  "card": "DO-08",
+  "type": "空所補充",
+  "stem": "There is little possibility of the report ( ) by tomorrow.",
+  "choices": [
+   "to be completed",
+   "completed",
+   "being completed",
+   "completing"
+  ],
+  "answer": "being completed",
+  "ja": "その報告書が明日までに仕上がる見込みはほとんどない。",
+  "why": "the report が意味上の主語。報告書は「仕上げられる」側なので being p.p.。",
+  "wrong": {
+   "completing": "completing だと報告書が「仕上げる」側になる。",
+   "to be completed": "前置詞 of の後に不定詞は置けない。",
+   "completed": "名詞＋過去分詞だけでは前置詞の目的語として形が足りない。"
+  }
+ },
+ {
+  "id": "DO-O-054",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 6,
+  "card": "DO-05",
+  "type": "空所補充",
+  "stem": "( ) for the job made him rethink his career.",
+  "choices": [
+   "Not having been hired",
+   "Having been not hired",
+   "Having not hired been",
+   "Not having hired"
+  ],
+  "answer": "Not having been hired",
+  "ja": "その仕事に採用されなかったことで、彼は自分の進路を考え直した。",
+  "why": "彼は「採用される」側で、それは考え直すより前。否定の not を先頭に置いて Not having been p.p.。",
+  "wrong": {
+   "Not having hired": "能動だと彼が「採用しなかった」ことになる。",
+   "Having been not hired": "not は動名詞のかたまりの先頭に置く。途中には入れない。",
+   "Having not hired been": "語順が崩れていて文の形にならない。"
+  }
+ },
+ {
+  "id": "DO-O-055",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 6,
+  "card": "DO-07",
+  "type": "空所補充",
+  "stem": "He regrets ( ) the chance to study abroad when he was young.",
+  "choices": [
+   "having missed",
+   "to have missed",
+   "having been missed",
+   "to miss"
+  ],
+  "answer": "having missed",
+  "ja": "彼は若いころ留学の機会を逃したことを後悔している。",
+  "why": "後悔しているのは今、逃したのは若いころ。regret having p.p.。",
+  "wrong": {
+   "having been missed": "受け身だと彼が「逃される」側になる。",
+   "to have missed": "regret の目的語に完了不定詞は使わない。",
+   "to miss": "regret to do は「残念ながら～する」の意味になる。"
+  }
+ },
+ {
+  "id": "DO-O-056",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 6,
+  "card": "DO-19",
+  "type": "空所補充",
+  "stem": "The engine needs ( ) before we drive through the desert.",
+  "choices": [
+   "being checked",
+   "checked",
+   "to check",
+   "checking"
+  ],
+  "answer": "checking",
+  "ja": "砂漠を車で走る前に、エンジンを点検する必要がある。",
+  "why": "エンジンは「点検される」側。need ～ing＝need to be p.p.。",
+  "wrong": {
+   "to check": "to check だとエンジンが「点検する」側になる。",
+   "checked": "need の後に過去分詞だけを置く形は標準的でない。",
+   "being checked": "need の後は能動形の ～ing で受け身の意味を表す。being p.p. にはしない。"
+  }
+ },
+ {
+  "id": "DO-O-057",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 6,
+  "card": "DO-21",
+  "type": "空所補充",
+  "stem": "The trouble you are in is of your own ( ).",
+  "choices": [
+   "make",
+   "made",
+   "making",
+   "to make"
+  ],
+  "answer": "making",
+  "ja": "君が陥っている困難は君自身が招いたものだ。",
+  "why": "of one's own ～ing＝自分で～した。own の後は動名詞。",
+  "wrong": {
+   "make": "own の後に原形は置けない。",
+   "to make": "own の後に不定詞は置けない。",
+   "made": "own の後に過去分詞は置けない。"
+  }
+ },
+ {
+  "id": "DO-O-058",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 6,
+  "card": "DO-12",
+  "type": "空所補充",
+  "stem": "The scientist devoted the rest of her life to ( ) a cure for the disease.",
+  "choices": [
+   "find",
+   "be found",
+   "finding",
+   "found"
+  ],
+  "answer": "finding",
+  "ja": "その科学者は残りの人生を、その病気の治療法を見つけることにささげた。",
+  "why": "devote A to ～ing＝A を～にささげる。to は前置詞。",
+  "wrong": {
+   "find": "to は前置詞なので原形は置けない。",
+   "found": "前置詞の後に過去形は置けない。",
+   "be found": "科学者が見つける側なので受け身は不可。"
+  }
+ },
+ {
+  "id": "DO-O-059",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 6,
+  "card": "DO-15",
+  "type": "空所補充",
+  "stem": "She felt like ( ) when everyone ignored her.",
+  "choices": [
+   "cry",
+   "cried",
+   "to cry",
+   "crying"
+  ],
+  "answer": "crying",
+  "ja": "みんなに無視されて、彼女は泣きたい気持ちになった。",
+  "why": "feel like ～ing＝～したい気がする。like は前置詞。",
+  "wrong": {
+   "to cry": "like は前置詞なので不定詞は置けない。",
+   "cry": "like の後に原形は置けない。",
+   "cried": "like の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "DO-O-060",
+  "unit": "動名詞",
+  "level": "応用",
+  "set": 6,
+  "card": "DO-10",
+  "type": "空所補充",
+  "stem": "\"Would you mind if I borrowed your bike for an hour?\" \"( ). Take your time.\"",
+  "choices": [
+   "Yes, I do mind",
+   "Not at all",
+   "I'd rather you didn't",
+   "Yes, I would"
+  ],
+  "answer": "Not at all",
+  "ja": "「1時間自転車をお借りしてもかまいませんか」「かまいませんよ。ごゆっくり」",
+  "why": "mind は「いやがる」。Take your time と承諾しているので「いやではない」＝Not at all。",
+  "wrong": {
+   "Yes, I would": "「いやです」と断る答えで、Take your time と矛盾する。",
+   "I'd rather you didn't": "「貸さないでほしい」と断る答えで、後の発言と矛盾する。",
+   "Yes, I do mind": "「いやだ」とはっきり断る答えで、後の発言と矛盾する。"
+  }
+ }
+]

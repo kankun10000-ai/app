@@ -1,0 +1,556 @@
+[
+ {
+  "id": "KT-01",
+  "unit": "仮定法",
+  "title": "仮定法過去：今の事実と反対の仮定",
+  "level": "基礎",
+  "pattern": "If S＋過去形（be は were）, S＋would／could／might＋原形",
+  "points": [
+   "「今～なら…だろうに」と、現在の事実に反すること・ありえないことを仮定する。",
+   "if 節は過去形、主節は would／could／might＋動詞の原形。形は過去でも意味は現在。",
+   "be 動詞は主語が I や he でも were を使うのが基本。",
+   "even if＋過去形は「たとえ（今）～だとしても」。"
+  ],
+  "examples": [
+   {
+    "en": "If our town had a train station, life would be much easier.",
+    "ja": "町に駅があれば、暮らしはずっと楽なのに。"
+   },
+   {
+    "en": "If I were in your shoes, I would talk to the coach.",
+    "ja": "私があなたの立場なら、コーチに相談するだろう。"
+   }
+  ],
+  "steps": [
+   "主節が would／could＋原形なら、if 節は過去形にそろえる",
+   "if 節が過去形・were なら、主節は would／could＋原形にそろえる",
+   "時を表す語（now・today・tomorrow など）で「今・これから」の話か確かめる"
+  ],
+  "pitfalls": [
+   "主節に will や can を使ってしまう → 仮定法では would／could。",
+   "過去の話と思って had p.p. にしてしまう → 形は過去でも意味は現在。"
+  ],
+  "related": [
+   "KT-02",
+   "KT-03",
+   "KT-05"
+  ]
+ },
+ {
+  "id": "KT-02",
+  "unit": "仮定法",
+  "title": "仮定法過去完了：過去の事実と反対の仮定",
+  "level": "基礎",
+  "pattern": "If S＋had p.p., S＋would／could／might＋have p.p.",
+  "points": [
+   "「あのとき～だったら…だっただろうに」と、過去の事実に反することを仮定する。",
+   "if 節は had＋過去分詞、主節は would／could／might＋have＋過去分詞。",
+   "if 節の「持っていた」は had had、受け身は had been p.p. になる。",
+   "arrive・succeed・happen などの自動詞は受け身（have been p.p.）にしない。"
+  ],
+  "examples": [
+   {
+    "en": "If we had checked the weather, we would have taken umbrellas.",
+    "ja": "天気を調べていたら、傘を持っていっただろう。"
+   },
+   {
+    "en": "If the bus had not been late, I could have caught the flight.",
+    "ja": "バスが遅れていなければ、その便に乗れたのに。"
+   }
+  ],
+  "steps": [
+   "yesterday・last ～・then など過去の時を表す語を探す",
+   "if 節が had p.p. なら主節は would have p.p.、主節が would have p.p. なら if 節は had p.p.",
+   "文脈から肯定か否定かを決める"
+  ],
+  "pitfalls": [
+   "過去の話なのに if 節を過去形にする → 過去形は「今」の仮定。",
+   "主節を would＋原形にする → 過去の結果は would have p.p.。"
+  ],
+  "related": [
+   "KT-01",
+   "KT-03",
+   "KT-06"
+  ]
+ },
+ {
+  "id": "KT-03",
+  "unit": "仮定法",
+  "title": "混合仮定法：過去の仮定＋今の結果",
+  "level": "基礎",
+  "pattern": "If S＋had p.p.（過去）, S＋would＋原形（now）",
+  "points": [
+   "「あのとき～していたら、今ごろ…だろうに」は if 節が過去完了、主節が would＋原形。",
+   "主節に now・today・still などがあれば、主節は今の話。",
+   "逆に「（今も）～なら、あのとき…しただろうに」は if 節が過去形、主節が would have p.p.。"
+  ],
+  "examples": [
+   {
+    "en": "If I had brought my glasses, I could read the menu now.",
+    "ja": "メガネを持ってきていたら、今メニューが読めるのに。"
+   },
+   {
+    "en": "If he weren't so careless, he wouldn't have lost his wallet yesterday.",
+    "ja": "彼がそんなに不注意でなければ、昨日財布をなくさなかっただろう。"
+   }
+  ],
+  "steps": [
+   "if 節と主節それぞれに時の語がないか探す",
+   "過去のことなら had p.p.／would have p.p.、今のことなら過去形／would＋原形と、節ごとに決める"
+  ],
+  "pitfalls": [
+   "now があるのに主節を would have p.p. にする。",
+   "肯定・否定を文脈と逆にする（had と hadn't、would と wouldn't）。"
+  ],
+  "related": [
+   "KT-01",
+   "KT-02"
+  ]
+ },
+ {
+  "id": "KT-04",
+  "unit": "仮定法",
+  "title": "未来の仮定：should／were to",
+  "level": "基礎",
+  "pattern": "If S＋should＋原形, 主節（will／would／命令文）／If S＋were to＋原形, S＋would＋原形",
+  "points": [
+   "If S should＋原形は「万一～したら」。主節は will・would・命令文のどれも使える。",
+   "If S were to＋原形は「仮に～するとしたら」。実現しそうにないことにも使え、主節は would など。",
+   "空所の後ろに to があれば were、原形が直接続けば should。"
+  ],
+  "examples": [
+   {
+    "en": "If you should lose your key, call the front desk.",
+    "ja": "万一かぎをなくしたら、フロントに電話してください。"
+   },
+   {
+    "en": "If the earth were to stop turning, what would happen?",
+    "ja": "仮に地球が回るのをやめたら、どうなるだろう。"
+   }
+  ],
+  "steps": [
+   "空所の後ろが to＋原形か、原形かを見る",
+   "主節が命令文や will なら should 型、would なら should 型・were to 型の両方を考える"
+  ],
+  "pitfalls": [
+   "were の後ろに to を落とす、should の後ろに to を入れる。",
+   "If S were to の主節に will を使う。"
+  ],
+  "related": [
+   "KT-06",
+   "KT-01"
+  ]
+ },
+ {
+  "id": "KT-05",
+  "unit": "仮定法",
+  "title": "直説法の条件：実際に起こりうること",
+  "level": "基礎",
+  "pattern": "If S＋現在形, S＋will／命令文 ～",
+  "points": [
+   "実際に起こりうることを条件にするときは仮定法ではなく直説法。",
+   "条件の if 節では未来のことでも現在形を使う（If it rains tomorrow, ～）。",
+   "主節が will・命令文・現在形なら直説法、would・could なら仮定法と見分ける。"
+  ],
+  "examples": [
+   {
+    "en": "If you finish early, you can go home.",
+    "ja": "早く終わったら帰っていいよ。"
+   },
+   {
+    "en": "If the store is closed, we'll try the one near the station.",
+    "ja": "その店が閉まっていたら、駅の近くの店に行ってみよう。"
+   }
+  ],
+  "steps": [
+   "主節の助動詞（will か would か）を見る",
+   "実際にありうる話なら if 節は現在形"
+  ],
+  "pitfalls": [
+   "主節が will なのに if 節を were や過去形にする。",
+   "条件の if 節に will を入れる。"
+  ],
+  "related": [
+   "KT-01"
+  ]
+ },
+ {
+  "id": "KT-06",
+  "unit": "仮定法",
+  "title": "if の省略と倒置",
+  "level": "基礎",
+  "pattern": "Were S ～／Were S to＋原形／Had S p.p.／Should S＋原形（if を使わない）",
+  "points": [
+   "仮定法の if を省くと、were・had・should が主語の前に出る（疑問文と同じ語順）。",
+   "Were S ～＝If S were ～、Had S p.p.＝If S had p.p.、Should S 原形＝If S should 原形。",
+   "倒置した部分は文の後ろに置くこともできる（～, had I known）。",
+   "倒置したら if は使わない。If had I ～ は誤り。"
+  ],
+  "examples": [
+   {
+    "en": "Had she left five minutes earlier, she would have caught the bus.",
+    "ja": "彼女があと5分早く出ていたら、バスに間に合っただろう。"
+   },
+   {
+    "en": "Should the printer break down, please tell the office.",
+    "ja": "万一プリンターが故障したら、事務室に伝えてください。"
+   }
+  ],
+  "steps": [
+   "空所が文頭で、後ろが「主語＋～」なら倒置を考える",
+   "後ろが p.p. なら Had、形容詞・名詞・to 原形なら Were、原形なら Should",
+   "主節の形で時（今・過去・未来）を確かめる"
+  ],
+  "pitfalls": [
+   "倒置したのに if を残す。",
+   "Did・Has・Am など、仮定法で倒置しない語を選ぶ。"
+  ],
+  "related": [
+   "KT-01",
+   "KT-02",
+   "KT-04",
+   "KT-10"
+  ]
+ },
+ {
+  "id": "KT-07",
+  "unit": "仮定法",
+  "title": "I wish／If only／Would that",
+  "level": "基礎",
+  "pattern": "S wish＋過去形（今）／had p.p.（過去）／would＋原形（これから・相手への要望）",
+  "points": [
+   "I wish＋過去形（were・could）は「今～ならいいのに」。",
+   "I wish＋had p.p.／could have p.p. は「あのとき～だったらよかったのに」。",
+   "I wish S would＋原形は「～してくれたらいいのに」（相手やものへの要望・これから）。",
+   "If only ～! も同じ形で、より強い願い。wished でも時制は「wish と同じ時か、より前か」で決める。"
+  ],
+  "examples": [
+   {
+    "en": "I wish my room had a bigger window.",
+    "ja": "私の部屋にもっと大きな窓があればいいのに。"
+   },
+   {
+    "en": "If only I had saved the file before the computer crashed!",
+    "ja": "パソコンが止まる前にファイルを保存しておけばよかった！"
+   }
+  ],
+  "steps": [
+   "願っている内容が今のことか、過去のことか、これからのことかを決める",
+   "今→過去形、過去→had p.p.、これから・相手の行動→would 原形"
+  ],
+  "pitfalls": [
+   "過去の後悔なのに過去形にする。",
+   "wished だから時制をずらすと思い込む（同時なら過去形のまま）。"
+  ],
+  "related": [
+   "KT-01",
+   "KT-02",
+   "KT-16"
+  ]
+ },
+ {
+  "id": "KT-08",
+  "unit": "仮定法",
+  "title": "It's time＋過去形",
+  "level": "基礎",
+  "pattern": "It's (about／high) time S＋過去形／It's time for S to＋原形",
+  "points": [
+   "It's time S＋過去形は「もう～してもよいころだ（まだしていない）」。",
+   "about time・high time にすると「とっくに～すべきころ」と強くなる。",
+   "It's time for S to＋原形 でも同じ内容を表せる。for と過去形を混ぜない。"
+  ],
+  "examples": [
+   {
+    "en": "It's high time we fixed the leaking roof.",
+    "ja": "とっくに雨もりの屋根を直すべきころだ。"
+   },
+   {
+    "en": "It's time for the band to start the concert.",
+    "ja": "そろそろバンドがコンサートを始める時間だ。"
+   }
+  ],
+  "steps": [
+   "time の後ろが「S＋V」なら過去形",
+   "time の後ろが for なら for S to＋原形"
+  ],
+  "pitfalls": [
+   "will＋原形や現在完了を入れる。",
+   "It's time for you went のように for と過去形を混ぜる。"
+  ],
+  "related": [
+   "KT-01"
+  ]
+ },
+ {
+  "id": "KT-09",
+  "unit": "仮定法",
+  "title": "as if／as though",
+  "level": "基礎",
+  "pattern": "S＋V as if S'＋過去形（主節と同時）／had p.p.（主節より前）",
+  "points": [
+   "as if（as though）＋仮定法は「まるで～のように」。",
+   "主節と同じ時のことなら過去形（were）、主節より前のことなら had p.p.。",
+   "主節が過去（talked など）でも、同時なら過去形のまま。",
+   "as if S would＋原形（今にも～しそうに）や、実際にそうらしいときの直説法もある。"
+  ],
+  "examples": [
+   {
+    "en": "The boy ran as if a bear were chasing him.",
+    "ja": "少年はまるでクマに追いかけられているかのように走った。"
+   },
+   {
+    "en": "She smiled as though she had heard nothing.",
+    "ja": "彼女はまるで何も聞かなかったかのようにほほえんだ。"
+   }
+  ],
+  "steps": [
+   "as if の中身が主節と同じ時か、それより前かを決める",
+   "同時→過去形、前→had p.p."
+  ],
+  "pitfalls": [
+   "主節が過去だからと had p.p. にする。",
+   "as if 節に will や原形を入れる。"
+  ],
+  "related": [
+   "KT-07",
+   "KT-01",
+   "KT-02"
+  ]
+ },
+ {
+  "id": "KT-10",
+  "unit": "仮定法",
+  "title": "if it were not for／without／but for／with",
+  "level": "基礎",
+  "pattern": "If it were not for ～（今）／If it had not been for ～（過去）＝Without ～＝But for ～",
+  "points": [
+   "If it were not for ～ は「（今）～がなければ」、If it had not been for ～ は「（あのとき）～がなかったら」。",
+   "Without ～・But for ～ は両方の意味に使える。時は主節の形で決まる。",
+   "倒置すると Were it not for ～／Had it not been for ～。",
+   "With ～ は「～があれば（あったら）」。主語は it で、there ではない。"
+  ],
+  "examples": [
+   {
+    "en": "If it were not for the bridge, the village would be cut off.",
+    "ja": "その橋がなければ、村は孤立してしまうだろう。"
+   },
+   {
+    "en": "Without her quick thinking, the trip would have been a disaster.",
+    "ja": "彼女の機転がなかったら、旅行は大失敗だっただろう。"
+   }
+  ],
+  "steps": [
+   "主節が would＋原形なら were not for、would have p.p. なら had not been for",
+   "空所の前後の for の有無を確かめる"
+  ],
+  "pitfalls": [
+   "If there were not for のように there を使う。",
+   "But や With for のように for を落とす・重ねる。"
+  ],
+  "related": [
+   "KT-06",
+   "KT-11"
+  ]
+ },
+ {
+  "id": "KT-11",
+  "unit": "仮定法",
+  "title": "if 節の代わりになる語句",
+  "level": "基礎",
+  "pattern": "不定詞・分詞・主語・副詞句が「もし～なら」を表し、主節は would／could",
+  "points": [
+   "To hear him talk, ～（彼の話を聞けば）のように不定詞が条件を表す。",
+   "主語に条件がこもることがある（A true friend would ～＝本当の友なら～）。",
+   "副詞句・分詞も条件になる（Ten years ago, ～／In your place, ～／Born in ～）。",
+   "if がなくても主節の would／could で仮定法と気づく。"
+  ],
+  "examples": [
+   {
+    "en": "A careful reader would notice the mistake at once.",
+    "ja": "注意深い読み手なら、すぐにその誤りに気づくだろう。"
+   },
+   {
+    "en": "In those days, such a trip would have taken a month.",
+    "ja": "当時なら、そんな旅は1か月かかっただろう。"
+   }
+  ],
+  "steps": [
+   "if のない文で、条件になっている語句（主語・不定詞・副詞句）を探す",
+   "その条件が今のことか過去のことかで would＋原形／would have p.p. を決める"
+  ],
+  "pitfalls": [
+   "if がないので直説法（will・現在形）を選ぶ。"
+  ],
+  "related": [
+   "KT-01",
+   "KT-02",
+   "KT-10"
+  ]
+ },
+ {
+  "id": "KT-12",
+  "unit": "仮定法",
+  "title": "otherwise",
+  "level": "基礎",
+  "pattern": "事実の文; otherwise＋仮定法（would＋原形／would have p.p.）",
+  "points": [
+   "otherwise は「そうでなければ」。前の文の事実と反対のことを仮定する。",
+   "前の文が今の事実なら would＋原形、過去の事実なら would have p.p.。",
+   "前の文が肯定なら otherwise の後ろは「～しなかったら」の意味になる。"
+  ],
+  "examples": [
+   {
+    "en": "I wrote it down; otherwise I would have forgotten it.",
+    "ja": "メモしておいた。そうしなかったら忘れていただろう。"
+   },
+   {
+    "en": "He has a cold; otherwise he would be at practice.",
+    "ja": "彼はかぜをひいている。そうでなければ練習に来ているだろう。"
+   }
+  ],
+  "steps": [
+   "otherwise の前の文の時制を見る",
+   "今→would＋原形、過去→would have p.p."
+  ],
+  "pitfalls": [
+   "前の文が過去なのに would＋原形にする。"
+  ],
+  "related": [
+   "KT-01",
+   "KT-02"
+  ]
+ },
+ {
+  "id": "KT-13",
+  "unit": "仮定法",
+  "title": "仮定法の慣用表現",
+  "level": "基礎",
+  "pattern": "couldn't be better／couldn't have been better／couldn't care less／could have p.p.",
+  "points": [
+   "couldn't be＋比較級は「これ以上～にはなりえない」＝最高に～。",
+   "couldn't have been＋比較級は過去について「最高に～だった」。",
+   "couldn't care less は「まったく気にしない」。",
+   "could have p.p.／might have p.p. は「～できたのに（しなかった）」「～してくれてもよかったのに」。"
+  ],
+  "examples": [
+   {
+    "en": "The timing couldn't be better.",
+    "ja": "タイミングは最高だ。"
+   },
+   {
+    "en": "You could have asked me for help.",
+    "ja": "私に助けを求めてくれてもよかったのに。"
+   }
+  ],
+  "steps": [
+   "否定＋比較級の組み合わせなら「最高に」の意味を考える",
+   "過去のことへの不満・後悔なら could／might have p.p."
+  ],
+  "pitfalls": [
+   "better の代わりに good や best を入れる。"
+  ],
+  "related": [
+   "KT-01",
+   "KT-02"
+  ]
+ },
+ {
+  "id": "KT-14",
+  "unit": "仮定法",
+  "title": "仮定法現在：要求・提案の that 節",
+  "level": "基礎",
+  "pattern": "suggest／demand／insist／recommend／It is necessary など＋that S (should)＋原形",
+  "points": [
+   "要求・提案・主張・必要を表す語の後の that 節では、動詞は原形か should＋原形。",
+   "主語が三人称単数でも、過去の文でも原形のまま（that he go）。",
+   "受け身は be＋p.p.（that the room be cleaned）。否定は not＋原形。"
+  ],
+  "examples": [
+   {
+    "en": "The coach proposed that the team practice on Saturday.",
+    "ja": "コーチはチームが土曜に練習することを提案した。"
+   },
+   {
+    "en": "It is necessary that every visitor wear a helmet.",
+    "ja": "見学者は全員ヘルメットをかぶる必要がある。"
+   }
+  ],
+  "steps": [
+   "that の前に要求・提案・必要の語があるか確かめる",
+   "あれば that 節の動詞は原形（または should＋原形）"
+  ],
+  "pitfalls": [
+   "主語や時制に合わせて -s や過去形にする。",
+   "受け身なのに be を落とす。"
+  ],
+  "related": [
+   "KT-15"
+  ]
+ },
+ {
+  "id": "KT-15",
+  "unit": "仮定法",
+  "title": "insist／suggest の語法",
+  "level": "基礎",
+  "pattern": "insist on (所有格) ～ing／suggest ～ing／suggest that S ～（×suggest O to do）",
+  "points": [
+   "insist は that 節のほか insist on ～ing（所有格・目的格で動作する人を示す）。",
+   "insist が「（事実だと）言い張る」の意味なら that 節はふつうの時制（直説法）。",
+   "suggest は ～ing か that 節をとる。suggest O to do・suggest to do は誤り。"
+  ],
+  "examples": [
+   {
+    "en": "He insisted on carrying my bag.",
+    "ja": "彼は私のかばんを運ぶと言ってきかなかった。"
+   },
+   {
+    "en": "She suggested that we take the train.",
+    "ja": "彼女は電車で行こうと提案した。"
+   }
+  ],
+  "steps": [
+   "insist が「要求」か「事実の主張」かを文脈で決める",
+   "suggest の後ろの形（～ing・that 節）を確かめる"
+  ],
+  "pitfalls": [
+   "insist to ～ing・insist for のように前置詞を間違える。",
+   "suggest him to do とする。"
+  ],
+  "related": [
+   "KT-14"
+  ]
+ },
+ {
+  "id": "KT-16",
+  "unit": "仮定法",
+  "title": "would rather S＋過去形",
+  "level": "基礎",
+  "pattern": "S would rather S'＋過去形（今・これから）／had p.p.（過去）",
+  "points": [
+   "would rather S'＋過去形は「（相手に）～してほしい（のだが）」。",
+   "過去のことについては would rather S'＋had p.p.（～してくれたらよかったのに）。",
+   "自分のことなら would rather＋原形（than ～）。"
+  ],
+  "examples": [
+   {
+    "en": "I'd rather you didn't tell anyone yet.",
+    "ja": "まだ誰にも言わないでほしいのだが。"
+   },
+   {
+    "en": "I'd rather you had asked me first.",
+    "ja": "先に私に聞いてくれたらよかったのに。"
+   }
+  ],
+  "steps": [
+   "would rather の後ろに別の主語があるか見る",
+   "今・これからのことなら過去形、過去のことなら had p.p."
+  ],
+  "pitfalls": [
+   "will＋原形を入れる。",
+   "過去のことなのに過去形にする。"
+  ],
+  "related": [
+   "KT-07"
+  ]
+ }
+]

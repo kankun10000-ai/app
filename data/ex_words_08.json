@@ -1,0 +1,4907 @@
+{
+ "weep|v": {
+  "ja": "泣く・涙を流す",
+  "note": "過去・過去分詞 wept。weep for A「Aを嘆く」",
+  "ex": {
+   "en": "The little girl began to ( ) when she lost her balloon at the summer festival.",
+   "ans": "weep",
+   "ch": [
+    "weep",
+    "yawn",
+    "wither",
+    "yearn"
+   ],
+   "ja": "その小さな女の子は夏祭りで風船をなくして泣き出した。"
+  }
+ },
+ "wither|v": {
+  "ja": "しおれる・しぼむ",
+  "note": "比喩で「（希望などが）しぼむ」も",
+  "ex": {
+   "en": "Their hopes of winning began to ( ) as the other team scored again and again.",
+   "ans": "wither",
+   "ch": [
+    "wither",
+    "weep",
+    "yawn",
+    "worship"
+   ],
+   "ja": "相手チームが次々と得点するにつれ、彼らの勝利への望みはしぼみ始めた。"
+  }
+ },
+ "withhold|v": {
+  "ja": "保留する・差し控える",
+  "note": "withhold A from B「AをBに与えずにおく」",
+  "ex": {
+   "en": "The boss threatened to ( ) his pay until he finished the report.",
+   "ans": "withhold",
+   "ch": [
+    "withhold",
+    "worship",
+    "wrinkle",
+    "yearn"
+   ],
+   "ja": "上司は報告書を仕上げるまで給料を払わないと言って彼を脅した。"
+  }
+ },
+ "worship|v": {
+  "ja": "崇拝する",
+  "note": "名詞も同形「崇拝・礼拝」",
+  "ex": {
+   "en": "Many young fans almost ( ) the famous baseball player and copy his hairstyle.",
+   "ans": "worship",
+   "ch": [
+    "worship",
+    "withhold",
+    "weep",
+    "wither"
+   ],
+   "ja": "多くの若いファンはその有名な野球選手をほとんど崇拝していて、髪型までまねる。"
+  }
+ },
+ "wrinkle|v": {
+  "ja": "しわを寄せる",
+  "note": "wrinkle one's nose「鼻にしわを寄せる」",
+  "ex": {
+   "en": "My grandfather tends to ( ) his forehead when he reads small print.",
+   "ans": "wrinkle",
+   "ch": [
+    "wrinkle",
+    "withhold",
+    "worship",
+    "wither"
+   ],
+   "ja": "祖父は小さな字を読むとき額にしわを寄せがちだ。"
+  }
+ },
+ "yawn|v": {
+  "ja": "あくびをする",
+  "note": "名詞も同形「あくび」",
+  "ex": {
+   "en": "Several students could not stop ( ) during the long, boring lecture after lunch.",
+   "ans": "yawning",
+   "ch": [
+    "yawning",
+    "withering",
+    "worshiping",
+    "wrinkling"
+   ],
+   "ja": "昼食後の長くて退屈な講義の間、何人かの生徒はあくびが止まらなかった。"
+  }
+ },
+ "yearn|v": {
+  "ja": "切望する・あこがれる",
+  "note": "yearn for A「Aを切望する」",
+  "ex": {
+   "en": "After living abroad for ten years, she began to ( ) for the quiet streets of her hometown.",
+   "ans": "yearn",
+   "ch": [
+    "yearn",
+    "yawn",
+    "wither",
+    "withhold"
+   ],
+   "ja": "10年間海外で暮らした後、彼女は故郷の静かな通りを恋しく思うようになった。"
+  }
+ },
+ "acquisition|n": {
+  "ja": "獲得・習得・買収",
+  "note": "動 acquire「獲得する」",
+  "ex": {
+   "en": "The ( ) of a second language becomes harder as people grow older.",
+   "ans": "acquisition",
+   "ch": [
+    "acquisition",
+    "aftermath",
+    "advent",
+    "anguish"
+   ],
+   "ja": "第二言語の習得は年をとるにつれて難しくなる。"
+  }
+ },
+ "advent|n": {
+  "ja": "出現・到来",
+  "note": "the advent of A「Aの出現」",
+  "ex": {
+   "en": "The ( ) of smartphones has completely changed the way students study.",
+   "ans": "advent",
+   "ch": [
+    "advent",
+    "aftermath",
+    "anguish",
+    "apathy"
+   ],
+   "ja": "スマートフォンの出現は生徒の勉強のしかたをすっかり変えた。"
+  }
+ },
+ "aftermath|n": {
+  "ja": "余波・直後の時期",
+  "note": "in the aftermath of A「Aの直後に」",
+  "ex": {
+   "en": "Volunteers helped clean the streets in the ( ) of the powerful typhoon.",
+   "ans": "aftermath",
+   "ch": [
+    "aftermath",
+    "advent",
+    "apathy",
+    "antipathy"
+   ],
+   "ja": "強い台風の直後、ボランティアが通りの清掃を手伝った。"
+  }
+ },
+ "anguish|n": {
+  "ja": "苦悩・激しい苦痛",
+  "note": "形 anguished「苦悩に満ちた」",
+  "ex": {
+   "en": "She felt deep ( ) when her beloved dog died after fifteen years together.",
+   "ans": "anguish",
+   "ch": [
+    "anguish",
+    "arbitration",
+    "autonomy",
+    "asset"
+   ],
+   "ja": "15年一緒に過ごした愛犬が死んで、彼女は深い苦悩を味わった。"
+  }
+ },
+ "antipathy|n": {
+  "ja": "反感・嫌悪",
+  "note": "反 sympathy「共感・同情」",
+  "ex": {
+   "en": "There has long been mutual ( ) between the two rival schools.",
+   "ans": "antipathy",
+   "ch": [
+    "antipathy",
+    "asset",
+    "autonomy",
+    "advent"
+   ],
+   "ja": "その2つのライバル校の間には長年、互いに反感がある。"
+  }
+ },
+ "apathy|n": {
+  "ja": "無関心・無感動",
+  "note": "形 apathetic「無関心な」",
+  "ex": {
+   "en": "After losing three games in a row, the team played with complete ( ).",
+   "ans": "apathy",
+   "ch": [
+    "apathy",
+    "aftermath",
+    "advent",
+    "acquisition"
+   ],
+   "ja": "3連敗の後、チームはまったく気力のないまま試合をした。"
+  }
+ },
+ "arbitration|n": {
+  "ja": "仲裁・調停",
+  "note": "動 arbitrate「仲裁する」",
+  "ex": {
+   "en": "A neutral expert was asked to handle the ( ) between the player and his club over salary.",
+   "ans": "arbitration",
+   "ch": [
+    "arbitration",
+    "apathy",
+    "asset",
+    "aftermath"
+   ],
+   "ja": "中立の専門家が、年俸をめぐる選手と球団の間の仲裁を任された。"
+  }
+ },
+ "archaeologist|n": {
+  "ja": "考古学者",
+  "note": "archaeology「考古学」",
+  "ex": {
+   "en": "As part of her research on the Jomon period, the ( ) dug up pieces of ancient pottery.",
+   "ans": "archaeologist",
+   "ch": [
+    "archaeologist",
+    "diplomat",
+    "shareholder",
+    "tenant"
+   ],
+   "ja": "縄文時代の研究の一環として、その考古学者は古代の土器のかけらを掘り出した。"
+  }
+ },
+ "asset|n": {
+  "ja": "資産・強み",
+  "note": "an asset to A「Aにとって貴重な存在」",
+  "ex": {
+   "en": "Her ability to speak three languages is a great ( ) to our team.",
+   "ans": "asset",
+   "ch": [
+    "asset",
+    "advent",
+    "aftermath",
+    "aversion"
+   ],
+   "ja": "3か国語を話せる彼女の能力は私たちのチームの大きな強みだ。"
+  }
+ },
+ "autonomy|n": {
+  "ja": "自治・自律",
+  "note": "形 autonomous「自治の・自律した」",
+  "ex": {
+   "en": "The new rules give each school more ( ) to decide its own curriculum.",
+   "ans": "autonomy",
+   "ch": [
+    "autonomy",
+    "apathy",
+    "anguish",
+    "arbitration"
+   ],
+   "ja": "新しい規則は各学校に独自のカリキュラムを決める裁量をより多く与える。"
+  }
+ },
+ "aversion|n": {
+  "ja": "嫌悪・反感",
+  "note": "have an aversion to A「Aが大嫌いだ」",
+  "ex": {
+   "en": "Because of her ( ) to crowds, she always goes shopping early in the morning.",
+   "ans": "aversion",
+   "ch": [
+    "aversion",
+    "asset",
+    "advent",
+    "autonomy"
+   ],
+   "ja": "人混みが大嫌いなので、彼女はいつも朝早くに買い物に行く。"
+  }
+ },
+ "backlash|n": {
+  "ja": "反発",
+  "note": "backlash against A「Aへの反発」",
+  "ex": {
+   "en": "The decision to raise school lunch prices caused a ( ) from parents.",
+   "ans": "backlash",
+   "ch": [
+    "backlash",
+    "barometer",
+    "breakthrough",
+    "bias"
+   ],
+   "ja": "給食費値上げの決定は保護者からの反発を招いた。"
+  }
+ },
+ "barometer|n": {
+  "ja": "気圧計・指標",
+  "note": "a barometer of A「Aを示す指標」",
+  "ex": {
+   "en": "Sales of new cars are often seen as a ( ) of the country's economy.",
+   "ans": "barometer",
+   "ch": [
+    "barometer",
+    "backlash",
+    "bias",
+    "breakthrough"
+   ],
+   "ja": "新車の販売台数はしばしばその国の経済の指標とみなされる。"
+  }
+ },
+ "bias|n": {
+  "ja": "偏見・先入観",
+  "note": "bias against A。形 biased「偏った」",
+  "ex": {
+   "en": "A good reporter tries to write news stories without any political ( ).",
+   "ans": "bias",
+   "ch": [
+    "bias",
+    "barometer",
+    "cradle",
+    "condolence"
+   ],
+   "ja": "優れた記者は政治的な偏りなしにニュース記事を書こうとする。"
+  }
+ },
+ "breakthrough|n": {
+  "ja": "突破口・飛躍的進歩",
+  "note": "make a breakthrough in A",
+  "ex": {
+   "en": "Scientists made a major ( ) in the development of a new cancer treatment.",
+   "ans": "breakthrough",
+   "ch": [
+    "breakthrough",
+    "backlash",
+    "bias",
+    "barometer"
+   ],
+   "ja": "科学者たちは新しいがん治療法の開発で大きな飛躍を遂げた。"
+  }
+ },
+ "compliance|n": {
+  "ja": "順守",
+  "note": "in compliance with A「Aに従って」",
+  "ex": {
+   "en": "All factories must operate in ( ) with the new environmental regulations.",
+   "ans": "compliance",
+   "ch": [
+    "compliance",
+    "contamination",
+    "controversy",
+    "credibility"
+   ],
+   "ja": "すべての工場は新しい環境規制に従って操業しなければならない。"
+  }
+ },
+ "condolence|n": {
+  "ja": "哀悼・お悔やみ",
+  "note": "通例複数形。offer one's condolences",
+  "ex": {
+   "en": "The prime minister sent a message of ( ) to the families of the earthquake victims.",
+   "ans": "condolence",
+   "ch": [
+    "condolence",
+    "credibility",
+    "contamination",
+    "cradle"
+   ],
+   "ja": "首相は地震の犠牲者の遺族にお悔やみのメッセージを送った。"
+  }
+ },
+ "consensus|n": {
+  "ja": "合意・意見の一致",
+  "note": "reach a consensus「合意に達する」",
+  "ex": {
+   "en": "After a long discussion, the class reached a ( ) on the theme for the school festival.",
+   "ans": "consensus",
+   "ch": [
+    "consensus",
+    "cradle",
+    "creed",
+    "contamination"
+   ],
+   "ja": "長い話し合いの末、クラスは文化祭のテーマについて合意に達した。"
+  }
+ },
+ "contamination|n": {
+  "ja": "汚染",
+  "note": "動 contaminate「汚染する」",
+  "ex": {
+   "en": "The ( ) of the river by factory waste killed many fish.",
+   "ans": "contamination",
+   "ch": [
+    "contamination",
+    "consensus",
+    "credibility",
+    "compliance"
+   ],
+   "ja": "工場廃棄物による川の汚染で多くの魚が死んだ。"
+  }
+ },
+ "controversy|n": {
+  "ja": "論争",
+  "note": "形 controversial「論争を呼ぶ」",
+  "ex": {
+   "en": "The plan to cut down trees in the park caused a lot of ( ) in the town.",
+   "ans": "controversy",
+   "ch": [
+    "controversy",
+    "condolence",
+    "credibility",
+    "criterion"
+   ],
+   "ja": "公園の木を切る計画は町で大きな論争を引き起こした。"
+  }
+ },
+ "conviction|n": {
+  "ja": "確信・有罪判決",
+  "note": "動 convince / convict（有罪にする）",
+  "ex": {
+   "en": "She spoke with deep ( ) that every child deserves a good education.",
+   "ans": "conviction",
+   "ch": [
+    "conviction",
+    "contamination",
+    "compliance",
+    "countenance"
+   ],
+   "ja": "彼女はすべての子どもが良い教育を受けるべきだと強い確信を持って語った。"
+  }
+ },
+ "countenance|n": {
+  "ja": "顔つき・表情",
+  "note": "動詞で「容認する」の意味もある",
+  "ex": {
+   "en": "The old general had a stern ( ) that frightened the young soldiers.",
+   "ans": "countenance",
+   "ch": [
+    "countenance",
+    "conviction",
+    "credibility",
+    "cradle"
+   ],
+   "ja": "その老将軍は若い兵士たちを怖がらせるいかめしい顔つきをしていた。"
+  }
+ },
+ "cradle|n": {
+  "ja": "揺りかご・発祥地",
+  "note": "the cradle of A「Aの発祥地」",
+  "ex": {
+   "en": "The mother gently rocked the baby in the wooden ( ) until he fell asleep.",
+   "ans": "cradle",
+   "ch": [
+    "cradle",
+    "creed",
+    "criterion",
+    "deficit"
+   ],
+   "ja": "母親は赤ちゃんが眠るまで木の揺りかごを優しく揺らした。"
+  }
+ },
+ "credibility|n": {
+  "ja": "信頼性・信用",
+  "note": "形 credible「信頼できる」",
+  "ex": {
+   "en": "The politician lost his ( ) after he broke his promise again and again.",
+   "ans": "credibility",
+   "ch": [
+    "credibility",
+    "cradle",
+    "condolence",
+    "contamination"
+   ],
+   "ja": "その政治家は何度も約束を破って信用を失った。"
+  }
+ },
+ "creed|n": {
+  "ja": "信条・信仰",
+  "note": "同 belief, principle",
+  "ex": {
+   "en": "Honesty above everything was the ( ) my grandfather lived by all his life.",
+   "ans": "creed",
+   "ch": [
+    "creed",
+    "cradle",
+    "criterion",
+    "deficit"
+   ],
+   "ja": "何よりも正直であること、それが祖父が生涯貫いた信条だった。"
+  }
+ },
+ "criterion|n": {
+  "ja": "基準",
+  "note": "複数形は criteria",
+  "ex": {
+   "en": "Price was the most important ( ) when we chose our new refrigerator.",
+   "ans": "criterion",
+   "ch": [
+    "criterion",
+    "creed",
+    "cradle",
+    "delusion"
+   ],
+   "ja": "新しい冷蔵庫を選ぶとき、価格が最も重要な基準だった。"
+  }
+ },
+ "defect|n": {
+  "ja": "欠陥",
+  "note": "形 defective「欠陥のある」",
+  "ex": {
+   "en": "The doctor found a small ( ) in the baby's heart, but it was easy to fix.",
+   "ans": "defect",
+   "ch": [
+    "defect",
+    "deficit",
+    "delinquency",
+    "diagnosis"
+   ],
+   "ja": "医師は赤ちゃんの心臓に小さな欠陥を見つけたが、簡単に治せるものだった。"
+  }
+ },
+ "deficiency|n": {
+  "ja": "不足・欠乏・欠陥",
+  "note": "形 deficient in A「Aが不足した」",
+  "ex": {
+   "en": "The report pointed out a serious ( ) in the town's emergency plan.",
+   "ans": "deficiency",
+   "ch": [
+    "deficiency",
+    "delusion",
+    "descendant",
+    "dilemma"
+   ],
+   "ja": "報告書は町の緊急時計画に重大な不備があると指摘した。"
+  }
+ },
+ "deficit|n": {
+  "ja": "赤字・不足",
+  "note": "反 surplus「黒字」",
+  "ex": {
+   "en": "The government must reduce its budget ( ) by cutting unnecessary spending.",
+   "ans": "deficit",
+   "ch": [
+    "deficit",
+    "defect",
+    "delusion",
+    "diagnosis"
+   ],
+   "ja": "政府は不要な支出を削って財政赤字を減らさなければならない。"
+  }
+ },
+ "delinquency|n": {
+  "ja": "非行",
+  "note": "juvenile delinquency「少年非行」",
+  "ex": {
+   "en": "Experts say that boredom and loneliness can lead young people into ( ).",
+   "ans": "delinquency",
+   "ch": [
+    "delinquency",
+    "descendant",
+    "diagnosis",
+    "disparity"
+   ],
+   "ja": "専門家によると、退屈と孤独は若者を非行に走らせることがある。"
+  }
+ },
+ "delusion|n": {
+  "ja": "思い違い・妄想",
+  "note": "形 delusional。illusion「錯覚」と区別",
+  "ex": {
+   "en": "The patient suffered from the ( ) that someone was always watching him.",
+   "ans": "delusion",
+   "ch": [
+    "delusion",
+    "dilemma",
+    "diagnosis",
+    "drawback"
+   ],
+   "ja": "その患者は誰かにいつも見張られているという妄想に苦しんでいた。"
+  }
+ },
+ "descendant|n": {
+  "ja": "子孫",
+  "note": "反 ancestor「祖先」",
+  "ex": {
+   "en": "She is a direct ( ) of a famous samurai who lived in this castle town.",
+   "ans": "descendant",
+   "ch": [
+    "descendant",
+    "diagnosis",
+    "drawback",
+    "dilemma"
+   ],
+   "ja": "彼女はこの城下町に住んでいた有名な武士の直系の子孫だ。"
+  }
+ },
+ "diagnosis|n": {
+  "ja": "診断",
+  "note": "複数形 diagnoses。動 diagnose",
+  "ex": {
+   "en": "The doctor made a ( ) of flu after examining the boy's throat.",
+   "ans": "diagnosis",
+   "ch": [
+    "diagnosis",
+    "dilemma",
+    "disparity",
+    "drawback"
+   ],
+   "ja": "医師は少年ののどを診てインフルエンザと診断した。"
+  }
+ },
+ "dilemma|n": {
+  "ja": "板挟み・ジレンマ",
+  "note": "be in a dilemma「板挟みになっている」",
+  "ex": {
+   "en": "I faced a ( ): should I join my friends at the beach or study for the test?",
+   "ans": "dilemma",
+   "ch": [
+    "dilemma",
+    "diagnosis",
+    "disparity",
+    "delusion"
+   ],
+   "ja": "私は板挟みになった。友達と海に行くべきか、テスト勉強をすべきか。"
+  }
+ },
+ "disparity|n": {
+  "ja": "格差・相違",
+  "note": "同 gap, inequality",
+  "ex": {
+   "en": "There is a huge ( ) in income between the rich and the poor in that country.",
+   "ans": "disparity",
+   "ch": [
+    "disparity",
+    "drawback",
+    "dilemma",
+    "deficit"
+   ],
+   "ja": "その国では富裕層と貧困層の所得に大きな格差がある。"
+  }
+ },
+ "drawback|n": {
+  "ja": "欠点・不利な点",
+  "note": "同 disadvantage",
+  "ex": {
+   "en": "One major ( ) of electric cars is that charging takes a long time.",
+   "ans": "drawback",
+   "ch": [
+    "drawback",
+    "disparity",
+    "epoch",
+    "endeavor"
+   ],
+   "ja": "電気自動車の大きな欠点の1つは充電に時間がかかることだ。"
+  }
+ },
+ "endeavor|n": {
+  "ja": "努力・試み",
+  "note": "動詞も同形 endeavor to do「〜しようと努める」",
+  "ex": {
+   "en": "Climbing the mountain in winter was a dangerous ( ), but they succeeded.",
+   "ans": "endeavor",
+   "ch": [
+    "endeavor",
+    "epoch",
+    "erosion",
+    "ethics"
+   ],
+   "ja": "冬にその山に登るのは危険な試みだったが、彼らは成功した。"
+  }
+ },
+ "epidemic|n": {
+  "ja": "流行病・蔓延",
+  "note": "pandemic は「世界的流行」",
+  "ex": {
+   "en": "An ( ) of measles spread quickly through the village with few doctors.",
+   "ans": "epidemic",
+   "ch": [
+    "epidemic",
+    "epoch",
+    "erosion",
+    "expenditure"
+   ],
+   "ja": "医者の少ないその村ではしかの流行があっという間に広がった。"
+  }
+ },
+ "epoch|n": {
+  "ja": "時代・新時代",
+  "note": "epoch-making「画期的な」",
+  "ex": {
+   "en": "We are living in an ( ) in which almost everyone carries a computer in their pocket.",
+   "ans": "epoch",
+   "ch": [
+    "epoch",
+    "erosion",
+    "ethics",
+    "expertise"
+   ],
+   "ja": "私たちはほぼ誰もがポケットにコンピュータを持ち歩く時代に生きている。"
+  }
+ },
+ "erosion|n": {
+  "ja": "浸食",
+  "note": "動 erode。比喩で「（信頼の）低下」も",
+  "ex": {
+   "en": "Repeated lies led to a gradual ( ) of trust between the leader and the people.",
+   "ans": "erosion",
+   "ch": [
+    "erosion",
+    "epoch",
+    "expenditure",
+    "fatigue"
+   ],
+   "ja": "うそが繰り返され、指導者と国民の間の信頼は徐々にむしばまれた。"
+  }
+ },
+ "ethics|n": {
+  "ja": "倫理学・倫理",
+  "note": "形 ethical「倫理的な」",
+  "ex": {
+   "en": "The class discussed the ( ) of using animals in medical experiments.",
+   "ans": "ethics",
+   "ch": [
+    "ethics",
+    "epoch",
+    "fatigue",
+    "glacier"
+   ],
+   "ja": "クラスは医学実験に動物を使うことの倫理について話し合った。"
+  }
+ },
+ "expenditure|n": {
+  "ja": "支出",
+  "note": "expenditure on A。動 expend",
+  "ex": {
+   "en": "The town plans to increase its ( ) on public libraries next year.",
+   "ans": "expenditure",
+   "ch": [
+    "expenditure",
+    "expertise",
+    "fatigue",
+    "fraud"
+   ],
+   "ja": "町は来年、公立図書館への支出を増やす予定だ。"
+  }
+ },
+ "expertise|n": {
+  "ja": "専門知識",
+  "note": "expertise in A。発音 [èkspərtíːz]",
+  "ex": {
+   "en": "We need someone with ( ) in computer programming to fix this system.",
+   "ans": "expertise",
+   "ch": [
+    "expertise",
+    "expenditure",
+    "fraud",
+    "folly"
+   ],
+   "ja": "このシステムを直すにはプログラミングの専門知識を持つ人が必要だ。"
+  }
+ },
+ "fatigue|n": {
+  "ja": "疲労",
+  "note": "同 exhaustion",
+  "ex": {
+   "en": "After running the marathon, he felt extreme ( ) and slept for twelve hours.",
+   "ans": "fatigue",
+   "ch": [
+    "fatigue",
+    "fraud",
+    "folly",
+    "gimmick"
+   ],
+   "ja": "マラソンを走った後、彼はひどい疲労を感じて12時間眠った。"
+  }
+ },
+ "folly|n": {
+  "ja": "愚かさ・愚行",
+  "note": "It is folly to do〜「〜するのは愚かだ」",
+  "ex": {
+   "en": "It would be ( ) to go hiking in the mountains during a typhoon.",
+   "ans": "folly",
+   "ch": [
+    "folly",
+    "fraud",
+    "fatigue",
+    "glacier"
+   ],
+   "ja": "台風の最中に山へハイキングに行くのは愚かなことだろう。"
+  }
+ },
+ "fraud|n": {
+  "ja": "詐欺",
+  "note": "形 fraudulent「詐欺の」",
+  "ex": {
+   "en": "The man was arrested for credit card ( ) after using a stolen card online.",
+   "ans": "fraud",
+   "ch": [
+    "fraud",
+    "folly",
+    "gimmick",
+    "grant"
+   ],
+   "ja": "男は盗んだカードをネットで使い、クレジットカード詐欺で逮捕された。"
+  }
+ },
+ "gimmick|n": {
+  "ja": "仕掛け・小細工",
+  "note": "人目を引くための宣伝上の工夫",
+  "ex": {
+   "en": "The magician's best trick used a simple ( ): a hidden mirror inside the box.",
+   "ans": "gimmick",
+   "ch": [
+    "gimmick",
+    "glacier",
+    "grant",
+    "hazard"
+   ],
+   "ja": "その手品師の一番の手品は、箱の中に隠した鏡という単純な仕掛けを使っていた。"
+  }
+ },
+ "glacier|n": {
+  "ja": "氷河",
+  "note": "形 glacial「氷河の」",
+  "ex": {
+   "en": "Because of global warming, the ( ) in the Alps is melting faster than before.",
+   "ans": "glacier",
+   "ch": [
+    "glacier",
+    "grant",
+    "hazard",
+    "harassment"
+   ],
+   "ja": "地球温暖化のため、アルプスの氷河は以前より速く溶けている。"
+  }
+ },
+ "grant|n": {
+  "ja": "補助金・助成金",
+  "note": "動詞「与える」。take A for granted",
+  "ex": {
+   "en": "The research team received a government ( ) to study ocean plastic.",
+   "ans": "grant",
+   "ch": [
+    "grant",
+    "glacier",
+    "gimmick",
+    "hardship"
+   ],
+   "ja": "研究チームは海洋プラスチックを調べるため政府の助成金を受けた。"
+  }
+ },
+ "harassment|n": {
+  "ja": "嫌がらせ",
+  "note": "動 harass「悩ませる」",
+  "ex": {
+   "en": "Sending cruel messages to a classmate again and again is a form of ( ).",
+   "ans": "harassment",
+   "ch": [
+    "harassment",
+    "hardship",
+    "hypothesis",
+    "immunity"
+   ],
+   "ja": "同級生にひどいメッセージを何度も送るのは嫌がらせの一種だ。"
+  }
+ },
+ "hardship|n": {
+  "ja": "苦難・困窮",
+  "note": "同 adversity",
+  "ex": {
+   "en": "Students from poor families may face financial ( ) while at university.",
+   "ans": "hardship",
+   "ch": [
+    "hardship",
+    "hypothesis",
+    "immunity",
+    "implication"
+   ],
+   "ja": "貧しい家庭の学生は大学在学中に経済的な苦難に直面することがある。"
+  }
+ },
+ "hazard|n": {
+  "ja": "危険・危険要因",
+  "note": "形 hazardous「危険な」",
+  "ex": {
+   "en": "Wet floors are a ( ) in winter, so please walk carefully in the hallway.",
+   "ans": "hazard",
+   "ch": [
+    "hazard",
+    "hypothesis",
+    "incentive",
+    "insight"
+   ],
+   "ja": "冬はぬれた床が危ないので、廊下は気をつけて歩いてください。"
+  }
+ },
+ "hypothesis|n": {
+  "ja": "仮説",
+  "note": "複数形 hypotheses",
+  "ex": {
+   "en": "The students tested their ( ) that plants grow faster when they hear music.",
+   "ans": "hypothesis",
+   "ch": [
+    "hypothesis",
+    "hazard",
+    "insight",
+    "intake"
+   ],
+   "ja": "生徒たちは植物は音楽を聞くと速く育つという仮説を検証した。"
+  }
+ },
+ "immunity|n": {
+  "ja": "免疫・免除",
+  "note": "immunity to/from A。形 immune",
+  "ex": {
+   "en": "Getting vaccinated helps your body build ( ) to the virus.",
+   "ans": "immunity",
+   "ch": [
+    "immunity",
+    "implication",
+    "intake",
+    "integrity"
+   ],
+   "ja": "予防接種を受けると体がそのウイルスへの免疫をつけるのに役立つ。"
+  }
+ },
+ "implication|n": {
+  "ja": "影響・含意",
+  "note": "動 imply「ほのめかす」",
+  "ex": {
+   "en": "Rising sea levels could have serious ( ) for people living on small islands.",
+   "ans": "implications",
+   "ch": [
+    "implications",
+    "incentives",
+    "insights",
+    "hypotheses"
+   ],
+   "ja": "海面上昇は小さな島に住む人々に深刻な影響を及ぼしうる。"
+  }
+ },
+ "incentive|n": {
+  "ja": "刺激・動機・奨励金",
+  "note": "incentive to do / for A",
+  "ex": {
+   "en": "The company offers a bonus as an ( ) for workers to finish projects early.",
+   "ans": "incentive",
+   "ch": [
+    "incentive",
+    "insight",
+    "intake",
+    "integrity"
+   ],
+   "ja": "その会社は社員が早く仕事を終える動機づけとしてボーナスを出している。"
+  }
+ },
+ "insight|n": {
+  "ja": "洞察(力)・見識",
+  "note": "insight into A「Aへの洞察」",
+  "ex": {
+   "en": "Reading her diary gave me an ( ) into how hard her life had been.",
+   "ans": "insight",
+   "ch": [
+    "insight",
+    "intake",
+    "intervention",
+    "incentive"
+   ],
+   "ja": "彼女の日記を読んで、彼女の人生がいかに苦しかったかがわかった。"
+  }
+ },
+ "intake|n": {
+  "ja": "摂取・吸い込み(口)",
+  "note": "反 output",
+  "ex": {
+   "en": "Leaves blocked the air ( ) of the engine, so the car suddenly stopped.",
+   "ans": "intake",
+   "ch": [
+    "intake",
+    "insight",
+    "integrity",
+    "legacy"
+   ],
+   "ja": "葉っぱがエンジンの吸気口をふさいだので、車が突然止まった。"
+  }
+ },
+ "integrity|n": {
+  "ja": "誠実さ・完全性",
+  "note": "同 honesty",
+  "ex": {
+   "en": "Everyone trusts the judge because she is a woman of great ( ).",
+   "ans": "integrity",
+   "ch": [
+    "integrity",
+    "intake",
+    "intervention",
+    "lawsuit"
+   ],
+   "ja": "その裁判官は非常に誠実な女性なので、誰もが信頼している。"
+  }
+ },
+ "intervention|n": {
+  "ja": "介入",
+  "note": "動 intervene in A「Aに介入する」",
+  "ex": {
+   "en": "Without quick ( ) by the government, the bank might have collapsed.",
+   "ans": "intervention",
+   "ch": [
+    "intervention",
+    "integrity",
+    "intake",
+    "legacy"
+   ],
+   "ja": "政府の素早い介入がなければ、その銀行は破綻していたかもしれない。"
+  }
+ },
+ "lawsuit|n": {
+  "ja": "訴訟",
+  "note": "file a lawsuit against A「訴える」",
+  "ex": {
+   "en": "The family filed a ( ) against the hospital after the surgery went wrong.",
+   "ans": "lawsuit",
+   "ch": [
+    "lawsuit",
+    "legacy",
+    "livelihood",
+    "momentum"
+   ],
+   "ja": "手術が失敗した後、その家族は病院を相手に訴訟を起こした。"
+  }
+ },
+ "legacy|n": {
+  "ja": "遺産",
+  "note": "同 heritage",
+  "ex": {
+   "en": "The great artist left a rich ( ) of paintings to future generations.",
+   "ans": "legacy",
+   "ch": [
+    "legacy",
+    "lawsuit",
+    "livelihood",
+    "migration"
+   ],
+   "ja": "その偉大な画家は後世に豊かな絵画の遺産を残した。"
+  }
+ },
+ "legislation|n": {
+  "ja": "立法・法律",
+  "note": "不可算名詞。動 legislate",
+  "ex": {
+   "en": "The government passed new ( ) to protect endangered animals.",
+   "ans": "legislation",
+   "ch": [
+    "legislation",
+    "livelihood",
+    "malnutrition",
+    "migration"
+   ],
+   "ja": "政府は絶滅危惧種の動物を保護する新しい法律を成立させた。"
+  }
+ },
+ "livelihood|n": {
+  "ja": "生計・暮らし",
+  "note": "earn a livelihood「生計を立てる」",
+  "ex": {
+   "en": "Fishing is the main ( ) for most people living on this small island.",
+   "ans": "livelihood",
+   "ch": [
+    "livelihood",
+    "legislation",
+    "momentum",
+    "mortality"
+   ],
+   "ja": "この小さな島に住むほとんどの人にとって漁業が主な生計の手段だ。"
+  }
+ },
+ "malnutrition|n": {
+  "ja": "栄養失調",
+  "note": "mal-「悪い」+nutrition「栄養」",
+  "ex": {
+   "en": "Many children in the region suffer from ( ) because they cannot get enough food.",
+   "ans": "malnutrition",
+   "ch": [
+    "malnutrition",
+    "migration",
+    "misconception",
+    "momentum"
+   ],
+   "ja": "その地域の多くの子どもは十分な食料を得られず栄養失調に苦しんでいる。"
+  }
+ },
+ "migration|n": {
+  "ja": "移住・（動物の）移動",
+  "note": "動 migrate。形 migratory「渡りの」",
+  "ex": {
+   "en": "Every autumn, scientists study the ( ) of birds from Siberia to Japan.",
+   "ans": "migration",
+   "ch": [
+    "migration",
+    "mortality",
+    "momentum",
+    "misconception"
+   ],
+   "ja": "毎年秋、科学者たちはシベリアから日本への鳥の渡りを調べている。"
+  }
+ },
+ "misconception|n": {
+  "ja": "誤解・誤った認識",
+  "note": "同 misunderstanding",
+  "ex": {
+   "en": "It is a common ( ) that bats are blind.",
+   "ans": "misconception",
+   "ch": [
+    "misconception",
+    "momentum",
+    "migration",
+    "mortality"
+   ],
+   "ja": "コウモリは目が見えないというのはよくある誤解だ。"
+  }
+ },
+ "momentum|n": {
+  "ja": "勢い・はずみ",
+  "note": "gain/lose momentum「勢いを増す／失う」",
+  "ex": {
+   "en": "The campaign to ban plastic bags is gaining ( ) across the country.",
+   "ans": "momentum",
+   "ch": [
+    "momentum",
+    "mortality",
+    "migration",
+    "norm"
+   ],
+   "ja": "レジ袋を禁止する運動が全国で勢いを増している。"
+  }
+ },
+ "mortality|n": {
+  "ja": "死亡率・死ぬ運命",
+  "note": "infant mortality「乳児死亡率」",
+  "ex": {
+   "en": "Better medical care has greatly reduced infant ( ) in that country.",
+   "ans": "mortality",
+   "ch": [
+    "mortality",
+    "momentum",
+    "migration",
+    "norm"
+   ],
+   "ja": "医療の改善でその国の乳児死亡率は大きく下がった。"
+  }
+ },
+ "norm|n": {
+  "ja": "規範・標準",
+  "note": "形 normal。social norms「社会規範」",
+  "ex": {
+   "en": "In Japan, it is the ( ) to take off your shoes before entering a house.",
+   "ans": "norm",
+   "ch": [
+    "norm",
+    "outcome",
+    "outbreak",
+    "pandemic"
+   ],
+   "ja": "日本では家に入る前に靴を脱ぐのが普通だ。"
+  }
+ },
+ "outbreak|n": {
+  "ja": "（戦争・病気の）発生・勃発",
+  "note": "break out「勃発する」の名詞形",
+  "ex": {
+   "en": "The sudden ( ) of war forced many families to leave their homes.",
+   "ans": "outbreak",
+   "ch": [
+    "outbreak",
+    "norm",
+    "perception",
+    "plight"
+   ],
+   "ja": "突然の戦争勃発で多くの家族が家を離れざるを得なかった。"
+  }
+ },
+ "outcome|n": {
+  "ja": "結果・成果",
+  "note": "同 result",
+  "ex": {
+   "en": "Nobody could predict the ( ) of the close soccer match.",
+   "ans": "outcome",
+   "ch": [
+    "outcome",
+    "outbreak",
+    "pandemic",
+    "precaution"
+   ],
+   "ja": "その接戦のサッカーの試合の結果は誰にも予想できなかった。"
+  }
+ },
+ "pandemic|n": {
+  "ja": "世界的流行病",
+  "note": "pan-「全体」。epidemic より広範囲",
+  "ex": {
+   "en": "During the global ( ), many schools switched to online classes.",
+   "ans": "pandemic",
+   "ch": [
+    "pandemic",
+    "perception",
+    "perspective",
+    "plight"
+   ],
+   "ja": "世界的流行の間、多くの学校がオンライン授業に切り替えた。"
+  }
+ },
+ "perception|n": {
+  "ja": "知覚・認識",
+  "note": "動 perceive「知覚する」",
+  "ex": {
+   "en": "Social media can change our ( ) of what is normal.",
+   "ans": "perception",
+   "ch": [
+    "perception",
+    "plight",
+    "precedent",
+    "provision"
+   ],
+   "ja": "SNSは何が普通かという私たちの認識を変えることがある。"
+  }
+ },
+ "perspective|n": {
+  "ja": "観点・見方",
+  "note": "from A's perspective「Aの観点から」",
+  "ex": {
+   "en": "Traveling abroad gave me a new ( ) on my own culture.",
+   "ans": "perspective",
+   "ch": [
+    "perspective",
+    "precaution",
+    "precedent",
+    "prescription"
+   ],
+   "ja": "海外旅行で自分の文化について新しい見方ができた。"
+  }
+ },
+ "plight|n": {
+  "ja": "苦境・窮状",
+  "note": "同 predicament",
+  "ex": {
+   "en": "The documentary showed the ( ) of refugees living in crowded camps.",
+   "ans": "plight",
+   "ch": [
+    "plight",
+    "precedent",
+    "proponent",
+    "provision"
+   ],
+   "ja": "そのドキュメンタリーは混み合ったキャンプで暮らす難民の窮状を伝えた。"
+  }
+ },
+ "precaution|n": {
+  "ja": "予防措置・用心",
+  "note": "take precautions against A",
+  "ex": {
+   "en": "As a ( ), we keep a flashlight and water in case of an earthquake.",
+   "ans": "precaution",
+   "ch": [
+    "precaution",
+    "precedent",
+    "prescription",
+    "procedure"
+   ],
+   "ja": "用心のため、地震に備えて懐中電灯と水を置いている。"
+  }
+ },
+ "precedent|n": {
+  "ja": "先例・前例",
+  "note": "形 unprecedented「前例のない」",
+  "ex": {
+   "en": "The court's decision set a ( ) for similar cases in the future.",
+   "ans": "precedent",
+   "ch": [
+    "precedent",
+    "precaution",
+    "proponent",
+    "recipient"
+   ],
+   "ja": "その裁判所の判決は今後の同様の事件の先例となった。"
+  }
+ },
+ "prescription|n": {
+  "ja": "処方箋・処方",
+  "note": "動 prescribe「処方する」",
+  "ex": {
+   "en": "The doctor's ( ) for a long life was simple: sleep well, eat well, and walk daily.",
+   "ans": "prescription",
+   "ch": [
+    "prescription",
+    "procedure",
+    "provision",
+    "proponent"
+   ],
+   "ja": "医師の勧める長生きの処方箋は簡単だった。よく眠り、よく食べ、毎日歩くことだ。"
+  }
+ },
+ "procedure|n": {
+  "ja": "手順・手続き",
+  "note": "動 proceed「進む」",
+  "ex": {
+   "en": "The ( ) for getting a student visa takes about two months.",
+   "ans": "procedure",
+   "ch": [
+    "procedure",
+    "proponent",
+    "recipient",
+    "reputation"
+   ],
+   "ja": "学生ビザ取得の手続きには約2か月かかる。"
+  }
+ },
+ "proponent|n": {
+  "ja": "支持者・提唱者",
+  "note": "同 advocate。反 opponent",
+  "ex": {
+   "en": "She is a strong ( ) of renewable energy and gives talks at many schools.",
+   "ans": "proponent",
+   "ch": [
+    "proponent",
+    "recipient",
+    "resilience",
+    "revenue"
+   ],
+   "ja": "彼女は再生可能エネルギーの熱心な支持者で、多くの学校で講演している。"
+  }
+ },
+ "provision|n": {
+  "ja": "供給・準備・規定",
+  "note": "make provision for A「Aに備える」",
+  "ex": {
+   "en": "The hotel made special ( ) for guests who use wheelchairs.",
+   "ans": "provision",
+   "ch": [
+    "provision",
+    "recipient",
+    "resilience",
+    "revenue"
+   ],
+   "ja": "そのホテルは車いすを使う客のために特別な準備をした。"
+  }
+ },
+ "recipient|n": {
+  "ja": "受取人・受賞者",
+  "note": "動 receive",
+  "ex": {
+   "en": "The ( ) of this year's Nobel Peace Prize gave a moving speech.",
+   "ans": "recipient",
+   "ch": [
+    "recipient",
+    "reputation",
+    "revenue",
+    "sanitation"
+   ],
+   "ja": "今年のノーベル平和賞の受賞者は感動的なスピーチをした。"
+  }
+ },
+ "reputation|n": {
+  "ja": "評判",
+  "note": "have a reputation for A「Aで評判だ」",
+  "ex": {
+   "en": "This restaurant has a good ( ) for its fresh seafood.",
+   "ans": "reputation",
+   "ch": [
+    "reputation",
+    "resilience",
+    "revenue",
+    "scarcity"
+   ],
+   "ja": "このレストランは新鮮な魚介類で評判がいい。"
+  }
+ },
+ "resilience|n": {
+  "ja": "回復力・立ち直る力",
+  "note": "形 resilient",
+  "ex": {
+   "en": "The ( ) of the local people helped the town recover quickly after the flood.",
+   "ans": "resilience",
+   "ch": [
+    "resilience",
+    "revenue",
+    "scarcity",
+    "scrutiny"
+   ],
+   "ja": "地元の人々の立ち直る力のおかげで町は洪水後すぐに復興した。"
+  }
+ },
+ "revenue|n": {
+  "ja": "歳入・収入",
+  "note": "tax revenue「税収」",
+  "ex": {
+   "en": "The museum's ( ) from ticket sales increased after the new exhibition opened.",
+   "ans": "revenue",
+   "ch": [
+    "revenue",
+    "scarcity",
+    "sanitation",
+    "stance"
+   ],
+   "ja": "新しい展示が始まってから博物館の入場券収入は増えた。"
+  }
+ },
+ "sanitation|n": {
+  "ja": "公衆衛生・衛生設備",
+  "note": "形 sanitary「衛生的な」",
+  "ex": {
+   "en": "Poor ( ) in the refugee camp led to the spread of disease.",
+   "ans": "sanitation",
+   "ch": [
+    "sanitation",
+    "scrutiny",
+    "setback",
+    "stance"
+   ],
+   "ja": "難民キャンプの劣悪な衛生状態が病気の流行につながった。"
+  }
+ },
+ "scarcity|n": {
+  "ja": "不足・欠乏",
+  "note": "形 scarce「乏しい」",
+  "ex": {
+   "en": "The ( ) of water in the desert makes farming very difficult.",
+   "ans": "scarcity",
+   "ch": [
+    "scarcity",
+    "scrutiny",
+    "stance",
+    "stigma"
+   ],
+   "ja": "砂漠では水が乏しいので農業がとても難しい。"
+  }
+ },
+ "scrutiny|n": {
+  "ja": "精査・綿密な調査",
+  "note": "under scrutiny。動 scrutinize",
+  "ex": {
+   "en": "The new medicine is under close ( ) by health experts.",
+   "ans": "scrutiny",
+   "ch": [
+    "scrutiny",
+    "scarcity",
+    "setback",
+    "stigma"
+   ],
+   "ja": "その新薬は保健の専門家によって綿密に調べられている。"
+  }
+ },
+ "setback|n": {
+  "ja": "挫折・後退",
+  "note": "suffer a setback「つまずく」",
+  "ex": {
+   "en": "Losing our best player to injury was a big ( ) for the team.",
+   "ans": "setback",
+   "ch": [
+    "setback",
+    "stance",
+    "stigma",
+    "subsidy"
+   ],
+   "ja": "最高の選手がけがで抜けたのはチームにとって大きな痛手だった。"
+  }
+ },
+ "stance|n": {
+  "ja": "立場・姿勢",
+  "note": "take a stance on A「Aに対し立場をとる」",
+  "ex": {
+   "en": "The mayor has taken a firm ( ) against building a casino.",
+   "ans": "stance",
+   "ch": [
+    "stance",
+    "stigma",
+    "subsidy",
+    "surveillance"
+   ],
+   "ja": "市長はカジノ建設に断固反対の立場をとっている。"
+  }
+ },
+ "stigma|n": {
+  "ja": "汚名・偏見",
+  "note": "動 stigmatize「汚名を着せる」",
+  "ex": {
+   "en": "There is still a ( ) attached to mental illness in many societies.",
+   "ans": "stigma",
+   "ch": [
+    "stigma",
+    "stance",
+    "subsidy",
+    "tariff"
+   ],
+   "ja": "多くの社会でいまだに心の病には偏見がつきまとっている。"
+  }
+ },
+ "subsidy|n": {
+  "ja": "補助金",
+  "note": "動 subsidize「助成する」",
+  "ex": {
+   "en": "Farmers in this area receive a ( ) from the government to grow rice.",
+   "ans": "subsidy",
+   "ch": [
+    "subsidy",
+    "stigma",
+    "tariff",
+    "trait"
+   ],
+   "ja": "この地域の農家は米を作るために政府から補助金を受けている。"
+  }
+ },
+ "supplement|n": {
+  "ja": "補足・栄養補助食品",
+  "note": "動詞も同形。形 supplementary",
+  "ex": {
+   "en": "She takes a vitamin ( ) every morning because she rarely eats fruit.",
+   "ans": "supplement",
+   "ch": [
+    "supplement",
+    "surveillance",
+    "tariff",
+    "trait"
+   ],
+   "ja": "彼女は果物をめったに食べないので毎朝ビタミン剤を飲んでいる。"
+  }
+ },
+ "surveillance|n": {
+  "ja": "監視",
+  "note": "under surveillance「監視されて」",
+  "ex": {
+   "en": "Dozens of security cameras keep the station under constant ( ).",
+   "ans": "surveillance",
+   "ch": [
+    "surveillance",
+    "sustainability",
+    "tariff",
+    "turmoil"
+   ],
+   "ja": "何十台もの防犯カメラがその駅を常に監視している。"
+  }
+ },
+ "sustainability|n": {
+  "ja": "持続可能性",
+  "note": "形 sustainable「持続可能な」",
+  "ex": {
+   "en": "The company is trying to improve the ( ) of its products by using recycled materials.",
+   "ans": "sustainability",
+   "ch": [
+    "sustainability",
+    "surveillance",
+    "turmoil",
+    "venue"
+   ],
+   "ja": "その会社は再生素材を使って製品の持続可能性を高めようとしている。"
+  }
+ },
+ "tariff|n": {
+  "ja": "関税",
+  "note": "tariff on A「Aにかかる関税」",
+  "ex": {
+   "en": "The government placed a high ( ) on imported beef.",
+   "ans": "tariff",
+   "ch": [
+    "tariff",
+    "trait",
+    "trigger",
+    "turmoil"
+   ],
+   "ja": "政府は輸入牛肉に高い関税をかけた。"
+  }
+ },
+ "trait|n": {
+  "ja": "特徴・特性",
+  "note": "同 characteristic",
+  "ex": {
+   "en": "Red hair is a genetic ( ) that is passed down in some families.",
+   "ans": "trait",
+   "ch": [
+    "trait",
+    "tariff",
+    "trigger",
+    "venue"
+   ],
+   "ja": "赤毛は一部の家系で受け継がれる遺伝的特徴だ。"
+  }
+ },
+ "trigger|n": {
+  "ja": "引き金・きっかけ",
+  "note": "動詞も同形「引き起こす」",
+  "ex": {
+   "en": "For some people, stress can be a ( ) for terrible headaches.",
+   "ans": "trigger",
+   "ch": [
+    "trigger",
+    "trait",
+    "tariff",
+    "venue"
+   ],
+   "ja": "人によってはストレスがひどい頭痛の引き金になることがある。"
+  }
+ },
+ "turmoil|n": {
+  "ja": "混乱・騒動",
+  "note": "in turmoil「混乱して」",
+  "ex": {
+   "en": "The country was in ( ) after the sudden death of its leader.",
+   "ans": "turmoil",
+   "ch": [
+    "turmoil",
+    "venue",
+    "abundance",
+    "allowance"
+   ],
+   "ja": "指導者の突然の死の後、その国は混乱に陥った。"
+  }
+ },
+ "venue|n": {
+  "ja": "開催地・会場",
+  "note": "イベントや試合が行われる場所",
+  "ex": {
+   "en": "The ( ) for the concert was changed to a larger stadium because so many tickets sold.",
+   "ans": "venue",
+   "ch": [
+    "venue",
+    "turmoil",
+    "tariff",
+    "trait"
+   ],
+   "ja": "チケットがたくさん売れたので、コンサート会場はより大きなスタジアムに変更された。"
+  }
+ },
+ "abundance|n": {
+  "ja": "豊富・多量",
+  "note": "in abundance。形 abundant",
+  "ex": {
+   "en": "This forest has an ( ) of wild mushrooms in autumn.",
+   "ans": "abundance",
+   "ch": [
+    "abundance",
+    "allegation",
+    "amendment",
+    "anarchy"
+   ],
+   "ja": "この森には秋になると野生のキノコがたくさんある。"
+  }
+ },
+ "accountability|n": {
+  "ja": "説明責任",
+  "note": "形 accountable for A「Aに責任がある」",
+  "ex": {
+   "en": "Citizens demanded more ( ) from politicians who spend public money.",
+   "ans": "accountability",
+   "ch": [
+    "accountability",
+    "abundance",
+    "anarchy",
+    "ambivalence"
+   ],
+   "ja": "市民は公金を使う政治家にもっと説明責任を求めた。"
+  }
+ },
+ "adolescent|n": {
+  "ja": "青年・10代の若者",
+  "note": "adolescence「思春期」",
+  "ex": {
+   "en": "Many ( ) worry about their appearance and what their friends think of them.",
+   "ans": "adolescents",
+   "ch": [
+    "adolescents",
+    "allegations",
+    "amendments",
+    "anecdotes"
+   ],
+   "ja": "多くの10代の若者は自分の外見や友達にどう思われているかを気にする。"
+  }
+ },
+ "allegation|n": {
+  "ja": "申し立て・疑惑",
+  "note": "動 allege「（証拠なしに）主張する」",
+  "ex": {
+   "en": "The singer denied the ( ) that she had copied another artist's song.",
+   "ans": "allegation",
+   "ch": [
+    "allegation",
+    "allocation",
+    "allowance",
+    "anomaly"
+   ],
+   "ja": "その歌手は他の歌手の曲を盗作したという疑惑を否定した。"
+  }
+ },
+ "allocation|n": {
+  "ja": "配分・割り当て",
+  "note": "動 allocate「割り当てる」",
+  "ex": {
+   "en": "The ( ) of the budget among the clubs caused arguments at the student council meeting.",
+   "ans": "allocation",
+   "ch": [
+    "allocation",
+    "allowance",
+    "allegation",
+    "anecdote"
+   ],
+   "ja": "部活動への予算配分が生徒会の会議で議論を呼んだ。"
+  }
+ },
+ "allowance|n": {
+  "ja": "手当・小遣い",
+  "note": "make allowances for A「Aを考慮する」",
+  "ex": {
+   "en": "My parents give me a monthly ( ) of 3,000 yen.",
+   "ans": "allowance",
+   "ch": [
+    "allowance",
+    "allegation",
+    "ambivalence",
+    "amendment"
+   ],
+   "ja": "両親は毎月3,000円の小遣いをくれる。"
+  }
+ },
+ "ambivalence|n": {
+  "ja": "相反する感情",
+  "note": "形 ambivalent「どっちつかずの」",
+  "ex": {
+   "en": "She felt some ( ) about moving to Tokyo; she was excited but also sad.",
+   "ans": "ambivalence",
+   "ch": [
+    "ambivalence",
+    "anarchy",
+    "anomaly",
+    "archive"
+   ],
+   "ja": "彼女は東京への引っ越しに複雑な気持ちだった。わくわくする一方で悲しくもあった。"
+  }
+ },
+ "amendment|n": {
+  "ja": "修正(案)・改正",
+  "note": "動 amend「修正する」",
+  "ex": {
+   "en": "The committee proposed an ( ) to the school rules about phones.",
+   "ans": "amendment",
+   "ch": [
+    "amendment",
+    "anecdote",
+    "anomaly",
+    "archive"
+   ],
+   "ja": "委員会は携帯電話に関する校則の修正案を提出した。"
+  }
+ },
+ "anarchy|n": {
+  "ja": "無政府状態・無秩序",
+  "note": "anarchist「無政府主義者」",
+  "ex": {
+   "en": "Without any rules or teachers, the classroom quickly turned into complete ( ).",
+   "ans": "anarchy",
+   "ch": [
+    "anarchy",
+    "anecdote",
+    "archive",
+    "assent"
+   ],
+   "ja": "規則も先生もなくなり、教室はたちまち完全な無秩序状態になった。"
+  }
+ },
+ "anecdote|n": {
+  "ja": "逸話・小話",
+  "note": "形 anecdotal「逸話的な」",
+  "ex": {
+   "en": "The teacher told a funny ( ) about her first trip to London.",
+   "ans": "anecdote",
+   "ch": [
+    "anecdote",
+    "anomaly",
+    "archive",
+    "asylum"
+   ],
+   "ja": "先生は初めてのロンドン旅行についての面白い話をした。"
+  }
+ },
+ "anomaly|n": {
+  "ja": "異常・例外",
+  "note": "形 anomalous「変則的な」",
+  "ex": {
+   "en": "The scientists noticed an ( ) in the data that no one could explain.",
+   "ans": "anomaly",
+   "ch": [
+    "anomaly",
+    "archive",
+    "asylum",
+    "attorney"
+   ],
+   "ja": "科学者たちはデータの中に誰も説明できない異常に気づいた。"
+  }
+ },
+ "archive|n": {
+  "ja": "公文書・記録保管所",
+  "note": "複数形 archives で使うことが多い",
+  "ex": {
+   "en": "The city ( ) contains maps of the town drawn more than 300 years ago.",
+   "ans": "archive",
+   "ch": [
+    "archive",
+    "asylum",
+    "auction",
+    "attorney"
+   ],
+   "ja": "市の記録保管所には300年以上前に描かれた町の地図がある。"
+  }
+ },
+ "aristocracy|n": {
+  "ja": "貴族階級",
+  "note": "aristocrat「貴族」",
+  "ex": {
+   "en": "In the past, only members of the ( ) could own land in that country.",
+   "ans": "aristocracy",
+   "ch": [
+    "aristocracy",
+    "ballot",
+    "bankruptcy",
+    "benchmark"
+   ],
+   "ja": "かつてその国では貴族階級の人々しか土地を所有できなかった。"
+  }
+ },
+ "assent|n": {
+  "ja": "同意・賛成",
+  "note": "assent to A。反 dissent",
+  "ex": {
+   "en": "With a nod of ( ), my father finally let me go on the trip alone.",
+   "ans": "assent",
+   "ch": [
+    "assent",
+    "asylum",
+    "auction",
+    "ballot"
+   ],
+   "ja": "父はついに同意してうなずき、私が一人で旅行に行くのを許してくれた。"
+  }
+ },
+ "asylum|n": {
+  "ja": "亡命・保護",
+  "note": "political asylum「政治亡命」",
+  "ex": {
+   "en": "The journalist fled his country and asked for political ( ) in Germany.",
+   "ans": "asylum",
+   "ch": [
+    "asylum",
+    "assent",
+    "auction",
+    "ballot"
+   ],
+   "ja": "その記者は祖国を逃れ、ドイツに政治亡命を求めた。"
+  }
+ },
+ "attorney|n": {
+  "ja": "弁護士・代理人",
+  "note": "同 lawyer",
+  "ex": {
+   "en": "The man hired an ( ) to defend him in court.",
+   "ans": "attorney",
+   "ch": [
+    "attorney",
+    "auction",
+    "archive",
+    "asylum"
+   ],
+   "ja": "その男は法廷で自分を弁護してもらうため弁護士を雇った。"
+  }
+ },
+ "auction|n": {
+  "ja": "競売・オークション",
+  "note": "動詞も同形。sell A at auction",
+  "ex": {
+   "en": "The old guitar was sold at ( ) for over one million yen.",
+   "ans": "auction",
+   "ch": [
+    "auction",
+    "ballot",
+    "bliss",
+    "bough"
+   ],
+   "ja": "その古いギターは競売で100万円以上で売れた。"
+  }
+ },
+ "ballot|n": {
+  "ja": "投票(用紙)",
+  "note": "secret ballot「無記名投票」",
+  "ex": {
+   "en": "Voters marked their ( ) and put them in the box.",
+   "ans": "ballots",
+   "ch": [
+    "ballots",
+    "boughs",
+    "bureaus",
+    "benchmarks"
+   ],
+   "ja": "有権者は投票用紙に記入して箱に入れた。"
+  }
+ },
+ "bankruptcy|n": {
+  "ja": "破産・倒産",
+  "note": "go bankrupt「破産する」",
+  "ex": {
+   "en": "The small bookstore went into ( ) after sales fell for years.",
+   "ans": "bankruptcy",
+   "ch": [
+    "bankruptcy",
+    "bureaucracy",
+    "bliss",
+    "bulk"
+   ],
+   "ja": "その小さな書店は何年も売上が落ちた末に倒産した。"
+  }
+ },
+ "benchmark|n": {
+  "ja": "基準・指標",
+  "note": "同 standard, criterion",
+  "ex": {
+   "en": "Her record time became the ( ) for all future runners in the school.",
+   "ans": "benchmark",
+   "ch": [
+    "benchmark",
+    "bough",
+    "bureau",
+    "byproduct"
+   ],
+   "ja": "彼女の記録はその学校の後のすべての走者にとっての基準となった。"
+  }
+ },
+ "bliss|n": {
+  "ja": "無上の喜び・至福",
+  "note": "形 blissful「至福の」",
+  "ex": {
+   "en": "Lying on the warm beach with a good book was pure ( ).",
+   "ans": "bliss",
+   "ch": [
+    "bliss",
+    "bulk",
+    "bough",
+    "bureau"
+   ],
+   "ja": "良い本を持って暖かい砂浜に寝そべるのはこの上ない幸せだった。"
+  }
+ },
+ "bough|n": {
+  "ja": "大枝",
+  "note": "発音 [báu]。branch より太い枝",
+  "ex": {
+   "en": "A bird built its nest on a high ( ) of the old oak tree.",
+   "ans": "bough",
+   "ch": [
+    "bough",
+    "bureau",
+    "bulk",
+    "bliss"
+   ],
+   "ja": "1羽の鳥が古い樫の木の高い大枝に巣を作った。"
+  }
+ },
+ "bulk|n": {
+  "ja": "大きさ・大部分",
+  "note": "the bulk of A「Aの大部分」",
+  "ex": {
+   "en": "The ( ) of the students in our school come by bicycle.",
+   "ans": "bulk",
+   "ch": [
+    "bulk",
+    "bough",
+    "bliss",
+    "bureau"
+   ],
+   "ja": "うちの学校の生徒の大部分は自転車で通っている。"
+  }
+ },
+ "bureau|n": {
+  "ja": "局・事務所",
+  "note": "複数形 bureaus / bureaux",
+  "ex": {
+   "en": "My aunt works for the weather ( ), where she studies typhoons.",
+   "ans": "bureau",
+   "ch": [
+    "bureau",
+    "bulk",
+    "bough",
+    "byproduct"
+   ],
+   "ja": "おばは気象局で働き、台風を研究している。"
+  }
+ },
+ "bureaucracy|n": {
+  "ja": "官僚制・お役所仕事",
+  "note": "bureaucrat「官僚」",
+  "ex": {
+   "en": "Too much ( ) can slow down the process of getting a passport.",
+   "ans": "bureaucracy",
+   "ch": [
+    "bureaucracy",
+    "aristocracy",
+    "caricature",
+    "casualty"
+   ],
+   "ja": "お役所仕事が多すぎるとパスポート取得の手続きが遅くなりうる。"
+  }
+ },
+ "byproduct|n": {
+  "ja": "副産物",
+  "note": "「付随して生じる結果」の意も",
+  "ex": {
+   "en": "Heat is a ( ) of the chemical reaction in this experiment.",
+   "ans": "byproduct",
+   "ch": [
+    "byproduct",
+    "caricature",
+    "casualty",
+    "catastrophe"
+   ],
+   "ja": "熱はこの実験の化学反応の副産物だ。"
+  }
+ },
+ "capitalism|n": {
+  "ja": "資本主義",
+  "note": "反 socialism「社会主義」",
+  "ex": {
+   "en": "Under ( ), companies compete freely to sell their goods.",
+   "ans": "capitalism",
+   "ch": [
+    "capitalism",
+    "caricature",
+    "ceasefire",
+    "chaos"
+   ],
+   "ja": "資本主義のもとでは企業が自由に競争して商品を売る。"
+  }
+ },
+ "caricature|n": {
+  "ja": "風刺画・戯画",
+  "note": "特徴を誇張した似顔絵",
+  "ex": {
+   "en": "The newspaper printed a ( ) of the prime minister with a huge nose.",
+   "ans": "caricature",
+   "ch": [
+    "caricature",
+    "casualty",
+    "catastrophe",
+    "ceasefire"
+   ],
+   "ja": "その新聞は大きな鼻をした首相の風刺画を載せた。"
+  }
+ },
+ "casualty|n": {
+  "ja": "死傷者",
+  "note": "通例複数形 casualties",
+  "ex": {
+   "en": "The earthquake caused heavy ( ) in the mountain villages.",
+   "ans": "casualties",
+   "ch": [
+    "casualties",
+    "ceasefires",
+    "coalitions",
+    "commodities"
+   ],
+   "ja": "その地震で山間の村々に多数の死傷者が出た。"
+  }
+ },
+ "catastrophe|n": {
+  "ja": "大災害・大惨事",
+  "note": "形 catastrophic",
+  "ex": {
+   "en": "Experts warn that rising temperatures could lead to an environmental ( ).",
+   "ans": "catastrophe",
+   "ch": [
+    "catastrophe",
+    "ceasefire",
+    "circulation",
+    "coalition"
+   ],
+   "ja": "専門家は気温の上昇が環境の大惨事につながりうると警告している。"
+  }
+ },
+ "ceasefire|n": {
+  "ja": "停戦",
+  "note": "cease「やめる」+fire「射撃」",
+  "ex": {
+   "en": "The two sides agreed to a ( ) so that food could reach the people.",
+   "ans": "ceasefire",
+   "ch": [
+    "ceasefire",
+    "caricature",
+    "cognition",
+    "coincidence"
+   ],
+   "ja": "食料が人々に届くよう、双方は停戦に合意した。"
+  }
+ },
+ "chaos|n": {
+  "ja": "大混乱・無秩序",
+  "note": "発音 [kéiɑs]。形 chaotic",
+  "ex": {
+   "en": "When the fire alarm rang, the crowded hall was thrown into ( ).",
+   "ans": "chaos",
+   "ch": [
+    "chaos",
+    "cognition",
+    "commerce",
+    "conceit"
+   ],
+   "ja": "火災報知器が鳴ると、混み合ったホールは大混乱に陥った。"
+  }
+ },
+ "circulation|n": {
+  "ja": "循環・発行部数",
+  "note": "動 circulate「循環する」",
+  "ex": {
+   "en": "Regular exercise improves blood ( ) and keeps you healthy.",
+   "ans": "circulation",
+   "ch": [
+    "circulation",
+    "coalition",
+    "cognition",
+    "commerce"
+   ],
+   "ja": "定期的な運動は血液の循環を良くし、健康を保つ。"
+  }
+ },
+ "coalition|n": {
+  "ja": "連立・連合",
+  "note": "coalition government「連立政権」",
+  "ex": {
+   "en": "Three parties formed a ( ) to run the government.",
+   "ans": "coalition",
+   "ch": [
+    "coalition",
+    "cognition",
+    "coincidence",
+    "commodity"
+   ],
+   "ja": "3つの政党が政権を担うために連立を組んだ。"
+  }
+ },
+ "cognition|n": {
+  "ja": "認知",
+  "note": "形 cognitive「認知の」",
+  "ex": {
+   "en": "Lack of sleep can affect ( ), making it hard to remember things.",
+   "ans": "cognition",
+   "ch": [
+    "cognition",
+    "coalition",
+    "commerce",
+    "compassion"
+   ],
+   "ja": "睡眠不足は認知に影響し、物事を覚えにくくすることがある。"
+  }
+ },
+ "coincidence|n": {
+  "ja": "偶然の一致",
+  "note": "by coincidence「偶然に」",
+  "ex": {
+   "en": "By pure ( ), my best friend and I were born on the same day.",
+   "ans": "coincidence",
+   "ch": [
+    "coincidence",
+    "commerce",
+    "commodity",
+    "conceit"
+   ],
+   "ja": "まったくの偶然で、親友と私は同じ日に生まれた。"
+  }
+ },
+ "commerce|n": {
+  "ja": "商業・通商",
+  "note": "形 commercial「商業の」",
+  "ex": {
+   "en": "The city grew rich as a center of ( ) between Asia and Europe.",
+   "ans": "commerce",
+   "ch": [
+    "commerce",
+    "compassion",
+    "conceit",
+    "conscience"
+   ],
+   "ja": "その都市はアジアとヨーロッパの間の交易の中心として栄えた。"
+  }
+ },
+ "commodity|n": {
+  "ja": "商品・産物",
+  "note": "同 goods。原材料・農産物を指すことが多い",
+  "ex": {
+   "en": "Coffee is one of the most traded ( ) in the world.",
+   "ans": "commodities",
+   "ch": [
+    "commodities",
+    "coincidences",
+    "consolations",
+    "constitutions"
+   ],
+   "ja": "コーヒーは世界で最も取引されている商品の1つだ。"
+  }
+ },
+ "compassion|n": {
+  "ja": "同情・思いやり",
+  "note": "形 compassionate「思いやりのある」",
+  "ex": {
+   "en": "The nurse treated every patient with kindness and ( ).",
+   "ans": "compassion",
+   "ch": [
+    "compassion",
+    "conceit",
+    "contempt",
+    "congestion"
+   ],
+   "ja": "その看護師はどの患者にも優しさと思いやりをもって接した。"
+  }
+ },
+ "conceit|n": {
+  "ja": "うぬぼれ",
+  "note": "形 conceited「うぬぼれた」",
+  "ex": {
+   "en": "His ( ) made him unpopular; he always talked about how smart he was.",
+   "ans": "conceit",
+   "ch": [
+    "conceit",
+    "compassion",
+    "consolation",
+    "congestion"
+   ],
+   "ja": "彼はうぬぼれのせいで嫌われていた。いつも自分の頭の良さを話していたのだ。"
+  }
+ },
+ "congestion|n": {
+  "ja": "混雑・渋滞・充血",
+  "note": "形 congested「混雑した」",
+  "ex": {
+   "en": "Nasal ( ) made it hard for me to breathe when I had a cold.",
+   "ans": "congestion",
+   "ch": [
+    "congestion",
+    "conscience",
+    "consolation",
+    "contempt"
+   ],
+   "ja": "かぜをひいたとき、鼻づまりで息がしにくかった。"
+  }
+ },
+ "conscience|n": {
+  "ja": "良心",
+  "note": "発音 [kɑ́nʃəns]。形 conscientious",
+  "ex": {
+   "en": "He felt a pang of ( ) after lying to his best friend.",
+   "ans": "conscience",
+   "ch": [
+    "conscience",
+    "congestion",
+    "constitution",
+    "contingency"
+   ],
+   "ja": "親友にうそをついた後、彼は良心がちくりと痛んだ。"
+  }
+ },
+ "consolation|n": {
+  "ja": "慰め",
+  "note": "動 console「慰める」",
+  "ex": {
+   "en": "Winning the last game was a small ( ) for the team after a bad season.",
+   "ans": "consolation",
+   "ch": [
+    "consolation",
+    "constitution",
+    "contingency",
+    "convergence"
+   ],
+   "ja": "不調のシーズンの後、最終戦に勝ったことはチームにとってささやかな慰めだった。"
+  }
+ },
+ "constitution|n": {
+  "ja": "憲法・体質",
+  "note": "「構成・体格」の意も",
+  "ex": {
+   "en": "The ( ) of Japan came into effect in 1947.",
+   "ans": "constitution",
+   "ch": [
+    "constitution",
+    "consolation",
+    "convergence",
+    "correlation"
+   ],
+   "ja": "日本国憲法は1947年に施行された。"
+  }
+ },
+ "contempt|n": {
+  "ja": "軽蔑",
+  "note": "形 contemptuous「軽蔑的な」",
+  "ex": {
+   "en": "The rude customer looked at the young waiter with ( ).",
+   "ans": "contempt",
+   "ch": [
+    "contempt",
+    "contingency",
+    "counsel",
+    "convergence"
+   ],
+   "ja": "その失礼な客は若いウエーターを軽蔑のまなざしで見た。"
+  }
+ },
+ "contingency|n": {
+  "ja": "不測の事態",
+  "note": "contingency plan「緊急時対応計画」",
+  "ex": {
+   "en": "The school has a plan for every ( ), including heavy snow and power cuts.",
+   "ans": "contingency",
+   "ch": [
+    "contingency",
+    "convergence",
+    "correlation",
+    "counterpart"
+   ],
+   "ja": "その学校は大雪や停電を含むあらゆる不測の事態に対する計画を持っている。"
+  }
+ },
+ "convergence|n": {
+  "ja": "集中・収束・合流",
+  "note": "動 converge「集まる」",
+  "ex": {
+   "en": "The ( ) of several rivers at this point created a large lake.",
+   "ans": "convergence",
+   "ch": [
+    "convergence",
+    "correlation",
+    "counsel",
+    "counterfeit"
+   ],
+   "ja": "この地点で複数の川が合流して大きな湖ができた。"
+  }
+ },
+ "correlation|n": {
+  "ja": "相関関係",
+  "note": "correlation between A and B",
+  "ex": {
+   "en": "Researchers found a strong ( ) between sleep time and test scores.",
+   "ans": "correlation",
+   "ch": [
+    "correlation",
+    "counsel",
+    "counterfeit",
+    "coverage"
+   ],
+   "ja": "研究者たちは睡眠時間とテストの点数の間に強い相関関係を見つけた。"
+  }
+ },
+ "counsel|n": {
+  "ja": "忠告・助言",
+  "note": "同 advice。counselor「相談員」",
+  "ex": {
+   "en": "The old fisherman's wise ( ) helped the young sailors avoid the storm.",
+   "ans": "counsel",
+   "ch": [
+    "counsel",
+    "coverage",
+    "craving",
+    "curfew"
+   ],
+   "ja": "年老いた漁師の賢明な忠告のおかげで、若い船乗りたちは嵐を避けられた。"
+  }
+ },
+ "counterfeit|n": {
+  "ja": "偽造品",
+  "note": "形容詞「偽造の」としても使う",
+  "ex": {
+   "en": "Customs officers seized thousands of ( ) of famous brand bags at the port.",
+   "ans": "counterfeits",
+   "ch": [
+    "counterfeits",
+    "counterparts",
+    "deeds",
+    "curfews"
+   ],
+   "ja": "税関職員は港で有名ブランドのバッグの偽造品を何千個も押収した。"
+  }
+ },
+ "counterpart|n": {
+  "ja": "対応する人・もの",
+  "note": "相手方・同等の立場の人",
+  "ex": {
+   "en": "The Japanese word \"itadakimasu\" has no exact ( ) in English.",
+   "ans": "counterpart",
+   "ch": [
+    "counterpart",
+    "coverage",
+    "craving",
+    "curfew"
+   ],
+   "ja": "日本語の「いただきます」には英語でぴったり対応する語がない。"
+  }
+ },
+ "coverage|n": {
+  "ja": "報道・補償範囲",
+  "note": "動 cover「報道する・補償する」",
+  "ex": {
+   "en": "The TV ( ) of the election was unfair to the smaller parties.",
+   "ans": "coverage",
+   "ch": [
+    "coverage",
+    "craving",
+    "curfew",
+    "deed"
+   ],
+   "ja": "その選挙のテレビ報道は小さな政党に不公平だった。"
+  }
+ },
+ "craving|n": {
+  "ja": "渇望・強い欲求",
+  "note": "craving for A。動 crave",
+  "ex": {
+   "en": "When I am tired, I often have a ( ) for something sweet.",
+   "ans": "craving",
+   "ch": [
+    "craving",
+    "coverage",
+    "curfew",
+    "dusk"
+   ],
+   "ja": "疲れているとき、私はよく甘いものがむしょうに欲しくなる。"
+  }
+ },
+ "curfew|n": {
+  "ja": "門限・外出禁止令",
+  "note": "impose a curfew「外出禁止令を出す」",
+  "ex": {
+   "en": "My parents set a ( ) of 9 p.m., so I have to be home by then.",
+   "ans": "curfew",
+   "ch": [
+    "curfew",
+    "deed",
+    "dose",
+    "dusk"
+   ],
+   "ja": "両親が門限を午後9時に決めたので、それまでに帰宅しなければならない。"
+  }
+ },
+ "deed|n": {
+  "ja": "行為・行い",
+  "note": "do a good deed「善行を行う」",
+  "ex": {
+   "en": "Helping the old woman carry her heavy bags was a good ( ).",
+   "ans": "deed",
+   "ch": [
+    "deed",
+    "dose",
+    "drift",
+    "dusk"
+   ],
+   "ja": "おばあさんの重い荷物を運ぶのを手伝ったのは良い行いだった。"
+  }
+ },
+ "degradation|n": {
+  "ja": "劣化・悪化",
+  "note": "動 degrade「劣化させる」",
+  "ex": {
+   "en": "Too many sheep have caused serious ( ) of the grasslands.",
+   "ans": "degradation",
+   "ch": [
+    "degradation",
+    "despair",
+    "deterrent",
+    "diplomacy"
+   ],
+   "ja": "羊が多すぎて草原が深刻に劣化した。"
+  }
+ },
+ "demographic|n": {
+  "ja": "（特定の）人口層",
+  "note": "形容詞「人口統計の」。demography",
+  "ex": {
+   "en": "Most of the store's customers belong to the 20-to-30-year-old ( ).",
+   "ans": "demographic",
+   "ch": [
+    "demographic",
+    "deterrent",
+    "diplomat",
+    "dusk"
+   ],
+   "ja": "その店の客のほとんどは20〜30歳の層に属している。"
+  }
+ },
+ "despair|n": {
+  "ja": "絶望",
+  "note": "in despair。動詞 despair of A",
+  "ex": {
+   "en": "After failing the exam three times, he was in ( ).",
+   "ans": "despair",
+   "ch": [
+    "despair",
+    "dignity",
+    "dimension",
+    "diplomacy"
+   ],
+   "ja": "試験に3回落ちて、彼は絶望していた。"
+  }
+ },
+ "deterioration|n": {
+  "ja": "悪化・劣化",
+  "note": "動 deteriorate「悪化する」",
+  "ex": {
+   "en": "The ( ) of her eyesight made it hard for her to read.",
+   "ans": "deterioration",
+   "ch": [
+    "deterioration",
+    "disarmament",
+    "disclosure",
+    "discrepancy"
+   ],
+   "ja": "視力の低下で彼女は字を読むのが難しくなった。"
+  }
+ },
+ "deterrent|n": {
+  "ja": "抑止力・妨げ",
+  "note": "動 deter「思いとどまらせる」",
+  "ex": {
+   "en": "The country keeps a large army as a ( ) against attacks from its neighbors.",
+   "ans": "deterrent",
+   "ch": [
+    "deterrent",
+    "diplomat",
+    "discrepancy",
+    "doctrine"
+   ],
+   "ja": "その国は隣国からの攻撃に対する抑止力として大規模な軍を維持している。"
+  }
+ },
+ "dignity|n": {
+  "ja": "威厳・尊厳",
+  "note": "形 dignified「威厳のある」",
+  "ex": {
+   "en": "Even after losing everything in the fire, the old man kept his ( ) and never complained.",
+   "ans": "dignity",
+   "ch": [
+    "dignity",
+    "dimension",
+    "disclosure",
+    "domain"
+   ],
+   "ja": "火事ですべてを失っても、その老人は威厳を保ち、決して不平を言わなかった。"
+  }
+ },
+ "dimension|n": {
+  "ja": "寸法・次元・側面",
+  "note": "three-dimensional「三次元の」",
+  "ex": {
+   "en": "Please measure the ( ) of the box: height, width, and depth.",
+   "ans": "dimensions",
+   "ch": [
+    "dimensions",
+    "deeds",
+    "domains",
+    "doses"
+   ],
+   "ja": "箱の寸法、つまり高さ・幅・奥行きを測ってください。"
+  }
+ },
+ "diplomacy|n": {
+  "ja": "外交",
+  "note": "形 diplomatic「外交の」",
+  "ex": {
+   "en": "The two countries solved the border problem through ( ), not war.",
+   "ans": "diplomacy",
+   "ch": [
+    "diplomacy",
+    "doctrine",
+    "dissent",
+    "dusk"
+   ],
+   "ja": "両国は戦争ではなく外交によって国境問題を解決した。"
+  }
+ },
+ "diplomat|n": {
+  "ja": "外交官",
+  "note": "diplomacy「外交」",
+  "ex": {
+   "en": "As a ( ), my uncle has lived in five different countries.",
+   "ans": "diplomat",
+   "ch": [
+    "diplomat",
+    "drift",
+    "dose",
+    "domain"
+   ],
+   "ja": "外交官として、おじは5つの国で暮らしてきた。"
+  }
+ },
+ "disarmament|n": {
+  "ja": "軍縮・武装解除",
+  "note": "dis-「反対」+arm「武装する」",
+  "ex": {
+   "en": "The leaders discussed nuclear ( ) at the international conference.",
+   "ans": "disarmament",
+   "ch": [
+    "disarmament",
+    "disclosure",
+    "discrepancy",
+    "dissent"
+   ],
+   "ja": "首脳たちは国際会議で核軍縮について話し合った。"
+  }
+ },
+ "disclosure|n": {
+  "ja": "開示・暴露",
+  "note": "動 disclose「明らかにする」",
+  "ex": {
+   "en": "The law requires the full ( ) of political donations.",
+   "ans": "disclosure",
+   "ch": [
+    "disclosure",
+    "discrepancy",
+    "disgust",
+    "doctrine"
+   ],
+   "ja": "法律は政治献金の全面的な開示を義務づけている。"
+  }
+ },
+ "discrepancy|n": {
+  "ja": "食い違い・不一致",
+  "note": "同 inconsistency",
+  "ex": {
+   "en": "There was a ( ) between the two witnesses' stories.",
+   "ans": "discrepancy",
+   "ch": [
+    "discrepancy",
+    "disgust",
+    "doctrine",
+    "duration"
+   ],
+   "ja": "2人の目撃者の話には食い違いがあった。"
+  }
+ },
+ "disgust|n": {
+  "ja": "嫌悪・むかつき",
+  "note": "形 disgusting「むかつくような」",
+  "ex": {
+   "en": "She turned away in ( ) when she saw the rotten food.",
+   "ans": "disgust",
+   "ch": [
+    "disgust",
+    "dissent",
+    "doctrine",
+    "duration"
+   ],
+   "ja": "腐った食べ物を見て、彼女はうんざりして顔をそむけた。"
+  }
+ },
+ "dissent|n": {
+  "ja": "異議・反対意見",
+  "note": "反 assent「同意」",
+  "ex": {
+   "en": "In a free society, people should be allowed to express ( ).",
+   "ans": "dissent",
+   "ch": [
+    "dissent",
+    "dusk",
+    "duration",
+    "embargo"
+   ],
+   "ja": "自由な社会では、人々は反対意見を表明することが許されるべきだ。"
+  }
+ },
+ "doctrine|n": {
+  "ja": "主義・教義",
+  "note": "同 principle, creed",
+  "ex": {
+   "en": "The church taught a strict ( ) about the right way to live.",
+   "ans": "doctrine",
+   "ch": [
+    "doctrine",
+    "domain",
+    "dose",
+    "drift"
+   ],
+   "ja": "その教会は正しい生き方について厳格な教義を説いた。"
+  }
+ },
+ "domain|n": {
+  "ja": "領域・分野",
+  "note": "public domain「公有（著作権切れ）」",
+  "ex": {
+   "en": "Online games are no longer the ( ) of young people; many adults play them too.",
+   "ans": "domain",
+   "ch": [
+    "domain",
+    "dose",
+    "drift",
+    "dusk"
+   ],
+   "ja": "オンラインゲームはもはや若者だけの領域ではない。多くの大人も遊んでいる。"
+  }
+ },
+ "dose|n": {
+  "ja": "（薬の）服用量",
+  "note": "overdose「過剰摂取」",
+  "ex": {
+   "en": "Taking too large a ( ) of this painkiller can damage your liver.",
+   "ans": "dose",
+   "ch": [
+    "dose",
+    "drift",
+    "dusk",
+    "deed"
+   ],
+   "ja": "この鎮痛剤を一度に多く飲みすぎると肝臓を傷めることがある。"
+  }
+ },
+ "drift|n": {
+  "ja": "漂流・流れ",
+  "note": "動詞も同形「漂う」",
+  "ex": {
+   "en": "The boat's slow ( ) toward the rocks worried the fishermen.",
+   "ans": "drift",
+   "ch": [
+    "drift",
+    "dose",
+    "dusk",
+    "deed"
+   ],
+   "ja": "船がゆっくりと岩の方へ流されていくのを漁師たちは心配した。"
+  }
+ },
+ "duration|n": {
+  "ja": "継続期間",
+  "note": "for the duration of A「Aの間ずっと」",
+  "ex": {
+   "en": "The ( ) of the movie is about two and a half hours.",
+   "ans": "duration",
+   "ch": [
+    "duration",
+    "dusk",
+    "embargo",
+    "enrollment"
+   ],
+   "ja": "その映画の上映時間は約2時間半だ。"
+  }
+ },
+ "dusk|n": {
+  "ja": "夕暮れ",
+  "note": "反 dawn「夜明け」",
+  "ex": {
+   "en": "The street lights come on automatically at ( ).",
+   "ans": "dusk",
+   "ch": [
+    "dusk",
+    "dose",
+    "drift",
+    "deed"
+   ],
+   "ja": "街灯は夕暮れになると自動的につく。"
+  }
+ },
+ "embargo|n": {
+  "ja": "禁輸措置",
+  "note": "複数形 embargoes。embargo on A",
+  "ex": {
+   "en": "The country placed an ( ) on oil exports to its neighbor.",
+   "ans": "embargo",
+   "ch": [
+    "embargo",
+    "endorsement",
+    "enrollment",
+    "eruption"
+   ],
+   "ja": "その国は隣国への石油輸出を禁止した。"
+  }
+ },
+ "endorsement|n": {
+  "ja": "支持・推薦",
+  "note": "動 endorse「支持する」",
+  "ex": {
+   "en": "The new shampoo got an ( ) from a famous actress.",
+   "ans": "endorsement",
+   "ch": [
+    "endorsement",
+    "embargo",
+    "eruption",
+    "enterprise"
+   ],
+   "ja": "その新しいシャンプーは有名女優の推薦を得た。"
+  }
+ },
+ "enrollment|n": {
+  "ja": "入学・登録",
+  "note": "動 enroll in A「Aに入学・登録する」",
+  "ex": {
+   "en": "The deadline for ( ) in the summer English course is June 30.",
+   "ans": "enrollment",
+   "ch": [
+    "enrollment",
+    "endorsement",
+    "eruption",
+    "estate"
+   ],
+   "ja": "夏期英語講座の申し込み締め切りは6月30日だ。"
+  }
+ },
+ "enterprise|n": {
+  "ja": "事業・企業",
+  "note": "形 enterprising「進取の気性に富む」",
+  "ex": {
+   "en": "Starting a small café was a risky ( ), but it became very popular.",
+   "ans": "enterprise",
+   "ch": [
+    "enterprise",
+    "estate",
+    "eruption",
+    "excavation"
+   ],
+   "ja": "小さなカフェを始めるのは危険な事業だったが、大人気になった。"
+  }
+ },
+ "eruption|n": {
+  "ja": "噴火",
+  "note": "動 erupt「噴火する」",
+  "ex": {
+   "en": "The volcanic ( ) covered the whole town with ash.",
+   "ans": "eruption",
+   "ch": [
+    "eruption",
+    "excavation",
+    "exaggeration",
+    "expedition"
+   ],
+   "ja": "火山の噴火で町全体が灰に覆われた。"
+  }
+ },
+ "estate|n": {
+  "ja": "地所・財産",
+  "note": "real estate「不動産」",
+  "ex": {
+   "en": "The family owns a large ( ) with a forest and a lake.",
+   "ans": "estate",
+   "ch": [
+    "estate",
+    "exaggeration",
+    "expedition",
+    "fable"
+   ],
+   "ja": "その一家は森と湖のある広い地所を所有している。"
+  }
+ },
+ "exaggeration|n": {
+  "ja": "誇張",
+  "note": "動 exaggerate「誇張する」",
+  "ex": {
+   "en": "Calling the movie the best of the year would be an ( ); it was just okay.",
+   "ans": "exaggeration",
+   "ch": [
+    "exaggeration",
+    "excavation",
+    "exploitation",
+    "expedition"
+   ],
+   "ja": "その映画を今年一番と呼ぶのは誇張だろう。まあまあだっただけだ。"
+  }
+ },
+ "excavation|n": {
+  "ja": "発掘",
+  "note": "動 excavate「発掘する」",
+  "ex": {
+   "en": "The ( ) of the ancient tomb took three years.",
+   "ans": "excavation",
+   "ch": [
+    "excavation",
+    "exaggeration",
+    "exploitation",
+    "fertility"
+   ],
+   "ja": "その古代の墓の発掘には3年かかった。"
+  }
+ },
+ "expedition|n": {
+  "ja": "遠征・探検(隊)",
+  "note": "go on an expedition「遠征する」",
+  "ex": {
+   "en": "The team set off on an ( ) to the South Pole.",
+   "ans": "expedition",
+   "ch": [
+    "expedition",
+    "excavation",
+    "exploitation",
+    "exaggeration"
+   ],
+   "ja": "そのチームは南極点への遠征に出発した。"
+  }
+ },
+ "exploitation|n": {
+  "ja": "搾取・開発",
+  "note": "動 exploit「搾取する・利用する」",
+  "ex": {
+   "en": "The workers protested against the ( ) of children in factories.",
+   "ans": "exploitation",
+   "ch": [
+    "exploitation",
+    "expedition",
+    "excavation",
+    "feasibility"
+   ],
+   "ja": "労働者たちは工場での子どもの搾取に抗議した。"
+  }
+ },
+ "fable|n": {
+  "ja": "寓話",
+  "note": "Aesop's Fables「イソップ寓話」",
+  "ex": {
+   "en": "In the ( ) \"The Ant and the Grasshopper,\" the ant works hard all summer.",
+   "ans": "fable",
+   "ch": [
+    "fable",
+    "faculty",
+    "famine",
+    "feat"
+   ],
+   "ja": "寓話『アリとキリギリス』では、アリは夏の間ずっと懸命に働く。"
+  }
+ },
+ "faculty|n": {
+  "ja": "能力・学部・教員",
+  "note": "faculty of A「Aの能力／A学部」",
+  "ex": {
+   "en": "My sister studies in the ( ) of medicine at a national university.",
+   "ans": "faculty",
+   "ch": [
+    "faculty",
+    "fable",
+    "famine",
+    "fatality"
+   ],
+   "ja": "姉は国立大学の医学部で学んでいる。"
+  }
+ },
+ "famine|n": {
+  "ja": "飢饉",
+  "note": "同 starvation",
+  "ex": {
+   "en": "Millions of people died in the ( ) caused by years without rain.",
+   "ans": "famine",
+   "ch": [
+    "famine",
+    "fatality",
+    "feat",
+    "fertility"
+   ],
+   "ja": "何年も雨が降らなかったことによる飢饉で何百万人もが亡くなった。"
+  }
+ },
+ "fatality|n": {
+  "ja": "死者・死亡事故",
+  "note": "形 fatal「致命的な」",
+  "ex": {
+   "en": "Wearing seat belts has reduced the number of ( ) in car accidents.",
+   "ans": "fatalities",
+   "ch": [
+    "fatalities",
+    "feats",
+    "fables",
+    "fractions"
+   ],
+   "ja": "シートベルトの着用で自動車事故の死者数が減った。"
+  }
+ },
+ "feasibility|n": {
+  "ja": "実現可能性",
+  "note": "形 feasible「実現可能な」",
+  "ex": {
+   "en": "The engineers studied the ( ) of building a bridge to the island.",
+   "ans": "feasibility",
+   "ch": [
+    "feasibility",
+    "fertility",
+    "fluctuation",
+    "formula"
+   ],
+   "ja": "技術者たちはその島に橋を架けることの実現可能性を調べた。"
+  }
+ },
+ "feat|n": {
+  "ja": "偉業・離れ業",
+  "note": "no mean feat「大したこと」",
+  "ex": {
+   "en": "Finishing such a huge puzzle in one day was quite a ( ) for a six-year-old.",
+   "ans": "feat",
+   "ch": [
+    "feat",
+    "fable",
+    "fraction",
+    "friction"
+   ],
+   "ja": "6歳の子がそんなに大きなパズルを1日で完成させたのは大したことだった。"
+  }
+ },
+ "fertility|n": {
+  "ja": "肥沃・出生率",
+  "note": "形 fertile「肥沃な」",
+  "ex": {
+   "en": "Volcanic ash increased the ( ) of the soil in this area.",
+   "ans": "fertility",
+   "ch": [
+    "fertility",
+    "fluctuation",
+    "fraction",
+    "friction"
+   ],
+   "ja": "火山灰がこの地域の土を肥沃にした。"
+  }
+ },
+ "fluctuation|n": {
+  "ja": "変動",
+  "note": "動 fluctuate「変動する」",
+  "ex": {
+   "en": "Daily ( ) in temperature are very large in the desert.",
+   "ans": "fluctuations",
+   "ch": [
+    "fluctuations",
+    "formulas",
+    "fractions",
+    "fragments"
+   ],
+   "ja": "砂漠では1日の気温の変動がとても大きい。"
+  }
+ },
+ "formula|n": {
+  "ja": "公式・方式・決まり文句",
+  "note": "複数形 formulas / formulae",
+  "ex": {
+   "en": "There is no simple ( ) for success in life.",
+   "ans": "formula",
+   "ch": [
+    "formula",
+    "fragment",
+    "friction",
+    "gauge"
+   ],
+   "ja": "人生で成功するための簡単な方法などない。"
+  }
+ },
+ "fraction|n": {
+  "ja": "ごく一部・分数",
+  "note": "a fraction of A「Aのごく一部」",
+  "ex": {
+   "en": "Only a small ( ) of the students passed the difficult test.",
+   "ans": "fraction",
+   "ch": [
+    "fraction",
+    "fragment",
+    "friction",
+    "grove"
+   ],
+   "ja": "その難しいテストに合格したのはごく一部の生徒だけだった。"
+  }
+ },
+ "fragment|n": {
+  "ja": "破片・断片",
+  "note": "形 fragmentary「断片的な」",
+  "ex": {
+   "en": "Only ( ) of the ancient poem survive today, so nobody knows how it ends.",
+   "ans": "fragments",
+   "ch": [
+    "fragments",
+    "fractions",
+    "gauges",
+    "groves"
+   ],
+   "ja": "その古代の詩は断片しか残っていないので、結末は誰も知らない。"
+  }
+ },
+ "friction|n": {
+  "ja": "摩擦・不和",
+  "note": "「人間関係の摩擦」の意も",
+  "ex": {
+   "en": "Rubbing your hands together creates ( ), which makes them warm.",
+   "ans": "friction",
+   "ch": [
+    "friction",
+    "fragment",
+    "grievance",
+    "glimpse"
+   ],
+   "ja": "両手をこすり合わせると摩擦が生じて温かくなる。"
+  }
+ },
+ "gauge|n": {
+  "ja": "計器・尺度",
+  "note": "発音 [géidʒ]。動詞「測る」",
+  "ex": {
+   "en": "The fuel ( ) shows that the tank is almost empty.",
+   "ans": "gauge",
+   "ch": [
+    "gauge",
+    "glimpse",
+    "grove",
+    "groan"
+   ],
+   "ja": "燃料計はタンクがほとんど空だと示している。"
+  }
+ },
+ "glimpse|n": {
+  "ja": "ちらりと見ること",
+  "note": "catch a glimpse of A「Aをちらりと見る」",
+  "ex": {
+   "en": "From the airplane window, we had a quick ( ) of Mt. Fuji through the clouds.",
+   "ans": "glimpse",
+   "ch": [
+    "glimpse",
+    "gauge",
+    "groan",
+    "grove"
+   ],
+   "ja": "飛行機の窓から、雲の間に富士山がちらりと見えた。"
+  }
+ },
+ "gratitude|n": {
+  "ja": "感謝(の気持ち)",
+  "note": "形 grateful「感謝している」",
+  "ex": {
+   "en": "She wrote a letter to express her ( ) to the doctor who saved her.",
+   "ans": "gratitude",
+   "ch": [
+    "gratitude",
+    "grief",
+    "grievance",
+    "groan"
+   ],
+   "ja": "彼女は命を救ってくれた医師に感謝を伝えるため手紙を書いた。"
+  }
+ },
+ "grief|n": {
+  "ja": "深い悲しみ",
+  "note": "動 grieve「深く悲しむ」",
+  "ex": {
+   "en": "The whole nation was filled with ( ) after the death of the beloved king.",
+   "ans": "grief",
+   "ch": [
+    "grief",
+    "gratitude",
+    "grove",
+    "gauge"
+   ],
+   "ja": "敬愛された国王の死後、国中が深い悲しみに包まれた。"
+  }
+ },
+ "grievance|n": {
+  "ja": "不満・苦情",
+  "note": "同 complaint",
+  "ex": {
+   "en": "The workers presented a list of ( ) about low pay to their boss.",
+   "ans": "grievances",
+   "ch": [
+    "grievances",
+    "glimpses",
+    "groans",
+    "groves"
+   ],
+   "ja": "労働者たちは低賃金についての不満を一覧にして上司に示した。"
+  }
+ },
+ "groan|n": {
+  "ja": "うめき声",
+  "note": "動詞も同形「うめく」",
+  "ex": {
+   "en": "He let out a ( ) when he saw the huge pile of homework.",
+   "ans": "groan",
+   "ch": [
+    "groan",
+    "grove",
+    "gauge",
+    "glimpse"
+   ],
+   "ja": "山のような宿題を見て彼はうめき声をあげた。"
+  }
+ },
+ "grove|n": {
+  "ja": "木立・小さな林",
+  "note": "olive grove「オリーブ園」",
+  "ex": {
+   "en": "A small ( ) of bamboo stands behind the old temple.",
+   "ans": "grove",
+   "ch": [
+    "grove",
+    "groan",
+    "gauge",
+    "hallmark"
+   ],
+   "ja": "古い寺の裏には小さな竹林がある。"
+  }
+ },
+ "hallmark|n": {
+  "ja": "特徴・品質証明",
+  "note": "同 characteristic",
+  "ex": {
+   "en": "Careful attention to detail is the ( ) of a great chef.",
+   "ans": "hallmark",
+   "ch": [
+    "hallmark",
+    "harness",
+    "havoc",
+    "heredity"
+   ],
+   "ja": "細部への細やかな気配りは優れた料理人の特徴だ。"
+  }
+ },
+ "harness|n": {
+  "ja": "馬具・装着ベルト",
+  "note": "動詞で「（自然の力を）利用する」",
+  "ex": {
+   "en": "The farmer put a leather ( ) on the horse before it pulled the cart.",
+   "ans": "harness",
+   "ch": [
+    "harness",
+    "hallmark",
+    "havoc",
+    "hierarchy"
+   ],
+   "ja": "農夫は馬に荷車を引かせる前に革の馬具をつけた。"
+  }
+ },
+ "havoc|n": {
+  "ja": "大混乱・大損害",
+  "note": "cause/wreak havoc on A",
+  "ex": {
+   "en": "The heavy snow caused ( ) on the roads this morning.",
+   "ans": "havoc",
+   "ch": [
+    "havoc",
+    "heredity",
+    "hierarchy",
+    "hostility"
+   ],
+   "ja": "大雪で今朝は道路が大混乱した。"
+  }
+ },
+ "heredity|n": {
+  "ja": "遺伝",
+  "note": "形 hereditary「遺伝的な」",
+  "ex": {
+   "en": "Your height is largely decided by ( ), not just by what you eat.",
+   "ans": "heredity",
+   "ch": [
+    "heredity",
+    "hierarchy",
+    "hostility",
+    "hygiene"
+   ],
+   "ja": "身長は食べる物だけでなく、主に遺伝によって決まる。"
+  }
+ },
+ "hierarchy|n": {
+  "ja": "階級制度・階層",
+  "note": "形 hierarchical「階層的な」",
+  "ex": {
+   "en": "Wolves live in packs with a strict ( ), and the strongest one leads.",
+   "ans": "hierarchy",
+   "ch": [
+    "hierarchy",
+    "hygiene",
+    "hypocrisy",
+    "illusion"
+   ],
+   "ja": "オオカミは厳しい序列のある群れで暮らし、最も強いものが率いる。"
+  }
+ },
+ "hostility|n": {
+  "ja": "敵意・敵対",
+  "note": "形 hostile「敵意のある」",
+  "ex": {
+   "en": "The new student was surprised by the ( ) some classmates showed toward him.",
+   "ans": "hostility",
+   "ch": [
+    "hostility",
+    "hygiene",
+    "hypocrisy",
+    "illusion"
+   ],
+   "ja": "転校生は一部の同級生が自分に向ける敵意に驚いた。"
+  }
+ },
+ "hygiene|n": {
+  "ja": "衛生",
+  "note": "発音 [háidʒiːn]。形 hygienic",
+  "ex": {
+   "en": "Washing your hands often is basic ( ) to prevent colds.",
+   "ans": "hygiene",
+   "ch": [
+    "hygiene",
+    "hypocrisy",
+    "illusion",
+    "impetus"
+   ],
+   "ja": "こまめな手洗いはかぜを防ぐための基本的な衛生習慣だ。"
+  }
+ },
+ "hypocrisy|n": {
+  "ja": "偽善",
+  "note": "hypocrite「偽善者」",
+  "ex": {
+   "en": "It is ( ) to tell others to save energy while you leave your lights on all night.",
+   "ans": "hypocrisy",
+   "ch": [
+    "hypocrisy",
+    "hygiene",
+    "impetus",
+    "impulse"
+   ],
+   "ja": "自分は一晩中明かりをつけっぱなしにして他人に節電しろと言うのは偽善だ。"
+  }
+ },
+ "illusion|n": {
+  "ja": "錯覚・幻想",
+  "note": "optical illusion「目の錯覚」",
+  "ex": {
+   "en": "Mirrors on the walls create the ( ) that the small room is larger.",
+   "ans": "illusion",
+   "ch": [
+    "illusion",
+    "impulse",
+    "impetus",
+    "incidence"
+   ],
+   "ja": "壁の鏡が、小さな部屋が広いという錯覚を生む。"
+  }
+ },
+ "impetus|n": {
+  "ja": "推進力・刺激",
+  "note": "同 stimulus, momentum",
+  "ex": {
+   "en": "The success of the first event gave new ( ) to the volunteer group.",
+   "ans": "impetus",
+   "ch": [
+    "impetus",
+    "incidence",
+    "influx",
+    "insomnia"
+   ],
+   "ja": "最初の催しの成功がボランティア団体に新たな弾みを与えた。"
+  }
+ },
+ "impulse|n": {
+  "ja": "衝動",
+  "note": "on impulse「衝動的に」。形 impulsive",
+  "ex": {
+   "en": "She bought the expensive dress on ( ) and regretted it later.",
+   "ans": "impulse",
+   "ch": [
+    "impulse",
+    "impetus",
+    "inventory",
+    "insomnia"
+   ],
+   "ja": "彼女はその高価なドレスを衝動買いして、後で後悔した。"
+  }
+ },
+ "incidence|n": {
+  "ja": "発生率",
+  "note": "incident「出来事」と区別",
+  "ex": {
+   "en": "The ( ) of heatstroke rises sharply in July and August.",
+   "ans": "incidence",
+   "ch": [
+    "incidence",
+    "influx",
+    "inhabitant",
+    "insult"
+   ],
+   "ja": "熱中症の発生率は7月と8月に急上昇する。"
+  }
+ },
+ "influx|n": {
+  "ja": "流入・殺到",
+  "note": "an influx of A「Aの流入」",
+  "ex": {
+   "en": "The island saw a large ( ) of tourists after the new airport opened.",
+   "ans": "influx",
+   "ch": [
+    "influx",
+    "insult",
+    "interval",
+    "inventory"
+   ],
+   "ja": "新空港の開港後、その島には観光客が大量に押し寄せた。"
+  }
+ },
+ "inhabitant|n": {
+  "ja": "住民",
+  "note": "動 inhabit「〜に住む」（他動詞）",
+  "ex": {
+   "en": "The ( ) of the small island depend on boats to get food and medicine.",
+   "ans": "inhabitants",
+   "ch": [
+    "inhabitants",
+    "insults",
+    "intervals",
+    "instincts"
+   ],
+   "ja": "その小島の住民は食料や薬を手に入れるのに船に頼っている。"
+  }
+ },
+ "insomnia|n": {
+  "ja": "不眠症",
+  "note": "in-「否定」+somnia「眠り」",
+  "ex": {
+   "en": "Drinking too much coffee at night can cause ( ).",
+   "ans": "insomnia",
+   "ch": [
+    "insomnia",
+    "instinct",
+    "insult",
+    "irrigation"
+   ],
+   "ja": "夜にコーヒーを飲みすぎると不眠症になることがある。"
+  }
+ },
+ "instinct|n": {
+  "ja": "本能",
+  "note": "形 instinctive「本能的な」",
+  "ex": {
+   "en": "My ( ) told me not to trust the stranger, so I walked away.",
+   "ans": "instinct",
+   "ch": [
+    "instinct",
+    "insult",
+    "interval",
+    "irrigation"
+   ],
+   "ja": "本能がその見知らぬ人を信用するなと告げたので、私は立ち去った。"
+  }
+ },
+ "insult|n": {
+  "ja": "侮辱",
+  "note": "動詞は [insʌ́lt]、名詞は [ínsʌlt]",
+  "ex": {
+   "en": "Calling him lazy was an ( ) to a man who worked so hard.",
+   "ans": "insult",
+   "ch": [
+    "insult",
+    "interval",
+    "inventory",
+    "instinct"
+   ],
+   "ja": "あれほど働く人を怠け者と呼ぶのは侮辱だった。"
+  }
+ },
+ "interval|n": {
+  "ja": "間隔・合間・休憩",
+  "note": "at intervals of A「Aの間隔で」",
+  "ex": {
+   "en": "There was a short ( ) between the two parts of the concert, so we bought drinks.",
+   "ans": "interval",
+   "ch": [
+    "interval",
+    "inventory",
+    "insult",
+    "instinct"
+   ],
+   "ja": "コンサートの2部の間に短い休憩があったので、飲み物を買った。"
+  }
+ },
+ "inventory|n": {
+  "ja": "在庫・目録",
+  "note": "同 stock",
+  "ex": {
+   "en": "The shop closes once a year to check its ( ).",
+   "ans": "inventory",
+   "ch": [
+    "inventory",
+    "irrigation",
+    "liability",
+    "meditation"
+   ],
+   "ja": "その店は年に一度、在庫を確認するために休業する。"
+  }
+ },
+ "irrigation|n": {
+  "ja": "灌漑",
+  "note": "動 irrigate「灌漑する」",
+  "ex": {
+   "en": "The farmers built canals for ( ) so they could grow rice in dry areas.",
+   "ans": "irrigation",
+   "ch": [
+    "irrigation",
+    "liability",
+    "meditation",
+    "metabolism"
+   ],
+   "ja": "農民たちは乾燥地で米を作れるよう灌漑用の水路を造った。"
+  }
+ },
+ "liability|n": {
+  "ja": "（法的）責任・負債",
+  "note": "形 liable for A「Aに責任がある」",
+  "ex": {
+   "en": "The company accepted ( ) for the accident and paid the victims.",
+   "ans": "liability",
+   "ch": [
+    "liability",
+    "meditation",
+    "merger",
+    "metabolism"
+   ],
+   "ja": "その会社は事故の責任を認め、被害者に賠償金を支払った。"
+  }
+ },
+ "meditation|n": {
+  "ja": "瞑想",
+  "note": "動 meditate「瞑想する」",
+  "ex": {
+   "en": "Ten minutes of ( ) every morning helps me stay calm.",
+   "ans": "meditation",
+   "ch": [
+    "meditation",
+    "merger",
+    "metabolism",
+    "microbe"
+   ],
+   "ja": "毎朝10分の瞑想のおかげで私は落ち着いていられる。"
+  }
+ },
+ "merchandise|n": {
+  "ja": "商品",
+  "note": "不可算名詞",
+  "ex": {
+   "en": "The store sells official ( ) of the baseball team, such as caps and T-shirts.",
+   "ans": "merchandise",
+   "ch": [
+    "merchandise",
+    "merger",
+    "milestone",
+    "microbe"
+   ],
+   "ja": "その店では帽子やTシャツなど、その野球チームの公式グッズを売っている。"
+  }
+ },
+ "merger|n": {
+  "ja": "合併",
+  "note": "動 merge「合併する」",
+  "ex": {
+   "en": "The ( ) of the two banks created the largest bank in the country.",
+   "ans": "merger",
+   "ch": [
+    "merger",
+    "merit",
+    "microbe",
+    "milestone"
+   ],
+   "ja": "2つの銀行の合併で国内最大の銀行が誕生した。"
+  }
+ },
+ "merit|n": {
+  "ja": "長所・価値",
+  "note": "反 demerit「短所」",
+  "ex": {
+   "en": "Each plan has its ( ) and drawbacks, so let's compare them carefully.",
+   "ans": "merits",
+   "ch": [
+    "merits",
+    "molecules",
+    "microbes",
+    "milestones"
+   ],
+   "ja": "どの案にも長所と短所があるので、慎重に比べよう。"
+  }
+ },
+ "metabolism|n": {
+  "ja": "代謝",
+  "note": "形 metabolic「代謝の」",
+  "ex": {
+   "en": "Exercise speeds up your ( ), so you burn more calories.",
+   "ans": "metabolism",
+   "ch": [
+    "metabolism",
+    "minority",
+    "monopoly",
+    "molecule"
+   ],
+   "ja": "運動は代謝を速めるので、より多くのカロリーを消費する。"
+  }
+ },
+ "microbe|n": {
+  "ja": "微生物",
+  "note": "同 microorganism",
+  "ex": {
+   "en": "Some ( ) in the soil help plants grow.",
+   "ans": "microbes",
+   "ch": [
+    "microbes",
+    "milestones",
+    "minorities",
+    "monopolies"
+   ],
+   "ja": "土の中のある種の微生物は植物の成長を助ける。"
+  }
+ },
+ "milestone|n": {
+  "ja": "画期的出来事・節目",
+  "note": "もとは「里程標」",
+  "ex": {
+   "en": "Walking for the first time is an important ( ) in a baby's life.",
+   "ans": "milestone",
+   "ch": [
+    "milestone",
+    "minority",
+    "molecule",
+    "monopoly"
+   ],
+   "ja": "初めて歩くことは赤ちゃんの人生の大切な節目だ。"
+  }
+ },
+ "minority|n": {
+  "ja": "少数派・少数民族",
+  "note": "反 majority「多数派」",
+  "ex": {
+   "en": "Only a ( ) of the members voted against the plan.",
+   "ans": "minority",
+   "ch": [
+    "minority",
+    "molecule",
+    "monopoly",
+    "milestone"
+   ],
+   "ja": "その計画に反対票を投じたのは少数の会員だけだった。"
+  }
+ },
+ "molecule|n": {
+  "ja": "分子",
+  "note": "形 molecular「分子の」",
+  "ex": {
+   "en": "A water ( ) consists of two hydrogen atoms and one oxygen atom.",
+   "ans": "molecule",
+   "ch": [
+    "molecule",
+    "monopoly",
+    "narrative",
+    "notion"
+   ],
+   "ja": "水分子は2つの水素原子と1つの酸素原子からなる。"
+  }
+ },
+ "monopoly|n": {
+  "ja": "独占(権)",
+  "note": "動 monopolize「独占する」",
+  "ex": {
+   "en": "No single country should have a ( ) on space exploration.",
+   "ans": "monopoly",
+   "ch": [
+    "monopoly",
+    "narrative",
+    "notion",
+    "nuance"
+   ],
+   "ja": "宇宙開発をどこか1つの国が独占すべきではない。"
+  }
+ },
+ "narrative|n": {
+  "ja": "物語・語り",
+  "note": "narrator「語り手」",
+  "ex": {
+   "en": "The novel's ( ) is told from the point of view of a cat.",
+   "ans": "narrative",
+   "ch": [
+    "narrative",
+    "notion",
+    "nuance",
+    "obstacle"
+   ],
+   "ja": "その小説の物語は猫の視点から語られる。"
+  }
+ },
+ "notion|n": {
+  "ja": "考え・概念",
+  "note": "have no notion of A「Aがわからない」",
+  "ex": {
+   "en": "My little brother has no ( ) of how much things cost.",
+   "ans": "notion",
+   "ch": [
+    "notion",
+    "nuance",
+    "obstacle",
+    "offender"
+   ],
+   "ja": "弟は物がいくらするのかまったくわかっていない。"
+  }
+ },
+ "nuance|n": {
+  "ja": "微妙な差・ニュアンス",
+  "note": "発音 [njúːɑːns]",
+  "ex": {
+   "en": "It is difficult to translate the subtle ( ) of Japanese poetry into English.",
+   "ans": "nuances",
+   "ch": [
+    "nuances",
+    "obstacles",
+    "offenders",
+    "ordeals"
+   ],
+   "ja": "日本の詩の微妙なニュアンスを英語に訳すのは難しい。"
+  }
+ },
+ "obstacle|n": {
+  "ja": "障害・妨げ",
+  "note": "an obstacle to A「Aの妨げ」",
+  "ex": {
+   "en": "Lack of money was the biggest ( ) to his dream of studying abroad.",
+   "ans": "obstacle",
+   "ch": [
+    "obstacle",
+    "offender",
+    "onset",
+    "ordeal"
+   ],
+   "ja": "お金がないことが、留学するという彼の夢の最大の障害だった。"
+  }
+ },
+ "offender|n": {
+  "ja": "違反者・犯罪者",
+  "note": "動 offend。名 offense「違反」",
+  "ex": {
+   "en": "Young ( ) are often given a second chance instead of being sent to prison.",
+   "ans": "offenders",
+   "ch": [
+    "offenders",
+    "ordeals",
+    "outages",
+    "overhauls"
+   ],
+   "ja": "若い違反者は刑務所に送られる代わりにやり直す機会を与えられることが多い。"
+  }
+ },
+ "offspring|n": {
+  "ja": "子孫・（動物の）子",
+  "note": "単複同形",
+  "ex": {
+   "en": "A female sea turtle can produce hundreds of ( ) in one season.",
+   "ans": "offspring",
+   "ch": [
+    "offspring",
+    "onset",
+    "ordeal",
+    "outage"
+   ],
+   "ja": "雌のウミガメは1シーズンに何百匹もの子を産むことがある。"
+  }
+ },
+ "onset|n": {
+  "ja": "開始・始まり",
+  "note": "the onset of A「Aの始まり」（悪いことに使う）",
+  "ex": {
+   "en": "Doctors say the ( ) of this illness is often sudden, with a high fever.",
+   "ans": "onset",
+   "ch": [
+    "onset",
+    "ordeal",
+    "outage",
+    "overhaul"
+   ],
+   "ja": "医師によると、この病気の発症はしばしば突然で、高熱を伴う。"
+  }
+ },
+ "ordeal|n": {
+  "ja": "試練・つらい体験",
+  "note": "同 trial",
+  "ex": {
+   "en": "Being lost in the snowy mountains for three days was a terrible ( ).",
+   "ans": "ordeal",
+   "ch": [
+    "ordeal",
+    "onset",
+    "outage",
+    "overhaul"
+   ],
+   "ja": "雪山で3日間遭難したのはひどい試練だった。"
+  }
+ },
+ "outage|n": {
+  "ja": "停電・（供給の）停止",
+  "note": "power outage「停電」",
+  "ex": {
+   "en": "A power ( ) left the whole neighborhood in darkness for hours.",
+   "ans": "outage",
+   "ch": [
+    "outage",
+    "overhaul",
+    "pact",
+    "parasite"
+   ],
+   "ja": "停電で近所一帯が何時間も真っ暗になった。"
+  }
+ },
+ "outskirts|n": {
+  "ja": "郊外・町はずれ",
+  "note": "常に複数形。on the outskirts of A",
+  "ex": {
+   "en": "My grandparents live on the ( ) of Kyoto, near the mountains.",
+   "ans": "outskirts",
+   "ch": [
+    "outskirts",
+    "outages",
+    "pacts",
+    "parasites"
+   ],
+   "ja": "祖父母は山に近い京都の郊外に住んでいる。"
+  }
+ },
+ "overhaul|n": {
+  "ja": "分解点検・徹底的見直し",
+  "note": "動詞も同形「総点検する」",
+  "ex": {
+   "en": "The new principal promised a major ( ) of the school rules.",
+   "ans": "overhaul",
+   "ch": [
+    "overhaul",
+    "outage",
+    "pact",
+    "patent"
+   ],
+   "ja": "新しい校長は校則の大幅な見直しを約束した。"
+  }
+ },
+ "pact|n": {
+  "ja": "協定・約束",
+  "note": "同 treaty, agreement",
+  "ex": {
+   "en": "The three friends made a ( ) to meet again at this spot in ten years.",
+   "ans": "pact",
+   "ch": [
+    "pact",
+    "patent",
+    "pathogen",
+    "peer"
+   ],
+   "ja": "3人の友達は10年後にこの場所で再会する約束を交わした。"
+  }
+ },
+ "parasite|n": {
+  "ja": "寄生虫・寄生生物",
+  "note": "形 parasitic「寄生する」",
+  "ex": {
+   "en": "This ( ) lives inside fish and can make people sick if they eat it raw.",
+   "ans": "parasite",
+   "ch": [
+    "parasite",
+    "patent",
+    "peer",
+    "petition"
+   ],
+   "ja": "この寄生虫は魚の体内にすみ、生で食べると人が病気になることがある。"
+  }
+ },
+ "patent|n": {
+  "ja": "特許(権)",
+  "note": "形容詞「明白な」の意も",
+  "ex": {
+   "en": "The inventor applied for a ( ) on his new type of umbrella.",
+   "ans": "patent",
+   "ch": [
+    "patent",
+    "pact",
+    "peer",
+    "phase"
+   ],
+   "ja": "その発明家は新型の傘の特許を申請した。"
+  }
+ },
+ "pathogen|n": {
+  "ja": "病原体",
+  "note": "patho-「病気」+-gen「生むもの」",
+  "ex": {
+   "en": "Washing vegetables well removes ( ) that could cause food poisoning.",
+   "ans": "pathogens",
+   "ch": [
+    "pathogens",
+    "petitions",
+    "phases",
+    "peers"
+   ],
+   "ja": "野菜をよく洗うと食中毒を起こしうる病原体が取り除かれる。"
+  }
+ },
+ "peer|n": {
+  "ja": "同等の人・仲間",
+  "note": "peer pressure「仲間からの圧力」",
+  "ex": {
+   "en": "Scientific papers are checked by the writer's ( ) before they are published.",
+   "ans": "peers",
+   "ch": [
+    "peers",
+    "phases",
+    "plagues",
+    "premiums"
+   ],
+   "ja": "科学論文は発表前に書き手と同じ分野の研究者たちによって審査される。"
+  }
+ },
+ "penalty|n": {
+  "ja": "刑罰・罰金",
+  "note": "death penalty「死刑」",
+  "ex": {
+   "en": "The ( ) for parking illegally here is a fine of 10,000 yen.",
+   "ans": "penalty",
+   "ch": [
+    "penalty",
+    "petition",
+    "phase",
+    "plague"
+   ],
+   "ja": "ここで違法駐車すると罰として1万円の罰金が科される。"
+  }
+ },
+ "petition|n": {
+  "ja": "請願(書)・嘆願",
+  "note": "動詞も同形「請願する」",
+  "ex": {
+   "en": "More than 2,000 residents signed a ( ) against closing the hospital.",
+   "ans": "petition",
+   "ch": [
+    "petition",
+    "penalty",
+    "phase",
+    "predecessor"
+   ],
+   "ja": "2,000人以上の住民が病院閉鎖に反対する請願書に署名した。"
+  }
+ },
+ "phase|n": {
+  "ja": "段階・局面",
+  "note": "phase out「段階的に廃止する」",
+  "ex": {
+   "en": "The project is now in its final ( ) and will be finished next month.",
+   "ans": "phase",
+   "ch": [
+    "phase",
+    "plague",
+    "prey",
+    "premium"
+   ],
+   "ja": "その事業は今最終段階にあり、来月完了する。"
+  }
+ },
+ "phenomenon|n": {
+  "ja": "現象",
+  "note": "複数形 phenomena",
+  "ex": {
+   "en": "Scientists still cannot fully explain the strange ( ) of ball lightning.",
+   "ans": "phenomenon",
+   "ch": [
+    "phenomenon",
+    "philanthropist",
+    "predicament",
+    "prerequisite"
+   ],
+   "ja": "科学者たちは球電という奇妙な現象をいまだに完全には説明できない。"
+  }
+ },
+ "philanthropist|n": {
+  "ja": "慈善家",
+  "note": "philanthropy「慈善(活動)」",
+  "ex": {
+   "en": "A wealthy ( ) donated money to build a new children's hospital.",
+   "ans": "philanthropist",
+   "ch": [
+    "philanthropist",
+    "phenomenon",
+    "prerequisite",
+    "prototype"
+   ],
+   "ja": "裕福な慈善家が新しい小児病院を建てるためにお金を寄付した。"
+  }
+ },
+ "plague|n": {
+  "ja": "疫病・（害虫の）大発生",
+  "note": "a plague of A「Aの大発生」",
+  "ex": {
+   "en": "A ( ) of locusts destroyed all the farmers' crops that summer.",
+   "ans": "plague",
+   "ch": [
+    "plague",
+    "predicament",
+    "premium",
+    "prey"
+   ],
+   "ja": "その夏、イナゴの大発生で農民の作物はすべてだめになった。"
+  }
+ },
+ "predecessor|n": {
+  "ja": "前任者",
+  "note": "反 successor「後継者」",
+  "ex": {
+   "en": "The new principal changed many of the rules made by her ( ).",
+   "ans": "predecessor",
+   "ch": [
+    "predecessor",
+    "prejudice",
+    "premium",
+    "prerequisite"
+   ],
+   "ja": "新しい校長は前任者が作った規則の多くを変えた。"
+  }
+ },
+ "predicament|n": {
+  "ja": "窮地・苦境",
+  "note": "同 plight",
+  "ex": {
+   "en": "He was in a ( ): he had lost his wallet and phone in a foreign city.",
+   "ans": "predicament",
+   "ch": [
+    "predicament",
+    "prejudice",
+    "premium",
+    "prevalence"
+   ],
+   "ja": "彼は窮地に陥った。外国の都市で財布と携帯電話をなくしたのだ。"
+  }
+ },
+ "prejudice|n": {
+  "ja": "偏見",
+  "note": "prejudice against A「Aへの偏見」",
+  "ex": {
+   "en": "We should judge people by their actions, not by ( ) about their background.",
+   "ans": "prejudice",
+   "ch": [
+    "prejudice",
+    "premium",
+    "prevalence",
+    "prey"
+   ],
+   "ja": "人は生い立ちへの偏見ではなく行動で判断すべきだ。"
+  }
+ },
+ "premium|n": {
+  "ja": "割増金・保険料",
+  "note": "at a premium「品薄で・割増で」",
+  "ex": {
+   "en": "Drivers under 25 usually pay a higher insurance ( ).",
+   "ans": "premium",
+   "ch": [
+    "premium",
+    "prey",
+    "priority",
+    "privilege"
+   ],
+   "ja": "25歳未満の運転者はたいていより高い保険料を払う。"
+  }
+ },
+ "prerequisite|n": {
+  "ja": "前提条件・必須科目",
+  "note": "a prerequisite for A",
+  "ex": {
+   "en": "Passing the basic course is a ( ) for taking the advanced class.",
+   "ans": "prerequisite",
+   "ch": [
+    "prerequisite",
+    "prevalence",
+    "protocol",
+    "prototype"
+   ],
+   "ja": "基礎コースの合格が上級クラス受講の前提条件だ。"
+  }
+ },
+ "prevalence|n": {
+  "ja": "普及・蔓延",
+  "note": "形 prevalent「広まっている」",
+  "ex": {
+   "en": "The ( ) of smartphones among young children worries some parents.",
+   "ans": "prevalence",
+   "ch": [
+    "prevalence",
+    "prerequisite",
+    "protocol",
+    "prey"
+   ],
+   "ja": "幼い子どもの間でのスマートフォンの普及を心配する親もいる。"
+  }
+ },
+ "prey|n": {
+  "ja": "獲物・えじき",
+  "note": "fall prey to A「Aのえじきになる」",
+  "ex": {
+   "en": "The eagle flew down and caught its ( ) in its sharp claws.",
+   "ans": "prey",
+   "ch": [
+    "prey",
+    "principle",
+    "priority",
+    "privilege"
+   ],
+   "ja": "ワシは舞い降りて鋭い爪で獲物を捕らえた。"
+  }
+ },
+ "principle|n": {
+  "ja": "原理・原則・主義",
+  "note": "principal「主な・校長」と区別",
+  "ex": {
+   "en": "The ( ) of the lever was explained by Archimedes long ago.",
+   "ans": "principle",
+   "ch": [
+    "principle",
+    "privilege",
+    "proportion",
+    "prospect"
+   ],
+   "ja": "てこの原理はずっと昔にアルキメデスによって説明された。"
+  }
+ },
+ "priority|n": {
+  "ja": "優先(事項)",
+  "note": "give priority to A「Aを優先する」",
+  "ex": {
+   "en": "Many cities give ( ) to buses so that they can move faster than cars.",
+   "ans": "priority",
+   "ch": [
+    "priority",
+    "prospect",
+    "protocol",
+    "proportion"
+   ],
+   "ja": "多くの都市は、車より速く進めるようにバスを優先している。"
+  }
+ },
+ "privilege|n": {
+  "ja": "特権・光栄",
+  "note": "形 privileged「特権のある」",
+  "ex": {
+   "en": "It was a great ( ) to meet the Olympic champion in person.",
+   "ans": "privilege",
+   "ch": [
+    "privilege",
+    "priority",
+    "proportion",
+    "protocol"
+   ],
+   "ja": "オリンピック王者に直接会えたのはとても光栄だった。"
+  }
+ },
+ "proportion|n": {
+  "ja": "割合・比率",
+  "note": "in proportion to A「Aに比例して」",
+  "ex": {
+   "en": "Your pay should rise in ( ) to the amount of work you do.",
+   "ans": "proportion",
+   "ch": [
+    "proportion",
+    "prospect",
+    "protocol",
+    "prototype"
+   ],
+   "ja": "給料は仕事量に比例して上がるべきだ。"
+  }
+ },
+ "prospect|n": {
+  "ja": "見込み・展望",
+  "note": "形 prospective「見込みのある」",
+  "ex": {
+   "en": "There is little ( ) of rain this week, so the farmers are worried.",
+   "ans": "prospect",
+   "ch": [
+    "prospect",
+    "protocol",
+    "prototype",
+    "quota"
+   ],
+   "ja": "今週は雨の見込みがほとんどないので、農家は心配している。"
+  }
+ },
+ "protocol|n": {
+  "ja": "手順・議定書",
+  "note": "「外交儀礼」の意も",
+  "ex": {
+   "en": "Hospital staff must follow a strict ( ) when handling dangerous waste.",
+   "ans": "protocol",
+   "ch": [
+    "protocol",
+    "prototype",
+    "quota",
+    "rebellion"
+   ],
+   "ja": "病院職員は危険な廃棄物を扱うとき厳格な手順に従わなければならない。"
+  }
+ },
+ "prototype|n": {
+  "ja": "試作品・原型",
+  "note": "proto-「最初の」",
+  "ex": {
+   "en": "The engineers tested a ( ) of the new electric car before mass production.",
+   "ans": "prototype",
+   "ch": [
+    "prototype",
+    "protocol",
+    "quota",
+    "quarantine"
+   ],
+   "ja": "技術者たちは量産前に新しい電気自動車の試作車を試験した。"
+  }
+ },
+ "quarantine|n": {
+  "ja": "検疫・隔離",
+  "note": "動詞も同形「隔離する」",
+  "ex": {
+   "en": "The sick cow was put in ( ) so that the other animals would not get ill.",
+   "ans": "quarantine",
+   "ch": [
+    "quarantine",
+    "quota",
+    "rebellion",
+    "reconciliation"
+   ],
+   "ja": "他の動物が病気にならないよう、病気の牛は隔離された。"
+  }
+ },
+ "quota|n": {
+  "ja": "割当量・定員",
+  "note": "同 allocation, share",
+  "ex": {
+   "en": "Each fishing boat has a ( ) that limits how much tuna it can catch.",
+   "ans": "quota",
+   "ch": [
+    "quota",
+    "rebellion",
+    "referendum",
+    "regime"
+   ],
+   "ja": "各漁船にはマグロの漁獲量を制限する割当量がある。"
+  }
+ },
+ "rebellion|n": {
+  "ja": "反乱・反抗",
+  "note": "rebel「反逆する・反逆者」",
+  "ex": {
+   "en": "The farmers rose in ( ) against the unfair taxes.",
+   "ans": "rebellion",
+   "ch": [
+    "rebellion",
+    "referendum",
+    "regime",
+    "remedy"
+   ],
+   "ja": "農民たちは不当な税に反対して反乱を起こした。"
+  }
+ },
+ "reconciliation|n": {
+  "ja": "和解",
+  "note": "動 reconcile「和解させる」",
+  "ex": {
+   "en": "After years of not speaking, the two brothers finally reached a ( ).",
+   "ans": "reconciliation",
+   "ch": [
+    "reconciliation",
+    "referendum",
+    "rehabilitation",
+    "renovation"
+   ],
+   "ja": "何年も口をきかなかった2人の兄弟はついに和解した。"
+  }
+ },
+ "referendum|n": {
+  "ja": "国民投票・住民投票",
+  "note": "複数形 referendums / referenda",
+  "ex": {
+   "en": "The people voted in a ( ) on whether to leave the union.",
+   "ans": "referendum",
+   "ch": [
+    "referendum",
+    "regime",
+    "remedy",
+    "renovation"
+   ],
+   "ja": "人々は連合から離脱するかどうかを問う国民投票で投票した。"
+  }
+ },
+ "regime|n": {
+  "ja": "政治体制・政権",
+  "note": "発音 [reiʒíːm]",
+  "ex": {
+   "en": "The military ( ) controlled all the newspapers and TV stations.",
+   "ans": "regime",
+   "ch": [
+    "regime",
+    "remedy",
+    "renovation",
+    "repercussion"
+   ],
+   "ja": "軍事政権はすべての新聞とテレビ局を統制した。"
+  }
+ },
+ "rehabilitation|n": {
+  "ja": "リハビリ・更生",
+  "note": "動 rehabilitate「社会復帰させる」",
+  "ex": {
+   "en": "After breaking his leg, the player spent months in ( ).",
+   "ans": "rehabilitation",
+   "ch": [
+    "rehabilitation",
+    "renovation",
+    "repercussion",
+    "reservoir"
+   ],
+   "ja": "脚を骨折した後、その選手は何か月もリハビリをした。"
+  }
+ },
+ "remedy|n": {
+  "ja": "治療法・改善策",
+  "note": "a remedy for A「Aの治療法」",
+  "ex": {
+   "en": "The city council is looking for a ( ) for the traffic problems near the station.",
+   "ans": "remedy",
+   "ch": [
+    "remedy",
+    "regime",
+    "reservoir",
+    "retail"
+   ],
+   "ja": "市議会は駅周辺の交通問題の改善策を探している。"
+  }
+ },
+ "renovation|n": {
+  "ja": "改修・修復",
+  "note": "動 renovate「改修する」",
+  "ex": {
+   "en": "The old station is closed for ( ) until next spring.",
+   "ans": "renovation",
+   "ch": [
+    "renovation",
+    "retention",
+    "reservoir",
+    "ritual"
+   ],
+   "ja": "その古い駅は来春まで改修のため閉鎖されている。"
+  }
+ },
+ "repercussion|n": {
+  "ja": "（悪い）影響・反響",
+  "note": "通例複数形 repercussions",
+  "ex": {
+   "en": "The closing of the factory had serious ( ) for the local economy.",
+   "ans": "repercussions",
+   "ch": [
+    "repercussions",
+    "reservoirs",
+    "rituals",
+    "sanctuaries"
+   ],
+   "ja": "工場の閉鎖は地元経済に深刻な影響を与えた。"
+  }
+ },
+ "reservoir|n": {
+  "ja": "貯水池・蓄え",
+  "note": "発音 [rézərvwɑ̀ːr]",
+  "ex": {
+   "en": "The city gets its drinking water from a ( ) in the mountains.",
+   "ans": "reservoir",
+   "ch": [
+    "reservoir",
+    "retail",
+    "ritual",
+    "sanction"
+   ],
+   "ja": "その市は山中の貯水池から飲み水を得ている。"
+  }
+ },
+ "retail|n": {
+  "ja": "小売り",
+  "note": "反 wholesale「卸売り」",
+  "ex": {
+   "en": "She works in ( ), selling clothes at a department store.",
+   "ans": "retail",
+   "ch": [
+    "retail",
+    "retention",
+    "ritual",
+    "sacrifice"
+   ],
+   "ja": "彼女は小売業で働き、デパートで服を売っている。"
+  }
+ },
+ "retention|n": {
+  "ja": "保持・記憶",
+  "note": "動 retain「保つ」",
+  "ex": {
+   "en": "Reviewing your notes the same day improves the ( ) of new information.",
+   "ans": "retention",
+   "ch": [
+    "retention",
+    "retail",
+    "ritual",
+    "sanction"
+   ],
+   "ja": "その日のうちにノートを見直すと新しい情報が記憶に残りやすくなる。"
+  }
+ },
+ "ritual|n": {
+  "ja": "儀式・習慣的行為",
+  "note": "形容詞「儀式の」",
+  "ex": {
+   "en": "In the ancient ( ), priests offered rice and sake to the gods of the mountain.",
+   "ans": "ritual",
+   "ch": [
+    "ritual",
+    "retail",
+    "retention",
+    "sanction"
+   ],
+   "ja": "その古代の儀式では、神官が山の神々に米と酒を供えた。"
+  }
+ },
+ "sacrifice|n": {
+  "ja": "犠牲",
+  "note": "make a sacrifice「犠牲を払う」",
+  "ex": {
+   "en": "Firefighters sometimes make the ultimate ( ) to save the lives of others.",
+   "ans": "sacrifice",
+   "ch": [
+    "sacrifice",
+    "sanctuary",
+    "reservoir",
+    "surplus"
+   ],
+   "ja": "消防士は他人の命を救うため、時に命をささげる。"
+  }
+ },
+ "sanction|n": {
+  "ja": "認可・許可・制裁",
+  "note": "「認可」と「制裁」の両義に注意",
+  "ex": {
+   "en": "Students cannot use the gym at night without the official ( ) of the principal.",
+   "ans": "sanction",
+   "ch": [
+    "sanction",
+    "sanctuary",
+    "sewage",
+    "scope"
+   ],
+   "ja": "生徒は校長の正式な許可なしに夜に体育館を使えない。"
+  }
+ },
+ "sanctuary|n": {
+  "ja": "保護区・聖域",
+  "note": "wildlife sanctuary「野生生物保護区」",
+  "ex": {
+   "en": "This island is a ( ) for rare birds, so hunting is not allowed.",
+   "ans": "sanctuary",
+   "ch": [
+    "sanctuary",
+    "sanction",
+    "scope",
+    "sewage"
+   ],
+   "ja": "この島は珍しい鳥の保護区なので、狩猟は禁止されている。"
+  }
+ },
+ "scheme|n": {
+  "ja": "計画・制度",
+  "note": "米では「たくらみ」の意で使うことも",
+  "ex": {
+   "en": "The city started a new ( ) to encourage people to recycle more.",
+   "ans": "scheme",
+   "ch": [
+    "scheme",
+    "scope",
+    "sewage",
+    "shortfall"
+   ],
+   "ja": "市は人々にもっとリサイクルを促す新しい制度を始めた。"
+  }
+ },
+ "scope|n": {
+  "ja": "範囲・余地",
+  "note": "beyond the scope of A「Aの範囲外で」",
+  "ex": {
+   "en": "The ( ) of the investigation was widened to include three more companies.",
+   "ans": "scope",
+   "ch": [
+    "scope",
+    "scheme",
+    "sewage",
+    "slump"
+   ],
+   "ja": "調査の範囲が広げられ、さらに3社が対象に含まれた。"
+  }
+ },
+ "sewage|n": {
+  "ja": "下水・汚水",
+  "note": "sewer「下水管」",
+  "ex": {
+   "en": "Untreated ( ) was flowing into the river and polluting it.",
+   "ans": "sewage",
+   "ch": [
+    "sewage",
+    "slump",
+    "stakeholder",
+    "strain"
+   ],
+   "ja": "処理されていない下水が川に流れ込み、川を汚していた。"
+  }
+ },
+ "shareholder|n": {
+  "ja": "株主",
+  "note": "同 stockholder",
+  "ex": {
+   "en": "The company's ( ) voted to approve the new president at the annual meeting.",
+   "ans": "shareholders",
+   "ch": [
+    "shareholders",
+    "offenders",
+    "tribes",
+    "toxins"
+   ],
+   "ja": "その会社の株主は年次総会で新社長を承認する投票をした。"
+  }
+ },
+ "shortfall|n": {
+  "ja": "不足(額)",
+  "note": "a shortfall in A「Aの不足」",
+  "ex": {
+   "en": "A ( ) of 2 million yen in the budget forced the club to cancel its trip.",
+   "ans": "shortfall",
+   "ch": [
+    "shortfall",
+    "skepticism",
+    "stakeholder",
+    "strain"
+   ],
+   "ja": "予算が200万円不足したため、そのクラブは旅行を中止せざるを得なかった。"
+  }
+ },
+ "skepticism|n": {
+  "ja": "懐疑・疑い",
+  "note": "形 skeptical「懐疑的な」",
+  "ex": {
+   "en": "The scientist's claim was met with ( ) because she had little evidence.",
+   "ans": "skepticism",
+   "ch": [
+    "skepticism",
+    "slump",
+    "surplus",
+    "successor"
+   ],
+   "ja": "その科学者の主張は証拠が乏しかったため懐疑的に受け止められた。"
+  }
+ },
+ "slump|n": {
+  "ja": "不振・暴落",
+  "note": "動詞も同形「急落する」",
+  "ex": {
+   "en": "Sales of winter clothes went into a ( ) because of the warm weather.",
+   "ans": "slump",
+   "ch": [
+    "slump",
+    "surplus",
+    "successor",
+    "tenant"
+   ],
+   "ja": "暖かい天候のため冬服の売れ行きが落ち込んだ。"
+  }
+ },
+ "stakeholder|n": {
+  "ja": "利害関係者",
+  "note": "stake「利害関係」",
+  "ex": {
+   "en": "The city held meetings with all ( ), including residents and shop owners.",
+   "ans": "stakeholders",
+   "ch": [
+    "stakeholders",
+    "toxins",
+    "transitions",
+    "testimonies"
+   ],
+   "ja": "市は住民や商店主を含むすべての利害関係者と会合を開いた。"
+  }
+ },
+ "statistics|n": {
+  "ja": "統計(学)",
+  "note": "「統計学」の意では単数扱い",
+  "ex": {
+   "en": "The ( ) show that boys in this city sleep less than girls do.",
+   "ans": "statistics",
+   "ch": [
+    "statistics",
+    "tenants",
+    "toxins",
+    "tribes"
+   ],
+   "ja": "統計によると、この市の男子は女子より睡眠時間が短い。"
+  }
+ },
+ "strain|n": {
+  "ja": "緊張・負担",
+  "note": "動詞「（筋などを）痛める」",
+  "ex": {
+   "en": "Caring for her sick mother put a great ( ) on her.",
+   "ans": "strain",
+   "ch": [
+    "strain",
+    "surplus",
+    "tenant",
+    "territory"
+   ],
+   "ja": "病気の母親の介護は彼女に大きな負担をかけた。"
+  }
+ },
+ "successor|n": {
+  "ja": "後継者",
+  "note": "反 predecessor。動 succeed「継ぐ」",
+  "ex": {
+   "en": "The king chose his eldest son as his ( ).",
+   "ans": "successor",
+   "ch": [
+    "successor",
+    "surplus",
+    "tenant",
+    "testimony"
+   ],
+   "ja": "王は長男を後継者に選んだ。"
+  }
+ },
+ "surplus|n": {
+  "ja": "余り・黒字",
+  "note": "反 deficit「赤字」",
+  "ex": {
+   "en": "The farm produced a ( ) of tomatoes this year, so we gave some to our neighbors.",
+   "ans": "surplus",
+   "ch": [
+    "surplus",
+    "threshold",
+    "toxin",
+    "trauma"
+   ],
+   "ja": "今年は農場でトマトが余ったので、近所に少し分けた。"
+  }
+ },
+ "tenant|n": {
+  "ja": "借家人・賃借人",
+  "note": "反 landlord「家主」",
+  "ex": {
+   "en": "The ( ) complained to the landlord about the broken heater.",
+   "ans": "tenant",
+   "ch": [
+    "tenant",
+    "territory",
+    "testimony",
+    "threshold"
+   ],
+   "ja": "借家人は壊れた暖房について家主に苦情を言った。"
+  }
+ },
+ "territory|n": {
+  "ja": "領土・縄張り",
+  "note": "形 territorial「領土の」",
+  "ex": {
+   "en": "The two nations have argued over this small island ( ) for decades.",
+   "ans": "territory",
+   "ch": [
+    "territory",
+    "testimony",
+    "threshold",
+    "toxin"
+   ],
+   "ja": "両国は何十年もこの小さな島の領土をめぐって争ってきた。"
+  }
+ },
+ "testimony|n": {
+  "ja": "証言・証拠",
+  "note": "動 testify「証言する」",
+  "ex": {
+   "en": "The witness's ( ) in court helped prove that the man was innocent.",
+   "ans": "testimony",
+   "ch": [
+    "testimony",
+    "threshold",
+    "toxin",
+    "trauma"
+   ],
+   "ja": "法廷での目撃者の証言が男の無実の証明に役立った。"
+  }
+ },
+ "threshold|n": {
+  "ja": "敷居・境目",
+  "note": "on the threshold of A「Aの始まりに」",
+  "ex": {
+   "en": "The shy child paused at the ( ) of the classroom before going in.",
+   "ans": "threshold",
+   "ch": [
+    "threshold",
+    "toxin",
+    "trauma",
+    "tribe"
+   ],
+   "ja": "その内気な子は教室の敷居で立ち止まってから中に入った。"
+  }
+ },
+ "toxin|n": {
+  "ja": "毒素",
+  "note": "形 toxic「有毒な」",
+  "ex": {
+   "en": "The liver helps remove harmful ( ) from the blood.",
+   "ans": "toxins",
+   "ch": [
+    "toxins",
+    "tribes",
+    "transactions",
+    "tuitions"
+   ],
+   "ja": "肝臓は血液から有害な毒素を取り除く働きをする。"
+  }
+ },
+ "transaction|n": {
+  "ja": "取引・処理",
+  "note": "動 transact「取引する」",
+  "ex": {
+   "en": "Buying a house is the biggest financial ( ) most people ever make.",
+   "ans": "transaction",
+   "ch": [
+    "transaction",
+    "transition",
+    "trauma",
+    "tuition"
+   ],
+   "ja": "家の購入はほとんどの人にとって人生最大のお金の取引だ。"
+  }
+ },
+ "transition|n": {
+  "ja": "移り変わり・移行",
+  "note": "transition from A to B",
+  "ex": {
+   "en": "The country made a peaceful ( ) to democracy after the war.",
+   "ans": "transition",
+   "ch": [
+    "transition",
+    "transaction",
+    "tuition",
+    "vendor"
+   ],
+   "ja": "その国は戦後、民主主義へ平和的に移行した。"
+  }
+ },
+ "trauma|n": {
+  "ja": "心的外傷・トラウマ",
+  "note": "形 traumatic「心に傷を残す」",
+  "ex": {
+   "en": "Many children who survived the war still suffer from ( ).",
+   "ans": "trauma",
+   "ch": [
+    "trauma",
+    "tuition",
+    "vendor",
+    "venture"
+   ],
+   "ja": "戦争を生き延びた多くの子どもが今も心の傷に苦しんでいる。"
+  }
+ },
+ "tribe|n": {
+  "ja": "部族・種族",
+  "note": "形 tribal「部族の」",
+  "ex": {
+   "en": "The ( ) has lived in the Amazon rainforest for thousands of years.",
+   "ans": "tribe",
+   "ch": [
+    "tribe",
+    "vendor",
+    "venture",
+    "veteran"
+   ],
+   "ja": "その部族は何千年もアマゾンの熱帯雨林で暮らしてきた。"
+  }
+ },
+ "tuition|n": {
+  "ja": "授業料・指導",
+  "note": "tuition fees「授業料」",
+  "ex": {
+   "en": "The university raised its ( ) by 10% this year.",
+   "ans": "tuition",
+   "ch": [
+    "tuition",
+    "vendor",
+    "veteran",
+    "welfare"
+   ],
+   "ja": "その大学は今年授業料を10%値上げした。"
+  }
+ },
+ "vendor|n": {
+  "ja": "販売業者・物売り",
+  "note": "vending machine「自動販売機」",
+  "ex": {
+   "en": "A street ( ) was selling hot roasted sweet potatoes near the station.",
+   "ans": "vendor",
+   "ch": [
+    "vendor",
+    "veteran",
+    "venture",
+    "tribe"
+   ],
+   "ja": "駅の近くで露天商が熱々の焼き芋を売っていた。"
+  }
+ },
+ "venture|n": {
+  "ja": "冒険的事業・ベンチャー",
+  "note": "joint venture「合弁事業」",
+  "ex": {
+   "en": "My uncle quit his job to start a new business ( ) in Okinawa.",
+   "ans": "venture",
+   "ch": [
+    "venture",
+    "vendor",
+    "veteran",
+    "welfare"
+   ],
+   "ja": "おじは仕事を辞めて沖縄で新しい事業を始めた。"
+  }
+ },
+ "veteran|n": {
+  "ja": "ベテラン・退役軍人",
+  "note": "「熟練者」の意も",
+  "ex": {
+   "en": "My grandfather, a war ( ), rarely talks about his experiences.",
+   "ans": "veteran",
+   "ch": [
+    "veteran",
+    "vendor",
+    "venture",
+    "wilderness"
+   ],
+   "ja": "戦争を経験した元兵士の祖父は、自分の体験をめったに話さない。"
+  }
+ },
+ "welfare|n": {
+  "ja": "福祉",
+  "note": "welfare state「福祉国家」",
+  "ex": {
+   "en": "The government spends a lot of money on social ( ) for the elderly.",
+   "ans": "welfare",
+   "ch": [
+    "welfare",
+    "wilderness",
+    "veteran",
+    "vendor"
+   ],
+   "ja": "政府は高齢者のための社会福祉に多額のお金を使っている。"
+  }
+ },
+ "well-being|n": {
+  "ja": "幸福・健康",
+  "note": "同 welfare, happiness",
+  "ex": {
+   "en": "Getting enough sleep is important for both physical and mental ( ).",
+   "ans": "well-being",
+   "ch": [
+    "well-being",
+    "wilderness",
+    "venture",
+    "vendor"
+   ],
+   "ja": "十分な睡眠は心身両面の健康にとって大切だ。"
+  }
+ },
+ "wilderness|n": {
+  "ja": "荒野・未開の地",
+  "note": "発音 [wíldərnəs]",
+  "ex": {
+   "en": "The explorers spent two months in the Alaskan ( ) without seeing another person.",
+   "ans": "wilderness",
+   "ch": [
+    "wilderness",
+    "welfare",
+    "well-being",
+    "veteran"
+   ],
+   "ja": "探検家たちは誰にも会わずにアラスカの荒野で2か月過ごした。"
+  }
+ },
+ "abortion|n": {
+  "ja": "妊娠中絶",
+  "note": "動 abort「中止する」",
+  "ex": {
+   "en": "The debate over ( ) has divided public opinion in the United States for decades.",
+   "ans": "abortion",
+   "ch": [
+    "abortion",
+    "adversity",
+    "agony",
+    "abundance"
+   ],
+   "ja": "妊娠中絶をめぐる議論は何十年もアメリカの世論を二分してきた。"
+  }
+ },
+ "adversity|n": {
+  "ja": "逆境",
+  "note": "同 hardship, misfortune",
+  "ex": {
+   "en": "Overcoming ( ) in her childhood made her a strong and kind adult.",
+   "ans": "adversity",
+   "ch": [
+    "adversity",
+    "agony",
+    "abortion",
+    "abundance"
+   ],
+   "ja": "子ども時代に逆境を乗り越えたことで、彼女は強く優しい大人になった。"
+  }
+ },
+ "agony|n": {
+  "ja": "激しい苦痛",
+  "note": "in agony「もだえ苦しんで」",
+  "ex": {
+   "en": "The injured player lay on the field in ( ), holding his knee.",
+   "ans": "agony",
+   "ch": [
+    "agony",
+    "adversity",
+    "abundance",
+    "allowance"
+   ],
+   "ja": "けがをした選手はひざを抱えてグラウンドで苦しんでいた。"
+  }
+ }
+}

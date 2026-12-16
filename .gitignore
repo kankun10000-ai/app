@@ -1,0 +1,10 @@
+﻿# build.py で作り直せる出力
+dist/
+
+# ローカル設定
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+

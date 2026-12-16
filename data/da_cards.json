@@ -1,0 +1,812 @@
+[
+ {
+  "id": "DA-01",
+  "unit": "代名詞",
+  "title": "非人称の it（天候・時刻・距離・明暗）",
+  "level": "基礎",
+  "pattern": "It＋V ～（天候・寒暖・時刻・曜日・距離・明暗）",
+  "points": [
+   "天候・寒暖・時刻・曜日・距離・明暗を言う文の主語は it。「それ」とは訳さない。",
+   "It rains. / It is ten o'clock. / It is 3 km from A to B. / It is getting dark. のように使う。",
+   "There is は「～がある」と物の存在を言う形。天候や時刻そのものを主語にする文には使えない。"
+  ],
+  "examples": [
+   {
+    "en": "It was very windy on the day of the sports festival.",
+    "ja": "運動会の日はとても風が強かった。"
+   },
+   {
+    "en": "How long does it take from here to the lake by car?",
+    "ja": "ここから湖まで車でどのくらいかかりますか。"
+   }
+  ],
+  "steps": [
+   "文の中身が天候・時刻・距離・明暗かを見る",
+   "主語に当たる「もの」がなければ it を入れる"
+  ],
+  "pitfalls": [
+   "There を主語にしてしまう（×There is getting dark）。",
+   "This / That を使ってしまう → 指す物がないので it。"
+  ],
+  "related": [
+   "DA-02",
+   "DA-03"
+  ]
+ },
+ {
+  "id": "DA-02",
+  "unit": "代名詞",
+  "title": "状況の it・慣用の it",
+  "level": "基礎",
+  "pattern": "make it ／ Take it easy. ／ How is it going?",
+  "points": [
+   "it は具体的な物でなく、その場の状況をばくぜんと指すことがある。",
+   "make it ＝「間に合う・たどり着く・うまくいく・都合がつく」。make it to ～（～に間に合う）。",
+   "Take it easy.（気楽にね）／ How is it going?（調子はどう？）／ can't stand it when ～（～するのが我慢できない）。"
+  ],
+  "examples": [
+   {
+    "en": "We ran all the way and made it just before the gate closed.",
+    "ja": "ずっと走って、門が閉まる直前に間に合った。"
+   },
+   {
+    "en": "How's it going with your science project?",
+    "ja": "理科の研究はうまくいってる？"
+   }
+  ],
+  "steps": [
+   "決まった言い方（make ＿, take ＿ easy）の空所かを見る",
+   "指す物が前にない it は状況の it と考える"
+  ],
+  "pitfalls": [
+   "make that / make them としてしまう → 状況は it で受ける。"
+  ],
+  "related": [
+   "DA-01",
+   "DA-04"
+  ]
+ },
+ {
+  "id": "DA-03",
+  "unit": "代名詞",
+  "title": "形式主語 it",
+  "level": "基礎",
+  "pattern": "It is ～ to do ／ It is ～ that S V ／ It is ～ wh節",
+  "points": [
+   "長い主語（to do / that 節 / whether・wh 節）を後ろに回し、主語の位置に it を置く。",
+   "形式主語になれるのは it だけ。This / That / There は使えない。",
+   "It takes (人) 時間 to do ／ It remains to be seen whether ～ も同じ形。"
+  ],
+  "examples": [
+   {
+    "en": "It is exciting to watch the stars through a telescope.",
+    "ja": "望遠鏡で星を見るのはわくわくする。"
+   },
+   {
+    "en": "It is still unknown how the ancient stones were carried here.",
+    "ja": "古代の石がどうやってここへ運ばれたかはまだわかっていない。"
+   }
+  ],
+  "steps": [
+   "後ろに to do / that 節 / wh 節があるかを見る",
+   "あれば文頭は It、後ろの真主語の形（to do か that か）を確かめる"
+  ],
+  "pitfalls": [
+   "This / That を文頭に入れる。",
+   "真主語の to do を ～ing にする（×It is important eating ～）。"
+  ],
+  "related": [
+   "DA-01",
+   "DA-04"
+  ]
+ },
+ {
+  "id": "DA-04",
+  "unit": "代名詞",
+  "title": "it を含む慣用構文",
+  "level": "標準",
+  "pattern": "see to it that ～ ／ take it for granted that ～ ／ It occurs to A that ～",
+  "points": [
+   "see to it that ～ ＝「～するように取り計らう・気をつける」。it を落とさない。",
+   "take it for granted that ～ ＝「～を当然と思う」。it が that 節を指す（形式目的語）。",
+   "It occurs to A that ～ ＝「A に～という考えが浮かぶ」。It is (just) that ～ ＝「（実は）～というだけのことだ」。",
+   "I'd appreciate it if ～（～していただけるとありがたい）の it も if 節を指す。"
+  ],
+  "examples": [
+   {
+    "en": "Please see to it that the dog gets some water.",
+    "ja": "犬が水を飲めるようにしておいてください。"
+   },
+   {
+    "en": "It never occurred to me that he might be lonely.",
+    "ja": "彼が寂しいかもしれないとは思いもよらなかった。"
+   }
+  ],
+  "steps": [
+   "see to ＿ that / take ＿ for granted that の形かを見る",
+   "that 節の前に it が必要な型なら it を選ぶ"
+  ],
+  "pitfalls": [
+   "see to that ～ / take for granted that ～ と it を落とす。",
+   "occur の後の前置詞を for / on にする（正しくは to）。"
+  ],
+  "related": [
+   "DA-03",
+   "DA-02"
+  ]
+ },
+ {
+  "id": "DA-05",
+  "unit": "代名詞",
+  "title": "it と one",
+  "level": "基礎",
+  "pattern": "it＝前に出たその物そのもの／one＝同じ種類の不特定の1つ（a＋名詞）",
+  "points": [
+   "it は前に出た「まさにその物」（the＋名詞）を指す。",
+   "one は「同じ種類の物を1つ」（a＋名詞）の代わり。新しく買う・借りる物は one。",
+   "限定された「～の物」は the one（～）で表す。"
+  ],
+  "examples": [
+   {
+    "en": "I left my umbrella on the train, and nobody has found it yet.",
+    "ja": "電車に傘を忘れたが、まだだれも見つけてくれていない。"
+   },
+   {
+    "en": "My bike was stolen, so I'm going to get one at the shop.",
+    "ja": "自転車を盗まれたので、店で1台買うつもりだ。"
+   }
+  ],
+  "steps": [
+   "指しているのが「その物そのもの」か「同じ種類の別の物」かを考える",
+   "その物なら it、別の1つなら one"
+  ],
+  "pitfalls": [
+   "「同じ種類のを買う」に it を使う。",
+   "複数の物を受けるのに it / one を使う（→ them / ones）。"
+  ],
+  "related": [
+   "DA-06",
+   "DA-07"
+  ]
+ },
+ {
+  "id": "DA-06",
+  "unit": "代名詞",
+  "title": "one / ones の形",
+  "level": "基礎",
+  "pattern": "a＋形容詞＋one ／ the＋形容詞＋ones",
+  "points": [
+   "受ける名詞が単数なら one、複数なら ones。",
+   "形容詞が付くと a big one / the red ones の形になる（×a red ones）。",
+   "one は数えられる名詞の代わり。milk, water などの不可算名詞は one で受けられない（some などを使う）。"
+  ],
+  "examples": [
+   {
+    "en": "These gloves are too thin. I need warmer ones.",
+    "ja": "この手袋は薄すぎる。もっと暖かいのが必要だ。"
+   },
+   {
+    "en": "Which cup is yours, the white one or the green one?",
+    "ja": "どっちのカップがあなたの？白いの、それとも緑の？"
+   }
+  ],
+  "steps": [
+   "受ける名詞が単数か複数か、数えられるかを確かめる",
+   "単数→one、複数→ones、不可算→one は使えない"
+  ],
+  "pitfalls": [
+   "a＋形容詞＋ones としてしまう。",
+   "不可算名詞（milk など）を one で受ける。"
+  ],
+  "related": [
+   "DA-05"
+  ]
+ },
+ {
+  "id": "DA-07",
+  "unit": "代名詞",
+  "title": "that / those（比較対象のくり返し）",
+  "level": "基礎",
+  "pattern": "the＋名詞 of ～ のくり返し → that of ～（単数・不可算）／ those of ～（複数）",
+  "points": [
+   "比較の文で「the＋名詞」をくり返す代わりに that / those を使う。",
+   "受ける名詞が単数・不可算なら that、複数なら those。",
+   "it / one は of ～ などの修飾語句を後ろに付けてこの用法には使えない。"
+  ],
+  "examples": [
+   {
+    "en": "The climate of this island is warmer than that of the mainland.",
+    "ja": "この島の気候は本土の気候より暖かい。"
+   },
+   {
+    "en": "The leaves of this plant are bigger than those of that one.",
+    "ja": "この植物の葉はあの植物の葉より大きい。"
+   }
+  ],
+  "steps": [
+   "比べている2つが同じ種類の物か確かめる（人口と人口など）",
+   "くり返す名詞が単数なら that、複数なら those"
+  ],
+  "pitfalls": [
+   "it of ～ / one of ～ としてしまう。",
+   "複数名詞を that で受ける（単複の不一致）。"
+  ],
+  "related": [
+   "DA-05",
+   "DA-08"
+  ]
+ },
+ {
+  "id": "DA-08",
+  "unit": "代名詞",
+  "title": "those who ～ / those present",
+  "level": "基礎",
+  "pattern": "those who ～（～する人々）／ those＋形容詞・分詞",
+  "points": [
+   "those who ～ ＝「～する人々」。動詞は複数で受ける。",
+   "those present（出席者）/ those invited（招かれた人々）/ those injured（けが人）のように、形容詞・分詞を後ろに付けられる。",
+   "them / they / these はこの形では使えない。"
+  ],
+  "examples": [
+   {
+    "en": "Those who arrive late will have to wait outside.",
+    "ja": "遅れて来た人は外で待たなければならない。"
+   },
+   {
+    "en": "Food was given to those injured in the storm.",
+    "ja": "嵐でけがをした人々に食べ物が配られた。"
+   }
+  ],
+  "steps": [
+   "空所の後ろに who ～ か形容詞・分詞が続くかを見る",
+   "「～な人々」の意味なら those"
+  ],
+  "pitfalls": [
+   "them who ～ / these who ～ にする。",
+   "those present を present people と考える。"
+  ],
+  "related": [
+   "DA-07"
+  ]
+ },
+ {
+  "id": "DA-09",
+  "unit": "代名詞",
+  "title": "another / the other / others / the others",
+  "level": "基礎",
+  "pattern": "another（もう1つ）／ the other（残りの1つ）／ others（ほかの物・人）／ the others（残り全部）",
+  "points": [
+   "another ＝ an＋other。不特定の「もう1つ・別の1つ」。後ろに単数名詞（another five days のような数詞＋複数は可）。",
+   "the other ＝ 残りが1つに決まるとき。the others ＝ 残りが複数で全部のとき。",
+   "others ＝ 不特定の「ほかの人・物」。other は単独では使えず、名詞の前に置く。"
+  ],
+  "examples": [
+   {
+    "en": "This towel is wet. Can you bring me another?",
+    "ja": "このタオルはぬれている。別のを持ってきてくれる？"
+   },
+   {
+    "en": "Five of the eight runners finished; the others gave up.",
+    "ja": "8人の走者のうち5人が完走し、残りは途中でやめた。"
+   }
+  ],
+  "steps": [
+   "残りが決まっているか（the の有無）を考える",
+   "1つか複数かで the other / the others、another / others を選ぶ"
+  ],
+  "pitfalls": [
+   "another＋複数名詞にする（数詞が付く場合を除く）。",
+   "the other と another を取り違える。",
+   "other を単独で代名詞として使う。"
+  ],
+  "related": [
+   "DA-10",
+   "DA-11"
+  ]
+ },
+ {
+  "id": "DA-10",
+  "unit": "代名詞",
+  "title": "2者・複数の並べ方",
+  "level": "基礎",
+  "pattern": "one ～ the other（2つ）／ some ～ others（～もいれば…も）／ one after another",
+  "points": [
+   "2つのうち「一方は～、もう一方は…」は one ～ the other。",
+   "3つ以上を並べるときは one ～ another ～ the third（the other）。",
+   "some ～ others … ＝「～する人（物）もいれば…する人（物）もいる」。one after another ＝「次々に」。"
+  ],
+  "examples": [
+   {
+    "en": "He has two cars; one is red, and the other is silver.",
+    "ja": "彼は車を2台持っていて、1台は赤、もう1台は銀色だ。"
+   },
+   {
+    "en": "Some fish swim alone, and others swim in groups.",
+    "ja": "1匹で泳ぐ魚もいれば、群れで泳ぐ魚もいる。"
+   }
+  ],
+  "steps": [
+   "全体の数（2つか、3つ以上か、不特定か）を確かめる",
+   "2つ→one / the other、不特定→some / others"
+  ],
+  "pitfalls": [
+   "2者なのに one ～ another にする。",
+   "some ～ the other にする。"
+  ],
+  "related": [
+   "DA-09",
+   "DA-11"
+  ]
+ },
+ {
+  "id": "DA-11",
+  "unit": "代名詞",
+  "title": "A is one thing, B is another",
+  "level": "標準",
+  "pattern": "A is one thing, (and) B is another.（A と B は別物だ）",
+  "points": [
+   "「A と B は別のことだ」を A is one thing, B is another (thing). で表す。",
+   "It is one thing to do ～, and another to do …（～するのと…するのは別だ）の形もある。",
+   "another の代わりに the other / other は使えない。quite another（まったく別）と強めることも多い。"
+  ],
+  "examples": [
+   {
+    "en": "Reading a recipe is one thing; cooking the meal is another.",
+    "ja": "レシピを読むことと料理を作ることは別のことだ。"
+   },
+   {
+    "en": "It is one thing to start a business, and quite another to keep it going.",
+    "ja": "事業を始めるのと続けるのはまったく別のことだ。"
+   }
+  ],
+  "steps": [
+   "文の中に one thing があるかを見る",
+   "対になる語は another"
+  ],
+  "pitfalls": [
+   "B is the other / B is other とする。"
+  ],
+  "related": [
+   "DA-09",
+   "DA-10"
+  ]
+ },
+ {
+  "id": "DA-12",
+  "unit": "代名詞",
+  "title": "each other / one another",
+  "level": "基礎",
+  "pattern": "他動詞＋each other ／ 自動詞＋前置詞＋each other",
+  "points": [
+   "each other / one another ＝「お互い」。代名詞なので、他動詞の目的語には前置詞を付けない（help each other）。",
+   "自動詞のときは前置詞が必要（talk to each other / be at war with each other）。",
+   "所有格は each other's / one another's。each others は誤り。"
+  ],
+  "examples": [
+   {
+    "en": "The two neighbors greeted each other every morning.",
+    "ja": "2人の隣人は毎朝あいさつを交わした。"
+   },
+   {
+    "en": "The players shook hands and wrote to one another after the tournament.",
+    "ja": "選手たちは握手をし、大会の後も文通した。"
+   }
+  ],
+  "steps": [
+   "前の動詞が他動詞か自動詞かを確かめる",
+   "他動詞→each other、自動詞→前置詞＋each other"
+  ],
+  "pitfalls": [
+   "discuss with each other のように他動詞に前置詞を付ける。",
+   "each others / each other の所有格の形を間違える。"
+  ],
+  "related": [
+   "DA-13"
+  ]
+ },
+ {
+  "id": "DA-13",
+  "unit": "代名詞",
+  "title": "each / every",
+  "level": "基礎",
+  "pattern": "each (of the＋複数名詞)＋単数動詞 ／ every＋単数名詞＋単数動詞",
+  "points": [
+   "each は単独でも each of ～ でも使える。every は必ず名詞の前（×every of）。",
+   "each / every はどちらも単数扱い（Each of the boys has ～ / Every girl has ～）。",
+   "every two days ＝「2日ごとに」、every other day ＝「1日おきに」。"
+  ],
+  "examples": [
+   {
+    "en": "Each of the pianists plays for ten minutes.",
+    "ja": "ピアニストはそれぞれ10分間演奏する。"
+   },
+   {
+    "en": "The magazine comes out every three months.",
+    "ja": "その雑誌は3か月ごとに出る。"
+   }
+  ],
+  "steps": [
+   "空所の後ろが of ～ か名詞か、動詞が単数か複数かを見る",
+   "of が続けば each、every は名詞の前だけ"
+  ],
+  "pitfalls": [
+   "every of the students とする。",
+   "複数の動詞で受ける。",
+   "every two day と名詞を単数にする。"
+  ],
+  "related": [
+   "DA-14",
+   "DA-15",
+   "DA-16"
+  ]
+ },
+ {
+  "id": "DA-14",
+  "unit": "代名詞",
+  "title": "either / neither / both",
+  "level": "基礎",
+  "pattern": "2者：both（両方）／ either（どちらか・どちらでも）／ neither（どちらも～ない）",
+  "points": [
+   "either / neither / both は2つのものに使う。3つ以上には使わない。",
+   "either / neither は単数扱い、both は複数扱い。",
+   "either side（どちら側にも）＝ both sides。否定文の「どちらも～ない」は not ～ either ＝ neither。"
+  ],
+  "examples": [
+   {
+    "en": "You can sit on either side of the table.",
+    "ja": "テーブルのどちら側に座ってもいい。"
+   },
+   {
+    "en": "I tried two keys, but neither of them opened the door.",
+    "ja": "鍵を2本試したが、どちらでもドアは開かなかった。"
+   }
+  ],
+  "steps": [
+   "対象が2つか3つ以上かを確かめる",
+   "2つなら both / either / neither から意味で選ぶ"
+  ],
+  "pitfalls": [
+   "3者以上に neither / both を使う。",
+   "both に単数名詞を続ける（both side）。"
+  ],
+  "related": [
+   "DA-15",
+   "DA-13"
+  ]
+ },
+ {
+  "id": "DA-15",
+  "unit": "代名詞",
+  "title": "all / none / any（3者以上）",
+  "level": "基礎",
+  "pattern": "3者以上：all（全部）／ any（どれでも）／ none（どれも～ない）",
+  "points": [
+   "3つ（3人）以上には all / any / none を使う。",
+   "none of＋不可算名詞は単数扱い（None of the money was ～）。",
+   "none は代名詞なので「no of」とは言わない。"
+  ],
+  "examples": [
+   {
+    "en": "All of the five puzzles were too hard for me.",
+    "ja": "5つのパズルはどれも私には難しすぎた。"
+   },
+   {
+    "en": "None of the food was left after the party.",
+    "ja": "パーティーの後、食べ物は何も残っていなかった。"
+   }
+  ],
+  "steps": [
+   "対象の数が3つ以上かを確かめる",
+   "3つ以上なら all / any / none から意味で選ぶ"
+  ],
+  "pitfalls": [
+   "3者以上に both / neither / either を使う。",
+   "No of ～ とする。"
+  ],
+  "related": [
+   "DA-14",
+   "DA-19"
+  ]
+ },
+ {
+  "id": "DA-16",
+  "unit": "代名詞",
+  "title": "all / both / each の位置",
+  "level": "基礎",
+  "pattern": "一般動詞の前（We all go）／ be動詞・助動詞の後（They are all / have all done）",
+  "points": [
+   "主語と同じものを指す all / both / each は、一般動詞の前に置く（They both like ～）。",
+   "be動詞・助動詞があるときはその後に置く（We are all ～ / They have all gone）。",
+   "動詞の数は主語に合わせる（They both come / We were all ～）。"
+  ],
+  "examples": [
+   {
+    "en": "My cousins all play the guitar.",
+    "ja": "私のいとこたちはみんなギターを弾く。"
+   },
+   {
+    "en": "The workers have both gone home.",
+    "ja": "作業員は2人とも帰宅した。"
+   }
+  ],
+  "steps": [
+   "動詞が一般動詞か、be動詞・助動詞があるかを見る",
+   "一般動詞→その前、be・助動詞→その後"
+  ],
+  "pitfalls": [
+   "一般動詞の後に all を置く（×We go all）。",
+   "主語が複数なのに動詞を単数にする。"
+  ],
+  "related": [
+   "DA-13"
+  ]
+ },
+ {
+  "id": "DA-17",
+  "unit": "代名詞",
+  "title": "most / most of the / almost all",
+  "level": "基礎",
+  "pattern": "most＋名詞（一般）／ most of the＋名詞（特定）／ almost all (of the)＋名詞",
+  "points": [
+   "most＋名詞 ＝ 一般に「たいていの～」。most of＋the / my / these＋名詞 ＝ 特定の集団の大部分。",
+   "almost は副詞なので名詞を直接修飾できない。almost all / almost every / almost everyone の形で使う。",
+   "the most of ～ とは言わない。mostly は「主に・たいてい」の副詞。"
+  ],
+  "examples": [
+   {
+    "en": "Most birds can fly, but penguins cannot.",
+    "ja": "たいていの鳥は飛べるが、ペンギンは飛べない。"
+   },
+   {
+    "en": "Almost all of the tickets were sold in an hour.",
+    "ja": "チケットのほとんどが1時間で売れた。"
+   }
+  ],
+  "steps": [
+   "後ろが名詞だけか、the / my などの付いた名詞か、all / every かを見る",
+   "名詞だけ→most、of the →most of、all / every →almost"
+  ],
+  "pitfalls": [
+   "most of students（the がない）。",
+   "almost students（almost が名詞を直接修飾）。",
+   "the most of ～ とする。"
+  ],
+  "related": [
+   "DA-15"
+  ]
+ },
+ {
+  "id": "DA-18",
+  "unit": "代名詞",
+  "title": "some / any",
+  "level": "基礎",
+  "pattern": "some＝肯定・勧誘・依頼 ／ any＝否定・疑問・条件 ／ 肯定文の any＝「どんな～でも」",
+  "points": [
+   "some は肯定文。人に物をすすめる・頼む疑問文（Would you like some ～?）でも some。",
+   "any は否定文・疑問文・if 節。hardly / without の後も any。",
+   "肯定文の any ＝「どんな～でも」（Any child knows ～ / any time you like）。"
+  ],
+  "examples": [
+   {
+    "en": "Would you like some tea?",
+    "ja": "お茶はいかがですか。"
+   },
+   {
+    "en": "You can call me any time you want.",
+    "ja": "いつでも好きなときに電話していいよ。"
+   }
+  ],
+  "steps": [
+   "文が肯定・否定・疑問のどれか、すすめ・頼みかを見る",
+   "肯定やすすめは some、否定・疑問は any、「どんな～でも」は any"
+  ],
+  "pitfalls": [
+   "すすめの疑問文に any を使う。",
+   "肯定文の any の意味（どんな～でも）を取り違える。"
+  ],
+  "related": [
+   "DA-19"
+  ]
+ },
+ {
+  "id": "DA-19",
+  "unit": "代名詞",
+  "title": "no / none / nothing / no one",
+  "level": "基礎",
+  "pattern": "no＋名詞 ／ none（of ～）／ nothing（物）／ no one・nobody（人）",
+  "points": [
+   "no は形容詞で名詞の前に置く（no students）。",
+   "none は代名詞で単独か none of ～ で使う（×no of / ×none students）。",
+   "人は no one / nobody、物は nothing。"
+  ],
+  "examples": [
+   {
+    "en": "There was no milk in the fridge.",
+    "ja": "冷蔵庫には牛乳がなかった。"
+   },
+   {
+    "en": "Nobody noticed that the clock had stopped.",
+    "ja": "時計が止まっていることにだれも気づかなかった。"
+   }
+  ],
+  "steps": [
+   "空所の後ろが名詞か of か何もないかを見る",
+   "名詞→no、of・単独→none、人→nobody、物→nothing"
+  ],
+  "pitfalls": [
+   "none＋名詞（none students）にする。",
+   "No of them とする。"
+  ],
+  "related": [
+   "DA-15",
+   "DA-18"
+  ]
+ },
+ {
+  "id": "DA-20",
+  "unit": "代名詞",
+  "title": "-thing / -one＋形容詞・else",
+  "level": "基礎",
+  "pattern": "something＋形容詞（＋to do）／ anyone else",
+  "points": [
+   "-thing / -one / -body で終わる代名詞を修飾する形容詞は後ろに置く（something cold）。",
+   "to do を付けるときは something cold to drink の順。",
+   "else（ほかの）も後ろに置く（anyone else / something else）。"
+  ],
+  "examples": [
+   {
+    "en": "I'd like something sweet after dinner.",
+    "ja": "夕食後に何か甘いものがほしい。"
+   },
+   {
+    "en": "Is there anyone else who wants to try?",
+    "ja": "ほかにやってみたい人はいますか。"
+   }
+  ],
+  "steps": [
+   "-thing / -one の語と形容詞・else の並び方を見る",
+   "代名詞→形容詞（→to do）の順"
+  ],
+  "pitfalls": [
+   "cold something のように形容詞を前に置く。",
+   "else anyone とする。"
+  ],
+  "related": [
+   "DA-18"
+  ]
+ },
+ {
+  "id": "DA-21",
+  "unit": "代名詞",
+  "title": "再帰代名詞：目的語になる動詞",
+  "level": "基礎",
+  "pattern": "enjoy oneself ／ help oneself to ～ ／ seat oneself ／ absent oneself from ～ ／ devote oneself to ～",
+  "points": [
+   "主語と目的語が同じ人（物）なら目的語は -self / -selves。",
+   "enjoy oneself（楽しむ）、hurt oneself（けがをする）、make oneself at home（くつろぐ）。",
+   "help oneself to ～（～を自由に取って食べる）、seat oneself（座る）、absent oneself from ～（～を欠席する）、devote oneself to ～（～に打ち込む）。"
+  ],
+  "examples": [
+   {
+    "en": "Did you enjoy yourselves at the concert?",
+    "ja": "コンサートは楽しかった？"
+   },
+   {
+    "en": "He devoted himself to protecting wild birds.",
+    "ja": "彼は野鳥の保護に打ち込んだ。"
+   }
+  ],
+  "steps": [
+   "主語と目的語が同じ人かを確かめる",
+   "同じなら主語に合った -self / -selves を選ぶ"
+  ],
+  "pitfalls": [
+   "enjoy の後に目的語を置かない（×We enjoyed very much）。",
+   "him / her など目的格にして別人の意味にしてしまう。",
+   "help yourself with ～ とする（正しくは to）。"
+  ],
+  "related": [
+   "DA-22"
+  ]
+ },
+ {
+  "id": "DA-22",
+  "unit": "代名詞",
+  "title": "再帰代名詞の慣用句",
+  "level": "基礎",
+  "pattern": "by oneself ／ for oneself ／ in itself ／ beside oneself ／ between ourselves",
+  "points": [
+   "by oneself ＝「ひとりで・ひとりきりで」、by itself ＝「ひとりでに」。",
+   "for oneself ＝「自分で（独力で）・自分のために」。",
+   "in itself ＝「それ自体は・本来」、of itself ＝「ひとりでに」、beside oneself (with ～) ＝「（～で）我を忘れて」。",
+   "between ourselves ＝「ここだけの話」。"
+  ],
+  "examples": [
+   {
+    "en": "My little brother can ride a bike by himself now.",
+    "ja": "弟はもう一人で自転車に乗れる。"
+   },
+   {
+    "en": "She was beside herself with excitement before the trip.",
+    "ja": "彼女は旅行の前、興奮して我を忘れていた。"
+   }
+  ],
+  "steps": [
+   "前置詞＋-self のまとまりの意味を思い出す",
+   "文の意味（ひとりで・自分で・それ自体・我を忘れて）に合うものを選ぶ"
+  ],
+  "pitfalls": [
+   "for oneself と by oneself を取り違える。",
+   "himself を his self と書く。"
+  ],
+  "related": [
+   "DA-21"
+  ]
+ },
+ {
+  "id": "DA-23",
+  "unit": "代名詞",
+  "title": "人称代名詞の格",
+  "level": "基礎",
+  "pattern": "前置詞の後は目的格（between you and me / for her and me）",
+  "points": [
+   "前置詞（between, for, with, to, except など）の後の代名詞は目的格。",
+   "and で2つ並んでも同じ（for my sister and me）。",
+   "「主格に見えるほうが丁寧」と考えて I / he を入れるのは誤り。"
+  ],
+  "examples": [
+   {
+    "en": "The coach gave the ball to Yuki and me.",
+    "ja": "コーチはユキと私にボールを渡した。"
+   },
+   {
+    "en": "Everyone except him knew the answer.",
+    "ja": "彼以外はみんな答えを知っていた。"
+   }
+  ],
+  "steps": [
+   "代名詞の前に前置詞があるかを見る",
+   "あれば目的格（me / him / her / us / them）"
+  ],
+  "pitfalls": [
+   "between you and I とする。",
+   "for he and I とする。"
+  ],
+  "related": [
+   "DA-21"
+  ]
+ },
+ {
+  "id": "DA-24",
+  "unit": "代名詞",
+  "title": "so / not / such の代用",
+  "level": "基礎",
+  "pattern": "I think so. ／ I'm afraid not. ／ I hope not. ／ If so ／ such ／ as such",
+  "points": [
+   "think / believe / hope / be afraid の後の so は肯定の that 節、not は否定の that 節の代わり。",
+   "I don't think so. はふつうの否定。I hope not. ／ I'm afraid not. は否定の that 節の代わり（×I don't hope so）。",
+   "If so（もしそうなら）、such（そのようなもの）、as such（それ自体として・その資格で）、such that ～（～するようなもの）。"
+  ],
+  "examples": [
+   {
+    "en": "Will the train be on time? — I believe so.",
+    "ja": "電車は時間どおりに来る？―そう思うよ。"
+   },
+   {
+    "en": "Is the shop closed today? — I'm afraid so.",
+    "ja": "今日店は閉まってる？―残念ながらそうだよ。"
+   }
+  ],
+  "steps": [
+   "空所が前の文の内容の代わりかを見る",
+   "肯定内容なら so、否定内容なら not、名詞の代わりなら such"
+  ],
+  "pitfalls": [
+   "I think it とする。",
+   "I hope not と I don't hope so を取り違える。"
+  ],
+  "related": [
+   "DA-02"
+  ]
+ }
+]

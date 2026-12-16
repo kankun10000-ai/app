@@ -1,0 +1,4142 @@
+[
+ {
+  "id": "DA-K-001",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "DA-12",
+  "type": "空所補充",
+  "stem": "Tom and Mary looked at ( ) and smiled.",
+  "choices": [
+   "other each",
+   "each others",
+   "every other",
+   "each other"
+  ],
+  "answer": "each other",
+  "ja": "トムとメアリーは見つめ合ってほほえんだ。",
+  "why": "「お互い」は each other。look at の at の後に置く。",
+  "wrong": {
+   "each others": "each others という形はない。",
+   "other each": "other each という語順はない。",
+   "every other": "every other は「1つおきの」の意味で、後に名詞が必要。"
+  }
+ },
+ {
+  "id": "DA-K-002",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "DA-16",
+  "type": "空所補充",
+  "stem": "We ( ) to the same school.",
+  "choices": [
+   "goes all",
+   "go all",
+   "all go",
+   "all goes"
+  ],
+  "answer": "all go",
+  "ja": "私たちはみんな同じ学校に通っている。",
+  "why": "all は一般動詞の前に置き、動詞は主語 We に合わせて go。",
+  "wrong": {
+   "go all": "all は一般動詞の後には置かない。",
+   "all goes": "主語 We に goes は合わない。",
+   "goes all": "主語 We に goes は合わず、all の位置も誤り。"
+  }
+ },
+ {
+  "id": "DA-K-003",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "DA-07",
+  "type": "空所補充",
+  "stem": "The population of Tokyo is larger than ( ) of Osaka.",
+  "choices": [
+   "one",
+   "that",
+   "it",
+   "those"
+  ],
+  "answer": "that",
+  "ja": "東京の人口は大阪の人口より多い。",
+  "why": "the population（単数）のくり返しを避けるので that of ～。",
+  "wrong": {
+   "those": "those は複数名詞を受ける。population は単数。",
+   "it": "it は of ～ を後ろに付けてこの用法には使えない。",
+   "one": "one は数えられる名詞の代わりで、population のくり返しには使わない。"
+  }
+ },
+ {
+  "id": "DA-K-004",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "DA-01",
+  "type": "空所補充",
+  "stem": "( ) is getting dark outside, so let's go home.",
+  "choices": [
+   "One",
+   "It",
+   "There",
+   "This"
+  ],
+  "answer": "It",
+  "ja": "外は暗くなってきたから、家に帰ろう。",
+  "why": "明暗を言う文の主語は非人称の it。",
+  "wrong": {
+   "There": "There is は物の存在を言う形で、明暗の主語にはならない。",
+   "This": "This は目の前の特定の物を指すので、明暗の主語には使わない。",
+   "One": "One は「同じ種類の1つ」を表し、明暗の主語にならない。"
+  }
+ },
+ {
+  "id": "DA-K-005",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "DA-21",
+  "type": "空所補充",
+  "stem": "Ken hurt ( ) when he fell off his bike.",
+  "choices": [
+   "him",
+   "his",
+   "he",
+   "himself"
+  ],
+  "answer": "himself",
+  "ja": "ケンは自転車から落ちてけがをした。",
+  "why": "主語と目的語が同じ人なので再帰代名詞 himself。",
+  "wrong": {
+   "him": "him だとケンとは別の男性をけがさせた意味になる。",
+   "his": "his は所有格で、後ろに名詞が必要。",
+   "he": "he は主格で目的語にならない。"
+  }
+ },
+ {
+  "id": "DA-K-006",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "DA-20",
+  "type": "空所補充",
+  "stem": "I want ( ) to drink.",
+  "choices": [
+   "something cold",
+   "cold something",
+   "something colds",
+   "cold anything"
+  ],
+  "answer": "something cold",
+  "ja": "何か冷たい飲み物がほしい。",
+  "why": "something を修飾する形容詞は後ろに置く。",
+  "wrong": {
+   "cold something": "形容詞は something の前に置けない。",
+   "cold anything": "形容詞は anything の前に置けず、肯定文の意味にも合わない。",
+   "something colds": "形容詞 cold に s は付かない。"
+  }
+ },
+ {
+  "id": "DA-K-007",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "DA-22",
+  "type": "空所補充",
+  "stem": "My grandmother lives ( ) in a small house.",
+  "choices": [
+   "of herself",
+   "in herself",
+   "by herself",
+   "for herself"
+  ],
+  "answer": "by herself",
+  "ja": "祖母は小さな家でひとりで暮らしている。",
+  "why": "by oneself で「ひとりで」。",
+  "wrong": {
+   "for herself": "for oneself は「自分のために・独力で」で、「ひとりで暮らす」には使わない。",
+   "of herself": "of oneself は「ひとりでに」で、人の暮らしには合わない。",
+   "in herself": "in oneself は「それ自体」の意味で、合わない。"
+  }
+ },
+ {
+  "id": "DA-K-008",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "DA-03",
+  "type": "空所補充",
+  "stem": "It is true ( ) the museum will close next year.",
+  "choices": [
+   "that",
+   "it",
+   "which",
+   "what"
+  ],
+  "answer": "that",
+  "ja": "その博物館が来年閉館するのは本当だ。",
+  "why": "It is ～ that S V の形。that 節が真主語。",
+  "wrong": {
+   "what": "what の後は名詞が欠けた形になるが、ここは完全な文。",
+   "which": "which は関係代名詞・疑問詞で、真主語の節を導けない。",
+   "it": "it は接続詞ではないので、後ろの文をつなげない。"
+  }
+ },
+ {
+  "id": "DA-K-009",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "DA-09",
+  "type": "空所補充",
+  "stem": "This cake is delicious. May I have ( ) piece?",
+  "choices": [
+   "other",
+   "others",
+   "another",
+   "the other"
+  ],
+  "answer": "another",
+  "ja": "このケーキはおいしい。もう1切れもらえますか。",
+  "why": "不特定の「もう1つ」で単数名詞が続くので another。",
+  "wrong": {
+   "other": "other は単数の数えられる名詞の前に単独で置けない。",
+   "the other": "the other は残りが1つに決まっているときに使う。",
+   "others": "others は代名詞で、後ろに名詞を置けない。"
+  }
+ },
+ {
+  "id": "DA-K-010",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "DA-13",
+  "type": "空所補充",
+  "stem": "Each of the rooms ( ) a TV.",
+  "choices": [
+   "were",
+   "have",
+   "has",
+   "are"
+  ],
+  "answer": "has",
+  "ja": "どの部屋にもテレビがある。",
+  "why": "each は単数扱いなので has。",
+  "wrong": {
+   "have": "each は単数扱いなので have は使えない。",
+   "are": "are は複数の be動詞で、意味も合わない。",
+   "were": "were は複数の be動詞で、意味も合わない。"
+  }
+ },
+ {
+  "id": "DA-K-011",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "DA-22",
+  "type": "空所補充",
+  "stem": "You should do your homework ( ). Don't ask your brother.",
+  "choices": [
+   "of yourself",
+   "in yourself",
+   "beside yourself",
+   "for yourself"
+  ],
+  "answer": "for yourself",
+  "ja": "宿題は自分でやるべきだ。兄に頼んではいけない。",
+  "why": "for oneself で「自分で（独力で）」。",
+  "wrong": {
+   "of yourself": "of oneself は「ひとりでに」で、人が意図してすることには使わない。",
+   "in yourself": "in oneself は「それ自体」の意味で合わない。",
+   "beside yourself": "beside oneself は「我を忘れて」の意味で合わない。"
+  }
+ },
+ {
+  "id": "DA-K-012",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "DA-12",
+  "type": "空所補充",
+  "stem": "My parents often help ( ) in the kitchen.",
+  "choices": [
+   "each other",
+   "with each other",
+   "to each other",
+   "each others"
+  ],
+  "answer": "each other",
+  "ja": "両親は台所でよく助け合っている。",
+  "why": "help は他動詞なので、目的語 each other を前置詞なしで置く。",
+  "wrong": {
+   "with each other": "help は他動詞なので with は不要。",
+   "to each other": "help は他動詞なので to は不要。",
+   "each others": "each others という形はない。"
+  }
+ },
+ {
+  "id": "DA-K-013",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "DA-16",
+  "type": "空所補充",
+  "stem": "They ( ) very tired after the long walk.",
+  "choices": [
+   "were all",
+   "all was",
+   "was all",
+   "were every"
+  ],
+  "answer": "were all",
+  "ja": "長い散歩の後、彼らはみんなとても疲れていた。",
+  "why": "be動詞があるときは all をその後に置く。主語 They なので were。",
+  "wrong": {
+   "was all": "主語 They に was は合わない。",
+   "all was": "主語 They に was は合わない。",
+   "were every": "every は名詞の前に置く語で、単独では使えない。"
+  }
+ },
+ {
+  "id": "DA-K-014",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "DA-21",
+  "type": "空所補充",
+  "stem": "Please make ( ) at home.",
+  "choices": [
+   "yours",
+   "yourself",
+   "your",
+   "you"
+  ],
+  "answer": "yourself",
+  "ja": "どうぞくつろいでください。",
+  "why": "make oneself at home で「くつろぐ」。",
+  "wrong": {
+   "you": "you では決まった言い方にならない。",
+   "yours": "yours は所有代名詞で、この形にはならない。",
+   "your": "your は所有格で、後ろに名詞が必要。"
+  }
+ },
+ {
+  "id": "DA-K-015",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "DA-03",
+  "type": "空所補充",
+  "stem": "( ) is not clear who broke the window.",
+  "choices": [
+   "It",
+   "What",
+   "That",
+   "This"
+  ],
+  "answer": "It",
+  "ja": "だれが窓を割ったのかははっきりしない。",
+  "why": "who ～ の節が真主語で、文頭は形式主語の it。",
+  "wrong": {
+   "That": "That は形式主語にならない。",
+   "This": "This は形式主語にならない。",
+   "What": "What を主語にすると、後ろの who 節がつながらない。"
+  }
+ },
+ {
+  "id": "DA-K-016",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "DA-20",
+  "type": "空所補充",
+  "stem": "Is there ( ) in today's newspaper?",
+  "choices": [
+   "anything interestingly",
+   "interesting anything",
+   "anything interesting",
+   "interesting something"
+  ],
+  "answer": "anything interesting",
+  "ja": "今日の新聞に何かおもしろいことは載っていますか。",
+  "why": "anything を修飾する形容詞は後ろに置く。",
+  "wrong": {
+   "interesting anything": "形容詞は anything の前に置けない。",
+   "interesting something": "形容詞は something の前に置けない。",
+   "anything interestingly": "代名詞を修飾するのは形容詞で、副詞 interestingly ではない。"
+  }
+ },
+ {
+  "id": "DA-K-017",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "DA-01",
+  "type": "空所補充",
+  "stem": "( ) is about two kilometers from my house to the station.",
+  "choices": [
+   "That",
+   "This",
+   "There",
+   "It"
+  ],
+  "answer": "It",
+  "ja": "家から駅まで約2キロある。",
+  "why": "距離を言う文の主語は非人称の it。",
+  "wrong": {
+   "There": "There is の後ろには存在する物の名詞が来る。距離の主語には使えない。",
+   "That": "That は特定の物を指す語で、距離の主語には使わない。",
+   "This": "This は特定の物を指す語で、距離の主語には使わない。"
+  }
+ },
+ {
+  "id": "DA-K-018",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "DA-09",
+  "type": "空所補充",
+  "stem": "I have three cats. One is black, and ( ) are white.",
+  "choices": [
+   "the others",
+   "others",
+   "another",
+   "the other"
+  ],
+  "answer": "the others",
+  "ja": "私はネコを3匹飼っている。1匹は黒で、残りは白だ。",
+  "why": "3匹のうち残り全部（2匹）なので the others。",
+  "wrong": {
+   "others": "others は不特定の「ほかの物」で、残り全部を表せない。",
+   "another": "another は単数で、are と合わない。",
+   "the other": "the other は残り1つのときに使う。残りは2匹。"
+  }
+ },
+ {
+  "id": "DA-K-019",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "DA-07",
+  "type": "空所補充",
+  "stem": "The ears of a rabbit are longer than ( ) of a cat.",
+  "choices": [
+   "them",
+   "that",
+   "those",
+   "ones"
+  ],
+  "answer": "those",
+  "ja": "ウサギの耳はネコの耳より長い。",
+  "why": "the ears（複数）のくり返しを避けるので those of ～。",
+  "wrong": {
+   "that": "that は単数名詞を受ける。ears は複数。",
+   "them": "them は of ～ を後ろに付けて使えない。",
+   "ones": "ones は the なしで of ～ を続ける形にはしない。"
+  }
+ },
+ {
+  "id": "DA-K-020",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "DA-13",
+  "type": "空所補充",
+  "stem": "The bus to the airport leaves every ( ).",
+  "choices": [
+   "twenty minutes",
+   "twenty minute",
+   "minutes twenty",
+   "of twenty minutes"
+  ],
+  "answer": "twenty minutes",
+  "ja": "空港行きのバスは20分ごとに出る。",
+  "why": "every＋数詞＋複数名詞で「～ごとに」。",
+  "wrong": {
+   "twenty minute": "数詞 twenty の後は複数形 minutes にする。",
+   "of twenty minutes": "every の後に of は置けない。",
+   "minutes twenty": "数詞は名詞の前に置く。"
+  }
+ },
+ {
+  "id": "DA-K-021",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "DA-23",
+  "type": "空所補充",
+  "stem": "This is a secret between you and ( ).",
+  "choices": [
+   "I",
+   "mine",
+   "me",
+   "my"
+  ],
+  "answer": "me",
+  "ja": "これはあなたと私だけの秘密だ。",
+  "why": "前置詞 between の後は目的格。you and の後も目的格 me。",
+  "wrong": {
+   "I": "前置詞の後に主格 I は置けない。",
+   "my": "my は所有格で、後ろに名詞が必要。",
+   "mine": "mine は「私のもの」で、意味が合わない。"
+  }
+ },
+ {
+  "id": "DA-K-022",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "DA-20",
+  "type": "空所補充",
+  "stem": "Did you see ( ) at the party?",
+  "choices": [
+   "else anyone",
+   "anyone else",
+   "anyone other",
+   "other anyone"
+  ],
+  "answer": "anyone else",
+  "ja": "パーティーでほかにだれか見かけましたか。",
+  "why": "else（ほかの）は anyone の後ろに置く。",
+  "wrong": {
+   "else anyone": "else は anyone の前に置けない。",
+   "anyone other": "other は anyone の後ろに単独で置けない。",
+   "other anyone": "other は anyone の前に置けない。"
+  }
+ },
+ {
+  "id": "DA-K-023",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "DA-09",
+  "type": "空所補充",
+  "stem": "( ) student came to see you while you were out.",
+  "choices": [
+   "Others",
+   "Other",
+   "Another",
+   "The others"
+  ],
+  "answer": "Another",
+  "ja": "あなたが留守の間に、別の生徒があなたに会いに来た。",
+  "why": "単数名詞 student の前で「別の1人」なので another。",
+  "wrong": {
+   "Other": "Other は単数の数えられる名詞の前に単独で置けない。",
+   "Others": "Others は代名詞で、後ろに名詞を置けない。",
+   "The others": "The others は代名詞で、後ろに名詞を置けない。"
+  }
+ },
+ {
+  "id": "DA-K-024",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "DA-14",
+  "type": "空所補充",
+  "stem": "I have two dictionaries, but ( ) of them is useful.",
+  "choices": [
+   "both",
+   "neither",
+   "none",
+   "all"
+  ],
+  "answer": "neither",
+  "ja": "辞書を2冊持っているが、どちらも役に立たない。",
+  "why": "2つについて「どちらも～ない」は neither。",
+  "wrong": {
+   "none": "none は3つ以上に使う。",
+   "both": "both は複数扱いで is と合わず、but の後の意味にも合わない。",
+   "all": "all は3つ以上に使い、is とも合わない。"
+  }
+ },
+ {
+  "id": "DA-K-025",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "DA-01",
+  "type": "空所補充",
+  "stem": "What time is ( ) in London now?",
+  "choices": [
+   "it",
+   "one",
+   "there",
+   "this"
+  ],
+  "answer": "it",
+  "ja": "今ロンドンは何時ですか。",
+  "why": "時刻を言う文の主語は非人称の it。",
+  "wrong": {
+   "there": "there は存在を言う文の形で、時刻の主語にならない。",
+   "this": "this は特定の物を指す語で、時刻の主語には使わない。",
+   "one": "one は名詞の代わりで、時刻の主語にならない。"
+  }
+ },
+ {
+  "id": "DA-K-026",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "DA-05",
+  "type": "空所補充",
+  "stem": "I lost my umbrella, so I have to buy a new ( ).",
+  "choices": [
+   "ones",
+   "one",
+   "other",
+   "it"
+  ],
+  "answer": "one",
+  "ja": "傘をなくしたので、新しいのを買わなければならない。",
+  "why": "なくした傘そのものではなく、同じ種類の傘を1本買うので one。",
+  "wrong": {
+   "it": "it はなくしたその傘そのものを指してしまう。",
+   "ones": "ones は複数なので a new とは合わない。",
+   "other": "other は単独で代名詞として使えない。"
+  }
+ },
+ {
+  "id": "DA-K-027",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "DA-08",
+  "type": "空所補充",
+  "stem": "The teacher praised ( ) who finished the test early.",
+  "choices": [
+   "they",
+   "them",
+   "these",
+   "those"
+  ],
+  "answer": "those",
+  "ja": "先生はテストを早く終えた人たちをほめた。",
+  "why": "those who ～ で「～する人々」。",
+  "wrong": {
+   "them": "them は who 節を後ろに付けて使えない。",
+   "these": "these who という形はない。",
+   "they": "they は主格で、praised の目的語にならない。"
+  }
+ },
+ {
+  "id": "DA-K-028",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "DA-18",
+  "type": "空所補充",
+  "stem": "Would you like ( ) coffee?",
+  "choices": [
+   "none",
+   "some",
+   "any",
+   "no"
+  ],
+  "answer": "some",
+  "ja": "コーヒーはいかがですか。",
+  "why": "人に物をすすめる疑問文では some を使う。",
+  "wrong": {
+   "any": "すすめる疑問文では any ではなく some。",
+   "no": "no では「コーヒーなし」をすすめることになる。",
+   "none": "none は代名詞で名詞の前に置けない。"
+  }
+ },
+ {
+  "id": "DA-K-029",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "DA-02",
+  "type": "空所補充",
+  "stem": "Hurry up, or we won't make ( ) to the station in time.",
+  "choices": [
+   "it",
+   "that",
+   "them",
+   "this"
+  ],
+  "answer": "it",
+  "ja": "急がないと、駅に時間までにたどり着けないよ。",
+  "why": "make it (to ～) で「（～に）間に合う・たどり着く」。it は状況を指す。",
+  "wrong": {
+   "that": "make that では「間に合う」の意味にならない。",
+   "them": "them は複数の物を指すが、受ける名詞がない。",
+   "this": "make this では「間に合う」の意味にならない。"
+  }
+ },
+ {
+  "id": "DA-K-030",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "DA-17",
+  "type": "空所補充",
+  "stem": "( ) students in this school walk to school.",
+  "choices": [
+   "Most",
+   "Most of",
+   "Almost",
+   "The most"
+  ],
+  "answer": "Most",
+  "ja": "この学校のほとんどの生徒は歩いて通学している。",
+  "why": "名詞の前に直接置いて「たいていの～」は most。",
+  "wrong": {
+   "Almost": "almost は副詞で、名詞を直接修飾できない。",
+   "Most of": "most of の後には the などの付いた名詞が必要。",
+   "The most": "the most of / the most＋名詞でこの意味にはならない。"
+  }
+ },
+ {
+  "id": "DA-K-031",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "DA-01",
+  "type": "空所補充",
+  "stem": "( ) snowed a lot in Hokkaido last night.",
+  "choices": [
+   "Weather",
+   "It",
+   "This",
+   "There"
+  ],
+  "answer": "It",
+  "ja": "昨夜は北海道でたくさん雪が降った。",
+  "why": "天候を言う動詞 snow の主語は非人称の it。",
+  "wrong": {
+   "There": "There は There is ～ の形で使う語で、snowed の主語にはならない。",
+   "Weather": "weather を主語にして snow を使うことはできず、冠詞もない。",
+   "This": "This は特定の物を指す語で、天候の主語には使わない。"
+  }
+ },
+ {
+  "id": "DA-K-032",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "DA-09",
+  "type": "空所補充",
+  "stem": "Ken has three bags. One is red, ( ) is blue, and the third is black.",
+  "choices": [
+   "other",
+   "others",
+   "another",
+   "the other"
+  ],
+  "answer": "another",
+  "ja": "ケンはかばんを3つ持っている。1つは赤、もう1つは青、3つ目は黒だ。",
+  "why": "3つを順に並べるときは one, another, the third。",
+  "wrong": {
+   "the other": "the other は残り1つに決まるときに使うが、後に the third がある。",
+   "other": "other は単独で代名詞として使えない。",
+   "others": "others は複数で、is と合わない。"
+  }
+ },
+ {
+  "id": "DA-K-033",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "DA-08",
+  "type": "空所補充",
+  "stem": "( ) who want to join the club should write their names here.",
+  "choices": [
+   "Those",
+   "These",
+   "They",
+   "Them"
+  ],
+  "answer": "Those",
+  "ja": "クラブに入りたい人はここに名前を書いてください。",
+  "why": "those who ～ で「～する人々」。",
+  "wrong": {
+   "They": "They who ～ は現代英語では使わない。",
+   "Them": "Them は目的格で主語にならない。",
+   "These": "These who という形はない。"
+  }
+ },
+ {
+  "id": "DA-K-034",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "DA-05",
+  "type": "空所補充",
+  "stem": "I lost my pen yesterday, but I found ( ) under my bed this morning.",
+  "choices": [
+   "one",
+   "it",
+   "ones",
+   "other"
+  ],
+  "answer": "it",
+  "ja": "昨日ペンをなくしたが、今朝ベッドの下で見つけた。",
+  "why": "見つけたのはなくした「そのペン」なので it。",
+  "wrong": {
+   "one": "one だと「（別の）ペンを1本」になり、なくした物と別になる。",
+   "ones": "ones は複数の物を表す。",
+   "other": "other は単独で代名詞として使えない。"
+  }
+ },
+ {
+  "id": "DA-K-035",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "DA-20",
+  "type": "空所補充",
+  "stem": "There is ( ) with my computer.",
+  "choices": [
+   "something wrong",
+   "wrong something",
+   "something wrongly",
+   "wrongly something"
+  ],
+  "answer": "something wrong",
+  "ja": "私のコンピューターはどこかおかしい。",
+  "why": "something を修飾する形容詞は後ろに置く。",
+  "wrong": {
+   "wrong something": "形容詞は something の前に置けない。",
+   "something wrongly": "代名詞を修飾するのは形容詞で、副詞 wrongly ではない。",
+   "wrongly something": "副詞を前に置いても something を修飾できない。"
+  }
+ },
+ {
+  "id": "DA-K-036",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "DA-17",
+  "type": "空所補充",
+  "stem": "( ) of the people at the party were my classmates.",
+  "choices": [
+   "The most",
+   "Mostly",
+   "Most",
+   "Almost"
+  ],
+  "answer": "Most",
+  "ja": "パーティーにいた人の大半は私のクラスメートだった。",
+  "why": "most of the＋名詞で「（特定の）～の大部分」。",
+  "wrong": {
+   "Almost": "almost は副詞なので almost of とは言えない（almost all of なら可）。",
+   "Mostly": "mostly は副詞で、of を続けて主語にできない。",
+   "The most": "the most of ～ とは言わない。"
+  }
+ },
+ {
+  "id": "DA-K-037",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "DA-14",
+  "type": "空所補充",
+  "stem": "There are shops on ( ) side of the street.",
+  "choices": [
+   "every",
+   "both",
+   "all",
+   "either"
+  ],
+  "answer": "either",
+  "ja": "通りの両側に店がある。",
+  "why": "either side ＝「どちら側にも」（＝both sides）。後ろが単数の side なので either。",
+  "wrong": {
+   "both": "both の後は複数形 sides になる。",
+   "all": "all side とは言わない。all は複数名詞が続く。",
+   "every": "通りの側は2つなので、3つ以上に使う every は合わない。"
+  }
+ },
+ {
+  "id": "DA-K-038",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "DA-23",
+  "type": "空所補充",
+  "stem": "My mother made a cake for my sister and ( ).",
+  "choices": [
+   "me",
+   "mine",
+   "my",
+   "I"
+  ],
+  "answer": "me",
+  "ja": "母は姉と私にケーキを作ってくれた。",
+  "why": "前置詞 for の後は目的格。and で並んでも me。",
+  "wrong": {
+   "I": "前置詞の後に主格 I は置けない。",
+   "my": "my は所有格で、後ろに名詞が必要。",
+   "mine": "mine は「私のもの」で、意味が合わない。"
+  }
+ },
+ {
+  "id": "DA-K-039",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "DA-18",
+  "type": "空所補充",
+  "stem": "I don't have ( ) money with me now.",
+  "choices": [
+   "none",
+   "some",
+   "any",
+   "no"
+  ],
+  "answer": "any",
+  "ja": "今お金を持ち合わせていない。",
+  "why": "否定文では any を使う。",
+  "wrong": {
+   "some": "否定文では some ではなく any。",
+   "no": "don't と no で否定が二重になる。",
+   "none": "none は代名詞で名詞の前に置けない。"
+  }
+ },
+ {
+  "id": "DA-K-040",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "DA-02",
+  "type": "空所補充",
+  "stem": "Take ( ) easy. You'll do fine on the test.",
+  "choices": [
+   "them",
+   "this",
+   "it",
+   "that"
+  ],
+  "answer": "it",
+  "ja": "気楽にね。テストはうまくいくよ。",
+  "why": "Take it easy.（気楽にいこう）は状況の it を使う決まった言い方。",
+  "wrong": {
+   "that": "Take that easy という言い方はしない。",
+   "this": "Take this easy という言い方はしない。",
+   "them": "them は前の複数名詞を受けるが、受ける名詞がない。"
+  }
+ },
+ {
+  "id": "DA-K-041",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "DA-21",
+  "type": "空所補充",
+  "stem": "We enjoyed ( ) very much at the festival.",
+  "choices": [
+   "we",
+   "us",
+   "ourselves",
+   "our"
+  ],
+  "answer": "ourselves",
+  "ja": "私たちはお祭りでとても楽しんだ。",
+  "why": "enjoy oneself で「楽しむ」。主語 We なので ourselves。",
+  "wrong": {
+   "us": "us だと主語とは別の「私たち」を楽しませた意味になり、再帰代名詞が必要。",
+   "our": "our は所有格で、後ろに名詞が必要。",
+   "we": "we は主格で目的語にならない。"
+  }
+ },
+ {
+  "id": "DA-K-042",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "DA-10",
+  "type": "空所補充",
+  "stem": "I have two sisters. One is a nurse, and ( ) is a teacher.",
+  "choices": [
+   "another",
+   "others",
+   "other",
+   "the other"
+  ],
+  "answer": "the other",
+  "ja": "私には姉が2人いて、1人は看護師、もう1人は教師だ。",
+  "why": "2人のうち「もう一方」は残り1人に決まるので the other。",
+  "wrong": {
+   "another": "another は不特定のもう1人で、2者の残りには使わない。",
+   "other": "other は単独で代名詞として使えない。",
+   "others": "others は複数で、is と合わない。"
+  }
+ },
+ {
+  "id": "DA-K-043",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "DA-05",
+  "type": "空所補充",
+  "stem": "If you need a dictionary, I can lend you ( ).",
+  "choices": [
+   "ones",
+   "other",
+   "one",
+   "it"
+  ],
+  "answer": "one",
+  "ja": "辞書が必要なら、1冊貸してあげるよ。",
+  "why": "a dictionary（不特定の1冊）を受けるので one。",
+  "wrong": {
+   "it": "it は特定の物を指すので、まだ決まっていない a dictionary は受けられない。",
+   "ones": "ones は複数なので a dictionary を受けられない。",
+   "other": "other は単独で代名詞として使えない。"
+  }
+ },
+ {
+  "id": "DA-K-044",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "DA-06",
+  "type": "空所補充",
+  "stem": "These shoes are too small. Please show me some bigger ( ).",
+  "choices": [
+   "them",
+   "it",
+   "ones",
+   "one"
+  ],
+  "answer": "ones",
+  "ja": "この靴は小さすぎる。もっと大きいのを見せてください。",
+  "why": "shoes（複数）を形容詞付きで受けるので bigger ones。",
+  "wrong": {
+   "one": "one は単数で、some bigger とも shoes とも合わない。",
+   "it": "it は形容詞を前に付けられず、単数の物を指す。",
+   "them": "them は形容詞を前に付けられない。"
+  }
+ },
+ {
+  "id": "DA-K-045",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "DA-03",
+  "type": "空所補充",
+  "stem": "( ) is dangerous to swim in this river.",
+  "choices": [
+   "It",
+   "That",
+   "There",
+   "This"
+  ],
+  "answer": "It",
+  "ja": "この川で泳ぐのは危険だ。",
+  "why": "後ろの to swim ～ が真主語。形式主語は it。",
+  "wrong": {
+   "This": "This は形式主語にならない。",
+   "That": "That は形式主語にならない。",
+   "There": "There is の後には名詞が来る。形容詞 dangerous と to do を続ける形はない。"
+  }
+ },
+ {
+  "id": "DA-K-046",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "DA-19",
+  "type": "空所補充",
+  "stem": "There are ( ) students in the classroom now.",
+  "choices": [
+   "nothing",
+   "no",
+   "nobody",
+   "none"
+  ],
+  "answer": "no",
+  "ja": "今、教室には生徒がひとりもいない。",
+  "why": "名詞 students の前に置けるのは形容詞の no。",
+  "wrong": {
+   "none": "none は代名詞で名詞の前に置けない。",
+   "nothing": "nothing は代名詞で名詞の前に置けない。",
+   "nobody": "nobody は代名詞で名詞の前に置けない。"
+  }
+ },
+ {
+  "id": "DA-K-047",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "DA-24",
+  "type": "空所補充",
+  "stem": "Will it rain tomorrow? — I think ( ).",
+  "choices": [
+   "that",
+   "so",
+   "it",
+   "such"
+  ],
+  "answer": "so",
+  "ja": "明日雨が降るかな。―降ると思うよ。",
+  "why": "think の後で前の内容（that 節）の代わりをするのは so。",
+  "wrong": {
+   "it": "I think it とは言わない。",
+   "that": "think の後で前の文の代わりに that は使わない。",
+   "such": "such は名詞の代わりで、that 節の代わりにはならない。"
+  }
+ },
+ {
+  "id": "DA-K-048",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "DA-13",
+  "type": "空所補充",
+  "stem": "( ) of the students has a tablet.",
+  "choices": [
+   "Every",
+   "Each",
+   "All",
+   "Both"
+  ],
+  "answer": "Each",
+  "ja": "生徒はそれぞれタブレットを持っている。",
+  "why": "of ～ が続き、動詞 has が単数なので each。",
+  "wrong": {
+   "Every": "every は名詞の前だけに置き、every of とは言えない。",
+   "All": "All of the students なら動詞は have。",
+   "Both": "Both of ～ なら動詞は have。"
+  }
+ },
+ {
+  "id": "DA-K-049",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "DA-18",
+  "type": "空所補充",
+  "stem": "There are ( ) eggs in the fridge, so we can make an omelet.",
+  "choices": [
+   "much",
+   "some",
+   "none",
+   "any"
+  ],
+  "answer": "some",
+  "ja": "冷蔵庫に卵がいくつかあるので、オムレツが作れる。",
+  "why": "肯定文で「いくつかの」は some。",
+  "wrong": {
+   "any": "肯定文の any は「どんな～でも」の意味になり、ここでは合わない。",
+   "none": "none は代名詞で名詞の前に置けない。",
+   "much": "much は数えられない名詞に使う。eggs は数えられる。"
+  }
+ },
+ {
+  "id": "DA-K-050",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "DA-15",
+  "type": "空所補充",
+  "stem": "I asked five friends, but ( ) of them knew the answer.",
+  "choices": [
+   "either",
+   "none",
+   "neither",
+   "both"
+  ],
+  "answer": "none",
+  "ja": "友だち5人にたずねたが、だれも答えを知らなかった。",
+  "why": "5人（3者以上）について「だれも～ない」は none。",
+  "wrong": {
+   "neither": "neither は2者に使う。",
+   "either": "either は2者に使い、肯定文では意味も合わない。",
+   "both": "both は2者に使う。"
+  }
+ },
+ {
+  "id": "DA-K-051",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "DA-21",
+  "type": "空所補充",
+  "stem": "Please help ( ) to the cookies.",
+  "choices": [
+   "your",
+   "you",
+   "yours",
+   "yourself"
+  ],
+  "answer": "yourself",
+  "ja": "クッキーをご自由にどうぞ。",
+  "why": "help oneself to ～ で「～を自由に取って食べる」。",
+  "wrong": {
+   "you": "you では「あなたを手伝う」になり、決まった言い方にならない。",
+   "your": "your は所有格で、後ろに名詞が必要。",
+   "yours": "yours は所有代名詞で、この形にはならない。"
+  }
+ },
+ {
+  "id": "DA-K-052",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "DA-15",
+  "type": "空所補充",
+  "stem": "( ) of the three boys were tired after the game.",
+  "choices": [
+   "All",
+   "Each",
+   "Either",
+   "Both"
+  ],
+  "answer": "All",
+  "ja": "3人の少年は試合の後、みんな疲れていた。",
+  "why": "3人（3者以上）全員で、動詞が were なので all。",
+  "wrong": {
+   "Both": "Both は2者に使う。",
+   "Either": "Either は2者に使い、単数扱い。",
+   "Each": "Each は単数扱いなので were と合わない。"
+  }
+ },
+ {
+  "id": "DA-K-053",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "DA-05",
+  "type": "空所補充",
+  "stem": "Do you have a bike? — Yes, I have ( ).",
+  "choices": [
+   "it",
+   "ones",
+   "one",
+   "other"
+  ],
+  "answer": "one",
+  "ja": "自転車を持っていますか。―はい、持っています。",
+  "why": "a bike（自転車を1台）を受けるので one。",
+  "wrong": {
+   "it": "it は特定のその物を指す。a bike は特定の物ではない。",
+   "ones": "ones は複数なので a bike を受けられない。",
+   "other": "other は単独で代名詞として使えない。"
+  }
+ },
+ {
+  "id": "DA-K-054",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "DA-13",
+  "type": "空所補充",
+  "stem": "( ) student in this class has a smartphone.",
+  "choices": [
+   "Every",
+   "All",
+   "Both",
+   "Most"
+  ],
+  "answer": "Every",
+  "ja": "このクラスのどの生徒もスマートフォンを持っている。",
+  "why": "単数名詞 student の前に置けるのは every。",
+  "wrong": {
+   "All": "all の後の数えられる名詞は複数形になる。",
+   "Both": "both の後は複数名詞が来る。",
+   "Most": "most の後の数えられる名詞は複数形になる。"
+  }
+ },
+ {
+  "id": "DA-K-055",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "DA-19",
+  "type": "空所補充",
+  "stem": "I knocked on the door, but ( ) answered.",
+  "choices": [
+   "no",
+   "nobody",
+   "anybody",
+   "nothing"
+  ],
+  "answer": "nobody",
+  "ja": "ドアをノックしたが、だれも答えなかった。",
+  "why": "人について「だれも～ない」は nobody。",
+  "wrong": {
+   "nothing": "nothing は物に使う。答えるのは人。",
+   "no": "no は形容詞で、後ろに名詞が必要。",
+   "anybody": "肯定文で anybody を使うと「だれでも」の意味になり合わない。"
+  }
+ },
+ {
+  "id": "DA-K-056",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "DA-18",
+  "type": "空所補充",
+  "stem": "We didn't see ( ) birds in the park.",
+  "choices": [
+   "some",
+   "none",
+   "no",
+   "any"
+  ],
+  "answer": "any",
+  "ja": "公園では鳥を1羽も見なかった。",
+  "why": "否定文で「1つも（～ない）」は any。",
+  "wrong": {
+   "some": "否定文では some ではなく any。",
+   "no": "didn't と no で否定が二重になる。",
+   "none": "none は代名詞で名詞の前に置けない。"
+  }
+ },
+ {
+  "id": "DA-K-057",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "DA-10",
+  "type": "空所補充",
+  "stem": "Some people like coffee, and ( ) like tea.",
+  "choices": [
+   "other",
+   "another",
+   "others",
+   "the other"
+  ],
+  "answer": "others",
+  "ja": "コーヒーが好きな人もいれば、紅茶が好きな人もいる。",
+  "why": "some ～ others … で「～もいれば…もいる」。",
+  "wrong": {
+   "the other": "the other は残り1人を指し、like（複数の動詞）とも合わない。",
+   "another": "another は単数で like と合わない。",
+   "other": "other は単独で代名詞として使えない。"
+  }
+ },
+ {
+  "id": "DA-K-058",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "DA-03",
+  "type": "空所補充",
+  "stem": "It is important ( ) breakfast every morning.",
+  "choices": [
+   "to eat",
+   "eat",
+   "eaten",
+   "eating"
+  ],
+  "answer": "to eat",
+  "ja": "毎朝朝食を食べることは大切だ。",
+  "why": "It is ～ to do の形。真主語は to 不定詞。",
+  "wrong": {
+   "eat": "動詞の原形だけでは真主語にならない。",
+   "eating": "It is important の後の真主語に ～ing は使わない。",
+   "eaten": "過去分詞では「食べること」の意味にならない。"
+  }
+ },
+ {
+  "id": "DA-K-059",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "DA-06",
+  "type": "空所補充",
+  "stem": "I don't like this red cap. I'd like a blue ( ).",
+  "choices": [
+   "it",
+   "one",
+   "ones",
+   "other"
+  ],
+  "answer": "one",
+  "ja": "この赤い帽子は好きではない。青いのがほしい。",
+  "why": "a cap（単数）を形容詞付きで受けるので a blue one。",
+  "wrong": {
+   "ones": "ones は複数で、a blue とは合わない。",
+   "it": "it は形容詞を前に付けられない。",
+   "other": "other は「ほかの」の意味で、a blue の後には置けない。"
+  }
+ },
+ {
+  "id": "DA-K-060",
+  "unit": "代名詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "DA-24",
+  "type": "空所補充",
+  "stem": "Can you come to the party tomorrow? — I'm afraid ( ). I have to work.",
+  "choices": [
+   "no",
+   "don't",
+   "not",
+   "so"
+  ],
+  "answer": "not",
+  "ja": "明日のパーティーに来られる？―残念だけど行けない。仕事があるんだ。",
+  "why": "I'm afraid not ＝「残念ながら～ない」。not が否定の that 節の代わり。",
+  "wrong": {
+   "no": "I'm afraid no とは言わない。",
+   "so": "I'm afraid so は「残念ながらそうだ（行ける）」で、後の文と合わない。",
+   "don't": "don't の後に動詞がなく、形が成り立たない。"
+  }
+ },
+ {
+  "id": "DA-H-001",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 1,
+  "card": "DA-14",
+  "type": "空所補充",
+  "stem": "( ) my parents are teachers.",
+  "choices": [
+   "Each",
+   "Either",
+   "Every",
+   "Both"
+  ],
+  "answer": "Both",
+  "ja": "両親は2人とも教師だ。",
+  "why": "2人とも、で動詞が are なので both。",
+  "wrong": {
+   "Either": "Either は単数扱いで、are と合わない。",
+   "Each": "Each は単数扱いで、my parents の前に直接置けない。",
+   "Every": "Every は my の前に置けない。"
+  }
+ },
+ {
+  "id": "DA-H-002",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 1,
+  "card": "DA-03",
+  "type": "空所補充",
+  "stem": "( ) is a pity that you can't join us for the trip.",
+  "choices": [
+   "What",
+   "This",
+   "It",
+   "That"
+  ],
+  "answer": "It",
+  "ja": "あなたが旅行に参加できないのは残念だ。",
+  "why": "後ろの that 節が真主語。形式主語は it。",
+  "wrong": {
+   "That": "That を主語にすると後ろの that 節とつながらない。",
+   "This": "This は形式主語にならない。",
+   "What": "What を主語にすると文が成り立たない。"
+  }
+ },
+ {
+  "id": "DA-H-003",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 1,
+  "card": "DA-10",
+  "type": "空所補充",
+  "stem": "The guests arrived one ( ) another.",
+  "choices": [
+   "to",
+   "after",
+   "by",
+   "and"
+  ],
+  "answer": "after",
+  "ja": "客が次々に到着した。",
+  "why": "one after another で「次々に」。",
+  "wrong": {
+   "by": "one by one は「1人ずつ」で、another とは結びつかない。",
+   "to": "one to another では「次々に」の意味にならない。",
+   "and": "one and another という言い方はしない。"
+  }
+ },
+ {
+  "id": "DA-H-004",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 1,
+  "card": "DA-18",
+  "type": "空所補充",
+  "stem": "You can borrow ( ) book on this shelf.",
+  "choices": [
+   "none",
+   "no",
+   "some",
+   "any"
+  ],
+  "answer": "any",
+  "ja": "この棚のどの本を借りてもいい。",
+  "why": "肯定文の any で「どんな～でも」。",
+  "wrong": {
+   "some": "some book は「ある本」の意味で、「どれでも」にならない。",
+   "no": "no だと「どの本も借りられない」になり、意味が逆になる。",
+   "none": "none は代名詞で名詞の前に置けない。"
+  }
+ },
+ {
+  "id": "DA-H-005",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 1,
+  "card": "DA-05",
+  "type": "空所補充",
+  "stem": "Do you know where my keys are? I can't find ( ) anywhere.",
+  "choices": [
+   "it",
+   "ones",
+   "them",
+   "one"
+  ],
+  "answer": "them",
+  "ja": "私の鍵がどこにあるか知ってる？どこにも見つからないんだ。",
+  "why": "前に出た my keys（複数）そのものを指すので them。",
+  "wrong": {
+   "ones": "ones は不特定の同じ種類の物で、自分の鍵そのものを指せない。",
+   "it": "it は単数で、keys と合わない。",
+   "one": "one は不特定の1つで、自分の鍵そのものを指せない。"
+  }
+ },
+ {
+  "id": "DA-H-006",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 1,
+  "card": "DA-07",
+  "type": "空所補充",
+  "stem": "The climate of Japan is milder than ( ) of Canada.",
+  "choices": [
+   "it",
+   "one",
+   "that",
+   "those"
+  ],
+  "answer": "that",
+  "ja": "日本の気候はカナダの気候より穏やかだ。",
+  "why": "the climate（単数）のくり返しを避けるので that of ～。",
+  "wrong": {
+   "those": "those は複数名詞を受ける。climate は単数。",
+   "it": "it は of ～ を後ろに付けてこの用法には使えない。",
+   "one": "one は of ～ を付けて比較対象のくり返しには使わない。"
+  }
+ },
+ {
+  "id": "DA-H-007",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 1,
+  "card": "DA-21",
+  "type": "空所補充",
+  "stem": "He absented ( ) from the meeting.",
+  "choices": [
+   "he",
+   "himself",
+   "his",
+   "him"
+  ],
+  "answer": "himself",
+  "ja": "彼は会議を欠席した。",
+  "why": "absent oneself from ～ で「～を欠席する」。",
+  "wrong": {
+   "him": "him だと別の男性を欠席させた意味になり、決まった形にならない。",
+   "his": "his は所有格で、後ろに名詞が必要。",
+   "he": "he は主格で目的語にならない。"
+  }
+ },
+ {
+  "id": "DA-H-008",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 1,
+  "card": "DA-11",
+  "type": "空所補充",
+  "stem": "To make a plan is one thing; to carry it out is ( ).",
+  "choices": [
+   "the other",
+   "others",
+   "another",
+   "other"
+  ],
+  "answer": "another",
+  "ja": "計画を立てることと、それを実行することは別だ。",
+  "why": "A is one thing, B is another で「A と B は別物だ」。",
+  "wrong": {
+   "the other": "the other はこの決まった形では使わない。",
+   "other": "other は単独で代名詞として使えない。",
+   "others": "others は複数で、is と合わない。"
+  }
+ },
+ {
+  "id": "DA-H-009",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 1,
+  "card": "DA-09",
+  "type": "空所補充",
+  "stem": "Don't speak ill of ( ) behind their backs.",
+  "choices": [
+   "others",
+   "other",
+   "another",
+   "the other"
+  ],
+  "answer": "others",
+  "ja": "陰で他人の悪口を言ってはいけない。",
+  "why": "不特定の「他人」で、their と合う複数なので others。",
+  "wrong": {
+   "another": "another は単数で、their backs と合わない。",
+   "the other": "the other は残り1人を指し、their backs と合わない。",
+   "other": "other は単独で代名詞として使えない。"
+  }
+ },
+ {
+  "id": "DA-H-010",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 1,
+  "card": "DA-22",
+  "type": "空所補充",
+  "stem": "Don't just believe what others say. Think ( ).",
+  "choices": [
+   "of yourself",
+   "in yourself",
+   "for yourself",
+   "beside yourself"
+  ],
+  "answer": "for yourself",
+  "ja": "人の言うことをうのみにしてはいけない。自分で考えなさい。",
+  "why": "for oneself で「自分で（独力で）」。",
+  "wrong": {
+   "of yourself": "of oneself は「ひとりでに」で、意図して考えることには使わない。",
+   "beside yourself": "beside oneself は「我を忘れて」で、意味が合わない。",
+   "in yourself": "in oneself は「それ自体」で、意味が合わない。"
+  }
+ },
+ {
+  "id": "DA-H-011",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 2,
+  "card": "DA-15",
+  "type": "空所補充",
+  "stem": "Of the five plans, ( ) seemed practical.",
+  "choices": [
+   "none",
+   "neither",
+   "either",
+   "both"
+  ],
+  "answer": "none",
+  "ja": "5つの案のうち、どれも実用的には見えなかった。",
+  "why": "5つ（3者以上）について「どれも～ない」は none。",
+  "wrong": {
+   "neither": "neither は2者に使う。",
+   "either": "either は2者に使う。",
+   "both": "both は2者に使う。"
+  }
+ },
+ {
+  "id": "DA-H-012",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 2,
+  "card": "DA-18",
+  "type": "空所補充",
+  "stem": "Shall I bring you ( ) sandwiches?",
+  "choices": [
+   "any",
+   "no",
+   "none",
+   "some"
+  ],
+  "answer": "some",
+  "ja": "サンドイッチを持ってきましょうか。",
+  "why": "人に物をすすめる・申し出る疑問文では some。",
+  "wrong": {
+   "any": "申し出の疑問文では any ではなく some。",
+   "none": "none は代名詞で名詞の前に置けない。",
+   "no": "no では「サンドイッチなし」を申し出ることになる。"
+  }
+ },
+ {
+  "id": "DA-H-013",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 2,
+  "card": "DA-08",
+  "type": "空所補充",
+  "stem": "( ) present at the meeting agreed with the plan.",
+  "choices": [
+   "Those",
+   "These",
+   "Them",
+   "They"
+  ],
+  "answer": "Those",
+  "ja": "会議の出席者はその計画に賛成した。",
+  "why": "those present で「出席者」。those＋形容詞で「～な人々」。",
+  "wrong": {
+   "They": "They は後ろに形容詞を付けて使えない。",
+   "Them": "Them は目的格で主語にならない。",
+   "These": "These present という形はない。"
+  }
+ },
+ {
+  "id": "DA-H-014",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 2,
+  "card": "DA-22",
+  "type": "空所補充",
+  "stem": "When he heard the news, he was ( ) with joy.",
+  "choices": [
+   "for himself",
+   "of himself",
+   "beside himself",
+   "by himself"
+  ],
+  "answer": "beside himself",
+  "ja": "その知らせを聞いて、彼はうれしくて我を忘れた。",
+  "why": "beside oneself with ～ で「～で我を忘れて」。",
+  "wrong": {
+   "by himself": "by oneself は「ひとりで」で、with joy と合わない。",
+   "for himself": "for oneself は「独力で・自分のために」で、意味が合わない。",
+   "of himself": "of oneself は「ひとりでに」で、意味が合わない。"
+  }
+ },
+ {
+  "id": "DA-H-015",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 2,
+  "card": "DA-11",
+  "type": "空所補充",
+  "stem": "Knowing a lot of words is one ( ), and using them well is another.",
+  "choices": [
+   "another",
+   "ones",
+   "other",
+   "thing"
+  ],
+  "answer": "thing",
+  "ja": "単語をたくさん知っていることと、それをうまく使うことは別だ。",
+  "why": "A is one thing, B is another の形。one の後は thing。",
+  "wrong": {
+   "other": "one other では形が成り立たない。",
+   "ones": "one ones という形はない。",
+   "another": "one another は「お互い」の意味で、ここでは合わない。"
+  }
+ },
+ {
+  "id": "DA-H-016",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 2,
+  "card": "DA-09",
+  "type": "空所補充",
+  "stem": "The hotel was full, so we had to look for ( ) one.",
+  "choices": [
+   "other",
+   "another",
+   "the others",
+   "others"
+  ],
+  "answer": "another",
+  "ja": "ホテルが満室だったので、別のホテルを探さなければならなかった。",
+  "why": "不特定の「別の1つ」なので another one。",
+  "wrong": {
+   "other": "other は単数の one の前に単独で置けない。",
+   "the others": "the others は代名詞で、後ろに one を置けない。",
+   "others": "others は代名詞で、後ろに one を置けない。"
+  }
+ },
+ {
+  "id": "DA-H-017",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 2,
+  "card": "DA-21",
+  "type": "空所補充",
+  "stem": "She seated ( ) next to her friend.",
+  "choices": [
+   "herself",
+   "her",
+   "hers",
+   "she"
+  ],
+  "answer": "herself",
+  "ja": "彼女は友だちの隣に座った。",
+  "why": "seat oneself で「座る」。seat は他動詞なので再帰代名詞が必要。",
+  "wrong": {
+   "her": "her だと別の女性を座らせた意味になる。",
+   "hers": "hers は所有代名詞で、目的語として意味が合わない。",
+   "she": "she は主格で目的語にならない。"
+  }
+ },
+ {
+  "id": "DA-H-018",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 2,
+  "card": "DA-03",
+  "type": "空所補充",
+  "stem": "It doesn't matter ( ) you come by bus or by train.",
+  "choices": [
+   "what",
+   "which",
+   "that",
+   "whether"
+  ],
+  "answer": "whether",
+  "ja": "バスで来ようが電車で来ようが構わない。",
+  "why": "A or B と続くので whether 節が真主語。It doesn't matter whether ～ で「～かどうかは問題ではない」。",
+  "wrong": {
+   "that": "that 節では or で示す「どちらか」の意味が出ない。",
+   "what": "what の後は名詞が欠けた形になるが、ここは完全な文。",
+   "which": "which は後ろに名詞を伴うか名詞が欠けた形が必要。"
+  }
+ },
+ {
+  "id": "DA-H-019",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 2,
+  "card": "DA-13",
+  "type": "空所補充",
+  "stem": "( ) of the players was given a new uniform.",
+  "choices": [
+   "Every",
+   "Each",
+   "Both",
+   "All"
+  ],
+  "answer": "Each",
+  "ja": "選手はそれぞれ新しいユニフォームをもらった。",
+  "why": "of ～ が続き、was が単数なので each。",
+  "wrong": {
+   "Every": "every は名詞の前だけに置き、every of とは言えない。",
+   "All": "All of the players なら動詞は were。",
+   "Both": "Both of ～ なら動詞は were。"
+  }
+ },
+ {
+  "id": "DA-H-020",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 2,
+  "card": "DA-07",
+  "type": "空所補充",
+  "stem": "The prices in this store are higher than ( ) in the supermarket.",
+  "choices": [
+   "it",
+   "those",
+   "them",
+   "that"
+  ],
+  "answer": "those",
+  "ja": "この店の値段はスーパーの値段より高い。",
+  "why": "the prices（複数）のくり返しを避けるので those。",
+  "wrong": {
+   "that": "that は単数名詞を受ける。prices は複数。",
+   "them": "them は in ～ を後ろに付けて使えない。",
+   "it": "it は単数で、in ～ を付けてこの用法には使えない。"
+  }
+ },
+ {
+  "id": "DA-H-021",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 3,
+  "card": "DA-04",
+  "type": "空所補充",
+  "stem": "Please see to ( ) that the windows are closed before you leave.",
+  "choices": [
+   "this",
+   "that",
+   "them",
+   "it"
+  ],
+  "answer": "it",
+  "ja": "出かける前に窓が閉まっているようにしてください。",
+  "why": "see to it that ～ で「～するように取り計らう」。it を落とさない。",
+  "wrong": {
+   "that": "see to that ～ と it を that に変えると形が成り立たない。",
+   "them": "them は複数の物を指し、この決まった形では使わない。",
+   "this": "this はこの決まった形では使わない。"
+  }
+ },
+ {
+  "id": "DA-H-022",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 3,
+  "card": "DA-19",
+  "type": "空所補充",
+  "stem": "( ) of the students knew the answer.",
+  "choices": [
+   "No",
+   "Nobody",
+   "Nothing",
+   "None"
+  ],
+  "answer": "None",
+  "ja": "生徒はだれも答えを知らなかった。",
+  "why": "of ～ が続く代名詞なので none。",
+  "wrong": {
+   "No": "no は形容詞で、No of とは言えない。",
+   "Nothing": "nothing は物に使い、of the students と合わない。",
+   "Nobody": "nobody は of を続けて使わない。"
+  }
+ },
+ {
+  "id": "DA-H-023",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 3,
+  "card": "DA-17",
+  "type": "空所補充",
+  "stem": "( ) all the students passed the exam.",
+  "choices": [
+   "Mostly",
+   "The most",
+   "Most",
+   "Almost"
+  ],
+  "answer": "Almost",
+  "ja": "ほとんどすべての生徒が試験に合格した。",
+  "why": "all を修飾して「ほとんどすべて」になるのは副詞 almost。",
+  "wrong": {
+   "Most": "most all という言い方はしない。",
+   "Mostly": "mostly は「主に・たいてい」で、all を修飾しない。",
+   "The most": "the most all という形はない。"
+  }
+ },
+ {
+  "id": "DA-H-024",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 3,
+  "card": "DA-13",
+  "type": "空所補充",
+  "stem": "I visit my grandparents ( ) three weeks.",
+  "choices": [
+   "all",
+   "each",
+   "every",
+   "both"
+  ],
+  "answer": "every",
+  "ja": "私は3週間ごとに祖父母を訪ねる。",
+  "why": "every＋数詞＋複数名詞で「～ごとに」。",
+  "wrong": {
+   "each": "each three weeks とは言わない。",
+   "all": "all three weeks は「3週間ずっと」で、「ごとに」にならない。",
+   "both": "both は2者に使い、three とは合わない。"
+  }
+ },
+ {
+  "id": "DA-H-025",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 3,
+  "card": "DA-12",
+  "type": "空所補充",
+  "stem": "The members of the team trusted ( ) completely.",
+  "choices": [
+   "with each other",
+   "each other",
+   "each others",
+   "to each other"
+  ],
+  "answer": "each other",
+  "ja": "チームのメンバーはお互いを完全に信頼していた。",
+  "why": "trust は他動詞なので、目的語 each other を前置詞なしで置く。",
+  "wrong": {
+   "with each other": "trust は他動詞なので with は不要。",
+   "to each other": "trust は他動詞なので to は不要。",
+   "each others": "each others という形はない。"
+  }
+ },
+ {
+  "id": "DA-H-026",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 3,
+  "card": "DA-22",
+  "type": "空所補充",
+  "stem": "Money is not bad ( ). It depends on how you use it.",
+  "choices": [
+   "beside itself",
+   "of itself",
+   "for itself",
+   "in itself"
+  ],
+  "answer": "in itself",
+  "ja": "お金はそれ自体は悪いものではない。使い方次第だ。",
+  "why": "in itself で「それ自体は・本来」。",
+  "wrong": {
+   "for itself": "for itself は「それ自身のために」で、意味が合わない。",
+   "beside itself": "beside itself は「我を忘れて」で、物には使わない。",
+   "of itself": "of itself は「ひとりでに」で、意味が合わない。"
+  }
+ },
+ {
+  "id": "DA-H-027",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 3,
+  "card": "DA-08",
+  "type": "空所補充",
+  "stem": "The prize will be given to ( ) who get the highest scores.",
+  "choices": [
+   "those",
+   "that",
+   "they",
+   "them"
+  ],
+  "answer": "those",
+  "ja": "その賞は最高点をとった人たちに与えられる。",
+  "why": "those who ～ で「～する人々」。",
+  "wrong": {
+   "them": "them は who 節を後ろに付けて使えない。",
+   "they": "they は主格で、前置詞 to の後に置けない。",
+   "that": "that は単数で、複数の動詞 get と合わない。"
+  }
+ },
+ {
+  "id": "DA-H-028",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 3,
+  "card": "DA-24",
+  "type": "空所補充",
+  "stem": "Will the weather be bad for the picnic tomorrow? — I hope ( ).",
+  "choices": [
+   "no",
+   "not",
+   "don't",
+   "isn't"
+  ],
+  "answer": "not",
+  "ja": "明日のピクニックの天気は悪いかな。―そうでないといいね。",
+  "why": "I hope not ＝「～でないといい」。not が否定の that 節の代わり。",
+  "wrong": {
+   "no": "I hope no とは言わない。",
+   "isn't": "isn't の前に主語がなく、形が成り立たない。",
+   "don't": "don't の後に動詞がなく、形が成り立たない。"
+  }
+ },
+ {
+  "id": "DA-H-029",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 3,
+  "card": "DA-07",
+  "type": "空所補充",
+  "stem": "His way of speaking is similar to ( ) of his father.",
+  "choices": [
+   "that",
+   "one",
+   "it",
+   "this"
+  ],
+  "answer": "that",
+  "ja": "彼の話し方は父親の話し方に似ている。",
+  "why": "the way of speaking（単数）のくり返しを避けるので that of ～。",
+  "wrong": {
+   "this": "this は比較対象のくり返しには使わない。",
+   "it": "it は of ～ を後ろに付けてこの用法には使えない。",
+   "one": "one は of ～ を付けて比較対象のくり返しには使わない。"
+  }
+ },
+ {
+  "id": "DA-H-030",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 3,
+  "card": "DA-15",
+  "type": "空所補充",
+  "stem": "There are four buses to the city. You can take ( ) of them.",
+  "choices": [
+   "any",
+   "both",
+   "either",
+   "neither"
+  ],
+  "answer": "any",
+  "ja": "市内へ行くバスは4本ある。どれに乗ってもいい。",
+  "why": "4つ（3者以上）について「どれでも」は any。",
+  "wrong": {
+   "either": "either は2者に使う。",
+   "both": "both は2者に使う。",
+   "neither": "neither は2者に使う。"
+  }
+ },
+ {
+  "id": "DA-H-031",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 4,
+  "card": "DA-19",
+  "type": "空所補充",
+  "stem": "There was ( ) in the box. It was empty.",
+  "choices": [
+   "no",
+   "nothing",
+   "nobody",
+   "no one"
+  ],
+  "answer": "nothing",
+  "ja": "箱には何もなかった。空だった。",
+  "why": "物について「何も～ない」は nothing。",
+  "wrong": {
+   "nobody": "nobody は人に使う。",
+   "no": "no は形容詞で、後ろに名詞が必要。",
+   "no one": "no one は人に使う。"
+  }
+ },
+ {
+  "id": "DA-H-032",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 4,
+  "card": "DA-04",
+  "type": "空所補充",
+  "stem": "We take ( ) for granted that clean water comes out of the tap.",
+  "choices": [
+   "that",
+   "them",
+   "this",
+   "it"
+  ],
+  "answer": "it",
+  "ja": "私たちは蛇口からきれいな水が出るのを当然だと思っている。",
+  "why": "take it for granted that ～ で「～を当然と思う」。it が that 節を指す。",
+  "wrong": {
+   "that": "that を置くと後ろの that 節と重なり、形が成り立たない。",
+   "this": "this はこの決まった形では使わない。",
+   "them": "them は複数の物を指し、that 節を受けられない。"
+  }
+ },
+ {
+  "id": "DA-H-033",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 4,
+  "card": "DA-12",
+  "type": "空所補充",
+  "stem": "The children were talking ( ) in English.",
+  "choices": [
+   "each other",
+   "with each others",
+   "each others",
+   "to each other"
+  ],
+  "answer": "to each other",
+  "ja": "子どもたちは英語で話し合っていた。",
+  "why": "talk は自動詞なので、相手を表すには to が必要。",
+  "wrong": {
+   "each other": "talk は自動詞なので、each other を直接置けない。",
+   "each others": "each others という形はない。",
+   "with each others": "each others という形はない。"
+  }
+ },
+ {
+  "id": "DA-H-034",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 4,
+  "card": "DA-13",
+  "type": "空所補充",
+  "stem": "Every boy and girl in the class ( ) to bring a lunch.",
+  "choices": [
+   "has",
+   "are",
+   "were",
+   "have"
+  ],
+  "answer": "has",
+  "ja": "クラスの男子も女子もみんな昼食を持ってくることになっている。",
+  "why": "every は and で結んでも単数扱いなので has。",
+  "wrong": {
+   "have": "every で始まる主語は単数扱いなので have は使えない。",
+   "are": "every で始まる主語は単数扱いなので are は使えない。",
+   "were": "every で始まる主語は単数扱いなので were は使えない。"
+  }
+ },
+ {
+  "id": "DA-H-035",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 4,
+  "card": "DA-08",
+  "type": "空所補充",
+  "stem": "Seats are reserved for ( ) invited by the school.",
+  "choices": [
+   "that",
+   "them",
+   "those",
+   "they"
+  ],
+  "answer": "those",
+  "ja": "席は学校から招待された人たちのために確保されている。",
+  "why": "those＋過去分詞で「～された人々」。",
+  "wrong": {
+   "them": "them は後ろに分詞を付けて使えない。",
+   "they": "they は主格で、前置詞 for の後に置けない。",
+   "that": "that は人々を表せない。"
+  }
+ },
+ {
+  "id": "DA-H-036",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 4,
+  "card": "DA-07",
+  "type": "空所補充",
+  "stem": "The students of this year are more active than ( ) of last year.",
+  "choices": [
+   "ones",
+   "those",
+   "that",
+   "them"
+  ],
+  "answer": "those",
+  "ja": "今年の生徒は昨年の生徒より活発だ。",
+  "why": "the students（複数）のくり返しを避けるので those of ～。",
+  "wrong": {
+   "that": "that は単数名詞を受ける。students は複数。",
+   "them": "them は of ～ を後ろに付けて使えない。",
+   "ones": "ones は the なしで of ～ を続けて比較対象のくり返しに使わない。"
+  }
+ },
+ {
+  "id": "DA-H-037",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 4,
+  "card": "DA-24",
+  "type": "空所補充",
+  "stem": "He is still a child, and he should be treated as ( ).",
+  "choices": [
+   "such",
+   "that",
+   "it",
+   "so"
+  ],
+  "answer": "such",
+  "ja": "彼はまだ子どもなので、子どもとして扱われるべきだ。",
+  "why": "as such で「それ（子ども）として」。such が前の名詞 a child の代わり。",
+  "wrong": {
+   "so": "so は前置詞 as の後に置いて名詞の代わりにならない。",
+   "it": "treated as it では「子どもとして」の意味にならない。",
+   "that": "treated as that では「子どもとして」の意味にならない。"
+  }
+ },
+ {
+  "id": "DA-H-038",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 4,
+  "card": "DA-22",
+  "type": "空所補充",
+  "stem": "The door opened ( ). Nobody touched it.",
+  "choices": [
+   "beside itself",
+   "for itself",
+   "in itself",
+   "by itself"
+  ],
+  "answer": "by itself",
+  "ja": "ドアがひとりでに開いた。だれも触っていなかった。",
+  "why": "by itself で「ひとりでに」。",
+  "wrong": {
+   "for itself": "for itself は「それ自身のために」で、意味が合わない。",
+   "in itself": "in itself は「それ自体は」で、意味が合わない。",
+   "beside itself": "beside itself は「我を忘れて」で、意味が合わない。"
+  }
+ },
+ {
+  "id": "DA-H-039",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 4,
+  "card": "DA-15",
+  "type": "空所補充",
+  "stem": "( ) of the information was useful.",
+  "choices": [
+   "None",
+   "Neither",
+   "Nobody",
+   "No"
+  ],
+  "answer": "None",
+  "ja": "その情報はどれも役に立たなかった。",
+  "why": "不可算名詞 information について「何も～ない」は none of。単数扱い。",
+  "wrong": {
+   "Neither": "neither は2つの物に使い、不可算名詞には使わない。",
+   "No": "no は形容詞で、No of とは言えない。",
+   "Nobody": "nobody は人に使い、of を続けない。"
+  }
+ },
+ {
+  "id": "DA-H-040",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 4,
+  "card": "DA-17",
+  "type": "空所補充",
+  "stem": "I spent ( ) of my money on books.",
+  "choices": [
+   "almost",
+   "most",
+   "mostly",
+   "the most"
+  ],
+  "answer": "most",
+  "ja": "私はお金の大部分を本に使った。",
+  "why": "most of my＋名詞で「私の～の大部分」。",
+  "wrong": {
+   "almost": "almost は副詞なので almost of とは言えない。",
+   "mostly": "mostly は副詞で、of を続けられない。",
+   "the most": "the most of ～ とは言わない。"
+  }
+ },
+ {
+  "id": "DA-H-041",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 5,
+  "card": "DA-05",
+  "type": "空所補充",
+  "stem": "My smartphone is getting old. I'm thinking of buying ( ) with a better camera.",
+  "choices": [
+   "one",
+   "ones",
+   "that",
+   "it"
+  ],
+  "answer": "one",
+  "ja": "スマートフォンが古くなってきた。もっといいカメラの付いたのを買おうと思っている。",
+  "why": "今のスマートフォンではなく、同じ種類の別の1台なので one。",
+  "wrong": {
+   "it": "it は今使っているそのスマートフォンを指してしまう。",
+   "ones": "ones は複数で、1台のスマートフォンを受けられない。",
+   "that": "that は前の名詞そのものを指し、with ～ を付けて「別の1台」にはならない。"
+  }
+ },
+ {
+  "id": "DA-H-042",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 5,
+  "card": "DA-16",
+  "type": "空所補充",
+  "stem": "The students ( ) to the museum.",
+  "choices": [
+   "all has gone",
+   "have all gone",
+   "has all gone",
+   "have gone all"
+  ],
+  "answer": "have all gone",
+  "ja": "生徒たちはみんな博物館へ行ってしまった。",
+  "why": "助動詞 have があるときは all をその後に置く。主語は複数なので have。",
+  "wrong": {
+   "have gone all": "all を過去分詞の後に置くことはできない。",
+   "has all gone": "主語 The students に has は合わない。",
+   "all has gone": "主語 The students に has は合わない。"
+  }
+ },
+ {
+  "id": "DA-H-043",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 5,
+  "card": "DA-09",
+  "type": "空所補充",
+  "stem": "There are thirty students in the class. Twenty of them walk to school, and ( ) come by bus.",
+  "choices": [
+   "the other",
+   "the others",
+   "another",
+   "others"
+  ],
+  "answer": "the others",
+  "ja": "クラスには30人の生徒がいる。20人は歩いて通学し、残りはバスで来る。",
+  "why": "30人のうち残り全員（10人）なので the others。",
+  "wrong": {
+   "others": "others は不特定のほかの人で、残り全員を表せない。",
+   "another": "another は単数で、come と合わない。",
+   "the other": "the other は残り1人のときに使う。"
+  }
+ },
+ {
+  "id": "DA-H-044",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 5,
+  "card": "DA-17",
+  "type": "空所補充",
+  "stem": "( ) Japanese people eat rice every day.",
+  "choices": [
+   "Almost",
+   "Most of",
+   "The most",
+   "Most"
+  ],
+  "answer": "Most",
+  "ja": "たいていの日本人は毎日米を食べる。",
+  "why": "一般的に「たいていの～」は most＋名詞。",
+  "wrong": {
+   "Most of": "most of の後には the や these などの付いた名詞が必要。",
+   "Almost": "almost は副詞で、名詞を直接修飾できない。",
+   "The most": "the most＋名詞では「たいていの～」の意味にならない。"
+  }
+ },
+ {
+  "id": "DA-H-045",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 5,
+  "card": "DA-01",
+  "type": "空所補充",
+  "stem": "How far is ( ) from here to the nearest hospital?",
+  "choices": [
+   "that",
+   "there",
+   "this",
+   "it"
+  ],
+  "answer": "it",
+  "ja": "ここから一番近い病院までどのくらいの距離ですか。",
+  "why": "距離をたずねる文の主語は非人称の it。",
+  "wrong": {
+   "there": "there は存在を言う文で使い、距離の主語にはならない。",
+   "this": "this は特定の物を指す語で、距離の主語には使わない。",
+   "that": "that は特定の物を指す語で、距離の主語には使わない。"
+  }
+ },
+ {
+  "id": "DA-H-046",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 5,
+  "card": "DA-10",
+  "type": "空所補充",
+  "stem": "There are two windows in my room. One faces south, and ( ) faces east.",
+  "choices": [
+   "other",
+   "the others",
+   "the other",
+   "another"
+  ],
+  "answer": "the other",
+  "ja": "私の部屋には窓が2つある。1つは南向きで、もう1つは東向きだ。",
+  "why": "2つのうち残りの1つは the other。",
+  "wrong": {
+   "another": "another は不特定のもう1つで、2者の残りには使わない。",
+   "other": "other は単独で代名詞として使えない。",
+   "the others": "the others は複数で、faces と合わない。"
+  }
+ },
+ {
+  "id": "DA-H-047",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 5,
+  "card": "DA-20",
+  "type": "空所補充",
+  "stem": "Is there ( ) I can do for you?",
+  "choices": [
+   "other anything",
+   "anything else",
+   "anything other",
+   "else anything"
+  ],
+  "answer": "anything else",
+  "ja": "ほかに何かできることはありますか。",
+  "why": "else は anything の後ろに置く。",
+  "wrong": {
+   "else anything": "else は anything の前に置けない。",
+   "anything other": "other は anything の後ろに単独で置けない。",
+   "other anything": "other は anything の前に置けない。"
+  }
+ },
+ {
+  "id": "DA-H-048",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 5,
+  "card": "DA-06",
+  "type": "空所補充",
+  "stem": "We need some milk. — There's ( ) in the fridge.",
+  "choices": [
+   "some",
+   "ones",
+   "one",
+   "a one"
+  ],
+  "answer": "some",
+  "ja": "牛乳が必要だね。―冷蔵庫に少しあるよ。",
+  "why": "milk は数えられない名詞なので one では受けられない。some で受ける。",
+  "wrong": {
+   "one": "one は数えられる名詞の代わりで、milk は受けられない。",
+   "a one": "a one という形はなく、milk も受けられない。",
+   "ones": "ones は数えられる名詞の複数の代わりで、milk は受けられない。"
+  }
+ },
+ {
+  "id": "DA-H-049",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 5,
+  "card": "DA-14",
+  "type": "空所補充",
+  "stem": "You can use ( ) of these two rooms, but not both.",
+  "choices": [
+   "all",
+   "any",
+   "either",
+   "neither"
+  ],
+  "answer": "either",
+  "ja": "この2部屋のどちらを使ってもいいが、両方はだめだ。",
+  "why": "2つのうち「どちらでも（1つ）」は either。",
+  "wrong": {
+   "neither": "neither は「どちらも～ない」で、can use の意味と合わない。",
+   "any": "any は3つ以上に使う。",
+   "all": "all は3つ以上に使い、not both とも合わない。"
+  }
+ },
+ {
+  "id": "DA-H-050",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 5,
+  "card": "DA-02",
+  "type": "空所補充",
+  "stem": "The train leaves at 7:10. If we take a taxi, we can still make ( ).",
+  "choices": [
+   "that",
+   "it",
+   "them",
+   "one"
+  ],
+  "answer": "it",
+  "ja": "電車は7時10分に出る。タクシーに乗れば、まだ間に合う。",
+  "why": "make it で「間に合う」。it は状況を指す。",
+  "wrong": {
+   "that": "make that では「間に合う」の意味にならない。",
+   "them": "them は複数の物を指すが、受ける名詞がない。",
+   "one": "make one では「1つ作る」の意味になる。"
+  }
+ },
+ {
+  "id": "DA-H-051",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 6,
+  "card": "DA-10",
+  "type": "空所補充",
+  "stem": "Some students went home, and ( ) stayed at school to study.",
+  "choices": [
+   "the other",
+   "other",
+   "another",
+   "others"
+  ],
+  "answer": "others",
+  "ja": "帰宅した生徒もいれば、学校に残って勉強した生徒もいた。",
+  "why": "some ～ others … で「～もいれば…もいる」。",
+  "wrong": {
+   "the other": "the other は残り1人を指し、some と対にならない。",
+   "another": "another は単数で、some と対にならない。",
+   "other": "other は単独で代名詞として使えない。"
+  }
+ },
+ {
+  "id": "DA-H-052",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 6,
+  "card": "DA-16",
+  "type": "空所補充",
+  "stem": "My parents ( ) from Hokkaido.",
+  "choices": [
+   "both come",
+   "come both",
+   "both comes",
+   "comes both"
+  ],
+  "answer": "both come",
+  "ja": "両親は2人とも北海道出身だ。",
+  "why": "both は一般動詞の前に置く。主語が複数なので come。",
+  "wrong": {
+   "come both": "both は一般動詞の後には置かない。",
+   "both comes": "主語 My parents に comes は合わない。",
+   "comes both": "主語に comes は合わず、both の位置も誤り。"
+  }
+ },
+ {
+  "id": "DA-H-053",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 6,
+  "card": "DA-20",
+  "type": "空所補充",
+  "stem": "We need ( ) to help us carry the boxes.",
+  "choices": [
+   "someone strong",
+   "someone strongly",
+   "strong someone",
+   "strongly someone"
+  ],
+  "answer": "someone strong",
+  "ja": "箱を運ぶのを手伝ってくれる力の強い人が必要だ。",
+  "why": "someone を修飾する形容詞は後ろに置く。",
+  "wrong": {
+   "strong someone": "形容詞は someone の前に置けない。",
+   "someone strongly": "代名詞を修飾するのは形容詞で、副詞 strongly ではない。",
+   "strongly someone": "副詞を前に置いても someone を修飾できない。"
+  }
+ },
+ {
+  "id": "DA-H-054",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 6,
+  "card": "DA-05",
+  "type": "空所補充",
+  "stem": "I bought a watch last week, but I lost ( ) yesterday.",
+  "choices": [
+   "ones",
+   "another",
+   "one",
+   "it"
+  ],
+  "answer": "it",
+  "ja": "先週腕時計を買ったが、昨日それをなくした。",
+  "why": "なくしたのは先週買った「その腕時計」なので it。",
+  "wrong": {
+   "one": "one だと買った物とは別の腕時計をなくした意味になる。",
+   "ones": "ones は複数の物を表す。",
+   "another": "another だと買った物とは別の1つになる。"
+  }
+ },
+ {
+  "id": "DA-H-055",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 6,
+  "card": "DA-09",
+  "type": "空所補充",
+  "stem": "I have finished this book. Do you have ( ) book I can borrow?",
+  "choices": [
+   "others",
+   "other",
+   "the other",
+   "another"
+  ],
+  "answer": "another",
+  "ja": "この本を読み終えた。借りられる本をもう1冊持ってる？",
+  "why": "不特定の「もう1冊」で単数名詞が続くので another。",
+  "wrong": {
+   "other": "other は単数の数えられる名詞の前に単独で置けない。",
+   "others": "others は代名詞で、後ろに名詞を置けない。",
+   "the other": "the other は残り1つに決まっているときに使う。"
+  }
+ },
+ {
+  "id": "DA-H-056",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 6,
+  "card": "DA-14",
+  "type": "空所補充",
+  "stem": "I called my two brothers, but ( ) of them answered the phone.",
+  "choices": [
+   "either",
+   "none",
+   "both",
+   "neither"
+  ],
+  "answer": "neither",
+  "ja": "2人の兄に電話したが、どちらも出なかった。",
+  "why": "2人について「どちらも～ない」は neither。",
+  "wrong": {
+   "none": "none は3者以上に使う。",
+   "both": "both では but の後の意味と合わない。",
+   "either": "肯定文の either は「どちらか（どちらでも）」で、意味が合わない。"
+  }
+ },
+ {
+  "id": "DA-H-057",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 6,
+  "card": "DA-02",
+  "type": "空所補充",
+  "stem": "How's ( ) going with your new job?",
+  "choices": [
+   "one",
+   "its",
+   "there",
+   "it"
+  ],
+  "answer": "it",
+  "ja": "新しい仕事はうまくいってる？",
+  "why": "How's it going (with ～)? は状況の it を使う決まった言い方。",
+  "wrong": {
+   "there": "there は主語の位置に置いて going と結べない。",
+   "one": "one は名詞の代わりで、状況を表せない。",
+   "its": "its は所有格で、後ろに名詞が必要。"
+  }
+ },
+ {
+  "id": "DA-H-058",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 6,
+  "card": "DA-23",
+  "type": "空所補充",
+  "stem": "The teacher gave special tasks to Tom and ( ).",
+  "choices": [
+   "I",
+   "my",
+   "mine",
+   "me"
+  ],
+  "answer": "me",
+  "ja": "先生はトムと私に特別な課題を与えた。",
+  "why": "前置詞 to の後は目的格。and で並んでも me。",
+  "wrong": {
+   "I": "前置詞の後に主格 I は置けない。",
+   "my": "my は所有格で、後ろに名詞が必要。",
+   "mine": "mine は「私のもの」で、意味が合わない。"
+  }
+ },
+ {
+  "id": "DA-H-059",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 6,
+  "card": "DA-17",
+  "type": "空所補充",
+  "stem": "Almost ( ) student in the class has a bike.",
+  "choices": [
+   "most",
+   "every",
+   "all",
+   "each"
+  ],
+  "answer": "every",
+  "ja": "クラスのほとんどの生徒が自転車を持っている。",
+  "why": "単数名詞 student と has から almost every。",
+  "wrong": {
+   "all": "almost all の後は複数名詞になる。",
+   "each": "almost each とは言わない。",
+   "most": "almost は most を修飾しない。"
+  }
+ },
+ {
+  "id": "DA-H-060",
+  "unit": "代名詞",
+  "level": "標準",
+  "set": 6,
+  "card": "DA-06",
+  "type": "空所補充",
+  "stem": "Which shoes do you like better, the black ones or the white ( )?",
+  "choices": [
+   "ones",
+   "one",
+   "it",
+   "them"
+  ],
+  "answer": "ones",
+  "ja": "どちらの靴が好き？黒いの、それとも白いの？",
+  "why": "shoes（複数）を形容詞付きで受けるので the white ones。",
+  "wrong": {
+   "one": "one は単数で、shoes と合わない。",
+   "it": "it は形容詞を前に付けられない。",
+   "them": "them は形容詞を前に付けられない。"
+  }
+ },
+ {
+  "id": "DA-O-001",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 1,
+  "card": "DA-07",
+  "type": "空所補充",
+  "stem": "The tallest buildings in New York are higher than ( ) in Paris.",
+  "choices": [
+   "it",
+   "them",
+   "those",
+   "that"
+  ],
+  "answer": "those",
+  "ja": "ニューヨークの最も高いビル群はパリのものより高い。",
+  "why": "the tallest buildings（複数）のくり返しを避けるので those。",
+  "wrong": {
+   "that": "that は単数名詞を受ける。buildings は複数。",
+   "them": "them は in ～ を後ろに付けて使えない。",
+   "it": "it は単数で、in ～ を付けてこの用法には使えない。"
+  }
+ },
+ {
+  "id": "DA-O-002",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 1,
+  "card": "DA-22",
+  "type": "空所補充",
+  "stem": "You have to see it ( ) to believe it.",
+  "choices": [
+   "for yourself",
+   "of yourself",
+   "beside yourself",
+   "in yourself"
+  ],
+  "answer": "for yourself",
+  "ja": "それは自分の目で見ないと信じられないよ。",
+  "why": "for oneself で「自分で（直接）」。",
+  "wrong": {
+   "in yourself": "in oneself は「それ自体」で、意味が合わない。",
+   "beside yourself": "beside oneself は「我を忘れて」で、意味が合わない。",
+   "of yourself": "of oneself は「ひとりでに」で、意味が合わない。"
+  }
+ },
+ {
+  "id": "DA-O-003",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 1,
+  "card": "DA-02",
+  "type": "空所補充",
+  "stem": "You finally made ( )! Congratulations on passing the exam.",
+  "choices": [
+   "it",
+   "them",
+   "that",
+   "this"
+  ],
+  "answer": "it",
+  "ja": "ついにやったね！試験合格おめでとう。",
+  "why": "make it で「うまくいく・成功する」。it は状況を指す。",
+  "wrong": {
+   "that": "make that では「成功する」の意味にならない。",
+   "them": "them は複数の物を指すが、受ける名詞がない。",
+   "this": "make this では「成功する」の意味にならない。"
+  }
+ },
+ {
+  "id": "DA-O-004",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 1,
+  "card": "DA-12",
+  "type": "空所補充",
+  "stem": "The two countries have been at war with ( ) for years.",
+  "choices": [
+   "other",
+   "each other",
+   "each others",
+   "each other's"
+  ],
+  "answer": "each other",
+  "ja": "その2国は何年も互いに戦争をしている。",
+  "why": "be at war with ～ の with の後に「お互い」を置くので each other。",
+  "wrong": {
+   "each other's": "each other's は所有格で、後ろに名詞が必要。",
+   "each others": "each others という形はない。",
+   "other": "other は単独で代名詞として使えない。"
+  }
+ },
+ {
+  "id": "DA-O-005",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 1,
+  "card": "DA-21",
+  "type": "空所補充",
+  "stem": "She devoted ( ) to helping the poor.",
+  "choices": [
+   "she",
+   "hers",
+   "herself",
+   "her"
+  ],
+  "answer": "herself",
+  "ja": "彼女は貧しい人々を助けることに身をささげた。",
+  "why": "devote oneself to ～ で「～に打ち込む・身をささげる」。",
+  "wrong": {
+   "her": "her だと別の女性をささげた意味になる。",
+   "hers": "hers は所有代名詞で、目的語として意味が合わない。",
+   "she": "she は主格で目的語にならない。"
+  }
+ },
+ {
+  "id": "DA-O-006",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 1,
+  "card": "DA-04",
+  "type": "空所補充",
+  "stem": "The manager promised to see to ( ) that the mistake would not happen again.",
+  "choices": [
+   "that",
+   "what",
+   "this",
+   "it"
+  ],
+  "answer": "it",
+  "ja": "部長は二度とそのミスが起きないようにすると約束した。",
+  "why": "see to it that ～ で「～するように取り計らう」。",
+  "wrong": {
+   "that": "see to that ～ では that 節をつなげられない。",
+   "this": "this はこの決まった形では使わない。",
+   "what": "what を置くと後ろの that 節とつながらない。"
+  }
+ },
+ {
+  "id": "DA-O-007",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 1,
+  "card": "DA-11",
+  "type": "空所補充",
+  "stem": "Learning about a country from books is ( ) thing; living there is another.",
+  "choices": [
+   "one",
+   "any",
+   "the",
+   "a"
+  ],
+  "answer": "one",
+  "ja": "本である国について学ぶことと、そこに住むことは別だ。",
+  "why": "A is one thing, B is another の形。another と対になるのは one。",
+  "wrong": {
+   "a": "a thing では another と対にならない。",
+   "the": "the thing では another と対にならない。",
+   "any": "any thing では意味が成り立たない。"
+  }
+ },
+ {
+  "id": "DA-O-008",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 1,
+  "card": "DA-17",
+  "type": "空所補充",
+  "stem": "The audience at the concert consisted ( ) of teenagers.",
+  "choices": [
+   "almost",
+   "mostly",
+   "the most",
+   "most"
+  ],
+  "answer": "mostly",
+  "ja": "コンサートの観客は主に10代だった。",
+  "why": "動詞 consisted を修飾して「主に」は副詞 mostly。",
+  "wrong": {
+   "most": "most は動詞を修飾して「主に」の意味にならない。",
+   "almost": "almost of という形はない。",
+   "the most": "the most は動詞の後に置いて「主に」の意味にならない。"
+  }
+ },
+ {
+  "id": "DA-O-009",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 1,
+  "card": "DA-15",
+  "type": "空所補充",
+  "stem": "Of the twelve applicants, ( ) was qualified for the job.",
+  "choices": [
+   "none",
+   "neither",
+   "no",
+   "either"
+  ],
+  "answer": "none",
+  "ja": "12人の応募者のうち、その仕事にふさわしい人はいなかった。",
+  "why": "12人（3者以上）について「だれも～ない」は none。",
+  "wrong": {
+   "neither": "neither は2者に使う。",
+   "either": "either は2者に使う。",
+   "no": "no は形容詞で、後ろに名詞が必要。"
+  }
+ },
+ {
+  "id": "DA-O-010",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 1,
+  "card": "DA-08",
+  "type": "空所補充",
+  "stem": "Help was sent to ( ) affected by the flood.",
+  "choices": [
+   "them",
+   "those",
+   "they",
+   "that"
+  ],
+  "answer": "those",
+  "ja": "洪水の被害を受けた人々に援助が送られた。",
+  "why": "those＋過去分詞で「～された人々」。",
+  "wrong": {
+   "them": "them は後ろに分詞を付けて使えない。",
+   "they": "they は主格で、前置詞 to の後に置けない。",
+   "that": "that は人々を表せない。"
+  }
+ },
+ {
+  "id": "DA-O-011",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 2,
+  "card": "DA-24",
+  "type": "空所補充",
+  "stem": "Is the store open on Sundays? — I believe ( ).",
+  "choices": [
+   "so",
+   "such",
+   "it",
+   "that"
+  ],
+  "answer": "so",
+  "ja": "その店は日曜日に開いていますか。―開いていると思います。",
+  "why": "believe の後で肯定の that 節の代わりをするのは so。",
+  "wrong": {
+   "it": "I believe it は「それを信じる」で、that 節の代わりにならない。",
+   "that": "believe の後で前の文の代わりに that は使わない。",
+   "such": "such は名詞の代わりで、that 節の代わりにならない。"
+  }
+ },
+ {
+  "id": "DA-O-012",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 2,
+  "card": "DA-15",
+  "type": "空所補充",
+  "stem": "I've tried all three restaurants, and I like ( ) of them.",
+  "choices": [
+   "all",
+   "either",
+   "neither",
+   "both"
+  ],
+  "answer": "all",
+  "ja": "3軒のレストランすべてに行ってみたが、どれも気に入っている。",
+  "why": "3つ（3者以上）について「全部」は all。",
+  "wrong": {
+   "both": "both は2者に使う。",
+   "either": "either は2者に使う。",
+   "neither": "neither は2者に使う。"
+  }
+ },
+ {
+  "id": "DA-O-013",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 2,
+  "card": "DA-08",
+  "type": "空所補充",
+  "stem": "He is not one of ( ) who give up easily.",
+  "choices": [
+   "these",
+   "them",
+   "they",
+   "those"
+  ],
+  "answer": "those",
+  "ja": "彼は簡単にあきらめる人たちの1人ではない。",
+  "why": "those who ～ で「～する人々」。one of those who ～ で「～する人々の1人」。",
+  "wrong": {
+   "them": "them は who 節を後ろに付けて使えない。",
+   "these": "these who という形はない。",
+   "they": "they は主格で、前置詞 of の後に置けない。"
+  }
+ },
+ {
+  "id": "DA-O-014",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 2,
+  "card": "DA-04",
+  "type": "空所補充",
+  "stem": "It suddenly occurred ( ) me that I had left my wallet at home.",
+  "choices": [
+   "for",
+   "to",
+   "with",
+   "on"
+  ],
+  "answer": "to",
+  "ja": "財布を家に忘れてきたことにふと気づいた。",
+  "why": "It occurs to A that ～ で「A に～という考えが浮かぶ」。",
+  "wrong": {
+   "for": "occur for A という形はない。",
+   "on": "occur on は「（日に）起こる」で、人の考えを表さない。",
+   "with": "occur with A という形はない。"
+  }
+ },
+ {
+  "id": "DA-O-015",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 2,
+  "card": "DA-12",
+  "type": "空所補充",
+  "stem": "Members of the club should respect ( ) opinions.",
+  "choices": [
+   "one other's",
+   "one another's",
+   "one another",
+   "each others"
+  ],
+  "answer": "one another's",
+  "ja": "クラブのメンバーはお互いの意見を尊重すべきだ。",
+  "why": "名詞 opinions の前なので所有格 one another's。",
+  "wrong": {
+   "one another": "one another は所有格ではないので、名詞 opinions の前に置けない。",
+   "each others": "each others という形はない。",
+   "one other's": "one other's という形では「お互いの」にならない。"
+  }
+ },
+ {
+  "id": "DA-O-016",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 2,
+  "card": "DA-17",
+  "type": "空所補充",
+  "stem": "I've read ( ) books on this list.",
+  "choices": [
+   "most the",
+   "almost the",
+   "the most of",
+   "most of the"
+  ],
+  "answer": "most of the",
+  "ja": "このリストの本の大部分を読んだ。",
+  "why": "特定の名詞の大部分は most of the＋名詞。",
+  "wrong": {
+   "almost the": "almost は名詞を直接修飾できない。",
+   "most the": "most の後に the を直接続けることはできない。",
+   "the most of": "the most of ～ とは言わない。"
+  }
+ },
+ {
+  "id": "DA-O-017",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 2,
+  "card": "DA-21",
+  "type": "空所補充",
+  "stem": "The guests helped ( ) to the drinks.",
+  "choices": [
+   "themselves",
+   "their",
+   "theirselves",
+   "them"
+  ],
+  "answer": "themselves",
+  "ja": "客は飲み物を自由に取った。",
+  "why": "help oneself to ～ で「～を自由に取る」。主語が複数なので themselves。",
+  "wrong": {
+   "them": "them だと別の人たちに取ってあげた意味になる。",
+   "their": "their は所有格で、後ろに名詞が必要。",
+   "theirselves": "theirselves という形はない。"
+  }
+ },
+ {
+  "id": "DA-O-018",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 2,
+  "card": "DA-07",
+  "type": "空所補充",
+  "stem": "The salary of a doctor is higher than ( ) of a teacher.",
+  "choices": [
+   "it",
+   "that",
+   "those",
+   "one"
+  ],
+  "answer": "that",
+  "ja": "医者の給料は教師の給料より高い。",
+  "why": "the salary（単数）のくり返しを避けるので that of ～。",
+  "wrong": {
+   "those": "those は複数名詞を受ける。salary は単数。",
+   "it": "it は of ～ を後ろに付けてこの用法には使えない。",
+   "one": "one は of ～ を付けて比較対象のくり返しには使わない。"
+  }
+ },
+ {
+  "id": "DA-O-019",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 2,
+  "card": "DA-02",
+  "type": "空所補充",
+  "stem": "I can't stand ( ) when people talk loudly on the train.",
+  "choices": [
+   "them",
+   "that",
+   "it",
+   "this"
+  ],
+  "answer": "it",
+  "ja": "電車で人が大声で話すのが我慢できない。",
+  "why": "can't stand it when ～ で「～するのが我慢できない」。it が when 節の状況を指す。",
+  "wrong": {
+   "that": "that は when 節の状況を前もって指す働きをしない。",
+   "this": "this は when 節の状況を前もって指す働きをしない。",
+   "them": "them は複数の物を指し、when 節の状況を受けられない。"
+  }
+ },
+ {
+  "id": "DA-O-020",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 2,
+  "card": "DA-11",
+  "type": "空所補充",
+  "stem": "Being a good player is one thing, but being a good coach is ( ) matter.",
+  "choices": [
+   "the other",
+   "others",
+   "another",
+   "other"
+  ],
+  "answer": "another",
+  "ja": "よい選手であることと、よいコーチであることは別問題だ。",
+  "why": "another matter で「別問題」。A is one thing, B is another (matter)。",
+  "wrong": {
+   "other": "other は単数の matter の前に単独で置けない。",
+   "the other": "the other matter は「残りのもう一方の問題」で、この形には合わない。",
+   "others": "others は代名詞で、後ろに名詞を置けない。"
+  }
+ },
+ {
+  "id": "DA-O-021",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 3,
+  "card": "DA-11",
+  "type": "空所補充",
+  "stem": "It is one thing to make a promise, and ( ) to keep it.",
+  "choices": [
+   "other",
+   "the other",
+   "another",
+   "others"
+  ],
+  "answer": "another",
+  "ja": "約束をすることと、それを守ることは別だ。",
+  "why": "It is one thing to do ～, and another to do … で「～と…は別だ」。",
+  "wrong": {
+   "the other": "the other はこの決まった形では使わない。",
+   "other": "other は単独で代名詞として使えない。",
+   "others": "others は複数で、この形には合わない。"
+  }
+ },
+ {
+  "id": "DA-O-022",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 3,
+  "card": "DA-22",
+  "type": "空所補充",
+  "stem": "This is just ( ) ourselves, but I'm going to quit my job.",
+  "choices": [
+   "for",
+   "between",
+   "by",
+   "among"
+  ],
+  "answer": "between",
+  "ja": "ここだけの話だけど、仕事を辞めるつもりなんだ。",
+  "why": "between ourselves で「ここだけの話」。",
+  "wrong": {
+   "among": "among ourselves では「ここだけの話」の決まった言い方にならない。",
+   "by": "by ourselves は「私たちだけで」で、意味が合わない。",
+   "for": "for ourselves は「自分たちのために」で、意味が合わない。"
+  }
+ },
+ {
+  "id": "DA-O-023",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 3,
+  "card": "DA-03",
+  "type": "空所補充",
+  "stem": "( ) remains to be seen whether the plan will work.",
+  "choices": [
+   "What",
+   "That",
+   "It",
+   "This"
+  ],
+  "answer": "It",
+  "ja": "その計画がうまくいくかどうかはまだわからない。",
+  "why": "whether 節が真主語で、文頭は形式主語の it。It remains to be seen whether ～。",
+  "wrong": {
+   "That": "That は形式主語にならない。",
+   "What": "What を主語にすると、後ろの whether 節がつながらない。",
+   "This": "This は形式主語にならない。"
+  }
+ },
+ {
+  "id": "DA-O-024",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 3,
+  "card": "DA-07",
+  "type": "空所補充",
+  "stem": "Her novels are more popular among young people than ( ) of her husband.",
+  "choices": [
+   "them",
+   "that",
+   "it",
+   "those"
+  ],
+  "answer": "those",
+  "ja": "彼女の小説は夫の小説より若者に人気がある。",
+  "why": "her novels（複数）と比べる「夫の小説」なので those of ～。",
+  "wrong": {
+   "that": "that は単数名詞を受ける。novels は複数。",
+   "them": "them は of ～ を後ろに付けて使えない。",
+   "it": "it は単数で、of ～ を付けてこの用法には使えない。"
+  }
+ },
+ {
+  "id": "DA-O-025",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 3,
+  "card": "DA-06",
+  "type": "空所補充",
+  "stem": "Fresh orange juice tastes better than ( ) sold in cartons.",
+  "choices": [
+   "it",
+   "that",
+   "ones",
+   "one"
+  ],
+  "answer": "that",
+  "ja": "しぼりたてのオレンジジュースは紙パックで売られているものよりおいしい。",
+  "why": "juice は数えられない名詞なので one では受けられない。単数・不可算のくり返しは that。",
+  "wrong": {
+   "one": "one は数えられる名詞の代わりで、juice は受けられない。",
+   "ones": "ones は数えられる名詞の複数の代わりで、juice は受けられない。",
+   "it": "it は後ろに sold ～ を付けて使えない。"
+  }
+ },
+ {
+  "id": "DA-O-026",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 3,
+  "card": "DA-04",
+  "type": "空所補充",
+  "stem": "I took ( ) for granted that you would come with us.",
+  "choices": [
+   "it",
+   "that",
+   "so",
+   "this"
+  ],
+  "answer": "it",
+  "ja": "あなたが一緒に来るものと当然思っていた。",
+  "why": "take it for granted that ～ で「～を当然と思う」。",
+  "wrong": {
+   "that": "that を置くと後ろの that 節と重なり、形が成り立たない。",
+   "this": "this はこの決まった形では使わない。",
+   "so": "so は take ～ for granted の目的語にならない。"
+  }
+ },
+ {
+  "id": "DA-O-027",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 3,
+  "card": "DA-24",
+  "type": "空所補充",
+  "stem": "Will you be able to finish the work by Friday? — I'm afraid ( ).",
+  "choices": [
+   "no",
+   "don't",
+   "not",
+   "never"
+  ],
+  "answer": "not",
+  "ja": "金曜日までに仕事を終えられますか。―残念ながら無理です。",
+  "why": "I'm afraid not ＝「残念ながら～ない」。not が否定の that 節の代わり。",
+  "wrong": {
+   "no": "I'm afraid no とは言わない。",
+   "don't": "don't の後に動詞がなく、形が成り立たない。",
+   "never": "I'm afraid never とは言わない。"
+  }
+ },
+ {
+  "id": "DA-O-028",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 3,
+  "card": "DA-13",
+  "type": "空所補充",
+  "stem": "She goes swimming ( ) other day.",
+  "choices": [
+   "every",
+   "all",
+   "both",
+   "each"
+  ],
+  "answer": "every",
+  "ja": "彼女は1日おきに泳ぎに行く。",
+  "why": "every other day で「1日おきに」。",
+  "wrong": {
+   "each": "each other day とは言わない。",
+   "all": "all other day とは言わない。",
+   "both": "both other day とは言わない。"
+  }
+ },
+ {
+  "id": "DA-O-029",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 3,
+  "card": "DA-09",
+  "type": "空所補充",
+  "stem": "Three of the ten guests have arrived. Where are ( )?",
+  "choices": [
+   "others",
+   "another",
+   "the others",
+   "the other"
+  ],
+  "answer": "the others",
+  "ja": "10人の客のうち3人が着いた。残りの人たちはどこにいるのか。",
+  "why": "10人のうち残り全員（7人）なので the others。",
+  "wrong": {
+   "others": "others は不特定のほかの人で、残り全員を表せない。",
+   "the other": "the other は残り1人のときに使い、are と合わない。",
+   "another": "another は単数で、are と合わない。"
+  }
+ },
+ {
+  "id": "DA-O-030",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 3,
+  "card": "DA-18",
+  "type": "空所補充",
+  "stem": "You may come at ( ) time you like.",
+  "choices": [
+   "no",
+   "some",
+   "any",
+   "none"
+  ],
+  "answer": "any",
+  "ja": "好きなときにいつ来てもいい。",
+  "why": "肯定文の any で「どんな～でも」。",
+  "wrong": {
+   "some": "some time では「いつか」になり、you like と合わない。",
+   "no": "no time では「来てよい」の意味が成り立たない。",
+   "none": "none は代名詞で名詞の前に置けない。"
+  }
+ },
+ {
+  "id": "DA-O-031",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 4,
+  "card": "DA-17",
+  "type": "空所補充",
+  "stem": "( ) of the members agreed with the proposal.",
+  "choices": [
+   "Almost all",
+   "Most all",
+   "Almost",
+   "The most"
+  ],
+  "answer": "Almost all",
+  "ja": "メンバーのほとんど全員がその提案に賛成した。",
+  "why": "almost は all を修飾して almost all of ～ の形で使う。",
+  "wrong": {
+   "Almost": "almost は副詞なので almost of とは言えない。",
+   "Most all": "most all という言い方はしない。",
+   "The most": "the most of ～ とは言わない。"
+  }
+ },
+ {
+  "id": "DA-O-032",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 4,
+  "card": "DA-22",
+  "type": "空所補充",
+  "stem": "The fire went out ( ).",
+  "choices": [
+   "with itself",
+   "of itself",
+   "for itself",
+   "beside itself"
+  ],
+  "answer": "of itself",
+  "ja": "火はひとりでに消えた。",
+  "why": "of itself で「ひとりでに」。",
+  "wrong": {
+   "for itself": "for itself は「それ自身のために」で、意味が合わない。",
+   "beside itself": "beside itself は「我を忘れて」で、意味が合わない。",
+   "with itself": "with itself では「ひとりでに」の意味にならない。"
+  }
+ },
+ {
+  "id": "DA-O-033",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 4,
+  "card": "DA-09",
+  "type": "空所補充",
+  "stem": "More guests are coming, so we need ( ) three chairs.",
+  "choices": [
+   "the others",
+   "other",
+   "another",
+   "others"
+  ],
+  "answer": "another",
+  "ja": "客がさらに来るので、椅子があと3脚必要だ。",
+  "why": "another＋数詞＋複数名詞で「さらに～」。",
+  "wrong": {
+   "others": "others は代名詞で、後ろに名詞を置けない。",
+   "other": "other three chairs は冠詞などがないと使えず、「さらに」の意味にならない。",
+   "the others": "the others は代名詞で、後ろに名詞を置けない。"
+  }
+ },
+ {
+  "id": "DA-O-034",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 4,
+  "card": "DA-13",
+  "type": "空所補充",
+  "stem": "The two boys were given a box ( ).",
+  "choices": [
+   "both",
+   "each",
+   "all",
+   "every"
+  ],
+  "answer": "each",
+  "ja": "2人の少年はそれぞれ箱を1つずつもらった。",
+  "why": "文末の副詞的な each で「それぞれ（1つずつ）」。",
+  "wrong": {
+   "every": "every は名詞の前だけに置き、単独では使えない。",
+   "all": "a box all では「1つずつ」の意味にならない。",
+   "both": "a box both では「1つずつ」の意味にならない。"
+  }
+ },
+ {
+  "id": "DA-O-035",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 4,
+  "card": "DA-18",
+  "type": "空所補充",
+  "stem": "Hardly ( ) people came to the event.",
+  "choices": [
+   "no",
+   "any",
+   "some",
+   "none"
+  ],
+  "answer": "any",
+  "ja": "その催しにはほとんど人が来なかった。",
+  "why": "hardly は否定の意味をもつので any を使う。",
+  "wrong": {
+   "some": "否定の hardly の後では some ではなく any。",
+   "no": "hardly と no で否定が二重になる。",
+   "none": "none は代名詞で名詞の前に置けない。"
+  }
+ },
+ {
+  "id": "DA-O-036",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 4,
+  "card": "DA-04",
+  "type": "空所補充",
+  "stem": "It is not that I don't like you; ( ) is just that I'm busy.",
+  "choices": [
+   "this",
+   "there",
+   "it",
+   "that"
+  ],
+  "answer": "it",
+  "ja": "あなたが嫌いなわけではない。ただ忙しいだけなのだ。",
+  "why": "It is (just) that ～ で「（実は）～というだけのことだ」。",
+  "wrong": {
+   "that": "That is just that ～ とは言わない。",
+   "this": "This is just that ～ とは言わない。",
+   "there": "There is just that ～ では意味が成り立たない。"
+  }
+ },
+ {
+  "id": "DA-O-037",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 4,
+  "card": "DA-24",
+  "type": "空所補充",
+  "stem": "Are you free tonight? If ( ), let's go to a movie.",
+  "choices": [
+   "that",
+   "so",
+   "such",
+   "it"
+  ],
+  "answer": "so",
+  "ja": "今夜あいてる？もしそうなら、映画に行こうよ。",
+  "why": "If so で「もしそうなら」。so が前の文の内容の代わり。",
+  "wrong": {
+   "it": "If it では文が成り立たない。",
+   "such": "If such では文が成り立たない。",
+   "that": "If that では文が成り立たない。"
+  }
+ },
+ {
+  "id": "DA-O-038",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 4,
+  "card": "DA-03",
+  "type": "空所補充",
+  "stem": "It took me three hours ( ) the report.",
+  "choices": [
+   "to write",
+   "written",
+   "writing",
+   "for writing"
+  ],
+  "answer": "to write",
+  "ja": "報告書を書くのに3時間かかった。",
+  "why": "It takes (人) 時間 to do で「～するのに（時間が）かかる」。",
+  "wrong": {
+   "writing": "It takes ～ の真主語に ～ing は使わない。",
+   "written": "過去分詞では「書くこと」の意味にならない。",
+   "for writing": "for writing では It takes ～ の形にならない。"
+  }
+ },
+ {
+  "id": "DA-O-039",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 4,
+  "card": "DA-07",
+  "type": "空所補充",
+  "stem": "The heart of a mouse beats much faster than ( ) of an elephant.",
+  "choices": [
+   "that",
+   "one",
+   "it",
+   "those"
+  ],
+  "answer": "that",
+  "ja": "ネズミの心臓はゾウの心臓よりずっと速く打つ。",
+  "why": "the heart（単数）のくり返しを避けるので that of ～。",
+  "wrong": {
+   "those": "those は複数名詞を受ける。heart は単数。",
+   "it": "it は of ～ を後ろに付けてこの用法には使えない。",
+   "one": "one は of ～ を付けて比較対象のくり返しには使わない。"
+  }
+ },
+ {
+  "id": "DA-O-040",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 4,
+  "card": "DA-16",
+  "type": "空所補充",
+  "stem": "My sisters ( ) married.",
+  "choices": [
+   "both is",
+   "both be",
+   "are both",
+   "is both"
+  ],
+  "answer": "are both",
+  "ja": "姉は2人とも結婚している。",
+  "why": "be動詞の後に both を置く。主語が複数なので are。",
+  "wrong": {
+   "both is": "主語 My sisters に is は合わない。",
+   "is both": "主語 My sisters に is は合わない。",
+   "both be": "both be では動詞の形が成り立たない。"
+  }
+ },
+ {
+  "id": "DA-O-041",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 5,
+  "card": "DA-20",
+  "type": "空所補充",
+  "stem": "There's ( ) about him that I can't trust.",
+  "choices": [
+   "something strange",
+   "something strangely",
+   "strange something",
+   "strangely something"
+  ],
+  "answer": "something strange",
+  "ja": "彼にはどこか信用できない妙なところがある。",
+  "why": "something を修飾する形容詞は後ろに置く。",
+  "wrong": {
+   "strange something": "形容詞は something の前に置けない。",
+   "something strangely": "代名詞を修飾するのは形容詞で、副詞 strangely ではない。",
+   "strangely something": "副詞を前に置いても something を修飾できない。"
+  }
+ },
+ {
+  "id": "DA-O-042",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 5,
+  "card": "DA-14",
+  "type": "空所補充",
+  "stem": "I don't agree with ( ) of the two plans.",
+  "choices": [
+   "none",
+   "neither",
+   "either",
+   "any"
+  ],
+  "answer": "either",
+  "ja": "その2つの案のどちらにも賛成しない。",
+  "why": "not ～ either で「どちらも～ない」。2者なので either。",
+  "wrong": {
+   "neither": "don't と neither で否定が二重になる。",
+   "any": "any は3つ以上に使う。",
+   "none": "none は3つ以上に使い、don't とも否定が重なる。"
+  }
+ },
+ {
+  "id": "DA-O-043",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 5,
+  "card": "DA-04",
+  "type": "空所補充",
+  "stem": "I'd appreciate ( ) if you could reply by Friday.",
+  "choices": [
+   "so",
+   "that",
+   "it",
+   "this"
+  ],
+  "answer": "it",
+  "ja": "金曜日までにお返事いただけるとありがたいです。",
+  "why": "I'd appreciate it if ～ で「～していただけるとありがたい」。it が if 節の内容を指す。",
+  "wrong": {
+   "that": "that は if 節を前もって指す働きをしない。",
+   "this": "this は if 節を前もって指す働きをしない。",
+   "so": "appreciate は他動詞で、so を目的語にできない。"
+  }
+ },
+ {
+  "id": "DA-O-044",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 5,
+  "card": "DA-17",
+  "type": "空所補充",
+  "stem": "She spends ( ) her free time reading.",
+  "choices": [
+   "almost",
+   "most",
+   "the most of",
+   "most of"
+  ],
+  "answer": "most of",
+  "ja": "彼女は自由時間の大半を読書に費やす。",
+  "why": "her などの付いた名詞の前は most of。",
+  "wrong": {
+   "almost": "almost は副詞で、名詞を直接修飾できない。",
+   "most": "most の後に her を直接続けることはできない。",
+   "the most of": "the most of ～ とは言わない。"
+  }
+ },
+ {
+  "id": "DA-O-045",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 5,
+  "card": "DA-11",
+  "type": "空所補充",
+  "stem": "Saying is one thing, and doing is ( ).",
+  "choices": [
+   "others",
+   "another",
+   "the other",
+   "other"
+  ],
+  "answer": "another",
+  "ja": "言うことと行うことは別だ。",
+  "why": "A is one thing, B is another で「A と B は別物だ」。",
+  "wrong": {
+   "the other": "the other はこの決まった形では使わない。",
+   "other": "other は単独で代名詞として使えない。",
+   "others": "others は複数で、is と合わない。"
+  }
+ },
+ {
+  "id": "DA-O-046",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 5,
+  "card": "DA-19",
+  "type": "空所補充",
+  "stem": "There is ( ) more important than health.",
+  "choices": [
+   "nothing",
+   "no",
+   "none",
+   "nobody"
+  ],
+  "answer": "nothing",
+  "ja": "健康ほど大切なものはない。",
+  "why": "物について「何も～ない」は nothing。nothing＋比較級＋than。",
+  "wrong": {
+   "none": "none は単独ではふつう前に出た名詞を受ける。ここで受ける名詞はない。",
+   "no": "no は形容詞で、後ろに名詞が必要。",
+   "nobody": "nobody は人に使う。"
+  }
+ },
+ {
+  "id": "DA-O-047",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 5,
+  "card": "DA-22",
+  "type": "空所補充",
+  "stem": "The plan is good ( ), but it costs too much.",
+  "choices": [
+   "in itself",
+   "for itself",
+   "beside itself",
+   "of itself"
+  ],
+  "answer": "in itself",
+  "ja": "その計画はそれ自体はよいが、費用がかかりすぎる。",
+  "why": "in itself で「それ自体は」。",
+  "wrong": {
+   "for itself": "for itself は「それ自身のために」で、意味が合わない。",
+   "beside itself": "beside itself は「我を忘れて」で、意味が合わない。",
+   "of itself": "of itself は「ひとりでに」で、意味が合わない。"
+  }
+ },
+ {
+  "id": "DA-O-048",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 5,
+  "card": "DA-24",
+  "type": "空所補充",
+  "stem": "This book is not a textbook as ( ), but it is useful for students.",
+  "choices": [
+   "it",
+   "so",
+   "such",
+   "that"
+  ],
+  "answer": "such",
+  "ja": "この本はいわゆる教科書ではないが、学生に役立つ。",
+  "why": "as such で「それ自体として・いわゆる～として」。such が前の a textbook の代わり。",
+  "wrong": {
+   "so": "so は前置詞 as の後で名詞の代わりにならない。",
+   "it": "as it では「教科書として」の意味にならない。",
+   "that": "as that では「教科書として」の意味にならない。"
+  }
+ },
+ {
+  "id": "DA-O-049",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 5,
+  "card": "DA-10",
+  "type": "空所補充",
+  "stem": "Cars passed by one after ( ).",
+  "choices": [
+   "other",
+   "another",
+   "others",
+   "any"
+  ],
+  "answer": "another",
+  "ja": "車が次々に通り過ぎた。",
+  "why": "one after another で「次々に」。",
+  "wrong": {
+   "other": "other は単独で代名詞として使えない。",
+   "any": "one after any という言い方はしない。",
+   "others": "one after others という言い方はしない。"
+  }
+ },
+ {
+  "id": "DA-O-050",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 5,
+  "card": "DA-05",
+  "type": "空所補充",
+  "stem": "The book you lent me was more interesting than ( ) I bought.",
+  "choices": [
+   "ones",
+   "the one",
+   "it",
+   "one"
+  ],
+  "answer": "the one",
+  "ja": "あなたが貸してくれた本は、私が買った本よりおもしろかった。",
+  "why": "後ろの I bought で限定される単数の本なので the one。",
+  "wrong": {
+   "it": "it は前の本そのものを指し、貸してくれた本と比べられない。",
+   "one": "one は不特定の1つで、I bought で限定される物には the が必要。",
+   "ones": "ones は複数で、1冊の本と合わない。"
+  }
+ },
+ {
+  "id": "DA-O-051",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 6,
+  "card": "DA-17",
+  "type": "空所補充",
+  "stem": "The new law affects ( ) everyone in the country.",
+  "choices": [
+   "the most",
+   "most of",
+   "most",
+   "almost"
+  ],
+  "answer": "almost",
+  "ja": "その新しい法律は国内のほぼすべての人に影響する。",
+  "why": "everyone を修飾できるのは副詞 almost。",
+  "wrong": {
+   "most": "most everyone とは言わない。",
+   "most of": "most of everyone とは言わない。",
+   "the most": "the most everyone という形はない。"
+  }
+ },
+ {
+  "id": "DA-O-052",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 6,
+  "card": "DA-07",
+  "type": "空所補充",
+  "stem": "The number of cars in this city is larger than ( ) in my hometown.",
+  "choices": [
+   "it",
+   "those",
+   "one",
+   "that"
+  ],
+  "answer": "that",
+  "ja": "この市の車の台数は私の故郷の台数より多い。",
+  "why": "比べるのは the number（単数）なので that。",
+  "wrong": {
+   "those": "those は複数名詞を受ける。比べているのは cars ではなく the number。",
+   "it": "it は in ～ を後ろに付けてこの用法には使えない。",
+   "one": "one は数えられる名詞の代わりで、the number のくり返しには使わない。"
+  }
+ },
+ {
+  "id": "DA-O-053",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 6,
+  "card": "DA-24",
+  "type": "空所補充",
+  "stem": "His anger was ( ) that he could not speak.",
+  "choices": [
+   "such",
+   "very",
+   "it",
+   "so"
+  ],
+  "answer": "such",
+  "ja": "彼の怒りはあまりに激しく、口がきけないほどだった。",
+  "why": "補語の such that ～ で「～するようなもの（ほど）だ」。",
+  "wrong": {
+   "so": "so は be動詞の後で直接 that を続けて補語にできない（so＋形容詞＋that なら可）。",
+   "it": "it は補語の位置で that 節を導けない。",
+   "very": "very は副詞で、補語にならない。"
+  }
+ },
+ {
+  "id": "DA-O-054",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 6,
+  "card": "DA-14",
+  "type": "空所補充",
+  "stem": "There are tall trees on ( ) sides of the river.",
+  "choices": [
+   "either",
+   "every",
+   "both",
+   "each"
+  ],
+  "answer": "both",
+  "ja": "川の両岸に高い木がある。",
+  "why": "複数形の sides の前なので both。",
+  "wrong": {
+   "either": "either の後は単数形 side になる。",
+   "each": "each の後は単数形 side になる。",
+   "every": "every の後は単数形になり、2者にも使わない。"
+  }
+ },
+ {
+  "id": "DA-O-055",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 6,
+  "card": "DA-19",
+  "type": "空所補充",
+  "stem": "I wanted some bread, but there was ( ) left.",
+  "choices": [
+   "none",
+   "no",
+   "neither",
+   "nobody"
+  ],
+  "answer": "none",
+  "ja": "パンがほしかったが、少しも残っていなかった。",
+  "why": "前の bread を受けて「何も～ない」は代名詞 none。",
+  "wrong": {
+   "no": "no は形容詞で、後ろに名詞が必要。",
+   "nobody": "nobody は人に使う。",
+   "neither": "neither は2者に使い、bread は受けられない。"
+  }
+ },
+ {
+  "id": "DA-O-056",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 6,
+  "card": "DA-11",
+  "type": "空所補充",
+  "stem": "To have money is one thing; to use it wisely is quite ( ).",
+  "choices": [
+   "the others",
+   "the other",
+   "another",
+   "other"
+  ],
+  "answer": "another",
+  "ja": "お金を持っていることと、それを賢く使うことはまったく別だ。",
+  "why": "A is one thing, B is (quite) another の形。",
+  "wrong": {
+   "other": "other は単独で代名詞として使えない。",
+   "the other": "the other はこの決まった形では使わない。",
+   "the others": "the others は複数で、is と合わない。"
+  }
+ },
+ {
+  "id": "DA-O-057",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 6,
+  "card": "DA-05",
+  "type": "空所補充",
+  "stem": "I don't have a car, and I don't want ( ).",
+  "choices": [
+   "ones",
+   "some",
+   "one",
+   "it"
+  ],
+  "answer": "one",
+  "ja": "私は車を持っていないし、ほしいとも思わない。",
+  "why": "特定の車ではなく「車というもの（1台）」なので one。",
+  "wrong": {
+   "it": "it は特定の車を指すが、持っていないので指す車がない。",
+   "ones": "ones は複数で、a car を受けられない。",
+   "some": "some は否定文に使わない。"
+  }
+ },
+ {
+  "id": "DA-O-058",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 6,
+  "card": "DA-10",
+  "type": "空所補充",
+  "stem": "I have two pets: one is a dog, ( ) a cat.",
+  "choices": [
+   "another",
+   "others",
+   "the other",
+   "other"
+  ],
+  "answer": "the other",
+  "ja": "私はペットを2匹飼っていて、1匹は犬、もう1匹は猫だ。",
+  "why": "2つのうち残りの1つは the other（後ろの is は省略）。",
+  "wrong": {
+   "another": "another は不特定のもう1つで、2者の残りには使わない。",
+   "other": "other は単独で代名詞として使えない。",
+   "others": "others は複数で、a cat と合わない。"
+  }
+ },
+ {
+  "id": "DA-O-059",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 6,
+  "card": "DA-23",
+  "type": "空所補充",
+  "stem": "Everyone except ( ) and her brother went to the beach.",
+  "choices": [
+   "hers",
+   "herself",
+   "her",
+   "she"
+  ],
+  "answer": "her",
+  "ja": "彼女と弟以外はみんな海へ行った。",
+  "why": "前置詞 except の後は目的格 her。",
+  "wrong": {
+   "she": "前置詞の後に主格 she は置けない。",
+   "hers": "hers は「彼女のもの」で、意味が合わない。",
+   "herself": "herself は主語と同じ人を指すときに使う。主語は everyone。"
+  }
+ },
+ {
+  "id": "DA-O-060",
+  "unit": "代名詞",
+  "level": "応用",
+  "set": 6,
+  "card": "DA-22",
+  "type": "空所補充",
+  "stem": "Grandpa is too old to live ( ) now.",
+  "choices": [
+   "beside himself",
+   "of himself",
+   "in himself",
+   "by himself"
+  ],
+  "answer": "by himself",
+  "ja": "祖父はもう年をとりすぎて、ひとりでは暮らせない。",
+  "why": "by oneself で「ひとりで」。",
+  "wrong": {
+   "beside himself": "beside oneself は「我を忘れて」で、意味が合わない。",
+   "in himself": "in oneself は「それ自体」で、意味が合わない。",
+   "of himself": "of oneself は「ひとりでに」で、人の暮らしには使わない。"
+  }
+ }
+]

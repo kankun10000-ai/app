@@ -1,0 +1,3452 @@
+[
+ {
+  "id": "KA-O-001",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 1,
+  "card": "KA-06",
+  "type": "空所補充",
+  "stem": "The speed ( ) the virus spread surprised even the experts.",
+  "choices": [
+   "at which",
+   "which",
+   "in which",
+   "by which"
+  ],
+  "answer": "at which",
+  "ja": "そのウイルスが広がった速さには専門家でさえ驚いた。",
+  "why": "「～の速さで」は at a speed。前置詞 at を関係代名詞の前に出して at which とする。",
+  "wrong": {
+   "in which": "speed は前置詞 in ではなく at と結びつく。",
+   "by which": "by which は「それによって（手段）」の意味で、速さには合わない。",
+   "which": "後ろの the virus spread は完全な文なので、前置詞のない which ではつながらない。"
+  }
+ },
+ {
+  "id": "KA-O-002",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 1,
+  "card": "KA-06",
+  "type": "空所補充",
+  "stem": "She finally found a quiet bench ( ) to eat her lunch.",
+  "choices": [
+   "on which",
+   "which",
+   "where it",
+   "on that"
+  ],
+  "answer": "on which",
+  "ja": "彼女はやっと昼食を食べるための静かなベンチを見つけた。",
+  "why": "前置詞＋関係代名詞＋to不定詞の形。eat lunch on a bench の on を前に出した on which to eat で「その上で食べるための」。",
+  "wrong": {
+   "which": "前置詞がないと「ベンチの上で」の意味が表せず、which to eat の形も作れない。",
+   "where it": "where の後ろに it to eat と続く形は文として成り立たない。",
+   "on that": "前置詞の直後に関係代名詞 that は置けない。"
+  }
+ },
+ {
+  "id": "KA-O-003",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 1,
+  "card": "KA-15",
+  "type": "空所補充",
+  "stem": "The museum was closed on Monday. That's ( ) we went there on Tuesday instead.",
+  "choices": [
+   "what",
+   "because",
+   "which",
+   "why"
+  ],
+  "answer": "why",
+  "ja": "博物館は月曜日が休館だった。だから代わりに火曜日に行ったのだ。",
+  "why": "前の文（休館）が原因で、後ろ（火曜日に行った）が結果。That's why＋結果「だから～」。",
+  "wrong": {
+   "because": "That's because の後ろには原因がくる。火曜日に行ったことは休館の原因ではない。",
+   "what": "後ろの we went there on Tuesday は完全な文なので、名詞が欠けた節を作る what は入らない。",
+   "which": "which には先行詞が必要。That's の直後に関係代名詞は置けない。"
+  }
+ },
+ {
+  "id": "KA-O-004",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 1,
+  "card": "KA-08",
+  "type": "空所補充",
+  "stem": "The guide showed us ( ) looked like an ancient wall but was actually a modern copy.",
+  "choices": [
+   "that",
+   "what",
+   "it",
+   "which"
+  ],
+  "answer": "what",
+  "ja": "ガイドは古代の壁のように見えるが実は現代の複製であるものを私たちに見せた。",
+  "why": "showed us の後ろに先行詞がなく、節の主語が欠けている。the thing which の意味の what。",
+  "wrong": {
+   "which": "先行詞がないので which は使えない。",
+   "that": "関係代名詞 that にも先行詞が必要。",
+   "it": "it では looked 以下を名詞のまとまりとしてつなぐ語がなく、文が2つに切れてしまう。"
+  }
+ },
+ {
+  "id": "KA-O-005",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 1,
+  "card": "KA-07",
+  "type": "空所補充",
+  "stem": "The first thing ( ) caught my eye in the hall was a huge painting of the sea.",
+  "choices": [
+   "what",
+   "whose",
+   "where",
+   "that"
+  ],
+  "answer": "that",
+  "ja": "ホールで最初に目に留まったのは、海を描いた巨大な絵だった。",
+  "why": "先行詞に the first が付き、caught の主語が欠けている。序数の付いた先行詞には関係代名詞 that が好まれる。",
+  "wrong": {
+   "what": "先行詞 The first thing があるので what は使えない。",
+   "whose": "whose の後ろには名詞が必要。",
+   "where": "caught の主語が欠けているので関係副詞は不可。"
+  }
+ },
+ {
+  "id": "KA-O-006",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 1,
+  "card": "KA-23",
+  "type": "空所補充",
+  "stem": "Choose the candidate ( ) you believe will serve the town best.",
+  "choices": [
+   "whom",
+   "which",
+   "whose",
+   "who"
+  ],
+  "answer": "who",
+  "ja": "町にいちばん尽くしてくれるとあなたが信じる候補者を選びなさい。",
+  "why": "you believe を外すと ( ) will serve…となり、will serve の主語が欠けている。主格の who。",
+  "wrong": {
+   "whom": "you believe は挿入。外すと動詞 will serve の主語が欠けているので目的格は不可。",
+   "whose": "whose の後ろには名詞が必要。",
+   "which": "先行詞 the candidate は人なので which は使わない。"
+  }
+ },
+ {
+  "id": "KA-O-007",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 1,
+  "card": "KA-09",
+  "type": "空所補充",
+  "stem": "A library is to a town ( ) memory is to a person.",
+  "choices": [
+   "that",
+   "what",
+   "how",
+   "which"
+  ],
+  "answer": "what",
+  "ja": "図書館と町の関係は、記憶と人の関係と同じだ。",
+  "why": "A is to B what C is to D「AとBの関係はCとDの関係と同じ」の決まった形。",
+  "wrong": {
+   "that": "that ではこの比較の構文は作れない。",
+   "which": "which には先行詞が必要で、この構文には使わない。",
+   "how": "how では A is to B what C is to D の形にならない。"
+  }
+ },
+ {
+  "id": "KA-O-008",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 1,
+  "card": "KA-05",
+  "type": "空所補充",
+  "stem": "We stayed in an old farmhouse, the walls ( ) were covered with ivy.",
+  "choices": [
+   "whose",
+   "of which",
+   "of whose",
+   "which"
+  ],
+  "answer": "of which",
+  "ja": "私たちは古い農家に泊まったが、その壁はツタで覆われていた。",
+  "why": "the walls of the farmhouse の of the farmhouse を of which にして名詞の後ろに置いた形。",
+  "wrong": {
+   "whose": "whose は the を付けた名詞の後ろには置けない（whose walls の語順になる）。",
+   "which": "the walls which were … とすると were の主語が二重になり、農家との関係も示せない。",
+   "of whose": "of whose という形はない。"
+  }
+ },
+ {
+  "id": "KA-O-009",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 1,
+  "card": "KA-20",
+  "type": "空所補充",
+  "stem": "My uncle believes ( ) he reads on the Internet without checking it.",
+  "choices": [
+   "whoever",
+   "whenever",
+   "whatever",
+   "however"
+  ],
+  "answer": "whatever",
+  "ja": "おじはインターネットで読んだことは何でも確かめずに信じてしまう。",
+  "why": "believes の目的語になる名詞節で、reads の目的語が欠けている。whatever＝anything that。",
+  "wrong": {
+   "however": "however は副詞で、名詞節を作らない。",
+   "whoever": "読む対象は人ではない。",
+   "whenever": "whenever は副詞節を作り、believes の目的語にならない。"
+  }
+ },
+ {
+  "id": "KA-O-010",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 1,
+  "card": "KA-13",
+  "type": "空所補充",
+  "stem": "( ) she handled the angry customer impressed her manager.",
+  "choices": [
+   "The way which",
+   "Where",
+   "The way how",
+   "The way"
+  ],
+  "answer": "The way",
+  "ja": "彼女が怒った客に対応したやり方に上司は感心した。",
+  "why": "「～する方法・様子」は the way＋S V。ここでは文の主語になっている。",
+  "wrong": {
+   "The way how": "the way と how を並べて使うことはできない。",
+   "The way which": "which を使うなら the way in which としなければならない。",
+   "Where": "where は場所を表し、「対応のしかた」の意味にならない。"
+  }
+ },
+ {
+  "id": "KA-O-011",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 2,
+  "card": "KA-06",
+  "type": "空所補充",
+  "stem": "The one condition ( ) the singer insisted was complete privacy.",
+  "choices": [
+   "which",
+   "for which",
+   "on which",
+   "to which"
+  ],
+  "answer": "on which",
+  "ja": "その歌手が強く求めた唯一の条件は、プライバシーを完全に守ることだった。",
+  "why": "insist on ～「～を強く求める」の on を前に出して on which。",
+  "wrong": {
+   "to which": "insist は to ではなく on と結びつく。",
+   "for which": "insist for という言い方はない。",
+   "which": "insist は自動詞なので、前置詞のない which ではつながらない。"
+  }
+ },
+ {
+  "id": "KA-O-012",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 2,
+  "card": "KA-15",
+  "type": "空所補充",
+  "stem": "The roads are wet this morning. That's ( ) it rained heavily during the night.",
+  "choices": [
+   "what",
+   "because",
+   "which",
+   "why"
+  ],
+  "answer": "because",
+  "ja": "今朝は道路がぬれている。それは夜の間に激しく雨が降ったからだ。",
+  "why": "後ろの「夜の大雨」は道路がぬれている原因。That's because＋原因「それは～だからだ」。",
+  "wrong": {
+   "why": "That's why の後ろには結果がくる。雨は道路がぬれた結果ではない。",
+   "what": "後ろは完全な文なので what は入らない。",
+   "which": "That's の直後に先行詞のない which は置けない。"
+  }
+ },
+ {
+  "id": "KA-O-013",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 2,
+  "card": "KA-08",
+  "type": "空所補充",
+  "stem": "The new manager changed ( ) had been the company's way of doing business for decades.",
+  "choices": [
+   "which",
+   "whose",
+   "that",
+   "what"
+  ],
+  "answer": "what",
+  "ja": "新しい部長は何十年も会社のやり方だったものを変えた。",
+  "why": "changed の目的語になる名詞節で、節の中では had been の主語が欠けている。先行詞がないので what。",
+  "wrong": {
+   "which": "先行詞がないので which は使えない。",
+   "that": "先行詞がないので関係代名詞 that は使えない。接続詞 that なら後ろは完全な文が必要。",
+   "whose": "whose の後ろには名詞が必要。"
+  }
+ },
+ {
+  "id": "KA-O-014",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 2,
+  "card": "KA-07",
+  "type": "空所補充",
+  "stem": "The only thing ( ) matters now is your safety.",
+  "choices": [
+   "where",
+   "whose",
+   "what",
+   "that"
+  ],
+  "answer": "that",
+  "ja": "今大切なのはあなたの安全だけだ。",
+  "why": "先行詞に the only が付き、節の主語が欠けている。the only＋名詞には関係代名詞 that が好まれる。",
+  "wrong": {
+   "what": "先行詞 the only thing があるので what は使えない。",
+   "whose": "whose の後ろには名詞が必要。",
+   "where": "matters の主語が欠けているので関係副詞は入らない。"
+  }
+ },
+ {
+  "id": "KA-O-015",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 2,
+  "card": "KA-23",
+  "type": "空所補充",
+  "stem": "He bought a watch ( ) he thought was made in Switzerland, but it was a fake.",
+  "choices": [
+   "whose",
+   "which",
+   "what",
+   "where"
+  ],
+  "answer": "which",
+  "ja": "彼はスイス製だと思った時計を買ったが、それは偽物だった。",
+  "why": "he thought を外すと ( ) was made…となり、主語が欠けている。先行詞は物なので主格 which。",
+  "wrong": {
+   "what": "先行詞 a watch があるので what は使えない。",
+   "where": "was made の主語が欠けているので関係副詞は不可。",
+   "whose": "whose の後ろには名詞が必要。"
+  }
+ },
+ {
+  "id": "KA-O-016",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 2,
+  "card": "KA-09",
+  "type": "空所補充",
+  "stem": "More and more young people now earn a living in ( ) we call the \"gig economy.\"",
+  "choices": [
+   "which",
+   "that",
+   "where",
+   "what"
+  ],
+  "answer": "what",
+  "ja": "今ではますます多くの若者が、いわゆる「ギグエコノミー」で生計を立てている。",
+  "why": "what we call ～「いわゆる～」。前置詞 in の目的語になり、call O C の O が欠けた what 節。",
+  "wrong": {
+   "which": "前置詞の後でも先行詞がなければ which は使えない。",
+   "that": "前置詞の直後に that は置けず、先行詞もない。",
+   "where": "where では call の目的語が欠けたままになる。"
+  }
+ },
+ {
+  "id": "KA-O-017",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 2,
+  "card": "KA-17",
+  "type": "空所補充",
+  "stem": "The train was delayed by two hours, ( ) meant we missed the opening ceremony.",
+  "choices": [
+   "what",
+   "that",
+   "which",
+   "it"
+  ],
+  "answer": "which",
+  "ja": "電車が2時間遅れ、そのせいで私たちは開会式に間に合わなかった。",
+  "why": "カンマ＋which で前の内容（電車が遅れたこと）を受け、meant の主語になる非制限用法。",
+  "wrong": {
+   "that": "関係代名詞 that は非制限用法（カンマの後）では使えない。",
+   "what": "what は先行詞を含むので前の文を受けられない。",
+   "it": "it では接続する語がなく、カンマで2つの文をつなぐことはできない。"
+  }
+ },
+ {
+  "id": "KA-O-018",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 2,
+  "card": "KA-25",
+  "type": "空所補充",
+  "stem": "She tried to cheer up her host family with ( ) little Japanese she knew.",
+  "choices": [
+   "that",
+   "so",
+   "which",
+   "what"
+  ],
+  "answer": "what",
+  "ja": "彼女は知っているわずかな日本語を総動員してホストファミリーを元気づけようとした。",
+  "why": "what little＋名詞＋S V「少ないながらもすべての～」。関係形容詞の what。",
+  "wrong": {
+   "which": "which little という形はなく、先行詞もない。",
+   "that": "that は名詞を直接修飾する関係形容詞として使えない。",
+   "so": "so little Japanese she knew では she knew とつなぐ語がない。"
+  }
+ },
+ {
+  "id": "KA-O-019",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 2,
+  "card": "KA-14",
+  "type": "空所補充",
+  "stem": "We finally reached the island ( ) we had seen in a travel magazine.",
+  "choices": [
+   "where",
+   "when",
+   "which",
+   "what"
+  ],
+  "answer": "which",
+  "ja": "私たちはついに旅行雑誌で見た島にたどり着いた。",
+  "why": "seen の目的語が欠けている（不完全な文）。場所の先行詞でも関係代名詞 which。",
+  "wrong": {
+   "where": "where の後ろは完全な文が必要。seen の目的語が欠けている。",
+   "when": "先行詞は時ではなく、後ろも不完全。",
+   "what": "先行詞 the island があるので what は使えない。"
+  }
+ },
+ {
+  "id": "KA-O-020",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 2,
+  "card": "KA-10",
+  "type": "空所補充",
+  "stem": "After a long drive, they arrived at a small village ( ) no one spoke English.",
+  "choices": [
+   "when",
+   "which",
+   "where",
+   "what"
+  ],
+  "answer": "where",
+  "ja": "長いドライブの後、彼らは誰も英語を話さない小さな村に着いた。",
+  "why": "後ろの no one spoke English は完全な文。場所の先行詞＋完全文なので関係副詞 where。",
+  "wrong": {
+   "which": "後ろが完全な文なので、前置詞のない which ではつながらない。",
+   "when": "先行詞 village は時ではない。",
+   "what": "先行詞があり、後ろも完全な文なので what は使えない。"
+  }
+ },
+ {
+  "id": "KA-O-021",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 3,
+  "card": "KA-06",
+  "type": "空所補充",
+  "stem": "Please tell me the extent ( ) you agree with this proposal.",
+  "choices": [
+   "by which",
+   "to which",
+   "in which",
+   "for which"
+  ],
+  "answer": "to which",
+  "ja": "この提案にどの程度賛成なのか教えてください。",
+  "why": "to an extent「ある程度まで」の to を前に出した the extent to which。",
+  "wrong": {
+   "in which": "extent は in ではなく to と結びつく。",
+   "by which": "by which は手段を表し、「程度」の意味にならない。",
+   "for which": "for an extent という言い方はない。"
+  }
+ },
+ {
+  "id": "KA-O-022",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 3,
+  "card": "KA-06",
+  "type": "空所補充",
+  "stem": "The professor, ( ) many students turned for advice, retired last spring.",
+  "choices": [
+   "to whom",
+   "for whom",
+   "whom",
+   "who"
+  ],
+  "answer": "to whom",
+  "ja": "多くの学生が助言を求めて頼りにしたその教授は、昨春退職した。",
+  "why": "turn to ～ for advice「～に助言を求める」の to を前に出して to whom。",
+  "wrong": {
+   "for whom": "for はすでに for advice で使われている。turn は to と結びつく。",
+   "whom": "turned は自動詞で、whom だけでは「～に頼る」の意味がつながらない。",
+   "who": "前置詞が抜けているうえ、節の中で主語は many students なので主格は不可。"
+  }
+ },
+ {
+  "id": "KA-O-023",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 3,
+  "card": "KA-15",
+  "type": "空所補充",
+  "stem": "Slow down. This is ( ) the accident happened last week; the road curves sharply here.",
+  "choices": [
+   "where",
+   "which",
+   "that",
+   "what"
+  ],
+  "answer": "where",
+  "ja": "スピードを落として。ここが先週事故が起きた場所だよ。ここで道が急に曲がっているんだ。",
+  "why": "先行詞なしの関係副詞 where。This is where＋完全文で「ここが～する場所だ」。",
+  "wrong": {
+   "which": "which には先行詞が必要で、後ろも完全な文。",
+   "what": "the accident happened は完全な文なので what は入らない。",
+   "that": "先行詞がないので関係詞の that は使えない。"
+  }
+ },
+ {
+  "id": "KA-O-024",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 3,
+  "card": "KA-08",
+  "type": "空所補充",
+  "stem": "( ) surprised me most about the city was not its size but its silence.",
+  "choices": [
+   "What",
+   "That",
+   "Which",
+   "It"
+  ],
+  "answer": "What",
+  "ja": "その都市について私がいちばん驚いたのは、大きさではなく静けさだった。",
+  "why": "文の主語になる名詞節で、節の中で surprised の主語が欠けている。先行詞のない what。",
+  "wrong": {
+   "That": "接続詞 that なら後ろは完全な文が必要。surprised の主語が欠けている。",
+   "Which": "先行詞がないので関係代名詞 which は使えない。",
+   "It": "It surprised me … was と動詞が2つ並び、文が成り立たない。"
+  }
+ },
+ {
+  "id": "KA-O-025",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 3,
+  "card": "KA-07",
+  "type": "空所補充",
+  "stem": "The writer described the islanders and the wild birds ( ) shared the tiny island.",
+  "choices": [
+   "which",
+   "that",
+   "who",
+   "whose"
+  ],
+  "answer": "that",
+  "ja": "その作家は小さな島を分け合って暮らす島民と野鳥のことを書いた。",
+  "why": "先行詞が「人＋動物」なので、どちらにも使える関係代名詞 that。",
+  "wrong": {
+   "who": "who は動物の the wild birds を含む先行詞には合わない。",
+   "which": "which は人の the islanders を含む先行詞には合わない。",
+   "whose": "whose の後ろには名詞が必要。"
+  }
+ },
+ {
+  "id": "KA-O-026",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 3,
+  "card": "KA-23",
+  "type": "空所補充",
+  "stem": "Write down ( ) you think will be the biggest problem next year.",
+  "choices": [
+   "that",
+   "which",
+   "whom",
+   "what"
+  ],
+  "answer": "what",
+  "ja": "来年いちばん大きな問題になると思うことを書き出しなさい。",
+  "why": "you think を外すと ( ) will be … で主語が欠け、Write down の目的語の先行詞もない。what。",
+  "wrong": {
+   "which": "先行詞がないので which は使えない。",
+   "that": "先行詞がないので that は使えない。",
+   "whom": "will be の主語が欠けているので目的格は不可。先行詞もない。"
+  }
+ },
+ {
+  "id": "KA-O-027",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 3,
+  "card": "KA-09",
+  "type": "空所補充",
+  "stem": "Thanks to years of training, he is not ( ) he was when he joined the team.",
+  "choices": [
+   "what",
+   "whose",
+   "where",
+   "which"
+  ],
+  "answer": "what",
+  "ja": "長年の練習のおかげで、彼はチームに入ったときの彼ではない。",
+  "why": "what S was「以前のS（の人柄・状態）」。補語が欠けた what 節。",
+  "wrong": {
+   "which": "先行詞がないので which は使えない。",
+   "where": "where では「以前の彼」の意味にならず、was の補語が欠けたままになる。",
+   "whose": "whose の後ろには名詞が必要。"
+  }
+ },
+ {
+  "id": "KA-O-028",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 3,
+  "card": "KA-05",
+  "type": "空所補充",
+  "stem": "I know a writer ( ) novels have been translated into twenty languages.",
+  "choices": [
+   "whom",
+   "whose",
+   "which",
+   "of which"
+  ],
+  "answer": "whose",
+  "ja": "私は作品が20の言語に翻訳されている作家を知っている。",
+  "why": "先行詞の作家と novels が「その作家の小説」の関係で、後ろに無冠詞の名詞が続く。所有格 whose。",
+  "wrong": {
+   "of which": "of which は the novels of which の語順になり、先行詞が人なら of whom を使う。",
+   "which": "which novels では「作家の小説」の所有関係が表せない。",
+   "whom": "whom の後ろに名詞を続けることはできない。"
+  }
+ },
+ {
+  "id": "KA-O-029",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 3,
+  "card": "KA-24",
+  "type": "空所補充",
+  "stem": "( ) is often the case with him, he was late for the meeting again.",
+  "choices": [
+   "What",
+   "It",
+   "Which",
+   "As"
+  ],
+  "answer": "As",
+  "ja": "彼にはよくあることだが、また会議に遅刻した。",
+  "why": "As is often the case with ～「～にはよくあることだが」。as が後ろの主節の内容を受ける擬似関係代名詞。",
+  "wrong": {
+   "Which": "前置きの決まった言い方は as を使う。文頭の which ではこの意味にならない。",
+   "What": "What is often the case … は名詞節になり、主節とつながらない。",
+   "It": "It is often the case … のあとにカンマで文を続けることはできない。"
+  }
+ },
+ {
+  "id": "KA-O-030",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 3,
+  "card": "KA-26",
+  "type": "空所補充",
+  "stem": "This is the screwdriver ( ) to repair the bike yesterday.",
+  "choices": [
+   "I used it",
+   "where I used",
+   "I used",
+   "which I used it"
+  ],
+  "answer": "I used",
+  "ja": "これが昨日自転車を直すのに使ったドライバーだ。",
+  "why": "目的格の関係代名詞が省略された形。the screwdriver (which) I used。",
+  "wrong": {
+   "which I used it": "which が used の目的語なので it を入れると目的語が二重になる。",
+   "where I used": "used の目的語が欠けているので関係副詞は不可。",
+   "I used it": "it が入ると目的語が二重になり、名詞を修飾できない。"
+  }
+ },
+ {
+  "id": "KA-O-031",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 4,
+  "card": "KA-06",
+  "type": "空所補充",
+  "stem": "The patience ( ) the nurse listened to the old man moved his family.",
+  "choices": [
+   "by which",
+   "for which",
+   "with which",
+   "in which"
+  ],
+  "answer": "with which",
+  "ja": "看護師が辛抱強くその老人の話を聞く姿に家族は心を打たれた。",
+  "why": "with patience「辛抱強く」の with を前に出して with which。",
+  "wrong": {
+   "by which": "patience は by ではなく with と結びつく。",
+   "in which": "in patience という言い方はしない。",
+   "for which": "for which では「辛抱強く」の意味にならない。"
+  }
+ },
+ {
+  "id": "KA-O-032",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 4,
+  "card": "KA-15",
+  "type": "空所補充",
+  "stem": "Please sit ( ) you can see the screen clearly.",
+  "choices": [
+   "there",
+   "which",
+   "what",
+   "where"
+  ],
+  "answer": "where",
+  "ja": "画面がはっきり見えるところに座ってください。",
+  "why": "先行詞なしの where＝the place where。後ろは完全な文。",
+  "wrong": {
+   "which": "先行詞がないので which は使えない。",
+   "what": "you can see the screen clearly は完全な文なので what は入らない。",
+   "there": "there では you can see 以下とつながらない。"
+  }
+ },
+ {
+  "id": "KA-O-033",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 4,
+  "card": "KA-08",
+  "type": "空所補充",
+  "stem": "After the flood, the city provided ( ) the residents needed most: clean water.",
+  "choices": [
+   "which",
+   "what",
+   "that",
+   "where"
+  ],
+  "answer": "what",
+  "ja": "洪水の後、市は住民が最も必要としていたもの、つまりきれいな水を提供した。",
+  "why": "provided の目的語で、needed の目的語が欠けている。先行詞がないので what。",
+  "wrong": {
+   "which": "先行詞がないので which は使えない。",
+   "that": "先行詞がないので that は使えない。",
+   "where": "needed の目的語が欠けているので関係副詞は不可。"
+  }
+ },
+ {
+  "id": "KA-O-034",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 4,
+  "card": "KA-07",
+  "type": "空所補充",
+  "stem": "Who ( ) has ever met her could forget her kindness?",
+  "choices": [
+   "which",
+   "whom",
+   "what",
+   "that"
+  ],
+  "answer": "that",
+  "ja": "彼女に会ったことのある人で、その優しさを忘れられる人がいるだろうか。",
+  "why": "疑問詞 Who の直後では、同じ形の重複を避けて関係代名詞 that を使う。",
+  "wrong": {
+   "whom": "has met の主語が欠けているので目的格は不可。",
+   "what": "what は先行詞を含むので Who の後には置けない。",
+   "which": "Who（人）を先行詞にして which は使わない。"
+  }
+ },
+ {
+  "id": "KA-O-035",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 4,
+  "card": "KA-23",
+  "type": "空所補充",
+  "stem": "She is a colleague ( ) I am sure everyone in the office trusts.",
+  "choices": [
+   "where",
+   "whose",
+   "what",
+   "whom"
+  ],
+  "answer": "whom",
+  "ja": "彼女は事務所の誰もが信頼していると私が確信している同僚だ。",
+  "why": "I am sure を外すと everyone … trusts ( ) となり、trusts の目的語が欠けている。目的格 whom。",
+  "wrong": {
+   "whose": "whose の後ろには名詞が必要。",
+   "what": "先行詞 a colleague があるので what は使えない。",
+   "where": "trusts の目的語が欠けているので関係副詞は不可。"
+  }
+ },
+ {
+  "id": "KA-O-036",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 4,
+  "card": "KA-09",
+  "type": "空所補充",
+  "stem": "The hotel was cheap, and ( ) is more, the staff were very kind.",
+  "choices": [
+   "it",
+   "what",
+   "that",
+   "which"
+  ],
+  "answer": "what",
+  "ja": "そのホテルは安く、そのうえスタッフがとても親切だった。",
+  "why": "what is more「そのうえ」の決まった言い方。",
+  "wrong": {
+   "which": "which is more という言い方はなく、「そのうえ」の意味にならない。",
+   "that": "that is more という言い方はない。",
+   "it": "it is more では「そのうえ」の意味にならず、文がつながらない。"
+  }
+ },
+ {
+  "id": "KA-O-037",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 4,
+  "card": "KA-20",
+  "type": "空所補充",
+  "stem": "( ) she cooks always tastes wonderful.",
+  "choices": [
+   "Whenever",
+   "Whatever",
+   "Whoever",
+   "However"
+  ],
+  "answer": "Whatever",
+  "ja": "彼女が作るものは何でもいつもおいしい。",
+  "why": "文の主語になる名詞節で、cooks の目的語が欠けている。Whatever＝anything that。",
+  "wrong": {
+   "However": "however は副詞で、名詞節の主語にならない。",
+   "Whoever": "作る対象は人ではない。",
+   "Whenever": "whenever は副詞節を作り、tastes の主語にならない。"
+  }
+ },
+ {
+  "id": "KA-O-038",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 4,
+  "card": "KA-13",
+  "type": "空所補充",
+  "stem": "Nobody understands ( ) the magician makes the coin disappear.",
+  "choices": [
+   "the way how",
+   "how",
+   "what",
+   "which"
+  ],
+  "answer": "how",
+  "ja": "その手品師がどうやってコインを消すのか誰にもわからない。",
+  "why": "「～する方法」を表す how＋完全文。",
+  "wrong": {
+   "which": "後ろが完全な文で、先行詞もない。",
+   "what": "後ろが完全な文なので what は入らない。",
+   "the way how": "the way と how を並べて使うことはできない。"
+  }
+ },
+ {
+  "id": "KA-O-039",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 4,
+  "card": "KA-27",
+  "type": "空所補充",
+  "stem": "Doctors must take special care in cases ( ) the medicine causes serious side effects.",
+  "choices": [
+   "where",
+   "which",
+   "what",
+   "whose"
+  ],
+  "answer": "where",
+  "ja": "医師はその薬が重い副作用を引き起こす場合には特に注意しなければならない。",
+  "why": "case は場所ではないが、「～する場合」の意味で関係副詞 where を使う。後ろは完全な文。",
+  "wrong": {
+   "which": "後ろの the medicine causes serious side effects は完全な文。",
+   "what": "先行詞 cases があるので what は使えない。",
+   "whose": "whose の後ろには名詞が必要で、the medicine の前には置けない。"
+  }
+ },
+ {
+  "id": "KA-O-040",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 4,
+  "card": "KA-02",
+  "type": "空所補充",
+  "stem": "The stone bridge, ( ) was built over a century ago, is still in use.",
+  "choices": [
+   "what",
+   "that",
+   "where",
+   "which"
+  ],
+  "answer": "which",
+  "ja": "その石橋は100年以上前に建てられたが、今も使われている。",
+  "why": "カンマの後で物を受け、was built の主語になる。主格 which の非制限用法。",
+  "wrong": {
+   "that": "that はカンマの後の非制限用法では使えない。",
+   "where": "was built の主語が欠けているので関係副詞は不可。",
+   "what": "先行詞 The stone bridge があるので what は使えない。"
+  }
+ },
+ {
+  "id": "KA-O-041",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 5,
+  "card": "KA-06",
+  "type": "空所補充",
+  "stem": "The pressure ( ) she worked every day finally made her ill.",
+  "choices": [
+   "on which",
+   "under which",
+   "by which",
+   "which"
+  ],
+  "answer": "under which",
+  "ja": "毎日その重圧の中で働いたことで、彼女はついに体を壊した。",
+  "why": "work under pressure「重圧のもとで働く」の under を前に出して under which。",
+  "wrong": {
+   "on which": "pressure は on ではなく under と結びつく。",
+   "by which": "by which は手段を表し、「重圧のもとで」にならない。",
+   "which": "work はここでは自動詞なので、前置詞のない which ではつながらない。"
+  }
+ },
+ {
+  "id": "KA-O-042",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 5,
+  "card": "KA-06",
+  "type": "空所補充",
+  "stem": "Ms. Kato is the colleague on ( ) I rely most at work.",
+  "choices": [
+   "which",
+   "who",
+   "whom",
+   "that"
+  ],
+  "answer": "whom",
+  "ja": "加藤さんは私が職場でいちばん頼りにしている同僚だ。",
+  "why": "rely on ～ の on が前に出た形。前置詞の直後の人は目的格 whom。",
+  "wrong": {
+   "who": "前置詞の直後には主格の who は置けない。",
+   "which": "先行詞 the colleague は人なので which は使わない。",
+   "that": "前置詞の直後に関係代名詞 that は置けない。"
+  }
+ },
+ {
+  "id": "KA-O-043",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 5,
+  "card": "KA-15",
+  "type": "空所補充",
+  "stem": "The old photo took me back to ( ) I was a little child.",
+  "choices": [
+   "which",
+   "what",
+   "when",
+   "whose"
+  ],
+  "answer": "when",
+  "ja": "その古い写真を見て、私は幼いころに引き戻された。",
+  "why": "先行詞なしの when＝the time when。前置詞 to の後で「～したころ」を表す。後ろは完全な文。",
+  "wrong": {
+   "which": "先行詞がなく、後ろも完全な文。",
+   "what": "後ろが完全な文なので what は入らない。",
+   "whose": "whose の後ろには名詞が必要。"
+  }
+ },
+ {
+  "id": "KA-O-044",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 5,
+  "card": "KA-08",
+  "type": "空所補充",
+  "stem": "We should judge people not by their looks but by ( ) they do.",
+  "choices": [
+   "which",
+   "what",
+   "whose",
+   "that"
+  ],
+  "answer": "what",
+  "ja": "人は見た目ではなく行いで判断すべきだ。",
+  "why": "前置詞 by の目的語になる名詞節で、do の目的語が欠けている。先行詞がないので what。",
+  "wrong": {
+   "which": "先行詞がないので which は使えない。",
+   "that": "前置詞の直後に that は置けず、先行詞もない。",
+   "whose": "whose の後ろには名詞が必要。"
+  }
+ },
+ {
+  "id": "KA-O-045",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 5,
+  "card": "KA-07",
+  "type": "空所補充",
+  "stem": "The experts said there was little ( ) could be done to save the old tree.",
+  "choices": [
+   "whom",
+   "where",
+   "what",
+   "that"
+  ],
+  "answer": "that",
+  "ja": "専門家たちは、その古木を救うためにできることはほとんどないと言った。",
+  "why": "先行詞が little（ほとんどないもの）のような数量を表す語のときは関係代名詞 that を使う。could be done の主語が欠けている。",
+  "wrong": {
+   "what": "先行詞 little があるので what は使えない。",
+   "whom": "little は人ではない。",
+   "where": "could be done の主語が欠けているので関係副詞は不可。"
+  }
+ },
+ {
+  "id": "KA-O-046",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 5,
+  "card": "KA-23",
+  "type": "空所補充",
+  "stem": "The runner ( ) they said would win the race fell at the first hurdle.",
+  "choices": [
+   "who",
+   "whose",
+   "which",
+   "whom"
+  ],
+  "answer": "who",
+  "ja": "優勝すると言われていた走者は最初のハードルで転んだ。",
+  "why": "they said を外すと ( ) would win…となり、主語が欠けている。主格の who。",
+  "wrong": {
+   "whom": "they said は挿入。外すと would win の主語が欠けているので目的格は不可。",
+   "whose": "whose の後ろには名詞が必要。",
+   "which": "先行詞 The runner は人なので which は使わない。"
+  }
+ },
+ {
+  "id": "KA-O-047",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 5,
+  "card": "KA-17",
+  "type": "空所補充",
+  "stem": "She tried to open the jar by herself, ( ) she found impossible.",
+  "choices": [
+   "what",
+   "it",
+   "which",
+   "that"
+  ],
+  "answer": "which",
+  "ja": "彼女は一人でびんを開けようとしたが、それは無理だとわかった。",
+  "why": "カンマ＋which が前の内容（一人で開けること）を受け、found O C の O になっている。",
+  "wrong": {
+   "what": "what は先行詞を含むので、前の内容を受けられない。",
+   "that": "that はカンマの後の非制限用法では使えない。",
+   "it": "it では2つの文をつなぐ語がない。"
+  }
+ },
+ {
+  "id": "KA-O-048",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 5,
+  "card": "KA-25",
+  "type": "空所補充",
+  "stem": "The guide spoke only in Portuguese, ( ) language none of us understood.",
+  "choices": [
+   "whose",
+   "that",
+   "what",
+   "which"
+  ],
+  "answer": "which",
+  "ja": "ガイドはポルトガル語しか話さなかったが、その言語は私たちの誰も理解できなかった。",
+  "why": "カンマ＋which＋名詞「そしてその～」。which が language を修飾する関係形容詞で、前の Portuguese を受ける。",
+  "wrong": {
+   "what": "what language では前の語を受けられない。",
+   "that": "that はカンマの後で名詞を修飾する関係詞として使えない。",
+   "whose": "whose language では「ガイドの言語」のような所有の意味になり、Portuguese を言い換えられない。"
+  }
+ },
+ {
+  "id": "KA-O-049",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 5,
+  "card": "KA-11",
+  "type": "空所補充",
+  "stem": "The day may come ( ) paper money is no longer used anywhere.",
+  "choices": [
+   "where",
+   "what",
+   "which",
+   "when"
+  ],
+  "answer": "when",
+  "ja": "紙幣がどこでも使われなくなる日が来るかもしれない。",
+  "why": "先行詞 The day が動詞 may come をはさんで離れた形。後ろは完全な文なので関係副詞 when。",
+  "wrong": {
+   "which": "後ろの paper money is no longer used … は受動態の完全な文。",
+   "where": "先行詞 The day は時を表す。",
+   "what": "先行詞があり、後ろも完全な文なので what は使えない。"
+  }
+ },
+ {
+  "id": "KA-O-050",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 5,
+  "card": "KA-22",
+  "type": "空所補充",
+  "stem": "( ) hard you try, you can't finish this work in a day.",
+  "choices": [
+   "However",
+   "Whatever",
+   "No matter",
+   "Whenever"
+  ],
+  "answer": "However",
+  "ja": "どんなに頑張っても、この仕事は1日では終わらない。",
+  "why": "however＋形容詞・副詞＋S V「どんなに～しても」。hard が however の直後にくる語順。",
+  "wrong": {
+   "Whatever": "whatever の後に副詞 hard を置く形はない。",
+   "Whenever": "whenever は「いつ～しても」で、hard とは結びつかない。",
+   "No matter": "no matter の後には how が必要（No matter how hard）。"
+  }
+ },
+ {
+  "id": "KA-O-051",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 6,
+  "card": "KA-06",
+  "type": "空所補充",
+  "stem": "Fire was the means ( ) early humans kept wild animals away at night.",
+  "choices": [
+   "on which",
+   "by which",
+   "of which",
+   "for which"
+  ],
+  "answer": "by which",
+  "ja": "火は初期の人類が夜に野生動物を遠ざけておく手段だった。",
+  "why": "by means of ～「～によって」の by を前に出した the means by which。",
+  "wrong": {
+   "on which": "means は on ではなく by と結びつく。",
+   "for which": "for which は目的・理由を表し、「手段」の意味にならない。",
+   "of which": "of which では「その手段によって」の意味にならない。"
+  }
+ },
+ {
+  "id": "KA-O-052",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 6,
+  "card": "KA-15",
+  "type": "空所補充",
+  "stem": "( ) there is clean water, people will settle and build towns.",
+  "choices": [
+   "Which",
+   "What",
+   "That",
+   "Where"
+  ],
+  "answer": "Where",
+  "ja": "きれいな水があるところには、人々が住みつき町をつくる。",
+  "why": "先行詞なしの where で「～するところには」という副詞節を作る。後ろは完全な文。",
+  "wrong": {
+   "What": "What there is clean water は名詞節にならず、主節ともつながらない。",
+   "Which": "which には先行詞が必要。",
+   "That": "That 節では主節とつながる副詞節にならない。"
+  }
+ },
+ {
+  "id": "KA-O-053",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 6,
+  "card": "KA-08",
+  "type": "空所補充",
+  "stem": "The hungry children quickly ate ( ) was left on the table.",
+  "choices": [
+   "which",
+   "that",
+   "what",
+   "where"
+  ],
+  "answer": "what",
+  "ja": "おなかをすかせた子どもたちはテーブルに残っていたものをすぐに食べた。",
+  "why": "ate の目的語で、was left の主語が欠けている。先行詞がないので what。",
+  "wrong": {
+   "which": "先行詞がないので which は使えない。",
+   "that": "先行詞がないので that は使えない。",
+   "where": "was left の主語が欠けているので関係副詞は不可。"
+  }
+ },
+ {
+  "id": "KA-O-054",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 6,
+  "card": "KA-07",
+  "type": "空所補充",
+  "stem": "This is the very dress ( ) my grandmother wore at her wedding sixty years ago.",
+  "choices": [
+   "that",
+   "where",
+   "whose",
+   "what"
+  ],
+  "answer": "that",
+  "ja": "これこそ祖母が60年前に結婚式で着たまさにそのドレスだ。",
+  "why": "先行詞に the very が付いている。wore の目的語が欠けており、関係代名詞 that を使う。",
+  "wrong": {
+   "what": "先行詞 the very dress があるので what は使えない。",
+   "where": "wore の目的語が欠けているので関係副詞は不可。",
+   "whose": "whose の後ろには名詞が必要。"
+  }
+ },
+ {
+  "id": "KA-O-055",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 6,
+  "card": "KA-23",
+  "type": "空所補充",
+  "stem": "Is this the notebook ( ) you said you had lost on the train?",
+  "choices": [
+   "what",
+   "who",
+   "which",
+   "where"
+  ],
+  "answer": "which",
+  "ja": "これがあなたが電車でなくしたと言っていたノートですか。",
+  "why": "you said を外すと you had lost ( ) で lost の目的語が欠けている。先行詞は物なので which。",
+  "wrong": {
+   "what": "先行詞 the notebook があるので what は使えない。",
+   "where": "lost の目的語が欠けているので関係副詞は不可。",
+   "who": "先行詞は物なので who は使わない。"
+  }
+ },
+ {
+  "id": "KA-O-056",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 6,
+  "card": "KA-09",
+  "type": "空所補充",
+  "stem": "Our town is planning to become ( ) is called a \"smart city.\"",
+  "choices": [
+   "as",
+   "that",
+   "which",
+   "what"
+  ],
+  "answer": "what",
+  "ja": "私たちの町はいわゆる「スマートシティ」になろうと計画している。",
+  "why": "what is called ～「いわゆる～」。",
+  "wrong": {
+   "which": "先行詞がないので which は使えない。",
+   "that": "先行詞がないので that は使えない。",
+   "as": "as is called という言い方はない。"
+  }
+ },
+ {
+  "id": "KA-O-057",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 6,
+  "card": "KA-05",
+  "type": "空所補充",
+  "stem": "The used car, the price ( ) seemed too low, turned out to have engine trouble.",
+  "choices": [
+   "whose",
+   "which",
+   "of whose",
+   "of which"
+  ],
+  "answer": "of which",
+  "ja": "その中古車は値段が安すぎると思われたが、エンジンに問題があるとわかった。",
+  "why": "the price of the car の of the car を of which にして名詞の後ろに置いた形。",
+  "wrong": {
+   "whose": "the price の後ろには whose は置けない（whose price の語順になる）。",
+   "which": "the price which seemed … では車と値段の関係が表せない。",
+   "of whose": "of whose という形はない。"
+  }
+ },
+ {
+  "id": "KA-O-058",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 6,
+  "card": "KA-20",
+  "type": "空所補充",
+  "stem": "Of the five runners, the coach will send ( ) player looks fittest on the day.",
+  "choices": [
+   "whoever",
+   "whichever",
+   "however",
+   "wherever"
+  ],
+  "answer": "whichever",
+  "ja": "5人の走者のうち、コーチは当日いちばん調子がよさそうな選手を、それが誰であれ送り出すつもりだ。",
+  "why": "whichever＋名詞「（限られた中の）どの～でも」。player を修飾し、send の目的語になる名詞節を作る。",
+  "wrong": {
+   "whoever": "whoever の後ろに名詞は置けない。",
+   "however": "however は副詞で、名詞 player を修飾できない。",
+   "wherever": "wherever は副詞節を作り、send の目的語にならない。"
+  }
+ },
+ {
+  "id": "KA-O-059",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 6,
+  "card": "KA-14",
+  "type": "空所補充",
+  "stem": "The farm ( ) my grandfather raised cattle has become a golf course.",
+  "choices": [
+   "when",
+   "what",
+   "which",
+   "where"
+  ],
+  "answer": "where",
+  "ja": "祖父が牛を飼っていた農場はゴルフ場になった。",
+  "why": "raised の目的語 cattle がそろっていて、後ろは完全な文。場所の先行詞なので where。",
+  "wrong": {
+   "which": "後ろは完全な文なので、目的語の欠けた節を作る which は入らない。",
+   "when": "先行詞 farm は時ではない。",
+   "what": "先行詞があるので what は使えない。"
+  }
+ },
+ {
+  "id": "KA-O-060",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 6,
+  "card": "KA-01",
+  "type": "空所補充",
+  "stem": "Those ( ) arrive after the doors close will not be allowed into the hall.",
+  "choices": [
+   "who",
+   "they",
+   "whom",
+   "which"
+  ],
+  "answer": "who",
+  "ja": "扉が閉まった後に到着する人はホールに入れない。",
+  "why": "those who ～「～する人々」。arrive の主語が欠けているので主格の who。",
+  "wrong": {
+   "whom": "arrive の主語が欠けているので目的格は不可。",
+   "which": "those は「人々」を表すので which は使わない。",
+   "they": "they では接続する語がなく、文が2つに切れてしまう。"
+  }
+ },
+ {
+  "id": "KA-O-061",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 7,
+  "card": "KA-06",
+  "type": "空所補充",
+  "stem": "The lake, in the middle ( ) there is a small shrine, attracts many visitors.",
+  "choices": [
+   "whose",
+   "of which",
+   "of whom",
+   "which"
+  ],
+  "answer": "of which",
+  "ja": "その湖は、真ん中に小さな神社があり、多くの人が訪れる。",
+  "why": "in the middle of the lake の of the lake を of which にした形。",
+  "wrong": {
+   "which": "in the middle which では湖との関係が表せない。",
+   "whose": "the middle の後ろに whose は置けない。",
+   "of whom": "先行詞の湖は人ではない。"
+  }
+ },
+ {
+  "id": "KA-O-062",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 7,
+  "card": "KA-06",
+  "type": "空所補充",
+  "stem": "Is there anyone ( ) I can share these feelings?",
+  "choices": [
+   "whom",
+   "to whom",
+   "who",
+   "with whom"
+  ],
+  "answer": "with whom",
+  "ja": "この気持ちを分かち合える人は誰かいないだろうか。",
+  "why": "share ～ with 人「人と～を分かち合う」の with を前に出して with whom。",
+  "wrong": {
+   "to whom": "share は to ではなく with と結びつく。",
+   "whom": "share の目的語は these feelings なので、前置詞のない whom では「誰と」が表せない。",
+   "who": "前置詞が必要なうえ、節の主語は I なので主格は不可。"
+  }
+ },
+ {
+  "id": "KA-O-063",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 7,
+  "card": "KA-15",
+  "type": "空所補充",
+  "stem": "She watched videos online every night. That is ( ) she learned to play the guitar.",
+  "choices": [
+   "what",
+   "how",
+   "which",
+   "because"
+  ],
+  "answer": "how",
+  "ja": "彼女は毎晩オンラインで動画を見た。そうやってギターが弾けるようになった。",
+  "why": "前の文は方法を表す。That is how＋S V「そのようにして～」。",
+  "wrong": {
+   "because": "That is because の後ろは原因。ギターが弾けるようになったことは動画を見た原因ではない。",
+   "what": "後ろは完全な文なので what は入らない。",
+   "which": "That is の直後に先行詞のない which は置けない。"
+  }
+ },
+ {
+  "id": "KA-O-064",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 7,
+  "card": "KA-08",
+  "type": "空所補充",
+  "stem": "Empty your pockets and show me ( ) is inside them.",
+  "choices": [
+   "that",
+   "which",
+   "what",
+   "it"
+  ],
+  "answer": "what",
+  "ja": "ポケットを空にして、中に入っているものを見せなさい。",
+  "why": "show me の後の目的語で、is の主語が欠けている。先行詞がないので what。",
+  "wrong": {
+   "which": "先行詞がないので which は使えない。",
+   "that": "先行詞がないので that は使えない。",
+   "it": "it is inside them では show me の目的語の名詞節にならない。"
+  }
+ },
+ {
+  "id": "KA-O-065",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 7,
+  "card": "KA-07",
+  "type": "空所補充",
+  "stem": "That was the steepest mountain ( ) I had ever climbed.",
+  "choices": [
+   "where",
+   "whose",
+   "that",
+   "what"
+  ],
+  "answer": "that",
+  "ja": "それは私がそれまでに登った中で最も険しい山だった。",
+  "why": "先行詞に最上級が付き、climbed の目的語が欠けている。関係代名詞 that。",
+  "wrong": {
+   "where": "climb は他動詞で目的語が欠けているので関係副詞は不可。",
+   "what": "先行詞 the steepest mountain があるので what は使えない。",
+   "whose": "whose の後ろには名詞が必要。"
+  }
+ },
+ {
+  "id": "KA-O-066",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 7,
+  "card": "KA-23",
+  "type": "空所補充",
+  "stem": "She ordered ( ) the waiter said was the chef's special.",
+  "choices": [
+   "where",
+   "what",
+   "that",
+   "which"
+  ],
+  "answer": "what",
+  "ja": "彼女はウェイターがシェフのおすすめだと言った料理を注文した。",
+  "why": "the waiter said を外すと ( ) was …で主語が欠け、ordered の目的語の先行詞もない。what。",
+  "wrong": {
+   "which": "先行詞がないので which は使えない。",
+   "that": "先行詞がないので that は使えない。",
+   "where": "was の主語が欠けているので関係副詞は不可。"
+  }
+ },
+ {
+  "id": "KA-O-067",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 7,
+  "card": "KA-13",
+  "type": "空所補充",
+  "stem": "This is the way ( ) the prisoners managed to escape.",
+  "choices": [
+   "which",
+   "in which",
+   "of which",
+   "how"
+  ],
+  "answer": "in which",
+  "ja": "これが囚人たちが脱走に成功した方法だ。",
+  "why": "in a way「ある方法で」の in を前に出した the way in which。",
+  "wrong": {
+   "which": "the way which としても後ろは完全な文で、前置詞が必要。",
+   "how": "the way how の形は使わない。",
+   "of which": "the way of which では「その方法で」の意味にならない。"
+  }
+ },
+ {
+  "id": "KA-O-068",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 7,
+  "card": "KA-17",
+  "type": "空所補充",
+  "stem": "He wanted to become a pilot, ( ) his father had been before him.",
+  "choices": [
+   "that",
+   "what",
+   "who",
+   "which"
+  ],
+  "answer": "which",
+  "ja": "彼はパイロットになりたかった。父親もかつてそうだったのだ。",
+  "why": "カンマ＋which が前の補語 a pilot（職業・身分）を受け、had been の補語になっている。",
+  "wrong": {
+   "that": "that はカンマの後の非制限用法では使えない。",
+   "what": "what は先行詞を含むので前の語を受けられない。",
+   "who": "受けているのは「パイロット」という職業（補語）で、人そのものを受ける who は使わない。"
+  }
+ },
+ {
+  "id": "KA-O-069",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 7,
+  "card": "KA-10",
+  "type": "空所補充",
+  "stem": "Everyone needs a place ( ) they can feel completely relaxed.",
+  "choices": [
+   "whose",
+   "which",
+   "what",
+   "where"
+  ],
+  "answer": "where",
+  "ja": "誰でも心からくつろげる場所が必要だ。",
+  "why": "後ろの they can feel completely relaxed は完全な文。場所の先行詞なので where。",
+  "wrong": {
+   "which": "後ろが完全な文なので which は入らない。",
+   "what": "先行詞 a place があるので what は使えない。",
+   "whose": "whose の後ろには名詞が必要。"
+  }
+ },
+ {
+  "id": "KA-O-070",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 7,
+  "card": "KA-18",
+  "type": "空所補充",
+  "stem": "She has two daughters, the younger of ( ) is studying in London.",
+  "choices": [
+   "them",
+   "whom",
+   "which",
+   "who"
+  ],
+  "answer": "whom",
+  "ja": "彼女には娘が2人いて、下の娘はロンドンで勉強している。",
+  "why": "the＋比較級＋of＋関係代名詞。前置詞 of の後で人を受けるので whom。",
+  "wrong": {
+   "who": "前置詞 of の後には主格 who は置けない。",
+   "them": "them では接続する語がなく、カンマで文をつなげない。",
+   "which": "先行詞 two daughters は人。"
+  }
+ },
+ {
+  "id": "KA-O-071",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 8,
+  "card": "KA-06",
+  "type": "空所補充",
+  "stem": "The candidate ( ) I voted lost the election by a few votes.",
+  "choices": [
+   "to whom",
+   "for whom",
+   "whom",
+   "with whom"
+  ],
+  "answer": "for whom",
+  "ja": "私が投票した候補者は数票差で選挙に負けた。",
+  "why": "vote for ～「～に投票する」の for を前に出して for whom。",
+  "wrong": {
+   "to whom": "vote は to ではなく for と結びつく。",
+   "with whom": "vote with では「～に投票する」の意味にならない。",
+   "whom": "vote は自動詞で、前置詞のない whom ではつながらない。"
+  }
+ },
+ {
+  "id": "KA-O-072",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 8,
+  "card": "KA-15",
+  "type": "空所補充",
+  "stem": "I failed the history test. That's ( ) I didn't study at all.",
+  "choices": [
+   "why",
+   "what",
+   "which",
+   "because"
+  ],
+  "answer": "because",
+  "ja": "歴史のテストに落ちた。それはまったく勉強しなかったからだ。",
+  "why": "後ろの「勉強しなかった」は不合格の原因。That's because＋原因。",
+  "wrong": {
+   "why": "That's why の後ろは結果。勉強しなかったことは不合格の結果ではない。",
+   "what": "後ろは完全な文なので what は入らない。",
+   "which": "That's の直後に先行詞のない which は置けない。"
+  }
+ },
+ {
+  "id": "KA-O-073",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 8,
+  "card": "KA-08",
+  "type": "空所補充",
+  "stem": "( ) the scientists discovered in the cave changed our view of early humans.",
+  "choices": [
+   "That",
+   "It",
+   "What",
+   "Which"
+  ],
+  "answer": "What",
+  "ja": "科学者たちがその洞窟で発見したものは、初期人類についての私たちの見方を変えた。",
+  "why": "文の主語になる名詞節で、discovered の目的語が欠けている。先行詞がないので What。",
+  "wrong": {
+   "That": "接続詞 that なら後ろは完全な文が必要。discovered の目的語が欠けている。",
+   "Which": "先行詞がないので which は使えない。",
+   "It": "It the scientists discovered … では文が成り立たない。"
+  }
+ },
+ {
+  "id": "KA-O-074",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 8,
+  "card": "KA-07",
+  "type": "空所補充",
+  "stem": "All ( ) you need to succeed is a little patience.",
+  "choices": [
+   "what",
+   "that",
+   "whose",
+   "it"
+  ],
+  "answer": "that",
+  "ja": "成功するのに必要なのは少しの忍耐だけだ。",
+  "why": "先行詞 All（すべてのもの）の後の関係代名詞は that。need の目的語が欠けている。",
+  "wrong": {
+   "what": "先行詞 All があるので what は使えない。all what という形はない。",
+   "whose": "whose の後ろには名詞が必要。",
+   "it": "it では接続する語がなく、文が成り立たない。"
+  }
+ },
+ {
+  "id": "KA-O-075",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 8,
+  "card": "KA-23",
+  "type": "空所補充",
+  "stem": "The singer ( ) everyone expected to win came in third.",
+  "choices": [
+   "which",
+   "whose",
+   "whom",
+   "what"
+  ],
+  "answer": "whom",
+  "ja": "皆が優勝すると予想していた歌手は3位だった。",
+  "why": "expect O to do の形。everyone expected ( ) to win で expected の目的語が欠けているので目的格 whom。",
+  "wrong": {
+   "whose": "whose の後ろには名詞が必要。",
+   "which": "先行詞 The singer は人。",
+   "what": "先行詞があるので what は使えない。"
+  }
+ },
+ {
+  "id": "KA-O-076",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 8,
+  "card": "KA-09",
+  "type": "空所補充",
+  "stem": "( ) with the heat and the noise, I couldn't sleep at all last night.",
+  "choices": [
+   "As",
+   "That",
+   "What",
+   "Which"
+  ],
+  "answer": "What",
+  "ja": "暑さやら騒音やらで、昨夜はまったく眠れなかった。",
+  "why": "what with A and (what with) B「AやらBやらで」の決まった言い方。",
+  "wrong": {
+   "Which": "which with という言い方はない。",
+   "That": "that with という言い方はない。",
+   "As": "as with は「～と同様に」の意味で、原因を並べる言い方にならない。"
+  }
+ },
+ {
+  "id": "KA-O-077",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 8,
+  "card": "KA-05",
+  "type": "空所補充",
+  "stem": "This is the island ( ) name I can never remember.",
+  "choices": [
+   "that",
+   "which",
+   "of which",
+   "whose"
+  ],
+  "answer": "whose",
+  "ja": "ここが私がどうしても名前を覚えられない島だ。",
+  "why": "「その島の名前」の所有関係で、後ろに無冠詞の名詞 name が続く。whose（物にも使える）。",
+  "wrong": {
+   "which": "which name では「島の名前」という所有関係にならない。",
+   "of which": "of which を使うなら the name of which の語順になる。",
+   "that": "that は所有格として使えない。"
+  }
+ },
+ {
+  "id": "KA-O-078",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 8,
+  "card": "KA-24",
+  "type": "空所補充",
+  "stem": "He spent more money on the trip ( ) was necessary.",
+  "choices": [
+   "that",
+   "which",
+   "as",
+   "than"
+  ],
+  "answer": "than",
+  "ja": "彼は旅行に必要以上のお金を使った。",
+  "why": "more ～ than の than が関係代名詞のように働き、was necessary の主語になる。",
+  "wrong": {
+   "as": "more と組み合わせるのは than。",
+   "that": "more とは than が結びつく。that では比較にならない。",
+   "which": "more ～ の比較の形では than を使う。"
+  }
+ },
+ {
+  "id": "KA-O-079",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 8,
+  "card": "KA-26",
+  "type": "空所補充",
+  "stem": "The hotel ( ) was much smaller than I had expected.",
+  "choices": [
+   "we stayed",
+   "which we stayed",
+   "where we stayed at",
+   "we stayed at"
+  ],
+  "answer": "we stayed at",
+  "ja": "私たちが泊まったホテルは予想よりずっと小さかった。",
+  "why": "関係代名詞が省略され、stay at の前置詞 at が後ろに残った形。",
+  "wrong": {
+   "we stayed": "stay は自動詞なので、at がないと the hotel とつながらない。",
+   "where we stayed at": "where は at の働きを含むので、at が余分になる。",
+   "which we stayed": "stay は自動詞で前置詞 at が必要。"
+  }
+ },
+ {
+  "id": "KA-O-080",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 8,
+  "card": "KA-12",
+  "type": "空所補充",
+  "stem": "Engineers say heavy rain was the main reason ( ) the old bridge collapsed.",
+  "choices": [
+   "where",
+   "which",
+   "what",
+   "why"
+  ],
+  "answer": "why",
+  "ja": "技術者によれば、大雨がその古い橋が崩れた主な理由だった。",
+  "why": "reason の後ろが完全な文なので関係副詞 why。",
+  "wrong": {
+   "which": "後ろの the old bridge collapsed は完全な文。",
+   "what": "先行詞 the reason があるので what は使えない。",
+   "where": "where は場所を表し、理由の先行詞には使わない。"
+  }
+ },
+ {
+  "id": "KA-O-081",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 9,
+  "card": "KA-06",
+  "type": "空所補充",
+  "stem": "The old map, without ( ) we would have been lost, is now in a museum.",
+  "choices": [
+   "it",
+   "which",
+   "whom",
+   "that"
+  ],
+  "answer": "which",
+  "ja": "その古い地図は、それがなければ私たちは道に迷っていただろうが、今は博物館にある。",
+  "why": "前置詞 without の後なので関係代名詞 which。without which「それがなければ」。",
+  "wrong": {
+   "that": "前置詞の直後に関係代名詞 that は置けない。",
+   "it": "it では接続する語がなく、文が成り立たない。",
+   "whom": "先行詞は地図（物）。"
+  }
+ },
+ {
+  "id": "KA-O-082",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 9,
+  "card": "KA-06",
+  "type": "空所補充",
+  "stem": "There is one more problem ( ) I'd like to draw your attention.",
+  "choices": [
+   "on which",
+   "which",
+   "to which",
+   "for which"
+  ],
+  "answer": "to which",
+  "ja": "皆さんに注目していただきたい問題がもう一つある。",
+  "why": "draw one's attention to ～「～に注意を向けさせる」の to を前に出して to which。",
+  "wrong": {
+   "on which": "draw attention は on ではなく to と結びつく。",
+   "for which": "draw attention for という言い方はない。",
+   "which": "draw の目的語は your attention なので、前置詞が必要。"
+  }
+ },
+ {
+  "id": "KA-O-083",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 9,
+  "card": "KA-15",
+  "type": "空所補充",
+  "stem": "Our cat always sleeps ( ) the afternoon sun comes through the window.",
+  "choices": [
+   "that",
+   "which",
+   "what",
+   "where"
+  ],
+  "answer": "where",
+  "ja": "うちの猫はいつも午後の日が窓から差し込むところで寝ている。",
+  "why": "先行詞なしの where＝the place where。後ろは完全な文。",
+  "wrong": {
+   "which": "先行詞がないので which は使えない。",
+   "that": "先行詞がないので関係詞 that は使えない。",
+   "what": "the afternoon sun comes … は完全な文なので what は入らない。"
+  }
+ },
+ {
+  "id": "KA-O-084",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 9,
+  "card": "KA-08",
+  "type": "空所補充",
+  "stem": "Social media has changed ( ) it means to be a friend.",
+  "choices": [
+   "how",
+   "what",
+   "which",
+   "that"
+  ],
+  "answer": "what",
+  "ja": "ソーシャルメディアは友達であるということの意味を変えた。",
+  "why": "it means … の means の目的語が欠けている。changed の目的語で先行詞もないので what。",
+  "wrong": {
+   "which": "先行詞がないので which は使えない。",
+   "that": "接続詞 that なら後ろは完全な文が必要。means の目的語が欠けている。",
+   "how": "how は完全な文を導く。means の目的語が欠けている。"
+  }
+ },
+ {
+  "id": "KA-O-085",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 9,
+  "card": "KA-07",
+  "type": "空所補充",
+  "stem": "He was the only student ( ) answered every question correctly.",
+  "choices": [
+   "what",
+   "whom",
+   "that",
+   "whose"
+  ],
+  "answer": "that",
+  "ja": "彼はすべての問題に正解したただ一人の生徒だった。",
+  "why": "先行詞に the only が付き、answered の主語が欠けている。関係代名詞 that。",
+  "wrong": {
+   "what": "先行詞があるので what は使えない。",
+   "whose": "whose の後ろには名詞が必要。",
+   "whom": "answered の主語が欠けているので目的格は不可。"
+  }
+ },
+ {
+  "id": "KA-O-086",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 9,
+  "card": "KA-23",
+  "type": "空所補充",
+  "stem": "I bought the dictionary ( ) my teacher said was best for beginners.",
+  "choices": [
+   "which",
+   "whom",
+   "where",
+   "what"
+  ],
+  "answer": "which",
+  "ja": "私は先生が初心者にいちばんよいと言った辞書を買った。",
+  "why": "my teacher said を外すと ( ) was best…で主語が欠けている。先行詞は物なので which。",
+  "wrong": {
+   "what": "先行詞 the dictionary があるので what は使えない。",
+   "where": "was の主語が欠けているので関係副詞は不可。",
+   "whom": "先行詞は物で、欠けているのは主語。"
+  }
+ },
+ {
+  "id": "KA-O-087",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 9,
+  "card": "KA-20",
+  "type": "空所補充",
+  "stem": "You can order ( ) you like from the menu.",
+  "choices": [
+   "whatever",
+   "wherever",
+   "whoever",
+   "however"
+  ],
+  "answer": "whatever",
+  "ja": "メニューから好きなものを何でも注文してよい。",
+  "why": "order の目的語になる名詞節で、like の目的語が欠けている。whatever＝anything that。",
+  "wrong": {
+   "however": "however は副詞で、名詞節を作らない。",
+   "whoever": "メニューから注文するのは人ではない。",
+   "wherever": "wherever は副詞節を作り、order の目的語にならない。"
+  }
+ },
+ {
+  "id": "KA-O-088",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 9,
+  "card": "KA-25",
+  "type": "空所補充",
+  "stem": "She spent ( ) few days she had in Paris visiting museums.",
+  "choices": [
+   "what",
+   "which",
+   "so",
+   "that"
+  ],
+  "answer": "what",
+  "ja": "彼女はパリで過ごせたわずかな日数をすべて美術館巡りに使った。",
+  "why": "what few＋複数名詞＋S V「少ないながらもすべての～」。関係形容詞の what。",
+  "wrong": {
+   "which": "which few という形はなく、先行詞もない。",
+   "that": "that few days she had では she had とつなぐ語がなく、意味も成り立たない。",
+   "so": "so few days she had では she had とつなぐ語がなく、文が成り立たない。"
+  }
+ },
+ {
+  "id": "KA-O-089",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 9,
+  "card": "KA-27",
+  "type": "空所補充",
+  "stem": "The talks have reached a point ( ) further discussion would be useless.",
+  "choices": [
+   "which",
+   "where",
+   "what",
+   "whose"
+  ],
+  "answer": "where",
+  "ja": "交渉はこれ以上議論しても無駄だという段階に達した。",
+  "why": "point は場所ではないが「～する段階・時点」の意味で関係副詞 where を使う。後ろは完全な文。",
+  "wrong": {
+   "which": "後ろの further discussion would be useless は完全な文。",
+   "what": "先行詞 a point があるので what は使えない。",
+   "whose": "whose の後ろには無冠詞の名詞が必要で、ここでは所有関係もない。"
+  }
+ },
+ {
+  "id": "KA-O-090",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 9,
+  "card": "KA-03",
+  "type": "空所補充",
+  "stem": "The woman ( ) I wanted to speak to had already left the office.",
+  "choices": [
+   "which",
+   "whom",
+   "what",
+   "whose"
+  ],
+  "answer": "whom",
+  "ja": "私が話したかった女性はもう事務所を出ていた。",
+  "why": "speak to の後ろの目的語が欠けている。先行詞が人の目的格なので whom。",
+  "wrong": {
+   "whose": "whose の後ろには名詞が必要。",
+   "which": "先行詞 The woman は人。",
+   "what": "先行詞があるので what は使えない。"
+  }
+ },
+ {
+  "id": "KA-O-091",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 10,
+  "card": "KA-06",
+  "type": "空所補充",
+  "stem": "Tell me the name of the hotel ( ) you are staying.",
+  "choices": [
+   "which",
+   "of which",
+   "to which",
+   "at which"
+  ],
+  "answer": "at which",
+  "ja": "あなたが泊まっているホテルの名前を教えてください。",
+  "why": "stay at ～「～に泊まる」の at を前に出して at which。",
+  "wrong": {
+   "to which": "stay は to ではなく at と結びつく。",
+   "of which": "stay of という言い方はない。",
+   "which": "stay は自動詞なので、前置詞のない which ではつながらない。"
+  }
+ },
+ {
+  "id": "KA-O-092",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 10,
+  "card": "KA-15",
+  "type": "空所補充",
+  "stem": "The final bell rang. That was ( ) the students rushed out of the classroom.",
+  "choices": [
+   "what",
+   "because",
+   "when",
+   "which"
+  ],
+  "answer": "when",
+  "ja": "終業のベルが鳴った。そのとき生徒たちは教室から飛び出した。",
+  "why": "先行詞なしの when。That was when＋S V「そのとき～した」。",
+  "wrong": {
+   "because": "That was because の後ろは原因。生徒が飛び出したのはベルが鳴った原因ではない。",
+   "what": "後ろは完全な文なので what は入らない。",
+   "which": "That was の直後に先行詞のない which は置けない。"
+  }
+ },
+ {
+  "id": "KA-O-093",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 10,
+  "card": "KA-08",
+  "type": "空所補充",
+  "stem": "( ) matters most is that you never give up.",
+  "choices": [
+   "That",
+   "Which",
+   "It",
+   "What"
+  ],
+  "answer": "What",
+  "ja": "最も大切なのは決してあきらめないことだ。",
+  "why": "文の主語になる名詞節で、matters の主語が欠けている。先行詞がないので What。",
+  "wrong": {
+   "That": "接続詞 that なら後ろは完全な文が必要。matters の主語が欠けている。",
+   "Which": "先行詞がないので which は使えない。",
+   "It": "It matters most is … と動詞が2つ並び、文が成り立たない。"
+  }
+ },
+ {
+  "id": "KA-O-094",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 10,
+  "card": "KA-07",
+  "type": "空所補充",
+  "stem": "Is there anything else ( ) you would like to ask before we begin?",
+  "choices": [
+   "it",
+   "what",
+   "that",
+   "where"
+  ],
+  "answer": "that",
+  "ja": "始める前にほかに何か聞きたいことはありますか。",
+  "why": "先行詞が anything（不定代名詞）なので関係代名詞 that。ask の目的語が欠けている。",
+  "wrong": {
+   "what": "先行詞 anything else があるので what は使えない。",
+   "where": "ask の目的語が欠けているので関係副詞は不可。",
+   "it": "it では接続する語がなく、文が成り立たない。"
+  }
+ },
+ {
+  "id": "KA-O-095",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 10,
+  "card": "KA-23",
+  "type": "空所補充",
+  "stem": "\"Serendipity\" is a word ( ) I'm not sure is used in daily conversation.",
+  "choices": [
+   "which",
+   "where",
+   "whom",
+   "what"
+  ],
+  "answer": "which",
+  "ja": "「セレンディピティ」は日常会話で使われるかどうかよくわからない語だ。",
+  "why": "I'm not sure を外すと ( ) is used…で主語が欠けている。先行詞は物なので which。",
+  "wrong": {
+   "what": "先行詞 a word があるので what は使えない。",
+   "where": "is used の主語が欠けているので関係副詞は不可。",
+   "whom": "先行詞は語（物）で、欠けているのは主語。"
+  }
+ },
+ {
+  "id": "KA-O-096",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 10,
+  "card": "KA-09",
+  "type": "空所補充",
+  "stem": "We got lost in the mountains, and ( ) was worse, it began to snow.",
+  "choices": [
+   "what",
+   "that",
+   "which",
+   "it"
+  ],
+  "answer": "what",
+  "ja": "私たちは山で道に迷い、さらに悪いことに雪が降り始めた。",
+  "why": "what is worse「さらに悪いことに」の決まった言い方（過去の話なので was）。",
+  "wrong": {
+   "which": "which was worse では「さらに悪いことに」の意味にならない。",
+   "that": "that was worse という言い方はない。",
+   "it": "it was worse では後ろの文とつながらない。"
+  }
+ },
+ {
+  "id": "KA-O-097",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 10,
+  "card": "KA-17",
+  "type": "空所補充",
+  "stem": "I was told to wait in the hall, ( ) I did for over an hour.",
+  "choices": [
+   "that",
+   "it",
+   "what",
+   "which"
+  ],
+  "answer": "which",
+  "ja": "私はホールで待つように言われ、1時間以上そうした。",
+  "why": "カンマ＋which が前の句（ホールで待つこと）を受け、did の目的語になっている。",
+  "wrong": {
+   "what": "what は先行詞を含むので前の内容を受けられない。",
+   "that": "that はカンマの後の非制限用法では使えない。",
+   "it": "it では2つの文をつなぐ語がない。"
+  }
+ },
+ {
+  "id": "KA-O-098",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 10,
+  "card": "KA-14",
+  "type": "空所補充",
+  "stem": "My first day at this school is a day ( ) I will never forget.",
+  "choices": [
+   "where",
+   "which",
+   "what",
+   "when"
+  ],
+  "answer": "which",
+  "ja": "この学校での初日は私が決して忘れない日だ。",
+  "why": "forget は他動詞で目的語が欠けている（不完全な文）。時の先行詞でも関係代名詞 which。",
+  "wrong": {
+   "when": "when の後ろは完全な文が必要。forget の目的語が欠けている。",
+   "where": "先行詞は場所ではなく、後ろも不完全。",
+   "what": "先行詞 a day があるので what は使えない。"
+  }
+ },
+ {
+  "id": "KA-O-099",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 10,
+  "card": "KA-11",
+  "type": "空所補充",
+  "stem": "I still remember the summer ( ) we first met on that beach.",
+  "choices": [
+   "whose",
+   "which",
+   "when",
+   "what"
+  ],
+  "answer": "when",
+  "ja": "私たちがあの浜辺で初めて出会った夏を今でも覚えている。",
+  "why": "時の先行詞 the summer＋完全な文なので関係副詞 when。",
+  "wrong": {
+   "which": "後ろの we first met on that beach は完全な文。",
+   "what": "先行詞があるので what は使えない。",
+   "whose": "whose の後ろには名詞が必要。"
+  }
+ },
+ {
+  "id": "KA-O-100",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 10,
+  "card": "KA-22",
+  "type": "空所補充",
+  "stem": "( ) you visit my grandfather, he is reading a book by the window.",
+  "choices": [
+   "Whatever",
+   "However",
+   "Whoever",
+   "Whenever"
+  ],
+  "answer": "Whenever",
+  "ja": "いつ祖父を訪ねても、祖父は窓辺で本を読んでいる。",
+  "why": "Whenever S V「いつ～しても」。後ろは完全な文。",
+  "wrong": {
+   "However": "however は形容詞・副詞と結びつき、「どんなに～でも」の意味。",
+   "Whatever": "後ろの you visit my grandfather は完全な文なので whatever は入らない。",
+   "Whoever": "後ろは完全な文で、欠けている人はいない。"
+  }
+ },
+ {
+  "id": "KA-O-101",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 11,
+  "card": "KA-06",
+  "type": "空所補充",
+  "stem": "The research project ( ) she devoted ten years of her life ended in failure.",
+  "choices": [
+   "on which",
+   "to which",
+   "in which",
+   "for which"
+  ],
+  "answer": "to which",
+  "ja": "彼女が人生の10年をささげた研究計画は失敗に終わった。",
+  "why": "devote A to B「AをBにささげる」の to を前に出して to which。",
+  "wrong": {
+   "for which": "devote は for ではなく to と結びつく。",
+   "in which": "devote … in という言い方はしない。",
+   "on which": "devote は on ではなく to と結びつく。"
+  }
+ },
+ {
+  "id": "KA-O-102",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 11,
+  "card": "KA-06",
+  "type": "空所補充",
+  "stem": "The engineer, ( ) help we repaired the engine, refused to accept any payment.",
+  "choices": [
+   "with whom",
+   "whose",
+   "of whose",
+   "with whose"
+  ],
+  "answer": "with whose",
+  "ja": "その技師は、私たちは彼の助けでエンジンを修理できたのだが、お礼を一切受け取らなかった。",
+  "why": "with one's help「～の助けで」の with を前に出し、所有の whose help と組み合わせた形。",
+  "wrong": {
+   "whose": "前置詞 with がないと「彼の助けで」の意味が表せない。",
+   "of whose": "of whose という形はない。",
+   "with whom": "with whom の後ろに help を置くことはできない。"
+  }
+ },
+ {
+  "id": "KA-O-103",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 11,
+  "card": "KA-15",
+  "type": "空所補充",
+  "stem": "Keep reading. This is ( ) the story starts to get really exciting.",
+  "choices": [
+   "that",
+   "what",
+   "where",
+   "which"
+  ],
+  "answer": "where",
+  "ja": "読み続けて。ここから話が本当におもしろくなるんだ。",
+  "why": "This is where＋完全文「ここが～するところだ」。物語の中の「箇所」にも where を使う。",
+  "wrong": {
+   "which": "先行詞がなく、後ろも完全な文。",
+   "what": "the story starts … は完全な文なので what は入らない。",
+   "that": "先行詞がないので関係詞の that は使えない。"
+  }
+ },
+ {
+  "id": "KA-O-104",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 11,
+  "card": "KA-08",
+  "type": "空所補充",
+  "stem": "I can hardly believe ( ) I am seeing with my own eyes.",
+  "choices": [
+   "what",
+   "that",
+   "it",
+   "which"
+  ],
+  "answer": "what",
+  "ja": "自分の目で見ているものがほとんど信じられない。",
+  "why": "believe の目的語で、seeing の目的語が欠けている。先行詞がないので what。",
+  "wrong": {
+   "which": "先行詞がないので which は使えない。",
+   "that": "接続詞 that なら後ろは完全な文が必要。seeing の目的語が欠けている。",
+   "it": "it では believe の目的語の名詞節が作れない。"
+  }
+ },
+ {
+  "id": "KA-O-105",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 11,
+  "card": "KA-09",
+  "type": "空所補充",
+  "stem": "Since the huge mall opened, the shopping street is no longer ( ) it used to be.",
+  "choices": [
+   "whose",
+   "what",
+   "which",
+   "that"
+  ],
+  "answer": "what",
+  "ja": "巨大なショッピングモールができてから、その商店街はもはや昔の姿ではない。",
+  "why": "what S used to be「以前のS（の姿）」。is の補語になる what 節。",
+  "wrong": {
+   "that": "先行詞がないので関係代名詞 that は使えない。",
+   "which": "先行詞がないので which は使えない。",
+   "whose": "whose の後ろには名詞が必要。"
+  }
+ },
+ {
+  "id": "KA-O-106",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 11,
+  "card": "KA-05",
+  "type": "空所補充",
+  "stem": "A child ( ) parents both work late may often feel lonely.",
+  "choices": [
+   "of which",
+   "which",
+   "whose",
+   "their"
+  ],
+  "answer": "whose",
+  "ja": "両親とも遅くまで働いている子どもは、しばしば寂しく感じるかもしれない。",
+  "why": "「その子の両親」の所有関係で、後ろに無冠詞の名詞 parents が続く。所有格 whose。",
+  "wrong": {
+   "of which": "of which は the＋名詞＋of which の語順で使い、人には使わない。",
+   "which": "先行詞 A child は人で、所有関係も表せない。",
+   "their": "their では接続する語がなく、文が成り立たない。"
+  }
+ },
+ {
+  "id": "KA-O-107",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 11,
+  "card": "KA-13",
+  "type": "空所補充",
+  "stem": "I really like the way ( ) she smiles at everyone she meets.",
+  "choices": [
+   "what",
+   "that",
+   "which",
+   "how"
+  ],
+  "answer": "that",
+  "ja": "私は彼女が会う人みんなにほほえみかける様子がとても好きだ。",
+  "why": "the way that＋S V は「～する様子・方法」として使える。",
+  "wrong": {
+   "how": "the way how の形は使わない。",
+   "which": "which を使うなら the way in which とする。",
+   "what": "先行詞 the way があり、後ろも完全な文なので what は使えない。"
+  }
+ },
+ {
+  "id": "KA-O-108",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 11,
+  "card": "KA-24",
+  "type": "空所補充",
+  "stem": "You can invite as many friends ( ) you like to the party.",
+  "choices": [
+   "which",
+   "that",
+   "as",
+   "than"
+  ],
+  "answer": "as",
+  "ja": "パーティーには好きなだけ友達を呼んでいい。",
+  "why": "as many ～ as … の後ろの as が関係代名詞のように働き、like の目的語になる。",
+  "wrong": {
+   "than": "as many の比較では than は使わない。",
+   "that": "as many とは as が対応する。",
+   "which": "as many ～ の形では as を使う。"
+  }
+ },
+ {
+  "id": "KA-O-109",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 11,
+  "card": "KA-10",
+  "type": "空所補充",
+  "stem": "I'd like to live in a country ( ) the climate is mild all year round.",
+  "choices": [
+   "what",
+   "which",
+   "where",
+   "when"
+  ],
+  "answer": "where",
+  "ja": "私は一年中気候が穏やかな国に住みたい。",
+  "why": "後ろの the climate is mild は完全な文。場所の先行詞なので where。",
+  "wrong": {
+   "which": "後ろが完全な文なので which は入らない。",
+   "when": "先行詞 country は時ではない。",
+   "what": "先行詞があるので what は使えない。"
+  }
+ },
+ {
+  "id": "KA-O-110",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 11,
+  "card": "KA-04",
+  "type": "空所補充",
+  "stem": "The ladder ( ) he was standing on suddenly began to shake.",
+  "choices": [
+   "which",
+   "what",
+   "whose",
+   "where"
+  ],
+  "answer": "which",
+  "ja": "彼が乗っていたはしごが突然揺れ始めた。",
+  "why": "stand on の on の目的語が欠けており、前置詞が節の終わりに残っている。先行詞は物なので which。",
+  "wrong": {
+   "where": "on の目的語が欠けているので関係副詞は不可（where なら on は不要）。",
+   "what": "先行詞 The ladder があるので what は使えない。",
+   "whose": "whose の後ろには名詞が必要。"
+  }
+ },
+ {
+  "id": "KA-O-111",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 12,
+  "card": "KA-06",
+  "type": "空所補充",
+  "stem": "The valley ( ) the river flows is famous for its stone bridges.",
+  "choices": [
+   "through which",
+   "of which",
+   "which",
+   "through whom"
+  ],
+  "answer": "through which",
+  "ja": "その川が流れる谷は石橋で有名だ。",
+  "why": "flow through ～「～を通って流れる」の through を前に出して through which。",
+  "wrong": {
+   "which": "flow は自動詞なので、前置詞のない which ではつながらない。",
+   "of which": "flow of という言い方はしない。",
+   "through whom": "先行詞の谷は人ではない。"
+  }
+ },
+ {
+  "id": "KA-O-112",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 12,
+  "card": "KA-15",
+  "type": "空所補充",
+  "stem": "Let's meet ( ) we had lunch last Sunday.",
+  "choices": [
+   "which",
+   "where",
+   "what",
+   "that"
+  ],
+  "answer": "where",
+  "ja": "この前の日曜日に昼食を食べたところで会おう。",
+  "why": "先行詞なしの where＝the place where。後ろは完全な文。",
+  "wrong": {
+   "which": "先行詞がなく、後ろも完全な文。",
+   "what": "後ろが完全な文なので what は入らない。",
+   "that": "先行詞がないので関係詞の that は使えない。"
+  }
+ },
+ {
+  "id": "KA-O-113",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 12,
+  "card": "KA-15",
+  "type": "空所補充",
+  "stem": "We missed the last train. That's ( ) we had to take a taxi home.",
+  "choices": [
+   "what",
+   "why",
+   "which",
+   "because"
+  ],
+  "answer": "why",
+  "ja": "私たちは終電に乗り遅れた。だからタクシーで帰らなければならなかった。",
+  "why": "前の文が原因、後ろが結果。That's why＋結果「だから～」。",
+  "wrong": {
+   "because": "That's because の後ろは原因。タクシーで帰ったことは乗り遅れの原因ではない。",
+   "what": "後ろは完全な文なので what は入らない。",
+   "which": "That's の直後に先行詞のない which は置けない。"
+  }
+ },
+ {
+  "id": "KA-O-114",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 12,
+  "card": "KA-08",
+  "type": "空所補充",
+  "stem": "The poet tried to describe ( ) cannot be put into words.",
+  "choices": [
+   "that",
+   "it",
+   "what",
+   "which"
+  ],
+  "answer": "what",
+  "ja": "その詩人は言葉にできないものを描こうとした。",
+  "why": "describe の目的語で、cannot be put の主語が欠けている。先行詞がないので what。",
+  "wrong": {
+   "which": "先行詞がないので which は使えない。",
+   "that": "先行詞がないので that は使えない。",
+   "it": "it cannot be put … では describe の目的語の名詞節にならない。"
+  }
+ },
+ {
+  "id": "KA-O-115",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 12,
+  "card": "KA-20",
+  "type": "空所補充",
+  "stem": "Children may play with ( ) toys they find in this box.",
+  "choices": [
+   "whoever",
+   "whenever",
+   "however",
+   "whatever"
+  ],
+  "answer": "whatever",
+  "ja": "子どもたちはこの箱にあるおもちゃなら何で遊んでもよい。",
+  "why": "whatever＋名詞「どんな～でも」。前置詞 with の目的語になる名詞節を作る。",
+  "wrong": {
+   "however": "however は名詞を修飾できない。",
+   "whoever": "whoever の後ろに名詞は置けない。",
+   "whenever": "whenever は副詞節を作り、前置詞の目的語にならない。"
+  }
+ },
+ {
+  "id": "KA-O-116",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 12,
+  "card": "KA-25",
+  "type": "空所補充",
+  "stem": "( ) friends he had in the city all lived far from his apartment.",
+  "choices": [
+   "Few what",
+   "A few what",
+   "What a few",
+   "What few"
+  ],
+  "answer": "What few",
+  "ja": "彼が都会に持っていたわずかな友人は、みなアパートから遠くに住んでいた。",
+  "why": "what few＋複数名詞＋S V「少ないながらもすべての～」。ここでは文の主語になっている。",
+  "wrong": {
+   "What a few": "what a few という形はない。",
+   "A few what": "語順が誤り。what は名詞の前に置く。",
+   "Few what": "語順が誤り。what は few の前に置く。"
+  }
+ },
+ {
+  "id": "KA-O-117",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 12,
+  "card": "KA-26",
+  "type": "空所補充",
+  "stem": "Is there anything about the trip ( ) about?",
+  "choices": [
+   "what you are worried",
+   "you are worried it",
+   "you are worried",
+   "where you are worried"
+  ],
+  "answer": "you are worried",
+  "ja": "旅行について何か心配なことはありますか。",
+  "why": "関係代名詞が省略され、be worried about の about が文末に残った形。anything about the trip (that) you are worried about。",
+  "wrong": {
+   "you are worried it": "about の目的語は anything なので it が余分になる。",
+   "what you are worried": "先行詞 anything があるので what は使えない。",
+   "where you are worried": "about の目的語が欠けているので関係副詞は不可。"
+  }
+ },
+ {
+  "id": "KA-O-118",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 12,
+  "card": "KA-27",
+  "type": "空所補充",
+  "stem": "She stays calm even in situations ( ) quick decisions are needed.",
+  "choices": [
+   "whose",
+   "where",
+   "which",
+   "what"
+  ],
+  "answer": "where",
+  "ja": "彼女はすばやい判断が必要な状況でも落ち着いている。",
+  "why": "situation「状況」は場所ではないが、後ろが完全な文なので関係副詞 where を使う。",
+  "wrong": {
+   "which": "後ろの quick decisions are needed は受動態の完全な文。",
+   "what": "先行詞 situations があるので what は使えない。",
+   "whose": "whose の後ろには無冠詞の名詞が必要で、所有関係もない。"
+  }
+ },
+ {
+  "id": "KA-O-119",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 12,
+  "card": "KA-02",
+  "type": "空所補充",
+  "stem": "I need a suitcase ( ) is light enough to carry onto the plane.",
+  "choices": [
+   "where",
+   "which",
+   "what",
+   "whose"
+  ],
+  "answer": "which",
+  "ja": "飛行機に持ち込めるほど軽いスーツケースが必要だ。",
+  "why": "is の主語が欠けている。先行詞は物なので主格の which。",
+  "wrong": {
+   "what": "先行詞 a suitcase があるので what は使えない。",
+   "where": "is の主語が欠けているので関係副詞は不可。",
+   "whose": "whose の後ろには名詞が必要。"
+  }
+ },
+ {
+  "id": "KA-O-120",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 12,
+  "card": "KA-16",
+  "type": "空所補充",
+  "stem": "My uncle, ( ) has lived in Canada for years, sent me a long letter.",
+  "choices": [
+   "who",
+   "which",
+   "whom",
+   "that"
+  ],
+  "answer": "who",
+  "ja": "おじはカナダに何年も住んでいるが、私に長い手紙を送ってくれた。",
+  "why": "カンマの後で人を受け、has lived の主語になる。非制限用法の主格 who。",
+  "wrong": {
+   "that": "that はカンマの後の非制限用法では使えない。",
+   "whom": "has lived の主語が欠けているので目的格は不可。",
+   "which": "先行詞 My uncle は人。"
+  }
+ },
+ {
+  "id": "KA-O-121",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 13,
+  "card": "KA-06",
+  "type": "空所補充",
+  "stem": "The pen ( ) she signed the contract was a gift from her father.",
+  "choices": [
+   "in which",
+   "with which",
+   "of which",
+   "by which"
+  ],
+  "answer": "with which",
+  "ja": "彼女が契約書に署名したペンは父親からの贈り物だった。",
+  "why": "sign with a pen「ペンで署名する」の with（道具）を前に出して with which。",
+  "wrong": {
+   "by which": "道具を使うときは with を使う。",
+   "in which": "in a pen では「ペンを使って」の意味にならない。",
+   "of which": "of which では「そのペンで」の意味にならない。"
+  }
+ },
+ {
+  "id": "KA-O-122",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 13,
+  "card": "KA-06",
+  "type": "空所補充",
+  "stem": "My grandparents, ( ) I owe so much, still live in the countryside.",
+  "choices": [
+   "for whom",
+   "to whom",
+   "whom",
+   "of whom"
+  ],
+  "answer": "to whom",
+  "ja": "祖父母には大変お世話になっているが、今も田舎に住んでいる。",
+  "why": "owe A to B「AをBに負っている」の to を前に出して to whom。",
+  "wrong": {
+   "whom": "owe の目的語は so much なので、to がないと祖父母との関係が表せない。",
+   "for whom": "owe は for ではなく to と結びつく。",
+   "of whom": "owe … of という言い方はない。"
+  }
+ },
+ {
+  "id": "KA-O-123",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 13,
+  "card": "KA-15",
+  "type": "空所補充",
+  "stem": "By practicing every single day — that's ( ) she became a great pianist.",
+  "choices": [
+   "what",
+   "which",
+   "how",
+   "where"
+  ],
+  "answer": "how",
+  "ja": "毎日欠かさず練習すること、そうやって彼女はすぐれたピアニストになったのだ。",
+  "why": "前に方法が示されている。that's how＋S V「そのようにして～」。",
+  "wrong": {
+   "what": "後ろは完全な文なので what は入らない。",
+   "which": "that's の直後に先行詞のない which は置けない。",
+   "where": "前にあるのは場所ではなく方法。"
+  }
+ },
+ {
+  "id": "KA-O-124",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 13,
+  "card": "KA-09",
+  "type": "空所補充",
+  "stem": "Daily practice is to a musician ( ) training is to an athlete.",
+  "choices": [
+   "which",
+   "that",
+   "what",
+   "how"
+  ],
+  "answer": "what",
+  "ja": "毎日の練習と音楽家の関係は、トレーニングとスポーツ選手の関係と同じだ。",
+  "why": "A is to B what C is to D「AとBの関係はCとDの関係と同じ」。",
+  "wrong": {
+   "which": "which ではこの構文は作れない。",
+   "that": "that ではこの構文は作れない。",
+   "how": "how では A is to B what C is to D の形にならない。"
+  }
+ },
+ {
+  "id": "KA-O-125",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 13,
+  "card": "KA-05",
+  "type": "空所補充",
+  "stem": "This is a problem ( ) solution nobody has found yet.",
+  "choices": [
+   "that",
+   "which",
+   "whose",
+   "of which"
+  ],
+  "answer": "whose",
+  "ja": "これは誰もまだ解決策を見つけていない問題だ。",
+  "why": "「その問題の解決策」の所有関係で、無冠詞の名詞 solution が続く。所有格 whose。",
+  "wrong": {
+   "of which": "of which を使うなら the solution of which の語順になる。",
+   "which": "which solution では所有関係が表せない。",
+   "that": "that は所有格として使えない。"
+  }
+ },
+ {
+  "id": "KA-O-126",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 13,
+  "card": "KA-17",
+  "type": "空所補充",
+  "stem": "We waited in the dark for three hours, during ( ) nobody said a word.",
+  "choices": [
+   "what",
+   "that",
+   "it",
+   "which"
+  ],
+  "answer": "which",
+  "ja": "私たちは暗闇で3時間待ったが、その間誰も一言もしゃべらなかった。",
+  "why": "during which「その間に」。which が前の内容（3時間待ったこと）を受ける。",
+  "wrong": {
+   "that": "前置詞の直後に関係代名詞 that は置けない。",
+   "it": "during it では文を接続できず、カンマで2つの文をつなぐことになる。",
+   "what": "what は先行詞を含むので前の内容を受けられない。"
+  }
+ },
+ {
+  "id": "KA-O-127",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 13,
+  "card": "KA-13",
+  "type": "空所補充",
+  "stem": "Many people were surprised at ( ) quickly the problem was solved.",
+  "choices": [
+   "how",
+   "the way",
+   "which",
+   "what"
+  ],
+  "answer": "how",
+  "ja": "多くの人はその問題があまりに早く解決されたことに驚いた。",
+  "why": "前置詞 at の後に how＋副詞＋S V の名詞節を置いた形。",
+  "wrong": {
+   "which": "which quickly という形はない。",
+   "what": "what の後に副詞 quickly は置けない。",
+   "the way": "the way quickly … という形はない。"
+  }
+ },
+ {
+  "id": "KA-O-128",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 13,
+  "card": "KA-14",
+  "type": "空所補充",
+  "stem": "The stadium ( ) we visited on our school trip will host the final.",
+  "choices": [
+   "which",
+   "when",
+   "what",
+   "where"
+  ],
+  "answer": "which",
+  "ja": "修学旅行で訪れたスタジアムで決勝戦が行われる。",
+  "why": "visited の目的語が欠けている（不完全な文）。場所の先行詞でも関係代名詞 which。",
+  "wrong": {
+   "where": "where の後ろは完全な文が必要。visited の目的語が欠けている。",
+   "when": "先行詞は時ではなく、後ろも不完全。",
+   "what": "先行詞 The stadium があるので what は使えない。"
+  }
+ },
+ {
+  "id": "KA-O-129",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 13,
+  "card": "KA-11",
+  "type": "空所補充",
+  "stem": "Autumn is the season ( ) many birds fly south for the winter.",
+  "choices": [
+   "what",
+   "whose",
+   "which",
+   "when"
+  ],
+  "answer": "when",
+  "ja": "秋は多くの鳥が冬に備えて南へ渡る季節だ。",
+  "why": "時の先行詞 the season＋完全な文なので関係副詞 when。",
+  "wrong": {
+   "which": "後ろの many birds fly south は完全な文。",
+   "whose": "whose の後ろには名詞が必要で、所有関係もない。",
+   "what": "先行詞があるので what は使えない。"
+  }
+ },
+ {
+  "id": "KA-O-130",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 13,
+  "card": "KA-21",
+  "type": "空所補充",
+  "stem": "( ) you may say, I won't change my decision.",
+  "choices": [
+   "Whenever",
+   "However",
+   "Whatever",
+   "Whoever"
+  ],
+  "answer": "Whatever",
+  "ja": "あなたが何を言おうと、私は決心を変えない。",
+  "why": "譲歩の Whatever S V「何を～しても」。say の目的語が欠けている。",
+  "wrong": {
+   "However": "however は形容詞・副詞と結びつき、say の目的語にならない。",
+   "Whoever": "言う内容は人ではない。",
+   "Whenever": "whenever の後は完全な文が必要。say の目的語が欠けている。"
+  }
+ },
+ {
+  "id": "KA-O-131",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 14,
+  "card": "KA-06",
+  "type": "空所補充",
+  "stem": "Please list the events in the order ( ) they happened.",
+  "choices": [
+   "at which",
+   "to which",
+   "by which",
+   "in which"
+  ],
+  "answer": "in which",
+  "ja": "出来事を起きた順に並べてください。",
+  "why": "in this order「この順に」の in を前に出した the order in which。",
+  "wrong": {
+   "to which": "order は to ではなく in と結びつく。",
+   "by which": "by which は手段を表す。",
+   "at which": "order は at ではなく in と結びつく。"
+  }
+ },
+ {
+  "id": "KA-O-132",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 14,
+  "card": "KA-15",
+  "type": "空所補充",
+  "stem": "Look at the map. This is ( ) the two rivers meet and flow into the sea.",
+  "choices": [
+   "which",
+   "where",
+   "that",
+   "what"
+  ],
+  "answer": "where",
+  "ja": "地図を見て。ここが2つの川が合流して海へ流れ込む場所だ。",
+  "why": "先行詞なしの where。This is where＋完全文。",
+  "wrong": {
+   "which": "先行詞がなく、後ろも完全な文。",
+   "what": "後ろが完全な文なので what は入らない。",
+   "that": "先行詞がないので関係詞の that は使えない。"
+  }
+ },
+ {
+  "id": "KA-O-133",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 14,
+  "card": "KA-12",
+  "type": "空所補充",
+  "stem": "He was fired for the simple reason ( ) he was always late.",
+  "choices": [
+   "that",
+   "what",
+   "why",
+   "which"
+  ],
+  "answer": "that",
+  "ja": "彼はいつも遅刻するという単純な理由でクビになった。",
+  "why": "for the reason that ～「～という理由で」の決まった形。",
+  "wrong": {
+   "why": "for the reason の後は that を使う。why では「なぜ遅刻したか」という別の意味になる。",
+   "which": "後ろは完全な文なので関係代名詞 which は入らない。",
+   "what": "先行詞があるので what は使えない。"
+  }
+ },
+ {
+  "id": "KA-O-134",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 14,
+  "card": "KA-20",
+  "type": "空所補充",
+  "stem": "( ) leaves the room last must turn off the lights.",
+  "choices": [
+   "Whomever",
+   "Whatever",
+   "Anyone",
+   "Whoever"
+  ],
+  "answer": "Whoever",
+  "ja": "最後に部屋を出る人は誰でも明かりを消さなければならない。",
+  "why": "文の主語になる名詞節で、leaves の主語が欠けている。主格の Whoever＝anyone who。",
+  "wrong": {
+   "Whomever": "leaves の主語なので目的格は不可。",
+   "Whatever": "部屋を出るのは人。",
+   "Anyone": "anyone の後に who がないと leaves 以下とつながらない。"
+  }
+ },
+ {
+  "id": "KA-O-135",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 14,
+  "card": "KA-17",
+  "type": "空所補充",
+  "stem": "Every student in the class passed the exam, ( ) pleased the teacher very much.",
+  "choices": [
+   "it",
+   "that",
+   "which",
+   "what"
+  ],
+  "answer": "which",
+  "ja": "クラスの生徒全員が試験に合格し、そのことが先生をとても喜ばせた。",
+  "why": "カンマ＋which で前の文全体（全員合格したこと）を受け、pleased の主語になる。",
+  "wrong": {
+   "that": "that はカンマの後の非制限用法では使えない。",
+   "what": "what は先行詞を含むので前の文を受けられない。",
+   "it": "it では2つの文をつなぐ語がない。"
+  }
+ },
+ {
+  "id": "KA-O-136",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 14,
+  "card": "KA-25",
+  "type": "空所補充",
+  "stem": "The music suddenly stopped, at ( ) point everyone turned toward the door.",
+  "choices": [
+   "that",
+   "whose",
+   "what",
+   "which"
+  ],
+  "answer": "which",
+  "ja": "音楽が突然止まり、その時点で全員がドアの方を振り向いた。",
+  "why": "at which point「その時点で」。which が point を修飾する関係形容詞で、前の内容を受ける。",
+  "wrong": {
+   "what": "at what point では前の内容を受けられず、疑問の意味になる。",
+   "that": "前置詞の後に that を置いて名詞を修飾する形はない。",
+   "whose": "whose point では「その時点で」の意味にならない。"
+  }
+ },
+ {
+  "id": "KA-O-137",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 14,
+  "card": "KA-24",
+  "type": "空所補充",
+  "stem": "She was a foreigner, ( ) I could tell from her accent.",
+  "choices": [
+   "that",
+   "it",
+   "what",
+   "as"
+  ],
+  "answer": "as",
+  "ja": "彼女は外国人だったが、そのことはなまりからわかった。",
+  "why": "as が前の文の内容を受ける擬似関係代名詞。tell の目的語になっている。",
+  "wrong": {
+   "what": "what は先行詞を含むので前の内容を受けられない。",
+   "that": "that はカンマの後の非制限用法では使えない。",
+   "it": "it では2つの文をつなぐ語がない。"
+  }
+ },
+ {
+  "id": "KA-O-138",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 14,
+  "card": "KA-27",
+  "type": "空所補充",
+  "stem": "The research has reached a stage ( ) practical use is now possible.",
+  "choices": [
+   "whose",
+   "what",
+   "which",
+   "where"
+  ],
+  "answer": "where",
+  "ja": "その研究は実用化が可能な段階に達している。",
+  "why": "stage は場所ではないが「～する段階」の意味で関係副詞 where を使う。後ろは完全な文。",
+  "wrong": {
+   "which": "後ろの practical use is now possible は完全な文。",
+   "what": "先行詞 a stage があるので what は使えない。",
+   "whose": "whose の後ろには無冠詞の名詞が必要で、所有関係もない。"
+  }
+ },
+ {
+  "id": "KA-O-139",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 14,
+  "card": "KA-10",
+  "type": "空所補充",
+  "stem": "Is there a shop near here ( ) I can buy batteries?",
+  "choices": [
+   "where",
+   "which",
+   "whose",
+   "what"
+  ],
+  "answer": "where",
+  "ja": "この近くに電池を買える店はありますか。",
+  "why": "後ろの I can buy batteries は完全な文。場所の先行詞なので where。",
+  "wrong": {
+   "which": "後ろが完全な文なので which は入らない。",
+   "what": "先行詞があるので what は使えない。",
+   "whose": "whose の後ろには名詞が必要。"
+  }
+ },
+ {
+  "id": "KA-O-140",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 14,
+  "card": "KA-01",
+  "type": "空所補充",
+  "stem": "Anyone ( ) breaks the safety rules will be asked to leave the lab.",
+  "choices": [
+   "whose",
+   "whom",
+   "who",
+   "which"
+  ],
+  "answer": "who",
+  "ja": "安全規則を破る人は誰でも実験室から出るように言われる。",
+  "why": "先行詞 Anyone は人で、breaks の主語が欠けている。主格の who。",
+  "wrong": {
+   "whom": "breaks の主語が欠けているので目的格は不可。",
+   "which": "先行詞は人。",
+   "whose": "whose の後ろには名詞が必要。"
+  }
+ },
+ {
+  "id": "KA-O-141",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 15,
+  "card": "KA-06",
+  "type": "空所補充",
+  "stem": "Here is the report ( ) I referred in my speech.",
+  "choices": [
+   "to which",
+   "of which",
+   "which",
+   "on which"
+  ],
+  "answer": "to which",
+  "ja": "これが私がスピーチで言及した報告書だ。",
+  "why": "refer to ～「～に言及する」の to を前に出して to which。",
+  "wrong": {
+   "which": "refer は自動詞で、前置詞 to が必要。",
+   "of which": "refer は of ではなく to と結びつく。",
+   "on which": "refer は on ではなく to と結びつく。"
+  }
+ },
+ {
+  "id": "KA-O-142",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 15,
+  "card": "KA-15",
+  "type": "空所補充",
+  "stem": "Life is short. That's ( ) we should make the most of every day.",
+  "choices": [
+   "why",
+   "which",
+   "because",
+   "what"
+  ],
+  "answer": "why",
+  "ja": "人生は短い。だから毎日を最大限に生かすべきだ。",
+  "why": "前の文が理由、後ろが結論。That's why＋結果「だから～」。",
+  "wrong": {
+   "because": "That's because の後ろは原因。毎日を生かすことは人生が短い原因ではない。",
+   "what": "後ろは完全な文なので what は入らない。",
+   "which": "That's の直後に先行詞のない which は置けない。"
+  }
+ },
+ {
+  "id": "KA-O-143",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 15,
+  "card": "KA-05",
+  "type": "空所補充",
+  "stem": "Ms. Ito, ( ) job it is to check the accounts, found the mistake.",
+  "choices": [
+   "whose",
+   "that",
+   "of which",
+   "who"
+  ],
+  "answer": "whose",
+  "ja": "伊藤さんは会計を確認するのが仕事なのだが、その誤りを見つけた。",
+  "why": "whose job it is to do「～するのが仕事である」。job の前に所有格 whose。",
+  "wrong": {
+   "of which": "of which は人には使わず、無冠詞の名詞の前にも置かない。",
+   "who": "who job という形はない。",
+   "that": "that はカンマの後で使えず、所有格にもならない。"
+  }
+ },
+ {
+  "id": "KA-O-144",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 15,
+  "card": "KA-20",
+  "type": "空所補充",
+  "stem": "You can choose ( ) of the two plans you think is better.",
+  "choices": [
+   "whoever",
+   "whichever",
+   "however",
+   "whatever"
+  ],
+  "answer": "whichever",
+  "ja": "2つの計画のうちよいと思う方をどちらでも選んでよい。",
+  "why": "限られた選択肢（of the two plans）の中の「どちらでも」は whichever。you think は挿入で、is の主語。",
+  "wrong": {
+   "whatever": "whatever は範囲が決まっていないときに使い、of the two と結びつかない。",
+   "whoever": "計画は人ではない。",
+   "however": "however は副詞で、choose の目的語にならない。"
+  }
+ },
+ {
+  "id": "KA-O-145",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 15,
+  "card": "KA-13",
+  "type": "空所補充",
+  "stem": "Try to sing the song ( ) your grandmother used to sing it.",
+  "choices": [
+   "the way",
+   "what",
+   "the way how",
+   "which"
+  ],
+  "answer": "the way",
+  "ja": "おばあさんが歌っていたようにその歌を歌ってみなさい。",
+  "why": "the way＋S V は副詞的に「～するように・～したやり方で」の意味でも使える。後ろは sing it まで完全な文。",
+  "wrong": {
+   "the way how": "the way と how を並べて使うことはできない。",
+   "which": "sing の目的語 it がそろっているので、関係代名詞 which は入らない。",
+   "what": "後ろが完全な文なので what は入らない。"
+  }
+ },
+ {
+  "id": "KA-O-146",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 15,
+  "card": "KA-14",
+  "type": "空所補充",
+  "stem": "This is the museum ( ) I mentioned in my last email.",
+  "choices": [
+   "what",
+   "which",
+   "where",
+   "when"
+  ],
+  "answer": "which",
+  "ja": "これが前回のメールで触れた博物館だ。",
+  "why": "mention は他動詞で目的語が欠けている。場所の先行詞でも関係代名詞 which。",
+  "wrong": {
+   "where": "where の後ろは完全な文が必要。mentioned の目的語が欠けている。",
+   "when": "先行詞は時ではなく、後ろも不完全。",
+   "what": "先行詞 the museum があるので what は使えない。"
+  }
+ },
+ {
+  "id": "KA-O-147",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 15,
+  "card": "KA-26",
+  "type": "空所補充",
+  "stem": "The person ( ) was very helpful.",
+  "choices": [
+   "I spoke to on the phone",
+   "where I spoke to",
+   "whom I spoke to her",
+   "I spoke on the phone"
+  ],
+  "answer": "I spoke to on the phone",
+  "ja": "電話で話した人はとても親切だった。",
+  "why": "関係代名詞が省略され、speak to の to が後ろに残った形。",
+  "wrong": {
+   "I spoke on the phone": "speak は自動詞なので、to がないと The person とつながらない。",
+   "whom I spoke to her": "whom が to の目的語なので her が余分になる。",
+   "where I spoke to": "to の目的語が欠けているので関係副詞は不可。"
+  }
+ },
+ {
+  "id": "KA-O-148",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 15,
+  "card": "KA-22",
+  "type": "空所補充",
+  "stem": "( ) busy she is, she always finds time to read.",
+  "choices": [
+   "However",
+   "Whatever",
+   "No matter",
+   "How"
+  ],
+  "answer": "However",
+  "ja": "どんなに忙しくても、彼女はいつも読書の時間を見つける。",
+  "why": "however＋形容詞＋S V「どんなに～でも」。busy が however の直後にくる語順。",
+  "wrong": {
+   "Whatever": "whatever の後に形容詞 busy を置く形はない。",
+   "How": "how だけでは譲歩の意味にならない（No matter how なら可）。",
+   "No matter": "no matter の後には how が必要。"
+  }
+ },
+ {
+  "id": "KA-O-149",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 15,
+  "card": "KA-02",
+  "type": "空所補充",
+  "stem": "This is a machine ( ) turns sea water into drinking water.",
+  "choices": [
+   "what",
+   "which",
+   "whose",
+   "where"
+  ],
+  "answer": "which",
+  "ja": "これは海水を飲み水に変える機械だ。",
+  "why": "turns の主語が欠けている。先行詞は物なので主格 which。",
+  "wrong": {
+   "what": "先行詞 a machine があるので what は使えない。",
+   "where": "turns の主語が欠けているので関係副詞は不可。",
+   "whose": "whose の後ろには名詞が必要。"
+  }
+ },
+ {
+  "id": "KA-O-150",
+  "unit": "関係詞",
+  "level": "応用",
+  "set": 15,
+  "card": "KA-18",
+  "type": "空所補充",
+  "stem": "There were forty passengers on the bus, none of ( ) were injured.",
+  "choices": [
+   "them",
+   "whom",
+   "who",
+   "which"
+  ],
+  "answer": "whom",
+  "ja": "バスには40人の乗客がいたが、一人もけがをしなかった。",
+  "why": "none of＋関係代名詞。前置詞の後で人を受けるので whom。",
+  "wrong": {
+   "who": "前置詞 of の後には主格 who は置けない。",
+   "which": "先行詞の乗客は人。",
+   "them": "them では接続する語がなく、カンマで文をつなげない。"
+  }
+ }
+]

@@ -1,0 +1,2883 @@
+{
+ "lose track of A": {
+  "ja": "〜を見失う",
+  "note": "keep track of A「〜の跡をたどる・把握する」",
+  "ex": {
+   "en": "I was so absorbed in the novel that I lost ( ) of time.",
+   "ans": "track",
+   "ch": [
+    "track",
+    "face",
+    "heart",
+    "temper"
+   ],
+   "ja": "小説に夢中になっていたので、時間の感覚を失った。"
+  }
+ },
+ "make do with A": {
+  "ja": "〜で間に合わせる",
+  "note": "make do without A「〜なしで済ます」",
+  "ex": {
+   "en": "We had no sugar, so we made ( ) with honey in the cake.",
+   "ans": "do",
+   "ch": [
+    "do",
+    "use",
+    "sure",
+    "room"
+   ],
+   "ja": "砂糖がなかったので、ケーキにははちみつで間に合わせた。"
+  }
+ },
+ "make ends meet": {
+  "ja": "収支を合わせる",
+  "ex": {
+   "en": "After losing his job, he worked two part-time jobs to make ends ( ).",
+   "ans": "meet",
+   "ch": [
+    "meet",
+    "match",
+    "touch",
+    "join"
+   ],
+   "ja": "失業した後、彼は生活費をまかなうために2つのアルバイトをした。"
+  }
+ },
+ "not to mention A": {
+  "ja": "〜は言うまでもなく",
+  "note": "＝to say nothing of A",
+  "ex": {
+   "en": "The new library has thousands of books, not to ( ) a large study room.",
+   "ans": "mention",
+   "ch": [
+    "mention",
+    "speak",
+    "talk",
+    "tell"
+   ],
+   "ja": "新しい図書館には何千冊もの本があり、広い自習室は言うまでもない。"
+  }
+ },
+ "on behalf of A": {
+  "ja": "〜を代表して",
+  "note": "「〜のために」の意味もある",
+  "ex": {
+   "en": "I'm writing on ( ) of my grandmother, who cannot use a computer.",
+   "ans": "behalf",
+   "ch": [
+    "behalf",
+    "verge",
+    "purpose",
+    "brink"
+   ],
+   "ja": "パソコンを使えない祖母に代わって書いています。"
+  }
+ },
+ "on hold": {
+  "ja": "保留中で",
+  "note": "put A on hold「Aを保留にする」",
+  "ex": {
+   "en": "The construction of the new bridge has been put on ( ) because of a lack of funds.",
+   "ans": "hold",
+   "ch": [
+    "hold",
+    "duty",
+    "fire",
+    "foot"
+   ],
+   "ja": "資金不足のため、新しい橋の建設は保留になっている。"
+  }
+ },
+ "on short notice": {
+  "ja": "急に",
+  "note": "at short notice とも言う",
+  "ex": {
+   "en": "Thank you for coming to the meeting on such short ( ).",
+   "ans": "notice",
+   "ch": [
+    "notice",
+    "time",
+    "term",
+    "sight"
+   ],
+   "ja": "急な連絡にもかかわらず会議に来てくださりありがとうございます。"
+  }
+ },
+ "prior to A": {
+  "ja": "〜より前に",
+  "note": "＝before A。前置詞は to",
+  "ex": {
+   "en": "Please turn off your phone prior ( ) the start of the concert.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "for",
+    "of",
+    "at"
+   ],
+   "ja": "コンサート開始前に携帯電話の電源を切ってください。"
+  }
+ },
+ "run the risk of ~ing": {
+  "ja": "〜する危険を冒す",
+  "note": "＝take the risk of ~ing",
+  "ex": {
+   "en": "If you don't back up your files, you run the ( ) of losing all your data.",
+   "ans": "risk",
+   "ch": [
+    "risk",
+    "race",
+    "fear",
+    "trick"
+   ],
+   "ja": "ファイルのバックアップを取らないと、データをすべて失う危険を冒すことになる。"
+  }
+ },
+ "shed light on A": {
+  "ja": "〜を解明する",
+  "note": "＝throw light on A",
+  "ex": {
+   "en": "The new fossils may shed ( ) on how birds evolved from dinosaurs.",
+   "ans": "light",
+   "ch": [
+    "light",
+    "tears",
+    "weight",
+    "skin"
+   ],
+   "ja": "新しい化石は、鳥が恐竜からどのように進化したかを解明するかもしれない。"
+  }
+ },
+ "take A into account": {
+  "ja": "〜を考慮に入れる",
+  "note": "＝take A into consideration",
+  "ex": {
+   "en": "When planning the school trip, we must take the weather into ( ).",
+   "ans": "account",
+   "ch": [
+    "account",
+    "effect",
+    "practice",
+    "action"
+   ],
+   "ja": "修学旅行を計画するときは、天候を考慮に入れなければならない。"
+  }
+ },
+ "take a toll on A": {
+  "ja": "〜に打撃を与える",
+  "note": "take its toll on A の形も多い",
+  "ex": {
+   "en": "Years of working night shifts took a heavy ( ) on her health.",
+   "ans": "toll",
+   "ch": [
+    "toll",
+    "part",
+    "turn",
+    "rest"
+   ],
+   "ja": "長年の夜勤は彼女の健康に大きな打撃を与えた。"
+  }
+ },
+ "under the weather": {
+  "ja": "体調が悪い",
+  "note": "＝feel sick / unwell",
+  "ex": {
+   "en": "I'm feeling a bit under the ( ) today, so I'll stay home from practice.",
+   "ans": "weather",
+   "ch": [
+    "weather",
+    "climate",
+    "season",
+    "storm"
+   ],
+   "ja": "今日は少し体調が悪いので、練習を休んで家にいます。"
+  }
+ },
+ "A and B alike": {
+  "ja": "AもBも同様に",
+  "note": "alike は副詞・形容詞（似ている）",
+  "ex": {
+   "en": "The new school rule was welcomed by teachers and students ( ).",
+   "ans": "alike",
+   "ch": [
+    "alike",
+    "likely",
+    "unlike",
+    "liking"
+   ],
+   "ja": "新しい校則は教師にも生徒にも同様に歓迎された。"
+  }
+ },
+ "A is one thing and B is another": {
+  "ja": "AとBは別物だ",
+  "ex": {
+   "en": "Making a promise is one thing, and keeping it is ( ).",
+   "ans": "another",
+   "ch": [
+    "another",
+    "other",
+    "others",
+    "the others"
+   ],
+   "ja": "約束をすることと、それを守ることは別物だ。"
+  }
+ },
+ "A is to B what C is to D": {
+  "ja": "AとBの関係はCとDの関係と同じ",
+  "note": "what C is to D を先に出す語順もある",
+  "ex": {
+   "en": "Water is to fish ( ) air is to humans.",
+   "ans": "what",
+   "ch": [
+    "what",
+    "which",
+    "that",
+    "as"
+   ],
+   "ja": "水と魚の関係は、空気と人間の関係と同じだ。"
+  }
+ },
+ "across the board": {
+  "ja": "全面的に",
+  "note": "形容詞的に across-the-board とも",
+  "ex": {
+   "en": "The company raised salaries across the ( ) last spring.",
+   "ans": "board",
+   "ch": [
+    "board",
+    "table",
+    "line",
+    "floor"
+   ],
+   "ja": "その会社は昨春、全社員の給料を一律に上げた。"
+  }
+ },
+ "all but ~": {
+  "ja": "ほとんど〜",
+  "note": "＝almost。all but＋名詞は「〜以外全部」",
+  "ex": {
+   "en": "The old village is all ( ) deserted; only a few elderly people still live there.",
+   "ans": "but",
+   "ch": [
+    "but",
+    "too",
+    "over",
+    "much"
+   ],
+   "ja": "その古い村はほとんど無人で、数人の高齢者が住んでいるだけだ。"
+  }
+ },
+ "all the better because ~": {
+  "ja": "〜なのでなおさら",
+  "note": "all the＋比較級＋because/for",
+  "ex": {
+   "en": "The view from the summit was all the ( ) because we had climbed for five hours.",
+   "ans": "better",
+   "ch": [
+    "better",
+    "best",
+    "good",
+    "well"
+   ],
+   "ja": "5時間登ってきたので、頂上からの眺めはなおさらすばらしかった。"
+  }
+ },
+ "all the same": {
+  "ja": "それでもやはり",
+  "note": "＝nevertheless",
+  "ex": {
+   "en": "The test was really hard; all the ( ), I'm glad I took it.",
+   "ans": "same",
+   "ch": [
+    "same",
+    "one",
+    "rest",
+    "kind"
+   ],
+   "ja": "試験はとても難しかったが、それでもやはり受けてよかった。"
+  }
+ },
+ "all things considered": {
+  "ja": "あらゆることを考慮すると",
+  "note": "独立分詞構文",
+  "ex": {
+   "en": "All things ( ), the school festival was a great success.",
+   "ans": "considered",
+   "ch": [
+    "considered",
+    "considering",
+    "consider",
+    "considerate"
+   ],
+   "ja": "あらゆることを考慮すると、文化祭は大成功だった。"
+  }
+ },
+ "as A go": {
+  "ja": "Aとしては",
+  "note": "go は主語に合わせて goes にもなる",
+  "ex": {
+   "en": "As summer festivals ( ), ours is quite small, but everyone enjoys it.",
+   "ans": "go",
+   "ch": [
+    "go",
+    "come",
+    "take",
+    "make"
+   ],
+   "ja": "夏祭りとしては私たちの祭りはかなり小さいが、みんな楽しんでいる。"
+  }
+ },
+ "as good as A": {
+  "ja": "〜も同然",
+  "note": "＝almost / practically",
+  "ex": {
+   "en": "The repair work is as ( ) as finished; we only need to paint the walls.",
+   "ans": "good",
+   "ch": [
+    "good",
+    "well",
+    "long",
+    "soon"
+   ],
+   "ja": "修理はほぼ終わったも同然で、あとは壁を塗るだけだ。"
+  }
+ },
+ "as is often the case with A": {
+  "ja": "〜にはよくあることだが",
+  "note": "as は関係代名詞",
+  "ex": {
+   "en": "As is often the ( ) with young children, my nephew fell asleep in the car.",
+   "ans": "case",
+   "ch": [
+    "case",
+    "matter",
+    "fact",
+    "way"
+   ],
+   "ja": "幼い子どもにはよくあることだが、甥は車の中で眠ってしまった。"
+  }
+ },
+ "as it is": {
+  "ja": "（ところが）実際は",
+  "note": "文頭では仮定法の後で「実際は」",
+  "ex": {
+   "en": "People think the old castle is empty; as it ( ), most rooms are still used.",
+   "ans": "is",
+   "ch": [
+    "is",
+    "does",
+    "has",
+    "can"
+   ],
+   "ja": "人々はその古い城が空っぽだと思っているが、実際はほとんどの部屋が今も使われている。"
+  }
+ },
+ "as of A": {
+  "ja": "〜以降・〜付けで",
+  "note": "＝as from A",
+  "ex": {
+   "en": "As ( ) next Monday, the cafeteria will open at 7:30 a.m.",
+   "ans": "of",
+   "ch": [
+    "of",
+    "at",
+    "in",
+    "by"
+   ],
+   "ja": "来週の月曜日から、食堂は午前7時半に開く。"
+  }
+ },
+ "as to A": {
+  "ja": "〜について",
+  "note": "＝about / concerning",
+  "ex": {
+   "en": "There was a heated debate as ( ) whether the school should allow smartphones.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "for",
+    "of",
+    "by"
+   ],
+   "ja": "学校がスマートフォンを認めるべきかどうかについて、白熱した議論があった。"
+  }
+ },
+ "as ~ as any A": {
+  "ja": "どの〜にも劣らず",
+  "note": "any の後は単数名詞",
+  "ex": {
+   "en": "Ken is as kind as ( ) student in our class.",
+   "ans": "any",
+   "ch": [
+    "any",
+    "every",
+    "all",
+    "some"
+   ],
+   "ja": "ケンはクラスのどの生徒にも劣らず親切だ。"
+  }
+ },
+ "at a glance": {
+  "ja": "一目で",
+  "note": "at first glance「一見すると」",
+  "ex": {
+   "en": "The chart shows at a ( ) how much energy each family uses.",
+   "ans": "glance",
+   "ch": [
+    "glance",
+    "look",
+    "sight",
+    "view"
+   ],
+   "ja": "その図を見れば、各家庭がどれだけエネルギーを使っているか一目でわかる。"
+  }
+ },
+ "at a loss": {
+  "ja": "途方に暮れて",
+  "note": "at a loss for words「言葉に詰まって」",
+  "ex": {
+   "en": "Without a map or a phone, the hikers were completely at a ( ) in the forest.",
+   "ans": "loss",
+   "ch": [
+    "loss",
+    "lack",
+    "gap",
+    "miss"
+   ],
+   "ja": "地図も電話もなく、ハイカーたちは森の中ですっかり途方に暮れていた。"
+  }
+ },
+ "at any cost": {
+  "ja": "どんな犠牲を払っても",
+  "note": "＝at all costs",
+  "ex": {
+   "en": "The mayor is determined to protect the forest at any ( ).",
+   "ans": "cost",
+   "ch": [
+    "cost",
+    "glance",
+    "length",
+    "loss"
+   ],
+   "ja": "市長はどんな犠牲を払っても森を守る決意だ。"
+  }
+ },
+ "at any rate": {
+  "ja": "とにかく",
+  "note": "＝anyway / in any case",
+  "ex": {
+   "en": "I'm not sure if it will rain tomorrow; at any ( ), we should bring umbrellas.",
+   "ans": "rate",
+   "ch": [
+    "rate",
+    "loss",
+    "glance",
+    "hand"
+   ],
+   "ja": "明日雨が降るかわからないが、とにかく傘を持って行くべきだ。"
+  }
+ },
+ "at best": {
+  "ja": "せいぜい",
+  "note": "反意は at worst「最悪でも」",
+  "ex": {
+   "en": "The rescue team said there was enough food for two days at ( ).",
+   "ans": "best",
+   "ch": [
+    "best",
+    "last",
+    "first",
+    "large"
+   ],
+   "ja": "救助隊は、食料はせいぜい2日分しかないと言った。"
+  }
+ },
+ "at first hand": {
+  "ja": "直接に",
+  "note": "firsthand（副詞）とも",
+  "ex": {
+   "en": "Volunteers learned at first ( ) how serious the flood damage was.",
+   "ans": "hand",
+   "ch": [
+    "hand",
+    "eye",
+    "head",
+    "side"
+   ],
+   "ja": "ボランティアたちは洪水の被害がどれほど深刻かを直接知った。"
+  }
+ },
+ "at hand": {
+  "ja": "手近に",
+  "note": "close at hand とも。「間近に迫って」の意味も",
+  "ex": {
+   "en": "Help is close at ( ): the nearest hospital is only five minutes away.",
+   "ans": "hand",
+   "ch": [
+    "hand",
+    "heart",
+    "odds",
+    "length"
+   ],
+   "ja": "助けはすぐ近くにある。最寄りの病院はわずか5分の距離だ。"
+  }
+ },
+ "at home in A": {
+  "ja": "〜に精通して",
+  "note": "「くつろいで」の意味もある",
+  "ex": {
+   "en": "The new coach is quite at ( ) in the rules of both soccer and rugby.",
+   "ans": "home",
+   "ch": [
+    "home",
+    "hand",
+    "length",
+    "large"
+   ],
+   "ja": "新しいコーチはサッカーとラグビー両方のルールに精通している。"
+  }
+ },
+ "at large": {
+  "ja": "全体としての",
+  "note": "名詞の後に置く。「逃走中で」の意味も",
+  "ex": {
+   "en": "The plan to build a new airport worried the community at ( ).",
+   "ans": "large",
+   "ch": [
+    "large",
+    "whole",
+    "big",
+    "all"
+   ],
+   "ja": "新空港の建設計画は地域社会全体を不安にさせた。"
+  }
+ },
+ "at length": {
+  "ja": "詳細に",
+  "note": "「ついに」の意味もある",
+  "ex": {
+   "en": "The old fisherman talked at ( ) about his adventures at sea.",
+   "ans": "length",
+   "ch": [
+    "length",
+    "depth",
+    "width",
+    "height"
+   ],
+   "ja": "年老いた漁師は海での冒険について詳しく語った。"
+  }
+ },
+ "at one's disposal": {
+  "ja": "〜の自由に使える",
+  "note": "dispose of A「Aを処分する」",
+  "ex": {
+   "en": "During your stay, a car and a driver will be at your ( ).",
+   "ans": "disposal",
+   "ch": [
+    "disposal",
+    "display",
+    "dispute",
+    "distance"
+   ],
+   "ja": "ご滞在中は、車と運転手を自由にお使いいただけます。"
+  }
+ },
+ "at one's wit's end": {
+  "ja": "途方に暮れて",
+  "note": "＝at a loss",
+  "ex": {
+   "en": "After failing to fix the leak three times, the plumber was at his wit's ( ).",
+   "ans": "end",
+   "ch": [
+    "end",
+    "edge",
+    "limit",
+    "point"
+   ],
+   "ja": "3回も水漏れを直せず、配管工は途方に暮れた。"
+  }
+ },
+ "at the cost of A": {
+  "ja": "〜を犠牲にして",
+  "note": "＝at the expense of A",
+  "ex": {
+   "en": "The factory increased its production at the ( ) of clean air in the town.",
+   "ans": "cost",
+   "ch": [
+    "cost",
+    "mercy",
+    "sight",
+    "hands"
+   ],
+   "ja": "その工場は町のきれいな空気を犠牲にして生産を増やした。"
+  }
+ },
+ "at the mercy of A": {
+  "ja": "〜のなすがままに",
+  "ex": {
+   "en": "Without any savings, the family was at the ( ) of a landlord who kept raising the rent.",
+   "ans": "mercy",
+   "ch": [
+    "mercy",
+    "cost",
+    "expense",
+    "risk"
+   ],
+   "ja": "貯金がなかったので、その家族は家賃を上げ続ける家主の言いなりだった。"
+  }
+ },
+ "at the risk of A": {
+  "ja": "〜の危険を冒して",
+  "note": "at the risk of ~ing もよく使う",
+  "ex": {
+   "en": "At the ( ) of sounding rude, I must say your plan won't work.",
+   "ans": "risk",
+   "ch": [
+    "risk",
+    "mercy",
+    "top",
+    "edge"
+   ],
+   "ja": "失礼に聞こえるかもしれないが、君の計画はうまくいかないと言わざるを得ない。"
+  }
+ },
+ "avail oneself of A": {
+  "ja": "〜を利用する",
+  "note": "＝make use of A",
+  "ex": {
+   "en": "Hotel guests can ( ) themselves of the free bicycles to explore the town.",
+   "ans": "avail",
+   "ch": [
+    "avail",
+    "make",
+    "take",
+    "use"
+   ],
+   "ja": "ホテルの宿泊客は無料の自転車を利用して町を散策できる。"
+  }
+ },
+ "be accountable for A": {
+  "ja": "〜に責任がある",
+  "note": "＝be responsible for A",
+  "ex": {
+   "en": "Each team leader is accountable ( ) the safety of the members.",
+   "ans": "for",
+   "ch": [
+    "for",
+    "of",
+    "on",
+    "with"
+   ],
+   "ja": "各班長はメンバーの安全に責任がある。"
+  }
+ },
+ "be apt to do": {
+  "ja": "〜しがちである",
+  "note": "＝be liable to do / tend to do",
+  "ex": {
+   "en": "When he is tired, my father is ( ) to fall asleep on the sofa.",
+   "ans": "apt",
+   "ch": [
+    "apt",
+    "fond",
+    "aware",
+    "capable"
+   ],
+   "ja": "疲れていると、父はソファで寝てしまいがちだ。"
+  }
+ },
+ "be at odds with A": {
+  "ja": "〜と対立している",
+  "note": "odds「不和・相違」",
+  "ex": {
+   "en": "The mayor's new plan is at ( ) with the wishes of local residents.",
+   "ans": "odds",
+   "ch": [
+    "odds",
+    "length",
+    "large",
+    "heart"
+   ],
+   "ja": "市長の新計画は地元住民の希望と対立している。"
+  }
+ },
+ "be bent on A": {
+  "ja": "〜を決心している",
+  "note": "A は名詞・動名詞",
+  "ex": {
+   "en": "The young climber was bent ( ) reaching the summit.",
+   "ans": "on",
+   "ch": [
+    "on",
+    "in",
+    "to",
+    "at"
+   ],
+   "ja": "若い登山家は頂上にたどり着こうと固く決心していた。"
+  }
+ },
+ "be better off": {
+  "ja": "暮らし向きがよい",
+  "note": "反意は be worse off",
+  "ex": {
+   "en": "Thanks to the new factory, many local families are now better ( ) financially.",
+   "ans": "off",
+   "ch": [
+    "off",
+    "out",
+    "up",
+    "on"
+   ],
+   "ja": "新しい工場のおかげで、地元の多くの家庭は今では経済的に暮らし向きがよい。"
+  }
+ },
+ "be bound for A": {
+  "ja": "〜行きである",
+  "note": "be bound to do「きっと〜する」と区別",
+  "ex": {
+   "en": "Most of the passengers on the bus were bound ( ) the stadium for the final match.",
+   "ans": "for",
+   "ch": [
+    "for",
+    "at",
+    "in",
+    "with"
+   ],
+   "ja": "バスの乗客のほとんどは決勝戦を見にスタジアムへ向かっていた。"
+  }
+ },
+ "be concerned with A": {
+  "ja": "〜と関係がある",
+  "note": "be concerned about A は「心配する」",
+  "ex": {
+   "en": "This chapter is concerned ( ) the history of rice farming in Asia.",
+   "ans": "with",
+   "ch": [
+    "with",
+    "at",
+    "on",
+    "to"
+   ],
+   "ja": "この章はアジアの稲作の歴史を扱っている。"
+  }
+ },
+ "be confined to A": {
+  "ja": "〜に限られている",
+  "note": "＝be limited to A",
+  "ex": {
+   "en": "The disease was confined ( ) a small area in the north.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "at",
+    "for",
+    "with"
+   ],
+   "ja": "その病気は北部の狭い地域に限られていた。"
+  }
+ },
+ "be content with A": {
+  "ja": "〜に満足している",
+  "note": "＝be satisfied with A",
+  "ex": {
+   "en": "She is content ( ) her small but cozy apartment.",
+   "ans": "with",
+   "ch": [
+    "with",
+    "of",
+    "for",
+    "at"
+   ],
+   "ja": "彼女は小さいけれど居心地のよいアパートに満足している。"
+  }
+ },
+ "be cut out for A": {
+  "ja": "〜に向いている",
+  "note": "＝be cut out to be A",
+  "ex": {
+   "en": "With her calm voice and patience, my sister is cut ( ) for nursing.",
+   "ans": "out",
+   "ch": [
+    "out",
+    "off",
+    "up",
+    "down"
+   ],
+   "ja": "穏やかな声と忍耐強さを持つ姉は看護の仕事に向いている。"
+  }
+ },
+ "be driving at A": {
+  "ja": "〜を言おうとしている",
+  "note": "通例 what を目的語に進行形で",
+  "ex": {
+   "en": "The politician talked for an hour, but nobody knew what he was ( ) at.",
+   "ans": "driving",
+   "ch": [
+    "driving",
+    "running",
+    "putting",
+    "taking"
+   ],
+   "ja": "その政治家は1時間話したが、何を言おうとしているのか誰もわからなかった。"
+  }
+ },
+ "be dying for A": {
+  "ja": "〜が欲しくてたまらない",
+  "note": "be dying to do「〜したくてたまらない」",
+  "ex": {
+   "en": "The kids have been ( ) for a puppy since they visited their cousin's farm.",
+   "ans": "dying",
+   "ch": [
+    "dying",
+    "living",
+    "killing",
+    "ending"
+   ],
+   "ja": "いとこの農場を訪ねて以来、子どもたちは子犬が欲しくてたまらない。"
+  }
+ },
+ "be ignorant of A": {
+  "ja": "〜を知らない",
+  "note": "名詞は ignorance",
+  "ex": {
+   "en": "Many people are ignorant ( ) the risks of using public Wi-Fi.",
+   "ans": "of",
+   "ch": [
+    "of",
+    "in",
+    "for",
+    "at"
+   ],
+   "ja": "多くの人は公衆Wi-Fiを使う危険を知らない。"
+  }
+ },
+ "be immune to A": {
+  "ja": "〜に免疫がある",
+  "note": "名詞は immunity",
+  "ex": {
+   "en": "Some bacteria have become immune ( ) common antibiotics.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "of",
+    "with",
+    "at"
+   ],
+   "ja": "一部の細菌は一般的な抗生物質に耐性を持つようになった。"
+  }
+ },
+ "be in line with A": {
+  "ja": "〜と一致している",
+  "note": "↔ be out of line with A",
+  "ex": {
+   "en": "The new school rules are in ( ) with the city's guidelines.",
+   "ans": "line",
+   "ch": [
+    "line",
+    "order",
+    "place",
+    "case"
+   ],
+   "ja": "新しい校則は市の指針に沿っている。"
+  }
+ },
+ "be inclined to do": {
+  "ja": "〜したい気がする",
+  "note": "「〜する傾向がある」の意味も",
+  "ex": {
+   "en": "On rainy days, I'm ( ) to stay at home and read.",
+   "ans": "inclined",
+   "ch": [
+    "inclined",
+    "interested",
+    "fond",
+    "aware"
+   ],
+   "ja": "雨の日は、家にいて読書をしたい気になる。"
+  }
+ },
+ "be indebted to A": {
+  "ja": "〜に恩を受けている",
+  "note": "be indebted to A for B の形が多い",
+  "ex": {
+   "en": "The scientist said she was indebted ( ) the teacher who first sparked her interest in insects.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "for",
+    "with",
+    "of"
+   ],
+   "ja": "その科学者は、初めて昆虫への興味をかき立ててくれた先生に恩があると言った。"
+  }
+ },
+ "be keen on A": {
+  "ja": "〜に熱中している",
+  "note": "be keen to do「しきりに〜したがる」",
+  "ex": {
+   "en": "My grandmother is keen ( ) gardening and grows her own vegetables.",
+   "ans": "on",
+   "ch": [
+    "on",
+    "in",
+    "at",
+    "for"
+   ],
+   "ja": "祖母はガーデニングに夢中で、自分で野菜を育てている。"
+  }
+ },
+ "be lacking in A": {
+  "ja": "〜が欠けている",
+  "note": "lack は他動詞（lack A）",
+  "ex": {
+   "en": "The report was lacking ( ) detail, so the teacher asked us to rewrite it.",
+   "ans": "in",
+   "ch": [
+    "in",
+    "of",
+    "at",
+    "for"
+   ],
+   "ja": "報告書は詳しさに欠けていたので、先生は書き直すように言った。"
+  }
+ },
+ "be liable to do": {
+  "ja": "〜しがちである",
+  "note": "be liable for A「〜に法的責任がある」",
+  "ex": {
+   "en": "This old bridge is ( ) to collapse during a strong earthquake.",
+   "ans": "liable",
+   "ch": [
+    "liable",
+    "capable",
+    "aware",
+    "fond"
+   ],
+   "ja": "この古い橋は強い地震で崩れやすい。"
+  }
+ },
+ "be noted for A": {
+  "ja": "〜で有名である",
+  "note": "＝be famous for A",
+  "ex": {
+   "en": "The scientist was noted ( ) her careful research on ocean currents.",
+   "ans": "for",
+   "ch": [
+    "for",
+    "with",
+    "by",
+    "to"
+   ],
+   "ja": "その科学者は海流についての綿密な研究で有名だった。"
+  }
+ },
+ "be obliged to A": {
+  "ja": "〜に感謝している",
+  "note": "be obliged to do「〜せざるを得ない」と区別",
+  "ex": {
+   "en": "The lost hikers were much obliged ( ) the farmer who gave them water and directions.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "with",
+    "for",
+    "of"
+   ],
+   "ja": "道に迷ったハイカーたちは、水と道順を教えてくれた農家の人にとても感謝した。"
+  }
+ },
+ "be of the opinion that ~": {
+  "ja": "〜という意見である",
+  "note": "＝think that ~",
+  "ex": {
+   "en": "Most committee members were of the ( ) that the festival should be held outdoors.",
+   "ans": "opinion",
+   "ch": [
+    "opinion",
+    "idea",
+    "thought",
+    "reason"
+   ],
+   "ja": "委員の大半は祭りを屋外で開くべきだという意見だった。"
+  }
+ },
+ "be on good terms with A": {
+  "ja": "〜と仲がよい",
+  "note": "terms は複数形",
+  "ex": {
+   "en": "Since joining the club, Ken has been on good ( ) with the older members.",
+   "ans": "terms",
+   "ch": [
+    "terms",
+    "words",
+    "ways",
+    "sides"
+   ],
+   "ja": "部に入って以来、ケンは先輩たちと仲がよい。"
+  }
+ },
+ "be on the brink of A": {
+  "ja": "〜の瀬戸際にある",
+  "note": "＝be on the verge of A",
+  "ex": {
+   "en": "Some species of frogs are on the ( ) of extinction.",
+   "ans": "brink",
+   "ch": [
+    "brink",
+    "top",
+    "side",
+    "ground"
+   ],
+   "ja": "一部のカエルの種は絶滅の瀬戸際にある。"
+  }
+ },
+ "be open to A": {
+  "ja": "〜を受けやすい",
+  "note": "「〜を快く受け入れる」の意味も",
+  "ex": {
+   "en": "Our club is open ( ) new ideas from first-year members.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "with",
+    "at",
+    "of"
+   ],
+   "ja": "私たちの部は1年生からの新しいアイデアを快く受け入れる。"
+  }
+ },
+ "be particular about A": {
+  "ja": "〜にこだわる",
+  "note": "＝be fussy about A",
+  "ex": {
+   "en": "The designer is very particular ( ) the color of every button.",
+   "ans": "about",
+   "ch": [
+    "about",
+    "for",
+    "at",
+    "in"
+   ],
+   "ja": "そのデザイナーはボタン一つ一つの色にまでとてもこだわる。"
+  }
+ },
+ "be peculiar to A": {
+  "ja": "〜に特有である",
+  "note": "＝be unique to A",
+  "ex": {
+   "en": "This sweet smell is peculiar ( ) a kind of tropical flower.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "with",
+    "for",
+    "of"
+   ],
+   "ja": "この甘い香りはある種の熱帯の花に特有のものだ。"
+  }
+ },
+ "be preoccupied with A": {
+  "ja": "〜で頭がいっぱいである",
+  "note": "名詞は preoccupation",
+  "ex": {
+   "en": "He was so preoccupied ( ) his phone that he missed his station.",
+   "ans": "with",
+   "ch": [
+    "with",
+    "at",
+    "on",
+    "to"
+   ],
+   "ja": "彼は携帯電話に夢中で、降りる駅を乗り過ごした。"
+  }
+ },
+ "be reduced to ~ing": {
+  "ja": "〜するまでに追い込まれる",
+  "note": "to は前置詞なので動名詞",
+  "ex": {
+   "en": "After losing his job, the once-famous singer was reduced ( ) performing on street corners.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "for",
+    "at",
+    "on"
+   ],
+   "ja": "職を失い、かつて有名だった歌手は街角で歌うまでに落ちぶれた。"
+  }
+ },
+ "be sick and tired of A": {
+  "ja": "〜にうんざりしている",
+  "note": "＝be fed up with A",
+  "ex": {
+   "en": "I'm sick and ( ) of hearing the same excuses.",
+   "ans": "tired",
+   "ch": [
+    "tired",
+    "sleepy",
+    "busy",
+    "worried"
+   ],
+   "ja": "同じ言い訳を聞くのはもううんざりだ。"
+  }
+ },
+ "be susceptible to A": {
+  "ja": "〜の影響を受けやすい",
+  "note": "＝be vulnerable to A",
+  "ex": {
+   "en": "Young children are more susceptible ( ) colds in winter.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "of",
+    "for",
+    "with"
+   ],
+   "ja": "幼い子どもは冬に風邪をひきやすい。"
+  }
+ },
+ "be swamped with A": {
+  "ja": "〜に忙殺されている",
+  "note": "swamp「沼地；水浸しにする」",
+  "ex": {
+   "en": "Before the holidays, the post office is ( ) with packages.",
+   "ans": "swamped",
+   "ch": [
+    "swamped",
+    "lacking",
+    "absent",
+    "ashamed"
+   ],
+   "ja": "休暇の前、郵便局は小包の山で大忙しだ。"
+  }
+ },
+ "be through with A": {
+  "ja": "〜を終えている",
+  "note": "「〜と縁を切る」の意味も",
+  "ex": {
+   "en": "Are you through ( ) the newspaper? I'd like to read it.",
+   "ans": "with",
+   "ch": [
+    "with",
+    "at",
+    "on",
+    "in"
+   ],
+   "ja": "新聞は読み終わった？私も読みたいんだけど。"
+  }
+ },
+ "be tied up": {
+  "ja": "手が離せない",
+  "note": "be tied up with A「Aで忙しい」",
+  "ex": {
+   "en": "I'm sorry, but I'm tied ( ) with meetings all afternoon.",
+   "ans": "up",
+   "ch": [
+    "up",
+    "on",
+    "off",
+    "out"
+   ],
+   "ja": "申し訳ないが、午後はずっと会議で手が離せない。"
+  }
+ },
+ "be to blame": {
+  "ja": "責任がある",
+  "note": "be to blame for A「Aの責任がある」",
+  "ex": {
+   "en": "Nobody knows who is to ( ) for the accident.",
+   "ans": "blame",
+   "ch": [
+    "blame",
+    "fault",
+    "guilt",
+    "charge"
+   ],
+   "ja": "その事故の責任が誰にあるのか、誰もわからない。"
+  }
+ },
+ "be true of A": {
+  "ja": "〜に当てはまる",
+  "note": "be true to A「〜に忠実だ」と区別",
+  "ex": {
+   "en": "What the coach said about teamwork is also true ( ) life in general.",
+   "ans": "of",
+   "ch": [
+    "of",
+    "in",
+    "at",
+    "on"
+   ],
+   "ja": "コーチがチームワークについて言ったことは、人生全般にも当てはまる。"
+  }
+ },
+ "be wary of A": {
+  "ja": "〜を警戒している",
+  "note": "＝be cautious of A",
+  "ex": {
+   "en": "Be wary ( ) emails asking for your personal information.",
+   "ans": "of",
+   "ch": [
+    "of",
+    "with",
+    "at",
+    "in"
+   ],
+   "ja": "個人情報を求めるメールには用心しなさい。"
+  }
+ },
+ "be weary of A": {
+  "ja": "〜に飽きている",
+  "note": "wary（警戒）と混同注意",
+  "ex": {
+   "en": "The citizens are weary ( ) the long debate over the new stadium.",
+   "ans": "of",
+   "ch": [
+    "of",
+    "at",
+    "to",
+    "in"
+   ],
+   "ja": "市民は新スタジアムをめぐる長い議論にうんざりしている。"
+  }
+ },
+ "be welcome to A": {
+  "ja": "〜を自由に使ってよい",
+  "note": "be welcome to do「自由に〜してよい」",
+  "ex": {
+   "en": "Visitors are welcome ( ) take photos inside the museum, but without flash.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "for",
+    "with",
+    "at"
+   ],
+   "ja": "来館者は館内で自由に写真を撮ってよいが、フラッシュは禁止だ。"
+  }
+ },
+ "be yet to do": {
+  "ja": "まだ〜していない",
+  "note": "＝have yet to do",
+  "ex": {
+   "en": "The cause of the fire is ( ) to be discovered.",
+   "ans": "yet",
+   "ch": [
+    "yet",
+    "already",
+    "ever",
+    "just"
+   ],
+   "ja": "火事の原因はまだわかっていない。"
+  }
+ },
+ "bear fruit": {
+  "ja": "実を結ぶ",
+  "note": "比喩的に「成果を上げる」",
+  "ex": {
+   "en": "After years of hard work, her research finally began to bear ( ).",
+   "ans": "fruit",
+   "ch": [
+    "fruit",
+    "seed",
+    "flower",
+    "root"
+   ],
+   "ja": "長年の努力の末、彼女の研究はついに実を結び始めた。"
+  }
+ },
+ "behind the scenes": {
+  "ja": "舞台裏で",
+  "ex": {
+   "en": "Many volunteers worked behind the ( ) to make the concert a success.",
+   "ans": "scenes",
+   "ch": [
+    "scenes",
+    "sights",
+    "views",
+    "shows"
+   ],
+   "ja": "多くのボランティアがコンサートを成功させるために裏方で働いた。"
+  }
+ },
+ "beside oneself with A": {
+  "ja": "〜で我を忘れて",
+  "note": "with の後は joy, anger など感情",
+  "ex": {
+   "en": "The man was ( ) himself with anger when he found his car damaged.",
+   "ans": "beside",
+   "ch": [
+    "beside",
+    "besides",
+    "beyond",
+    "below"
+   ],
+   "ja": "車が傷つけられているのを見つけ、男は怒りで我を忘れた。"
+  }
+ },
+ "beside the point": {
+  "ja": "的外れの",
+  "note": "＝irrelevant",
+  "ex": {
+   "en": "Whether the plan is cheap is beside the ( ); it simply isn't safe.",
+   "ans": "point",
+   "ch": [
+    "point",
+    "matter",
+    "end",
+    "line"
+   ],
+   "ja": "その計画が安いかどうかは的外れだ。そもそも安全ではない。"
+  }
+ },
+ "break the ice": {
+  "ja": "緊張をほぐす",
+  "note": "icebreaker「場を和ませるもの」",
+  "ex": {
+   "en": "The teacher told a funny story to break the ( ) on the first day of class.",
+   "ans": "ice",
+   "ch": [
+    "ice",
+    "snow",
+    "glass",
+    "water"
+   ],
+   "ja": "先生は授業初日の緊張をほぐすため、面白い話をした。"
+  }
+ },
+ "bring oneself to do": {
+  "ja": "〜する気になる",
+  "note": "通例 cannot と共に否定文で",
+  "ex": {
+   "en": "I couldn't ( ) myself to throw away my old letters.",
+   "ans": "bring",
+   "ch": [
+    "bring",
+    "take",
+    "make",
+    "keep"
+   ],
+   "ja": "古い手紙をどうしても捨てる気になれなかった。"
+  }
+ },
+ "but for A": {
+  "ja": "〜がなければ",
+  "note": "＝without A",
+  "ex": {
+   "en": "But ( ) the seat belt, the driver would have been seriously injured.",
+   "ans": "for",
+   "ch": [
+    "for",
+    "of",
+    "to",
+    "with"
+   ],
+   "ja": "シートベルトがなければ、運転手は重傷を負っていただろう。"
+  }
+ },
+ "by and large": {
+  "ja": "概して",
+  "note": "＝on the whole / generally",
+  "ex": {
+   "en": "By and ( ), the students enjoyed the field trip.",
+   "ans": "large",
+   "ch": [
+    "large",
+    "far",
+    "big",
+    "wide"
+   ],
+   "ja": "概して、生徒たちは校外学習を楽しんだ。"
+  }
+ },
+ "by means of A": {
+  "ja": "〜を用いて",
+  "note": "means は単複同形",
+  "ex": {
+   "en": "In the past, messages were sent by ( ) of carrier pigeons.",
+   "ans": "means",
+   "ch": [
+    "means",
+    "use",
+    "hand",
+    "sake"
+   ],
+   "ja": "昔は伝書バトを使ってメッセージが送られた。"
+  }
+ },
+ "by no means": {
+  "ja": "決して〜ない",
+  "note": "＝not at all / in no way",
+  "ex": {
+   "en": "The test results are by no ( ) the only thing that matters.",
+   "ans": "means",
+   "ch": [
+    "means",
+    "case",
+    "time",
+    "chance"
+   ],
+   "ja": "テストの結果は決して唯一大切なものではない。"
+  }
+ },
+ "by way of A": {
+  "ja": "〜経由で",
+  "note": "＝via A",
+  "ex": {
+   "en": "The thief entered the house by ( ) of the back door.",
+   "ans": "way",
+   "ch": [
+    "way",
+    "route",
+    "road",
+    "path"
+   ],
+   "ja": "泥棒は裏口を通って家に入った。"
+  }
+ },
+ "call A names": {
+  "ja": "Aの悪口を言う",
+  "note": "names は複数形",
+  "ex": {
+   "en": "It's wrong to call people ( ) just because they look different.",
+   "ans": "names",
+   "ch": [
+    "names",
+    "words",
+    "voices",
+    "titles"
+   ],
+   "ja": "見た目が違うというだけで人の悪口を言うのは間違っている。"
+  }
+ },
+ "call it a day": {
+  "ja": "（その日の仕事を）切り上げる",
+  "note": "夜なら call it a night",
+  "ex": {
+   "en": "The coach decided to call it a ( ) when the players started looking exhausted.",
+   "ans": "day",
+   "ch": [
+    "day",
+    "time",
+    "rest",
+    "stop"
+   ],
+   "ja": "選手たちが疲れ切った様子を見せ始めたので、コーチは練習を切り上げることにした。"
+  }
+ },
+ "cannot be too ~": {
+  "ja": "いくら〜してもしすぎることはない",
+  "note": "cannot ... enough も同意",
+  "ex": {
+   "en": "We cannot thank the volunteers ( ) much for their hard work.",
+   "ans": "too",
+   "ch": [
+    "too",
+    "very",
+    "so",
+    "such"
+   ],
+   "ja": "ボランティアの方々の尽力には、いくら感謝してもしすぎることはない。"
+  }
+ },
+ "catch sight of A": {
+  "ja": "〜を見つける",
+  "note": "↔ lose sight of A",
+  "ex": {
+   "en": "I caught ( ) of a deer running across the field.",
+   "ans": "sight",
+   "ch": [
+    "sight",
+    "look",
+    "glance",
+    "view"
+   ],
+   "ja": "シカが野原を走って横切るのが目に入った。"
+  }
+ },
+ "come into force": {
+  "ja": "施行される",
+  "note": "＝come into effect",
+  "ex": {
+   "en": "Since the ban on plastic shopping bags came into ( ), people have brought their own bags.",
+   "ans": "force",
+   "ch": [
+    "force",
+    "sight",
+    "contact",
+    "view"
+   ],
+   "ja": "レジ袋の禁止が施行されて以来、人々はマイバッグを持参している。"
+  }
+ },
+ "contrary to A": {
+  "ja": "〜に反して",
+  "note": "on the contrary「それどころか」と区別",
+  "ex": {
+   "en": "Contrary ( ) expectations, the small team won the championship.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "of",
+    "with",
+    "from"
+   ],
+   "ja": "予想に反して、その小さなチームが優勝した。"
+  }
+ },
+ "cut corners": {
+  "ja": "手を抜く",
+  "ex": {
+   "en": "The builders cut ( ) to save money, and now the roof leaks.",
+   "ans": "corners",
+   "ch": [
+    "corners",
+    "edges",
+    "sides",
+    "lines"
+   ],
+   "ja": "建設業者が費用を浮かせるため手を抜いたので、今は屋根が雨漏りする。"
+  }
+ },
+ "far from ~ing": {
+  "ja": "〜どころではない",
+  "note": "＝anything but",
+  "ex": {
+   "en": "Far ( ) being lazy, he works harder than anyone in the office.",
+   "ans": "from",
+   "ch": [
+    "from",
+    "off",
+    "away",
+    "out"
+   ],
+   "ja": "怠け者どころか、彼は職場の誰よりも熱心に働く。"
+  }
+ },
+ "for fear of ~ing": {
+  "ja": "〜するのを恐れて",
+  "note": "＝so as not to do",
+  "ex": {
+   "en": "She whispered for ( ) of waking the baby.",
+   "ans": "fear",
+   "ch": [
+    "fear",
+    "worry",
+    "lack",
+    "risk"
+   ],
+   "ja": "彼女は赤ちゃんを起こさないように小声で話した。"
+  }
+ },
+ "for fear that ~": {
+  "ja": "〜しないように",
+  "note": "節内に should / might を使うことが多い",
+  "ex": {
+   "en": "The farmers covered the young plants for ( ) that frost might damage them.",
+   "ans": "fear",
+   "ch": [
+    "fear",
+    "worry",
+    "reason",
+    "case"
+   ],
+   "ja": "農家は霜で傷まないように若い苗を覆った。"
+  }
+ },
+ "for the sake of A": {
+  "ja": "〜のために",
+  "note": "for A's sake とも言う",
+  "ex": {
+   "en": "The town closed the main street to cars for the ( ) of pedestrian safety.",
+   "ans": "sake",
+   "ch": [
+    "sake",
+    "cost",
+    "risk",
+    "way"
+   ],
+   "ja": "町は歩行者の安全のために大通りを車両通行止めにした。"
+  }
+ },
+ "get cold feet": {
+  "ja": "おじけづく",
+  "ex": {
+   "en": "He planned to ask her out, but he got cold ( ) at the last minute.",
+   "ans": "feet",
+   "ch": [
+    "feet",
+    "hands",
+    "legs",
+    "shoulders"
+   ],
+   "ja": "彼は彼女をデートに誘うつもりだったが、土壇場でおじけづいた。"
+  }
+ },
+ "get on one's nerves": {
+  "ja": "〜をいらいらさせる",
+  "note": "＝irritate / annoy",
+  "ex": {
+   "en": "The constant noise from the construction site is getting on my ( ).",
+   "ans": "nerves",
+   "ch": [
+    "nerves",
+    "heart",
+    "head",
+    "mind"
+   ],
+   "ja": "工事現場からの絶え間ない騒音にいらいらする。"
+  }
+ },
+ "get the better of A": {
+  "ja": "〜に勝つ",
+  "note": "感情が主語なら「〜を負かす・抑えきれない」",
+  "ex": {
+   "en": "Her curiosity got the ( ) of her, and she opened the box.",
+   "ans": "better",
+   "ch": [
+    "better",
+    "more",
+    "most",
+    "less"
+   ],
+   "ja": "好奇心に勝てず、彼女は箱を開けてしまった。"
+  }
+ },
+ "give way to A": {
+  "ja": "〜に屈する",
+  "note": "「〜に取って代わられる」の意味も",
+  "ex": {
+   "en": "The old wooden bridge finally gave ( ) to the weight of the truck.",
+   "ans": "way",
+   "ch": [
+    "way",
+    "out",
+    "off",
+    "back"
+   ],
+   "ja": "古い木の橋はとうとうトラックの重さに耐えきれず崩れた。"
+  }
+ },
+ "go out of one's way to do": {
+  "ja": "わざわざ〜する",
+  "ex": {
+   "en": "The hotel staff went out of their ( ) to make us feel welcome.",
+   "ans": "way",
+   "ch": [
+    "way",
+    "place",
+    "road",
+    "path"
+   ],
+   "ja": "ホテルの従業員はわざわざ私たちを温かく迎えてくれた。"
+  }
+ },
+ "go to great lengths to do": {
+  "ja": "大変な努力をして〜する",
+  "note": "＝go to any length(s) to do",
+  "ex": {
+   "en": "The museum went to great ( ) to protect the ancient paintings.",
+   "ans": "lengths",
+   "ch": [
+    "lengths",
+    "heights",
+    "depths",
+    "widths"
+   ],
+   "ja": "その美術館は古代の絵画を守るために大変な努力をした。"
+  }
+ },
+ "had hardly ~ when ...": {
+  "ja": "〜するとすぐに…した",
+  "note": "＝no sooner ~ than ...",
+  "ex": {
+   "en": "We had hardly sat down ( ) the lights went out.",
+   "ans": "when",
+   "ch": [
+    "when",
+    "than",
+    "then",
+    "that"
+   ],
+   "ja": "私たちが座るとすぐに明かりが消えた。"
+  }
+ },
+ "have a say in A": {
+  "ja": "〜に発言権がある",
+  "note": "say は名詞「発言権」",
+  "ex": {
+   "en": "Students should have a ( ) in how the school festival is run.",
+   "ans": "say",
+   "ch": [
+    "say",
+    "talk",
+    "speak",
+    "tell"
+   ],
+   "ja": "生徒は文化祭の運営に発言権を持つべきだ。"
+  }
+ },
+ "have no bearing on A": {
+  "ja": "〜と関係がない",
+  "note": "bearing「関係・影響」",
+  "ex": {
+   "en": "His age has no ( ) on his ability to do the job.",
+   "ans": "bearing",
+   "ch": [
+    "bearing",
+    "relation",
+    "account",
+    "reference"
+   ],
+   "ja": "彼の年齢はその仕事をこなす能力とは関係がない。"
+  }
+ },
+ "have second thoughts": {
+  "ja": "考え直す",
+  "note": "have second thoughts about A",
+  "ex": {
+   "en": "I'm having second ( ) about joining the drama club.",
+   "ans": "thoughts",
+   "ch": [
+    "thoughts",
+    "minds",
+    "ideas",
+    "opinions"
+   ],
+   "ja": "演劇部に入ることを考え直している。"
+  }
+ },
+ "If it were not for A": {
+  "ja": "もし〜がなければ",
+  "note": "過去なら If it had not been for A",
+  "ex": {
+   "en": "If it were not ( ) the sun, no living thing could survive on Earth.",
+   "ans": "for",
+   "ch": [
+    "for",
+    "to",
+    "with",
+    "from"
+   ],
+   "ja": "もし太陽がなければ、地球上の生物は生きられないだろう。"
+  }
+ },
+ "ill at ease": {
+  "ja": "落ち着かない",
+  "note": "↔ at ease「くつろいで」",
+  "ex": {
+   "en": "She felt ill at ( ) among the guests in formal dress.",
+   "ans": "ease",
+   "ch": [
+    "ease",
+    "rest",
+    "peace",
+    "home"
+   ],
+   "ja": "彼女は正装した客の中で落ち着かなかった。"
+  }
+ },
+ "in a nutshell": {
+  "ja": "要するに",
+  "note": "＝in short / in brief",
+  "ex": {
+   "en": "In a ( ), the movie is about a boy who learns to trust others.",
+   "ans": "nutshell",
+   "ch": [
+    "nutshell",
+    "eggshell",
+    "seashell",
+    "bombshell"
+   ],
+   "ja": "要するに、その映画は人を信じることを学ぶ少年の物語だ。"
+  }
+ },
+ "in bulk": {
+  "ja": "大量に",
+  "note": "bulk「大きさ・大部分」",
+  "ex": {
+   "en": "Restaurants usually buy rice and oil in ( ) to save money.",
+   "ans": "bulk",
+   "ch": [
+    "bulk",
+    "sum",
+    "heap",
+    "pile"
+   ],
+   "ja": "レストランはふつう費用を抑えるために米や油を大量に買う。"
+  }
+ },
+ "in due course": {
+  "ja": "やがて",
+  "note": "＝in due time",
+  "ex": {
+   "en": "If you keep watering the seeds, flowers will appear in due ( ).",
+   "ans": "course",
+   "ch": [
+    "course",
+    "way",
+    "line",
+    "path"
+   ],
+   "ja": "種に水をやり続ければ、やがて花が咲くだろう。"
+  }
+ },
+ "in no time": {
+  "ja": "すぐに",
+  "note": "＝very soon",
+  "ex": {
+   "en": "With everyone's help, the classroom was cleaned in no ( ).",
+   "ans": "time",
+   "ch": [
+    "time",
+    "way",
+    "case",
+    "while"
+   ],
+   "ja": "みんなが手伝ったので、教室はあっという間に片づいた。"
+  }
+ },
+ "in private": {
+  "ja": "内密に",
+  "note": "↔ in public",
+  "ex": {
+   "en": "The two leaders met in ( ) before the official press conference.",
+   "ans": "private",
+   "ch": [
+    "private",
+    "privately",
+    "privilege",
+    "priority"
+   ],
+   "ja": "両首脳は公式記者会見の前に非公開で会談した。"
+  }
+ },
+ "in pursuit of A": {
+  "ja": "〜を追い求めて",
+  "note": "動詞は pursue",
+  "ex": {
+   "en": "Many young people move to big cities in ( ) of better jobs.",
+   "ans": "pursuit",
+   "ch": [
+    "pursuit",
+    "spite",
+    "charge",
+    "terms"
+   ],
+   "ja": "多くの若者がよりよい仕事を求めて大都市へ移る。"
+  }
+ },
+ "in retrospect": {
+  "ja": "振り返ると",
+  "note": "＝looking back",
+  "ex": {
+   "en": "In ( ), choosing that university was the best decision I ever made.",
+   "ans": "retrospect",
+   "ch": [
+    "retrospect",
+    "prospect",
+    "respect",
+    "aspect"
+   ],
+   "ja": "振り返ってみると、あの大学を選んだのは人生最良の決断だった。"
+  }
+ },
+ "in spite of oneself": {
+  "ja": "思わず",
+  "ex": {
+   "en": "The joke was silly, but I laughed in ( ) of myself.",
+   "ans": "spite",
+   "ch": [
+    "spite",
+    "case",
+    "place",
+    "front"
+   ],
+   "ja": "くだらない冗談だったが、思わず笑ってしまった。"
+  }
+ },
+ "in that ~": {
+  "ja": "〜という点で",
+  "note": "that 節を導く。in which と区別",
+  "ex": {
+   "en": "This method is useful in ( ) it saves both time and money.",
+   "ans": "that",
+   "ch": [
+    "that",
+    "which",
+    "what",
+    "so"
+   ],
+   "ja": "この方法は時間とお金の両方を節約できるという点で役に立つ。"
+  }
+ },
+ "in the face of A": {
+  "ja": "〜に直面して",
+  "note": "「〜にもかかわらず」の意味も",
+  "ex": {
+   "en": "The villagers stayed calm in the ( ) of the approaching typhoon.",
+   "ans": "face",
+   "ch": [
+    "face",
+    "eyes",
+    "head",
+    "heart"
+   ],
+   "ja": "村人たちは迫りくる台風に直面しても冷静だった。"
+  }
+ },
+ "in the wake of A": {
+  "ja": "〜の後に・結果として",
+  "note": "wake「航跡」",
+  "ex": {
+   "en": "In the ( ) of the earthquake, many people donated food and blankets.",
+   "ans": "wake",
+   "ch": [
+    "wake",
+    "sleep",
+    "rest",
+    "rise"
+   ],
+   "ja": "地震の後、多くの人が食料や毛布を寄付した。"
+  }
+ },
+ "in turn": {
+  "ja": "順番に",
+  "note": "「今度は・その結果」の意味も",
+  "ex": {
+   "en": "The new students introduced themselves in ( ).",
+   "ans": "turn",
+   "ch": [
+    "turn",
+    "twist",
+    "round",
+    "cycle"
+   ],
+   "ja": "新入生たちは順番に自己紹介した。"
+  }
+ },
+ "in vain": {
+  "ja": "むだに",
+  "note": "＝without success",
+  "ex": {
+   "en": "The firefighters tried in ( ) to save the old house.",
+   "ans": "vain",
+   "ch": [
+    "vain",
+    "waste",
+    "use",
+    "loss"
+   ],
+   "ja": "消防士たちはその古い家を救おうとしたがむだだった。"
+  }
+ },
+ "in view of A": {
+  "ja": "〜を考慮して",
+  "note": "＝considering A",
+  "ex": {
+   "en": "The judge gave him a lighter sentence in ( ) of his young age.",
+   "ans": "view",
+   "ch": [
+    "view",
+    "sight",
+    "terms",
+    "place"
+   ],
+   "ja": "裁判官は彼の若さを考慮して刑を軽くした。"
+  }
+ },
+ "irrespective of A": {
+  "ja": "〜に関係なく",
+  "note": "＝regardless of A",
+  "ex": {
+   "en": "The museum charges the same entrance fee, irrespective ( ) the day of the week.",
+   "ans": "of",
+   "ch": [
+    "of",
+    "to",
+    "with",
+    "for"
+   ],
+   "ja": "その博物館は曜日に関係なく同じ入館料を取る。"
+  }
+ },
+ "It does not follow that ~": {
+  "ja": "〜ということにはならない",
+  "note": "follow「（結論として）導かれる」",
+  "ex": {
+   "en": "From the fact that he was absent once, it does not ( ) that he is a lazy student.",
+   "ans": "follow",
+   "ch": [
+    "follow",
+    "lead",
+    "come",
+    "turn"
+   ],
+   "ja": "一度欠席したからといって、彼が怠惰な生徒だということにはならない。"
+  }
+ },
+ "It goes without saying that ~": {
+  "ja": "〜は言うまでもない",
+  "note": "＝Needless to say, ~",
+  "ex": {
+   "en": "It goes without ( ) that safety comes first in the lab.",
+   "ans": "saying",
+   "ch": [
+    "saying",
+    "speaking",
+    "telling",
+    "talking"
+   ],
+   "ja": "実験室では安全が第一なのは言うまでもない。"
+  }
+ },
+ "It is high time that ~": {
+  "ja": "もう〜してもよい頃だ",
+  "note": "that 節内は仮定法過去",
+  "ex": {
+   "en": "It is high ( ) you started preparing for the entrance exam.",
+   "ans": "time",
+   "ch": [
+    "time",
+    "day",
+    "moment",
+    "season"
+   ],
+   "ja": "もう入試の準備を始めてもいい頃だ。"
+  }
+ },
+ "It is not too much to say that ~": {
+  "ja": "〜と言っても過言ではない",
+  "ex": {
+   "en": "It is not too ( ) to say that smartphones have changed our lives.",
+   "ans": "much",
+   "ch": [
+    "much",
+    "many",
+    "few",
+    "little"
+   ],
+   "ja": "スマートフォンが私たちの生活を変えたと言っても過言ではない。"
+  }
+ },
+ "It is not until A that ~": {
+  "ja": "Aして初めて〜する",
+  "note": "強調構文。not until が文頭なら倒置",
+  "ex": {
+   "en": "It was not ( ) the rainy season ended that the farmers could start planting.",
+   "ans": "until",
+   "ch": [
+    "until",
+    "since",
+    "unless",
+    "while"
+   ],
+   "ja": "梅雨が明けて初めて、農家は植え付けを始めることができた。"
+  }
+ },
+ "It occurs to A that ~": {
+  "ja": "Aに〜という考えが浮かぶ",
+  "note": "＝A hit on the idea that ~",
+  "ex": {
+   "en": "It suddenly ( ) to me that I had left my umbrella on the train.",
+   "ans": "occurred",
+   "ch": [
+    "occurred",
+    "thought",
+    "remembered",
+    "reminded"
+   ],
+   "ja": "電車に傘を置き忘れたことにふと気づいた。"
+  }
+ },
+ "keep A at bay": {
+  "ja": "〜を寄せつけない",
+  "note": "bay「追いつめられた状態」",
+  "ex": {
+   "en": "Washing your hands often helps keep colds at ( ).",
+   "ans": "bay",
+   "ch": [
+    "bay",
+    "sea",
+    "home",
+    "ease"
+   ],
+   "ja": "こまめに手を洗うと風邪を寄せつけない。"
+  }
+ },
+ "keep one's word": {
+  "ja": "約束を守る",
+  "note": "↔ break one's word",
+  "ex": {
+   "en": "He promised to help me move, and he kept his ( ).",
+   "ans": "word",
+   "ch": [
+    "word",
+    "mouth",
+    "voice",
+    "speech"
+   ],
+   "ja": "彼は引っ越しを手伝うと約束し、その約束を守った。"
+  }
+ },
+ "know better than to do": {
+  "ja": "〜するほど愚かではない",
+  "ex": {
+   "en": "My sister knows ( ) than to leave her bike unlocked at the station.",
+   "ans": "better",
+   "ch": [
+    "better",
+    "more",
+    "best",
+    "rather"
+   ],
+   "ja": "姉は駅に自転車を鍵をかけずに置くほど愚かではない。"
+  }
+ },
+ "leave much to be desired": {
+  "ja": "不満な点が多い",
+  "note": "↔ leave nothing to be desired",
+  "ex": {
+   "en": "The hotel's service left much to be ( ).",
+   "ans": "desired",
+   "ch": [
+    "desired",
+    "wanted",
+    "hoped",
+    "wished"
+   ],
+   "ja": "そのホテルのサービスには不満な点が多かった。"
+  }
+ },
+ "lest ~ should ...": {
+  "ja": "〜しないように",
+  "note": "＝for fear that ~。should は省略可",
+  "ex": {
+   "en": "Speak quietly ( ) the baby should wake up.",
+   "ans": "lest",
+   "ch": [
+    "lest",
+    "unless",
+    "though",
+    "since"
+   ],
+   "ja": "赤ちゃんが目を覚まさないように小声で話しなさい。"
+  }
+ },
+ "let alone A": {
+  "ja": "〜は言うまでもなく",
+  "note": "否定文の後で用いる",
+  "ex": {
+   "en": "He can't even boil an egg, let ( ) cook a full dinner.",
+   "ans": "alone",
+   "ch": [
+    "alone",
+    "only",
+    "along",
+    "aside"
+   ],
+   "ja": "彼は卵もゆでられない、ましてや夕食を一から作るなんて無理だ。"
+  }
+ },
+ "let go of A": {
+  "ja": "〜を放す",
+  "note": "＝release A",
+  "ex": {
+   "en": "The little girl let ( ) of the balloon, and it flew up into the sky.",
+   "ans": "go",
+   "ch": [
+    "go",
+    "out",
+    "off",
+    "up"
+   ],
+   "ja": "女の子が風船を放してしまい、風船は空へ飛んでいった。"
+  }
+ },
+ "lose sight of A": {
+  "ja": "〜を見失う",
+  "note": "↔ catch sight of A",
+  "ex": {
+   "en": "The mother lost ( ) of her son in the crowded shopping mall.",
+   "ans": "sight",
+   "ch": [
+    "sight",
+    "view",
+    "face",
+    "heart"
+   ],
+   "ja": "母親は混雑したショッピングモールで息子を見失った。"
+  }
+ },
+ "make a point of ~ing": {
+  "ja": "必ず〜するようにする",
+  "note": "＝make it a rule to do",
+  "ex": {
+   "en": "My father makes a ( ) of reading the newspaper every morning.",
+   "ans": "point",
+   "ch": [
+    "point",
+    "sense",
+    "mark",
+    "line"
+   ],
+   "ja": "父は毎朝必ず新聞を読むようにしている。"
+  }
+ },
+ "make headway": {
+  "ja": "前進する",
+  "note": "＝make progress",
+  "ex": {
+   "en": "The rescue team made little ( ) because of the heavy snow.",
+   "ans": "headway",
+   "ch": [
+    "headway",
+    "highway",
+    "headline",
+    "headache"
+   ],
+   "ja": "大雪のため、救助隊はほとんど前進できなかった。"
+  }
+ },
+ "make light of A": {
+  "ja": "〜を軽視する",
+  "note": "↔ make much of A",
+  "ex": {
+   "en": "You shouldn't make ( ) of a fever that lasts several days.",
+   "ans": "light",
+   "ch": [
+    "light",
+    "dark",
+    "room",
+    "sure"
+   ],
+   "ja": "数日続く熱を軽く見てはいけない。"
+  }
+ },
+ "make no difference to A": {
+  "ja": "Aにとってどうでもよい",
+  "note": "whether 節を真主語にとる形も多い",
+  "ex": {
+   "en": "The color of the car makes no ( ) to me as long as it runs well.",
+   "ans": "difference",
+   "ch": [
+    "difference",
+    "change",
+    "distance",
+    "division"
+   ],
+   "ja": "よく走りさえすれば、車の色は私にはどうでもよい。"
+  }
+ },
+ "make the best of A": {
+  "ja": "（不利な状況）を最大限に生かす",
+  "note": "make the most of A は好条件を生かす",
+  "ex": {
+   "en": "Although it rained all week, the children made the ( ) of their holiday by playing board games.",
+   "ans": "best",
+   "ch": [
+    "best",
+    "better",
+    "good",
+    "well"
+   ],
+   "ja": "一週間ずっと雨だったが、子どもたちはボードゲームをして休暇を精一杯楽しんだ。"
+  }
+ },
+ "may well do": {
+  "ja": "〜するのももっともだ",
+  "note": "「たぶん〜だろう」の意味も",
+  "ex": {
+   "en": "You may ( ) be surprised; this town has changed a lot.",
+   "ans": "well",
+   "ch": [
+    "well",
+    "good",
+    "much",
+    "far"
+   ],
+   "ja": "驚くのも無理はない。この町はずいぶん変わったから。"
+  }
+ },
+ "might as well A as B": {
+  "ja": "BするよりAする方がましだ",
+  "note": "A・Bとも動詞の原形",
+  "ex": {
+   "en": "You might as well stay home ( ) go to the beach in this heavy rain.",
+   "ans": "as",
+   "ch": [
+    "as",
+    "than",
+    "so",
+    "but"
+   ],
+   "ja": "この大雨の中で海に行くくらいなら、家にいたほうがましだ。"
+  }
+ },
+ "might as well do": {
+  "ja": "〜したほうがよい",
+  "note": "may as well do とも",
+  "ex": {
+   "en": "The last bus has gone, so we might as ( ) walk home.",
+   "ans": "well",
+   "ch": [
+    "well",
+    "good",
+    "soon",
+    "long"
+   ],
+   "ja": "最終バスが出てしまったので、歩いて帰ったほうがいい。"
+  }
+ },
+ "more often than not": {
+  "ja": "たいてい",
+  "note": "＝usually",
+  "ex": {
+   "en": "More often than ( ), the trains here arrive on time.",
+   "ans": "not",
+   "ch": [
+    "not",
+    "ever",
+    "never",
+    "usual"
+   ],
+   "ja": "ここの電車はたいてい時間通りに来る。"
+  }
+ },
+ "more or less": {
+  "ja": "多かれ少なかれ",
+  "note": "「ほぼ」の意味も",
+  "ex": {
+   "en": "After three hours of cleaning, the classroom is more or ( ) finished.",
+   "ans": "less",
+   "ch": [
+    "less",
+    "fewer",
+    "little",
+    "least"
+   ],
+   "ja": "3時間掃除して、教室はほぼきれいになった。"
+  }
+ },
+ "never ... without ~ing": {
+  "ja": "…すれば必ず〜する",
+  "note": "二重否定",
+  "ex": {
+   "en": "My aunt never visits us ( ) bringing some homemade cake.",
+   "ans": "without",
+   "ch": [
+    "without",
+    "with",
+    "unless",
+    "except"
+   ],
+   "ja": "おばはうちに来るときは必ず手作りケーキを持ってくる。"
+  }
+ },
+ "no less than A": {
+  "ja": "Aも（多くの）",
+  "note": "＝as many/much as A",
+  "ex": {
+   "en": "No ( ) than 5,000 people gathered in the park for the concert.",
+   "ans": "less",
+   "ch": [
+    "less",
+    "little",
+    "lower",
+    "least"
+   ],
+   "ja": "5000人もの人がコンサートのために公園に集まった。"
+  }
+ },
+ "no less ~ than ...": {
+  "ja": "…に劣らず〜",
+  "note": "＝as ~ as ...",
+  "ex": {
+   "en": "For athletes, rest is no ( ) important than practice.",
+   "ans": "less",
+   "ch": [
+    "less",
+    "little",
+    "lower",
+    "fewer"
+   ],
+   "ja": "運動選手にとって、休養は練習に劣らず大切だ。"
+  }
+ },
+ "no more than A": {
+  "ja": "わずかA",
+  "note": "＝only A",
+  "ex": {
+   "en": "There were no more ( ) twenty people at the town meeting.",
+   "ans": "than",
+   "ch": [
+    "than",
+    "as",
+    "that",
+    "then"
+   ],
+   "ja": "町の集会にはわずか20人しかいなかった。"
+  }
+ },
+ "no more ~ than ...": {
+  "ja": "…でないのと同様〜ない",
+  "note": "クジラの公式",
+  "ex": {
+   "en": "Money is no more the key to happiness ( ) fame is.",
+   "ans": "than",
+   "ch": [
+    "than",
+    "as",
+    "that",
+    "then"
+   ],
+   "ja": "名声が幸せの鍵でないのと同様に、お金も幸せの鍵ではない。"
+  }
+ },
+ "no sooner ~ than ...": {
+  "ja": "〜するとすぐに…",
+  "note": "文頭なら倒置 No sooner had S p.p.",
+  "ex": {
+   "en": "No sooner had the game started ( ) it began to rain.",
+   "ans": "than",
+   "ch": [
+    "than",
+    "when",
+    "then",
+    "that"
+   ],
+   "ja": "試合が始まるとすぐに雨が降り出した。"
+  }
+ },
+ "none other than A": {
+  "ja": "ほかならぬA",
+  "ex": {
+   "en": "The guest speaker was none ( ) than a famous astronaut.",
+   "ans": "other",
+   "ch": [
+    "other",
+    "more",
+    "another",
+    "rather"
+   ],
+   "ja": "ゲスト講演者はほかならぬ有名な宇宙飛行士だった。"
+  }
+ },
+ "not in the least": {
+  "ja": "少しも〜ない",
+  "note": "＝not at all",
+  "ex": {
+   "en": "I'm not in the ( ) interested in fashion.",
+   "ans": "least",
+   "ch": [
+    "least",
+    "last",
+    "most",
+    "little"
+   ],
+   "ja": "私はファッションには少しも興味がない。"
+  }
+ },
+ "not so much A as B": {
+  "ja": "AというよりむしろB",
+  "note": "＝B rather than A",
+  "ex": {
+   "en": "He is not so much a teacher ( ) a friend to his students.",
+   "ans": "as",
+   "ch": [
+    "as",
+    "than",
+    "but",
+    "so"
+   ],
+   "ja": "彼は生徒にとって先生というよりむしろ友達だ。"
+  }
+ },
+ "of one's own accord": {
+  "ja": "自発的に",
+  "note": "＝voluntarily",
+  "ex": {
+   "en": "The child apologized to his sister of his own ( ).",
+   "ans": "accord",
+   "ch": [
+    "accord",
+    "account",
+    "record",
+    "chord"
+   ],
+   "ja": "その子は自分から進んで妹に謝った。"
+  }
+ },
+ "on account of A": {
+  "ja": "〜のために",
+  "note": "＝because of A",
+  "ex": {
+   "en": "He could not join the soccer team on ( ) of his weak heart.",
+   "ans": "account",
+   "ch": [
+    "account",
+    "top",
+    "purpose",
+    "condition"
+   ],
+   "ja": "彼は心臓が弱いためサッカー部に入れなかった。"
+  }
+ },
+ "on condition that ~": {
+  "ja": "〜という条件で",
+  "note": "＝provided that ~",
+  "ex": {
+   "en": "You can borrow my notes on ( ) that you return them tomorrow.",
+   "ans": "condition",
+   "ch": [
+    "condition",
+    "reason",
+    "purpose",
+    "ground"
+   ],
+   "ja": "明日返すという条件でノートを貸してあげる。"
+  }
+ },
+ "on earth": {
+  "ja": "（疑問詞の強調）一体全体",
+  "note": "＝in the world",
+  "ex": {
+   "en": "What on ( ) are you doing on the roof?",
+   "ans": "earth",
+   "ch": [
+    "earth",
+    "land",
+    "ground",
+    "sky"
+   ],
+   "ja": "一体全体、屋根の上で何をしているの？"
+  }
+ },
+ "on no account": {
+  "ja": "決して〜ない",
+  "note": "文頭なら倒置",
+  "ex": {
+   "en": "On no ( ) should you share your password with anyone.",
+   "ans": "account",
+   "ch": [
+    "account",
+    "chance",
+    "case",
+    "means"
+   ],
+   "ja": "決してパスワードを誰にも教えてはいけない。"
+  }
+ },
+ "on occasion": {
+  "ja": "ときどき",
+  "note": "＝occasionally",
+  "ex": {
+   "en": "My grandfather still plays tennis on ( ).",
+   "ans": "occasion",
+   "ch": [
+    "occasion",
+    "chance",
+    "event",
+    "moment"
+   ],
+   "ja": "祖父は今でもときどきテニスをする。"
+  }
+ },
+ "on second thought": {
+  "ja": "考え直して",
+  "note": "英では on second thoughts",
+  "ex": {
+   "en": "I'll have coffee. No, on second ( ), I'll have tea.",
+   "ans": "thought",
+   "ch": [
+    "thought",
+    "mind",
+    "idea",
+    "view"
+   ],
+   "ja": "コーヒーにします。いや、やっぱり紅茶にします。"
+  }
+ },
+ "on the grounds that ~": {
+  "ja": "〜という理由で",
+  "note": "grounds は複数形",
+  "ex": {
+   "en": "She refused the offer on the ( ) that the pay was too low.",
+   "ans": "grounds",
+   "ch": [
+    "grounds",
+    "causes",
+    "bases",
+    "terms"
+   ],
+   "ja": "給料が低すぎるという理由で、彼女はその申し出を断った。"
+  }
+ },
+ "on the house": {
+  "ja": "店のおごりで",
+  "ex": {
+   "en": "This cake is on the ( ) because it's your birthday.",
+   "ans": "house",
+   "ch": [
+    "house",
+    "home",
+    "room",
+    "store"
+   ],
+   "ja": "お誕生日なので、このケーキは店からのサービスです。"
+  }
+ },
+ "on the rise": {
+  "ja": "上昇して",
+  "note": "＝on the increase",
+  "ex": {
+   "en": "Food prices have been on the ( ) since last summer.",
+   "ans": "rise",
+   "ch": [
+    "rise",
+    "raise",
+    "lift",
+    "grow"
+   ],
+   "ja": "昨年の夏から食料品の価格が上がり続けている。"
+  }
+ },
+ "on the spot": {
+  "ja": "その場で",
+  "note": "「即座に」の意味も",
+  "ex": {
+   "en": "The police officer gave him a ticket on the ( ).",
+   "ans": "spot",
+   "ch": [
+    "spot",
+    "place",
+    "point",
+    "dot"
+   ],
+   "ja": "警察官はその場で彼に違反切符を切った。"
+  }
+ },
+ "on top of A": {
+  "ja": "〜に加えて",
+  "note": "＝in addition to A",
+  "ex": {
+   "en": "On ( ) of the long hours, the job doesn't pay well.",
+   "ans": "top",
+   "ch": [
+    "top",
+    "behalf",
+    "edge",
+    "side"
+   ],
+   "ja": "長時間労働に加えて、その仕事は給料もよくない。"
+  }
+ },
+ "once and for all": {
+  "ja": "きっぱりと",
+  "note": "＝finally / for good",
+  "ex": {
+   "en": "Let's settle this argument once and for ( ).",
+   "ans": "all",
+   "ch": [
+    "all",
+    "ever",
+    "good",
+    "long"
+   ],
+   "ja": "この議論にきっぱりと決着をつけよう。"
+  }
+ },
+ "out of hand": {
+  "ja": "手に負えない",
+  "note": "＝out of control",
+  "ex": {
+   "en": "The party got out of ( ) when too many people showed up.",
+   "ans": "hand",
+   "ch": [
+    "hand",
+    "mind",
+    "date",
+    "foot"
+   ],
+   "ja": "人が来すぎて、パーティーは手に負えなくなった。"
+  }
+ },
+ "out of place": {
+  "ja": "場違いで",
+  "note": "↔ in place",
+  "ex": {
+   "en": "That modern glass building looks out of ( ) among the old temples.",
+   "ans": "place",
+   "ch": [
+    "place",
+    "hand",
+    "reach",
+    "use"
+   ],
+   "ja": "あの近代的なガラス張りのビルは古い寺の中で場違いに見える。"
+  }
+ },
+ "out of the blue": {
+  "ja": "突然",
+  "note": "＝unexpectedly",
+  "ex": {
+   "en": "Out of the ( ), an old friend called me after ten years.",
+   "ans": "blue",
+   "ch": [
+    "blue",
+    "red",
+    "black",
+    "green"
+   ],
+   "ja": "突然、10年ぶりに旧友から電話がかかってきた。"
+  }
+ },
+ "out of the question": {
+  "ja": "論外で",
+  "note": "out of question「疑いなく」と区別",
+  "ex": {
+   "en": "Going camping in this storm is out of the ( ).",
+   "ans": "question",
+   "ch": [
+    "question",
+    "problem",
+    "matter",
+    "issue"
+   ],
+   "ja": "この嵐の中でキャンプに行くなんて論外だ。"
+  }
+ },
+ "owing to A": {
+  "ja": "〜のために",
+  "note": "＝because of A / due to A",
+  "ex": {
+   "en": "The price of vegetables has gone up owing ( ) the long dry season.",
+   "ans": "to",
+   "ch": [
+    "to",
+    "for",
+    "with",
+    "of"
+   ],
+   "ja": "長い乾季のため野菜の値段が上がった。"
+  }
+ },
+ "play it by ear": {
+  "ja": "臨機応変にやる",
+  "ex": {
+   "en": "We don't have a fixed plan for the trip, so we'll play it by ( ).",
+   "ans": "ear",
+   "ch": [
+    "ear",
+    "eye",
+    "hand",
+    "heart"
+   ],
+   "ja": "旅行の決まった計画はないので、臨機応変にやるつもりだ。"
+  }
+ },
+ "provided that ~": {
+  "ja": "〜という条件で",
+  "note": "providing that ~ とも",
+  "ex": {
+   "en": "You can go to the concert, ( ) that you finish your homework first.",
+   "ans": "provided",
+   "ch": [
+    "provided",
+    "prepared",
+    "offered",
+    "supplied"
+   ],
+   "ja": "先に宿題を終えるなら、コンサートに行ってもいいよ。"
+  }
+ },
+ "put A at ease": {
+  "ja": "〜を安心させる",
+  "note": "＝set A at ease",
+  "ex": {
+   "en": "The guide's clear safety talk put the nervous rafters at ( ) before the river trip.",
+   "ans": "ease",
+   "ch": [
+    "ease",
+    "hand",
+    "length",
+    "large"
+   ],
+   "ja": "ガイドのわかりやすい安全説明が、川下り前の緊張した参加者を安心させた。"
+  }
+ },
+ "put A into practice": {
+  "ja": "〜を実行に移す",
+  "note": "＝carry out A",
+  "ex": {
+   "en": "The students put what they had learned about first aid into ( ) during the drill.",
+   "ans": "practice",
+   "ch": [
+    "practice",
+    "account",
+    "sight",
+    "fear"
+   ],
+   "ja": "生徒たちは訓練中に、応急手当について学んだことを実行に移した。"
+  }
+ },
+ "put an end to A": {
+  "ja": "〜を終わらせる",
+  "note": "＝bring A to an end",
+  "ex": {
+   "en": "The new rule put an ( ) to bullying at the school.",
+   "ans": "end",
+   "ch": [
+    "end",
+    "edge",
+    "aim",
+    "order"
+   ],
+   "ja": "新しい規則がその学校のいじめに終止符を打った。"
+  }
+ },
+ "see eye to eye with A": {
+  "ja": "〜と意見が一致する",
+  "note": "通例否定文で",
+  "ex": {
+   "en": "My brother and I don't always see eye to ( ) on politics.",
+   "ans": "eye",
+   "ch": [
+    "eye",
+    "face",
+    "hand",
+    "ear"
+   ],
+   "ja": "兄と私は政治について必ずしも意見が一致しない。"
+  }
+ },
+ "speak highly of A": {
+  "ja": "〜を褒める",
+  "note": "↔ speak ill of A",
+  "ex": {
+   "en": "All the students speak ( ) of their science teacher.",
+   "ans": "highly",
+   "ch": [
+    "highly",
+    "high",
+    "height",
+    "higher"
+   ],
+   "ja": "生徒は皆、理科の先生を高く評価している。"
+  }
+ },
+ "stand a chance (of ~ing)": {
+  "ja": "（〜する）見込みがある",
+  "ex": {
+   "en": "Without more practice, our team doesn't stand a ( ) of winning.",
+   "ans": "chance",
+   "ch": [
+    "chance",
+    "change",
+    "choice",
+    "charge"
+   ],
+   "ja": "もっと練習しなければ、私たちのチームに勝ち目はない。"
+  }
+ }
+}

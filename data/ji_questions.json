@@ -1,0 +1,4142 @@
+[
+ {
+  "id": "JI-K-001",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 1,
+  "card": "JI-20",
+  "type": "空所補充",
+  "stem": "The ground was wet because it ( ) all night.",
+  "choices": [
+   "has been raining",
+   "rains",
+   "had been raining",
+   "will be raining"
+  ],
+  "answer": "had been raining",
+  "ja": "一晩中雨が降り続いていたので地面がぬれていた。",
+  "why": "ぬれていた（過去）時点まで降り続いたので had been raining。",
+  "wrong": {
+   "has been raining": "was wet と過去の話なので現在完了進行形は合わない。",
+   "rains": "過去の話なので現在形は合わない。",
+   "will be raining": "過去の話なので未来進行形は合わない。"
+  }
+ },
+ {
+  "id": "JI-K-002",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 1,
+  "card": "JI-05",
+  "type": "空所補充",
+  "stem": "Grandpa told me that the first Shinkansen ( ) service in 1964.",
+  "choices": [
+   "started",
+   "is starting",
+   "starts",
+   "has started"
+  ],
+  "answer": "started",
+  "ja": "祖父は、最初の新幹線は1964年に営業を始めたと教えてくれた。",
+  "why": "歴史上の出来事なので過去形 started。",
+  "wrong": {
+   "has started": "in 1964 という過去の年号は現在完了と使えない。",
+   "starts": "過去の出来事なので現在形は合わない。",
+   "is starting": "過去の出来事なので進行形は合わない。"
+  }
+ },
+ {
+  "id": "JI-K-003",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 1,
+  "card": "JI-09",
+  "type": "空所補充",
+  "stem": "We ( ) a big earthquake last night, but nobody was hurt.",
+  "choices": [
+   "have had",
+   "are having",
+   "have",
+   "had"
+  ],
+  "answer": "had",
+  "ja": "昨夜大きな地震があったが、誰もけがをしなかった。",
+  "why": "last night は過去の時点なので過去形 had。",
+  "wrong": {
+   "have had": "last night は現在完了と使えない。",
+   "have": "last night のことなので過去形が必要。",
+   "are having": "過去の出来事なので現在進行形は合わない。"
+  }
+ },
+ {
+  "id": "JI-K-004",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 1,
+  "card": "JI-24",
+  "type": "空所補充",
+  "stem": "Call me at noon. I ( ) my report by then.",
+  "choices": [
+   "had written",
+   "have written",
+   "wrote",
+   "will have written"
+  ],
+  "answer": "will have written",
+  "ja": "正午に電話して。それまでにはレポートを書き終えているから。",
+  "why": "未来の基準時（正午）までに完了しているので未来完了。",
+  "wrong": {
+   "have written": "by then（正午までに）は未来の基準時なので現在完了は合わない。",
+   "had written": "未来の話なので過去完了は合わない。",
+   "wrote": "未来の話なので過去形は合わない。"
+  }
+ },
+ {
+  "id": "JI-K-005",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 1,
+  "card": "JI-15",
+  "type": "空所補充",
+  "stem": "What ( ) you doing at nine o'clock yesterday morning?",
+  "choices": [
+   "were",
+   "are",
+   "have",
+   "did"
+  ],
+  "answer": "were",
+  "ja": "昨日の朝9時に何をしていたの？",
+  "why": "過去の時刻に進行中だった動作をたずねるので were you doing。",
+  "wrong": {
+   "are": "yesterday morning のことなので現在形の be は合わない。",
+   "did": "did のあとは動詞の原形。doing とは合わない。",
+   "have": "have のあとは過去分詞。doing とは合わない。"
+  }
+ },
+ {
+  "id": "JI-K-006",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 1,
+  "card": "JI-06",
+  "type": "空所補充",
+  "stem": "The shop will reopen after the owner ( ) from her vacation.",
+  "choices": [
+   "will return",
+   "returned",
+   "returns",
+   "return"
+  ],
+  "answer": "returns",
+  "ja": "その店は店主が休暇から戻ったら営業を再開する。",
+  "why": "after ～ は時の副詞節。3人称単数の現在形 returns。",
+  "wrong": {
+   "will return": "after 節は時の副詞節なので will を使わない。",
+   "returned": "主節が will reopen なので過去形は合わない。",
+   "return": "主語 the owner は3人称単数なので -s が必要。"
+  }
+ },
+ {
+  "id": "JI-K-007",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 1,
+  "card": "JI-01",
+  "type": "空所補充",
+  "stem": "My grandfather is eighty, but he still ( ) a walk along the river every morning.",
+  "choices": [
+   "take",
+   "takes",
+   "taken",
+   "taking"
+  ],
+  "answer": "takes",
+  "ja": "祖父は80歳だが、今でも毎朝川沿いを散歩する。",
+  "why": "every morning は今の習慣。he は3人称単数なので takes。",
+  "wrong": {
+   "take": "主語 he は3人称単数なので -s が必要。",
+   "taken": "過去分詞だけでは文の動詞にならない。",
+   "taking": "-ing 形だけでは文の動詞にならない。be 動詞が必要。"
+  }
+ },
+ {
+  "id": "JI-K-008",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 1,
+  "card": "JI-11",
+  "type": "空所補充",
+  "stem": "Ms. Mori ( ) a car since she was eighteen.",
+  "choices": [
+   "owns",
+   "has owned",
+   "owned",
+   "is owning"
+  ],
+  "answer": "has owned",
+  "ja": "森さんは18歳のときから車を持っている。",
+  "why": "since ～（～以来）で今までの継続。状態動詞 own は has owned。",
+  "wrong": {
+   "owns": "since ～ があるので今までの継続を表す現在完了が必要。",
+   "owned": "since ～ と過去形は合わない。",
+   "is owning": "own は状態動詞なので進行形にしない。"
+  }
+ },
+ {
+  "id": "JI-K-009",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 1,
+  "card": "JI-04",
+  "type": "空所補充",
+  "stem": "The astronaut explained to the children that light ( ) faster than sound.",
+  "choices": [
+   "had traveled",
+   "travels",
+   "is traveling",
+   "will have traveled"
+  ],
+  "answer": "travels",
+  "ja": "宇宙飛行士は子どもたちに、光は音より速く伝わると説明した。",
+  "why": "科学的事実は主節が過去でも現在形のまま（試験では現在形を選ぶ）。",
+  "wrong": {
+   "had traveled": "いつでも成り立つ科学的事実は過去完了にしない。",
+   "is traveling": "一般的な事実は進行形で表さない。",
+   "will have traveled": "未来完了は未来の基準時までの完了を表す。ここでは合わない。"
+  }
+ },
+ {
+  "id": "JI-K-010",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 1,
+  "card": "JI-18",
+  "type": "空所補充",
+  "stem": "Sara was hungry because she ( ) nothing since breakfast.",
+  "choices": [
+   "has eaten",
+   "will eat",
+   "eats",
+   "had eaten"
+  ],
+  "answer": "had eaten",
+  "ja": "サラは朝食から何も食べていなかったので空腹だった。",
+  "why": "空腹だった（過去）時点まで何も食べていない状態が続いたので had eaten。",
+  "wrong": {
+   "has eaten": "was hungry と過去の話なので現在完了は合わない。",
+   "eats": "過去の話なので現在形は合わない。",
+   "will eat": "過去の話なので未来形は合わない。"
+  }
+ },
+ {
+  "id": "JI-K-011",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 2,
+  "card": "JI-15",
+  "type": "空所補充",
+  "stem": "While my brother ( ) TV, I cleaned the kitchen.",
+  "choices": [
+   "was watching",
+   "has watched",
+   "watches",
+   "is watching"
+  ],
+  "answer": "was watching",
+  "ja": "兄がテレビを見ている間に、私は台所を掃除した。",
+  "why": "while ～（～している間）で、過去に進行中の動作なので was watching。",
+  "wrong": {
+   "is watching": "主節が cleaned と過去なので現在進行形は合わない。",
+   "watches": "過去の話なので現在形は合わない。",
+   "has watched": "過去の一場面なので現在完了は合わない。"
+  }
+ },
+ {
+  "id": "JI-K-012",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 2,
+  "card": "JI-05",
+  "type": "空所補充",
+  "stem": "Did you know that the first modern Olympic Games ( ) held in Athens in 1896?",
+  "choices": [
+   "were",
+   "have been",
+   "will be",
+   "are"
+  ],
+  "answer": "were",
+  "ja": "最初の近代オリンピックが1896年にアテネで開かれたことを知っていた？",
+  "why": "歴史的事実の受け身なので were held。",
+  "wrong": {
+   "are": "1896年の出来事なので現在形は合わない。",
+   "have been": "in 1896 は現在完了と使えない。",
+   "will be": "過去の出来事なので未来形は合わない。"
+  }
+ },
+ {
+  "id": "JI-K-013",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 2,
+  "card": "JI-01",
+  "type": "空所補充",
+  "stem": "Our school ( ) at 8:30, so students usually arrive by 8:20.",
+  "choices": [
+   "started",
+   "is started",
+   "start",
+   "starts"
+  ],
+  "answer": "starts",
+  "ja": "私たちの学校は8時30分に始まるので、生徒はたいてい8時20分までに着く。",
+  "why": "毎日くり返される決まった事柄なので現在形。主語が3人称単数で starts。",
+  "wrong": {
+   "start": "主語 Our school は3人称単数なので -s が必要。",
+   "started": "後半が usually arrive と今の習慣なので過去形は合わない。",
+   "is started": "start は「（授業が）始まる」の意味では受け身にしない。"
+  }
+ },
+ {
+  "id": "JI-K-014",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 2,
+  "card": "JI-11",
+  "type": "空所補充",
+  "stem": "Our dog ( ) with us for twelve years. He is part of the family.",
+  "choices": [
+   "has lived",
+   "live",
+   "lives",
+   "is living"
+  ],
+  "answer": "has lived",
+  "ja": "うちの犬は12年間私たちと暮らしている。家族の一員だ。",
+  "why": "for＋期間で今までの継続を表すので has lived。",
+  "wrong": {
+   "lives": "for twelve years と今までの継続を表すには現在完了が必要。",
+   "is living": "現在進行形は一時的な状態を表し、for twelve years と合わない。",
+   "live": "主語は3人称単数。また継続を表すには現在完了が必要。"
+  }
+ },
+ {
+  "id": "JI-K-015",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 2,
+  "card": "JI-19",
+  "type": "空所補充",
+  "stem": "Ryo showed me the photos he ( ) in Kyoto the week before.",
+  "choices": [
+   "takes",
+   "has taken",
+   "will take",
+   "had taken"
+  ],
+  "answer": "had taken",
+  "ja": "涼はその前の週に京都で撮った写真を見せてくれた。",
+  "why": "見せた（過去）より前に撮ったので大過去 had taken。the week before が手がかり。",
+  "wrong": {
+   "has taken": "showed（過去）より前の出来事なので現在完了は合わない。",
+   "takes": "過去の出来事なので現在形は合わない。",
+   "will take": "見せた時点より前のことなので未来形は合わない。"
+  }
+ },
+ {
+  "id": "JI-K-016",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 2,
+  "card": "JI-06",
+  "type": "空所補充",
+  "stem": "Please turn off the lights before you ( ) the room.",
+  "choices": [
+   "left",
+   "leave",
+   "will leave",
+   "leaves"
+  ],
+  "answer": "leave",
+  "ja": "部屋を出る前に電気を消してください。",
+  "why": "before ～ は時の副詞節なので現在形 leave。",
+  "wrong": {
+   "will leave": "before 節は時の副詞節なので will を使わない。",
+   "left": "これからのことなので過去形は合わない。",
+   "leaves": "主語 you に -s はつかない。"
+  }
+ },
+ {
+  "id": "JI-K-017",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 2,
+  "card": "JI-09",
+  "type": "空所補充",
+  "stem": "Kenta ( ) his grandparents in Okinawa last summer.",
+  "choices": [
+   "visited",
+   "has visited",
+   "visits",
+   "has been visiting"
+  ],
+  "answer": "visited",
+  "ja": "健太は去年の夏、沖縄の祖父母を訪ねた。",
+  "why": "last summer は過去の時点なので過去形 visited。",
+  "wrong": {
+   "has visited": "last summer は現在完了と使えない。",
+   "visits": "去年の夏のことなので現在形は合わない。",
+   "has been visiting": "last summer は現在完了進行形とも使えない。"
+  }
+ },
+ {
+  "id": "JI-K-018",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 2,
+  "card": "JI-21",
+  "type": "空所補充",
+  "stem": "Ms. Ono promised that she ( ) send us the test results the next morning.",
+  "choices": [
+   "is",
+   "will",
+   "has",
+   "would"
+  ],
+  "answer": "would",
+  "ja": "小野さんは翌朝私たちに検査結果を送ると約束した。",
+  "why": "主節が過去なので時制の一致で will → would。the next morning も過去から見た言い方。",
+  "wrong": {
+   "will": "promised と過去で、the next morning（その翌朝）なので will は would にずらす。",
+   "has": "has のあとに原形 send は続かない。",
+   "is": "is のあとに原形 send は続かない。"
+  }
+ },
+ {
+  "id": "JI-K-019",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 2,
+  "card": "JI-24",
+  "type": "空所補充",
+  "stem": "By the time you finish high school, you ( ) about 2,000 English words.",
+  "choices": [
+   "had learned",
+   "have learned",
+   "learn",
+   "will have learned"
+  ],
+  "answer": "will have learned",
+  "ja": "高校を卒業するころには、約2000語の英単語を覚えていることになる。",
+  "why": "未来の基準時までの完了なので will have learned。",
+  "wrong": {
+   "have learned": "by the time ～ finish は未来の基準時なので現在完了は合わない。",
+   "had learned": "未来の話なので過去完了は合わない。",
+   "learn": "「それまでに覚えている」という完了は現在形で表せない。"
+  }
+ },
+ {
+  "id": "JI-K-020",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 2,
+  "card": "JI-04",
+  "type": "空所補充",
+  "stem": "Many people in ancient times did not know that the moon ( ) light from the sun.",
+  "choices": [
+   "had reflected",
+   "is reflected",
+   "will reflect",
+   "reflects"
+  ],
+  "answer": "reflects",
+  "ja": "昔の多くの人は、月が太陽の光を反射していることを知らなかった。",
+  "why": "科学的事実なので主節が過去でも現在形 reflects。",
+  "wrong": {
+   "had reflected": "いつでも成り立つ事実は過去完了にしない。",
+   "is reflected": "主語 the moon が光を反射するので能動。",
+   "will reflect": "未来のことではなく、いつでも成り立つ事実。"
+  }
+ },
+ {
+  "id": "JI-K-021",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 3,
+  "card": "JI-06",
+  "type": "空所補充",
+  "stem": "Unless the bus ( ) soon, we'll be late for the concert.",
+  "choices": [
+   "comes",
+   "came",
+   "come",
+   "will come"
+  ],
+  "answer": "comes",
+  "ja": "バスがすぐに来なければ、コンサートに遅れてしまう。",
+  "why": "unless（～しない限り）は条件の副詞節。現在形 comes。",
+  "wrong": {
+   "will come": "unless 節は条件の副詞節なので will を使わない。",
+   "came": "主節が will なので過去形は合わない。",
+   "come": "主語 the bus は3人称単数なので -s が必要。"
+  }
+ },
+ {
+  "id": "JI-K-022",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 3,
+  "card": "JI-11",
+  "type": "空所補充",
+  "stem": "It ( ) three years since this café opened.",
+  "choices": [
+   "has",
+   "have been",
+   "is being",
+   "has been"
+  ],
+  "answer": "has been",
+  "ja": "このカフェが開店してから3年になる。",
+  "why": "It has been＋期間＋since ～ で「～してから…になる」。",
+  "wrong": {
+   "has": "It has three years では意味をなさない。be 動詞の現在完了が必要。",
+   "have been": "主語 It は3人称単数なので has。",
+   "is being": "be 動詞の進行形は期間の表現に使わない。"
+  }
+ },
+ {
+  "id": "JI-K-023",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 3,
+  "card": "JI-06",
+  "type": "空所補充",
+  "stem": "If you ( ) this medicine, you will feel better soon.",
+  "choices": [
+   "take",
+   "will take",
+   "took",
+   "takes"
+  ],
+  "answer": "take",
+  "ja": "この薬を飲めば、すぐによくなるよ。",
+  "why": "if 節は条件の副詞節なので、未来のことでも現在形 take。",
+  "wrong": {
+   "will take": "条件を表す if 節（副詞節）では未来のことも現在形。",
+   "took": "主節が will feel なので過去形は合わない。",
+   "takes": "主語 you に -s はつかない。"
+  }
+ },
+ {
+  "id": "JI-K-024",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 3,
+  "card": "JI-19",
+  "type": "空所補充",
+  "stem": "The police found the car that someone ( ) from the parking lot two days earlier.",
+  "choices": [
+   "steals",
+   "has stolen",
+   "had stolen",
+   "is stealing"
+  ],
+  "answer": "had stolen",
+  "ja": "警察は、2日前に誰かが駐車場から盗んだ車を見つけた。",
+  "why": "見つけた（過去）より前に盗まれたので had stolen。",
+  "wrong": {
+   "has stolen": "found（過去）より前の出来事なので現在完了は合わない。",
+   "steals": "過去の出来事なので現在形は合わない。",
+   "is stealing": "過去の出来事なので現在進行形は合わない。"
+  }
+ },
+ {
+  "id": "JI-K-025",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 3,
+  "card": "JI-01",
+  "type": "空所補充",
+  "stem": "Emma ( ) not drink coffee; she prefers green tea.",
+  "choices": [
+   "do",
+   "is",
+   "has",
+   "does"
+  ],
+  "answer": "does",
+  "ja": "エマはコーヒーを飲まない。緑茶のほうが好きだ。",
+  "why": "今の習慣の否定文。3人称単数なので does not＋原形。",
+  "wrong": {
+   "do": "主語 Emma は3人称単数なので does を使う。",
+   "is": "is not のあとに動詞の原形は続かない。",
+   "has": "has not のあとには過去分詞が必要。"
+  }
+ },
+ {
+  "id": "JI-K-026",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 3,
+  "card": "JI-10",
+  "type": "空所補充",
+  "stem": "When ( ) you buy that jacket? It looks great.",
+  "choices": [
+   "were",
+   "have",
+   "did",
+   "are"
+  ],
+  "answer": "did",
+  "ja": "そのジャケットはいつ買ったの？とてもすてきだね。",
+  "why": "When ～? は過去の時点をたずねるので did＋原形。",
+  "wrong": {
+   "have": "When の疑問文は現在完了と使えない。また have のあとは過去分詞が必要。",
+   "are": "are のあとに動詞の原形は続かない。",
+   "were": "were のあとに動詞の原形は続かない。"
+  }
+ },
+ {
+  "id": "JI-K-027",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 3,
+  "card": "JI-24",
+  "type": "空所補充",
+  "stem": "By the end of this tour, the band ( ) in forty cities.",
+  "choices": [
+   "performs",
+   "have performed",
+   "had performed",
+   "will have performed"
+  ],
+  "answer": "will have performed",
+  "ja": "このツアーが終わるまでに、そのバンドは40都市で演奏したことになる。",
+  "why": "未来の基準時までの経験・完了なので will have performed。",
+  "wrong": {
+   "have performed": "by the end of this tour は未来の基準時なので現在完了は合わない。",
+   "had performed": "未来の話なので過去完了は合わない。",
+   "performs": "「それまでに～したことになる」という完了は現在形で表せない。"
+  }
+ },
+ {
+  "id": "JI-K-028",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 3,
+  "card": "JI-18",
+  "type": "空所補充",
+  "stem": "When the guests arrived, Mom ( ) the whole house already.",
+  "choices": [
+   "has cleaned",
+   "had cleaned",
+   "will clean",
+   "cleans"
+  ],
+  "answer": "had cleaned",
+  "ja": "客が着いたとき、母はもう家じゅうを掃除し終えていた。",
+  "why": "客が着いた（過去）時点までに完了していたので過去完了 had cleaned。",
+  "wrong": {
+   "has cleaned": "基準は客が着いた過去の時点。現在完了は使えない。",
+   "cleans": "過去の話なので現在形は合わない。",
+   "will clean": "過去の話なので未来形は合わない。"
+  }
+ },
+ {
+  "id": "JI-K-029",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 3,
+  "card": "JI-21",
+  "type": "空所補充",
+  "stem": "Mary told me she ( ) her homework already.",
+  "choices": [
+   "finishes",
+   "had finished",
+   "will finish",
+   "is finishing"
+  ],
+  "answer": "had finished",
+  "ja": "メアリーはもう宿題を終えたと私に言った。",
+  "why": "told（過去）の時点でもう終えていたので、時制の一致で had finished。",
+  "wrong": {
+   "is finishing": "already（もう）と進行形は合わず、told と時制も合わない。",
+   "finishes": "told と過去なので現在形は合わない。",
+   "will finish": "already（もう）は完了を表すので未来形とは合わない。"
+  }
+ },
+ {
+  "id": "JI-K-030",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 3,
+  "card": "JI-04",
+  "type": "空所補充",
+  "stem": "The coach kept reminding us that practice ( ) perfect.",
+  "choices": [
+   "will have made",
+   "had made",
+   "makes",
+   "is making"
+  ],
+  "answer": "makes",
+  "ja": "コーチは「練習が完璧をつくる」と私たちに何度も言い聞かせた。",
+  "why": "ことわざは主節が過去でも現在形のまま。",
+  "wrong": {
+   "had made": "ことわざは過去完了にしない。",
+   "is making": "ことわざは一般的な真理なので進行形にしない。",
+   "will have made": "未来完了はことわざの形に合わない。"
+  }
+ },
+ {
+  "id": "JI-K-031",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 4,
+  "card": "JI-24",
+  "type": "空所補充",
+  "stem": "After tonight's show, the actor ( ) on this stage a thousand times.",
+  "choices": [
+   "had appeared",
+   "appeared",
+   "will have appeared",
+   "has appeared"
+  ],
+  "answer": "will have appeared",
+  "ja": "今夜の公演で、その俳優はこの舞台に1000回立ったことになる。",
+  "why": "未来の時点までの回数なので未来完了 will have appeared。",
+  "wrong": {
+   "has appeared": "今夜の公演のあとという未来の時点が基準なので現在完了は合わない。",
+   "had appeared": "未来の話なので過去完了は合わない。",
+   "appeared": "これからのことなので過去形は合わない。"
+  }
+ },
+ {
+  "id": "JI-K-032",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 4,
+  "card": "JI-08",
+  "type": "空所補充",
+  "stem": "Nobody knows yet whether our team ( ) the game tomorrow.",
+  "choices": [
+   "has won",
+   "will win",
+   "won",
+   "wins"
+  ],
+  "answer": "will win",
+  "ja": "明日の試合にうちのチームが勝つかどうかはまだ誰にも分からない。",
+  "why": "「～かどうか」の名詞節の中では未来のことに will を使う。",
+  "wrong": {
+   "wins": "whether 節は knows の目的語（名詞節）なので、未来のことは will で表す。",
+   "won": "tomorrow のことなので過去形は合わない。",
+   "has won": "tomorrow と現在完了は合わない。"
+  }
+ },
+ {
+  "id": "JI-K-033",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 4,
+  "card": "JI-18",
+  "type": "空所補充",
+  "stem": "Lisa ( ) the novel already, so she told us how it ended.",
+  "choices": [
+   "had read",
+   "has read",
+   "reads",
+   "will read"
+  ],
+  "answer": "had read",
+  "ja": "リサはその小説をもう読んでいたので、結末を教えてくれた。",
+  "why": "教えた（過去）時点までに読み終えていたので had read。",
+  "wrong": {
+   "has read": "told と過去の話なので、今を基準にした現在完了は合わない。",
+   "reads": "過去の話なので現在形は合わない。",
+   "will read": "already（もう）は完了を表すので未来形とは合わない。"
+  }
+ },
+ {
+  "id": "JI-K-034",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 4,
+  "card": "JI-06",
+  "type": "空所補充",
+  "stem": "Please wait here until I ( ) back.",
+  "choices": [
+   "come",
+   "came",
+   "will come",
+   "comes"
+  ],
+  "answer": "come",
+  "ja": "私が戻るまでここで待っていてください。",
+  "why": "until ～ は時の副詞節。未来のことでも現在形 come。",
+  "wrong": {
+   "will come": "until 節は時の副詞節なので will を使わない。",
+   "came": "これからのことなので過去形は合わない。",
+   "comes": "主語は I なので -s はつかない。"
+  }
+ },
+ {
+  "id": "JI-K-035",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 4,
+  "card": "JI-19",
+  "type": "空所補充",
+  "stem": "I suddenly remembered that I ( ) to lock the back door.",
+  "choices": [
+   "am forgetting",
+   "had forgotten",
+   "have forgotten",
+   "forget"
+  ],
+  "answer": "had forgotten",
+  "ja": "裏口の鍵をかけ忘れたことを突然思い出した。",
+  "why": "思い出した（過去）より前に忘れていたので大過去 had forgotten。",
+  "wrong": {
+   "have forgotten": "remembered（過去）より前の出来事なので現在完了は合わない。",
+   "forget": "過去の出来事なので現在形は合わない。",
+   "am forgetting": "過去の出来事なので現在進行形は合わない。"
+  }
+ },
+ {
+  "id": "JI-K-036",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 4,
+  "card": "JI-04",
+  "type": "空所補充",
+  "stem": "My little sister was surprised to learn that ice ( ) on water.",
+  "choices": [
+   "had floated",
+   "has floated",
+   "floats",
+   "is floating"
+  ],
+  "answer": "floats",
+  "ja": "妹は氷が水に浮くと知って驚いた。",
+  "why": "自然の法則なので主節が過去でも現在形 floats。",
+  "wrong": {
+   "had floated": "自然の法則は過去完了にしない。",
+   "is floating": "いつでも成り立つ法則は進行形にしない。",
+   "has floated": "現在完了は法則を表さない。"
+  }
+ },
+ {
+  "id": "JI-K-037",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 4,
+  "card": "JI-10",
+  "type": "空所補充",
+  "stem": "My sister ( ) home just now.",
+  "choices": [
+   "came",
+   "has come",
+   "comes",
+   "have come"
+  ],
+  "answer": "came",
+  "ja": "姉はついさっき帰ってきた。",
+  "why": "just now は過去の時点を表すので過去形 came。",
+  "wrong": {
+   "has come": "just now（ついさっき）は現在完了と使えない。",
+   "comes": "just now は過去のことなので現在形は合わない。",
+   "have come": "just now は現在完了と使えない。主語とも合わない。"
+  }
+ },
+ {
+  "id": "JI-K-038",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 4,
+  "card": "JI-12",
+  "type": "空所補充",
+  "stem": "I ( ) to Hokkaido twice, and I want to go again.",
+  "choices": [
+   "am going",
+   "have gone",
+   "had been",
+   "have been"
+  ],
+  "answer": "have been",
+  "ja": "北海道には2回行ったことがあるが、また行きたい。",
+  "why": "経験（～へ行ったことがある）は have been to。",
+  "wrong": {
+   "have gone": "have gone to は「行ってしまって今ここにいない」の意味。I には合わない。",
+   "am going": "twice（2回）は経験の回数。進行形は合わない。",
+   "had been": "過去の基準時がないので過去完了は使えない。"
+  }
+ },
+ {
+  "id": "JI-K-039",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 4,
+  "card": "JI-02",
+  "type": "空所補充",
+  "stem": "This old bicycle ( ) to my uncle, but he lets me use it.",
+  "choices": [
+   "belong",
+   "is belonged",
+   "belongs",
+   "is belonging"
+  ],
+  "answer": "belongs",
+  "ja": "この古い自転車はおじのものだが、使わせてくれる。",
+  "why": "belong to（～のものだ）は状態動詞なので現在形 belongs。",
+  "wrong": {
+   "is belonging": "belong to は状態動詞なので進行形にしない。",
+   "belong": "主語は3人称単数なので -s が必要。",
+   "is belonged": "belong は受け身にならない。"
+  }
+ },
+ {
+  "id": "JI-K-040",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 4,
+  "card": "JI-23",
+  "type": "空所補充",
+  "stem": "Around midnight tonight, most of the students ( ) soundly in their tents.",
+  "choices": [
+   "were sleeping",
+   "sleep",
+   "will be sleeping",
+   "have slept"
+  ],
+  "answer": "will be sleeping",
+  "ja": "今夜の真夜中ごろには、生徒のほとんどはテントでぐっすり眠っているだろう。",
+  "why": "未来の一時点（今夜の真夜中ごろ）に進行中の動作なので未来進行形。",
+  "wrong": {
+   "were sleeping": "tonight のことなので過去進行形は合わない。",
+   "have slept": "未来の一時点で進行中の動作なので現在完了は合わない。",
+   "sleep": "未来の一時点で進行中の動作を表すには will be -ing が必要。"
+  }
+ },
+ {
+  "id": "JI-K-041",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 5,
+  "card": "JI-23",
+  "type": "空所補充",
+  "stem": "Don't call me between seven and eight tonight. I ( ) my piano lesson then.",
+  "choices": [
+   "took",
+   "have taken",
+   "will be taking",
+   "was taking"
+  ],
+  "answer": "will be taking",
+  "ja": "今夜7時から8時の間は電話しないで。その時はピアノのレッスンを受けているから。",
+  "why": "未来の時間帯（then）に進行中の動作なので will be taking。",
+  "wrong": {
+   "was taking": "tonight のことなので過去進行形は合わない。",
+   "have taken": "未来の時点で進行中の動作なので現在完了は合わない。",
+   "took": "tonight のことなので過去形は合わない。"
+  }
+ },
+ {
+  "id": "JI-K-042",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 5,
+  "card": "JI-08",
+  "type": "空所補充",
+  "stem": "Can you guess how many people ( ) the festival next Sunday?",
+  "choices": [
+   "will attend",
+   "have attended",
+   "attending",
+   "attended"
+  ],
+  "answer": "will attend",
+  "ja": "今度の日曜日の祭りに何人来るか当てられる？",
+  "why": "how many 節は guess の目的語（名詞節）。未来のことは will で表す。",
+  "wrong": {
+   "attending": "-ing 形だけでは節の動詞にならない。",
+   "attended": "next Sunday のことなので過去形は合わない。",
+   "have attended": "next Sunday と現在完了は合わない。"
+  }
+ },
+ {
+  "id": "JI-K-043",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 5,
+  "card": "JI-02",
+  "type": "空所補充",
+  "stem": "Everyone says this puppy ( ) a little bear.",
+  "choices": [
+   "resemble",
+   "is resembled",
+   "is resembling",
+   "resembles"
+  ],
+  "answer": "resembles",
+  "ja": "この子犬は小さな熊に似ているとみんなが言う。",
+  "why": "resemble（似ている）は状態動詞なので単純な現在形。",
+  "wrong": {
+   "is resembling": "resemble は状態動詞なので進行形にしない。",
+   "resemble": "主語 this puppy は3人称単数なので -s が必要。",
+   "is resembled": "resemble は受け身にならない。"
+  }
+ },
+ {
+  "id": "JI-K-044",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 5,
+  "card": "JI-12",
+  "type": "空所補充",
+  "stem": "( ) you ever seen a shooting star?",
+  "choices": [
+   "Have",
+   "Does",
+   "Do",
+   "Are"
+  ],
+  "answer": "Have",
+  "ja": "流れ星を見たことがある？",
+  "why": "ever＋過去分詞 seen なので経験の現在完了 Have you ever seen ～?",
+  "wrong": {
+   "Do": "seen は過去分詞なので do では文にならない。",
+   "Are": "Are you seen では受け身になり意味が通らない。",
+   "Does": "主語 you に does は使わない。"
+  }
+ },
+ {
+  "id": "JI-K-045",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 5,
+  "card": "JI-10",
+  "type": "空所補充",
+  "stem": "When ( ) the accident happen?",
+  "choices": [
+   "had",
+   "is",
+   "did",
+   "has"
+  ],
+  "answer": "did",
+  "ja": "その事故はいつ起きたのですか。",
+  "why": "When ～? は過去の時点をたずねるので did＋原形。",
+  "wrong": {
+   "has": "When の疑問文は現在完了と使えない。has のあとは過去分詞も必要。",
+   "is": "is のあとに動詞の原形は続かない。",
+   "had": "had のあとに原形は続かない。過去完了の形にもならない。"
+  }
+ },
+ {
+  "id": "JI-K-046",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 5,
+  "card": "JI-18",
+  "type": "空所補充",
+  "stem": "My father ( ) at that company for twenty years when he retired.",
+  "choices": [
+   "had worked",
+   "will have worked",
+   "works",
+   "has worked"
+  ],
+  "answer": "had worked",
+  "ja": "父は退職したとき、その会社に20年間勤めていた。",
+  "why": "退職した（過去）時点までの継続なので過去完了 had worked。",
+  "wrong": {
+   "has worked": "基準は退職した過去の時点なので現在完了は合わない。",
+   "works": "過去の話なので現在形は合わない。",
+   "will have worked": "未来完了は未来の基準時に使う。"
+  }
+ },
+ {
+  "id": "JI-K-047",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 5,
+  "card": "JI-20",
+  "type": "空所補充",
+  "stem": "The two leaders ( ) for five hours when they reached an agreement.",
+  "choices": [
+   "have been talking",
+   "had been talking",
+   "will have been talking",
+   "are talking"
+  ],
+  "answer": "had been talking",
+  "ja": "両首脳は合意に達したとき、5時間話し合いを続けていた。",
+  "why": "合意した（過去）時点まで話し合いが続いていたので had been talking。",
+  "wrong": {
+   "have been talking": "基準は合意した過去の時点なので現在完了進行形は合わない。",
+   "are talking": "過去の話なので現在進行形は合わない。",
+   "will have been talking": "未来完了進行形は未来の基準時に使う。"
+  }
+ },
+ {
+  "id": "JI-K-048",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 5,
+  "card": "JI-06",
+  "type": "空所補充",
+  "stem": "When you ( ) to Kyoto next month, you should visit Kinkakuji.",
+  "choices": [
+   "goes",
+   "went",
+   "go",
+   "will go"
+  ],
+  "answer": "go",
+  "ja": "来月京都に行ったら、金閣寺を訪れるといいよ。",
+  "why": "時の副詞節なので未来のことでも現在形 go。",
+  "wrong": {
+   "will go": "when 節は時の副詞節なので will を使わない。",
+   "went": "next month のことなので過去形は合わない。",
+   "goes": "主語 you に -s はつかない。"
+  }
+ },
+ {
+  "id": "JI-K-049",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 5,
+  "card": "JI-24",
+  "type": "空所補充",
+  "stem": "By the end of this month, the workers ( ) the new bridge.",
+  "choices": [
+   "have completed",
+   "will have completed",
+   "had completed",
+   "were completing"
+  ],
+  "answer": "will have completed",
+  "ja": "今月末までに、作業員たちは新しい橋を完成させているだろう。",
+  "why": "by＋未来の時点までの完了なので will have completed。",
+  "wrong": {
+   "had completed": "未来の話なので過去完了は合わない。",
+   "have completed": "by the end of this month は未来の基準時なので現在完了は合わない。",
+   "were completing": "未来の話なので過去進行形は合わない。"
+  }
+ },
+ {
+  "id": "JI-K-050",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 5,
+  "card": "JI-04",
+  "type": "空所補充",
+  "stem": "The guide told the tourists that the sun ( ) in the west.",
+  "choices": [
+   "is setting",
+   "will have set",
+   "had set",
+   "sets"
+  ],
+  "answer": "sets",
+  "ja": "ガイドは観光客に、太陽は西に沈むと話した。",
+  "why": "自然の事実なので現在形 sets。",
+  "wrong": {
+   "had set": "いつでも成り立つ事実は過去完了にしない。",
+   "is setting": "「今沈みかけている」ではなく一般的な事実。",
+   "will have set": "未来完了は合わない。"
+  }
+ },
+ {
+  "id": "JI-K-051",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 6,
+  "card": "JI-10",
+  "type": "空所補充",
+  "stem": "I ( ) to Ms. Brown about the school trip just now.",
+  "choices": [
+   "speak",
+   "spoke",
+   "have been speaking",
+   "have spoken"
+  ],
+  "answer": "spoke",
+  "ja": "ついさっき修学旅行のことでブラウン先生と話した。",
+  "why": "just now があるので過去形 spoke。",
+  "wrong": {
+   "have spoken": "just now は現在完了と使えない。",
+   "speak": "just now は過去のことなので過去形が必要。",
+   "have been speaking": "just now は現在完了進行形とも使えない。"
+  }
+ },
+ {
+  "id": "JI-K-052",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 6,
+  "card": "JI-04",
+  "type": "空所補充",
+  "stem": "Long ago, Benjamin Franklin wrote that time ( ) money.",
+  "choices": [
+   "is being",
+   "is",
+   "are",
+   "had been"
+  ],
+  "answer": "is",
+  "ja": "昔、ベンジャミン・フランクリンは「時は金なり」と書いた。",
+  "why": "ことわざ・格言は主節が過去でも現在形のまま。",
+  "wrong": {
+   "had been": "ことわざは過去完了にしない。",
+   "is being": "be 動詞の進行形は一時的なふるまいを表す。ことわざには使わない。",
+   "are": "主語 time は単数扱い。"
+  }
+ },
+ {
+  "id": "JI-K-053",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 6,
+  "card": "JI-15",
+  "type": "空所補充",
+  "stem": "At ten last night, Mika ( ) the piano for her recital.",
+  "choices": [
+   "has practiced",
+   "was practicing",
+   "practices",
+   "is practicing"
+  ],
+  "answer": "was practicing",
+  "ja": "昨夜10時、美香は発表会に向けてピアノを練習していた。",
+  "why": "過去の時刻（at ten last night）に進行中の動作なので過去進行形。",
+  "wrong": {
+   "practices": "昨夜のことなので現在形は合わない。",
+   "is practicing": "昨夜のことなので現在進行形は合わない。",
+   "has practiced": "last night のことなので現在完了は使えない。"
+  }
+ },
+ {
+  "id": "JI-K-054",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 6,
+  "card": "JI-06",
+  "type": "空所補充",
+  "stem": "As soon as the paint ( ), we can put the furniture back.",
+  "choices": [
+   "dried",
+   "dries",
+   "dry",
+   "will dry"
+  ],
+  "answer": "dries",
+  "ja": "ペンキが乾いたらすぐに家具を元に戻せる。",
+  "why": "as soon as ～ は時の副詞節。未来のことでも現在形 dries。",
+  "wrong": {
+   "will dry": "as soon as 節は時の副詞節なので will を使わない。",
+   "dried": "これからのことなので過去形は合わない。",
+   "dry": "主語 the paint は3人称単数なので -s が必要。"
+  }
+ },
+ {
+  "id": "JI-K-055",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 6,
+  "card": "JI-25",
+  "type": "空所補充",
+  "stem": "When the clock strikes twelve, the dancers ( ) for six hours without a break.",
+  "choices": [
+   "had been dancing",
+   "are dancing",
+   "will have been dancing",
+   "have been dancing"
+  ],
+  "answer": "will have been dancing",
+  "ja": "時計が12時を打つと、ダンサーたちは休みなしに6時間踊り続けたことになる。",
+  "why": "未来の基準時まで続く動作なので未来完了進行形。",
+  "wrong": {
+   "have been dancing": "時計が12時を打つという未来の基準時なので現在完了進行形は合わない。",
+   "had been dancing": "未来の話なので過去完了進行形は合わない。",
+   "are dancing": "for six hours と未来の基準時があるので現在進行形は合わない。"
+  }
+ },
+ {
+  "id": "JI-K-056",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 6,
+  "card": "JI-23",
+  "type": "空所補充",
+  "stem": "Look for me near the stage tomorrow; I ( ) photos for the school newspaper.",
+  "choices": [
+   "was taking",
+   "will be taking",
+   "have taken",
+   "took"
+  ],
+  "answer": "will be taking",
+  "ja": "明日はステージの近くで私を探して。学校新聞用の写真を撮っているから。",
+  "why": "明日のその時に進行中の動作なので未来進行形 will be taking。",
+  "wrong": {
+   "was taking": "tomorrow のことなので過去進行形は合わない。",
+   "have taken": "未来の時点で進行中の動作なので現在完了は合わない。",
+   "took": "tomorrow のことなので過去形は合わない。"
+  }
+ },
+ {
+  "id": "JI-K-057",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 6,
+  "card": "JI-02",
+  "type": "空所補充",
+  "stem": "I ( ) the answer to this question, but I can't explain it in English.",
+  "choices": [
+   "know",
+   "knows",
+   "am knowing",
+   "have been knowing"
+  ],
+  "answer": "know",
+  "ja": "この問題の答えは分かっているが、英語で説明できない。",
+  "why": "know は状態動詞。今の状態なので現在形 know。",
+  "wrong": {
+   "am knowing": "know は状態動詞なので進行形にしない。",
+   "knows": "主語は I なので -s はつかない。",
+   "have been knowing": "状態動詞は完了進行形にもしない。"
+  }
+ },
+ {
+  "id": "JI-K-058",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 6,
+  "card": "JI-18",
+  "type": "空所補充",
+  "stem": "I ( ) the book twice before I saw the movie version.",
+  "choices": [
+   "will read",
+   "have read",
+   "am reading",
+   "had read"
+  ],
+  "answer": "had read",
+  "ja": "映画版を見る前に、その本を2回読んでいた。",
+  "why": "映画を見た（過去）時点までの経験なので had read。",
+  "wrong": {
+   "have read": "映画を見た過去の時点が基準なので現在完了は合わない。",
+   "am reading": "過去の話なので現在進行形は合わない。",
+   "will read": "過去の話なので未来形は合わない。"
+  }
+ },
+ {
+  "id": "JI-K-059",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 6,
+  "card": "JI-09",
+  "type": "空所補充",
+  "stem": "I ( ) my wallet at the station yesterday.",
+  "choices": [
+   "had lost",
+   "have lost",
+   "lost",
+   "lose"
+  ],
+  "answer": "lost",
+  "ja": "昨日駅で財布をなくした。",
+  "why": "yesterday は過去の時点を示すので過去形 lost。",
+  "wrong": {
+   "have lost": "yesterday は現在完了と使えない。",
+   "lose": "yesterday のことなので過去形が必要。",
+   "had lost": "過去完了は基準となる過去の時点が別に必要。"
+  }
+ },
+ {
+  "id": "JI-K-060",
+  "unit": "時制",
+  "level": "基礎",
+  "set": 6,
+  "card": "JI-20",
+  "type": "空所補充",
+  "stem": "The kitchen smelled wonderful because Dad ( ) cookies all morning.",
+  "choices": [
+   "is baking",
+   "has been baking",
+   "had been baking",
+   "will be baking"
+  ],
+  "answer": "had been baking",
+  "ja": "父が午前中ずっとクッキーを焼いていたので、台所はいいにおいがした。",
+  "why": "においがした（過去）時点まで続いた動作なので had been baking。",
+  "wrong": {
+   "has been baking": "smelled と過去の話なので現在完了進行形は合わない。",
+   "is baking": "過去の話なので現在進行形は合わない。",
+   "will be baking": "過去の話なので未来進行形は合わない。"
+  }
+ },
+ {
+  "id": "JI-H-001",
+  "unit": "時制",
+  "level": "標準",
+  "set": 1,
+  "card": "JI-18",
+  "type": "空所補充",
+  "stem": "By the time the war ended, the two soldiers ( ) close friends.",
+  "choices": [
+   "have become",
+   "become",
+   "had become",
+   "will become"
+  ],
+  "answer": "had become",
+  "ja": "戦争が終わるころには、2人の兵士は親友になっていた。",
+  "why": "by the time＋過去形までに完了していたので had become。",
+  "wrong": {
+   "have become": "戦争が終わった過去の時点が基準なので現在完了は合わない。",
+   "become": "過去の話なので現在形は合わない。",
+   "will become": "過去の話なので未来形は合わない。"
+  }
+ },
+ {
+  "id": "JI-H-002",
+  "unit": "時制",
+  "level": "標準",
+  "set": 1,
+  "card": "JI-02",
+  "type": "空所補充",
+  "stem": "We ( ) more chairs for the meeting tomorrow. Can you bring some?",
+  "choices": [
+   "need",
+   "have been needing",
+   "are needing",
+   "needs"
+  ],
+  "answer": "need",
+  "ja": "明日の会議にはもっといすが必要だ。いくつか持ってきてくれる？",
+  "why": "need（必要としている）は状態動詞なので現在形。",
+  "wrong": {
+   "are needing": "need は状態動詞なので進行形にしない。",
+   "needs": "主語は We なので -s はつかない。",
+   "have been needing": "状態動詞は完了進行形にしない。"
+  }
+ },
+ {
+  "id": "JI-H-003",
+  "unit": "時制",
+  "level": "標準",
+  "set": 1,
+  "card": "JI-06",
+  "type": "空所補充",
+  "stem": "As long as you ( ) hard, you will pass the exam.",
+  "choices": [
+   "will study",
+   "study",
+   "studied",
+   "studying"
+  ],
+  "answer": "study",
+  "ja": "一生懸命勉強しさえすれば、試験に合格するだろう。",
+  "why": "as long as 節は条件の副詞節。現在形 study。",
+  "wrong": {
+   "will study": "as long as（～しさえすれば）は条件の副詞節なので will を使わない。",
+   "studied": "主節が will pass なので過去形は合わない。",
+   "studying": "-ing 形だけでは節の動詞にならない。"
+  }
+ },
+ {
+  "id": "JI-H-004",
+  "unit": "時制",
+  "level": "標準",
+  "set": 1,
+  "card": "JI-24",
+  "type": "空所補充",
+  "stem": "By the end of the month, the old school building ( ).",
+  "choices": [
+   "has been torn down",
+   "had been torn down",
+   "will have torn down",
+   "will have been torn down"
+  ],
+  "answer": "will have been torn down",
+  "ja": "月末までには古い校舎は取り壊されているだろう。",
+  "why": "未来の基準時までの完了で、主語が物なので受け身 will have been torn down。",
+  "wrong": {
+   "will have torn down": "建物は「取り壊される」側なので受け身が必要。",
+   "has been torn down": "by the end of the month は未来の基準時なので現在完了は合わない。",
+   "had been torn down": "未来の話なので過去完了は合わない。"
+  }
+ },
+ {
+  "id": "JI-H-005",
+  "unit": "時制",
+  "level": "標準",
+  "set": 1,
+  "card": "JI-08",
+  "type": "空所補充",
+  "stem": "Mom hasn't told us yet what she ( ) for dinner tonight.",
+  "choices": [
+   "cooking",
+   "has cooked",
+   "will cook",
+   "cooked"
+  ],
+  "answer": "will cook",
+  "ja": "母は今夜の夕食に何を作るかまだ教えてくれない。",
+  "why": "what 節は told の目的語（名詞節）。未来のことは will cook。",
+  "wrong": {
+   "cooked": "tonight のことなので過去形は合わない。",
+   "has cooked": "tonight（これから）と現在完了は合わない。",
+   "cooking": "-ing 形だけでは節の動詞にならない。"
+  }
+ },
+ {
+  "id": "JI-H-006",
+  "unit": "時制",
+  "level": "標準",
+  "set": 1,
+  "card": "JI-15",
+  "type": "空所補充",
+  "stem": "The lights went out while we ( ) dinner.",
+  "choices": [
+   "eat",
+   "were eating",
+   "have eaten",
+   "are eating"
+  ],
+  "answer": "were eating",
+  "ja": "夕食を食べている間に停電した。",
+  "why": "while ～ の中で、過去に進行中だった動作なので were eating。",
+  "wrong": {
+   "are eating": "went out と過去の話なので現在進行形は合わない。",
+   "have eaten": "過去の一時点の話なので現在完了は合わない。",
+   "eat": "過去の話なので現在形は合わない。"
+  }
+ },
+ {
+  "id": "JI-H-007",
+  "unit": "時制",
+  "level": "標準",
+  "set": 1,
+  "card": "JI-19",
+  "type": "空所補充",
+  "stem": "When I opened the fridge, I found that someone ( ) all the ice cream.",
+  "choices": [
+   "will eat",
+   "eats",
+   "has eaten",
+   "had eaten"
+  ],
+  "answer": "had eaten",
+  "ja": "冷蔵庫を開けると、誰かがアイスクリームを全部食べてしまっていた。",
+  "why": "気づいた（過去）より前に食べられていたので大過去 had eaten。",
+  "wrong": {
+   "has eaten": "found（過去）より前の出来事なので現在完了は合わない。",
+   "eats": "過去の出来事なので現在形は合わない。",
+   "will eat": "見つけた時点より前のことなので未来形は合わない。"
+  }
+ },
+ {
+  "id": "JI-H-008",
+  "unit": "時制",
+  "level": "標準",
+  "set": 1,
+  "card": "JI-05",
+  "type": "空所補充",
+  "stem": "In the lecture, the professor mentioned that the Berlin Wall ( ) in 1989.",
+  "choices": [
+   "fell",
+   "has fallen",
+   "falls",
+   "is falling"
+  ],
+  "answer": "fell",
+  "ja": "講義で教授は、ベルリンの壁は1989年に崩壊したと述べた。",
+  "why": "歴史上の出来事なので過去形 fell。",
+  "wrong": {
+   "has fallen": "in 1989 は現在完了と使えない。",
+   "falls": "過去の出来事なので現在形は合わない。",
+   "is falling": "過去の出来事なので現在進行形は合わない。"
+  }
+ },
+ {
+  "id": "JI-H-009",
+  "unit": "時制",
+  "level": "標準",
+  "set": 1,
+  "card": "JI-02",
+  "type": "空所補充",
+  "stem": "This soup ( ) a little strange. Did you put something new in it?",
+  "choices": [
+   "is tasting",
+   "taste",
+   "is tasted",
+   "tastes"
+  ],
+  "answer": "tastes",
+  "ja": "このスープは少し変な味がする。何か新しいものを入れた？",
+  "why": "taste＋形容詞（～な味がする）は状態動詞。現在形 tastes。",
+  "wrong": {
+   "is tasting": "taste（～な味がする）は状態動詞なので進行形にしない。",
+   "taste": "主語 This soup は3人称単数なので -s が必要。",
+   "is tasted": "「～な味がする」の taste は受け身にしない。"
+  }
+ },
+ {
+  "id": "JI-H-010",
+  "unit": "時制",
+  "level": "標準",
+  "set": 1,
+  "card": "JI-21",
+  "type": "空所補充",
+  "stem": "This morning the doctor told me that the cast ( ) removed next week.",
+  "choices": [
+   "will be",
+   "had been",
+   "was",
+   "has been"
+  ],
+  "answer": "will be",
+  "ja": "今朝、医者は来週ギプスを外すと私に言った。",
+  "why": "ギプスを外すのは今から見てまだ未来（next week）なので will のままでよい（would も可だが選択肢にない）。",
+  "wrong": {
+   "had been": "next week のことなので過去完了は合わない。",
+   "has been": "next week のことなので現在完了は合わない。",
+   "was": "next week のことなので過去形は合わない。"
+  }
+ },
+ {
+  "id": "JI-H-011",
+  "unit": "時制",
+  "level": "標準",
+  "set": 2,
+  "card": "JI-20",
+  "type": "空所補充",
+  "stem": "How long ( ) you been living in Osaka when the big earthquake happened?",
+  "choices": [
+   "had",
+   "did",
+   "have",
+   "were"
+  ],
+  "answer": "had",
+  "ja": "大地震が起きたとき、大阪に住んでどのくらいだったの？",
+  "why": "過去の基準時（happened）まで続いた動作をたずねるので had you been living。",
+  "wrong": {
+   "have": "地震が起きた過去の時点が基準なので現在完了進行形は合わない。",
+   "did": "did のあとは原形。been とは合わない。",
+   "were": "were you been という形はない。"
+  }
+ },
+ {
+  "id": "JI-H-012",
+  "unit": "時制",
+  "level": "標準",
+  "set": 2,
+  "card": "JI-21",
+  "type": "空所補充",
+  "stem": "The interviewer asked whether I ( ) any experience working abroad.",
+  "choices": [
+   "am having",
+   "will have",
+   "has had",
+   "had had"
+  ],
+  "answer": "had had",
+  "ja": "面接官は私に海外で働いた経験があるかとたずねた。",
+  "why": "asked（過去）の時点までの経験なので、時制の一致で had had。",
+  "wrong": {
+   "has had": "主語 I に has は使わない。また asked（過去）の時点が基準。",
+   "will have": "それまでの経験をたずねているので未来形は合わない。",
+   "am having": "経験の有無（状態）なので進行形は合わない。また時制も合わない。"
+  }
+ },
+ {
+  "id": "JI-H-013",
+  "unit": "時制",
+  "level": "標準",
+  "set": 2,
+  "card": "JI-09",
+  "type": "空所補充",
+  "stem": "The plane ( ) off two hours ago.",
+  "choices": [
+   "takes",
+   "had taken",
+   "took",
+   "has taken"
+  ],
+  "answer": "took",
+  "ja": "飛行機は2時間前に離陸した。",
+  "why": "～ ago は過去の時点を示すので過去形 took。",
+  "wrong": {
+   "has taken": "～ ago は現在完了と使えない。",
+   "takes": "two hours ago のことなので現在形は合わない。",
+   "had taken": "基準となる別の過去の時点がないので過去完了は使えない。"
+  }
+ },
+ {
+  "id": "JI-H-014",
+  "unit": "時制",
+  "level": "標準",
+  "set": 2,
+  "card": "JI-16",
+  "type": "空所補充",
+  "stem": "Hurry up! The bus ( ) in five minutes.",
+  "choices": [
+   "had left",
+   "is leaving",
+   "has left",
+   "left"
+  ],
+  "answer": "is leaving",
+  "ja": "急いで！バスは5分後に出るよ。",
+  "why": "すぐ先の予定は現在進行形で表せる。",
+  "wrong": {
+   "left": "in five minutes（5分後に）はこれからのことなので過去形は合わない。",
+   "has left": "まだ出発していないので現在完了は合わない。",
+   "had left": "これからのことなので過去完了は合わない。"
+  }
+ },
+ {
+  "id": "JI-H-015",
+  "unit": "時制",
+  "level": "標準",
+  "set": 2,
+  "card": "JI-24",
+  "type": "空所補充",
+  "stem": "All the documents ( ) by the time the inspectors arrive.",
+  "choices": [
+   "have been checked",
+   "will have checked",
+   "had been checked",
+   "will have been checked"
+  ],
+  "answer": "will have been checked",
+  "ja": "検査官が到着するころには、書類はすべて確認されているだろう。",
+  "why": "未来の基準時までの完了の受け身なので will have been checked。",
+  "wrong": {
+   "will have checked": "書類は「確認される」側なので受け身が必要。",
+   "have been checked": "by the time ～ arrive は未来の基準時なので現在完了は合わない。",
+   "had been checked": "未来の話なので過去完了は合わない。"
+  }
+ },
+ {
+  "id": "JI-H-016",
+  "unit": "時制",
+  "level": "標準",
+  "set": 2,
+  "card": "JI-06",
+  "type": "空所補充",
+  "stem": "It won't be long before the cherry blossoms ( ) out.",
+  "choices": [
+   "come",
+   "came",
+   "coming",
+   "will come"
+  ],
+  "answer": "come",
+  "ja": "まもなく桜が咲くだろう。",
+  "why": "It won't be long before ～（まもなく～）の before 節は現在形。",
+  "wrong": {
+   "will come": "It won't be long before ～ の before 節は時の副詞節なので will を使わない。",
+   "came": "これからのことなので過去形は合わない。",
+   "coming": "-ing 形だけでは節の動詞にならない。"
+  }
+ },
+ {
+  "id": "JI-H-017",
+  "unit": "時制",
+  "level": "標準",
+  "set": 2,
+  "card": "JI-02",
+  "type": "空所補充",
+  "stem": "I ( ) what you mean, but I don't agree with you.",
+  "choices": [
+   "have been understanding",
+   "understand",
+   "understands",
+   "am understanding"
+  ],
+  "answer": "understand",
+  "ja": "言いたいことは分かるが、賛成はしない。",
+  "why": "understand は状態動詞。今の状態なので現在形。",
+  "wrong": {
+   "am understanding": "understand は状態動詞なので進行形にしない。",
+   "understands": "主語は I なので -s はつかない。",
+   "have been understanding": "状態動詞は完了進行形にしない。"
+  }
+ },
+ {
+  "id": "JI-H-018",
+  "unit": "時制",
+  "level": "標準",
+  "set": 2,
+  "card": "JI-06",
+  "type": "空所補充",
+  "stem": "The fireworks will begin the moment the sun ( ).",
+  "choices": [
+   "was setting",
+   "sets",
+   "will set",
+   "setting"
+  ],
+  "answer": "sets",
+  "ja": "日が沈んだとたんに花火が始まるだろう。",
+  "why": "the moment S V は接続詞として時の副詞節をつくる。現在形 sets。",
+  "wrong": {
+   "will set": "the moment ～（～するとすぐに）は時の副詞節なので will を使わない。",
+   "setting": "-ing 形だけでは節の動詞にならない。",
+   "was setting": "主節が will begin なので過去進行形は合わない。"
+  }
+ },
+ {
+  "id": "JI-H-019",
+  "unit": "時制",
+  "level": "標準",
+  "set": 2,
+  "card": "JI-18",
+  "type": "空所補充",
+  "stem": "By the time the ambulance arrived, the injured man ( ) consciousness.",
+  "choices": [
+   "loses",
+   "has lost",
+   "had lost",
+   "will have lost"
+  ],
+  "answer": "had lost",
+  "ja": "救急車が到着したころには、けが人は意識を失っていた。",
+  "why": "by the time＋過去形までに完了していたので had lost。",
+  "wrong": {
+   "has lost": "救急車が着いた過去の時点が基準なので現在完了は合わない。",
+   "loses": "過去の話なので現在形は合わない。",
+   "will have lost": "未来完了は未来の基準時に使う。"
+  }
+ },
+ {
+  "id": "JI-H-020",
+  "unit": "時制",
+  "level": "標準",
+  "set": 2,
+  "card": "JI-02",
+  "type": "空所補充",
+  "stem": "I ( ) this song since I first heard it on the radio.",
+  "choices": [
+   "have liked",
+   "like",
+   "am liking",
+   "have been liking"
+  ],
+  "answer": "have liked",
+  "ja": "初めてラジオで聞いて以来、この歌が好きだ。",
+  "why": "since ～ で継続。状態動詞 like は have liked。",
+  "wrong": {
+   "am liking": "like は状態動詞なので進行形にしない。",
+   "have been liking": "状態動詞は完了進行形にしない。",
+   "like": "since ～ があるので今までの継続を表す現在完了が必要。"
+  }
+ },
+ {
+  "id": "JI-H-021",
+  "unit": "時制",
+  "level": "標準",
+  "set": 3,
+  "card": "JI-08",
+  "type": "空所補充",
+  "stem": "I'm not sure if the package ( ) by Friday.",
+  "choices": [
+   "arriving",
+   "will arrive",
+   "has arrived",
+   "arrived"
+  ],
+  "answer": "will arrive",
+  "ja": "荷物が金曜日までに届くかどうか分からない。",
+  "why": "「～かどうか」の if 節は名詞節。未来のことは will arrive。",
+  "wrong": {
+   "arrived": "by Friday（金曜日までに）はこれからのことなので過去形は合わない。",
+   "has arrived": "by Friday と現在完了は合わない。",
+   "arriving": "-ing 形だけでは節の動詞にならない。"
+  }
+ },
+ {
+  "id": "JI-H-022",
+  "unit": "時制",
+  "level": "標準",
+  "set": 3,
+  "card": "JI-10",
+  "type": "空所補充",
+  "stem": "When ( ) you hear the news about the election?",
+  "choices": [
+   "have",
+   "did",
+   "are",
+   "has"
+  ],
+  "answer": "did",
+  "ja": "選挙のニュースはいつ聞いたの？",
+  "why": "When ～? は過去の時点をたずねるので did＋原形。",
+  "wrong": {
+   "have": "When の疑問文は現在完了と使えない。have のあとは過去分詞も必要。",
+   "has": "主語 you に has は使わない。現在完了も合わない。",
+   "are": "are のあとに動詞の原形は続かない。"
+  }
+ },
+ {
+  "id": "JI-H-023",
+  "unit": "時制",
+  "level": "標準",
+  "set": 3,
+  "card": "JI-17",
+  "type": "空所補充",
+  "stem": "He is always ( ) about the food at the cafeteria.",
+  "choices": [
+   "complaining",
+   "complain",
+   "complains",
+   "complained"
+  ],
+  "answer": "complaining",
+  "ja": "彼は食堂の食べ物のことでいつも文句ばかり言っている。",
+  "why": "be always -ing で「いつも～してばかりいる」という非難。",
+  "wrong": {
+   "complain": "is always のあとに原形は続かない。",
+   "complained": "is always complained では受け身になり意味が通らない。",
+   "complains": "is のあとに3単現の動詞は続かない。"
+  }
+ },
+ {
+  "id": "JI-H-024",
+  "unit": "時制",
+  "level": "標準",
+  "set": 3,
+  "card": "JI-22",
+  "type": "空所補充",
+  "stem": "I got up, ( ) breakfast, and left for school.",
+  "choices": [
+   "had eaten",
+   "ate",
+   "have eaten",
+   "eat"
+  ],
+  "answer": "ate",
+  "ja": "私は起きて、朝食を食べ、学校へ出かけた。",
+  "why": "出来事を起きた順に述べるときはすべて過去形。",
+  "wrong": {
+   "had eaten": "起きた順に並べて述べているので過去完了にしない。",
+   "have eaten": "過去の出来事を順に述べているので現在完了は合わない。",
+   "eat": "前後の got up, left と同じ過去形が必要。"
+  }
+ },
+ {
+  "id": "JI-H-025",
+  "unit": "時制",
+  "level": "標準",
+  "set": 3,
+  "card": "JI-18",
+  "type": "空所補充",
+  "stem": "By the time she was twenty, Maya ( ) all over Asia.",
+  "choices": [
+   "travels",
+   "has traveled",
+   "will have traveled",
+   "had traveled"
+  ],
+  "answer": "had traveled",
+  "ja": "20歳になるまでに、マヤはアジアじゅうを旅していた。",
+  "why": "過去の基準時（20歳のとき）までの経験なので had traveled。",
+  "wrong": {
+   "has traveled": "20歳だった過去の時点が基準なので現在完了は合わない。",
+   "travels": "過去の話なので現在形は合わない。",
+   "will have traveled": "未来完了は未来の基準時に使う。"
+  }
+ },
+ {
+  "id": "JI-H-026",
+  "unit": "時制",
+  "level": "標準",
+  "set": 3,
+  "card": "JI-20",
+  "type": "空所補充",
+  "stem": "Tom's eyes were red because he ( ) for hours.",
+  "choices": [
+   "will be crying",
+   "is crying",
+   "has been crying",
+   "had been crying"
+  ],
+  "answer": "had been crying",
+  "ja": "トムは何時間も泣いていたので目が赤かった。",
+  "why": "目が赤かった（過去）時点まで続いた動作なので had been crying。",
+  "wrong": {
+   "has been crying": "were red と過去の話なので現在完了進行形は合わない。",
+   "is crying": "過去の話なので現在進行形は合わない。",
+   "will be crying": "過去の話なので未来進行形は合わない。"
+  }
+ },
+ {
+  "id": "JI-H-027",
+  "unit": "時制",
+  "level": "標準",
+  "set": 3,
+  "card": "JI-03",
+  "type": "空所補充",
+  "stem": "Shh! The guests ( ) dessert in the dining room.",
+  "choices": [
+   "has",
+   "are having",
+   "have had",
+   "have"
+  ],
+  "answer": "are having",
+  "ja": "しーっ！お客さんたちが食堂でデザートを食べているところだよ。",
+  "why": "have dessert（食べる）は動作なので進行形にできる。今進行中なので are having。",
+  "wrong": {
+   "have": "Shh!（静かに）と今まさに進行中の動作なので単純な現在形は合わない。",
+   "has": "主語 The guests は複数。また進行中の動作を表せない。",
+   "have had": "今まさに食べている最中なので現在完了は合わない。"
+  }
+ },
+ {
+  "id": "JI-H-028",
+  "unit": "時制",
+  "level": "標準",
+  "set": 3,
+  "card": "JI-24",
+  "type": "空所補充",
+  "stem": "I'm sure the snow ( ) by the time spring comes.",
+  "choices": [
+   "melts",
+   "had melted",
+   "will have melted",
+   "has melted"
+  ],
+  "answer": "will have melted",
+  "ja": "春が来るころには、きっと雪は解けているだろう。",
+  "why": "by the time＋現在形（未来の基準時）までの完了なので will have melted。",
+  "wrong": {
+   "has melted": "by the time spring comes は未来の基準時なので現在完了は合わない。",
+   "had melted": "未来の話なので過去完了は合わない。",
+   "melts": "「それまでに解けている」という完了は現在形で表せない。"
+  }
+ },
+ {
+  "id": "JI-H-029",
+  "unit": "時制",
+  "level": "標準",
+  "set": 3,
+  "card": "JI-06",
+  "type": "空所補充",
+  "stem": "I'll give you a ride home after the meeting ( ).",
+  "choices": [
+   "ending",
+   "ends",
+   "ended",
+   "will end"
+  ],
+  "answer": "ends",
+  "ja": "会議が終わったら車で家まで送るよ。",
+  "why": "after ～ は時の副詞節なので未来のことでも現在形 ends。",
+  "wrong": {
+   "will end": "after 節は時の副詞節なので will を使わない。",
+   "ended": "これからのことなので過去形は合わない。",
+   "ending": "-ing 形だけでは節の動詞にならない。"
+  }
+ },
+ {
+  "id": "JI-H-030",
+  "unit": "時制",
+  "level": "標準",
+  "set": 3,
+  "card": "JI-02",
+  "type": "空所補充",
+  "stem": "Ken ( ) a large collection of old coins; he started it as a child.",
+  "choices": [
+   "have",
+   "is having",
+   "has",
+   "is had"
+  ],
+  "answer": "has",
+  "ja": "健は古いコインをたくさん集めている。子どものころに始めたのだ。",
+  "why": "「（コレクションを）持っている」は所有を表す状態動詞なので has。",
+  "wrong": {
+   "is having": "「持っている」の have は状態動詞なので進行形にしない。",
+   "have": "主語 Ken は3人称単数なので has。",
+   "is had": "have（持っている）は受け身にしない。"
+  }
+ },
+ {
+  "id": "JI-H-031",
+  "unit": "時制",
+  "level": "標準",
+  "set": 4,
+  "card": "JI-02",
+  "type": "空所補充",
+  "stem": "This red umbrella was left in the classroom. Do you know who it ( ) to?",
+  "choices": [
+   "belongs",
+   "has been belonging",
+   "is belonging",
+   "belong"
+  ],
+  "answer": "belongs",
+  "ja": "この赤い傘が教室に置き忘れてあった。誰のものか知っている？",
+  "why": "belong to（～のものだ）は状態動詞。現在形 belongs。",
+  "wrong": {
+   "is belonging": "belong to は状態動詞なので進行形にしない。",
+   "belong": "主語 it は3人称単数なので -s が必要。",
+   "has been belonging": "状態動詞は完了進行形にしない。"
+  }
+ },
+ {
+  "id": "JI-H-032",
+  "unit": "時制",
+  "level": "標準",
+  "set": 4,
+  "card": "JI-11",
+  "type": "空所補充",
+  "stem": "Three years ( ) since my family moved to this town.",
+  "choices": [
+   "have passed",
+   "passed",
+   "will pass",
+   "are passing"
+  ],
+  "answer": "have passed",
+  "ja": "家族でこの町に引っ越してから3年がたつ。",
+  "why": "期間＋have passed since ～ で「～してから…たつ」。",
+  "wrong": {
+   "passed": "since ～ があるので今までの継続を表す現在完了が必要。",
+   "are passing": "since ～ と現在進行形は合わない。",
+   "will pass": "since ～（過去の起点）と未来形は合わない。"
+  }
+ },
+ {
+  "id": "JI-H-033",
+  "unit": "時制",
+  "level": "標準",
+  "set": 4,
+  "card": "JI-20",
+  "type": "空所補充",
+  "stem": "The workers ( ) on the road since early morning when the storm hit.",
+  "choices": [
+   "had been working",
+   "are working",
+   "will have been working",
+   "have been working"
+  ],
+  "answer": "had been working",
+  "ja": "嵐が来たとき、作業員たちは早朝から道路工事を続けていた。",
+  "why": "嵐が来た（過去）時点まで続いた動作なので had been working。",
+  "wrong": {
+   "have been working": "嵐が来た過去の時点が基準なので現在完了進行形は合わない。",
+   "are working": "過去の話なので現在進行形は合わない。",
+   "will have been working": "未来完了進行形は未来の基準時に使う。"
+  }
+ },
+ {
+  "id": "JI-H-034",
+  "unit": "時制",
+  "level": "標準",
+  "set": 4,
+  "card": "JI-18",
+  "type": "空所補充",
+  "stem": "It was the boy's first trip to the coast; he ( ) never seen the sea before.",
+  "choices": [
+   "have",
+   "had",
+   "has",
+   "was"
+  ],
+  "answer": "had",
+  "ja": "それは少年にとって初めての海辺への旅だった。それまで海を見たことがなかったのだ。",
+  "why": "旅をした（過去）時点までの経験なので had never seen。",
+  "wrong": {
+   "have": "It was と過去の話なので現在完了は合わない。主語とも合わない。",
+   "has": "過去の話なので現在完了は合わない。",
+   "was": "was seen では受け身になり意味が通らない。"
+  }
+ },
+ {
+  "id": "JI-H-035",
+  "unit": "時制",
+  "level": "標準",
+  "set": 4,
+  "card": "JI-24",
+  "type": "空所補充",
+  "stem": "Next April, this restaurant ( ) open for fifty years.",
+  "choices": [
+   "had been",
+   "has been",
+   "is",
+   "will have been"
+  ],
+  "answer": "will have been",
+  "ja": "来年の4月で、このレストランは開店して50年になる。",
+  "why": "未来の基準時までの継続なので will have been open。",
+  "wrong": {
+   "has been": "Next April は未来の基準時なので現在完了は合わない。",
+   "had been": "未来の話なので過去完了は合わない。",
+   "is": "for fifty years と未来の時点があるので現在形は合わない。"
+  }
+ },
+ {
+  "id": "JI-H-036",
+  "unit": "時制",
+  "level": "標準",
+  "set": 4,
+  "card": "JI-08",
+  "type": "空所補充",
+  "stem": "I wonder if my parents ( ) me a new bike for my birthday next month.",
+  "choices": [
+   "have bought",
+   "buy",
+   "bought",
+   "will buy"
+  ],
+  "answer": "will buy",
+  "ja": "来月の誕生日に両親は新しい自転車を買ってくれるかなあ。",
+  "why": "wonder if ～ の if 節は名詞節。未来のことは will buy。",
+  "wrong": {
+   "buy": "if 節は wonder の目的語（名詞節）なので、未来のことは will で表す。",
+   "bought": "next month のことなので過去形は合わない。",
+   "have bought": "next month と現在完了は合わない。"
+  }
+ },
+ {
+  "id": "JI-H-037",
+  "unit": "時制",
+  "level": "標準",
+  "set": 4,
+  "card": "JI-06",
+  "type": "空所補充",
+  "stem": "Write down my number in case you ( ) lost.",
+  "choices": [
+   "will get",
+   "getting",
+   "get",
+   "got"
+  ],
+  "answer": "get",
+  "ja": "道に迷うといけないから、私の電話番号を書いておいて。",
+  "why": "in case 節は副詞節なので未来のことでも現在形 get。",
+  "wrong": {
+   "will get": "in case ～（～するといけないから）は副詞節なので will を使わない。",
+   "got": "これからのことなので過去形は合わない。",
+   "getting": "-ing 形だけでは節の動詞にならない。"
+  }
+ },
+ {
+  "id": "JI-H-038",
+  "unit": "時制",
+  "level": "標準",
+  "set": 4,
+  "card": "JI-18",
+  "type": "空所補充",
+  "stem": "Before she became a doctor, Ms. Kato ( ) as a nurse for five years.",
+  "choices": [
+   "will have worked",
+   "works",
+   "has worked",
+   "had worked"
+  ],
+  "answer": "had worked",
+  "ja": "加藤さんは医者になる前に5年間看護師として働いていた。",
+  "why": "医者になった（過去）時点までの継続なので had worked。",
+  "wrong": {
+   "has worked": "医者になった過去の時点が基準なので現在完了は合わない。",
+   "works": "過去の話なので現在形は合わない。",
+   "will have worked": "未来完了は未来の基準時に使う。"
+  }
+ },
+ {
+  "id": "JI-H-039",
+  "unit": "時制",
+  "level": "標準",
+  "set": 4,
+  "card": "JI-03",
+  "type": "空所補充",
+  "stem": "We ( ) lunch when the fire alarm went off.",
+  "choices": [
+   "are having",
+   "have had",
+   "were having",
+   "have"
+  ],
+  "answer": "were having",
+  "ja": "火災報知器が鳴ったとき、私たちは昼食をとっていた。",
+  "why": "have lunch（食べる）は動作なので進行形可。過去の一時点で進行中なので were having。",
+  "wrong": {
+   "have": "went off と過去の話なので現在形は合わない。",
+   "are having": "過去の話なので現在進行形は合わない。",
+   "have had": "過去の一時点の話なので現在完了は合わない。"
+  }
+ },
+ {
+  "id": "JI-H-040",
+  "unit": "時制",
+  "level": "標準",
+  "set": 4,
+  "card": "JI-22",
+  "type": "空所補充",
+  "stem": "Kate opened the letter, ( ) it quickly, and started to cry.",
+  "choices": [
+   "reads",
+   "had read",
+   "read",
+   "has read"
+  ],
+  "answer": "read",
+  "ja": "ケイトは手紙を開け、急いで読み、泣き出した。",
+  "why": "起きた順に並ぶ動作なので過去形 read。",
+  "wrong": {
+   "had read": "起きた順に並べて述べているので過去完了にしない。",
+   "has read": "過去の出来事を順に述べているので現在完了は合わない。",
+   "reads": "前後の opened, started と同じ過去形が必要。"
+  }
+ },
+ {
+  "id": "JI-H-041",
+  "unit": "時制",
+  "level": "標準",
+  "set": 5,
+  "card": "JI-20",
+  "type": "空所補充",
+  "stem": "The engine ( ) strange noises for a week before it finally broke down.",
+  "choices": [
+   "had been making",
+   "has been making",
+   "is making",
+   "will be making"
+  ],
+  "answer": "had been making",
+  "ja": "エンジンはついに故障するまで1週間ずっと変な音を立てていた。",
+  "why": "故障した（過去）時点まで続いた動作なので had been making。",
+  "wrong": {
+   "has been making": "故障した過去の時点が基準なので現在完了進行形は合わない。",
+   "is making": "過去の話なので現在進行形は合わない。",
+   "will be making": "過去の話なので未来進行形は合わない。"
+  }
+ },
+ {
+  "id": "JI-H-042",
+  "unit": "時制",
+  "level": "標準",
+  "set": 5,
+  "card": "JI-08",
+  "type": "空所補充",
+  "stem": "The big question is when the new stadium, which is still under construction, ( ).",
+  "choices": [
+   "was completed",
+   "had been completed",
+   "will be completed",
+   "has been completed"
+  ],
+  "answer": "will be completed",
+  "ja": "大きな問題は、まだ建設中の新しい競技場がいつ完成するかだ。",
+  "why": "when 節は is の補語になる名詞節。未来のことは will be completed。",
+  "wrong": {
+   "was completed": "まだ建設中で、完成は未来のことなので過去形は合わない。",
+   "has been completed": "未来のことなので現在完了は合わない。",
+   "had been completed": "過去の基準時がないので過去完了は使えない。"
+  }
+ },
+ {
+  "id": "JI-H-043",
+  "unit": "時制",
+  "level": "標準",
+  "set": 5,
+  "card": "JI-23",
+  "type": "空所補充",
+  "stem": "Don't phone her around ten tomorrow; she ( ) her driving test then.",
+  "choices": [
+   "had taken",
+   "will be taking",
+   "was taking",
+   "has been taking"
+  ],
+  "answer": "will be taking",
+  "ja": "明日の10時ごろは彼女に電話しないで。その時は運転免許の試験を受けているから。",
+  "why": "未来の一時点で進行中の動作なので will be taking。",
+  "wrong": {
+   "was taking": "tomorrow のことなので過去進行形は合わない。",
+   "has been taking": "tomorrow のことなので現在完了進行形は合わない。",
+   "had taken": "tomorrow のことなので過去完了は合わない。"
+  }
+ },
+ {
+  "id": "JI-H-044",
+  "unit": "時制",
+  "level": "標準",
+  "set": 5,
+  "card": "JI-24",
+  "type": "空所補充",
+  "stem": "By 2030, the population of this city ( ) by about ten percent.",
+  "choices": [
+   "has increased",
+   "increases",
+   "had increased",
+   "will have increased"
+  ],
+  "answer": "will have increased",
+  "ja": "2030年までに、この市の人口は約10パーセント増えているだろう。",
+  "why": "by＋未来の時点までの完了なので will have increased。",
+  "wrong": {
+   "has increased": "By 2030 は未来の基準時なので現在完了は合わない。",
+   "had increased": "未来の話なので過去完了は合わない。",
+   "increases": "「それまでに増えている」という完了は現在形で表せない。"
+  }
+ },
+ {
+  "id": "JI-H-045",
+  "unit": "時制",
+  "level": "標準",
+  "set": 5,
+  "card": "JI-13",
+  "type": "空所補充",
+  "stem": "My brother ( ) video games since this morning. He should take a break.",
+  "choices": [
+   "played",
+   "is playing",
+   "has been playing",
+   "plays"
+  ],
+  "answer": "has been playing",
+  "ja": "弟は今朝からずっとテレビゲームをしている。休憩したほうがいい。",
+  "why": "今朝から今まで続いている動作なので現在完了進行形。",
+  "wrong": {
+   "plays": "since this morning があるので現在形は合わない。",
+   "is playing": "since ～ と現在進行形は合わない。",
+   "played": "since ～ と過去形は合わない。"
+  }
+ },
+ {
+  "id": "JI-H-046",
+  "unit": "時制",
+  "level": "標準",
+  "set": 5,
+  "card": "JI-18",
+  "type": "空所補充",
+  "stem": "When I arrived at the party, most of the guests ( ) home.",
+  "choices": [
+   "have gone",
+   "had gone",
+   "will go",
+   "go"
+  ],
+  "answer": "had gone",
+  "ja": "私がパーティーに着いたとき、客のほとんどはもう帰ってしまっていた。",
+  "why": "着いた（過去）時点までに完了していたので had gone。",
+  "wrong": {
+   "have gone": "到着した過去の時点が基準なので現在完了は合わない。",
+   "go": "過去の話なので現在形は合わない。",
+   "will go": "過去の話なので未来形は合わない。"
+  }
+ },
+ {
+  "id": "JI-H-047",
+  "unit": "時制",
+  "level": "標準",
+  "set": 5,
+  "card": "JI-18",
+  "type": "空所補充",
+  "stem": "The scientists ( ) the experiment three times before they got the right result.",
+  "choices": [
+   "had repeated",
+   "will repeat",
+   "repeat",
+   "have repeated"
+  ],
+  "answer": "had repeated",
+  "ja": "科学者たちは正しい結果が出るまでに実験を3回くり返していた。",
+  "why": "結果が出た（過去）時点までの回数なので had repeated。",
+  "wrong": {
+   "have repeated": "正しい結果が出た過去の時点が基準なので現在完了は合わない。",
+   "repeat": "過去の話なので現在形は合わない。",
+   "will repeat": "過去の話なので未来形は合わない。"
+  }
+ },
+ {
+  "id": "JI-H-048",
+  "unit": "時制",
+  "level": "標準",
+  "set": 5,
+  "card": "JI-03",
+  "type": "空所補充",
+  "stem": "We ( ) about buying a new car, but nothing is decided yet.",
+  "choices": [
+   "are thinking",
+   "were thought",
+   "are thought",
+   "thinks"
+  ],
+  "answer": "are thinking",
+  "ja": "新しい車を買おうかと考えているところだが、まだ何も決まっていない。",
+  "why": "think about（～について考える）は動作なので進行形にできる。考えている最中なので are thinking。",
+  "wrong": {
+   "thinks": "主語は We なので -s はつかない。",
+   "are thought": "think を受け身にすると「考えられている」になり意味が通らない。",
+   "were thought": "受け身で意味が通らず、nothing is decided yet と時制も合わない。"
+  }
+ },
+ {
+  "id": "JI-H-049",
+  "unit": "時制",
+  "level": "標準",
+  "set": 5,
+  "card": "JI-06",
+  "type": "空所補充",
+  "stem": "By the time the guests ( ), the room will be ready.",
+  "choices": [
+   "arrive",
+   "will arrive",
+   "arrived",
+   "will have arrived"
+  ],
+  "answer": "arrive",
+  "ja": "客が着くころには部屋の準備ができているだろう。",
+  "why": "by the time ～ は時の副詞節。未来のことでも現在形 arrive。",
+  "wrong": {
+   "will arrive": "by the time 節は時の副詞節なので will を使わない。",
+   "arrived": "主節が will be なので過去形は合わない。",
+   "will have arrived": "副詞節の中に未来完了は使わない。"
+  }
+ },
+ {
+  "id": "JI-H-050",
+  "unit": "時制",
+  "level": "標準",
+  "set": 5,
+  "card": "JI-02",
+  "type": "空所補充",
+  "stem": "I ( ) every word you say.",
+  "choices": [
+   "believes",
+   "am believing",
+   "believe",
+   "have been believing"
+  ],
+  "answer": "believe",
+  "ja": "君の言うことは一言残らず信じるよ。",
+  "why": "believe（信じている）は状態動詞なので現在形。",
+  "wrong": {
+   "am believing": "believe は状態動詞なので進行形にしない。",
+   "believes": "主語は I なので -s はつかない。",
+   "have been believing": "状態動詞は完了進行形にしない。"
+  }
+ },
+ {
+  "id": "JI-H-051",
+  "unit": "時制",
+  "level": "標準",
+  "set": 6,
+  "card": "JI-08",
+  "type": "空所補充",
+  "stem": "Nobody can tell when the next big earthquake ( ).",
+  "choices": [
+   "will occur",
+   "occurring",
+   "has occurred",
+   "occurred"
+  ],
+  "answer": "will occur",
+  "ja": "次の大地震がいつ起きるかは誰にも分からない。",
+  "why": "when 節は tell の目的語（名詞節）。未来のことは will occur。",
+  "wrong": {
+   "occurred": "the next（次の）地震は未来のことなので過去形は合わない。",
+   "has occurred": "未来のことなので現在完了は合わない。",
+   "occurring": "-ing 形だけでは節の動詞にならない。"
+  }
+ },
+ {
+  "id": "JI-H-052",
+  "unit": "時制",
+  "level": "標準",
+  "set": 6,
+  "card": "JI-03",
+  "type": "空所補充",
+  "stem": "What ( ) you thinking about? You look worried.",
+  "choices": [
+   "have",
+   "do",
+   "are",
+   "is"
+  ],
+  "answer": "are",
+  "ja": "何を考えているの？心配そうだね。",
+  "why": "think（考える）は動作の意味なら進行形可。are you thinking ～?",
+  "wrong": {
+   "do": "do のあとは動詞の原形。thinking とは合わない。",
+   "have": "have のあとは過去分詞。thinking とは合わない。",
+   "is": "主語 you に is は使わない。"
+  }
+ },
+ {
+  "id": "JI-H-053",
+  "unit": "時制",
+  "level": "標準",
+  "set": 6,
+  "card": "JI-15",
+  "type": "空所補充",
+  "stem": "I ( ) along the street when someone called my name.",
+  "choices": [
+   "have walked",
+   "am walking",
+   "walk",
+   "was walking"
+  ],
+  "answer": "was walking",
+  "ja": "通りを歩いていると、誰かが私の名前を呼んだ。",
+  "why": "名前を呼ばれた過去の時点で進行中の動作なので was walking。",
+  "wrong": {
+   "am walking": "called と過去の話なので現在進行形は合わない。",
+   "have walked": "過去の一時点の話なので現在完了は合わない。",
+   "walk": "過去の話なので現在形は合わない。"
+  }
+ },
+ {
+  "id": "JI-H-054",
+  "unit": "時制",
+  "level": "標準",
+  "set": 6,
+  "card": "JI-06",
+  "type": "空所補充",
+  "stem": "I want to see the new museum before it ( ) crowded with tourists.",
+  "choices": [
+   "getting",
+   "will get",
+   "got",
+   "gets"
+  ],
+  "answer": "gets",
+  "ja": "観光客で混む前に新しい美術館を見たい。",
+  "why": "before ～ は時の副詞節なので現在形 gets。",
+  "wrong": {
+   "will get": "before 節は時の副詞節なので will を使わない。",
+   "got": "これからのことなので過去形は合わない。",
+   "getting": "-ing 形だけでは節の動詞にならない。"
+  }
+ },
+ {
+  "id": "JI-H-055",
+  "unit": "時制",
+  "level": "標準",
+  "set": 6,
+  "card": "JI-21",
+  "type": "空所補充",
+  "stem": "Ann said that she ( ) her passport the day before.",
+  "choices": [
+   "loses",
+   "had lost",
+   "has lost",
+   "will lose"
+  ],
+  "answer": "had lost",
+  "ja": "アンはその前日にパスポートをなくしたと言った。",
+  "why": "said より前の出来事なので時制の一致で had lost。the day before が手がかり。",
+  "wrong": {
+   "has lost": "said（過去）の話なので現在完了は合わない。the day before とも合わない。",
+   "loses": "過去の話なので現在形は合わない。",
+   "will lose": "the day before（その前日）のことなので未来形は合わない。"
+  }
+ },
+ {
+  "id": "JI-H-056",
+  "unit": "時制",
+  "level": "標準",
+  "set": 6,
+  "card": "JI-23",
+  "type": "空所補充",
+  "stem": "I ( ) through Nagoya on my way home, so I can drop off your package.",
+  "choices": [
+   "was driving",
+   "had driven",
+   "have driven",
+   "will be driving"
+  ],
+  "answer": "will be driving",
+  "ja": "帰りに名古屋を車で通るから、荷物を届けてあげられるよ。",
+  "why": "「（予定の流れで）～することになっている」は未来進行形で表せる。",
+  "wrong": {
+   "was driving": "これからの予定なので過去進行形は合わない。",
+   "have driven": "これからのことなので現在完了は合わない。",
+   "had driven": "これからのことなので過去完了は合わない。"
+  }
+ },
+ {
+  "id": "JI-H-057",
+  "unit": "時制",
+  "level": "標準",
+  "set": 6,
+  "card": "JI-02",
+  "type": "空所補充",
+  "stem": "This box ( ) old letters from my grandmother.",
+  "choices": [
+   "is containing",
+   "contains",
+   "has been containing",
+   "contain"
+  ],
+  "answer": "contains",
+  "ja": "この箱には祖母からの古い手紙が入っている。",
+  "why": "contain（含んでいる）は状態動詞。現在形 contains。",
+  "wrong": {
+   "is containing": "contain は状態動詞なので進行形にしない。",
+   "contain": "主語 This box は3人称単数なので -s が必要。",
+   "has been containing": "状態動詞は完了進行形にしない。"
+  }
+ },
+ {
+  "id": "JI-H-058",
+  "unit": "時制",
+  "level": "標準",
+  "set": 6,
+  "card": "JI-25",
+  "type": "空所補充",
+  "stem": "Next month, our club ( ) volunteer work at the hospital for a decade.",
+  "choices": [
+   "is doing",
+   "has been doing",
+   "had been doing",
+   "will have been doing"
+  ],
+  "answer": "will have been doing",
+  "ja": "来月で、私たちの部は病院でのボランティア活動を10年続けたことになる。",
+  "why": "未来の基準時まで続く動作なので未来完了進行形。",
+  "wrong": {
+   "has been doing": "Next month は未来の基準時なので現在完了進行形は合わない。",
+   "had been doing": "未来の話なので過去完了進行形は合わない。",
+   "is doing": "for a decade と未来の時点があるので現在進行形は合わない。"
+  }
+ },
+ {
+  "id": "JI-H-059",
+  "unit": "時制",
+  "level": "標準",
+  "set": 6,
+  "card": "JI-18",
+  "type": "空所補充",
+  "stem": "How long ( ) you known him before you started working together?",
+  "choices": [
+   "have",
+   "did",
+   "had",
+   "are"
+  ],
+  "answer": "had",
+  "ja": "一緒に働き始める前、彼とはどのくらいの知り合いだったの？",
+  "why": "働き始めた（過去）時点までの継続をたずねるので had you known。",
+  "wrong": {
+   "have": "一緒に働き始めた過去の時点が基準なので現在完了は合わない。",
+   "did": "did のあとは原形。known とは合わない。",
+   "are": "are you known では受け身になり意味が通らない。"
+  }
+ },
+ {
+  "id": "JI-H-060",
+  "unit": "時制",
+  "level": "標準",
+  "set": 6,
+  "card": "JI-18",
+  "type": "空所補充",
+  "stem": "Mike was nervous because he ( ) on a plane before.",
+  "choices": [
+   "has never been",
+   "will never be",
+   "had never been",
+   "is never"
+  ],
+  "answer": "had never been",
+  "ja": "マイクはそれまで飛行機に乗ったことがなかったので緊張していた。",
+  "why": "緊張していた（過去）時点までの経験の否定なので had never been。",
+  "wrong": {
+   "has never been": "was nervous と過去の話なので現在完了は合わない。",
+   "is never": "過去の話なので現在形は合わない。",
+   "will never be": "過去の話なので未来形は合わない。"
+  }
+ },
+ {
+  "id": "JI-O-001",
+  "unit": "時制",
+  "level": "応用",
+  "set": 1,
+  "card": "JI-23",
+  "type": "空所補充",
+  "stem": "In a few minutes, we ( ) over Mt. Fuji, so look out of the window.",
+  "choices": [
+   "have flown",
+   "had flown",
+   "will be flying",
+   "were flying"
+  ],
+  "answer": "will be flying",
+  "ja": "数分後に富士山の上空を飛んでいるので、窓の外を見てください。",
+  "why": "未来の時点で進行中の動作なので未来進行形。",
+  "wrong": {
+   "have flown": "in a few minutes（数分後）のことなので現在完了は合わない。",
+   "were flying": "これからのことなので過去進行形は合わない。",
+   "had flown": "これからのことなので過去完了は合わない。"
+  }
+ },
+ {
+  "id": "JI-O-002",
+  "unit": "時制",
+  "level": "応用",
+  "set": 1,
+  "card": "JI-11",
+  "type": "空所補充",
+  "stem": "It ( ) a long time since we had such a quiet holiday.",
+  "choices": [
+   "being",
+   "have been",
+   "has been",
+   "was"
+  ],
+  "answer": "has been",
+  "ja": "こんなに静かな休日を過ごすのは久しぶりだ。",
+  "why": "It has been＋期間＋since ～ で「～してから…になる」。",
+  "wrong": {
+   "was": "since ～ で今までの期間を表すので過去形は合わない。",
+   "have been": "主語 It は3人称単数なので has。",
+   "being": "-ing 形だけでは文の動詞にならない。"
+  }
+ },
+ {
+  "id": "JI-O-003",
+  "unit": "時制",
+  "level": "応用",
+  "set": 1,
+  "card": "JI-14",
+  "type": "空所補充",
+  "stem": "This week the residents ( ) the stairs because the elevator is being repaired.",
+  "choices": [
+   "were using",
+   "used",
+   "are using",
+   "have used"
+  ],
+  "answer": "are using",
+  "ja": "エレベーターが修理中なので、今週住民は階段を使っている。",
+  "why": "this week の一時的な状況なので現在進行形。",
+  "wrong": {
+   "used": "is being repaired と今の話なので過去形は合わない。",
+   "have used": "this week の一時的な状況は現在進行形で表す。",
+   "were using": "今の話なので過去進行形は合わない。"
+  }
+ },
+ {
+  "id": "JI-O-004",
+  "unit": "時制",
+  "level": "応用",
+  "set": 1,
+  "card": "JI-19",
+  "type": "空所補充",
+  "stem": "She was upset because she found that her younger sister ( ) her diary.",
+  "choices": [
+   "will read",
+   "reads",
+   "has read",
+   "had read"
+  ],
+  "answer": "had read",
+  "ja": "妹が自分の日記を読んだと分かって、彼女は腹を立てていた。",
+  "why": "分かった（過去）より前に読まれていたので had read。",
+  "wrong": {
+   "has read": "found（過去）より前の出来事なので現在完了は合わない。",
+   "reads": "過去の出来事なので現在形は合わない。",
+   "will read": "見つけた時点より前のことなので未来形は合わない。"
+  }
+ },
+ {
+  "id": "JI-O-005",
+  "unit": "時制",
+  "level": "応用",
+  "set": 1,
+  "card": "JI-05",
+  "type": "空所補充",
+  "stem": "The guide explained that the temple ( ) by fire in 1950 and rebuilt five years later.",
+  "choices": [
+   "destroyed",
+   "was destroyed",
+   "has been destroyed",
+   "is destroyed"
+  ],
+  "answer": "was destroyed",
+  "ja": "ガイドは、その寺は1950年に火事で焼失し、5年後に再建されたと説明した。",
+  "why": "歴史的事実の受け身なので was destroyed。and rebuilt（was を共有）とも並ぶ。",
+  "wrong": {
+   "has been destroyed": "in 1950 は現在完了と使えない。",
+   "is destroyed": "1950年の出来事なので現在形は合わない。",
+   "destroyed": "寺は「焼失させられた」側なので受け身が必要。後ろの rebuilt とも並ばない。"
+  }
+ },
+ {
+  "id": "JI-O-006",
+  "unit": "時制",
+  "level": "応用",
+  "set": 1,
+  "card": "JI-01",
+  "type": "空所補充",
+  "stem": "Mr. Hill ( ) to work unless it is raining heavily.",
+  "choices": [
+   "walks",
+   "is walking",
+   "walk",
+   "walked"
+  ],
+  "answer": "walks",
+  "ja": "ヒルさんは大雨でない限り歩いて通勤する。",
+  "why": "くり返し行う習慣なので現在形。3人称単数で walks。",
+  "wrong": {
+   "is walking": "unless 以下の条件つきの習慣を述べているので進行形ではなく現在形。",
+   "walked": "後半が is raining と現在の話なので過去形は合わない。",
+   "walk": "主語 Mr. Hill は3人称単数なので -s が必要。"
+  }
+ },
+ {
+  "id": "JI-O-007",
+  "unit": "時制",
+  "level": "応用",
+  "set": 1,
+  "card": "JI-07",
+  "type": "空所補充",
+  "stem": "We will discuss the plan after everyone ( ) the report.",
+  "choices": [
+   "has read",
+   "have read",
+   "will have read",
+   "had read"
+  ],
+  "answer": "has read",
+  "ja": "全員が報告書を読み終えたら、その計画について話し合おう。",
+  "why": "副詞節で完了を表すので現在完了。everyone は単数扱いで has read。",
+  "wrong": {
+   "will have read": "after 節は時の副詞節なので未来完了は使わない。",
+   "had read": "これからのことなので過去完了は合わない。",
+   "have read": "everyone は単数扱いなので has。"
+  }
+ },
+ {
+  "id": "JI-O-008",
+  "unit": "時制",
+  "level": "応用",
+  "set": 1,
+  "card": "JI-18",
+  "type": "空所補充",
+  "stem": "By the time the firefighters arrived, the fire ( ) to the next building.",
+  "choices": [
+   "had spread",
+   "will have spread",
+   "spreads",
+   "has spread"
+  ],
+  "answer": "had spread",
+  "ja": "消防士が到着したころには、火は隣の建物に燃え広がっていた。",
+  "why": "by the time＋過去形までに完了していたので had spread。",
+  "wrong": {
+   "has spread": "消防士が着いた過去の時点が基準なので現在完了は合わない。",
+   "spreads": "過去の話なので現在形は合わない。",
+   "will have spread": "未来完了は未来の基準時に使う。"
+  }
+ },
+ {
+  "id": "JI-O-009",
+  "unit": "時制",
+  "level": "応用",
+  "set": 1,
+  "card": "JI-12",
+  "type": "空所補充",
+  "stem": "Mr. Brown ( ) to Brazil on business, so he isn't in the office this week.",
+  "choices": [
+   "has gone",
+   "has been",
+   "have gone",
+   "had gone"
+  ],
+  "answer": "has gone",
+  "ja": "ブラウンさんは仕事でブラジルに行ってしまったので、今週は会社にいない。",
+  "why": "「行ってしまって今ここにいない」は has gone to。",
+  "wrong": {
+   "has been": "has been to は「行ったことがある・行ってきた」の意味。今いない理由にならない。",
+   "had gone": "isn't と現在の話なので過去完了は合わない。",
+   "have gone": "主語 Mr. Brown は3人称単数なので has。"
+  }
+ },
+ {
+  "id": "JI-O-010",
+  "unit": "時制",
+  "level": "応用",
+  "set": 1,
+  "card": "JI-15",
+  "type": "空所補充",
+  "stem": "While the teacher ( ) on the board, a student secretly took a photo.",
+  "choices": [
+   "was writing",
+   "has written",
+   "writes",
+   "is writing"
+  ],
+  "answer": "was writing",
+  "ja": "先生が黒板に書いている間に、生徒がこっそり写真を撮った。",
+  "why": "while ～ の中で、過去に進行中の動作なので was writing。",
+  "wrong": {
+   "has written": "過去の一場面の話なので現在完了は合わない。",
+   "writes": "took と過去の話なので現在形は合わない。",
+   "is writing": "過去の話なので現在進行形は合わない。"
+  }
+ },
+ {
+  "id": "JI-O-011",
+  "unit": "時制",
+  "level": "応用",
+  "set": 2,
+  "card": "JI-08",
+  "type": "空所補充",
+  "stem": "Nobody knows exactly when the volcano ( ) next.",
+  "choices": [
+   "erupted",
+   "will erupt",
+   "has erupted",
+   "had erupted"
+  ],
+  "answer": "will erupt",
+  "ja": "その火山が次にいつ噴火するかは誰にも正確には分からない。",
+  "why": "when 節は knows の目的語（名詞節）。未来のことは will erupt。",
+  "wrong": {
+   "erupted": "next（次に）は未来のことなので過去形は合わない。",
+   "has erupted": "未来のことなので現在完了は合わない。",
+   "had erupted": "未来のことなので過去完了は合わない。"
+  }
+ },
+ {
+  "id": "JI-O-012",
+  "unit": "時制",
+  "level": "応用",
+  "set": 2,
+  "card": "JI-06",
+  "type": "空所補充",
+  "stem": "It will not be long before scientists ( ) a cure for this disease.",
+  "choices": [
+   "will find",
+   "will have found",
+   "find",
+   "found"
+  ],
+  "answer": "find",
+  "ja": "まもなく科学者たちはこの病気の治療法を見つけるだろう。",
+  "why": "before 節は時の副詞節なので未来のことでも現在形 find。",
+  "wrong": {
+   "will find": "It will not be long before ～ の before 節は時の副詞節なので will を使わない。",
+   "found": "これからのことなので過去形は合わない。",
+   "will have found": "副詞節の中に未来完了は使わない。"
+  }
+ },
+ {
+  "id": "JI-O-013",
+  "unit": "時制",
+  "level": "応用",
+  "set": 2,
+  "card": "JI-11",
+  "type": "空所補充",
+  "stem": "Half a century ( ) since the two countries signed the peace treaty.",
+  "choices": [
+   "have passed",
+   "is passing",
+   "has passed",
+   "passes"
+  ],
+  "answer": "has passed",
+  "ja": "両国が平和条約に調印してから半世紀がたつ。",
+  "why": "期間＋has passed since ～。半世紀は単数扱いなので has。",
+  "wrong": {
+   "have passed": "Half a century（半世紀）はひとまとまりの期間なので単数扱い。",
+   "passes": "since ～ があるので現在完了が必要。",
+   "is passing": "since ～ と現在進行形は合わない。"
+  }
+ },
+ {
+  "id": "JI-O-014",
+  "unit": "時制",
+  "level": "応用",
+  "set": 2,
+  "card": "JI-02",
+  "type": "空所補充",
+  "stem": "These shoes ( ) me perfectly, so I'll take them.",
+  "choices": [
+   "are fitting",
+   "have been fitting",
+   "fits",
+   "fit"
+  ],
+  "answer": "fit",
+  "ja": "この靴は私にぴったりなので、これを買います。",
+  "why": "fit（サイズが合う）は状態動詞。複数主語なので fit。",
+  "wrong": {
+   "are fitting": "fit（ぴったり合う）は状態動詞なので進行形にしない。",
+   "fits": "主語 These shoes は複数なので -s はつかない。",
+   "have been fitting": "状態動詞は完了進行形にしない。"
+  }
+ },
+ {
+  "id": "JI-O-015",
+  "unit": "時制",
+  "level": "応用",
+  "set": 2,
+  "card": "JI-14",
+  "type": "空所補充",
+  "stem": "Can you call me back later? I ( ) a meeting right now.",
+  "choices": [
+   "am attending",
+   "attended",
+   "attend",
+   "have attended"
+  ],
+  "answer": "am attending",
+  "ja": "あとでかけ直してくれる？今会議に出ているところなんだ。",
+  "why": "今まさに進行中の動作なので現在進行形。",
+  "wrong": {
+   "attend": "right now（今まさに）進行中の動作なので進行形が必要。",
+   "attended": "今の話なので過去形は合わない。",
+   "have attended": "今まさに出席している最中なので現在完了は合わない。"
+  }
+ },
+ {
+  "id": "JI-O-016",
+  "unit": "時制",
+  "level": "応用",
+  "set": 2,
+  "card": "JI-20",
+  "type": "空所補充",
+  "stem": "Lucy ( ) for the marathon for months when she hurt her knee.",
+  "choices": [
+   "has been training",
+   "is training",
+   "had been training",
+   "will have been training"
+  ],
+  "answer": "had been training",
+  "ja": "ルーシーはひざを痛めたとき、何か月もマラソンに向けて練習を続けていた。",
+  "why": "ひざを痛めた（過去）時点まで続いた動作なので had been training。",
+  "wrong": {
+   "has been training": "ひざを痛めた過去の時点が基準なので現在完了進行形は合わない。",
+   "is training": "過去の話なので現在進行形は合わない。",
+   "will have been training": "未来完了進行形は未来の基準時に使う。"
+  }
+ },
+ {
+  "id": "JI-O-017",
+  "unit": "時制",
+  "level": "応用",
+  "set": 2,
+  "card": "JI-18",
+  "type": "空所補充",
+  "stem": "The family ( ) in a tiny apartment for years before they could afford a house.",
+  "choices": [
+   "will have lived",
+   "live",
+   "have lived",
+   "had lived"
+  ],
+  "answer": "had lived",
+  "ja": "その家族は家を買えるようになるまで、何年も狭いアパートに住んでいた。",
+  "why": "過去の基準時までの継続なので had lived。",
+  "wrong": {
+   "have lived": "家を買えるようになった過去の時点が基準なので現在完了は合わない。",
+   "live": "過去の話なので現在形は合わない。",
+   "will have lived": "未来完了は未来の基準時に使う。"
+  }
+ },
+ {
+  "id": "JI-O-018",
+  "unit": "時制",
+  "level": "応用",
+  "set": 2,
+  "card": "JI-24",
+  "type": "空所補充",
+  "stem": "By the time the rescue team reaches the village, the floodwater ( ) considerably.",
+  "choices": [
+   "will have gone down",
+   "had gone down",
+   "goes down",
+   "has gone down"
+  ],
+  "answer": "will have gone down",
+  "ja": "救助隊が村に着くころには、洪水の水はかなり引いているだろう。",
+  "why": "by the time＋現在形（未来の基準時）までの完了なので will have gone down。",
+  "wrong": {
+   "has gone down": "by the time ～ reaches は未来の基準時なので現在完了は合わない。",
+   "had gone down": "未来の話なので過去完了は合わない。",
+   "goes down": "「それまでに引いている」という完了は現在形で表せない。"
+  }
+ },
+ {
+  "id": "JI-O-019",
+  "unit": "時制",
+  "level": "応用",
+  "set": 2,
+  "card": "JI-12",
+  "type": "空所補充",
+  "stem": "How often ( ) you visited the new library since it opened?",
+  "choices": [
+   "had",
+   "did",
+   "are",
+   "have"
+  ],
+  "answer": "have",
+  "ja": "新しい図書館が開館してから何回行ったことがある？",
+  "why": "since ～ までの経験の回数をたずねるので have you visited。",
+  "wrong": {
+   "did": "did のあとは原形。visited とは合わない。",
+   "had": "過去の基準時がないので過去完了は使えない。",
+   "are": "are you visited では受け身になり意味が通らない。"
+  }
+ },
+ {
+  "id": "JI-O-020",
+  "unit": "時制",
+  "level": "応用",
+  "set": 2,
+  "card": "JI-16",
+  "type": "空所補充",
+  "stem": "Look out! That glass ( ) fall off the table!",
+  "choices": [
+   "was going to",
+   "has",
+   "is",
+   "is going to"
+  ],
+  "answer": "is going to",
+  "ja": "危ない！そのコップがテーブルから落ちそうだ！",
+  "why": "目の前の兆候から「～しそうだ」と判断するときは be going to。",
+  "wrong": {
+   "was going to": "Look out!（危ない）と今の状況なので過去形は合わない。",
+   "is": "is のあとに原形 fall は続かない。",
+   "has": "has のあとに原形 fall は続かない。"
+  }
+ },
+ {
+  "id": "JI-O-021",
+  "unit": "時制",
+  "level": "応用",
+  "set": 3,
+  "card": "JI-16",
+  "type": "空所補充",
+  "stem": "\"Can you help me carry this box?\" \"Sure, I ( ) right now!\"",
+  "choices": [
+   "will go",
+   "am going",
+   "am coming",
+   "went"
+  ],
+  "answer": "am coming",
+  "ja": "「この箱を運ぶのを手伝ってくれる？」「いいよ、今行く！」",
+  "why": "相手のところへ行くときは come。すぐの行動なので I'm coming。",
+  "wrong": {
+   "am going": "相手（頼んだ人）のところへ行くので go ではなく come を使う。",
+   "will go": "相手のところへ行くので go は合わない。",
+   "went": "これから行くので過去形は合わない。"
+  }
+ },
+ {
+  "id": "JI-O-022",
+  "unit": "時制",
+  "level": "応用",
+  "set": 3,
+  "card": "JI-14",
+  "type": "空所補充",
+  "stem": "My sister ( ) for an exam at the moment, so let's not disturb her.",
+  "choices": [
+   "is studying",
+   "studies",
+   "has studied",
+   "studied"
+  ],
+  "answer": "is studying",
+  "ja": "姉は今試験勉強をしているから、邪魔しないでおこう。",
+  "why": "at the moment は今進行中の動作を表す。",
+  "wrong": {
+   "studies": "at the moment（今）進行中の動作なので進行形が必要。",
+   "studied": "今の話なので過去形は合わない。",
+   "has studied": "今まさにしている最中なので現在完了は合わない。"
+  }
+ },
+ {
+  "id": "JI-O-023",
+  "unit": "時制",
+  "level": "応用",
+  "set": 3,
+  "card": "JI-18",
+  "type": "空所補充",
+  "stem": "The village looked completely different to me, as I ( ) there for twenty years.",
+  "choices": [
+   "won't be",
+   "am not",
+   "haven't been",
+   "hadn't been"
+  ],
+  "answer": "hadn't been",
+  "ja": "20年間行っていなかったので、その村はまったく違って見えた。",
+  "why": "見えた（過去）時点まで行っていない状態が続いたので hadn't been。",
+  "wrong": {
+   "haven't been": "looked と過去の話なので現在完了は合わない。",
+   "am not": "過去の話なので現在形は合わない。",
+   "won't be": "過去の話なので未来形は合わない。"
+  }
+ },
+ {
+  "id": "JI-O-024",
+  "unit": "時制",
+  "level": "応用",
+  "set": 3,
+  "card": "JI-20",
+  "type": "空所補充",
+  "stem": "When I came home, the dog was covered in mud. It ( ) in the garden.",
+  "choices": [
+   "will be digging",
+   "is digging",
+   "had been digging",
+   "has been digging"
+  ],
+  "answer": "had been digging",
+  "ja": "帰宅すると犬が泥だらけだった。庭を掘っていたのだ。",
+  "why": "泥だらけだった（過去）時点まで続いていた動作なので had been digging。",
+  "wrong": {
+   "has been digging": "was covered と過去の話なので現在完了進行形は合わない。",
+   "is digging": "過去の話なので現在進行形は合わない。",
+   "will be digging": "過去の話なので未来進行形は合わない。"
+  }
+ },
+ {
+  "id": "JI-O-025",
+  "unit": "時制",
+  "level": "応用",
+  "set": 3,
+  "card": "JI-24",
+  "type": "空所補充",
+  "stem": "When the new law takes effect, the government ( ) the plan for ten years.",
+  "choices": [
+   "had discussed",
+   "has discussed",
+   "discussed",
+   "will have discussed"
+  ],
+  "answer": "will have discussed",
+  "ja": "新しい法律が施行されるとき、政府はその計画を10年間議論してきたことになる。",
+  "why": "未来の基準時までの継続なので will have discussed。",
+  "wrong": {
+   "has discussed": "法律が施行される未来の時点が基準なので現在完了は合わない。",
+   "had discussed": "未来の話なので過去完了は合わない。",
+   "discussed": "これからのことなので過去形は合わない。"
+  }
+ },
+ {
+  "id": "JI-O-026",
+  "unit": "時制",
+  "level": "応用",
+  "set": 3,
+  "card": "JI-02",
+  "type": "空所補充",
+  "stem": "Tom ( ) a bad cold since Monday, so he can't come today.",
+  "choices": [
+   "had",
+   "has had",
+   "is having",
+   "has"
+  ],
+  "answer": "has had",
+  "ja": "トムは月曜日からひどい風邪をひいているので、今日は来られない。",
+  "why": "have a cold（風邪をひいている）は状態。since ～ で継続なので has had。",
+  "wrong": {
+   "is having": "「（風邪に）かかっている」の have は状態なので進行形にしない。",
+   "had": "since Monday があるので過去形は合わない。",
+   "has": "since ～ と継続を表すには現在完了が必要。"
+  }
+ },
+ {
+  "id": "JI-O-027",
+  "unit": "時制",
+  "level": "応用",
+  "set": 3,
+  "card": "JI-06",
+  "type": "空所補充",
+  "stem": "Even if the plan ( ), we will learn something from it.",
+  "choices": [
+   "failed",
+   "fail",
+   "fails",
+   "will fail"
+  ],
+  "answer": "fails",
+  "ja": "たとえ計画が失敗しても、そこから何かを学べるだろう。",
+  "why": "even if 節は副詞節なので現在形 fails。主節は will。",
+  "wrong": {
+   "will fail": "even if（たとえ～でも）は副詞節なので will を使わない。",
+   "failed": "主節が will learn なので過去形（仮定法）は合わない。",
+   "fail": "主語 the plan は3人称単数なので -s が必要。"
+  }
+ },
+ {
+  "id": "JI-O-028",
+  "unit": "時制",
+  "level": "応用",
+  "set": 3,
+  "card": "JI-11",
+  "type": "空所補充",
+  "stem": "This bridge ( ) in use for over a century now.",
+  "choices": [
+   "had been",
+   "has been",
+   "was",
+   "is"
+  ],
+  "answer": "has been",
+  "ja": "この橋は今で1世紀以上使われている。",
+  "why": "for＋期間＋now で今までの継続なので has been。",
+  "wrong": {
+   "is": "for over a century と今までの継続を表すには現在完了が必要。",
+   "was": "now（今で）とあるので過去形は合わない。",
+   "had been": "過去の基準時がないので過去完了は使えない。"
+  }
+ },
+ {
+  "id": "JI-O-029",
+  "unit": "時制",
+  "level": "応用",
+  "set": 3,
+  "card": "JI-13",
+  "type": "空所補充",
+  "stem": "Look at your shoes! What ( ) you been doing?",
+  "choices": [
+   "are",
+   "have",
+   "did",
+   "had"
+  ],
+  "answer": "have",
+  "ja": "靴を見てごらん！今まで何をしていたの？",
+  "why": "今の様子から、直前まで続いていた動作をたずねるので現在完了進行形 have you been doing。",
+  "wrong": {
+   "had": "Look at ～! と今の様子を見ての質問なので過去完了は合わない。",
+   "are": "are you been という形はない。",
+   "did": "did のあとは原形。been とは合わない。"
+  }
+ },
+ {
+  "id": "JI-O-030",
+  "unit": "時制",
+  "level": "応用",
+  "set": 3,
+  "card": "JI-09",
+  "type": "空所補充",
+  "stem": "The museum ( ) closed for repairs from 2018 to 2020.",
+  "choices": [
+   "will be",
+   "has been",
+   "is",
+   "was"
+  ],
+  "answer": "was",
+  "ja": "その博物館は2018年から2020年まで修理のため閉館していた。",
+  "why": "過去に終わった期間なので過去形 was。",
+  "wrong": {
+   "has been": "from 2018 to 2020 は過去に終わった期間なので現在完了は合わない。",
+   "is": "過去の期間のことなので現在形は合わない。",
+   "will be": "過去の期間のことなので未来形は合わない。"
+  }
+ },
+ {
+  "id": "JI-O-031",
+  "unit": "時制",
+  "level": "応用",
+  "set": 4,
+  "card": "JI-15",
+  "type": "空所補充",
+  "stem": "The fish ( ) when we put it back into the water, but it soon began to swim again.",
+  "choices": [
+   "was dying",
+   "has died",
+   "dies",
+   "died"
+  ],
+  "answer": "was dying",
+  "ja": "魚を水に戻したとき死にかけていたが、すぐにまた泳ぎ出した。",
+  "why": "過去進行形は「～しかけていた（まだ完了していない）」を表す。生き返ったので was dying。",
+  "wrong": {
+   "died": "died だと「死んだ」ことになり、また泳ぎ出したという後半と矛盾する。",
+   "has died": "過去の話なので現在完了は合わない。後半とも矛盾する。",
+   "dies": "過去の話なので現在形は合わない。"
+  }
+ },
+ {
+  "id": "JI-O-032",
+  "unit": "時制",
+  "level": "応用",
+  "set": 4,
+  "card": "JI-10",
+  "type": "空所補充",
+  "stem": "When ( ) the first human walk on the moon?",
+  "choices": [
+   "was",
+   "has",
+   "had",
+   "did"
+  ],
+  "answer": "did",
+  "ja": "人類が初めて月面を歩いたのはいつですか。",
+  "why": "When ～? は過去の時点をたずねるので did＋原形。",
+  "wrong": {
+   "has": "When の疑問文は現在完了と使えない。has のあとは過去分詞も必要。",
+   "had": "had のあとに原形 walk は続かない。",
+   "was": "was のあとに原形 walk は続かない。"
+  }
+ },
+ {
+  "id": "JI-O-033",
+  "unit": "時制",
+  "level": "応用",
+  "set": 4,
+  "card": "JI-24",
+  "type": "空所補充",
+  "stem": "The runners ( ) over 40 kilometers when they reach the finish line.",
+  "choices": [
+   "run",
+   "had run",
+   "have run",
+   "will have run"
+  ],
+  "answer": "will have run",
+  "ja": "ゴールに着くとき、ランナーたちは40キロ以上走ったことになる。",
+  "why": "未来の基準時までの完了なので will have run。",
+  "wrong": {
+   "have run": "ゴールに着く未来の時点が基準なので現在完了は合わない。",
+   "had run": "未来の話なので過去完了は合わない。",
+   "run": "「それまでに走り終えている」という完了は現在形で表せない。"
+  }
+ },
+ {
+  "id": "JI-O-034",
+  "unit": "時制",
+  "level": "応用",
+  "set": 4,
+  "card": "JI-16",
+  "type": "空所補充",
+  "stem": "My cousin ( ) married next month; I've already bought a dress for the wedding.",
+  "choices": [
+   "is getting",
+   "had got",
+   "has got",
+   "got"
+  ],
+  "answer": "is getting",
+  "ja": "いとこが来月結婚するので、もう結婚式用のドレスを買った。",
+  "why": "決まっている近い予定は現在進行形で表せる。",
+  "wrong": {
+   "got": "next month のことなので過去形は合わない。",
+   "has got": "まだ結婚していないので現在完了は合わない。",
+   "had got": "next month のことなので過去完了は合わない。"
+  }
+ },
+ {
+  "id": "JI-O-035",
+  "unit": "時制",
+  "level": "応用",
+  "set": 4,
+  "card": "JI-11",
+  "type": "空所補充",
+  "stem": "Ms. Ito ( ) the principal of this school since 2019.",
+  "choices": [
+   "has been",
+   "is",
+   "was",
+   "had been"
+  ],
+  "answer": "has been",
+  "ja": "伊藤先生は2019年からこの学校の校長をしている。",
+  "why": "since＋起点で今までの継続なので has been。",
+  "wrong": {
+   "is": "since 2019 があるので今までの継続を表す現在完了が必要。",
+   "was": "since ～ と過去形は合わない。",
+   "had been": "過去の基準時がないので過去完了は使えない。"
+  }
+ },
+ {
+  "id": "JI-O-036",
+  "unit": "時制",
+  "level": "応用",
+  "set": 4,
+  "card": "JI-18",
+  "type": "空所補充",
+  "stem": "It was the first time she ( ) snow.",
+  "choices": [
+   "had seen",
+   "sees",
+   "will see",
+   "has seen"
+  ],
+  "answer": "had seen",
+  "ja": "彼女が雪を見たのはそれが初めてだった。",
+  "why": "It was the first time ～ had p.p.（～したのはそれが初めてだった）。",
+  "wrong": {
+   "has seen": "It was と過去の話なので現在完了は合わない。",
+   "sees": "過去の話なので現在形は合わない。",
+   "will see": "過去の話なので未来形は合わない。"
+  }
+ },
+ {
+  "id": "JI-O-037",
+  "unit": "時制",
+  "level": "応用",
+  "set": 4,
+  "card": "JI-02",
+  "type": "空所補充",
+  "stem": "The committee ( ) of ten members, including two students.",
+  "choices": [
+   "consist",
+   "is consisted",
+   "is consisting",
+   "consists"
+  ],
+  "answer": "consists",
+  "ja": "その委員会は2人の生徒を含む10人のメンバーで構成されている。",
+  "why": "consist of（～から成る）は状態動詞で受け身にもならない。consists。",
+  "wrong": {
+   "is consisting": "consist of は状態動詞なので進行形にしない。",
+   "consist": "主語 The committee は単数扱いなので -s が必要。",
+   "is consisted": "consist は自動詞なので受け身にならない。"
+  }
+ },
+ {
+  "id": "JI-O-038",
+  "unit": "時制",
+  "level": "応用",
+  "set": 4,
+  "card": "JI-06",
+  "type": "空所補充",
+  "stem": "Provided that the price ( ) reasonable, we'll buy the house.",
+  "choices": [
+   "was",
+   "will be",
+   "has been",
+   "is"
+  ],
+  "answer": "is",
+  "ja": "値段が手ごろなら、その家を買うつもりだ。",
+  "why": "provided that ～ は条件の副詞節。未来のことでも現在形 is。",
+  "wrong": {
+   "will be": "provided that（～という条件で）は条件の副詞節なので will を使わない。",
+   "was": "主節が we'll buy なので過去形は合わない。",
+   "has been": "これからの条件なので現在完了は合わない。"
+  }
+ },
+ {
+  "id": "JI-O-039",
+  "unit": "時制",
+  "level": "応用",
+  "set": 4,
+  "card": "JI-13",
+  "type": "空所補充",
+  "stem": "The baby ( ) for an hour. Maybe she's hungry.",
+  "choices": [
+   "is crying",
+   "cries",
+   "has been crying",
+   "cried"
+  ],
+  "answer": "has been crying",
+  "ja": "赤ちゃんが1時間泣き続けている。おなかがすいているのかも。",
+  "why": "今まで続いている動作なので現在完了進行形。",
+  "wrong": {
+   "is crying": "for an hour と今までの継続を表すには現在完了進行形が必要。",
+   "cries": "for an hour と現在形は合わない。",
+   "cried": "Maybe she's hungry と今の話なので、過去形では今も泣いていることを表せない。"
+  }
+ },
+ {
+  "id": "JI-O-040",
+  "unit": "時制",
+  "level": "応用",
+  "set": 4,
+  "card": "JI-20",
+  "type": "空所補充",
+  "stem": "The police caught the man who ( ) money from the shop for months.",
+  "choices": [
+   "has been stealing",
+   "had been stealing",
+   "will be stealing",
+   "is stealing"
+  ],
+  "answer": "had been stealing",
+  "ja": "警察は何か月も店から金を盗み続けていた男を捕まえた。",
+  "why": "捕まった（過去）時点まで続いた動作なので had been stealing。",
+  "wrong": {
+   "has been stealing": "caught（過去）が基準なので現在完了進行形は合わない。",
+   "is stealing": "過去の話なので現在進行形は合わない。",
+   "will be stealing": "過去の話なので未来進行形は合わない。"
+  }
+ },
+ {
+  "id": "JI-O-041",
+  "unit": "時制",
+  "level": "応用",
+  "set": 5,
+  "card": "JI-07",
+  "type": "空所補充",
+  "stem": "You can borrow my bike as soon as I ( ) it.",
+  "choices": [
+   "repaired",
+   "have repaired",
+   "had repaired",
+   "will have repaired"
+  ],
+  "answer": "have repaired",
+  "ja": "自転車は私が修理し終えたらすぐに貸してあげるよ。",
+  "why": "副詞節で「～し終えたら」と完了を表すときは、未来完了の代わりに現在完了。",
+  "wrong": {
+   "will have repaired": "as soon as 節は時の副詞節なので未来完了は使わない。",
+   "had repaired": "主節が can borrow と現在・未来の話なので過去完了は合わない。",
+   "repaired": "これからのことなので過去形は合わない。"
+  }
+ },
+ {
+  "id": "JI-O-042",
+  "unit": "時制",
+  "level": "応用",
+  "set": 5,
+  "card": "JI-10",
+  "type": "空所補充",
+  "stem": "I ( ) Jane just now; she was buying flowers at the station.",
+  "choices": [
+   "saw",
+   "have seen",
+   "see",
+   "had seen"
+  ],
+  "answer": "saw",
+  "ja": "ついさっきジェーンを見かけたよ。駅で花を買っていた。",
+  "why": "just now は過去の時点を表すので過去形 saw。",
+  "wrong": {
+   "have seen": "just now は現在完了と使えない。",
+   "see": "just now は過去のことなので現在形は合わない。",
+   "had seen": "基準となる別の過去の時点がないので過去完了は使えない。"
+  }
+ },
+ {
+  "id": "JI-O-043",
+  "unit": "時制",
+  "level": "応用",
+  "set": 5,
+  "card": "JI-18",
+  "type": "空所補充",
+  "stem": "No sooner ( ) he arrived home than it began to pour.",
+  "choices": [
+   "was",
+   "has",
+   "had",
+   "did"
+  ],
+  "answer": "had",
+  "ja": "彼が家に着くとすぐに土砂降りになった。",
+  "why": "No sooner had S p.p. than S 過去形（～するとすぐに…）。",
+  "wrong": {
+   "has": "began と過去の話なので現在完了は合わない。",
+   "did": "did のあとは原形。arrived とは合わない。",
+   "was": "was arrived という形はない。"
+  }
+ },
+ {
+  "id": "JI-O-044",
+  "unit": "時制",
+  "level": "応用",
+  "set": 5,
+  "card": "JI-15",
+  "type": "空所補充",
+  "stem": "I ( ) cake batter when the earthquake struck, so it spilled all over the floor.",
+  "choices": [
+   "mixed",
+   "have mixed",
+   "was mixing",
+   "am mixing"
+  ],
+  "answer": "was mixing",
+  "ja": "地震が起きたときケーキの生地を混ぜていたので、生地が床じゅうにこぼれた。",
+  "why": "地震が起きた過去の時点で進行中の動作なので was mixing。",
+  "wrong": {
+   "mixed": "mixed だと地震のあとに混ぜたことになり、床にこぼれた理由にならない。",
+   "have mixed": "過去の一時点の話なので現在完了は合わない。",
+   "am mixing": "過去の話なので現在進行形は合わない。"
+  }
+ },
+ {
+  "id": "JI-O-045",
+  "unit": "時制",
+  "level": "応用",
+  "set": 5,
+  "card": "JI-04",
+  "type": "空所補充",
+  "stem": "The experience taught her that actions ( ) louder than words.",
+  "choices": [
+   "had spoken",
+   "speak",
+   "have spoken",
+   "are speaking"
+  ],
+  "answer": "speak",
+  "ja": "その経験から彼女は、行動は言葉よりも雄弁だと学んだ。",
+  "why": "ことわざ（Actions speak louder than words.）は主節が過去でも現在形。",
+  "wrong": {
+   "had spoken": "ことわざは主節が過去でも過去完了にしない。",
+   "are speaking": "ことわざは一般的な真理なので進行形にしない。",
+   "have spoken": "ことわざに現在完了は使わない。"
+  }
+ },
+ {
+  "id": "JI-O-046",
+  "unit": "時制",
+  "level": "応用",
+  "set": 5,
+  "card": "JI-13",
+  "type": "空所補充",
+  "stem": "We ( ) for a solution to this problem since last spring, but haven't found one yet.",
+  "choices": [
+   "have been looking",
+   "look",
+   "looked",
+   "are looking"
+  ],
+  "answer": "have been looking",
+  "ja": "去年の春からこの問題の解決策を探し続けているが、まだ見つかっていない。",
+  "why": "since＋起点で今まで続く動作なので have been looking。",
+  "wrong": {
+   "are looking": "since last spring と現在進行形は合わない。",
+   "look": "since ～ と現在形は合わない。",
+   "looked": "since ～ と過去形は合わない。"
+  }
+ },
+ {
+  "id": "JI-O-047",
+  "unit": "時制",
+  "level": "応用",
+  "set": 5,
+  "card": "JI-23",
+  "type": "空所補充",
+  "stem": "Will you ( ) the car this afternoon? If not, I'd like to borrow it.",
+  "choices": [
+   "been using",
+   "be using",
+   "have using",
+   "using"
+  ],
+  "answer": "be using",
+  "ja": "今日の午後、車を使う予定はある？なければ借りたいんだけど。",
+  "why": "Will you be -ing? は相手の予定をていねいにたずねる未来進行形。",
+  "wrong": {
+   "using": "will のあとに -ing 形だけは続かない。be が必要。",
+   "have using": "have using という形はない。",
+   "been using": "will のあとに been -ing は続かない（will have been -ing なら可）。"
+  }
+ },
+ {
+  "id": "JI-O-048",
+  "unit": "時制",
+  "level": "応用",
+  "set": 5,
+  "card": "JI-25",
+  "type": "空所補充",
+  "stem": "By next summer, the two companies ( ) together for a decade.",
+  "choices": [
+   "are working",
+   "will have been working",
+   "have been working",
+   "had been working"
+  ],
+  "answer": "will have been working",
+  "ja": "来年の夏で、その2社は10年間協力し続けたことになる。",
+  "why": "未来の基準時まで続く動作なので未来完了進行形。",
+  "wrong": {
+   "have been working": "by next summer は未来の基準時なので現在完了進行形は合わない。",
+   "had been working": "未来の話なので過去完了進行形は合わない。",
+   "are working": "for a decade と未来の時点があるので現在進行形は合わない。"
+  }
+ },
+ {
+  "id": "JI-O-049",
+  "unit": "時制",
+  "level": "応用",
+  "set": 5,
+  "card": "JI-17",
+  "type": "空所補充",
+  "stem": "You ( ) always leaving your socks on the floor! Please pick them up.",
+  "choices": [
+   "had",
+   "are",
+   "have",
+   "do"
+  ],
+  "answer": "are",
+  "ja": "あなたはいつも靴下を床に脱ぎっぱなしにしてばかり！拾ってちょうだい。",
+  "why": "be always -ing で「いつも～してばかり」という非難。",
+  "wrong": {
+   "have": "have always leaving という形はない。",
+   "do": "do always leaving という形はない。",
+   "had": "had always leaving という形はない。"
+  }
+ },
+ {
+  "id": "JI-O-050",
+  "unit": "時制",
+  "level": "応用",
+  "set": 5,
+  "card": "JI-12",
+  "type": "空所補充",
+  "stem": "She is the kindest person I ( ).",
+  "choices": [
+   "ever meet",
+   "am ever meeting",
+   "have ever met",
+   "had ever met"
+  ],
+  "answer": "have ever met",
+  "ja": "彼女は私が今まで会った中で一番親切な人だ。",
+  "why": "最上級＋名詞＋S have ever p.p.（今まで～した中で一番…）。",
+  "wrong": {
+   "had ever met": "She is と現在の話なので過去完了は合わない。",
+   "ever meet": "今までの経験を表すには現在完了が必要。",
+   "am ever meeting": "経験を表すのに進行形は使わない。"
+  }
+ },
+ {
+  "id": "JI-O-051",
+  "unit": "時制",
+  "level": "応用",
+  "set": 6,
+  "card": "JI-25",
+  "type": "空所補充",
+  "stem": "When dinner is served at seven, the turkey ( ) in the oven for five hours.",
+  "choices": [
+   "has been roasting",
+   "will have been roasting",
+   "is roasting",
+   "had been roasting"
+  ],
+  "answer": "will have been roasting",
+  "ja": "7時に夕食が出されるとき、七面鳥はオーブンで5時間焼かれ続けていることになる。",
+  "why": "未来の基準時まで続く動作なので未来完了進行形。",
+  "wrong": {
+   "has been roasting": "7時に夕食が出されるという未来の基準時なので現在完了進行形は合わない。",
+   "had been roasting": "未来の話なので過去完了進行形は合わない。",
+   "is roasting": "for five hours と未来の基準時があるので現在進行形は合わない。"
+  }
+ },
+ {
+  "id": "JI-O-052",
+  "unit": "時制",
+  "level": "応用",
+  "set": 6,
+  "card": "JI-13",
+  "type": "空所補充",
+  "stem": "Researchers ( ) the effects of the drug for five years, and the results look promising.",
+  "choices": [
+   "study",
+   "are studying",
+   "had been studying",
+   "have been studying"
+  ],
+  "answer": "have been studying",
+  "ja": "研究者たちはその薬の効果を5年間研究し続けており、結果は有望に見える。",
+  "why": "今まで5年間続いている動作なので現在完了進行形。",
+  "wrong": {
+   "are studying": "for five years と現在進行形は合わない。",
+   "study": "for five years と現在形は合わない。",
+   "had been studying": "the results look と現在の話なので過去完了進行形は合わない。"
+  }
+ },
+ {
+  "id": "JI-O-053",
+  "unit": "時制",
+  "level": "応用",
+  "set": 6,
+  "card": "JI-10",
+  "type": "空所補充",
+  "stem": "When ( ) you realize you had left your bag on the train?",
+  "choices": [
+   "had",
+   "did",
+   "have",
+   "were"
+  ],
+  "answer": "did",
+  "ja": "電車にかばんを置き忘れたことにいつ気づいたの？",
+  "why": "When ～? は過去の時点をたずねるので did＋原形。置き忘れたのはそれより前なので had left。",
+  "wrong": {
+   "had": "had のあとに原形 realize は続かない。",
+   "have": "When の疑問文は現在完了と使えない。have のあとは過去分詞も必要。",
+   "were": "were のあとに原形 realize は続かない。"
+  }
+ },
+ {
+  "id": "JI-O-054",
+  "unit": "時制",
+  "level": "応用",
+  "set": 6,
+  "card": "JI-05",
+  "type": "空所補充",
+  "stem": "I was surprised to learn that the Eiffel Tower ( ) in only about two years.",
+  "choices": [
+   "had built",
+   "is built",
+   "was built",
+   "has been built"
+  ],
+  "answer": "was built",
+  "ja": "エッフェル塔がわずか2年ほどで建てられたと知って驚いた。",
+  "why": "歴史上の事実の受け身なので、主節が過去でも過去形 was built。",
+  "wrong": {
+   "has been built": "過去の歴史上の出来事なので現在完了は合わない。",
+   "is built": "過去の出来事なので現在形は合わない。",
+   "had built": "塔は「建てられた」側なので受け身が必要。"
+  }
+ },
+ {
+  "id": "JI-O-055",
+  "unit": "時制",
+  "level": "応用",
+  "set": 6,
+  "card": "JI-07",
+  "type": "空所補充",
+  "stem": "Don't hand in the paper until you ( ) it carefully.",
+  "choices": [
+   "will have checked",
+   "were checking",
+   "had checked",
+   "have checked"
+  ],
+  "answer": "have checked",
+  "ja": "答案は注意深く見直し終えるまで提出してはいけない。",
+  "why": "until 節の中で完了を表すので現在完了 have checked。",
+  "wrong": {
+   "will have checked": "until 節は時の副詞節なので未来完了は使わない。",
+   "had checked": "これからのことなので過去完了は合わない。",
+   "were checking": "これからのことなので過去進行形は合わない。"
+  }
+ },
+ {
+  "id": "JI-O-056",
+  "unit": "時制",
+  "level": "応用",
+  "set": 6,
+  "card": "JI-19",
+  "type": "空所補充",
+  "stem": "When I got back to my car, I found that someone ( ) a note on the windshield.",
+  "choices": [
+   "will leave",
+   "had left",
+   "leaves",
+   "has left"
+  ],
+  "answer": "had left",
+  "ja": "車に戻ると、誰かがフロントガラスにメモを残していた。",
+  "why": "見つけた（過去）より前の出来事なので大過去 had left。",
+  "wrong": {
+   "has left": "found（過去）より前の出来事なので現在完了は合わない。",
+   "leaves": "過去の出来事なので現在形は合わない。",
+   "will leave": "見つけた時点より前のことなので未来形は合わない。"
+  }
+ },
+ {
+  "id": "JI-O-057",
+  "unit": "時制",
+  "level": "応用",
+  "set": 6,
+  "card": "JI-23",
+  "type": "空所補充",
+  "stem": "Don't worry. When you arrive at the station, I ( ) for you at the ticket gate.",
+  "choices": [
+   "have waited",
+   "wait",
+   "will be waiting",
+   "was waiting"
+  ],
+  "answer": "will be waiting",
+  "ja": "心配しないで。君が駅に着くころには、改札で待っているから。",
+  "why": "未来の時点（着いたとき）に進行中の動作なので will be waiting。",
+  "wrong": {
+   "was waiting": "これからのことなので過去進行形は合わない。",
+   "have waited": "これからのことなので現在完了は合わない。",
+   "wait": "到着する未来の時点で進行中の動作を表すには will be -ing が必要。"
+  }
+ },
+ {
+  "id": "JI-O-058",
+  "unit": "時制",
+  "level": "応用",
+  "set": 6,
+  "card": "JI-15",
+  "type": "空所補充",
+  "stem": "Sorry, I didn't hear you. I ( ) of something else.",
+  "choices": [
+   "have thought",
+   "was thinking",
+   "think",
+   "thought"
+  ],
+  "answer": "was thinking",
+  "ja": "ごめん、聞いていなかった。別のことを考えていたんだ。",
+  "why": "聞こえなかった過去の時点で考え中だったので過去進行形（think は動作の意味）。",
+  "wrong": {
+   "thought": "聞こえなかったときにずっと続いていた動作なので過去進行形が必要。",
+   "have thought": "過去の一場面の話なので現在完了は合わない。",
+   "think": "didn't hear と過去の話なので現在形は合わない。"
+  }
+ },
+ {
+  "id": "JI-O-059",
+  "unit": "時制",
+  "level": "応用",
+  "set": 6,
+  "card": "JI-18",
+  "type": "空所補充",
+  "stem": "Until he joined our team, Mark ( ) a soccer ball.",
+  "choices": [
+   "had never kicked",
+   "never kicks",
+   "has never kicked",
+   "will never kick"
+  ],
+  "answer": "had never kicked",
+  "ja": "うちのチームに入るまで、マークはサッカーボールをけったことがなかった。",
+  "why": "加わった（過去）時点までの経験の否定なので had never kicked。",
+  "wrong": {
+   "has never kicked": "joined（過去）が基準なので現在完了は合わない。",
+   "never kicks": "過去の話なので現在形は合わない。",
+   "will never kick": "過去の話なので未来形は合わない。"
+  }
+ },
+ {
+  "id": "JI-O-060",
+  "unit": "時制",
+  "level": "応用",
+  "set": 6,
+  "card": "JI-12",
+  "type": "空所補充",
+  "stem": "My grandfather ( ) overseas many times, so he is a great travel guide.",
+  "choices": [
+   "was going",
+   "is going",
+   "had been",
+   "has been"
+  ],
+  "answer": "has been",
+  "ja": "祖父は何度も海外に行ったことがあるので、すばらしい旅行ガイドだ。",
+  "why": "経験（行ったことがある）は have been。overseas は副詞なので to は不要。",
+  "wrong": {
+   "had been": "過去の基準時がないので過去完了は使えない。",
+   "is going": "many times（何度も）は経験の回数。進行形は合わない。",
+   "was going": "many times は経験の回数。過去進行形は合わない。"
+  }
+ }
+]

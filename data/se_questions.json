@@ -1,0 +1,6212 @@
+[
+ {
+  "id": "SE-K-001",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "SE-02",
+  "type": "空所補充",
+  "stem": "My grandfather is ninety, ( ) yet he still swims every morning.",
+  "choices": [
+   "for",
+   "so",
+   "or",
+   "and"
+  ],
+  "answer": "and",
+  "ja": "祖父は90歳だ。それなのに今でも毎朝泳いでいる。",
+  "why": "and yet で「それなのに」。90歳なのに毎朝泳ぐという意外さを表す。",
+  "wrong": {
+   "so": "so yet という組み合わせはない。",
+   "or": "or yet という組み合わせはない。",
+   "for": "for yet という組み合わせはない。"
+  }
+ },
+ {
+  "id": "SE-K-002",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "SE-09",
+  "type": "空所補充",
+  "stem": "This dictionary is useful ( ) it has many example sentences.",
+  "choices": [
+   "so that",
+   "except that",
+   "in that",
+   "in which"
+  ],
+  "answer": "in that",
+  "ja": "この辞書は例文が多いという点で役に立つ。",
+  "why": "in that ～ で「～という点で」。役に立つ理由となる点を示す。",
+  "wrong": {
+   "except that": "except that は「～を除けば」で意味が逆になる。",
+   "so that": "so that は「～するように」の目的で意味が合わない。",
+   "in which": "in which は関係詞で、先行詞が必要。"
+  }
+ },
+ {
+  "id": "SE-K-003",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "SE-16",
+  "type": "空所補充",
+  "stem": "I wrote her address in my notebook ( ) I should forget it.",
+  "choices": [
+   "in order that",
+   "so that",
+   "lest",
+   "unless"
+  ],
+  "answer": "lest",
+  "ja": "忘れないように彼女の住所をノートに書いた。",
+  "why": "lest S should ～ で「～しないように」。lest 自体に否定の意味がある。",
+  "wrong": {
+   "so that": "so that だと「忘れるために」となり意味が逆。",
+   "unless": "unless は「～しない限り」で意味が通らない。",
+   "in order that": "in order that も「忘れるために」となり意味が逆。"
+  }
+ },
+ {
+  "id": "SE-K-004",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "SE-24",
+  "type": "空所補充",
+  "stem": "Do it ( ) I told you.",
+  "choices": [
+   "so",
+   "as",
+   "that",
+   "what"
+  ],
+  "answer": "as",
+  "ja": "私が言ったようにやりなさい。",
+  "why": "as S V で「～のように」。",
+  "wrong": {
+   "that": "that では「～のように」の意味にならない。",
+   "what": "what は「～すること」で、do it の後に置けない。",
+   "so": "so は「だから」で意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-K-005",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "SE-21",
+  "type": "空所補充",
+  "stem": "She smiled ( ) she was feeling sad inside.",
+  "choices": [
+   "so",
+   "though",
+   "because",
+   "unless"
+  ],
+  "answer": "though",
+  "ja": "心の中では悲しかったが、彼女はほほえんだ。",
+  "why": "「悲しいのにほほえんだ」という譲歩なので though。",
+  "wrong": {
+   "because": "because だと「悲しいからほほえんだ」となり不自然。",
+   "unless": "unless は「～でなければ」で意味が通らない。",
+   "so": "so は「だから」で因果関係が合わない。"
+  }
+ },
+ {
+  "id": "SE-K-006",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "SE-12",
+  "type": "空所補充",
+  "stem": "I'll send you the photos when I ( ) back from my trip.",
+  "choices": [
+   "come",
+   "will come",
+   "am coming",
+   "came"
+  ],
+  "answer": "come",
+  "ja": "旅行から帰ったら写真を送るね。",
+  "why": "時を表す副詞節（when ～）の中は、未来のことでも現在形。",
+  "wrong": {
+   "will come": "副詞節の中に will は使わない。",
+   "came": "これからのことなので過去形は合わない。",
+   "am coming": "1回の動作なので進行形は不自然で、現在形を使う。"
+  }
+ },
+ {
+  "id": "SE-K-007",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "SE-05",
+  "type": "空所補充",
+  "stem": "Both Mika and her cousin ( ) members of the tennis club.",
+  "choices": [
+   "was",
+   "is",
+   "has been",
+   "are"
+  ],
+  "answer": "are",
+  "ja": "ミカもいとこもテニス部の部員だ。",
+  "why": "both A and B は複数扱いなので are。",
+  "wrong": {
+   "is": "is は単数扱いの形。",
+   "was": "was は単数扱いの形。",
+   "has been": "has been は単数扱いの形。"
+  }
+ },
+ {
+  "id": "SE-K-008",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "SE-18",
+  "type": "空所補充",
+  "stem": "There were ( ) people in the hall that we couldn't find a seat.",
+  "choices": [
+   "such many",
+   "so much",
+   "very many",
+   "so many"
+  ],
+  "answer": "so many",
+  "ja": "ホールにはとても多くの人がいたので、私たちは席を見つけられなかった。",
+  "why": "many の前は such ではなく so。so many＋複数名詞＋that ～。",
+  "wrong": {
+   "such many": "many の前に such は置かない。",
+   "so much": "much は数えられない名詞に使う。",
+   "very many": "very many は that 節と組まない。"
+  }
+ },
+ {
+  "id": "SE-K-009",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "SE-01",
+  "type": "空所補充",
+  "stem": "My grandmother enjoys growing vegetables and ( ) flowers in her garden.",
+  "choices": [
+   "plant",
+   "for planting",
+   "planting",
+   "to plant"
+  ],
+  "answer": "planting",
+  "ja": "祖母は庭で野菜を育てたり花を植えたりするのを楽しんでいる。",
+  "why": "enjoy の目的語 growing と and で並ぶので、同じ ～ing 形の planting。",
+  "wrong": {
+   "to plant": "enjoy の後に to do は続かず、growing とも形がそろわない。",
+   "plant": "原形では growing と形がそろわない。",
+   "for planting": "前置詞 for は不要で、growing と並ばない。"
+  }
+ },
+ {
+  "id": "SE-K-010",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "SE-13",
+  "type": "空所補充",
+  "stem": "Please return the key ( ) you leave the hotel.",
+  "choices": [
+   "until",
+   "during",
+   "before",
+   "since"
+  ],
+  "answer": "before",
+  "ja": "ホテルを出る前に鍵を返してください。",
+  "why": "「～する前に」なので before。",
+  "wrong": {
+   "until": "until は「～までずっと」の継続で、return と合わない。",
+   "since": "since は「～以来」で意味が合わない。",
+   "during": "during は前置詞で、後ろに S V を置けない。"
+  }
+ },
+ {
+  "id": "SE-K-011",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "SE-01",
+  "type": "空所補充",
+  "stem": "Shall we meet at the library ( ) at the station? Which is better for you?",
+  "choices": [
+   "but",
+   "and",
+   "or",
+   "so"
+  ],
+  "answer": "or",
+  "ja": "図書館で会いましょうか、それとも駅にしましょうか。どちらが都合がいいですか。",
+  "why": "「どちらが都合がいいか」と選ばせているので or。",
+  "wrong": {
+   "and": "and だと両方の場所で会うことになり、「どちらが」と合わない。",
+   "but": "but は逆接で、場所を並べる意味にならない。",
+   "so": "so は「だから」で意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-K-012",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "SE-21",
+  "type": "空所補充",
+  "stem": "Even ( ) she is rich, she lives in a small apartment.",
+  "choices": [
+   "but",
+   "that",
+   "though",
+   "so"
+  ],
+  "answer": "though",
+  "ja": "彼女は裕福なのに小さなアパートに住んでいる。",
+  "why": "裕福だという事実を前提に「～なのに」と言うので even though。",
+  "wrong": {
+   "so": "even so は副詞句で、後ろに S V を続けられない。",
+   "that": "even that という接続詞はない。",
+   "but": "even but という形はない。"
+  }
+ },
+ {
+  "id": "SE-K-013",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "SE-03",
+  "type": "空所補充",
+  "stem": "Turn off the stove now, ( ) the curry will burn.",
+  "choices": [
+   "or",
+   "but",
+   "so",
+   "and"
+  ],
+  "answer": "or",
+  "ja": "今すぐコンロの火を消しなさい、さもないとカレーが焦げるよ。",
+  "why": "命令文の後が悪い結果（焦げる）なので「さもないと」の or。",
+  "wrong": {
+   "and": "and は「そうすれば」で、火を消せば焦げるという逆の意味になる。",
+   "but": "but は逆接で命令文とつながらない。",
+   "so": "so は「だから」で、命令文＋結果の型にならない。"
+  }
+ },
+ {
+  "id": "SE-K-014",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "SE-14",
+  "type": "空所補充",
+  "stem": "( ) the bell rang, the children ran out to the playground.",
+  "choices": [
+   "So that",
+   "As long as",
+   "As soon as",
+   "As far as"
+  ],
+  "answer": "As soon as",
+  "ja": "ベルが鳴るとすぐに子どもたちは校庭へ走り出た。",
+  "why": "as soon as ～ で「～するとすぐに」。",
+  "wrong": {
+   "As long as": "as long as は「～しさえすれば・～する間」で意味が合わない。",
+   "As far as": "as far as は「～する限りでは」の範囲。",
+   "So that": "so that は目的・結果で、文頭に置くと意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-K-015",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "SE-16",
+  "type": "空所補充",
+  "stem": "The museum opened its doors early ( ) that more people could see the exhibition.",
+  "choices": [
+   "for fear",
+   "so as",
+   "in order",
+   "such"
+  ],
+  "answer": "in order",
+  "ja": "より多くの人が展示を見られるように、博物館は早く開館した。",
+  "why": "in order that S can [could] ～ で「～するために」。",
+  "wrong": {
+   "so as": "so as の後には to do が続き、that は続かない。",
+   "for fear": "for fear that は「～しないように」で意味が逆。",
+   "such": "such that は目的を表さない。"
+  }
+ },
+ {
+  "id": "SE-K-016",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "SE-24",
+  "type": "空所補充",
+  "stem": "( ) the sun went down, the sky turned orange and then purple.",
+  "choices": [
+   "Until",
+   "Because of",
+   "Unless",
+   "As"
+  ],
+  "answer": "As",
+  "ja": "日が沈むにつれて、空はオレンジ色から紫色へと変わった。",
+  "why": "as が「～するにつれて」の意味。日が沈む動きと空の色の変化が並行している。",
+  "wrong": {
+   "Unless": "unless は「～しない限り」で意味が通らない。",
+   "Because of": "because of は前置詞で、後ろに S V を置けない。",
+   "Until": "until だと「日が沈むまで色が変わった」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-K-017",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "SE-06",
+  "type": "空所補充",
+  "stem": "The road was covered with snow, ( ) we stayed at home.",
+  "choices": [
+   "but",
+   "so",
+   "for",
+   "or"
+  ],
+  "answer": "so",
+  "ja": "道が雪で覆われていたので、私たちは家にいた。",
+  "why": "前が原因（雪）、後ろが結果（家にいた）なので「だから」の so。",
+  "wrong": {
+   "for": "for だと「家にいたから雪が積もった」と因果が逆になる。",
+   "but": "but は逆接で、因果関係を表せない。",
+   "or": "or では意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-K-018",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "SE-12",
+  "type": "空所補充",
+  "stem": "If the bus ( ) late again, I'll complain to the company.",
+  "choices": [
+   "is",
+   "has",
+   "will be",
+   "was"
+  ],
+  "answer": "is",
+  "ja": "またバスが遅れたら、会社に苦情を言うつもりだ。",
+  "why": "条件を表す副詞節（if ～）の中は、未来のことでも現在形。",
+  "wrong": {
+   "will be": "条件の副詞節に will は使わない。",
+   "was": "was では仮定・過去の意味になり、I'll と合わない。",
+   "has": "has late という形はない。"
+  }
+ },
+ {
+  "id": "SE-K-019",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "SE-10",
+  "type": "空所補充",
+  "stem": "She was the first student ( ) solved the puzzle.",
+  "choices": [
+   "that",
+   "where",
+   "what",
+   "whose"
+  ],
+  "answer": "that",
+  "ja": "彼女はそのパズルを解いた最初の生徒だった。",
+  "why": "先行詞 the first student、solved の主語が欠けているので関係代名詞 that。",
+  "wrong": {
+   "what": "先行詞があるので what は使えない。",
+   "whose": "whose の後には名詞が必要。",
+   "where": "where は場所の先行詞で、後ろが完全な文のとき。"
+  }
+ },
+ {
+  "id": "SE-K-020",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "SE-19",
+  "type": "空所補充",
+  "stem": "The doctor won't see you ( ) you have an appointment.",
+  "choices": [
+   "because",
+   "unless",
+   "if",
+   "while"
+  ],
+  "answer": "unless",
+  "ja": "予約がなければ医者は診てくれない。",
+  "why": "unless＝if ～ not。「予約がなければ診ない」。",
+  "wrong": {
+   "if": "if だと「予約があれば診ない」となり意味が通らない。",
+   "because": "because だと「予約があるから診ない」となり意味が通らない。",
+   "while": "while は「～する間」で意味が合わない。"
+  }
+ },
+ {
+  "id": "SE-K-021",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "SE-06",
+  "type": "空所補充",
+  "stem": "We stopped talking, ( ) the teacher had come into the room.",
+  "choices": [
+   "for",
+   "but",
+   "or",
+   "so"
+  ],
+  "answer": "for",
+  "ja": "私たちは話をやめた。先生が教室に入ってきたからだ。",
+  "why": "前の出来事の理由を後から付け足す for。",
+  "wrong": {
+   "so": "so だと「話をやめたから先生が入ってきた」と因果が逆になる。",
+   "but": "but は逆接で意味が通らない。",
+   "or": "or は選択で意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-K-022",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "SE-19",
+  "type": "空所補充",
+  "stem": "Write down my phone number ( ) you get lost.",
+  "choices": [
+   "though",
+   "in case",
+   "unless",
+   "so that"
+  ],
+  "answer": "in case",
+  "ja": "道に迷った場合に備えて、私の電話番号を書いておきなさい。",
+  "why": "in case S V で「～する場合に備えて」。",
+  "wrong": {
+   "unless": "unless だと「迷わなければ書け」となり意味が通らない。",
+   "so that": "so that だと「迷うように」となり意味が通らない。",
+   "though": "though は事実について使い、これからのことには合わない。"
+  }
+ },
+ {
+  "id": "SE-K-023",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "SE-14",
+  "type": "空所補充",
+  "stem": "( ) he heard the news, he called his parents.",
+  "choices": [
+   "At the moment",
+   "In a moment",
+   "For the moment",
+   "The moment"
+  ],
+  "answer": "The moment",
+  "ja": "その知らせを聞いたとたん、彼は両親に電話した。",
+  "why": "the moment S V で「～したとたんに」。名詞から生まれた接続詞。",
+  "wrong": {
+   "At the moment": "at the moment は「今のところ」の副詞句で、S V をつなげない。",
+   "In a moment": "in a moment は「すぐに」の副詞句で、S V をつなげない。",
+   "For the moment": "for the moment は「当面は」の副詞句。"
+  }
+ },
+ {
+  "id": "SE-K-024",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "SE-01",
+  "type": "空所補充",
+  "stem": "The students cleaned the classroom, washed the windows, ( ) went home.",
+  "choices": [
+   "but",
+   "or",
+   "and",
+   "nor"
+  ],
+  "answer": "and",
+  "ja": "生徒たちは教室を掃除し、窓をふき、そして帰宅した。",
+  "why": "3つの動作を順に並べる A, B, and C の形なので and。",
+  "wrong": {
+   "or": "or だと「どれか1つ」になり、続けてした動作の意味にならない。",
+   "but": "前の内容と反対の関係ではないので but は不自然。",
+   "nor": "nor は否定文の後で「～もない」の意味。"
+  }
+ },
+ {
+  "id": "SE-K-025",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "SE-10",
+  "type": "空所補充",
+  "stem": "The plan ( ) she suggested at the meeting was accepted.",
+  "choices": [
+   "when",
+   "that",
+   "what",
+   "where"
+  ],
+  "answer": "that",
+  "ja": "彼女が会議で提案した計画は受け入れられた。",
+  "why": "suggested の目的語が欠けているので、plan を先行詞とする関係代名詞 that。",
+  "wrong": {
+   "what": "先行詞 plan があるので what は使えない。",
+   "where": "where は場所の先行詞で後ろが完全な文のとき。",
+   "when": "when は時の先行詞で後ろが完全な文のとき。"
+  }
+ },
+ {
+  "id": "SE-K-026",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "SE-03",
+  "type": "空所補充",
+  "stem": "Take this medicine, ( ) you'll feel better soon.",
+  "choices": [
+   "but",
+   "and",
+   "or",
+   "otherwise"
+  ],
+  "answer": "and",
+  "ja": "この薬を飲みなさい、そうすればすぐによくなりますよ。",
+  "why": "命令文の後がよい結果なので「そうすれば」の and。",
+  "wrong": {
+   "or": "or は「さもないと」で、飲まないとよくなるという逆の意味になる。",
+   "otherwise": "otherwise も「さもないと」で意味が逆。",
+   "but": "but は逆接で意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-K-027",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "SE-12",
+  "type": "空所補充",
+  "stem": "Please wait here until your name ( ).",
+  "choices": [
+   "is called",
+   "was called",
+   "will be called",
+   "calls"
+  ],
+  "answer": "is called",
+  "ja": "名前が呼ばれるまでここでお待ちください。",
+  "why": "until の副詞節は現在形。名前は「呼ばれる」ので受動態の is called。",
+  "wrong": {
+   "will be called": "副詞節の中に will は使わない。",
+   "was called": "これからのことなので過去形は合わない。",
+   "calls": "名前は「呼ばれる」側なので能動態は誤り。"
+  }
+ },
+ {
+  "id": "SE-K-028",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "SE-22",
+  "type": "空所補充",
+  "stem": "( ) as the bag was, the little boy carried it all the way home.",
+  "choices": [
+   "The heavy",
+   "Heaviness",
+   "Heavily",
+   "Heavy"
+  ],
+  "answer": "Heavy",
+  "ja": "かばんは重かったが、その小さな男の子は家までずっと運んだ。",
+  "why": "形容詞＋as S V で「～だけれど」。the bag was heavy の heavy が前に出た形。",
+  "wrong": {
+   "Heavily": "副詞は be 動詞の補語にならない。",
+   "Heaviness": "the bag was heaviness とは言えない。",
+   "The heavy": "形容詞に the をつけると「重いもの」の意味になり、文が成り立たない。"
+  }
+ },
+ {
+  "id": "SE-K-029",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "SE-16",
+  "type": "空所補充",
+  "stem": "Turn down the TV so that the baby ( ) wake up.",
+  "choices": [
+   "won't",
+   "can",
+   "may",
+   "will"
+  ],
+  "answer": "won't",
+  "ja": "赤ちゃんが目を覚まさないようにテレビの音を小さくして。",
+  "why": "「目を覚まさないように」なので so that の中は否定の won't。",
+  "wrong": {
+   "will": "will だと「起きるように」となり意味が逆。",
+   "can": "can だと「起きられるように」となり意味が逆。",
+   "may": "may だと「起きるように」となり意味が逆。"
+  }
+ },
+ {
+  "id": "SE-K-030",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "SE-24",
+  "type": "空所補充",
+  "stem": "( ) I said before, the test will be on Friday.",
+  "choices": [
+   "What",
+   "That",
+   "Which",
+   "As"
+  ],
+  "answer": "As",
+  "ja": "前にも言ったように、テストは金曜日です。",
+  "why": "As S V で「～のように」。As I said before＝「前にも言ったように」。",
+  "wrong": {
+   "That": "That では「～のように」の意味にならない。",
+   "What": "What I said before では文の主語になり、後ろの文とつながらない。",
+   "Which": "Which は先行詞が必要で、ここでは使えない。"
+  }
+ },
+ {
+  "id": "SE-K-031",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "SE-14",
+  "type": "空所補充",
+  "stem": "The movie had no sooner begun ( ) the fire alarm went off.",
+  "choices": [
+   "then",
+   "than",
+   "before",
+   "when"
+  ],
+  "answer": "than",
+  "ja": "映画が始まったとたんに火災報知器が鳴った。",
+  "why": "no sooner の相方は than。had no sooner p.p. than ～ で「～するとすぐに」。",
+  "wrong": {
+   "when": "when は hardly / scarcely の相方。",
+   "before": "before も hardly / scarcely の相方。",
+   "then": "then は副詞で、節をつなげない。"
+  }
+ },
+ {
+  "id": "SE-K-032",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "SE-22",
+  "type": "空所補充",
+  "stem": "Busy ( ) he was, he always found time to read to his children.",
+  "choices": [
+   "that",
+   "but",
+   "so",
+   "as"
+  ],
+  "answer": "as",
+  "ja": "忙しかったが、彼はいつも子どもたちに本を読んでやる時間を作った。",
+  "why": "形容詞＋as S V で譲歩を表す。",
+  "wrong": {
+   "so": "Busy so he was という形はない。",
+   "but": "but は節の前に置くので、この語順にならない。",
+   "that": "Busy that he was という形はない。"
+  }
+ },
+ {
+  "id": "SE-K-033",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "SE-12",
+  "type": "空所補充",
+  "stem": "We'll start dinner as soon as Dad ( ) home.",
+  "choices": [
+   "gets",
+   "will get",
+   "get",
+   "got"
+  ],
+  "answer": "gets",
+  "ja": "お父さんが帰ってきたらすぐに夕食にしよう。",
+  "why": "as soon as の副詞節は未来のことでも現在形。主語 Dad は単数なので gets。",
+  "wrong": {
+   "will get": "副詞節の中に will は使わない。",
+   "got": "これからのことなので過去形は合わない。",
+   "get": "主語が単数なので s が必要。"
+  }
+ },
+ {
+  "id": "SE-K-034",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "SE-10",
+  "type": "空所補充",
+  "stem": "There will be a time ( ) cars drive themselves on every road.",
+  "choices": [
+   "when",
+   "which",
+   "what",
+   "where"
+  ],
+  "answer": "when",
+  "ja": "どの道路でも車が自動で走る時代が来るだろう。",
+  "why": "先行詞 a time（時）、後ろは完全な文なので関係副詞 when。",
+  "wrong": {
+   "which": "後ろが完全な文なので関係代名詞 which は使えない。",
+   "where": "time は時なので where は合わない。",
+   "what": "先行詞があるので what は使えない。"
+  }
+ },
+ {
+  "id": "SE-K-035",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "SE-03",
+  "type": "空所補充",
+  "stem": "Keep your passport in a safe place, ( ) you might lose it.",
+  "choices": [
+   "unless",
+   "otherwise",
+   "and",
+   "so"
+  ],
+  "answer": "otherwise",
+  "ja": "パスポートは安全な場所にしまっておきなさい、さもないとなくすかもしれません。",
+  "why": "命令文の後が悪い結果なので「さもないと」の otherwise。",
+  "wrong": {
+   "and": "and だと「しまっておけばなくす」となり意味が逆。",
+   "so": "so は「だから」で、しまったからなくすという意味になる。",
+   "unless": "unless は「～しない限り」で意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-K-036",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "SE-24",
+  "type": "空所補充",
+  "stem": "He spends money ( ) he were a millionaire.",
+  "choices": [
+   "as if",
+   "even if",
+   "only if",
+   "if only"
+  ],
+  "answer": "as if",
+  "ja": "彼はまるで大金持ちであるかのようにお金を使う。",
+  "why": "as if＋仮定法過去（were）で「まるで～のように」。",
+  "wrong": {
+   "even if": "even if は「たとえ～でも」で意味が合わない。",
+   "if only": "if only は「～でありさえすれば」と願望を表す。",
+   "only if": "only if は「～の場合に限り」で意味が合わない。"
+  }
+ },
+ {
+  "id": "SE-K-037",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "SE-01",
+  "type": "空所補充",
+  "stem": "He decided to sell his old car and ( ) a new one.",
+  "choices": [
+   "buying",
+   "buy",
+   "buys",
+   "to buying"
+  ],
+  "answer": "buy",
+  "ja": "彼は古い車を売って新しい車を買うことにした。",
+  "why": "decided to sell と and で並ぶ to (buy) の形。2つ目の to は省略できるので buy。",
+  "wrong": {
+   "buying": "～ing では to sell と形がそろわない。",
+   "buys": "buys では decided の目的語として並ばない。",
+   "to buying": "to buying という形はない。"
+  }
+ },
+ {
+  "id": "SE-K-038",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "SE-07",
+  "type": "空所補充",
+  "stem": "My mother says ( ) dinner will be ready at seven.",
+  "choices": [
+   "which",
+   "that",
+   "whether",
+   "what"
+  ],
+  "answer": "that",
+  "ja": "母は夕食が7時にできると言っている。",
+  "why": "says の目的語で「～ということ」なので that（省略も可）。後ろは完全な文。",
+  "wrong": {
+   "what": "後ろが完全な文なので what は使えない。",
+   "which": "which は2つの文をつなぐ接続詞として使えない。",
+   "whether": "say は「～かどうか」の意味では普通使わず、意味も通らない。"
+  }
+ },
+ {
+  "id": "SE-K-039",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "SE-17",
+  "type": "空所補充",
+  "stem": "The soup was ( ) hot that I couldn't eat it.",
+  "choices": [
+   "so",
+   "too",
+   "very",
+   "such"
+  ],
+  "answer": "so",
+  "ja": "スープがとても熱かったので飲めなかった。",
+  "why": "形容詞 hot の前に置き、that 節と組むのは so。",
+  "wrong": {
+   "such": "such の後には名詞が必要。",
+   "very": "very は that 節と組まない。",
+   "too": "too は to do と組み、that 節とは組まない。"
+  }
+ },
+ {
+  "id": "SE-K-040",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "SE-20",
+  "type": "空所補充",
+  "stem": "The train was crowded ( ) there was a festival in town.",
+  "choices": [
+   "because",
+   "because of",
+   "although",
+   "so"
+  ],
+  "answer": "because",
+  "ja": "町でお祭りがあったので電車が混んでいた。",
+  "why": "後ろが S V の理由なので接続詞 because。",
+  "wrong": {
+   "because of": "because of は前置詞で、後ろに S V を置けない。",
+   "so": "so は「だから」で、前後の因果が逆になる。",
+   "although": "although は「～だけれど」で意味が合わない。"
+  }
+ },
+ {
+  "id": "SE-K-041",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "SE-12",
+  "type": "空所補充",
+  "stem": "Don't open the oven door until the timer ( ).",
+  "choices": [
+   "rings",
+   "will ring",
+   "ring",
+   "rang"
+  ],
+  "answer": "rings",
+  "ja": "タイマーが鳴るまでオーブンの扉を開けないで。",
+  "why": "until の副詞節は未来のことでも現在形。主語は単数なので rings。",
+  "wrong": {
+   "will ring": "副詞節の中に will は使わない。",
+   "rang": "これからのことなので過去形は合わない。",
+   "ring": "主語が単数なので s が必要。"
+  }
+ },
+ {
+  "id": "SE-K-042",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "SE-07",
+  "type": "空所補充",
+  "stem": "The trouble is ( ) we don't have enough players for the game.",
+  "choices": [
+   "that",
+   "what",
+   "because",
+   "which"
+  ],
+  "answer": "that",
+  "ja": "困ったことに、試合に必要な人数がそろっていない。",
+  "why": "The trouble is that ～ で「困ったことに～」。補語になる that 節。",
+  "wrong": {
+   "what": "後ろが完全な文なので what は使えない。",
+   "which": "which は補語の名詞節をつくれない。",
+   "because": "is の補語には名詞節が必要で、because は副詞節をつくる。"
+  }
+ },
+ {
+  "id": "SE-K-043",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "SE-04",
+  "type": "空所補充",
+  "stem": "( ) Tom and his sister can ski very well.",
+  "choices": [
+   "Either",
+   "Both",
+   "Neither",
+   "Not only"
+  ],
+  "answer": "Both",
+  "ja": "トムも妹もスキーがとても上手だ。",
+  "why": "A and B と組むのは both。both A and B で「AもBも」。",
+  "wrong": {
+   "Either": "either の相方は or。",
+   "Neither": "neither の相方は nor。",
+   "Not only": "not only の相方は but (also)。"
+  }
+ },
+ {
+  "id": "SE-K-044",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "SE-24",
+  "type": "空所補充",
+  "stem": "I like ( ) she smiles.",
+  "choices": [
+   "what way",
+   "the way how",
+   "how that",
+   "the way"
+  ],
+  "answer": "the way",
+  "ja": "私は彼女のほほえみ方が好きだ。",
+  "why": "the way S V で「～するやり方」。",
+  "wrong": {
+   "the way how": "the way と how は並べて使わない。",
+   "how that": "how that という形はない。",
+   "what way": "what way では「～するやり方」の名詞節にならない。"
+  }
+ },
+ {
+  "id": "SE-K-045",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "SE-10",
+  "type": "空所補充",
+  "stem": "He is the only person ( ) knows the password.",
+  "choices": [
+   "whom",
+   "whose",
+   "that",
+   "what"
+  ],
+  "answer": "that",
+  "ja": "彼はパスワードを知っている唯一の人だ。",
+  "why": "the only person が先行詞、knows の主語が欠けているので関係代名詞 that。",
+  "wrong": {
+   "what": "先行詞があるので what は使えない。",
+   "whose": "whose の後には名詞が必要。",
+   "whom": "whom は目的格で、主語の働きはできない。"
+  }
+ },
+ {
+  "id": "SE-K-046",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "SE-20",
+  "type": "空所補充",
+  "stem": "( ) it was Sunday, the bank was closed.",
+  "choices": [
+   "Since",
+   "Until",
+   "Unless",
+   "So"
+  ],
+  "answer": "Since",
+  "ja": "日曜日だったので銀行は閉まっていた。",
+  "why": "理由を表す since。「日曜日だったので」。",
+  "wrong": {
+   "Until": "until は「～まで」で意味が合わない。",
+   "Unless": "unless は「～でなければ」で意味が通らない。",
+   "So": "So は文頭で理由の節をつくれない。"
+  }
+ },
+ {
+  "id": "SE-K-047",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "SE-01",
+  "type": "空所補充",
+  "stem": "You can come to the party by bus ( ) by train. It's up to you.",
+  "choices": [
+   "nor",
+   "but",
+   "and",
+   "or"
+  ],
+  "answer": "or",
+  "ja": "パーティーにはバスでも電車でも来られます。あなた次第です。",
+  "why": "「あなた次第」とあり、どちらかを選ぶ内容なので or。",
+  "wrong": {
+   "and": "and だと両方を使う意味になり、「あなた次第」と合わない。",
+   "but": "but は逆接で、手段を並べる意味にならない。",
+   "nor": "nor は否定の後でしか使わない。"
+  }
+ },
+ {
+  "id": "SE-K-048",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "SE-22",
+  "type": "空所補充",
+  "stem": "( ) as he was, he understood the problem.",
+  "choices": [
+   "Children",
+   "A child",
+   "Child",
+   "The child"
+  ],
+  "answer": "Child",
+  "ja": "子どもだったけれど、彼はその問題を理解した。",
+  "why": "名詞を前に出すこの形では冠詞をつけない（Child as he was）。",
+  "wrong": {
+   "A child": "この形では名詞に a をつけない。",
+   "The child": "この形では名詞に the をつけない。",
+   "Children": "主語は he なので複数形は合わない。"
+  }
+ },
+ {
+  "id": "SE-K-049",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "SE-15",
+  "type": "空所補充",
+  "stem": "My dog jumps on me ( ) I come home.",
+  "choices": [
+   "at every time",
+   "in time",
+   "on time",
+   "every time"
+  ],
+  "answer": "every time",
+  "ja": "家に帰るたびに、犬が飛びついてくる。",
+  "why": "every time S V で「～するたびに」。名詞から生まれた接続詞。",
+  "wrong": {
+   "at every time": "at every time という接続詞はない。",
+   "in time": "in time は「間に合って」の副詞句。",
+   "on time": "on time は「時間通りに」の副詞句。"
+  }
+ },
+ {
+  "id": "SE-K-050",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "SE-17",
+  "type": "空所補充",
+  "stem": "The teacher spoke ( ) quickly that I couldn't take notes.",
+  "choices": [
+   "very",
+   "so",
+   "such",
+   "much"
+  ],
+  "answer": "so",
+  "ja": "先生がとても早口だったので、ノートが取れなかった。",
+  "why": "副詞 quickly の前に置き、that 節と組むのは so。",
+  "wrong": {
+   "such": "such は副詞の前に置かない。",
+   "very": "very は that 節と組まない。",
+   "much": "much は原級の副詞 quickly を強めない。"
+  }
+ },
+ {
+  "id": "SE-K-051",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "SE-22",
+  "type": "空所補充",
+  "stem": "Strange ( ) it may sound, it is true.",
+  "choices": [
+   "like",
+   "but",
+   "so",
+   "as"
+  ],
+  "answer": "as",
+  "ja": "奇妙に聞こえるかもしれないが、それは本当だ。",
+  "why": "形容詞＋as S V で「～だけれど」。",
+  "wrong": {
+   "so": "Strange so it may sound という形はない。",
+   "like": "like はこの譲歩の形に使わない。",
+   "but": "but は節の前に置くので、この語順にならない。"
+  }
+ },
+ {
+  "id": "SE-K-052",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "SE-12",
+  "type": "空所補充",
+  "stem": "I don't know when my father ( ) home tonight.",
+  "choices": [
+   "has come",
+   "will come",
+   "comes",
+   "came"
+  ],
+  "answer": "will come",
+  "ja": "父が今夜何時に帰ってくるかわからない。",
+  "why": "when 節は know の目的語（名詞節）なので、未来のことは will で表す。",
+  "wrong": {
+   "comes": "名詞節なので、未来のことは will を使う。",
+   "came": "tonight のことなので過去形は合わない。",
+   "has come": "現在完了では「今夜これから」の意味にならない。"
+  }
+ },
+ {
+  "id": "SE-K-053",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "SE-02",
+  "type": "空所補充",
+  "stem": "I wanted to go hiking, ( ) it rained all day.",
+  "choices": [
+   "and",
+   "so",
+   "or",
+   "but"
+  ],
+  "answer": "but",
+  "ja": "ハイキングに行きたかったが、一日中雨が降った。",
+  "why": "「行きたかった」と「雨が降った」は予想に反する内容なので逆接の but。",
+  "wrong": {
+   "and": "and では前後の対立が表せない。",
+   "so": "so は「だから」で、因果関係にならない。",
+   "or": "or は「または・さもないと」で意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-K-054",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "SE-20",
+  "type": "空所補充",
+  "stem": "( ) the summer vacation has started, I can sleep late every day.",
+  "choices": [
+   "In case",
+   "So that",
+   "Now that",
+   "Even if"
+  ],
+  "answer": "Now that",
+  "ja": "夏休みが始まったので、毎日朝寝坊できる。",
+  "why": "now that S V で「今や～なので」。",
+  "wrong": {
+   "So that": "so that は目的・結果で、文頭のこの形では意味が通らない。",
+   "Even if": "even if は「たとえ～でも」で意味が合わない。",
+   "In case": "in case は「～に備えて」で意味が合わない。"
+  }
+ },
+ {
+  "id": "SE-K-055",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "SE-11",
+  "type": "空所補充",
+  "stem": "I asked her ( ) she wanted to join our club.",
+  "choices": [
+   "whether",
+   "what",
+   "unless",
+   "that"
+  ],
+  "answer": "whether",
+  "ja": "彼女に私たちのクラブに入りたいかどうか尋ねた。",
+  "why": "ask の目的語で「～かどうか」なので whether。",
+  "wrong": {
+   "that": "ask は「～ということ」の that 節をとらない。",
+   "what": "後ろが完全な文なので what は使えない。",
+   "unless": "unless は副詞節で、ask の目的語にならない。"
+  }
+ },
+ {
+  "id": "SE-K-056",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "SE-04",
+  "type": "空所補充",
+  "stem": "You can have either the chicken ( ) the fish for lunch.",
+  "choices": [
+   "but",
+   "nor",
+   "or",
+   "and"
+  ],
+  "answer": "or",
+  "ja": "昼食には鶏肉か魚のどちらかを選べます。",
+  "why": "either A or B で「AかBのどちらか」。",
+  "wrong": {
+   "and": "either と and は組まない。",
+   "nor": "nor は neither と組む。",
+   "but": "but は not A but B などで使う。"
+  }
+ },
+ {
+  "id": "SE-K-057",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "SE-18",
+  "type": "空所補充",
+  "stem": "It was ( ) an exciting game that we forgot the time.",
+  "choices": [
+   "so",
+   "such",
+   "too",
+   "very"
+  ],
+  "answer": "such",
+  "ja": "とてもわくわくする試合だったので、私たちは時間を忘れた。",
+  "why": "a＋形容詞＋名詞の前に置いて that 節と組むのは such。",
+  "wrong": {
+   "so": "so は so exciting a game の語順になる。",
+   "very": "very は冠詞 a の前に置かない。",
+   "too": "too は too exciting a game の語順で、that 節とは組まない。"
+  }
+ },
+ {
+  "id": "SE-K-058",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "SE-07",
+  "type": "空所補充",
+  "stem": "I'm glad ( ) you liked the present.",
+  "choices": [
+   "what",
+   "which",
+   "whether",
+   "that"
+  ],
+  "answer": "that",
+  "ja": "プレゼントを気に入ってもらえてうれしい。",
+  "why": "be glad that ～ で「～してうれしい」。",
+  "wrong": {
+   "what": "後ろが完全な文なので what は使えない。",
+   "which": "which は形容詞の後の節をつくれない。",
+   "whether": "be glad の後に「～かどうか」は続かない。"
+  }
+ },
+ {
+  "id": "SE-K-059",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "SE-25",
+  "type": "空所補充",
+  "stem": "( ) the price is concerned, this computer is the best choice.",
+  "choices": [
+   "As far as",
+   "As soon as",
+   "As long as",
+   "As well as"
+  ],
+  "answer": "As far as",
+  "ja": "値段に関する限り、このコンピュータが一番よい選択だ。",
+  "why": "as far as ～ is concerned で「～に関する限り」（範囲）。",
+  "wrong": {
+   "As long as": "as long as は「～しさえすれば」の条件で意味が合わない。",
+   "As soon as": "as soon as は「～するとすぐに」で意味が合わない。",
+   "As well as": "as well as は「～だけでなく」で節をつなげない。"
+  }
+ },
+ {
+  "id": "SE-K-060",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "SE-15",
+  "type": "空所補充",
+  "stem": "( ) you start this book, you won't be able to stop reading.",
+  "choices": [
+   "Even",
+   "Unless",
+   "Until",
+   "Once"
+  ],
+  "answer": "Once",
+  "ja": "いったんこの本を読み始めたら、やめられなくなるよ。",
+  "why": "once S V で「いったん～すると」。",
+  "wrong": {
+   "Until": "until は「～するまで」で意味が合わない。",
+   "Unless": "unless だと「読み始めなければやめられない」となり意味が通らない。",
+   "Even": "even は副詞で、節をつなげない。"
+  }
+ },
+ {
+  "id": "SE-K-061",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 7,
+  "card": "SE-25",
+  "type": "空所補充",
+  "stem": "You can play outside ( ) you stay in the park.",
+  "choices": [
+   "as far as",
+   "as soon as",
+   "as well as",
+   "as long as"
+  ],
+  "answer": "as long as",
+  "ja": "公園の中にいさえすれば、外で遊んでいいよ。",
+  "why": "as long as S V で「～しさえすれば」（条件）。",
+  "wrong": {
+   "as far as": "as far as は範囲を表し、条件の意味にならない。",
+   "as soon as": "as soon as だと「公園にいたらすぐ遊べる」となり意味が通らない。",
+   "as well as": "as well as は節をつなげない。"
+  }
+ },
+ {
+  "id": "SE-K-062",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 7,
+  "card": "SE-07",
+  "type": "空所補充",
+  "stem": "( ) the earth goes around the sun is known to everyone.",
+  "choices": [
+   "Which",
+   "That",
+   "What",
+   "If"
+  ],
+  "answer": "That",
+  "ja": "地球が太陽のまわりを回っていることは誰もが知っている。",
+  "why": "文の主語になる「～ということ」の名詞節は That。",
+  "wrong": {
+   "What": "後ろが完全な文なので What は使えない。",
+   "Which": "Which は主語の名詞節をつくれない。",
+   "If": "If は文頭で主語になる名詞節をつくれない。"
+  }
+ },
+ {
+  "id": "SE-K-063",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 7,
+  "card": "SE-18",
+  "type": "空所補充",
+  "stem": "She is ( ) a kind teacher that all her students love her.",
+  "choices": [
+   "very",
+   "so",
+   "too",
+   "such"
+  ],
+  "answer": "such",
+  "ja": "彼女はとても親切な先生なので、生徒全員が彼女を慕っている。",
+  "why": "such a＋形容詞＋名詞＋that ～ の形。",
+  "wrong": {
+   "so": "so なら so kind a teacher の語順になる。",
+   "too": "too は that 節と組まず、a の前にも置けない。",
+   "very": "very は a の前に置けない。"
+  }
+ },
+ {
+  "id": "SE-K-064",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 7,
+  "card": "SE-20",
+  "type": "空所補充",
+  "stem": "( ) I was very hungry, I ate two bowls of rice.",
+  "choices": [
+   "As",
+   "Before",
+   "Unless",
+   "Though"
+  ],
+  "answer": "As",
+  "ja": "とてもお腹がすいていたので、ご飯を2杯食べた。",
+  "why": "理由を表す as。「お腹がすいていたので」。",
+  "wrong": {
+   "Unless": "unless は「～でなければ」で意味が通らない。",
+   "Though": "though は「～だけれど」で意味が合わない。",
+   "Before": "before だと「空腹になる前に」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-K-065",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 7,
+  "card": "SE-02",
+  "type": "空所補充",
+  "stem": "Indeed the work was hard, ( ) we enjoyed every minute of it.",
+  "choices": [
+   "for",
+   "so",
+   "but",
+   "or"
+  ],
+  "answer": "but",
+  "ja": "確かに仕事はきつかったが、私たちは一瞬一瞬を楽しんだ。",
+  "why": "Indeed ～, but … で「確かに～だが…」。前後が対立している。",
+  "wrong": {
+   "so": "so だと「きつかったから楽しんだ」となり意味が通らない。",
+   "or": "or は選択・「さもないと」で意味が通らない。",
+   "for": "for は理由を付け足す語で、意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-K-066",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 7,
+  "card": "SE-23",
+  "type": "空所補充",
+  "stem": "I usually walk to school, ( ) my sister takes the bus.",
+  "choices": [
+   "while",
+   "so",
+   "because",
+   "during"
+  ],
+  "answer": "while",
+  "ja": "私はたいてい歩いて学校へ行くが、一方、妹はバスに乗る。",
+  "why": "2人の通学方法を対比する while（～だが一方）。",
+  "wrong": {
+   "during": "during は前置詞で、後ろに S V を置けない。",
+   "so": "so だと「私が歩くから妹はバス」となり不自然。",
+   "because": "because では因果関係になり意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-K-067",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 7,
+  "card": "SE-16",
+  "type": "空所補充",
+  "stem": "Let's take a taxi ( ) we can get there on time.",
+  "choices": [
+   "even if",
+   "in case",
+   "so that",
+   "such that"
+  ],
+  "answer": "so that",
+  "ja": "時間通りに着けるようにタクシーに乗ろう。",
+  "why": "so that S can ～ で「～できるように」（目的）。",
+  "wrong": {
+   "such that": "such that はこの形で目的を表さない。",
+   "in case": "in case は「～する場合に備えて」で、can と合わない。",
+   "even if": "even if は「たとえ～でも」で意味が合わない。"
+  }
+ },
+ {
+  "id": "SE-K-068",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 7,
+  "card": "SE-11",
+  "type": "空所補充",
+  "stem": "( ) you can come or not, please reply by Friday.",
+  "choices": [
+   "Whether",
+   "Unless",
+   "That",
+   "What"
+  ],
+  "answer": "Whether",
+  "ja": "来られても来られなくても、金曜日までに返事をください。",
+  "why": "whether ～ or not で「～であろうとなかろうと」の副詞節。",
+  "wrong": {
+   "Unless": "Unless ～ or not という形はない。",
+   "That": "That ～ or not という形はない。",
+   "What": "What ～ or not という形はなく、後ろも完全な文。"
+  }
+ },
+ {
+  "id": "SE-K-069",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 7,
+  "card": "SE-04",
+  "type": "空所補充",
+  "stem": "My brother speaks not only English ( ) Chinese.",
+  "choices": [
+   "and also",
+   "but also",
+   "as well",
+   "or"
+  ],
+  "answer": "but also",
+  "ja": "兄は英語だけでなく中国語も話す。",
+  "why": "not only A but also B で「AだけでなくBも」。",
+  "wrong": {
+   "and also": "not only の相方は and also ではない。",
+   "or": "or は either と組む。",
+   "as well": "as well は文末に置く副詞で、not only の相方にならない。"
+  }
+ },
+ {
+  "id": "SE-K-070",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 7,
+  "card": "SE-12",
+  "type": "空所補充",
+  "stem": "Before you ( ) the room, turn off the lights.",
+  "choices": [
+   "are leaving",
+   "left",
+   "leave",
+   "will leave"
+  ],
+  "answer": "leave",
+  "ja": "部屋を出る前に明かりを消しなさい。",
+  "why": "before の副詞節は未来のことでも現在形。",
+  "wrong": {
+   "will leave": "副詞節の中に will は使わない。",
+   "left": "これからのことなので過去形は合わない。",
+   "are leaving": "1回の動作を表すので現在形でよく、進行形は不自然。"
+  }
+ },
+ {
+  "id": "SE-K-071",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 8,
+  "card": "SE-16",
+  "type": "空所補充",
+  "stem": "She studied hard ( ) she could pass the exam.",
+  "choices": [
+   "as if",
+   "in order",
+   "so as",
+   "so that"
+  ],
+  "answer": "so that",
+  "ja": "彼女は試験に合格できるように一生懸命勉強した。",
+  "why": "後ろが S＋could なので、目的の接続詞 so that。",
+  "wrong": {
+   "so as": "so as の後は to do で、S V は続かない。",
+   "in order": "in order の後は to do か that が必要。",
+   "as if": "as if は「まるで～のように」で意味が合わない。"
+  }
+ },
+ {
+  "id": "SE-K-072",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 8,
+  "card": "SE-02",
+  "type": "空所補充",
+  "stem": "Excuse me, ( ) could you tell me the way to the museum?",
+  "choices": [
+   "and",
+   "so",
+   "or",
+   "but"
+  ],
+  "answer": "but",
+  "ja": "すみませんが、博物館への道を教えていただけますか。",
+  "why": "Excuse me, but ～ は「すみませんが～」と話しかける決まった表現。",
+  "wrong": {
+   "and": "Excuse me, and ～ とは言わない。",
+   "so": "Excuse me, so ～ とは言わない。",
+   "or": "Excuse me, or ～ とは言わない。"
+  }
+ },
+ {
+  "id": "SE-K-073",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 8,
+  "card": "SE-11",
+  "type": "空所補充",
+  "stem": "We talked about ( ) we should change the plan.",
+  "choices": [
+   "what",
+   "whether",
+   "that",
+   "if"
+  ],
+  "answer": "whether",
+  "ja": "私たちは計画を変えるべきかどうかについて話し合った。",
+  "why": "前置詞 about の後の「～かどうか」は whether だけ。",
+  "wrong": {
+   "if": "前置詞の後に if の節は置けない。",
+   "that": "前置詞の後に that 節は原則置けない。",
+   "what": "後ろが完全な文なので what は使えない。"
+  }
+ },
+ {
+  "id": "SE-K-074",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 8,
+  "card": "SE-05",
+  "type": "空所補充",
+  "stem": "Either the coach or the captain ( ) the team meeting every Monday.",
+  "choices": [
+   "are leading",
+   "leads",
+   "were leading",
+   "lead"
+  ],
+  "answer": "leads",
+  "ja": "毎週月曜日のチームミーティングは、コーチかキャプテンのどちらかが進行する。",
+  "why": "either A or B は B（the captain＝単数）に合わせる。習慣なので現在形 leads。",
+  "wrong": {
+   "lead": "captain は単数なので s が必要。",
+   "are leading": "are は複数の主語に合う形。",
+   "were leading": "were は複数形の過去で、習慣の内容にも合わない。"
+  }
+ },
+ {
+  "id": "SE-K-075",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 8,
+  "card": "SE-21",
+  "type": "空所補充",
+  "stem": "( ) the museum is free, very few people visit it.",
+  "choices": [
+   "Despite",
+   "Because",
+   "Although",
+   "Since"
+  ],
+  "answer": "Although",
+  "ja": "その博物館は無料なのに、訪れる人はほとんどいない。",
+  "why": "「無料なのに人が来ない」という譲歩なので Although。",
+  "wrong": {
+   "Because": "Because だと「無料だから人が来ない」となり意味が通らない。",
+   "Despite": "Despite は前置詞で、後ろに S V を置けない。",
+   "Since": "Since は理由で意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-K-076",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 8,
+  "card": "SE-18",
+  "type": "空所補充",
+  "stem": "It was ( ) that everyone stopped to watch it.",
+  "choices": [
+   "so a beautiful sunset",
+   "a so beautiful sunset",
+   "so beautiful a sunset",
+   "such beautiful a sunset"
+  ],
+  "answer": "so beautiful a sunset",
+  "ja": "とても美しい夕日だったので、みんなが立ち止まって見た。",
+  "why": "so＋形容詞＋a＋名詞の語順。",
+  "wrong": {
+   "such beautiful a sunset": "such なら such a beautiful sunset の語順。",
+   "so a beautiful sunset": "so の後はすぐに形容詞が来る。",
+   "a so beautiful sunset": "a を so の前に置くことはできない。"
+  }
+ },
+ {
+  "id": "SE-K-077",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 8,
+  "card": "SE-13",
+  "type": "空所補充",
+  "stem": "We waited at the station ( ) the last train came.",
+  "choices": [
+   "since",
+   "during",
+   "by the time",
+   "until"
+  ],
+  "answer": "until",
+  "ja": "私たちは最終電車が来るまで駅で待った。",
+  "why": "「来るまでずっと待った」という継続なので until。",
+  "wrong": {
+   "by the time": "by the time は「～までには」で、継続の waited と合わない。",
+   "since": "since は「～以来」で意味が合わない。",
+   "during": "during は前置詞で、後ろに S V を置けない。"
+  }
+ },
+ {
+  "id": "SE-K-078",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 8,
+  "card": "SE-07",
+  "type": "空所補充",
+  "stem": "The point is ( ) we need more volunteers.",
+  "choices": [
+   "which",
+   "of",
+   "what",
+   "that"
+  ],
+  "answer": "that",
+  "ja": "要するに、もっとボランティアが必要だということだ。",
+  "why": "The point is that ～ で「要するに～ということだ」。補語の that 節。",
+  "wrong": {
+   "what": "後ろが完全な文なので what は使えない。",
+   "which": "which は補語の名詞節をつくれない。",
+   "of": "前置詞 of の後に S V は続かない。"
+  }
+ },
+ {
+  "id": "SE-K-079",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 8,
+  "card": "SE-25",
+  "type": "空所補充",
+  "stem": "As ( ) as I can see, there is nothing wrong with the plan.",
+  "choices": [
+   "soon",
+   "well",
+   "far",
+   "long"
+  ],
+  "answer": "far",
+  "ja": "私の見る限り、その計画に問題はない。",
+  "why": "as far as I can see で「私の見る限り」（範囲）。",
+  "wrong": {
+   "long": "as long as は条件・時間で、範囲を表さない。",
+   "soon": "as soon as は「～するとすぐに」で意味が合わない。",
+   "well": "as well as は節をつなげない。"
+  }
+ },
+ {
+  "id": "SE-K-080",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 8,
+  "card": "SE-23",
+  "type": "空所補充",
+  "stem": "Some people like summer, ( ) others like winter.",
+  "choices": [
+   "until",
+   "for",
+   "so",
+   "whereas"
+  ],
+  "answer": "whereas",
+  "ja": "夏が好きな人もいれば、冬が好きな人もいる。",
+  "why": "対比を表す whereas（～だが一方）。",
+  "wrong": {
+   "so": "so は結果を表し、対比にならない。",
+   "for": "for は理由を表し、対比にならない。",
+   "until": "until は「～まで」で意味が合わない。"
+  }
+ },
+ {
+  "id": "SE-K-081",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 9,
+  "card": "SE-13",
+  "type": "空所補充",
+  "stem": "I have lived in this town ( ) I was five.",
+  "choices": [
+   "before",
+   "while",
+   "since",
+   "until"
+  ],
+  "answer": "since",
+  "ja": "私は5歳のときからこの町に住んでいる。",
+  "why": "現在完了形と組んで「～して以来」を表すのは since。",
+  "wrong": {
+   "until": "until は「～までずっと」で、現在完了と意味が合わない。",
+   "before": "before では「5歳より前から」となり、現在完了と合わない。",
+   "while": "while は「～する間」で意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-K-082",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 9,
+  "card": "SE-18",
+  "type": "空所補充",
+  "stem": "She gave us ( ) that we all agreed with her.",
+  "choices": [
+   "so a good advice",
+   "such a good advice",
+   "so good advice",
+   "such good advice"
+  ],
+  "answer": "such good advice",
+  "ja": "彼女がとてもよい助言をくれたので、私たちは全員彼女に賛成した。",
+  "why": "advice は数えられない名詞なので a をつけない。such＋形容詞＋名詞。",
+  "wrong": {
+   "such a good advice": "advice は数えられない名詞なので a はつかない。",
+   "so good advice": "so の後に形容詞＋名詞を続けることはできない。",
+   "so a good advice": "so の後に a は来ない。"
+  }
+ },
+ {
+  "id": "SE-K-083",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 9,
+  "card": "SE-05",
+  "type": "空所補充",
+  "stem": "Neither my parents nor my sister ( ) about the surprise party.",
+  "choices": [
+   "are knowing",
+   "knows",
+   "know",
+   "have known"
+  ],
+  "answer": "knows",
+  "ja": "両親も妹もサプライズパーティーのことを知らない。",
+  "why": "neither A nor B は B（my sister＝単数）に合わせるので knows。",
+  "wrong": {
+   "know": "know は複数の主語に合う形で、B の my sister に合わない。",
+   "are knowing": "know は進行形にしない動詞で、単数にも合わない。",
+   "have known": "have は my sister（単数）に合わない。"
+  }
+ },
+ {
+  "id": "SE-K-084",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 9,
+  "card": "SE-11",
+  "type": "空所補充",
+  "stem": "The teacher asked ( ) or not we had finished the test.",
+  "choices": [
+   "whether",
+   "that",
+   "if",
+   "what"
+  ],
+  "answer": "whether",
+  "ja": "先生は私たちがテストを終えたかどうか尋ねた。",
+  "why": "直後に or not が来るのは whether だけ。",
+  "wrong": {
+   "if": "if or not とは言わない。",
+   "that": "that or not とは言わない。",
+   "what": "what or not とは言わない。"
+  }
+ },
+ {
+  "id": "SE-K-085",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 9,
+  "card": "SE-02",
+  "type": "空所補充",
+  "stem": "The question looked easy, ( ) nobody in the class could answer it.",
+  "choices": [
+   "for",
+   "or",
+   "so",
+   "yet"
+  ],
+  "answer": "yet",
+  "ja": "その問題は簡単そうに見えたが、クラスの誰も答えられなかった。",
+  "why": "「簡単そう」なのに「誰も答えられない」という逆接なので yet（＝but）。",
+  "wrong": {
+   "so": "so だと「簡単そうだから答えられない」となり意味が逆。",
+   "for": "for は前の判断の根拠を示すので合わない。",
+   "or": "or では意味がつながらない。"
+  }
+ },
+ {
+  "id": "SE-K-086",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 9,
+  "card": "SE-23",
+  "type": "空所補充",
+  "stem": "How can you say you're poor ( ) you just bought a new car?",
+  "choices": [
+   "so that",
+   "unless",
+   "until",
+   "when"
+  ],
+  "answer": "when",
+  "ja": "新車を買ったばかりなのに、どうして貧乏だなんて言えるの。",
+  "why": "when が「～なのに」の意味で使われている。",
+  "wrong": {
+   "until": "until は「～まで」で意味が合わない。",
+   "unless": "unless は「～でなければ」で意味が通らない。",
+   "so that": "so that は目的を表し、意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-K-087",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 9,
+  "card": "SE-21",
+  "type": "空所補充",
+  "stem": "I'll go jogging tomorrow even ( ) it rains.",
+  "choices": [
+   "so",
+   "but",
+   "if",
+   "that"
+  ],
+  "answer": "if",
+  "ja": "たとえ明日雨が降ってもジョギングに行く。",
+  "why": "これからのことを仮定して「たとえ～でも」なので even if。",
+  "wrong": {
+   "so": "even so は副詞句で、後ろに S V を続けられない。",
+   "that": "even that という接続詞はない。",
+   "but": "even but という形はない。"
+  }
+ },
+ {
+  "id": "SE-K-088",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 9,
+  "card": "SE-08",
+  "type": "空所補充",
+  "stem": "Everyone was surprised at the news ( ) the old bridge would be rebuilt.",
+  "choices": [
+   "which",
+   "that",
+   "where",
+   "what"
+  ],
+  "answer": "that",
+  "ja": "古い橋が建て直されるという知らせにみんな驚いた。",
+  "why": "news の中身を説明する同格の that。後ろは完全な文。",
+  "wrong": {
+   "which": "which は同格の節をつくれない。",
+   "what": "what は名詞の後に置けない。",
+   "where": "where は場所を表す先行詞の後で使う。"
+  }
+ },
+ {
+  "id": "SE-K-089",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 9,
+  "card": "SE-25",
+  "type": "空所補充",
+  "stem": "You can keep the book as ( ) as you like.",
+  "choices": [
+   "long",
+   "soon",
+   "far",
+   "well"
+  ],
+  "answer": "long",
+  "ja": "好きなだけその本を持っていていいよ。",
+  "why": "as long as you like で「好きなだけ（の間）」（時間）。",
+  "wrong": {
+   "far": "as far as は範囲を表し、期間の意味にならない。",
+   "soon": "as soon as は「～するとすぐに」で意味が通らない。",
+   "well": "as well as は節をつなげない。"
+  }
+ },
+ {
+  "id": "SE-K-090",
+  "unit": "接続詞",
+  "level": "基礎",
+  "set": 9,
+  "card": "SE-16",
+  "type": "空所補充",
+  "stem": "Speak slowly ( ) the children can understand you.",
+  "choices": [
+   "so that",
+   "even if",
+   "though",
+   "unless"
+  ],
+  "answer": "so that",
+  "ja": "子どもたちがわかるように、ゆっくり話してください。",
+  "why": "目的「～できるように」を表すのは so that。",
+  "wrong": {
+   "unless": "unless は「～しない限り」で意味が合わない。",
+   "though": "though は「～だけれど」で意味が合わない。",
+   "even if": "even if は「たとえ～でも」で意味が合わない。"
+  }
+ },
+ {
+  "id": "SE-H-001",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 1,
+  "card": "SE-24",
+  "type": "空所補充",
+  "stem": "He orders us around ( ) he were the boss.",
+  "choices": [
+   "what if",
+   "as if",
+   "even if",
+   "if only"
+  ],
+  "answer": "as if",
+  "ja": "彼はまるで上司であるかのように私たちに命令する。",
+  "why": "as if＋仮定法過去（were）で「まるで～のように」。",
+  "wrong": {
+   "even if": "even if は「たとえ～でも」で意味が合わない。",
+   "what if": "what if は「～したらどうなるだろう」で意味が合わない。",
+   "if only": "if only は「～でありさえすれば」で意味が合わない。"
+  }
+ },
+ {
+  "id": "SE-H-002",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 1,
+  "card": "SE-20",
+  "type": "空所補充",
+  "stem": "( ) everyone is here, let's begin the meeting.",
+  "choices": [
+   "So that",
+   "Even though",
+   "Now that",
+   "Unless"
+  ],
+  "answer": "Now that",
+  "ja": "全員そろったので、会議を始めよう。",
+  "why": "now that S V で「今や～なので」。",
+  "wrong": {
+   "Even though": "even though は「～なのに」で意味が合わない。",
+   "Unless": "unless だと「全員そろわなければ始めよう」となり意味が通らない。",
+   "So that": "so that は目的・結果で、文頭でこの意味にならない。"
+  }
+ },
+ {
+  "id": "SE-H-003",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 1,
+  "card": "SE-16",
+  "type": "空所補充",
+  "stem": "I left early for fear ( ) I might miss the train.",
+  "choices": [
+   "of",
+   "lest",
+   "that",
+   "so"
+  ],
+  "answer": "that",
+  "ja": "電車に乗り遅れるといけないので早めに出た。",
+  "why": "for fear that S might ～ で「～するといけないから」。",
+  "wrong": {
+   "of": "for fear of の後は名詞・動名詞で、S V は続かない。",
+   "lest": "for fear lest という形はない。",
+   "so": "for fear so という形はない。"
+  }
+ },
+ {
+  "id": "SE-H-004",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 1,
+  "card": "SE-04",
+  "type": "空所補充",
+  "stem": "What I need is not money ( ) time.",
+  "choices": [
+   "and",
+   "or",
+   "nor",
+   "but"
+  ],
+  "answer": "but",
+  "ja": "私に必要なのはお金ではなく時間だ。",
+  "why": "not A but B で「AではなくB」。",
+  "wrong": {
+   "and": "not A and B という組み合わせはない。",
+   "or": "not A or B は「AもBも～ない」の意味になり、「AではなくB」の意味にならない。",
+   "nor": "nor は neither と組むか、否定の節の後に置く。"
+  }
+ },
+ {
+  "id": "SE-H-005",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 1,
+  "card": "SE-05",
+  "type": "空所補充",
+  "stem": "Neither he nor his friends ( ) invited to the party.",
+  "choices": [
+   "were",
+   "is",
+   "was",
+   "has been"
+  ],
+  "answer": "were",
+  "ja": "彼も彼の友人たちもパーティーに招待されなかった。",
+  "why": "neither A nor B は B（his friends＝複数）に合わせるので were。",
+  "wrong": {
+   "was": "was は he に合わせた誤り。",
+   "has been": "has は複数の friends に合わない。",
+   "is": "is は複数の friends に合わない。"
+  }
+ },
+ {
+  "id": "SE-H-006",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 1,
+  "card": "SE-02",
+  "type": "空所補充",
+  "stem": "The museum is small, ( ) it attracts many visitors every year.",
+  "choices": [
+   "so",
+   "therefore",
+   "however",
+   "yet"
+  ],
+  "answer": "yet",
+  "ja": "その博物館は小さいが、毎年多くの来館者を集めている。",
+  "why": "「小さい」と「多くの人を集める」は対立する内容なので、接続詞の yet（＝but）。",
+  "wrong": {
+   "therefore": "therefore は副詞で2つの節をつなげず、意味も因果になる。",
+   "however": "however は副詞なので、コンマだけで2つの節をつなげない。",
+   "so": "so だと「小さいから人が集まる」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-H-007",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 1,
+  "card": "SE-13",
+  "type": "空所補充",
+  "stem": "It was not until I lived abroad ( ) I understood my own culture.",
+  "choices": [
+   "since",
+   "when",
+   "that",
+   "before"
+  ],
+  "answer": "that",
+  "ja": "外国に住んで初めて、私は自分の国の文化を理解した。",
+  "why": "It was not until ～ that … で「～して初めて…」。",
+  "wrong": {
+   "when": "not until の強調の形では when は使わない。",
+   "before": "before では意味が通らない。",
+   "since": "since では意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-H-008",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 1,
+  "card": "SE-09",
+  "type": "空所補充",
+  "stem": "The new phone is just like the old one ( ) it is a little lighter.",
+  "choices": [
+   "except that",
+   "so that",
+   "now that",
+   "in that"
+  ],
+  "answer": "except that",
+  "ja": "新しい電話は少し軽いことを除けば、古いものとまったく同じだ。",
+  "why": "except that ～ で「～ということを除けば」。",
+  "wrong": {
+   "in that": "in that だと「軽いという点で同じ」となり意味が通らない。",
+   "so that": "so that は目的・結果で意味が通らない。",
+   "now that": "now that は「今や～なので」で意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-H-009",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 1,
+  "card": "SE-11",
+  "type": "空所補充",
+  "stem": "Ask the teacher ( ) we can use dictionaries in the test.",
+  "choices": [
+   "if",
+   "that",
+   "what",
+   "unless"
+  ],
+  "answer": "if",
+  "ja": "テストで辞書を使えるかどうか先生に聞いてごらん。",
+  "why": "ask の目的語で「～かどうか」なので if（whether も可）。",
+  "wrong": {
+   "that": "ask＋人の後に「～ということ」の that 節は続かない。",
+   "what": "後ろが完全な文なので what は使えない。",
+   "unless": "unless では「聞く内容」にならない。"
+  }
+ },
+ {
+  "id": "SE-H-010",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 1,
+  "card": "SE-14",
+  "type": "空所補充",
+  "stem": "No sooner had I opened the window ( ) a bee flew in.",
+  "choices": [
+   "as",
+   "than",
+   "when",
+   "before"
+  ],
+  "answer": "than",
+  "ja": "窓を開けるとすぐにハチが飛び込んできた。",
+  "why": "no sooner の相方は than。",
+  "wrong": {
+   "when": "when は hardly / scarcely の相方。",
+   "before": "before は hardly / scarcely の相方。",
+   "as": "no sooner と as は組まない。"
+  }
+ },
+ {
+  "id": "SE-H-011",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 2,
+  "card": "SE-04",
+  "type": "空所補充",
+  "stem": "I don't like horror movies, ( ) does my brother.",
+  "choices": [
+   "nor",
+   "or",
+   "and",
+   "so"
+  ],
+  "answer": "nor",
+  "ja": "私はホラー映画が好きではないし、兄も好きではない。",
+  "why": "否定文の後に nor＋倒置（does my brother）で「～もまた…ない」。",
+  "wrong": {
+   "or": "or の後は倒置にならず、意味も通らない。",
+   "and": "and does my brother では否定の意味が続かない。",
+   "so": "so does my brother は肯定文の後で「～もそうだ」。"
+  }
+ },
+ {
+  "id": "SE-H-012",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 2,
+  "card": "SE-12",
+  "type": "空所補充",
+  "stem": "We'll wait inside until the taxi ( ).",
+  "choices": [
+   "came",
+   "comes",
+   "would come",
+   "will come"
+  ],
+  "answer": "comes",
+  "ja": "タクシーが来るまで中で待っていよう。",
+  "why": "until の副詞節は未来のことでも現在形。",
+  "wrong": {
+   "will come": "副詞節の中に will は使わない。",
+   "came": "これからのことなので過去形は合わない。",
+   "would come": "would では仮定・過去の意味になり、主節と合わない。"
+  }
+ },
+ {
+  "id": "SE-H-013",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 2,
+  "card": "SE-13",
+  "type": "空所補充",
+  "stem": "My legs were very tired ( ) we reached the top of the hill.",
+  "choices": [
+   "by the time",
+   "until",
+   "since",
+   "during"
+  ],
+  "answer": "by the time",
+  "ja": "丘の頂上に着くころには、足がとても疲れていた。",
+  "why": "「～するころには（すでに）」を表す by the time。",
+  "wrong": {
+   "until": "until だと「頂上に着くまでずっと疲れていた」となり不自然。",
+   "since": "since は「～以来」で過去形の主節と合わない。",
+   "during": "during は前置詞で、後ろに S V を置けない。"
+  }
+ },
+ {
+  "id": "SE-H-014",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 2,
+  "card": "SE-10",
+  "type": "空所補充",
+  "stem": "This is the first time ( ) I have seen such a big fish.",
+  "choices": [
+   "whose",
+   "that",
+   "which",
+   "what"
+  ],
+  "answer": "that",
+  "ja": "こんなに大きな魚を見たのは初めてだ。",
+  "why": "the first time の後に「～する」と続ける that。後ろは完全な文。",
+  "wrong": {
+   "what": "先行詞 time があるので what は使えない。",
+   "which": "後ろが完全な文なので関係代名詞 which は使えない。",
+   "whose": "whose の後には名詞が必要。"
+  }
+ },
+ {
+  "id": "SE-H-015",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 2,
+  "card": "SE-20",
+  "type": "空所補充",
+  "stem": "\"Why were you late?\" \"( ) I missed the bus.\"",
+  "choices": [
+   "Since",
+   "As",
+   "For",
+   "Because"
+  ],
+  "answer": "Because",
+  "ja": "「どうして遅れたの」「バスに乗り遅れたからです」",
+  "why": "Why ～? に理由を答えるときは Because。",
+  "wrong": {
+   "Since": "since は相手も知っている理由を添える語で、Why の答えには使わない。",
+   "As": "as も軽く理由を添える語で、Why の答えには使わない。",
+   "For": "for は前の文の根拠を付け足す語で、単独の答えには使わない。"
+  }
+ },
+ {
+  "id": "SE-H-016",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 2,
+  "card": "SE-14",
+  "type": "空所補充",
+  "stem": "( ) she entered the room, everyone stopped talking.",
+  "choices": [
+   "At an instant",
+   "The instant",
+   "For an instant",
+   "Instantly that"
+  ],
+  "answer": "The instant",
+  "ja": "彼女が部屋に入った瞬間、全員が話をやめた。",
+  "why": "the instant S V で「～した瞬間に」。",
+  "wrong": {
+   "At an instant": "at an instant は接続詞の働きをしない。",
+   "Instantly that": "instantly that という形はない。",
+   "For an instant": "for an instant は「一瞬の間」の副詞句。"
+  }
+ },
+ {
+  "id": "SE-H-017",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 2,
+  "card": "SE-02",
+  "type": "空所補充",
+  "stem": "I'm sorry to interrupt, ( ) there's a call for you.",
+  "choices": [
+   "so",
+   "but",
+   "and",
+   "for"
+  ],
+  "answer": "but",
+  "ja": "お話し中すみませんが、お電話が入っています。",
+  "why": "I'm sorry to interrupt, but ～ は Excuse me, but と同じく、話しかけるときの前置き。",
+  "wrong": {
+   "so": "so は「だから」で、前置きの表現として使わない。",
+   "and": "and では前置きの表現にならない。",
+   "for": "for は理由を付け足す語で、ここでは意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-H-018",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 2,
+  "card": "SE-24",
+  "type": "空所補充",
+  "stem": "Just as we need food, ( ) plants need sunlight and water.",
+  "choices": [
+   "such",
+   "as",
+   "so",
+   "and"
+  ],
+  "answer": "so",
+  "ja": "私たちに食べ物が必要なのと同じように、植物には日光と水が必要だ。",
+  "why": "Just as A, so B で「A と同じように B」。",
+  "wrong": {
+   "as": "Just as と組むのは so。as は重ねない。",
+   "and": "Just as ～, and という形はない。",
+   "such": "such はこの形で使わない。"
+  }
+ },
+ {
+  "id": "SE-H-019",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 2,
+  "card": "SE-06",
+  "type": "空所補充",
+  "stem": "I believed him, ( ) he had never told me a lie.",
+  "choices": [
+   "therefore",
+   "for",
+   "so",
+   "but"
+  ],
+  "answer": "for",
+  "ja": "私は彼を信じた。彼は一度も私にうそをついたことがなかったからだ。",
+  "why": "前の判断の根拠を後から付け足す for。",
+  "wrong": {
+   "so": "so だと「信じたからうそをつかなかった」と因果が逆になる。",
+   "but": "but は逆接で意味が通らない。",
+   "therefore": "therefore は副詞で節をつなげず、因果も逆になる。"
+  }
+ },
+ {
+  "id": "SE-H-020",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 2,
+  "card": "SE-16",
+  "type": "空所補充",
+  "stem": "Keep the door closed lest the cat ( ) out.",
+  "choices": [
+   "gets not",
+   "should get",
+   "should not get",
+   "doesn't get"
+  ],
+  "answer": "should get",
+  "ja": "猫が外に出ないようにドアを閉めておきなさい。",
+  "why": "lest S (should) 原形 で「～しないように」。lest に否定の意味があるので not は入れない。",
+  "wrong": {
+   "should not get": "lest の後に not を入れると二重否定になる。",
+   "gets not": "gets not という形はなく、not も不要。",
+   "doesn't get": "lest の後に not は入れない。"
+  }
+ },
+ {
+  "id": "SE-H-021",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 3,
+  "card": "SE-02",
+  "type": "空所補充",
+  "stem": "The plan sounded perfect, ( ) something went wrong on the day.",
+  "choices": [
+   "but",
+   "however",
+   "so",
+   "therefore"
+  ],
+  "answer": "but",
+  "ja": "その計画は完璧に思えたが、当日になって何かがうまくいかなかった。",
+  "why": "予想に反する内容をつなぐ接続詞 but。",
+  "wrong": {
+   "however": "however は副詞なので、コンマだけで節をつなげない。",
+   "therefore": "therefore は副詞で、意味も因果になる。",
+   "so": "so だと「完璧だったからうまくいかなかった」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-H-022",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 3,
+  "card": "SE-14",
+  "type": "空所補充",
+  "stem": "We had scarcely started eating ( ) a strong wind blew our tablecloth away.",
+  "choices": [
+   "than",
+   "after",
+   "then",
+   "before"
+  ],
+  "answer": "before",
+  "ja": "食べ始めるとすぐに強い風がテーブルクロスを吹き飛ばした。",
+  "why": "scarcely の相方は when または before。",
+  "wrong": {
+   "than": "than は no sooner の相方。",
+   "then": "then は副詞で節をつなげない。",
+   "after": "scarcely と after は組まない。"
+  }
+ },
+ {
+  "id": "SE-H-023",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 3,
+  "card": "SE-13",
+  "type": "空所補充",
+  "stem": "Please don't call me ( ) I'm driving.",
+  "choices": [
+   "while",
+   "by the time",
+   "during",
+   "until"
+  ],
+  "answer": "while",
+  "ja": "運転中は電話しないでください。",
+  "why": "while S V で「～している間」。",
+  "wrong": {
+   "during": "during は前置詞で、後ろに S V を置けない。",
+   "until": "until だと「運転するまで電話しないで」となり意味が通らない。",
+   "by the time": "by the time は期限で意味が合わない。"
+  }
+ },
+ {
+  "id": "SE-H-024",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 3,
+  "card": "SE-24",
+  "type": "空所補充",
+  "stem": "When in Rome, do ( ) the Romans do.",
+  "choices": [
+   "so",
+   "that",
+   "which",
+   "as"
+  ],
+  "answer": "as",
+  "ja": "郷に入っては郷に従え（ローマではローマ人のするようにせよ）。",
+  "why": "as S V で「～するように」。",
+  "wrong": {
+   "that": "that では「～するように」の意味にならない。",
+   "which": "which は先行詞が必要で、ここでは使えない。",
+   "so": "so は「だから」で意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-H-025",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 3,
+  "card": "SE-16",
+  "type": "空所補充",
+  "stem": "He spoke very quietly so that no one ( ) hear him.",
+  "choices": [
+   "can't",
+   "could",
+   "couldn't",
+   "didn't"
+  ],
+  "answer": "could",
+  "ja": "誰にも聞こえないように、彼はとても小さな声で話した。",
+  "why": "so that S could ～ の形。主語 no one に否定が含まれるので could。",
+  "wrong": {
+   "couldn't": "no one と couldn't で二重否定になる。",
+   "can't": "過去の文なので can't は合わず、二重否定にもなる。",
+   "didn't": "no one と didn't で二重否定になる。"
+  }
+ },
+ {
+  "id": "SE-H-026",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 3,
+  "card": "SE-04",
+  "type": "空所補充",
+  "stem": "Neither the map ( ) the guidebook showed the new road.",
+  "choices": [
+   "nor",
+   "and",
+   "but",
+   "or"
+  ],
+  "answer": "nor",
+  "ja": "地図にもガイドブックにも新しい道路は載っていなかった。",
+  "why": "neither の相方は nor。",
+  "wrong": {
+   "or": "or は either と組む。",
+   "and": "and は both と組む。",
+   "but": "but は not と組む。"
+  }
+ },
+ {
+  "id": "SE-H-027",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 3,
+  "card": "SE-12",
+  "type": "空所補充",
+  "stem": "Do you know if it ( ) tomorrow?",
+  "choices": [
+   "has snowed",
+   "snows",
+   "snowed",
+   "will snow"
+  ],
+  "answer": "will snow",
+  "ja": "明日雪が降るかどうか知っていますか。",
+  "why": "if 節は know の目的語（名詞節）なので、未来のことは will で表す。",
+  "wrong": {
+   "snows": "名詞節なので未来のことには will が必要。",
+   "snowed": "tomorrow と過去形は合わない。",
+   "has snowed": "tomorrow と現在完了形は合わない。"
+  }
+ },
+ {
+  "id": "SE-H-028",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 3,
+  "card": "SE-20",
+  "type": "空所補充",
+  "stem": "( ) the bridge was damaged, the road was closed for a week.",
+  "choices": [
+   "As",
+   "Unless",
+   "Until",
+   "Whether"
+  ],
+  "answer": "As",
+  "ja": "橋が損傷していたので、道路は1週間閉鎖された。",
+  "why": "理由を表す as。",
+  "wrong": {
+   "Unless": "unless は「～でなければ」で意味が通らない。",
+   "Until": "until だと「損傷するまで閉鎖」となり意味が通らない。",
+   "Whether": "whether は「～かどうか」で意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-H-029",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 3,
+  "card": "SE-06",
+  "type": "空所補充",
+  "stem": "It was a national holiday, ( ) the office was closed.",
+  "choices": [
+   "so",
+   "for",
+   "but",
+   "or"
+  ],
+  "answer": "so",
+  "ja": "国民の祝日だったので、事務所は閉まっていた。",
+  "why": "前が原因、後ろが結果なので so。",
+  "wrong": {
+   "for": "for だと「閉まっていたから祝日だった」と因果が逆になる。",
+   "but": "but は逆接で意味が通らない。",
+   "or": "or は意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-H-030",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 3,
+  "card": "SE-11",
+  "type": "空所補充",
+  "stem": "( ) we win or lose, we'll enjoy the game.",
+  "choices": [
+   "Although",
+   "Unless",
+   "If",
+   "Whether"
+  ],
+  "answer": "Whether",
+  "ja": "勝っても負けても、私たちは試合を楽しむつもりだ。",
+  "why": "whether A or B で「AであろうとBであろうと」の副詞節。",
+  "wrong": {
+   "If": "If A or B は「AであろうとBであろうと」の意味にならない。",
+   "Unless": "Unless A or B という形はない。",
+   "Although": "Although A or B という形はない。"
+  }
+ },
+ {
+  "id": "SE-H-031",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 4,
+  "card": "SE-07",
+  "type": "空所補充",
+  "stem": "The good news is ( ) the bridge will reopen next week.",
+  "choices": [
+   "which",
+   "that",
+   "whether",
+   "what"
+  ],
+  "answer": "that",
+  "ja": "よい知らせは、橋が来週通れるようになるということだ。",
+  "why": "補語になる「～ということ」の that 節。",
+  "wrong": {
+   "what": "後ろが完全な文なので what は使えない。",
+   "which": "which は補語の名詞節をつくれない。",
+   "whether": "「～かどうか」では知らせの中身にならない。"
+  }
+ },
+ {
+  "id": "SE-H-032",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 4,
+  "card": "SE-14",
+  "type": "空所補充",
+  "stem": "She called me ( ) she arrived at the hotel.",
+  "choices": [
+   "in a minute",
+   "the minute",
+   "at the minute",
+   "for a minute"
+  ],
+  "answer": "the minute",
+  "ja": "ホテルに着くとすぐに彼女は私に電話してきた。",
+  "why": "the minute S V で「～するとすぐに」。",
+  "wrong": {
+   "in a minute": "in a minute は「すぐに」の副詞句で、S V をつなげない。",
+   "for a minute": "for a minute は「少しの間」の副詞句。",
+   "at the minute": "at the minute は接続詞として使わない。"
+  }
+ },
+ {
+  "id": "SE-H-033",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 4,
+  "card": "SE-20",
+  "type": "空所補充",
+  "stem": "I'm going to bed early ( ) I have to get up at five tomorrow.",
+  "choices": [
+   "though",
+   "unless",
+   "until",
+   "since"
+  ],
+  "answer": "since",
+  "ja": "明日5時に起きなければならないので早く寝る。",
+  "why": "理由を表す since。",
+  "wrong": {
+   "though": "though は「～だけれど」で意味が合わない。",
+   "unless": "unless は「～でなければ」で意味が通らない。",
+   "until": "until は「～まで」で意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-H-034",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 4,
+  "card": "SE-13",
+  "type": "空所補充",
+  "stem": "We had to wait for an hour ( ) the doctor saw us.",
+  "choices": [
+   "since",
+   "before",
+   "by the time",
+   "while"
+  ],
+  "answer": "before",
+  "ja": "医者に診てもらうまでに1時間待たなければならなかった。",
+  "why": "「～する前に1時間待った」で before。",
+  "wrong": {
+   "since": "since は「～以来」で意味が合わない。",
+   "by the time": "by the time は「～までには（終わって）」の期限で、wait と合わない。",
+   "while": "while では「診てもらっている間に待った」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-H-035",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 4,
+  "card": "SE-03",
+  "type": "空所補充",
+  "stem": "Ten more minutes of walking, ( ) you'll see the lake.",
+  "choices": [
+   "and",
+   "so",
+   "but",
+   "or"
+  ],
+  "answer": "and",
+  "ja": "あと10分歩けば湖が見えますよ。",
+  "why": "名詞句＋, and ～ は「命令文, and」と同じく「～すれば…」。",
+  "wrong": {
+   "or": "or だと「あと10分歩かないと湖が見える」となり意味が逆。",
+   "but": "but は逆接で、条件を表さない。",
+   "so": "so は「だから」で、名詞句と組んで条件を表せない。"
+  }
+ },
+ {
+  "id": "SE-H-036",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 4,
+  "card": "SE-04",
+  "type": "空所補充",
+  "stem": "He can speak French as well ( ) English.",
+  "choices": [
+   "but",
+   "so",
+   "as",
+   "and"
+  ],
+  "answer": "as",
+  "ja": "彼は英語だけでなくフランス語も話せる。",
+  "why": "A as well as B で「BだけでなくAも」。",
+  "wrong": {
+   "so": "as well so という形はない。",
+   "but": "as well but という形はない。",
+   "and": "as well and という形はない。"
+  }
+ },
+ {
+  "id": "SE-H-037",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 4,
+  "card": "SE-19",
+  "type": "空所補充",
+  "stem": "We'll go hiking on Sunday, ( ) it doesn't rain.",
+  "choices": [
+   "otherwise",
+   "provided",
+   "unless",
+   "in case"
+  ],
+  "answer": "provided",
+  "ja": "雨が降らなければ、日曜日にハイキングに行こう。",
+  "why": "provided (that) S V で「～という条件で・もし～なら」。",
+  "wrong": {
+   "unless": "unless it doesn't rain では二重否定になり意味が通らない。",
+   "in case": "in case は「～に備えて」で意味が合わない。",
+   "otherwise": "otherwise は副詞で、節をつなげない。"
+  }
+ },
+ {
+  "id": "SE-H-038",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 4,
+  "card": "SE-12",
+  "type": "空所補充",
+  "stem": "If you ( ) your homework by six, you can watch the game.",
+  "choices": [
+   "had finished",
+   "have finished",
+   "will finish",
+   "will have finished"
+  ],
+  "answer": "have finished",
+  "ja": "6時までに宿題を終えたら試合を見てもいいよ。",
+  "why": "条件の副詞節で「～し終えたら」は現在完了形。",
+  "wrong": {
+   "will finish": "副詞節の中に will は使わない。",
+   "will have finished": "副詞節の中に未来完了形は使わない。",
+   "had finished": "過去完了形では仮定法になり、can と合わない。"
+  }
+ },
+ {
+  "id": "SE-H-039",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 4,
+  "card": "SE-24",
+  "type": "空所補充",
+  "stem": "He looked ( ) he had seen a ghost.",
+  "choices": [
+   "even if",
+   "as if",
+   "as long as",
+   "so that"
+  ],
+  "answer": "as if",
+  "ja": "彼はまるで幽霊を見たかのような顔をしていた。",
+  "why": "as if＋仮定法過去完了（had seen）で「まるで～したかのように」。",
+  "wrong": {
+   "so that": "so that は目的・結果で意味が合わない。",
+   "even if": "even if は「たとえ～でも」で意味が合わない。",
+   "as long as": "as long as は条件で意味が合わない。"
+  }
+ },
+ {
+  "id": "SE-H-040",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 4,
+  "card": "SE-11",
+  "type": "空所補充",
+  "stem": "What I want to know is ( ) the shop is open on Mondays.",
+  "choices": [
+   "unless",
+   "whether",
+   "what",
+   "that"
+  ],
+  "answer": "whether",
+  "ja": "私が知りたいのは、その店が月曜日に開いているかどうかだ。",
+  "why": "補語になる「～かどうか」の名詞節は whether。",
+  "wrong": {
+   "that": "「～ということ」では「知りたいこと」の中身にならない。",
+   "what": "後ろが完全な文なので what は使えない。",
+   "unless": "unless は名詞節をつくれない。"
+  }
+ },
+ {
+  "id": "SE-H-041",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 5,
+  "card": "SE-13",
+  "type": "空所補充",
+  "stem": "My brother has changed a lot ( ) he started college.",
+  "choices": [
+   "before",
+   "while",
+   "until",
+   "since"
+  ],
+  "answer": "since",
+  "ja": "兄は大学に入ってから大きく変わった。",
+  "why": "現在完了形と組んで「～して以来」を表す since。",
+  "wrong": {
+   "before": "before では「入学前に変わった」となり現在完了と合わない。",
+   "until": "until は「～までずっと」で意味が通らない。",
+   "while": "while は「～する間」で意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-H-042",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 5,
+  "card": "SE-04",
+  "type": "空所補充",
+  "stem": "The movie was ( ) funny nor interesting.",
+  "choices": [
+   "not only",
+   "both",
+   "neither",
+   "either"
+  ],
+  "answer": "neither",
+  "ja": "その映画はおもしろくもなければ興味深くもなかった。",
+  "why": "nor と組むのは neither。",
+  "wrong": {
+   "either": "either の相方は or。",
+   "both": "both の相方は and。",
+   "not only": "not only の相方は but (also)。"
+  }
+ },
+ {
+  "id": "SE-H-043",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 5,
+  "card": "SE-14",
+  "type": "空所補充",
+  "stem": "No sooner ( ) the stage than the audience began to cheer.",
+  "choices": [
+   "the singer had appeared on",
+   "the singer appeared on",
+   "had the singer appeared on",
+   "had appeared the singer on"
+  ],
+  "answer": "had the singer appeared on",
+  "ja": "歌手が舞台に現れるとすぐに観客は歓声を上げ始めた。",
+  "why": "No sooner が文頭に出ると had S p.p. の倒置になる。",
+  "wrong": {
+   "the singer had appeared on": "文頭の No sooner の後は倒置が必要。",
+   "had appeared the singer on": "倒置では had の直後に主語を置く（had the singer appeared）。",
+   "the singer appeared on": "文頭の No sooner の後は倒置が必要で、時制も過去完了形にする。"
+  }
+ },
+ {
+  "id": "SE-H-044",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 5,
+  "card": "SE-25",
+  "type": "空所補充",
+  "stem": "( ) I am concerned, you can do whatever you like.",
+  "choices": [
+   "As well as",
+   "As far as",
+   "As soon as",
+   "As long as"
+  ],
+  "answer": "As far as",
+  "ja": "私に関する限り、好きなことを何でもしていいよ。",
+  "why": "as far as ～ is concerned で「～に関する限り」（範囲）。",
+  "wrong": {
+   "As long as": "as long as は条件・時間で、be concerned と組まない。",
+   "As soon as": "as soon as は「～するとすぐに」で意味が通らない。",
+   "As well as": "as well as は節をつなげない。"
+  }
+ },
+ {
+  "id": "SE-H-045",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 5,
+  "card": "SE-12",
+  "type": "空所補充",
+  "stem": "Once the new road ( ) completed, it will take only ten minutes to get there.",
+  "choices": [
+   "will be",
+   "has",
+   "was",
+   "is"
+  ],
+  "answer": "is",
+  "ja": "新しい道路が完成すれば、そこへはわずか10分で行けるだろう。",
+  "why": "once の副詞節は未来のことでも現在形。道路は「完成される」ので is completed。",
+  "wrong": {
+   "will be": "副詞節の中に will は使わない。",
+   "was": "これからのことなので過去形は合わない。",
+   "has": "has completed では「道路が完成させた」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-H-046",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 5,
+  "card": "SE-11",
+  "type": "空所補充",
+  "stem": "She hasn't decided ( ) to study abroad.",
+  "choices": [
+   "whether",
+   "that",
+   "what",
+   "if"
+  ],
+  "answer": "whether",
+  "ja": "彼女は留学するかどうか決めていない。",
+  "why": "whether to do で「～すべきかどうか」。to 不定詞の前は whether だけ。",
+  "wrong": {
+   "if": "if to do という形はない。",
+   "that": "that to do という形はない。",
+   "what": "what to do は「何を～するか」で、study abroad の後に目的語が欠けていない。"
+  }
+ },
+ {
+  "id": "SE-H-047",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 5,
+  "card": "SE-20",
+  "type": "空所補充",
+  "stem": "( ) the rainy season is over, we can play tennis outside again.",
+  "choices": [
+   "Now that",
+   "By now",
+   "Now then",
+   "Until now"
+  ],
+  "answer": "Now that",
+  "ja": "梅雨が明けたので、また外でテニスができる。",
+  "why": "now that S V で「今や～なので」。",
+  "wrong": {
+   "Now then": "now then は「さて」の意味の副詞句で、節をつなげない。",
+   "By now": "by now は「今ごろはもう」の副詞句。",
+   "Until now": "until now は「今まで」の副詞句。"
+  }
+ },
+ {
+  "id": "SE-H-048",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 5,
+  "card": "SE-19",
+  "type": "空所補充",
+  "stem": "( ) you need any help, please call me.",
+  "choices": [
+   "In case",
+   "So that",
+   "Even though",
+   "Unless"
+  ],
+  "answer": "In case",
+  "ja": "助けが必要な場合は電話してください。",
+  "why": "in case S V で「～の場合は」。",
+  "wrong": {
+   "Unless": "unless だと「助けが必要でないなら電話して」となり意味が通らない。",
+   "So that": "so that は目的で、文頭でこの意味にならない。",
+   "Even though": "even though は「～なのに」で意味が合わない。"
+  }
+ },
+ {
+  "id": "SE-H-049",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 5,
+  "card": "SE-07",
+  "type": "空所補充",
+  "stem": "I'm afraid ( ) it's going to rain this evening.",
+  "choices": [
+   "what",
+   "which",
+   "if",
+   "that"
+  ],
+  "answer": "that",
+  "ja": "あいにく今晩は雨が降りそうだ。",
+  "why": "be afraid that ～ で「（残念ながら）～と思う」。",
+  "wrong": {
+   "what": "後ろが完全な文なので what は使えない。",
+   "if": "be afraid の後に if 節は続かない。",
+   "which": "which は形容詞の後の名詞節をつくれない。"
+  }
+ },
+ {
+  "id": "SE-H-050",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 5,
+  "card": "SE-03",
+  "type": "空所補充",
+  "stem": "A few more minutes, ( ) the cake will be ready.",
+  "choices": [
+   "or",
+   "but",
+   "otherwise",
+   "and"
+  ],
+  "answer": "and",
+  "ja": "あと数分でケーキができあがります。",
+  "why": "名詞句＋, and ～ で「あと～すれば…」。",
+  "wrong": {
+   "or": "or は「さもないと」で意味が逆。",
+   "otherwise": "otherwise も「さもないと」で意味が逆。",
+   "but": "but は逆接で意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-H-051",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 6,
+  "card": "SE-21",
+  "type": "空所補充",
+  "stem": "( ) he is over eighty, he still climbs mountains.",
+  "choices": [
+   "Despite",
+   "Because",
+   "Although",
+   "Unless"
+  ],
+  "answer": "Although",
+  "ja": "80歳を超えているが、彼は今でも山に登る。",
+  "why": "「80歳を超えているのに」という譲歩で、後ろが S V なので Although。",
+  "wrong": {
+   "Despite": "despite は前置詞で、後ろに S V を置けない。",
+   "Unless": "unless は「～でなければ」で意味が通らない。",
+   "Because": "because では「80歳を超えているから登る」となり不自然。"
+  }
+ },
+ {
+  "id": "SE-H-052",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 6,
+  "card": "SE-13",
+  "type": "空所補充",
+  "stem": "Stay in bed ( ) your fever goes down.",
+  "choices": [
+   "by the time",
+   "since",
+   "while",
+   "until"
+  ],
+  "answer": "until",
+  "ja": "熱が下がるまで寝ていなさい。",
+  "why": "「～するまでずっと」の継続は until。",
+  "wrong": {
+   "by the time": "by the time は期限を表し、継続の stay と合わない。",
+   "since": "since は「～以来」で意味が合わない。",
+   "while": "while だと「熱が下がっている間」となり不自然。"
+  }
+ },
+ {
+  "id": "SE-H-053",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 6,
+  "card": "SE-07",
+  "type": "空所補充",
+  "stem": "What surprised me was ( ) he spoke Japanese so well.",
+  "choices": [
+   "because",
+   "what",
+   "that",
+   "which"
+  ],
+  "answer": "that",
+  "ja": "私が驚いたのは、彼が日本語をとても上手に話したことだ。",
+  "why": "was の補語となる「～ということ」の that 節。",
+  "wrong": {
+   "what": "後ろが完全な文なので what は使えない。",
+   "which": "which は補語の名詞節をつくれない。",
+   "because": "was の後には名詞節が必要で、because は副詞節をつくる。"
+  }
+ },
+ {
+  "id": "SE-H-054",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 6,
+  "card": "SE-12",
+  "type": "空所補充",
+  "stem": "After the meeting ( ), let's have lunch together.",
+  "choices": [
+   "was over",
+   "is over",
+   "will be over",
+   "has over"
+  ],
+  "answer": "is over",
+  "ja": "会議が終わったら一緒に昼食をとろう。",
+  "why": "after の副詞節は未来のことでも現在形。",
+  "wrong": {
+   "will be over": "副詞節の中に will は使わない。",
+   "was over": "これからのことなので過去形は合わない。",
+   "has over": "has over という形はない。"
+  }
+ },
+ {
+  "id": "SE-H-055",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 6,
+  "card": "SE-15",
+  "type": "空所補充",
+  "stem": "( ) you go shopping, could you buy some eggs for me?",
+  "choices": [
+   "By next time",
+   "Next time",
+   "In next time",
+   "For next time"
+  ],
+  "answer": "Next time",
+  "ja": "今度買い物に行くとき、卵を買ってきてくれる？",
+  "why": "next time S V で「今度～するとき」。接続詞の働き。",
+  "wrong": {
+   "By next time": "by next time は「次までに」で、S V をつなげない。",
+   "For next time": "for next time は「次のために」で、S V をつなげない。",
+   "In next time": "in next time という形はない。"
+  }
+ },
+ {
+  "id": "SE-H-056",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 6,
+  "card": "SE-25",
+  "type": "空所補充",
+  "stem": "You may stay here ( ) you keep quiet.",
+  "choices": [
+   "so far as",
+   "as far as",
+   "as well as",
+   "as long as"
+  ],
+  "answer": "as long as",
+  "ja": "静かにしていさえすれば、ここにいてもいい。",
+  "why": "as long as S V で「～しさえすれば」（条件）。",
+  "wrong": {
+   "as far as": "as far as は範囲を表し、条件の意味にならない。",
+   "so far as": "so far as も範囲を表し、条件の意味にならない。",
+   "as well as": "as well as は節をつなげない。"
+  }
+ },
+ {
+  "id": "SE-H-057",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 6,
+  "card": "SE-11",
+  "type": "空所補充",
+  "stem": "The debate over ( ) homework should be banned went on for hours.",
+  "choices": [
+   "what",
+   "that",
+   "whether",
+   "if"
+  ],
+  "answer": "whether",
+  "ja": "宿題を禁止すべきかどうかをめぐる議論は何時間も続いた。",
+  "why": "前置詞 over の後の「～かどうか」は whether だけ。",
+  "wrong": {
+   "if": "前置詞の後に if の節は置けない。",
+   "that": "前置詞の後に that 節は原則置けない。",
+   "what": "後ろが完全な文なので what は使えない。"
+  }
+ },
+ {
+  "id": "SE-H-058",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 6,
+  "card": "SE-19",
+  "type": "空所補充",
+  "stem": "Bring your student ID ( ) they ask for it at the door.",
+  "choices": [
+   "so that",
+   "in case",
+   "as though",
+   "unless"
+  ],
+  "answer": "in case",
+  "ja": "入口で求められる場合に備えて学生証を持ってきなさい。",
+  "why": "in case S V で「～する場合に備えて」。",
+  "wrong": {
+   "unless": "unless だと「求められないなら持ってこい」となり意味が通らない。",
+   "so that": "so that だと「求められるように」となり意味が通らない。",
+   "as though": "as though は「まるで～のように」で意味が合わない。"
+  }
+ },
+ {
+  "id": "SE-H-059",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 6,
+  "card": "SE-03",
+  "type": "空所補充",
+  "stem": "You have to show your ID card, ( ) they won't let you in.",
+  "choices": [
+   "or",
+   "so",
+   "then",
+   "and"
+  ],
+  "answer": "or",
+  "ja": "身分証明書を見せなければ、中に入れてもらえませんよ。",
+  "why": "You have to ～ は命令文と同じ働き。後ろが悪い結果なので or（さもないと）。",
+  "wrong": {
+   "and": "and だと「見せれば入れてもらえない」となり意味が逆。",
+   "so": "so だと「見せるから入れない」となり意味が通らない。",
+   "then": "then は副詞で「それから」。意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-H-060",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 6,
+  "card": "SE-05",
+  "type": "空所補充",
+  "stem": "Not only my parents but also my grandmother ( ) coming to the concert.",
+  "choices": [
+   "have been",
+   "are",
+   "were",
+   "is"
+  ],
+  "answer": "is",
+  "ja": "両親だけでなく祖母もコンサートに来る。",
+  "why": "not only A but also B は B（my grandmother＝単数）に合わせるので is。",
+  "wrong": {
+   "are": "are は my parents に合わせた誤り。",
+   "have been": "have been coming は単数の grandmother に合わない。",
+   "were": "were は複数形で、grandmother に合わない。"
+  }
+ },
+ {
+  "id": "SE-H-061",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 7,
+  "card": "SE-13",
+  "type": "空所補充",
+  "stem": "It won't be long ( ) my little sister starts school.",
+  "choices": [
+   "before",
+   "since",
+   "after",
+   "when"
+  ],
+  "answer": "before",
+  "ja": "もうすぐ妹が学校に通い始める。",
+  "why": "It won't be long before ～ で「まもなく～する」。",
+  "wrong": {
+   "when": "It won't be long when ～ という形はなく、「まもなく～する」の意味にならない。",
+   "since": "since は「～以来」で意味が合わない。",
+   "after": "after では「始めた後長くない」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-H-062",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 7,
+  "card": "SE-07",
+  "type": "空所補充",
+  "stem": "Are you aware ( ) the meeting has been canceled?",
+  "choices": [
+   "which",
+   "of",
+   "what",
+   "that"
+  ],
+  "answer": "that",
+  "ja": "会議が中止になったことに気づいていますか。",
+  "why": "be aware that ～ で「～ということに気づいている」。",
+  "wrong": {
+   "of": "前置詞 of の後に S V は続かない。",
+   "what": "後ろが完全な文なので what は使えない。",
+   "which": "which は形容詞の後の名詞節をつくれない。"
+  }
+ },
+ {
+  "id": "SE-H-063",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 7,
+  "card": "SE-15",
+  "type": "空所補充",
+  "stem": "( ) I make a mistake, my teacher patiently explains it again.",
+  "choices": [
+   "Each time",
+   "At each time",
+   "For each time",
+   "Each other"
+  ],
+  "answer": "Each time",
+  "ja": "私が間違えるたびに、先生は根気よくもう一度説明してくれる。",
+  "why": "each time S V で「～するたびに」。",
+  "wrong": {
+   "At each time": "at each time という接続詞はない。",
+   "Each other": "each other は「お互い」の代名詞。",
+   "For each time": "for each time という接続詞はない。"
+  }
+ },
+ {
+  "id": "SE-H-064",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 7,
+  "card": "SE-03",
+  "type": "空所補充",
+  "stem": "Water the plants every day, ( ) they will die.",
+  "choices": [
+   "but",
+   "unless",
+   "or",
+   "and"
+  ],
+  "answer": "or",
+  "ja": "毎日植物に水をやりなさい、さもないと枯れてしまうよ。",
+  "why": "命令文の後が悪い結果（枯れる）なので or。",
+  "wrong": {
+   "and": "and だと「水をやれば枯れる」となり意味が逆。",
+   "but": "but は逆接で、命令文とこの形で組まない。",
+   "unless": "unless だと「枯れないのでなければ」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-H-065",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 7,
+  "card": "SE-22",
+  "type": "空所補充",
+  "stem": "Try as she ( ), she couldn't solve the puzzle.",
+  "choices": [
+   "was",
+   "had",
+   "should",
+   "might"
+  ],
+  "answer": "might",
+  "ja": "どんなに頑張っても、彼女はそのパズルを解けなかった。",
+  "why": "Try as S might ～ で「どんなに努力しても」。",
+  "wrong": {
+   "was": "Try as she was という形はない。",
+   "had": "Try as she had という形はない。",
+   "should": "Try as she should という形はない。"
+  }
+ },
+ {
+  "id": "SE-H-066",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 7,
+  "card": "SE-25",
+  "type": "空所補充",
+  "stem": "We walked together ( ) the station.",
+  "choices": [
+   "as far as",
+   "as soon as",
+   "so long as",
+   "as long as"
+  ],
+  "answer": "as far as",
+  "ja": "私たちは駅まで一緒に歩いた。",
+  "why": "as far as＋場所で「～まで」（距離）。",
+  "wrong": {
+   "as long as": "as long as の後に場所は来ない。",
+   "so long as": "so long as は条件で、場所は続かない。",
+   "as soon as": "as soon as の後に場所は来ない。"
+  }
+ },
+ {
+  "id": "SE-H-067",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 7,
+  "card": "SE-11",
+  "type": "空所補充",
+  "stem": "Could you check ( ) the library has this book?",
+  "choices": [
+   "what",
+   "if",
+   "unless",
+   "which"
+  ],
+  "answer": "if",
+  "ja": "図書館にこの本があるかどうか調べてもらえますか。",
+  "why": "check の目的語で「～かどうか」。動詞の目的語なので if が使える。",
+  "wrong": {
+   "which": "後ろが完全な文なので which は使えない。",
+   "what": "後ろが完全な文なので what は使えない。",
+   "unless": "unless は名詞節をつくれない。"
+  }
+ },
+ {
+  "id": "SE-H-068",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 7,
+  "card": "SE-13",
+  "type": "空所補充",
+  "stem": "It may be years ( ) scientists find a cure for the disease.",
+  "choices": [
+   "before",
+   "after",
+   "when",
+   "since"
+  ],
+  "answer": "before",
+  "ja": "科学者がその病気の治療法を見つけるのは何年も先かもしれない。",
+  "why": "It may be 期間 before ～ で「～するのは…先だ」。",
+  "wrong": {
+   "since": "since は過去の起点を表し、may be と合わない。",
+   "when": "when ではこの意味にならない。",
+   "after": "after では意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-H-069",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 7,
+  "card": "SE-19",
+  "type": "空所補充",
+  "stem": "The concert will be held outdoors ( ) it rains.",
+  "choices": [
+   "so that",
+   "if",
+   "unless",
+   "in case"
+  ],
+  "answer": "unless",
+  "ja": "雨が降らなければ、コンサートは屋外で行われる。",
+  "why": "unless＝if ～ not。「雨が降らない限り屋外で」。",
+  "wrong": {
+   "if": "if だと「雨が降ったら屋外で」となり意味が通らない。",
+   "in case": "in case だと「雨に備えて屋外で」となり意味が通らない。",
+   "so that": "so that だと「雨が降るように屋外で」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-H-070",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 7,
+  "card": "SE-05",
+  "type": "空所補充",
+  "stem": "The bread, as well as the cakes, ( ) baked fresh every morning.",
+  "choices": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "answer": "is",
+  "ja": "ケーキだけでなくパンも毎朝焼きたてだ。",
+  "why": "A as well as B は A（The bread＝単数）に合わせるので is。",
+  "wrong": {
+   "are": "are は近くの cakes に合わせた誤り。",
+   "have been": "have は単数の bread に合わない。",
+   "were": "were は複数形の過去で、bread にも every morning にも合わない。"
+  }
+ },
+ {
+  "id": "SE-H-071",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 8,
+  "card": "SE-13",
+  "type": "空所補充",
+  "stem": "I didn't know the truth ( ) she told me.",
+  "choices": [
+   "since",
+   "by the time",
+   "until",
+   "during"
+  ],
+  "answer": "until",
+  "ja": "彼女が教えてくれるまで私は真実を知らなかった。",
+  "why": "not A until B で「Bして初めてAする」。",
+  "wrong": {
+   "by the time": "by the time は期限を表し、didn't know と合わない。",
+   "since": "since は「～以来」で過去形の主節と合わない。",
+   "during": "during は前置詞で、後ろに S V を置けない。"
+  }
+ },
+ {
+  "id": "SE-H-072",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 8,
+  "card": "SE-03",
+  "type": "空所補充",
+  "stem": "Be careful with that knife, ( ) you'll cut yourself.",
+  "choices": [
+   "and",
+   "therefore",
+   "so that",
+   "otherwise"
+  ],
+  "answer": "otherwise",
+  "ja": "そのナイフに気をつけなさい、さもないと手を切りますよ。",
+  "why": "命令文の後が悪い結果なので「さもないと」の otherwise。",
+  "wrong": {
+   "therefore": "therefore は「したがって」で意味が通らない。",
+   "and": "and だと「気をつければ手を切る」となり意味が逆。",
+   "so that": "so that だと「手を切るように気をつけろ」となり意味が逆。"
+  }
+ },
+ {
+  "id": "SE-H-073",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 8,
+  "card": "SE-13",
+  "type": "空所補充",
+  "stem": "The snow will have melted ( ) April comes.",
+  "choices": [
+   "by the time",
+   "while",
+   "since",
+   "until"
+  ],
+  "answer": "by the time",
+  "ja": "4月が来るころには雪は解けているだろう。",
+  "why": "未来完了形と組んで「～するころには」の期限を表す by the time。",
+  "wrong": {
+   "until": "until は継続を表し、melted（完了）と合わない。",
+   "since": "since は過去の起点を表し、未来の文と合わない。",
+   "while": "while は「～する間」で意味が合わない。"
+  }
+ },
+ {
+  "id": "SE-H-074",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 8,
+  "card": "SE-25",
+  "type": "空所補充",
+  "stem": "Any day is fine with me ( ) it isn't a Monday.",
+  "choices": [
+   "as long as",
+   "as soon as",
+   "as far as",
+   "as well as"
+  ],
+  "answer": "as long as",
+  "ja": "月曜日でなければ、どの日でも私は大丈夫です。",
+  "why": "as long as S V で「～しさえすれば」（条件）。",
+  "wrong": {
+   "as far as": "as far as は範囲で、条件の意味にならない。",
+   "as soon as": "as soon as は「～するとすぐに」で意味が通らない。",
+   "as well as": "as well as は節をつなげない。"
+  }
+ },
+ {
+  "id": "SE-H-075",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 8,
+  "card": "SE-05",
+  "type": "空所補充",
+  "stem": "Not you but I ( ) responsible for the mistake.",
+  "choices": [
+   "am",
+   "is",
+   "be",
+   "are"
+  ],
+  "answer": "am",
+  "ja": "その失敗の責任はあなたではなく私にある。",
+  "why": "not A but B は B（I）に合わせるので am。",
+  "wrong": {
+   "are": "are は you に合わせた誤り。",
+   "is": "is は I に合わない。",
+   "be": "原形 be は主語の後に置けない。"
+  }
+ },
+ {
+  "id": "SE-H-076",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 8,
+  "card": "SE-19",
+  "type": "空所補充",
+  "stem": "Providing ( ) the weather is good, we'll go fishing.",
+  "choices": [
+   "if",
+   "what",
+   "that",
+   "which"
+  ],
+  "answer": "that",
+  "ja": "天気がよければ釣りに行こう。",
+  "why": "providing (that) S V で「～という条件で」。",
+  "wrong": {
+   "if": "providing if という形はない。",
+   "what": "後ろが完全な文なので what は使えない。",
+   "which": "which は接続詞として使えない。"
+  }
+ },
+ {
+  "id": "SE-H-077",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 8,
+  "card": "SE-11",
+  "type": "空所補充",
+  "stem": "I'll ask my parents ( ) I can stay out late tonight.",
+  "choices": [
+   "if",
+   "that",
+   "unless",
+   "what"
+  ],
+  "answer": "if",
+  "ja": "今夜遅くまで出かけていてもいいか両親に聞いてみる。",
+  "why": "ask の目的語で「～かどうか」なので if。",
+  "wrong": {
+   "that": "ask＋人の後に「～ということ」の that 節は続かない。",
+   "what": "後ろが完全な文なので what は使えない。",
+   "unless": "unless では「聞く内容」にならない。"
+  }
+ },
+ {
+  "id": "SE-H-078",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 8,
+  "card": "SE-15",
+  "type": "空所補充",
+  "stem": "Once you ( ) the rules, the game is easy.",
+  "choices": [
+   "would understand",
+   "understood",
+   "will understand",
+   "understand"
+  ],
+  "answer": "understand",
+  "ja": "いったんルールがわかれば、そのゲームは簡単だ。",
+  "why": "once S V の副詞節は現在形。",
+  "wrong": {
+   "will understand": "副詞節の中に will は使わない。",
+   "understood": "主節が現在形なので過去形は合わない。",
+   "would understand": "would では仮定の意味になり、主節と合わない。"
+  }
+ },
+ {
+  "id": "SE-H-079",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 8,
+  "card": "SE-22",
+  "type": "空所補充",
+  "stem": "Hard ( ) he worked, he couldn't save enough money.",
+  "choices": [
+   "so",
+   "though",
+   "even",
+   "but"
+  ],
+  "answer": "though",
+  "ja": "一生懸命働いたが、彼は十分なお金をためられなかった。",
+  "why": "形容詞・副詞＋though［as］S V で「～だけれど」。",
+  "wrong": {
+   "so": "Hard so he worked という形はない。",
+   "but": "but は節の前に置くので、この語順にならない。",
+   "even": "even は副詞で、節をつなげない。"
+  }
+ },
+ {
+  "id": "SE-H-080",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 8,
+  "card": "SE-07",
+  "type": "空所補充",
+  "stem": "The only problem is ( ) the hotel is far from the station.",
+  "choices": [
+   "which",
+   "that",
+   "where",
+   "what"
+  ],
+  "answer": "that",
+  "ja": "唯一の問題は、ホテルが駅から遠いことだ。",
+  "why": "補語になる「～ということ」の that 節。",
+  "wrong": {
+   "what": "後ろが完全な文なので what は使えない。",
+   "which": "which は補語の名詞節をつくれない。",
+   "where": "where では「どこに～か」となり、問題の中身を表せない。"
+  }
+ },
+ {
+  "id": "SE-H-081",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 9,
+  "card": "SE-13",
+  "type": "空所補充",
+  "stem": "It is three years ( ) we moved to this city.",
+  "choices": [
+   "when",
+   "until",
+   "since",
+   "before"
+  ],
+  "answer": "since",
+  "ja": "この町に引っ越してから3年になる。",
+  "why": "It is［has been］期間 since ～ で「～してから…になる」。",
+  "wrong": {
+   "before": "before では「引っ越す前に3年」となり意味が通らない。",
+   "until": "until では意味が通らない。",
+   "when": "when では「～してから」の意味にならない。"
+  }
+ },
+ {
+  "id": "SE-H-082",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 9,
+  "card": "SE-03",
+  "type": "空所補充",
+  "stem": "Just push this button, ( ) the machine will do the rest.",
+  "choices": [
+   "but",
+   "or",
+   "and",
+   "otherwise"
+  ],
+  "answer": "and",
+  "ja": "このボタンを押すだけで、あとは機械がやってくれます。",
+  "why": "命令文の後がよい結果なので「そうすれば」の and。",
+  "wrong": {
+   "or": "or は「さもないと」で意味が逆。",
+   "but": "but は逆接で意味が通らない。",
+   "otherwise": "otherwise は「さもないと」で意味が逆。"
+  }
+ },
+ {
+  "id": "SE-H-083",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 9,
+  "card": "SE-19",
+  "type": "空所補充",
+  "stem": "( ) an emergency, push this red button.",
+  "choices": [
+   "In case of",
+   "Unless",
+   "Provided",
+   "In case"
+  ],
+  "answer": "In case of",
+  "ja": "緊急の場合は、この赤いボタンを押してください。",
+  "why": "後ろが名詞（an emergency）なので前置詞の in case of。",
+  "wrong": {
+   "In case": "in case は接続詞で、後ろに S V が必要。",
+   "Unless": "unless は接続詞で、後ろに S V が必要。",
+   "Provided": "provided も接続詞で、後ろに S V が必要。"
+  }
+ },
+ {
+  "id": "SE-H-084",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 9,
+  "card": "SE-24",
+  "type": "空所補充",
+  "stem": "( ) the night went on, the music grew louder.",
+  "choices": [
+   "Unless",
+   "As",
+   "So",
+   "During"
+  ],
+  "answer": "As",
+  "ja": "夜が更けるにつれて、音楽はますます大きくなった。",
+  "why": "比例の as「～するにつれて」。grew louder がヒント。",
+  "wrong": {
+   "During": "during は前置詞で、後ろに S V を置けない。",
+   "Unless": "unless は「～しない限り」で意味が通らない。",
+   "So": "So は文頭で節をつなげない。"
+  }
+ },
+ {
+  "id": "SE-H-085",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 9,
+  "card": "SE-25",
+  "type": "空所補充",
+  "stem": "As ( ) as the records show, nobody has ever climbed this cliff.",
+  "choices": [
+   "far",
+   "soon",
+   "well",
+   "long"
+  ],
+  "answer": "far",
+  "ja": "記録が示す限りでは、この崖を登った人は誰もいない。",
+  "why": "as far as the records show で「記録が示す限りでは」（範囲）。",
+  "wrong": {
+   "long": "as long as は条件・時間で範囲を表さない。",
+   "soon": "as soon as は「～するとすぐに」で意味が通らない。",
+   "well": "as well as は節をつなげない。"
+  }
+ },
+ {
+  "id": "SE-H-086",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 9,
+  "card": "SE-05",
+  "type": "空所補充",
+  "stem": "Either my parents or my brother ( ) going to pick me up.",
+  "choices": [
+   "were",
+   "are",
+   "is",
+   "have"
+  ],
+  "answer": "is",
+  "ja": "両親か兄のどちらかが私を迎えに来ることになっている。",
+  "why": "either A or B は B（my brother＝単数）に合わせるので is。",
+  "wrong": {
+   "are": "are は my parents に合わせた誤り。",
+   "have": "have going という形はない。",
+   "were": "were は複数形で、brother に合わない。"
+  }
+ },
+ {
+  "id": "SE-H-087",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 9,
+  "card": "SE-08",
+  "type": "空所補充",
+  "stem": "Nobody believed his story ( ) he had seen a UFO.",
+  "choices": [
+   "which",
+   "what",
+   "that",
+   "of"
+  ],
+  "answer": "that",
+  "ja": "UFOを見たという彼の話を誰も信じなかった。",
+  "why": "story の中身を説明する同格の that。後ろは完全な文。",
+  "wrong": {
+   "which": "後ろが完全な文なので関係代名詞 which は使えない。",
+   "what": "what は名詞の後に置けない。",
+   "of": "前置詞 of の後に S V は続かない。"
+  }
+ },
+ {
+  "id": "SE-H-088",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 9,
+  "card": "SE-15",
+  "type": "空所補充",
+  "stem": "( ) I saw her, she was reading a book in the library.",
+  "choices": [
+   "The first time",
+   "At first",
+   "Firstly",
+   "For the first time"
+  ],
+  "answer": "The first time",
+  "ja": "初めて彼女を見たとき、彼女は図書館で本を読んでいた。",
+  "why": "the first time S V で「初めて～したとき」。接続詞の働き。",
+  "wrong": {
+   "At first": "at first は「最初は」の副詞句で、S V をつなげない。",
+   "Firstly": "firstly は「第一に」の副詞。",
+   "For the first time": "for the first time は「初めて」の副詞句で、S V をつなげない。"
+  }
+ },
+ {
+  "id": "SE-H-089",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 9,
+  "card": "SE-14",
+  "type": "空所補充",
+  "stem": "The baby had hardly fallen asleep ( ) the dog started barking.",
+  "choices": [
+   "that",
+   "than",
+   "then",
+   "when"
+  ],
+  "answer": "when",
+  "ja": "赤ちゃんが寝ついたとたんに犬がほえ始めた。",
+  "why": "hardly の相方は when（または before）。",
+  "wrong": {
+   "than": "than は no sooner の相方。",
+   "then": "then は副詞で節をつなげない。",
+   "that": "hardly と that は組まない。"
+  }
+ },
+ {
+  "id": "SE-H-090",
+  "unit": "接続詞",
+  "level": "標準",
+  "set": 9,
+  "card": "SE-11",
+  "type": "空所補充",
+  "stem": "The real question was not ( ) we could build the bridge but how much it would cost.",
+  "choices": [
+   "whether",
+   "what",
+   "that",
+   "unless"
+  ],
+  "answer": "whether",
+  "ja": "本当の問題は橋を造れるかどうかではなく、費用がいくらかかるかだった。",
+  "why": "how much ～ と並ぶ「～かどうか」の名詞節なので whether。",
+  "wrong": {
+   "that": "「～ということ」では how much ～ と並ぶ疑問の内容にならない。",
+   "what": "後ろが完全な文なので what は使えない。",
+   "unless": "unless は名詞節をつくれない。"
+  }
+ },
+ {
+  "id": "SE-O-001",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 1,
+  "card": "SE-24",
+  "type": "空所補充",
+  "stem": "He acted ( ) nothing had happened.",
+  "choices": [
+   "so that",
+   "in case",
+   "as though",
+   "now that"
+  ],
+  "answer": "as though",
+  "ja": "彼はまるで何事もなかったかのようにふるまった。",
+  "why": "as though＋仮定法過去完了で「まるで～したかのように」。",
+  "wrong": {
+   "so that": "so that は目的・結果で意味が通らない。",
+   "in case": "in case は「～に備えて」で意味が通らない。",
+   "now that": "now that は「今や～なので」で意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-O-002",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 1,
+  "card": "SE-12",
+  "type": "空所補充",
+  "stem": "I'll tell you the result the moment I ( ) it.",
+  "choices": [
+   "know",
+   "will know",
+   "would know",
+   "knew"
+  ],
+  "answer": "know",
+  "ja": "結果がわかったらすぐに知らせます。",
+  "why": "the moment の副詞節（時）は未来のことでも現在形。",
+  "wrong": {
+   "will know": "副詞節の中に will は使わない。",
+   "knew": "これからのことなので過去形は合わない。",
+   "would know": "would では仮定・過去の意味になり、主節と合わない。"
+  }
+ },
+ {
+  "id": "SE-O-003",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 1,
+  "card": "SE-18",
+  "type": "空所補充",
+  "stem": "Those were ( ) that I bought ten of them.",
+  "choices": [
+   "such a delicious cookies",
+   "so delicious a cookies",
+   "so delicious cookies",
+   "such delicious cookies"
+  ],
+  "answer": "such delicious cookies",
+  "ja": "とてもおいしいクッキーだったので、10個買った。",
+  "why": "such＋形容詞＋複数名詞＋that ～。",
+  "wrong": {
+   "so delicious cookies": "so の後に形容詞＋複数名詞は続かない。",
+   "such a delicious cookies": "複数名詞に a はつかない。",
+   "so delicious a cookies": "複数名詞に a はつかない。"
+  }
+ },
+ {
+  "id": "SE-O-004",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 1,
+  "card": "SE-16",
+  "type": "空所補充",
+  "stem": "She kept the gift in her bag lest her brother ( ) it before his birthday.",
+  "choices": [
+   "should see",
+   "should not see",
+   "would not see",
+   "does not see"
+  ],
+  "answer": "should see",
+  "ja": "弟が誕生日の前に見つけないように、彼女はプレゼントをかばんにしまっておいた。",
+  "why": "lest S should 原形 で「～しないように」。not は入れない。",
+  "wrong": {
+   "should not see": "lest の後に not を入れると二重否定になる。",
+   "would not see": "lest の後に not は入れない。",
+   "does not see": "lest の後に not は入れず、時制も合わない。"
+  }
+ },
+ {
+  "id": "SE-O-005",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 1,
+  "card": "SE-21",
+  "type": "空所補充",
+  "stem": "Even ( ) he had apologized, she would not have forgiven him.",
+  "choices": [
+   "as",
+   "if",
+   "so",
+   "though"
+  ],
+  "answer": "if",
+  "ja": "たとえ彼が謝っていたとしても、彼女は許さなかっただろう。",
+  "why": "仮定法過去完了の仮定なので even if。",
+  "wrong": {
+   "though": "even though は事実について使い、仮定法と組まない。",
+   "so": "even so は副詞句で、後ろに S V を続けられない。",
+   "as": "even as は「ちょうど～するときに」で意味が合わない。"
+  }
+ },
+ {
+  "id": "SE-O-006",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 1,
+  "card": "SE-07",
+  "type": "空所補充",
+  "stem": "My guess is ( ) the train has been delayed by the snow.",
+  "choices": [
+   "if",
+   "which",
+   "what",
+   "that"
+  ],
+  "answer": "that",
+  "ja": "私の推測では、電車は雪で遅れているのだと思う。",
+  "why": "補語になる「～ということ」の that 節。",
+  "wrong": {
+   "what": "後ろが完全な文なので what は使えない。",
+   "which": "which は補語の名詞節をつくれない。",
+   "if": "if の名詞節は補語にならず、意味も「推測の内容」にならない。"
+  }
+ },
+ {
+  "id": "SE-O-007",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 1,
+  "card": "SE-04",
+  "type": "空所補充",
+  "stem": "The new library is ( ) larger and brighter than the old one.",
+  "choices": [
+   "either",
+   "not only",
+   "neither",
+   "both"
+  ],
+  "answer": "both",
+  "ja": "新しい図書館は古い図書館より広くて明るい。",
+  "why": "A and B と組むのは both。",
+  "wrong": {
+   "either": "either の相方は or。",
+   "neither": "neither の相方は nor。",
+   "not only": "not only の相方は but (also)。"
+  }
+ },
+ {
+  "id": "SE-O-008",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 1,
+  "card": "SE-02",
+  "type": "空所補充",
+  "stem": "She had every reason to be angry, ( ) she remained calm.",
+  "choices": [
+   "for",
+   "yet",
+   "nor",
+   "so"
+  ],
+  "answer": "yet",
+  "ja": "彼女には怒る理由が十分にあったが、冷静さを保った。",
+  "why": "「怒って当然」なのに「冷静だった」という逆接なので yet。",
+  "wrong": {
+   "so": "so だと「怒る理由があったから冷静だった」となり意味が通らない。",
+   "for": "for は判断の根拠を付け足す語で、意味が通らない。",
+   "nor": "nor は否定文の後で使い、後ろは倒置になる。"
+  }
+ },
+ {
+  "id": "SE-O-009",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 1,
+  "card": "SE-09",
+  "type": "空所補充",
+  "stem": "The two cars are identical ( ) one has a sunroof.",
+  "choices": [
+   "so that",
+   "in that",
+   "except that",
+   "provided that"
+  ],
+  "answer": "except that",
+  "ja": "片方にサンルーフがあることを除けば、2台の車は同じだ。",
+  "why": "except that ～ で「～ということを除けば」。",
+  "wrong": {
+   "in that": "in that だと「サンルーフがあるという点で同じ」となり意味が通らない。",
+   "so that": "so that は目的・結果で意味が通らない。",
+   "provided that": "provided that は条件で意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-O-010",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 1,
+  "card": "SE-13",
+  "type": "空所補充",
+  "stem": "It will take a while ( ) the new students get used to the rules.",
+  "choices": [
+   "while",
+   "after",
+   "since",
+   "before"
+  ],
+  "answer": "before",
+  "ja": "新入生が規則に慣れるまでにはしばらくかかるだろう。",
+  "why": "It will take a while before ～ で「～するまでにしばらくかかる」。",
+  "wrong": {
+   "since": "since は過去の起点で、will take と合わない。",
+   "after": "after では意味が通らない。",
+   "while": "while では意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-O-011",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 2,
+  "card": "SE-02",
+  "type": "空所補充",
+  "stem": "True, the method is old-fashioned, ( ) it still works.",
+  "choices": [
+   "but",
+   "so",
+   "or",
+   "for"
+  ],
+  "answer": "but",
+  "ja": "確かにその方法は古いが、今でも役に立つ。",
+  "why": "True, ～, but … は It is true that ～, but … と同じ「確かに～だが…」。",
+  "wrong": {
+   "so": "so だと「古いから役に立つ」となり、True の譲歩と合わない。",
+   "for": "for は根拠を付け足す語で、意味が通らない。",
+   "or": "or は選択・「さもないと」で意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-O-012",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 2,
+  "card": "SE-21",
+  "type": "空所補充",
+  "stem": "Although the exam was difficult, ( ) with ease.",
+  "choices": [
+   "and she passed it",
+   "she passed it",
+   "but she passed it",
+   "so she passed it"
+  ],
+  "answer": "she passed it",
+  "ja": "試験は難しかったが、彼女は楽々と合格した。",
+  "why": "although の節と主節は直接つなぐ。although と but を重ねない。",
+  "wrong": {
+   "but she passed it": "although と but を重ねて使わない。",
+   "so she passed it": "although と so を重ねて使わず、意味も合わない。",
+   "and she passed it": "although の後の主節に and は置かない。"
+  }
+ },
+ {
+  "id": "SE-O-013",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 2,
+  "card": "SE-09",
+  "type": "空所補充",
+  "stem": "Dolphins resemble humans ( ) they live in complex social groups.",
+  "choices": [
+   "in that",
+   "except that",
+   "in which",
+   "on that"
+  ],
+  "answer": "in that",
+  "ja": "イルカは複雑な社会集団で暮らすという点で人間に似ている。",
+  "why": "in that ～ で「～という点で」。resemble A in that ～ の形。",
+  "wrong": {
+   "except that": "except that だと「集団で暮らすことを除けば似ている」となり意味が通らない。",
+   "in which": "in which は先行詞が必要。",
+   "on that": "on that という接続詞はない。"
+  }
+ },
+ {
+  "id": "SE-O-014",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 2,
+  "card": "SE-07",
+  "type": "空所補充",
+  "stem": "The trouble with this phone is ( ) the battery runs out quickly.",
+  "choices": [
+   "that",
+   "as",
+   "which",
+   "what"
+  ],
+  "answer": "that",
+  "ja": "この電話の困ったところは、電池がすぐに切れることだ。",
+  "why": "補語になる that 節。後ろは完全な文。",
+  "wrong": {
+   "what": "後ろが完全な文なので what は使えない。",
+   "which": "which は補語の名詞節をつくれない。",
+   "as": "as は名詞節をつくれない。"
+  }
+ },
+ {
+  "id": "SE-O-015",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 2,
+  "card": "SE-19",
+  "type": "空所補充",
+  "stem": "This medicine should not be taken unless ( ) by a doctor.",
+  "choices": [
+   "prescribed",
+   "it prescribed",
+   "to prescribe",
+   "prescribing"
+  ],
+  "answer": "prescribed",
+  "ja": "この薬は医師に処方されない限り服用してはならない。",
+  "why": "unless (it is) prescribed の S＋be が省略された形。",
+  "wrong": {
+   "prescribing": "薬は「処方される」側なので～ing は合わない。",
+   "it prescribed": "it prescribed では be 動詞が欠け、能動の意味にもなる。",
+   "to prescribe": "unless の後に to 不定詞は続かない。"
+  }
+ },
+ {
+  "id": "SE-O-016",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 2,
+  "card": "SE-24",
+  "type": "空所補充",
+  "stem": "She talks ( ) she had been to Paris many times, but in fact she has never been abroad.",
+  "choices": [
+   "as if",
+   "even if",
+   "only if",
+   "if only"
+  ],
+  "answer": "as if",
+  "ja": "彼女は何度もパリに行ったことがあるかのように話すが、実は外国に行ったことがない。",
+  "why": "as if＋過去完了で、事実に反する過去の内容を表す。",
+  "wrong": {
+   "even if": "even if は「たとえ～でも」で意味が合わない。",
+   "if only": "if only は願望を表し、意味が合わない。",
+   "only if": "only if は「～の場合に限り」で意味が合わない。"
+  }
+ },
+ {
+  "id": "SE-O-017",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 2,
+  "card": "SE-12",
+  "type": "空所補充",
+  "stem": "Nobody knows when the new library ( ) its doors to the public.",
+  "choices": [
+   "opened",
+   "has opened",
+   "opens",
+   "will open"
+  ],
+  "answer": "will open",
+  "ja": "新しい図書館がいつ開館するのかは誰も知らない。",
+  "why": "when 節は knows の目的語になる名詞節。名詞節では未来のことは will で表す。",
+  "wrong": {
+   "opened": "過去形だと「すでに開館した」ことになり、「いつか分からない」未来の話と合わない。",
+   "has opened": "現在完了は完了した事柄を表し、これからの開館時期を尋ねる内容と合わない。",
+   "opens": "時・条件の副詞節なら現在形だが、ここは knows の目的語の名詞節なので will が必要。"
+  }
+ },
+ {
+  "id": "SE-O-018",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 2,
+  "card": "SE-13",
+  "type": "空所補充",
+  "stem": "It is ages since I ( ) such a good film.",
+  "choices": [
+   "have seen",
+   "had seen",
+   "see",
+   "saw"
+  ],
+  "answer": "saw",
+  "ja": "こんなにいい映画を見たのは久しぶりだ。",
+  "why": "since の節は過去の起点を表すので過去形。",
+  "wrong": {
+   "have seen": "since の節に現在完了形は使わない。",
+   "see": "現在形では過去の起点を表せない。",
+   "had seen": "主節が現在形なので過去完了形は合わない。"
+  }
+ },
+ {
+  "id": "SE-O-019",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 2,
+  "card": "SE-04",
+  "type": "空所補充",
+  "stem": "The new policy will benefit not only small businesses ( ) large companies.",
+  "choices": [
+   "but also",
+   "and also",
+   "nor",
+   "as well as"
+  ],
+  "answer": "but also",
+  "ja": "新しい政策は中小企業だけでなく大企業にも利益をもたらすだろう。",
+  "why": "not only A but also B の相方は but also。",
+  "wrong": {
+   "and also": "not only と and also は組まない。",
+   "as well as": "not only と as well as は組まない。",
+   "nor": "nor は neither と組む。"
+  }
+ },
+ {
+  "id": "SE-O-020",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 2,
+  "card": "SE-16",
+  "type": "空所補充",
+  "stem": "She spoke in a low voice for fear of ( ) the baby.",
+  "choices": [
+   "she woke",
+   "to wake",
+   "waking",
+   "wake"
+  ],
+  "answer": "waking",
+  "ja": "赤ちゃんを起こさないように、彼女は小声で話した。",
+  "why": "for fear of の of は前置詞なので動名詞 waking。",
+  "wrong": {
+   "wake": "前置詞の後に原形は置けない。",
+   "to wake": "前置詞の後に to 不定詞は置けない。",
+   "she woke": "for fear of の後に S V は続かない。"
+  }
+ },
+ {
+  "id": "SE-O-021",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 3,
+  "card": "SE-11",
+  "type": "空所補充",
+  "stem": "I'm not sure ( ) or not to accept the offer.",
+  "choices": [
+   "that",
+   "if",
+   "whether",
+   "what"
+  ],
+  "answer": "whether",
+  "ja": "その申し出を受けるべきかどうかわからない。",
+  "why": "whether or not to do。or not の直前と to do の前は whether だけ。",
+  "wrong": {
+   "if": "if or not、if to do という形はない。",
+   "that": "that or not という形はない。",
+   "what": "what or not という形はない。"
+  }
+ },
+ {
+  "id": "SE-O-022",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 3,
+  "card": "SE-13",
+  "type": "空所補充",
+  "stem": "I had been waiting for over an hour ( ) she finally showed up.",
+  "choices": [
+   "since",
+   "before",
+   "unless",
+   "while"
+  ],
+  "answer": "before",
+  "ja": "1時間以上待って、ようやく彼女が現れた。",
+  "why": "過去完了進行形＋before ～ で「～する前に（すでに）…していた」。",
+  "wrong": {
+   "since": "since は「～以来」で、過去完了の終点を表せない。",
+   "while": "while では「現れている間に待っていた」となり意味が通らない。",
+   "unless": "unless は条件で意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-O-023",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 3,
+  "card": "SE-24",
+  "type": "空所補充",
+  "stem": "( ) the population grows, the demand for food increases.",
+  "choices": [
+   "Lest",
+   "As",
+   "Unless",
+   "Whereas"
+  ],
+  "answer": "As",
+  "ja": "人口が増えるにつれて食料の需要が増す。",
+  "why": "比例の as「～するにつれて」。",
+  "wrong": {
+   "Whereas": "whereas は対比で、比例の関係を表せない。",
+   "Unless": "unless は条件で意味が通らない。",
+   "Lest": "lest は「～しないように」で意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-O-024",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 3,
+  "card": "SE-13",
+  "type": "空所補充",
+  "stem": "Please keep an eye on my bag ( ) I am in the restroom.",
+  "choices": [
+   "until",
+   "while",
+   "unless",
+   "during"
+  ],
+  "answer": "while",
+  "ja": "私がトイレに行っている間、かばんを見ていてください。",
+  "why": "while S V で「～している間」。",
+  "wrong": {
+   "during": "during は前置詞で、後ろに S V を置けない。",
+   "until": "until だと「トイレにいるまで」となり意味が通らない。",
+   "unless": "unless は条件で意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-O-025",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 3,
+  "card": "SE-19",
+  "type": "空所補充",
+  "stem": "Suppose ( ) you won the lottery, what would you do?",
+  "choices": [
+   "if",
+   "whether",
+   "that",
+   "what"
+  ],
+  "answer": "that",
+  "ja": "もし宝くじに当たったらどうしますか。",
+  "why": "suppose (that) S V で「もし～なら」。",
+  "wrong": {
+   "if": "suppose if という形はない。",
+   "what": "後ろが完全な文なので what は使えない。",
+   "whether": "suppose whether という形はない。"
+  }
+ },
+ {
+  "id": "SE-O-026",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 3,
+  "card": "SE-02",
+  "type": "空所補充",
+  "stem": "The house was small and old, ( ) we loved it.",
+  "choices": [
+   "or else",
+   "and so",
+   "as yet",
+   "and yet"
+  ],
+  "answer": "and yet",
+  "ja": "その家は小さくて古かったが、それでも私たちは気に入っていた。",
+  "why": "and yet で「それなのに・それでも」。",
+  "wrong": {
+   "and so": "and so は「だから」で、小さく古いから気に入ったという不自然な因果になる。",
+   "or else": "or else は「さもないと」で意味が通らない。",
+   "as yet": "as yet は「今までのところ」の副詞句で、節をつなげない。"
+  }
+ },
+ {
+  "id": "SE-O-027",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 3,
+  "card": "SE-07",
+  "type": "空所補充",
+  "stem": "Considering ( ) he is only ten, he plays chess remarkably well.",
+  "choices": [
+   "if",
+   "what",
+   "that",
+   "which"
+  ],
+  "answer": "that",
+  "ja": "まだ10歳であることを考えると、彼はチェスが驚くほど上手だ。",
+  "why": "considering that ～ で「～ということを考えると」。that 節が目的語。",
+  "wrong": {
+   "what": "後ろが完全な文なので what は使えない。",
+   "which": "which は名詞節をつくれない。",
+   "if": "considering if では「～かどうかを考えると」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-O-028",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 3,
+  "card": "SE-05",
+  "type": "空所補充",
+  "stem": "Neither you nor I ( ) able to solve the problem.",
+  "choices": [
+   "be",
+   "are",
+   "is",
+   "am"
+  ],
+  "answer": "am",
+  "ja": "あなたも私もその問題を解けない。",
+  "why": "neither A nor B は B（I）に合わせるので am。",
+  "wrong": {
+   "are": "are は you に合わせた誤り。",
+   "is": "is は I に合わない。",
+   "be": "原形 be は主語の後に置けない。"
+  }
+ },
+ {
+  "id": "SE-O-029",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 3,
+  "card": "SE-16",
+  "type": "空所補充",
+  "stem": "Speak clearly ( ) that the people in the back may hear you.",
+  "choices": [
+   "such",
+   "as",
+   "lest",
+   "so"
+  ],
+  "answer": "so",
+  "ja": "後ろの人にも聞こえるように、はっきり話しなさい。",
+  "why": "so that S may ～ で「～できるように」（目的）。",
+  "wrong": {
+   "such": "such that は目的を表さない。",
+   "lest": "lest that という形はない。",
+   "as": "as that という形はない。"
+  }
+ },
+ {
+  "id": "SE-O-030",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 3,
+  "card": "SE-22",
+  "type": "空所補充",
+  "stem": "( ) as he was, he could not lift the rock.",
+  "choices": [
+   "Strongly",
+   "Strength",
+   "Strong",
+   "A strong man"
+  ],
+  "answer": "Strong",
+  "ja": "彼は力が強かったが、その岩を持ち上げられなかった。",
+  "why": "形容詞＋as S V で譲歩。he was strong の strong が前に出た形。",
+  "wrong": {
+   "Strongly": "副詞は be 動詞の補語にならない。",
+   "Strength": "he was strength とは言えない。",
+   "A strong man": "名詞を前に出すときは冠詞をつけない。"
+  }
+ },
+ {
+  "id": "SE-O-031",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 4,
+  "card": "SE-11",
+  "type": "空所補充",
+  "stem": "I'll go to the party, ( ) you come or not.",
+  "choices": [
+   "whether",
+   "that",
+   "unless",
+   "either"
+  ],
+  "answer": "whether",
+  "ja": "あなたが来ても来なくても、私はパーティーに行く。",
+  "why": "whether ～ or not で「～であろうとなかろうと」の副詞節。",
+  "wrong": {
+   "that": "that ～ or not という形はない。",
+   "unless": "unless ～ or not という形はない。",
+   "either": "either は節をつくれない。"
+  }
+ },
+ {
+  "id": "SE-O-032",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 4,
+  "card": "SE-24",
+  "type": "空所補充",
+  "stem": "I'd like you to arrange the chairs ( ) they were before the party.",
+  "choices": [
+   "the way",
+   "how that",
+   "in way",
+   "the way how"
+  ],
+  "answer": "the way",
+  "ja": "パーティーの前と同じように椅子を並べてほしい。",
+  "why": "the way S V で「～のように」。",
+  "wrong": {
+   "the way how": "the way と how は並べて使わない。",
+   "how that": "how that という形はない。",
+   "in way": "in way という形はない（in the way なら可）。"
+  }
+ },
+ {
+  "id": "SE-O-033",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 4,
+  "card": "SE-05",
+  "type": "空所補充",
+  "stem": "My uncle as well as my cousins ( ) to visit us next month.",
+  "choices": [
+   "are going",
+   "were going",
+   "have gone",
+   "is going"
+  ],
+  "answer": "is going",
+  "ja": "いとこたちだけでなくおじも来月私たちを訪ねてくる予定だ。",
+  "why": "A as well as B は A（My uncle＝単数）に合わせるので is going。",
+  "wrong": {
+   "are going": "are は近くの cousins に合わせた誤り。",
+   "have gone": "have は単数の uncle に合わず、next month とも合わない。",
+   "were going": "were は複数形で、時制も合わない。"
+  }
+ },
+ {
+  "id": "SE-O-034",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 4,
+  "card": "SE-16",
+  "type": "空所補充",
+  "stem": "We took a map with us ( ) we should get lost.",
+  "choices": [
+   "lest",
+   "so that",
+   "in case of",
+   "unless"
+  ],
+  "answer": "lest",
+  "ja": "道に迷わないように地図を持っていった。",
+  "why": "lest S should ～ で「～しないように」。",
+  "wrong": {
+   "so that": "so that だと「迷うために」となり意味が逆。",
+   "unless": "unless は条件で、意味が通らない。",
+   "in case of": "in case of は前置詞で、後ろに S V は続かない。"
+  }
+ },
+ {
+  "id": "SE-O-035",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 4,
+  "card": "SE-13",
+  "type": "空所補充",
+  "stem": "( ) the time the ambulance arrived, a nurse had already given first aid.",
+  "choices": [
+   "During",
+   "Since",
+   "Until",
+   "By"
+  ],
+  "answer": "By",
+  "ja": "救急車が着いたときには、看護師がすでに応急手当てをしていた。",
+  "why": "過去完了形と組んで「～したときにはもう」を表す by the time。",
+  "wrong": {
+   "Until": "until the time は継続を表し、had already given と合わない。",
+   "Since": "since the time は起点を表し、過去完了の主節と合わない。",
+   "During": "during the time の後に S V を続けてもこの意味にならない。"
+  }
+ },
+ {
+  "id": "SE-O-036",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 4,
+  "card": "SE-03",
+  "type": "空所補充",
+  "stem": "You must apologize to her, ( ) she will never speak to you again.",
+  "choices": [
+   "or",
+   "and",
+   "unless",
+   "then"
+  ],
+  "answer": "or",
+  "ja": "彼女に謝らなければ、二度と口をきいてもらえないよ。",
+  "why": "You must ～ は命令文と同じ働き。後ろが悪い結果なので or（さもないと）。",
+  "wrong": {
+   "and": "and だと「謝れば口をきいてもらえない」となり意味が逆。",
+   "unless": "unless だと「口をきかないのでなければ」となり意味が通らない。",
+   "then": "then は副詞で「それから」。意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-O-037",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 4,
+  "card": "SE-07",
+  "type": "空所補充",
+  "stem": "What matters is not how fast you run ( ) you finish the race.",
+  "choices": [
+   "and that",
+   "but that",
+   "but what",
+   "or that"
+  ],
+  "answer": "but that",
+  "ja": "大切なのはどれだけ速く走るかではなく、レースを走り切ることだ。",
+  "why": "not A but B の B に「～ということ」の that 節が入った形。",
+  "wrong": {
+   "but what": "後ろが完全な文なので what は使えない。",
+   "and that": "not A and B という組み合わせはない。",
+   "or that": "not A or B では意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-O-038",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 4,
+  "card": "SE-13",
+  "type": "空所補充",
+  "stem": "He had lived in Tokyo for ten years ( ) he moved to Osaka.",
+  "choices": [
+   "while",
+   "before",
+   "since",
+   "after"
+  ],
+  "answer": "before",
+  "ja": "彼は大阪に移るまで10年間東京に住んでいた。",
+  "why": "過去完了形＋before ～ で「～する前に…していた」。",
+  "wrong": {
+   "since": "since は「～以来」で、過去完了の期間の終点を表せない。",
+   "while": "while では意味が通らない。",
+   "after": "after だと「大阪に移った後に東京に住んでいた」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-O-039",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 4,
+  "card": "SE-19",
+  "type": "空所補充",
+  "stem": "I'll lend you the money on condition ( ) you pay it back next month.",
+  "choices": [
+   "of",
+   "which",
+   "if",
+   "that"
+  ],
+  "answer": "that",
+  "ja": "来月返すという条件でお金を貸してあげよう。",
+  "why": "on condition that S V で「～という条件で」。",
+  "wrong": {
+   "if": "on condition if という形はない。",
+   "which": "which は同格の節をつくれない。",
+   "of": "of の後に S V は続かない。"
+  }
+ },
+ {
+  "id": "SE-O-040",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 4,
+  "card": "SE-22",
+  "type": "空所補充",
+  "stem": "Genius ( ) he was, he could not solve every problem.",
+  "choices": [
+   "as",
+   "so",
+   "that",
+   "like"
+  ],
+  "answer": "as",
+  "ja": "天才ではあったが、彼にもすべての問題が解けたわけではなかった。",
+  "why": "無冠詞名詞＋as S V で「～ではあるが」。",
+  "wrong": {
+   "like": "like はこの譲歩の形に使わない。",
+   "so": "Genius so he was という形はない。",
+   "that": "Genius that he was という形はない。"
+  }
+ },
+ {
+  "id": "SE-O-041",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 5,
+  "card": "SE-13",
+  "type": "空所補充",
+  "stem": "Several months had passed ( ) she noticed the mistake.",
+  "choices": [
+   "while",
+   "unless",
+   "so that",
+   "before"
+  ],
+  "answer": "before",
+  "ja": "数か月たってから、彼女はその誤りに気づいた。",
+  "why": "期間 had passed before ～ で「～するまでに…たった」。",
+  "wrong": {
+   "while": "while では「気づいている間に」となり意味が通らない。",
+   "unless": "unless は条件で意味が通らない。",
+   "so that": "so that は目的・結果で意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-O-042",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 5,
+  "card": "SE-20",
+  "type": "空所補充",
+  "stem": "( ) he is a doctor, he should know better.",
+  "choices": [
+   "In order that",
+   "Seeing that",
+   "Unless",
+   "So that"
+  ],
+  "answer": "Seeing that",
+  "ja": "医者なのだから、彼はもっと分別があってよいはずだ。",
+  "why": "seeing that S V で「～なので（～であることを考えると）」。",
+  "wrong": {
+   "So that": "so that は目的・結果で、文頭でこの意味にならない。",
+   "In order that": "in order that は目的で意味が通らない。",
+   "Unless": "unless だと「医者でなければ」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-O-043",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 5,
+  "card": "SE-05",
+  "type": "空所補充",
+  "stem": "Either the manager or her assistants ( ) going to answer your questions.",
+  "choices": [
+   "has",
+   "are",
+   "is",
+   "was"
+  ],
+  "answer": "are",
+  "ja": "部長かアシスタントたちのどちらかが質問に答える予定だ。",
+  "why": "either A or B は B（her assistants＝複数）に合わせるので are。",
+  "wrong": {
+   "is": "is は manager に合わせた誤り。",
+   "has": "has going という形はない。",
+   "was": "was は単数形で、assistants に合わない。"
+  }
+ },
+ {
+  "id": "SE-O-044",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 5,
+  "card": "SE-16",
+  "type": "空所補充",
+  "stem": "The rules were written in plain English, ( ) anyone could understand them.",
+  "choices": [
+   "in case",
+   "so that",
+   "lest",
+   "for fear that"
+  ],
+  "answer": "so that",
+  "ja": "規則は平易な英語で書かれていたので、誰でも理解できた。",
+  "why": "コンマの後の so that は「その結果～」。",
+  "wrong": {
+   "lest": "lest だと「理解しないように」となり意味が逆。",
+   "for fear that": "for fear that だと「理解するといけないので」となり意味が逆。",
+   "in case": "in case は「～に備えて」で意味が合わない。"
+  }
+ },
+ {
+  "id": "SE-O-045",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 5,
+  "card": "SE-03",
+  "type": "空所補充",
+  "stem": "I was ill that day. ( ), I would have attended the meeting.",
+  "choices": [
+   "Otherwise",
+   "However",
+   "Unless",
+   "Therefore"
+  ],
+  "answer": "Otherwise",
+  "ja": "その日は病気だった。そうでなければ会議に出席していただろう。",
+  "why": "otherwise＝「そうでなければ」。前の事実の反対を仮定し、仮定法過去完了と組む。",
+  "wrong": {
+   "Unless": "Unless は接続詞で、後ろに S V が必要。",
+   "However": "However は「しかし」で、仮定の意味にならない。",
+   "Therefore": "Therefore は「したがって」で、仮定法と合わない。"
+  }
+ },
+ {
+  "id": "SE-O-046",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 5,
+  "card": "SE-11",
+  "type": "空所補充",
+  "stem": "The choice of ( ) to continue the project is yours.",
+  "choices": [
+   "what",
+   "that",
+   "whether",
+   "if"
+  ],
+  "answer": "whether",
+  "ja": "その計画を続けるかどうかの選択はあなたに任されている。",
+  "why": "前置詞 of の後で to do が続くのは whether だけ。",
+  "wrong": {
+   "if": "前置詞の後や to do の前に if は置けない。",
+   "that": "that to do という形はない。",
+   "what": "continue の目的語 the project があるので what は使えない。"
+  }
+ },
+ {
+  "id": "SE-O-047",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 5,
+  "card": "SE-08",
+  "type": "空所補充",
+  "stem": "The suggestion ( ) we meet online was rejected.",
+  "choices": [
+   "what",
+   "where",
+   "that",
+   "which"
+  ],
+  "answer": "that",
+  "ja": "オンラインで会おうという提案は却下された。",
+  "why": "suggestion の中身を説明する同格の that。後ろは完全な文（we (should) meet online）。",
+  "wrong": {
+   "which": "後ろが完全な文なので関係代名詞 which は使えない。",
+   "what": "what は名詞の後に置けない。",
+   "where": "where は場所の先行詞で、意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-O-048",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 5,
+  "card": "SE-22",
+  "type": "空所補充",
+  "stem": "Much ( ) I admire his work, I can't agree with his opinion.",
+  "choices": [
+   "that",
+   "but",
+   "as",
+   "so"
+  ],
+  "answer": "as",
+  "ja": "彼の作品には大いに感心しているが、彼の意見には賛成できない。",
+  "why": "Much as S V で「大いに～するけれども」。",
+  "wrong": {
+   "so": "Much so I admire という形はない。",
+   "but": "but は節の前に置くので、この語順にならない。",
+   "that": "Much that I admire という形はない。"
+  }
+ },
+ {
+  "id": "SE-O-049",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 5,
+  "card": "SE-14",
+  "type": "空所補充",
+  "stem": "Scarcely had the plane taken off ( ) one of the engines failed.",
+  "choices": [
+   "than",
+   "when",
+   "after",
+   "then"
+  ],
+  "answer": "when",
+  "ja": "飛行機が離陸するとすぐにエンジンの1つが故障した。",
+  "why": "scarcely の相方は when（または before）。",
+  "wrong": {
+   "than": "than は no sooner の相方。",
+   "then": "then は副詞で節をつなげない。",
+   "after": "scarcely と after は組まない。"
+  }
+ },
+ {
+  "id": "SE-O-050",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 5,
+  "card": "SE-24",
+  "type": "空所補充",
+  "stem": "( ) water is to fish, so air is to us.",
+  "choices": [
+   "As",
+   "That",
+   "Like",
+   "Such"
+  ],
+  "answer": "As",
+  "ja": "水が魚にとって必要なように、空気は私たちにとって必要だ。",
+  "why": "As A, so B で「A であるように B」。",
+  "wrong": {
+   "Like": "like は so と組まない。",
+   "Such": "such はこの形で使わない。",
+   "That": "That ～, so … という形はない。"
+  }
+ },
+ {
+  "id": "SE-O-051",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 6,
+  "card": "SE-06",
+  "type": "空所補充",
+  "stem": "He did not hear the alarm, ( ) he was wearing headphones.",
+  "choices": [
+   "nor",
+   "for",
+   "so",
+   "or"
+  ],
+  "answer": "for",
+  "ja": "彼はアラームが聞こえなかった。ヘッドホンをしていたからだ。",
+  "why": "前の事実の理由を後から付け足す for。",
+  "wrong": {
+   "so": "so だと「聞こえなかったからヘッドホンをしていた」と因果が逆になる。",
+   "nor": "nor の後は倒置になり、意味も合わない。",
+   "or": "or では意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-O-052",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 6,
+  "card": "SE-25",
+  "type": "空所補充",
+  "stem": "We went ( ) Kyoto on our bikes.",
+  "choices": [
+   "as long as",
+   "as far as",
+   "so long as",
+   "as soon as"
+  ],
+  "answer": "as far as",
+  "ja": "私たちは自転車で京都まで行った。",
+  "why": "as far as＋場所で「～まで」（距離）。",
+  "wrong": {
+   "as long as": "as long as の後に場所は来ない。",
+   "so long as": "so long as は条件で、場所は続かない。",
+   "as soon as": "as soon as の後に場所は来ない。"
+  }
+ },
+ {
+  "id": "SE-O-053",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 6,
+  "card": "SE-11",
+  "type": "空所補充",
+  "stem": "We discussed ( ) or not the club should accept new members.",
+  "choices": [
+   "what",
+   "that",
+   "whether",
+   "if"
+  ],
+  "answer": "whether",
+  "ja": "私たちはクラブが新入部員を受け入れるべきかどうかを話し合った。",
+  "why": "直後に or not が続くのは whether だけ。",
+  "wrong": {
+   "if": "if or not という形はない。",
+   "that": "that or not という形はない。",
+   "what": "what or not という形はない。"
+  }
+ },
+ {
+  "id": "SE-O-054",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 6,
+  "card": "SE-23",
+  "type": "空所補充",
+  "stem": "He insists on paying for everything ( ) he has very little money.",
+  "choices": [
+   "when",
+   "as if",
+   "unless",
+   "until"
+  ],
+  "answer": "when",
+  "ja": "お金がほとんどないのに、彼は何でも自分が払うと言い張る。",
+  "why": "when が「～なのに」の意味で使われている。",
+  "wrong": {
+   "unless": "unless は「～でなければ」で意味が通らない。",
+   "until": "until は「～するまで」で意味が通らない。",
+   "as if": "as if は「まるで～のように」で、仮定法も使われておらず意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-O-055",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 6,
+  "card": "SE-13",
+  "type": "空所補充",
+  "stem": "She has been much happier ever ( ) she moved to the countryside.",
+  "choices": [
+   "before",
+   "after",
+   "until",
+   "since"
+  ],
+  "answer": "since",
+  "ja": "田舎に引っ越して以来、彼女は（以前より）ずっと幸せに暮らしている。",
+  "why": "ever since ～ で「～して以来ずっと」。現在完了形と組む。",
+  "wrong": {
+   "before": "ever before の後に S V は続かず、意味も合わない。",
+   "after": "現在完了形と組むのは since で、after は使わない。",
+   "until": "until は「～まで」で意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-O-056",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 6,
+  "card": "SE-14",
+  "type": "空所補充",
+  "stem": "No sooner ( ) the letter than she burst into tears.",
+  "choices": [
+   "she read",
+   "she had read",
+   "had she read",
+   "had read she"
+  ],
+  "answer": "had she read",
+  "ja": "手紙を読むとすぐに彼女はわっと泣き出した。",
+  "why": "No sooner が文頭に出ると had S p.p. の倒置になる。",
+  "wrong": {
+   "she had read": "文頭の No sooner の後は倒置が必要。",
+   "had read she": "倒置では had の直後に主語を置く（had she read）。",
+   "she read": "倒置が必要で、時制も過去完了形にする。"
+  }
+ },
+ {
+  "id": "SE-O-057",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 6,
+  "card": "SE-17",
+  "type": "空所補充",
+  "stem": "So loud ( ) that I couldn't hear myself think.",
+  "choices": [
+   "was the music",
+   "the music",
+   "the music was",
+   "did the music"
+  ],
+  "answer": "was the music",
+  "ja": "音楽がうるさすぎて、自分の考えもまとまらなかった。",
+  "why": "So＋形容詞が文頭に出ると be 動詞＋主語の倒置になる。",
+  "wrong": {
+   "the music was": "文頭の So loud の後は倒置が必要。",
+   "did the music": "be 動詞の文なので did は使わない。",
+   "the music": "動詞がなく文が成り立たない。"
+  }
+ },
+ {
+  "id": "SE-O-058",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 6,
+  "card": "SE-08",
+  "type": "空所補充",
+  "stem": "There is no evidence ( ) the drug causes serious side effects.",
+  "choices": [
+   "which",
+   "what",
+   "that",
+   "of which"
+  ],
+  "answer": "that",
+  "ja": "その薬が深刻な副作用を引き起こすという証拠はない。",
+  "why": "evidence の中身を説明する同格の that。後ろは完全な文。",
+  "wrong": {
+   "which": "which は同格の節をつくれない。",
+   "what": "what は名詞の後に置けない。",
+   "of which": "of which の後は名詞が欠けた形になるはずで、ここでは合わない。"
+  }
+ },
+ {
+  "id": "SE-O-059",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 6,
+  "card": "SE-20",
+  "type": "空所補充",
+  "stem": "I didn't go out, not ( ) I was ill but because I was busy.",
+  "choices": [
+   "for",
+   "since",
+   "because",
+   "as"
+  ],
+  "answer": "because",
+  "ja": "私が外出しなかったのは病気だったからではなく、忙しかったからだ。",
+  "why": "not because A but because B で「AだからではなくBだから」。",
+  "wrong": {
+   "for": "for は not で否定する理由の節をつくれない。",
+   "since": "since は not で否定する理由の節をつくれない。",
+   "as": "as は not で否定する理由の節をつくれない。"
+  }
+ },
+ {
+  "id": "SE-O-060",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 6,
+  "card": "SE-03",
+  "type": "空所補充",
+  "stem": "A little more effort, ( ) you would have won the race.",
+  "choices": [
+   "and",
+   "but",
+   "otherwise",
+   "or"
+  ],
+  "answer": "and",
+  "ja": "もう少し努力していたら、レースに勝てただろうに。",
+  "why": "名詞句＋, and ～ は If 節の代わり。「もう少し努力していれば」。",
+  "wrong": {
+   "or": "or だと「努力しなければ勝てた」となり意味が逆。",
+   "otherwise": "otherwise も「そうでなければ」で意味が逆。",
+   "but": "but は逆接で条件を表さない。"
+  }
+ },
+ {
+  "id": "SE-O-061",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 7,
+  "card": "SE-11",
+  "type": "空所補充",
+  "stem": "Everyone will be welcome, ( ) young or old.",
+  "choices": [
+   "if",
+   "whether",
+   "unless",
+   "either"
+  ],
+  "answer": "whether",
+  "ja": "若かろうと年寄りだろうと、誰でも歓迎される。",
+  "why": "whether (they are) A or B で「AであろうとBであろうと」。S＋be が省略された形。",
+  "wrong": {
+   "if": "if ～ or ～ は「～であろうと」の意味にならない。",
+   "either": "either A or B はこの位置で譲歩を表せない。",
+   "unless": "unless ～ or ～ という形はない。"
+  }
+ },
+ {
+  "id": "SE-O-062",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 7,
+  "card": "SE-14",
+  "type": "空所補充",
+  "stem": "( ) had he sat down when the doorbell rang.",
+  "choices": [
+   "Hardly",
+   "No sooner",
+   "The moment",
+   "As soon as"
+  ],
+  "answer": "Hardly",
+  "ja": "彼が座ったとたんに玄関のベルが鳴った。",
+  "why": "相方が when なので Hardly。Hardly had S p.p. when ～。",
+  "wrong": {
+   "No sooner": "No sooner の相方は than。",
+   "As soon as": "as soon as の後は倒置にならない。",
+   "The moment": "the moment の後は倒置にならない。"
+  }
+ },
+ {
+  "id": "SE-O-063",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 7,
+  "card": "SE-08",
+  "type": "空所補充",
+  "stem": "The idea ( ) the earth is flat was once widely accepted.",
+  "choices": [
+   "that",
+   "which",
+   "what",
+   "where"
+  ],
+  "answer": "that",
+  "ja": "地球は平らだという考えは、かつて広く受け入れられていた。",
+  "why": "idea の中身を説明する同格の that。the earth is flat は完全な文。",
+  "wrong": {
+   "which": "後ろが完全な文なので関係代名詞 which は使えない。",
+   "what": "what は名詞の後に置けない。",
+   "where": "where は場所の先行詞で、意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-O-064",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 7,
+  "card": "SE-25",
+  "type": "空所補充",
+  "stem": "( ) as you do your best, I don't care about the result.",
+  "choices": [
+   "So long",
+   "So well",
+   "So far",
+   "So soon"
+  ],
+  "answer": "So long",
+  "ja": "全力を尽くしさえすれば、結果は気にしない。",
+  "why": "so long as（＝as long as）S V で「～しさえすれば」。",
+  "wrong": {
+   "So far": "so far as は範囲を表し、条件の意味にならない。",
+   "So soon": "so soon as という言い方はしない。",
+   "So well": "so well as は節をつなげない。"
+  }
+ },
+ {
+  "id": "SE-O-065",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 7,
+  "card": "SE-06",
+  "type": "空所補充",
+  "stem": "The roads were icy, ( ) the school bus came an hour late.",
+  "choices": [
+   "so",
+   "nor",
+   "for",
+   "yet"
+  ],
+  "answer": "so",
+  "ja": "道路が凍っていたので、スクールバスは1時間遅れて来た。",
+  "why": "前が原因、後ろが結果なので so。",
+  "wrong": {
+   "for": "for だと「バスが遅れたから道路が凍った」と因果が逆になる。",
+   "yet": "yet は逆接で、因果関係を表せない。",
+   "nor": "nor は否定文の後で使い、後ろは倒置になる。"
+  }
+ },
+ {
+  "id": "SE-O-066",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 7,
+  "card": "SE-23",
+  "type": "空所補充",
+  "stem": "( ) the first half of the book is exciting, the second half is rather dull.",
+  "choices": [
+   "Since",
+   "Unless",
+   "While",
+   "During"
+  ],
+  "answer": "While",
+  "ja": "その本の前半はわくわくするが、後半はかなり退屈だ。",
+  "why": "対比の while（～だが一方）。",
+  "wrong": {
+   "During": "during は前置詞で、後ろに S V を置けない。",
+   "Since": "since は理由で、前後が対比になっていることと合わない。",
+   "Unless": "unless は条件で意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-O-067",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 7,
+  "card": "SE-04",
+  "type": "空所補充",
+  "stem": "The hotel was not cheap, ( ) was it very comfortable.",
+  "choices": [
+   "or",
+   "nor",
+   "and",
+   "but"
+  ],
+  "answer": "nor",
+  "ja": "そのホテルは安くなかったし、とても快適というわけでもなかった。",
+  "why": "否定文の後に nor＋倒置（was it）で「～もまた…ない」。",
+  "wrong": {
+   "or": "or の後は倒置にならない。",
+   "and": "and の後は倒置にならず、否定の意味も続かない。",
+   "but": "but の後は倒置にならない。"
+  }
+ },
+ {
+  "id": "SE-O-068",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 7,
+  "card": "SE-20",
+  "type": "空所補充",
+  "stem": "( ) that she had no experience, she did remarkably well.",
+  "choices": [
+   "Giving",
+   "Gives",
+   "To give",
+   "Given"
+  ],
+  "answer": "Given",
+  "ja": "経験がなかったことを考えると、彼女は驚くほどよくやった。",
+  "why": "given that S V で「～ということを考えると」。",
+  "wrong": {
+   "Giving": "giving that という形はない。",
+   "To give": "to give that という形はない。",
+   "Gives": "動詞の形 gives では文が成り立たない。"
+  }
+ },
+ {
+  "id": "SE-O-069",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 7,
+  "card": "SE-13",
+  "type": "空所補充",
+  "stem": "I'll wait ( ) you have finished your work.",
+  "choices": [
+   "until",
+   "during",
+   "since",
+   "by the time"
+  ],
+  "answer": "until",
+  "ja": "あなたが仕事を終えるまで待っています。",
+  "why": "wait は継続の動詞なので until。",
+  "wrong": {
+   "by the time": "by the time は期限で、継続の wait と合わない。",
+   "since": "since は過去の起点を表し、will と合わない。",
+   "during": "during は前置詞で、後ろに S V を置けない。"
+  }
+ },
+ {
+  "id": "SE-O-070",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 7,
+  "card": "SE-17",
+  "type": "空所補充",
+  "stem": "So ( ) did he speak that no one could follow him.",
+  "choices": [
+   "fast",
+   "such",
+   "quickness",
+   "very"
+  ],
+  "answer": "fast",
+  "ja": "彼がとても速く話したので、誰もついていけなかった。",
+  "why": "So＋副詞＋did＋S＋V＋that ～ の倒置。so の後は副詞 fast。",
+  "wrong": {
+   "such": "so の後に such は置かない。",
+   "very": "so の後に very は置かない。",
+   "quickness": "名詞 quickness では speak を修飾できない。"
+  }
+ },
+ {
+  "id": "SE-O-071",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 8,
+  "card": "SE-04",
+  "type": "空所補充",
+  "stem": "It is not that I dislike him, ( ) that I don't trust him.",
+  "choices": [
+   "and",
+   "but",
+   "so",
+   "or"
+  ],
+  "answer": "but",
+  "ja": "彼が嫌いなのではなく、信用していないのだ。",
+  "why": "not that A but that B で「AというのではなくBなのだ」。",
+  "wrong": {
+   "and": "not ～ and という組み合わせはない。",
+   "or": "not ～ or では「AでもBでもない」の意味に近くなり、文意が通らない。",
+   "so": "so では「AではないのでB」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-O-072",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 8,
+  "card": "SE-14",
+  "type": "空所補充",
+  "stem": "( ) the doors opened, the crowd rushed into the store.",
+  "choices": [
+   "Soon",
+   "Promptly",
+   "Quickly",
+   "Immediately"
+  ],
+  "answer": "Immediately",
+  "ja": "ドアが開くとすぐに群衆が店になだれ込んだ。",
+  "why": "immediately は接続詞として「～するとすぐに」の意味で使える。",
+  "wrong": {
+   "Soon": "soon は副詞で、節をつなげない。",
+   "Promptly": "promptly は副詞で、節をつなげない。",
+   "Quickly": "quickly は副詞で、節をつなげない。"
+  }
+ },
+ {
+  "id": "SE-O-073",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 8,
+  "card": "SE-23",
+  "type": "空所補充",
+  "stem": "Older people tend to save money, ( ) young people tend to spend it.",
+  "choices": [
+   "nevertheless",
+   "therefore",
+   "otherwise",
+   "whereas"
+  ],
+  "answer": "whereas",
+  "ja": "年配の人はお金をためがちだが、一方、若者は使いがちだ。",
+  "why": "対比を表す接続詞 whereas。",
+  "wrong": {
+   "otherwise": "otherwise は副詞で、コンマだけで節をつなげない。",
+   "therefore": "therefore は副詞で節をつなげず、意味も因果になる。",
+   "nevertheless": "nevertheless は副詞で、コンマだけで節をつなげない。"
+  }
+ },
+ {
+  "id": "SE-O-074",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 8,
+  "card": "SE-08",
+  "type": "空所補充",
+  "stem": "He ignored the warning ( ) the ice was too thin to walk on.",
+  "choices": [
+   "what",
+   "where",
+   "which",
+   "that"
+  ],
+  "answer": "that",
+  "ja": "彼は氷が薄すぎて上を歩けないという警告を無視した。",
+  "why": "warning の中身を説明する同格の that。",
+  "wrong": {
+   "which": "後ろが完全な文なので関係代名詞 which は使えない。",
+   "what": "what は名詞の後に置けない。",
+   "where": "where は場所の先行詞で、意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-O-075",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 8,
+  "card": "SE-07",
+  "type": "空所補充",
+  "stem": "My impression was ( ) she did not really want to come.",
+  "choices": [
+   "what",
+   "which",
+   "if",
+   "that"
+  ],
+  "answer": "that",
+  "ja": "私の印象では、彼女は本当は来たくなかったのだと思う。",
+  "why": "補語になる「～ということ」の that 節。",
+  "wrong": {
+   "what": "後ろが完全な文なので what は使えない。",
+   "which": "which は補語の名詞節をつくれない。",
+   "if": "if の名詞節は補語にならず、意味も印象の中身にならない。"
+  }
+ },
+ {
+  "id": "SE-O-076",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 8,
+  "card": "SE-18",
+  "type": "空所補充",
+  "stem": "The view from the top was ( ) we stood there in silence for a long time.",
+  "choices": [
+   "so that",
+   "so as",
+   "such as",
+   "such that"
+  ],
+  "answer": "such that",
+  "ja": "頂上からの眺めはすばらしく、私たちは長い間黙って立ちつくした。",
+  "why": "be such that ～ で「非常なものなので～」。such が補語になった形。",
+  "wrong": {
+   "so that": "so that は目的・結果を表し、was の補語にならない。",
+   "such as": "such as は「たとえば」で、後ろに S V は続かない。",
+   "so as": "so as の後には to do が必要。"
+  }
+ },
+ {
+  "id": "SE-O-077",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 8,
+  "card": "SE-20",
+  "type": "空所補充",
+  "stem": "Just because he is rich ( ) mean he is happy.",
+  "choices": [
+   "doesn't",
+   "isn't",
+   "hasn't",
+   "won't be"
+  ],
+  "answer": "doesn't",
+  "ja": "金持ちだからといって幸せだとは限らない。",
+  "why": "Just because ～ doesn't mean … で「～だからといって…ということにはならない」。",
+  "wrong": {
+   "isn't": "mean は一般動詞なので isn't では否定できない。",
+   "won't be": "won't be mean では意味が通らない。",
+   "hasn't": "hasn't mean という形はない。"
+  }
+ },
+ {
+  "id": "SE-O-078",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 8,
+  "card": "SE-11",
+  "type": "空所補充",
+  "stem": "I asked him ( ) he would rather go by bus or by train.",
+  "choices": [
+   "whether",
+   "that",
+   "unless",
+   "what"
+  ],
+  "answer": "whether",
+  "ja": "バスと電車のどちらで行きたいか彼に尋ねた。",
+  "why": "ask の目的語で「AかBか」なので whether A or B。",
+  "wrong": {
+   "that": "ask は「～ということ」の that 節をとらない。",
+   "what": "後ろが完全な文なので what は使えない。",
+   "unless": "unless は名詞節をつくれない。"
+  }
+ },
+ {
+  "id": "SE-O-079",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 8,
+  "card": "SE-25",
+  "type": "空所補充",
+  "stem": "The engine will keep running ( ) there is fuel in the tank.",
+  "choices": [
+   "so far as",
+   "as far as",
+   "as long as",
+   "as well as"
+  ],
+  "answer": "as long as",
+  "ja": "タンクに燃料がある限り、エンジンは動き続ける。",
+  "why": "as long as S V で「～する間は・～する限り」（時間・条件）。",
+  "wrong": {
+   "as far as": "as far as は範囲を表し、時間・条件の意味にならない。",
+   "so far as": "so far as も範囲を表す。",
+   "as well as": "as well as は節をつなげない。"
+  }
+ },
+ {
+  "id": "SE-O-080",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 8,
+  "card": "SE-13",
+  "type": "空所補充",
+  "stem": "He did not start writing novels ( ) he was over fifty.",
+  "choices": [
+   "while",
+   "until",
+   "by the time",
+   "since"
+  ],
+  "answer": "until",
+  "ja": "彼は50歳を過ぎてから小説を書き始めた。",
+  "why": "not A until B で「Bして初めてAする」。",
+  "wrong": {
+   "by the time": "by the time は期限で、not start と組んでこの意味にならない。",
+   "since": "since は過去の起点で、過去形の主節と合わない。",
+   "while": "while では「50歳を過ぎている間は書き始めなかった」となり不自然。"
+  }
+ },
+ {
+  "id": "SE-O-081",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 9,
+  "card": "SE-09",
+  "type": "空所補充",
+  "stem": "This job is attractive ( ) it lets you travel all over the world.",
+  "choices": [
+   "in which",
+   "in that",
+   "except that",
+   "so that"
+  ],
+  "answer": "in that",
+  "ja": "この仕事は世界中を旅できるという点で魅力的だ。",
+  "why": "in that ～ で「～という点で」。",
+  "wrong": {
+   "except that": "except that だと「旅できることを除けば魅力的」となり意味が通らない。",
+   "in which": "in which は先行詞が必要で、ここでは使えない。",
+   "so that": "so that は目的・結果で意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-O-082",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 9,
+  "card": "SE-25",
+  "type": "空所補充",
+  "stem": "The plan is fine ( ) it goes, but it doesn't solve the main problem.",
+  "choices": [
+   "as long as",
+   "as well as",
+   "as soon as",
+   "as far as"
+  ],
+  "answer": "as far as",
+  "ja": "その計画はそれなりにはよいが、肝心の問題を解決していない。",
+  "why": "as far as it goes で「それなりには・ある程度までは」（範囲）。",
+  "wrong": {
+   "as long as": "as long as は条件・時間で、この意味にならない。",
+   "as soon as": "as soon as は「～するとすぐに」で意味が通らない。",
+   "as well as": "as well as は節をつなげない。"
+  }
+ },
+ {
+  "id": "SE-O-083",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 9,
+  "card": "SE-04",
+  "type": "空所補充",
+  "stem": "You may ( ) stay here or come with us.",
+  "choices": [
+   "either",
+   "whether",
+   "neither",
+   "both"
+  ],
+  "answer": "either",
+  "ja": "ここに残っても、私たちと一緒に来てもいいよ。",
+  "why": "A or B と組むのは either。",
+  "wrong": {
+   "both": "both の相方は and。",
+   "neither": "neither の相方は nor。",
+   "whether": "whether は節をつくる接続詞で、may の後に置けない。"
+  }
+ },
+ {
+  "id": "SE-O-084",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 9,
+  "card": "SE-20",
+  "type": "空所補充",
+  "stem": "( ) you insist, I will tell you the truth.",
+  "choices": [
+   "Until",
+   "Unless",
+   "Since",
+   "Lest"
+  ],
+  "answer": "Since",
+  "ja": "そこまで言うのなら、本当のことを話そう。",
+  "why": "相手も承知の理由を示す since。",
+  "wrong": {
+   "Unless": "unless だと「言い張らなければ話す」となり意味が通らない。",
+   "Until": "until だと「言い張るまで話す」となり意味が通らない。",
+   "Lest": "lest は「～しないように」で意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-O-085",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 9,
+  "card": "SE-11",
+  "type": "空所補充",
+  "stem": "The question of ( ) the old school should be torn down was hotly debated.",
+  "choices": [
+   "whether",
+   "that",
+   "if",
+   "what"
+  ],
+  "answer": "whether",
+  "ja": "古い校舎を取り壊すべきかどうかという問題が激しく議論された。",
+  "why": "前置詞 of の後の「～かどうか」は whether だけ。",
+  "wrong": {
+   "if": "前置詞の後に if の節は置けない。",
+   "that": "前置詞の後に that 節は原則置けない。",
+   "what": "後ろが完全な文なので what は使えない。"
+  }
+ },
+ {
+  "id": "SE-O-086",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 9,
+  "card": "SE-24",
+  "type": "空所補充",
+  "stem": "Their son loves music, as ( ) their daughter.",
+  "choices": [
+   "has",
+   "loves",
+   "is",
+   "does"
+  ],
+  "answer": "does",
+  "ja": "息子と同じように、娘も音楽が大好きだ。",
+  "why": ", as does S で「S もそうであるように」。loves を受ける代動詞 does が S の前に出る。",
+  "wrong": {
+   "is": "前の動詞は loves なので、be 動詞では受けられない。",
+   "has": "前の動詞は loves なので、has では受けられない。",
+   "loves": "as の後で動詞を繰り返す場合は代動詞 does を使う。"
+  }
+ },
+ {
+  "id": "SE-O-087",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 9,
+  "card": "SE-13",
+  "type": "空所補充",
+  "stem": "Somebody stole my bike ( ) I was shopping in the supermarket.",
+  "choices": [
+   "by the time",
+   "while",
+   "until",
+   "during"
+  ],
+  "answer": "while",
+  "ja": "スーパーで買い物をしている間に、誰かが私の自転車を盗んだ。",
+  "why": "while S V で「～している間」。",
+  "wrong": {
+   "during": "during は前置詞で、後ろに S V を置けない。",
+   "by the time": "by the time は期限を表し、意味が合わない。",
+   "until": "until は「～するまで」で意味が通らない。"
+  }
+ },
+ {
+  "id": "SE-O-088",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 9,
+  "card": "SE-15",
+  "type": "空所補充",
+  "stem": "Once ( ) on the market, the new phone sold millions.",
+  "choices": [
+   "release",
+   "to release",
+   "releasing",
+   "released"
+  ],
+  "answer": "released",
+  "ja": "いったん発売されると、その新しい電話は何百万台も売れた。",
+  "why": "once (it was) released の S＋be が省略された形。電話は「発売される」ので過去分詞。",
+  "wrong": {
+   "releasing": "電話は「発売される」側なので～ing は合わない。",
+   "to release": "once の後に to 不定詞は続かない。",
+   "release": "原形では文が成り立たない。"
+  }
+ },
+ {
+  "id": "SE-O-089",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 9,
+  "card": "SE-07",
+  "type": "空所補充",
+  "stem": "Make sure ( ) all the windows are shut before you leave.",
+  "choices": [
+   "of",
+   "what",
+   "that",
+   "which"
+  ],
+  "answer": "that",
+  "ja": "出かける前に必ず窓が全部閉まっているようにしなさい。",
+  "why": "make sure that ～ で「確実に～するようにする」。",
+  "wrong": {
+   "what": "後ろが完全な文なので what は使えない。",
+   "which": "which は接続詞として名詞節をつくれない。",
+   "of": "make sure of の後は名詞で、S V は続かない。"
+  }
+ },
+ {
+  "id": "SE-O-090",
+  "unit": "接続詞",
+  "level": "応用",
+  "set": 9,
+  "card": "SE-18",
+  "type": "空所補充",
+  "stem": "He is not ( ) a fool as to believe that story.",
+  "choices": [
+   "such",
+   "too",
+   "as",
+   "so"
+  ],
+  "answer": "such",
+  "ja": "彼はその話を信じるほどばかではない。",
+  "why": "such a＋名詞＋as to do で「～するほどの…」。",
+  "wrong": {
+   "so": "so の後に a fool を直接置けない（so foolish as to なら可）。",
+   "as": "as a fool as to という形はない。",
+   "too": "too a fool という形はない。"
+  }
+ }
+]

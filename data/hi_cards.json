@@ -1,0 +1,858 @@
+[
+ {
+  "id": "HI-01",
+  "unit": "比較",
+  "title": "原級比較 as ～ as の基本",
+  "level": "基礎",
+  "pattern": "A ＋ V ＋ as ＋ 原級 ＋ as ＋ B",
+  "points": [
+   "as と as の間には原級（-er も most も付かない形）を入れる。",
+   "be動詞・look・taste などの後なら形容詞、一般動詞を修飾するなら副詞を入れる。",
+   "後半の as の後ろは、前半の動詞をくり返す代わりに do / does / did / be動詞などで受ける。",
+   "price・salary・rent は high / low で表す（tall や many は使わない）。"
+  ],
+  "examples": [
+   {
+    "en": "This soup tastes as good as the one at the restaurant.",
+    "ja": "このスープはレストランのものと同じくらいおいしい。"
+   },
+   {
+    "en": "My cousin skates as smoothly as a professional does.",
+    "ja": "いとこはプロと同じくらいなめらかにスケートをする。"
+   }
+  ],
+  "steps": [
+   "as ～ as を見たら、間は原級と決める。",
+   "前の動詞を見て、形容詞（補語）か副詞（修飾語）かを決める。",
+   "後半の主語に合わせて do / does / am などを選ぶ。"
+  ],
+  "pitfalls": [
+   "as faster as のように比較級を入れる。",
+   "一般動詞の文の後半に am / is を入れる。"
+  ],
+  "related": [
+   "HI-02",
+   "HI-05"
+  ]
+ },
+ {
+  "id": "HI-02",
+  "unit": "比較",
+  "title": "数量の比較 as many / much ＋名詞＋ as",
+  "level": "基礎",
+  "pattern": "as many ＋複数名詞＋ as ／ as much ＋不可算名詞＋ as",
+  "points": [
+   "名詞は many / much の直後に置き、まとめて as と as ではさむ（as many books as）。",
+   "数えられる名詞（複数形）には many、数えられない名詞（water, time, money など）には much。",
+   "比較級なら more ＋名詞＋ than（more books than）。"
+  ],
+  "examples": [
+   {
+    "en": "Our class collected as many cans as the other class.",
+    "ja": "私たちのクラスは隣のクラスと同じ数の缶を集めた。"
+   },
+   {
+    "en": "I don't spend as much money on clothes as my sister.",
+    "ja": "私は姉ほど服にお金を使わない。"
+   }
+  ],
+  "steps": [
+   "空所の後ろの名詞が数えられるかどうかを確かめる。",
+   "名詞が many / much の直後にあるか（語順）を確かめる。"
+  ],
+  "pitfalls": [
+   "as many money / as much books の取り違え。",
+   "as books many as のように名詞を後ろに回す。"
+  ],
+  "related": [
+   "HI-01",
+   "HI-04"
+  ]
+ },
+ {
+  "id": "HI-03",
+  "unit": "比較",
+  "title": "冠詞の語順 as / so / too / how ＋形容詞＋ a ＋名詞",
+  "level": "基礎",
+  "pattern": "as[so / too / how] ＋形容詞＋ a(n) ＋名詞",
+  "points": [
+   "as・so・too・how の後に「a＋形容詞＋名詞」が来るときは、形容詞が a の前に出る（as good a cook as）。",
+   "such は逆で such a ＋形容詞＋名詞（such a good cook）。",
+   "ふつうの比較級は a ＋比較級＋名詞（a better plan）の語順のまま。"
+  ],
+  "examples": [
+   {
+    "en": "She is as fast a runner as her coach.",
+    "ja": "彼女はコーチと同じくらい足の速いランナーだ。"
+   },
+   {
+    "en": "It was too hot a day to play outside.",
+    "ja": "外で遊ぶには暑すぎる日だった。"
+   }
+  ],
+  "steps": [
+   "空所の直前が as / so / too / how かを見る。",
+   "そうなら「形容詞＋a＋名詞」の並びを選ぶ。"
+  ],
+  "pitfalls": [
+   "as a good cook as のように a を先に置く。",
+   "so と such の語順を混同する。"
+  ],
+  "related": [
+   "HI-01",
+   "HI-22"
+  ]
+ },
+ {
+  "id": "HI-04",
+  "unit": "比較",
+  "title": "倍数・分数表現",
+  "level": "基礎",
+  "pattern": "X times ＋ as ～ as ／ X times ＋ the 名詞 of ～ ／ double ＋名詞",
+  "points": [
+   "倍数（twice, three times, half, one-third など）は最初の as の前に置く。",
+   "「～倍の大きさ」は X times the size of ～ のように the ＋名詞（size / height / length / number など）＋ of でも表せる。",
+   "数えられる名詞は X times as many ＋名詞 as、量は X times as much (＋名詞) as。",
+   "「2倍」は twice（two times より一般的）、double は名詞の前に置いて double the price のように使う。"
+  ],
+  "examples": [
+   {
+    "en": "This hall is three times as large as our gym.",
+    "ja": "このホールは私たちの体育館の3倍の広さだ。"
+   },
+   {
+    "en": "The new parking lot is four times the size of the old one.",
+    "ja": "新しい駐車場は古いものの4倍の広さだ。"
+   }
+  ],
+  "steps": [
+   "倍数の語が as の前にあるか確かめる。",
+   "as ～ as 型か、the 名詞 of 型かを決め、2つの型を混ぜない。",
+   "名詞が数えられるかで many / much を選ぶ。"
+  ],
+  "pitfalls": [
+   "as twice large as のように倍数を as の後ろに置く。",
+   "three times as size as のように2つの型を混ぜる。",
+   "twice as much people のように many と much を取り違える。"
+  ],
+  "related": [
+   "HI-01",
+   "HI-02"
+  ]
+ },
+ {
+  "id": "HI-05",
+  "unit": "比較",
+  "title": "原級の否定 not as[so] ～ as",
+  "level": "基礎",
+  "pattern": "not as[so] ＋原級＋ as ～（…ほど～でない）",
+  "points": [
+   "not as ～ as / not so ～ as は「…ほど～ではない」。",
+   "as S looks（見た目ほど）、as S used to (be)（以前ほど）、as S expected（思っていたほど）などがよく続く。",
+   "動詞を修飾するときは副詞（well, fast など）を入れる。"
+  ],
+  "examples": [
+   {
+    "en": "The museum was not as crowded as we feared.",
+    "ja": "博物館は心配していたほど混んでいなかった。"
+   },
+   {
+    "en": "My uncle doesn't drive as carefully as he used to.",
+    "ja": "おじは以前ほど慎重に運転しない。"
+   }
+  ],
+  "steps": [
+   "not as[so] ～ as の形を確認する。",
+   "後半の主語と動詞（looks / used to / expected）の形を確かめる。"
+  ],
+  "pitfalls": [
+   "否定文だからと than を入れる。",
+   "動詞を修飾するのに good を入れる。"
+  ],
+  "related": [
+   "HI-01",
+   "HI-06"
+  ]
+ },
+ {
+  "id": "HI-06",
+  "unit": "比較",
+  "title": "not so much A as B 系",
+  "level": "基礎",
+  "pattern": "not so much A as B（AというよりむしろB）",
+  "points": [
+   "not so much A as B ＝「AというよりむしろB」。A と B は同じ品詞・形をそろえる。",
+   "not A so much as B も同じ意味。",
+   "cannot[did not] so much as do ＝「～さえしない」、without so much as doing ＝「～さえしないで」。"
+  ],
+  "examples": [
+   {
+    "en": "He is not so much a coach as a big brother to the players.",
+    "ja": "彼は選手たちにとってコーチというより兄のような存在だ。"
+   },
+   {
+    "en": "She left without so much as looking back.",
+    "ja": "彼女は振り返りさえせずに去った。"
+   }
+  ],
+  "steps": [
+   "not so much があれば、後ろに as を探す。",
+   "so much as の後ろが動詞の原形か -ing かを、前の語（cannot / without）で決める。"
+  ],
+  "pitfalls": [
+   "not so much A than B と than を入れる。",
+   "without so much as say と原形にする。"
+  ],
+  "related": [
+   "HI-05",
+   "HI-07"
+  ]
+ },
+ {
+  "id": "HI-07",
+  "unit": "比較",
+  "title": "as many（同数の）／ like so many",
+  "level": "基礎",
+  "pattern": "数詞＋名詞＋ in as many ＋名詞 ／ like so many ＋複数名詞",
+  "points": [
+   "in as many ＋名詞 ＝「同じ数の～で」（three goals in as many games ＝3試合で3得点）。",
+   "like so many ＋複数名詞 ＝「まるで（それだけの数の）～のように」。"
+  ],
+  "examples": [
+   {
+    "en": "He read four novels in as many days.",
+    "ja": "彼は4日で4冊の小説を読んだ。"
+   },
+   {
+    "en": "The boats on the lake looked like so many toys.",
+    "ja": "湖のボートはまるでたくさんのおもちゃのように見えた。"
+   }
+  ],
+  "steps": [
+   "前に数詞＋名詞があり、in as ( ) days なら many。",
+   "like so ( ) ＋複数名詞なら many。"
+  ],
+  "pitfalls": [
+   "as much / so much を入れる（後ろは数えられる複数名詞）。"
+  ],
+  "related": [
+   "HI-02"
+  ]
+ },
+ {
+  "id": "HI-08",
+  "unit": "比較",
+  "title": "as ～ as possible / as ～ as S can",
+  "level": "標準",
+  "pattern": "as ～ as possible ＝ as ～ as S can[could]",
+  "points": [
+   "「できるだけ～」は as ～ as possible、または as ～ as S can（過去なら could）。",
+   "possible の前に主語は置かない（as soon as you possible は誤り）。",
+   "information / advice / furniture は数えられない名詞なので as much ～ as。複数形にしない。"
+  ],
+  "examples": [
+   {
+    "en": "Please reply as soon as possible.",
+    "ja": "できるだけ早く返事をください。"
+   },
+   {
+    "en": "I'll gather as much data as I can.",
+    "ja": "できるだけ多くのデータを集めます。"
+   }
+  ],
+  "steps": [
+   "as ～ as の後に possible か S can のどちらかの形を選ぶ。",
+   "名詞が数えられるかを確かめ、many / much を決める。"
+  ],
+  "pitfalls": [
+   "as fast as we possible のように主語をつける。",
+   "many informations のように不可算名詞を複数形にする。"
+  ],
+  "related": [
+   "HI-01",
+   "HI-02"
+  ]
+ },
+ {
+  "id": "HI-09",
+  "unit": "比較",
+  "title": "比較級の形・性質比較・劣等比較",
+  "level": "基礎",
+  "pattern": "比較級＋ than ／ more A than B（同一人物の性質）／ less ＋原級＋ than",
+  "points": [
+   "短い語は -er、長い語（2音節の多く・3音節以上）や -ly 副詞は more ～。",
+   "more と -er を重ねない（more easier は誤り）。",
+   "同じ人・物の2つの性質を比べるときは、短い語でも more 原級 than 原級（more sad than angry）。",
+   "「～ほど…でない」は less ＋原級＋ than（less heavy than）。"
+  ],
+  "examples": [
+   {
+    "en": "This puzzle is easier than the last one.",
+    "ja": "このパズルは前のものより簡単だ。"
+   },
+   {
+    "en": "The boy was more tired than hungry.",
+    "ja": "少年は空腹というより疲れていた。"
+   }
+  ],
+  "steps": [
+   "than があれば比較級を選ぶ。",
+   "-er 型か more 型かを語の長さで判断し、二重比較を除く。",
+   "同じ主語の2つの性質の比較なら more ＋原級。"
+  ],
+  "pitfalls": [
+   "more harder のような二重比較。",
+   "hard と hardly（ほとんど～ない）の混同。",
+   "less safer のように less の後に比較級を置く。"
+  ],
+  "related": [
+   "HI-10",
+   "HI-21"
+  ]
+ },
+ {
+  "id": "HI-10",
+  "unit": "比較",
+  "title": "the ＋比較級＋ of the two",
+  "level": "基礎",
+  "pattern": "the ＋比較級＋ of the two (～)",
+  "points": [
+   "2つ（2人）の中で「より～な方」というときは the ＋比較級。",
+   "3つ以上なら最上級。2つなのに最上級を使うのは誤り。"
+  ],
+  "examples": [
+   {
+    "en": "Of the two bikes, the red one is the lighter.",
+    "ja": "2台の自転車のうち、赤い方が軽い。"
+   },
+   {
+    "en": "Lisa is the more careful of the two drivers.",
+    "ja": "2人の運転手のうち、リサの方が慎重だ。"
+   }
+  ],
+  "steps": [
+   "of the two / of the twins など「2つ」を示す語を探す。",
+   "the ＋比較級を選ぶ（the を忘れない）。"
+  ],
+  "pitfalls": [
+   "2つなのに the tallest と最上級にする。",
+   "the を落として taller of the two にする。"
+  ],
+  "related": [
+   "HI-09",
+   "HI-19"
+  ]
+ },
+ {
+  "id": "HI-11",
+  "unit": "比較",
+  "title": "比較級 and 比較級 ／ from bad to worse",
+  "level": "基礎",
+  "pattern": "比較級 and 比較級（ますます～）",
+  "points": [
+   "比較級を and で重ねると「ますます～」（warmer and warmer）。",
+   "more 型の語は more and more ＋原級（more and more popular）。名詞なら more and more ＋名詞。",
+   "from bad to worse ＝「ますます悪く」。"
+  ],
+  "examples": [
+   {
+    "en": "The river is getting cleaner and cleaner.",
+    "ja": "川はますますきれいになっている。"
+   },
+   {
+    "en": "More and more tourists visit this village.",
+    "ja": "ますます多くの観光客がこの村を訪れる。"
+   }
+  ],
+  "steps": [
+   "and の両側に同じ比較級があるか確かめる。",
+   "-er 型か more and more 型かを語の長さで判断する。"
+  ],
+  "pitfalls": [
+   "more and more ＋ -er 形（more and more colder）。",
+   "from bad to worst と最上級にする。"
+  ],
+  "related": [
+   "HI-09",
+   "HI-12"
+  ]
+ },
+ {
+  "id": "HI-12",
+  "unit": "比較",
+  "title": "the 比較級 ～, the 比較級 …",
+  "level": "基礎",
+  "pattern": "The ＋比較級＋ S V, the ＋比較級＋ S V（～すればするほど…）",
+  "points": [
+   "比較級は the とともに節の先頭に出る（The older I got, the more I understood.）。",
+   "形容詞・副詞・名詞のかたまり（the more money）ごと前に出す。",
+   "前に出た語が形容詞なら、主語との関係で -ed / -ing を判断する（人が interested、物が interesting）。",
+   "far の比較級は距離なら farther。"
+  ],
+  "examples": [
+   {
+    "en": "The longer you wait, the harder it gets.",
+    "ja": "待てば待つほど難しくなる。"
+   },
+   {
+    "en": "The more books she read, the wiser she became.",
+    "ja": "本を読めば読むほど彼女は賢くなった。"
+   }
+  ],
+  "steps": [
+   "文頭の The ～, の後にもう1つの the ＋比較級が来ることを確認する。",
+   "前に出た語の品詞と形（-ed / -ing）を、元の文に戻して考える。"
+  ],
+  "pitfalls": [
+   "後半の the を落とす。",
+   "The most ～ と最上級にする。",
+   "interested / interesting の取り違え。"
+  ],
+  "related": [
+   "HI-11",
+   "HI-13"
+  ]
+ },
+ {
+  "id": "HI-13",
+  "unit": "比較",
+  "title": "all the 比較級 for ～ ／ none the 比較級",
+  "level": "基礎",
+  "pattern": "all the ＋比較級＋ for 名詞[because S V] ／ none the ＋比較級",
+  "points": [
+   "all the ＋比較級＋ for ～ / because ～ ＝「～なのでそれだけいっそう…」。",
+   "none the ＋比較級 ＝「（それでも）少しも～ない」（none the better ＝少しもよくならない）。",
+   "none the wiser ＝「（説明を聞いても）少しもわからない」。"
+  ],
+  "examples": [
+   {
+    "en": "I like the town all the more for its quiet streets.",
+    "ja": "静かな通りがあるので、その町がいっそう好きだ。"
+   },
+   {
+    "en": "He took a long rest but felt none the better.",
+    "ja": "彼は長く休んだが、少しもよくならなかった。"
+   }
+  ],
+  "steps": [
+   "all the / none the の後は比較級。",
+   "理由を表す for（名詞）と because（節）を見分ける。"
+  ],
+  "pitfalls": [
+   "all the best for ～ のように最上級にする。",
+   "理由に though を使う。"
+  ],
+  "related": [
+   "HI-12"
+  ]
+ },
+ {
+  "id": "HI-14",
+  "unit": "比較",
+  "title": "ラテン比較級 ～ to",
+  "level": "基礎",
+  "pattern": "superior / inferior / senior / junior / preferable ＋ to ～ ／ prefer A to B",
+  "points": [
+   "superior（より優れた）、inferior（より劣った）、senior（年上の）、junior（年下の）、preferable（より好ましい）は than ではなく to を使う。",
+   "prefer A to B ＝「BよりAを好む」。A と B は同じ形（名詞・動名詞）にそろえる。",
+   "prefer to do rather than do のときは rather than を使う。"
+  ],
+  "examples": [
+   {
+    "en": "This new model is superior to the old one.",
+    "ja": "この新型は旧型より優れている。"
+   },
+   {
+    "en": "I prefer cycling to driving.",
+    "ja": "私は車の運転より自転車に乗る方が好きだ。"
+   }
+  ],
+  "steps": [
+   "-ior 形・preferable・prefer を見つけたら to を考える。",
+   "prefer to do の形なら rather than を選ぶ。"
+  ],
+  "pitfalls": [
+   "superior than と than を入れる。",
+   "prefer to stay home than go out のように than だけにする。"
+  ],
+  "related": [
+   "HI-09"
+  ]
+ },
+ {
+  "id": "HI-15",
+  "unit": "比較",
+  "title": "much less / still less / much more",
+  "level": "基礎",
+  "pattern": "否定文, much[still] less ～ ／ 肯定文, much[still] more ～",
+  "points": [
+   "否定の内容の後で「まして～ない」は much less / still less。",
+   "肯定の内容の後で「まして～はなおさらだ」は much more / still more（現代では let alone や even more も使われるが、試験では much more が基本）。",
+   "hardly・never・few などの否定語も否定文として扱う。"
+  ],
+  "examples": [
+   {
+    "en": "He can't boil an egg, much less cook dinner.",
+    "ja": "彼は卵もゆでられない。まして夕食を作るなんて無理だ。"
+   },
+   {
+    "en": "She enjoys hard hikes, much more easy walks.",
+    "ja": "彼女はきつい山歩きも楽しむ。まして気楽な散歩はなおさらだ。"
+   }
+  ],
+  "steps": [
+   "前半が否定（not / never / hardly / few）か肯定かを確かめる。",
+   "否定なら less、肯定なら more を選ぶ。"
+  ],
+  "pitfalls": [
+   "否定文の後に much more を入れる。",
+   "much fewer など数の語と混同する。"
+  ],
+  "related": [
+   "HI-17"
+  ]
+ },
+ {
+  "id": "HI-16",
+  "unit": "比較",
+  "title": "数量の no more than / no less than",
+  "level": "基礎",
+  "pattern": "no more than ＋数量（＝only）／ no less than ＋数量（＝as much as）",
+  "points": [
+   "no more than ～ ＝「たった～しか」（only）。少ないと感じている。",
+   "no less than ～ ＝「～も」（as much as）。多いと感じている。",
+   "数えられる名詞の数には no fewer than ～（＝as many as）、金額には as much as ～ も使う。"
+  ],
+  "examples": [
+   {
+    "en": "The shop had no more than three customers all day.",
+    "ja": "その店には一日中たった3人しか客が来なかった。"
+   },
+   {
+    "en": "No fewer than 2,000 runners joined the race.",
+    "ja": "2,000人もの走者がそのレースに参加した。"
+   }
+  ],
+  "steps": [
+   "前後の文脈から、話し手が「少ない」と感じているか「多い」と感じているかを判断する。",
+   "数えられる名詞なら fewer、金額・量なら less / much。"
+  ],
+  "pitfalls": [
+   "少ないという文脈で no less than を選ぶ。",
+   "金額に no fewer than を使う。"
+  ],
+  "related": [
+   "HI-17"
+  ]
+ },
+ {
+  "id": "HI-17",
+  "unit": "比較",
+  "title": "no 比較級 than・クジラ構文",
+  "level": "基礎",
+  "pattern": "A is no more B than C is (D)（AがBでないのはCがDでないのと同じ）",
+  "points": [
+   "A is no more B than C is D ＝「AがBでないのは、CがDでないのと同じだ」。than の後は肯定の形で書く。",
+   "not ～ any more than … も同じ意味。",
+   "A is no less B than C ＝「AはCに劣らずBだ」（両方ともB）。",
+   "no ＋比較級＋ than ＝「～と同じくらい…でない」（no taller than ＝どちらも背が低い）。"
+  ],
+  "examples": [
+   {
+    "en": "A dolphin is no more a fish than a cow is.",
+    "ja": "イルカが魚でないのは牛が魚でないのと同じだ。"
+   },
+   {
+    "en": "Sleep is no less important than food.",
+    "ja": "睡眠は食事に劣らず大切だ。"
+   }
+  ],
+  "steps": [
+   "no more ～ than / not ～ any more than を見つける。",
+   "than の後ろは否定語のない形（is / can / do）にする。",
+   "no less なら「どちらも～だ」の意味になるか文脈で確かめる。"
+  ],
+  "pitfalls": [
+   "than の後ろを isn't / can't と否定にする。",
+   "no more と no less を逆の意味で取る。"
+  ],
+  "related": [
+   "HI-15",
+   "HI-16"
+  ]
+ },
+ {
+  "id": "HI-18",
+  "unit": "比較",
+  "title": "know better than to do",
+  "level": "標準",
+  "pattern": "S know(s) better than to do（～するほどばかではない）",
+  "points": [
+   "know better than to do ＝「～しないだけの分別がある」「～するほどばかではない」。",
+   "should have known better (than to do) ＝「（～しないだけの）分別があるべきだった」。",
+   "old enough to know better ＝「分別があってもいい年だ」。"
+  ],
+  "examples": [
+   {
+    "en": "She knows better than to swim in that river.",
+    "ja": "彼女はあの川で泳ぐほどばかではない。"
+   },
+   {
+    "en": "You should have known better than to lend him money.",
+    "ja": "彼にお金を貸すなんて、もっと分別があるべきだった。"
+   }
+  ],
+  "steps": [
+   "know の後に better が来たら、than to do の形を考える。",
+   "than の後は to ＋動詞の原形。"
+  ],
+  "pitfalls": [
+   "than の後を -ing にする。",
+   "know better as to と as を入れる。"
+  ],
+  "related": [
+   "HI-09"
+  ]
+ },
+ {
+  "id": "HI-19",
+  "unit": "比較",
+  "title": "最上級の基本",
+  "level": "基礎",
+  "pattern": "the ＋最上級＋ in ＋場所・集団 ／ of ＋複数のもの",
+  "points": [
+   "最上級には the を付ける。",
+   "「～の中で」は場所や集団（the world, the class）なら in、同類の複数（all the boys, the five）なら of。Of all ～ を文頭にも置ける。",
+   "one of the ＋最上級＋複数名詞 ＝「最も～なものの1つ」。",
+   "「最も～でない」は the least ＋原級。"
+  ],
+  "examples": [
+   {
+    "en": "This is the oldest temple in the city.",
+    "ja": "これは市内で最も古い寺だ。"
+   },
+   {
+    "en": "Of all the subjects, science is the most interesting to me.",
+    "ja": "全教科の中で、私には理科がいちばんおもしろい。"
+   }
+  ],
+  "steps": [
+   "後ろの範囲が場所・集団か、同類の複数かで in / of を決める。",
+   "one of the の後は複数名詞。"
+  ],
+  "pitfalls": [
+   "one of the best player と単数にする。",
+   "in all the students のように in と of を取り違える。"
+  ],
+  "related": [
+   "HI-20",
+   "HI-22"
+  ]
+ },
+ {
+  "id": "HI-20",
+  "unit": "比較",
+  "title": "the をつけない最上級",
+  "level": "基礎",
+  "pattern": "S is 最上級（＋when ～ / at ～）／ V ＋副詞の最上級",
+  "points": [
+   "同じ人・物が、状態や時期・場所によっていちばん～だというときは the を付けないのがふつう（The lake is deepest here.）。",
+   "副詞の最上級（run fastest, like best）も the を付けないことが多い。",
+   "like ～ best（～がいちばん好き）は best を使う。"
+  ],
+  "examples": [
+   {
+    "en": "My dog is happiest when we play together.",
+    "ja": "私の犬は一緒に遊んでいるときがいちばん幸せそうだ。"
+   },
+   {
+    "en": "Which color do you like best?",
+    "ja": "どの色がいちばん好きですか。"
+   }
+  ],
+  "steps": [
+   "他のものと比べているのか、同じものの状態の比較かを確かめる。",
+   "動詞を修飾しているなら副詞の最上級（best, hardest など）を選ぶ。"
+  ],
+  "pitfalls": [
+   "副詞の位置に -ly のついた形（most happily）を入れる。",
+   "good / well の最上級を most good とする。"
+  ],
+  "related": [
+   "HI-19"
+  ]
+ },
+ {
+  "id": "HI-21",
+  "unit": "比較",
+  "title": "比較級・最上級の強調",
+  "level": "標準",
+  "pattern": "much / far / a great deal ＋比較級 ／ by far / much ＋ the 最上級 ／ the very ＋最上級",
+  "points": [
+   "比較級を強めるのは much, far, even, a lot, a great deal。very は使えない。",
+   "最上級を強めるのは by far the ～, much the ～, the very ～（the very best）。",
+   "too ～ を強めるのは much too / far too（very too は不可）。"
+  ],
+  "examples": [
+   {
+    "en": "This road is far safer than the old one.",
+    "ja": "この道は古い道よりはるかに安全だ。"
+   },
+   {
+    "en": "It was by far the hardest test of the year.",
+    "ja": "それは今年ずば抜けて難しいテストだった。"
+   }
+  ],
+  "steps": [
+   "強める語の後ろが比較級か最上級か too ～ かを確かめる。",
+   "very の後ろには原級しか来ないことを思い出す。"
+  ],
+  "pitfalls": [
+   "very better のように very で比較級を強める。",
+   "the much best の語順。"
+  ],
+  "related": [
+   "HI-09",
+   "HI-19"
+  ]
+ },
+ {
+  "id": "HI-22",
+  "unit": "比較",
+  "title": "原級・比較級で最上級の意味",
+  "level": "基礎",
+  "pattern": "No other ～ is 比較級 than A ／ No other ～ is as ～ as A ／ A is 比較級 than any other ＋単数名詞",
+  "points": [
+   "No (other) ＋単数名詞＋ is 比較級 than A ／ as[so] ～ as A ＝「Aほど～なものはない」。",
+   "Nothing is 比較級 than A ／ so ～ as A も同じ意味。",
+   "A is 比較級 than any other ＋単数名詞 ／ as ～ as any ＋名詞。A が範囲の中にあるなら other が必要。",
+   "Never / Nowhere / At no time が文頭に来ると、後ろは疑問文の語順（倒置）。"
+  ],
+  "examples": [
+   {
+    "en": "No other planet in the solar system is larger than Jupiter.",
+    "ja": "太陽系で木星より大きい惑星はない。"
+   },
+   {
+    "en": "Nowhere else can you see so many stars.",
+    "ja": "ほかのどこでもこんなに多くの星は見られない。"
+   }
+  ],
+  "steps": [
+   "No / Nothing / any other を見たら、比較級＋than か as ～ as かを確かめる。",
+   "any other / No other の後は単数名詞。",
+   "否定語が文頭にあれば倒置の語順を選ぶ。"
+  ],
+  "pitfalls": [
+   "any other students と複数にする。",
+   "範囲内なのに other を落とす（than any mountain in Japan）。",
+   "No other ～ as ～ than と as / than を混ぜる。"
+  ],
+  "related": [
+   "HI-19",
+   "HI-23"
+  ]
+ },
+ {
+  "id": "HI-23",
+  "unit": "比較",
+  "title": "最上級＋ ever ／ 経験比較",
+  "level": "標準",
+  "pattern": "the ＋最上級＋名詞＋ (that) S have ever p.p. ／ never ～ a 比較級＋名詞＋ than this",
+  "points": [
+   "the ＋最上級＋名詞＋ (that) I have ever p.p. ＝「今までに～した中でいちばん…」。",
+   "I have never p.p. a 比較級＋名詞＋ than this ＝「これより～なものは見たことがない」。",
+   "I have never p.p. such a ～ as this / so ～ a 名詞 as this も同じ意味。"
+  ],
+  "examples": [
+   {
+    "en": "This is the funniest show I have ever watched.",
+    "ja": "これは今まで見た中でいちばんおもしろい番組だ。"
+   },
+   {
+    "en": "I have never tasted a sweeter peach than this.",
+    "ja": "これより甘い桃は食べたことがない。"
+   }
+  ],
+  "steps": [
+   "最上級の後の関係詞節では ever を使う。",
+   "never の文では比較級＋than か such ～ as を選ぶ。"
+  ],
+  "pitfalls": [
+   "the best ～ I have never seen と never を入れる。",
+   "such a ～ than this と than を入れる。"
+  ],
+  "related": [
+   "HI-22",
+   "HI-03"
+  ]
+ },
+ {
+  "id": "HI-24",
+  "unit": "比較",
+  "title": "否定強調の最上級",
+  "level": "基礎",
+  "pattern": "not the slightest[faintest / least] ＋名詞 ／ not in the least ／ the last ＋名詞＋ to do",
+  "points": [
+   "not the slightest / faintest / remotest / least ＋名詞 ＝「少しの～もない」。",
+   "not in the least ＝「少しも～ない」（not at all）。",
+   "the last person to do ＝「最も～しそうにない人」。the last ～ (that) S V も同じ。"
+  ],
+  "examples": [
+   {
+    "en": "I don't have the faintest memory of that day.",
+    "ja": "その日のことはまったく覚えていない。"
+   },
+   {
+    "en": "He is the last person to break a promise.",
+    "ja": "彼は決して約束を破るような人ではない。"
+   }
+  ],
+  "steps": [
+   "not ＋ the ＋ ( ) ＋名詞なら最上級を入れる。",
+   "the ( ) person to do なら last を入れる。"
+  ],
+  "pitfalls": [
+   "比較級・原級・副詞（slightly）を入れる。",
+   "the latest person と latest にする。"
+  ],
+  "related": [
+   "HI-19"
+  ]
+ },
+ {
+  "id": "HI-25",
+  "unit": "比較",
+  "title": "最上級・比較の慣用表現",
+  "level": "標準",
+  "pattern": "make the most[best] of ／ at one's best ／ to the best of one's knowledge ／ get the better of ／ the second ＋最上級",
+  "points": [
+   "make the most of ＝（よい条件を）最大限に活用する、make the best of ＝（不利な条件で）なんとかうまくやる。",
+   "at one's best ＝最もよい状態で、to the best of my knowledge ＝私の知る限り、get the better of ＝～に勝つ・～を負かす。",
+   "the second[third] ＋最上級 ＝2[3]番目に～な。",
+   "The ＋最上級＋名詞が主語で「どんなに～な人でも」という譲歩の意味になることがある。at least ＝少なくとも。"
+  ],
+  "examples": [
+   {
+    "en": "We made the most of the sunny weekend.",
+    "ja": "私たちは晴れた週末を最大限に楽しんだ。"
+   },
+   {
+    "en": "The roses are at their best in June.",
+    "ja": "バラは6月がいちばん見ごろだ。"
+   }
+  ],
+  "steps": [
+   "決まった形（the ( ) of / at one's ( )）を見つける。",
+   "make the most / best of は、条件がよいか悪いかで選ぶ。"
+  ],
+  "pitfalls": [
+   "the second ＋比較級にする。",
+   "at one's better / get the best of と形を崩す。"
+  ],
+  "related": [
+   "HI-19",
+   "HI-24"
+  ]
+ }
+]

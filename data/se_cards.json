@@ -1,0 +1,870 @@
+[
+ {
+  "id": "SE-01",
+  "unit": "接続詞",
+  "title": "等位接続詞 and / or：同じ形を並べる",
+  "level": "基礎",
+  "pattern": "A and B ／ A or B（A と B は同じ品詞・同じ形）",
+  "points": [
+   "and は「～と…・そして」、or は「～か…・または」。",
+   "and / or の前後には同じ品詞・同じ形（名詞と名詞、to do と to do、～ing と ～ing、節と節）を並べる。",
+   "3つ以上なら A, B(,) and C の形。最後の1つの前にだけ and / or を置く。"
+  ],
+  "examples": [
+   {
+    "en": "My sister likes drawing pictures and playing the piano.",
+    "ja": "姉は絵を描くこととピアノを弾くことが好きだ。"
+   },
+   {
+    "en": "Would you like to walk to the station or take a taxi?",
+    "ja": "駅まで歩きたいですか、それともタクシーに乗りたいですか。"
+   }
+  ],
+  "steps": [
+   "and / or の前にある語句の形を確かめる。",
+   "後ろに同じ形がくる選択肢を選ぶ。",
+   "意味が「追加」なら and、「選択」なら or。"
+  ],
+  "pitfalls": [
+   "前が ～ing なのに後ろを to do にするなど、形をそろえ忘れる。",
+   "疑問文の「AかBか」に and を使ってしまう。"
+  ],
+  "related": [
+   "SE-02",
+   "SE-04"
+  ]
+ },
+ {
+  "id": "SE-02",
+  "unit": "接続詞",
+  "title": "逆接 but / yet / and yet",
+  "level": "基礎",
+  "pattern": "S V, but S V ／ S V, (and) yet S V",
+  "points": [
+   "but は前後の内容が反対・予想外のときに使う。",
+   "yet も「しかし」。and yet は「それなのに」と意外さを強める。",
+   "It is true (that) ～, but … ＝「確かに～だが…」。Excuse me, but … ＝「すみませんが…」。"
+  ],
+  "examples": [
+   {
+    "en": "The test was difficult, but everyone passed it.",
+    "ja": "テストは難しかったが、全員合格した。"
+   },
+   {
+    "en": "He studied hard, and yet he failed the driving test.",
+    "ja": "彼は一生懸命勉強した。それなのに運転免許の試験に落ちた。"
+   }
+  ],
+  "steps": [
+   "前後の内容が「反対・予想外」かどうかを確かめる。",
+   "It is true ～ / Excuse me などの決まった前置きに注目する。",
+   "however・therefore などの副詞は2つの文をつなげないので消す。"
+  ],
+  "pitfalls": [
+   "however を接続詞のように使って2つの節をつなぐ。",
+   "意味が順接なのに but を選ぶ。"
+  ],
+  "related": [
+   "SE-06",
+   "SE-21"
+  ]
+ },
+ {
+  "id": "SE-03",
+  "unit": "接続詞",
+  "title": "命令文＋and / or / otherwise",
+  "level": "基礎",
+  "pattern": "命令文, and S V（そうすれば）／ 命令文, or [otherwise] S V（さもないと）",
+  "points": [
+   "命令文, and ～ ＝「…しなさい、そうすれば～」。",
+   "命令文, or ～ ＝「…しなさい、さもないと～」。or の代わりに otherwise も使える。",
+   "命令文の代わりに「名詞句」「You must ～」が来ても同じ働き。"
+  ],
+  "examples": [
+   {
+    "en": "Leave now, and you will catch the last bus.",
+    "ja": "今出なさい、そうすれば最終バスに間に合います。"
+   },
+   {
+    "en": "Wear a helmet, or you could get badly hurt.",
+    "ja": "ヘルメットをかぶりなさい、さもないと大けがをするかもしれません。"
+   }
+  ],
+  "steps": [
+   "前が命令文（または同じ意味の表現）かを確かめる。",
+   "後半がよい結果なら and、悪い結果なら or / otherwise。"
+  ],
+  "pitfalls": [
+   "悪い結果なのに and を選ぶ。",
+   "if ～ と混ぜて「命令文, if」とする。",
+   "so / but を「そうすれば」の意味で使う。"
+  ],
+  "related": [
+   "SE-19"
+  ]
+ },
+ {
+  "id": "SE-04",
+  "unit": "接続詞",
+  "title": "相関接続詞：決まった組み合わせ",
+  "level": "基礎",
+  "pattern": "both A and B ／ either A or B ／ neither A nor B ／ not A but B ／ not only A but (also) B",
+  "points": [
+   "both A and B＝AもBも、either A or B＝AかBのどちらか、neither A nor B＝AもBも～ない。",
+   "not A but B＝AではなくB、not only A but (also) B＝AだけでなくBも（＝B as well as A）。",
+   "否定文の後に nor を置くと「…もまた～ない」。nor の後は疑問文の語順（倒置）になる。"
+  ],
+  "examples": [
+   {
+    "en": "You can pay either by card or in cash.",
+    "ja": "カードでも現金でも支払える。"
+   },
+   {
+    "en": "I have never been to Kyoto, nor has my brother.",
+    "ja": "私は京都に行ったことがないし、兄もない。"
+   }
+  ],
+  "steps": [
+   "文の前半にある both / either / neither / not only を探す。",
+   "その相方（and / or / nor / but）を選ぶ。"
+  ],
+  "pitfalls": [
+   "neither A or B、either A nor B のように相方を取り違える。",
+   "nor の後を普通の語順にする。"
+  ],
+  "related": [
+   "SE-05",
+   "SE-01"
+  ]
+ },
+ {
+  "id": "SE-05",
+  "unit": "接続詞",
+  "title": "相関接続詞と動詞の一致",
+  "level": "基礎",
+  "pattern": "either A or B / neither A nor B / not only A but also B / not A but B ＋ V（B に一致）／ A as well as B ＋ V（A に一致）",
+  "points": [
+   "either A or B・neither A nor B・not only A but also B・not A but B が主語のとき、動詞は B に合わせる。",
+   "A as well as B が主語のとき、動詞は A に合わせる（中心は A）。",
+   "both A and B は常に複数扱い。"
+  ],
+  "examples": [
+   {
+    "en": "Either my aunt or my cousins are coming to stay with us.",
+    "ja": "おばかいとこたちのどちらかが泊まりに来る。"
+   },
+   {
+    "en": "The mayor as well as the citizens wants the park to stay open.",
+    "ja": "市民だけでなく市長も公園の存続を望んでいる。"
+   }
+  ],
+  "steps": [
+   "主語の型（どの相関表現か）を見分ける。",
+   "動詞を合わせる名詞（A か B か）を決める。",
+   "その名詞が単数か複数かで動詞の形を選ぶ。"
+  ],
+  "pitfalls": [
+   "as well as でも「近い方（B）」に合わせてしまう。",
+   "both A and B を単数扱いにする。"
+  ],
+  "related": [
+   "SE-04"
+  ]
+ },
+ {
+  "id": "SE-06",
+  "unit": "接続詞",
+  "title": "理由・結果の so / for",
+  "level": "基礎",
+  "pattern": "原因, so 結果（だから）／ 判断, for 根拠（というのは～だから）",
+  "points": [
+   ", so ～ ＝「だから～」。前が原因、後ろが結果。",
+   ", for ～ ＝「というのは～だから」。前の判断の根拠を後から付け足す。文頭には置かない。",
+   "因果の向きが逆になる so と for を取り違えないこと。"
+  ],
+  "examples": [
+   {
+    "en": "It was getting dark, so we hurried home.",
+    "ja": "暗くなってきたので、私たちは急いで帰った。"
+   },
+   {
+    "en": "The children were quiet, for they were reading.",
+    "ja": "子どもたちは静かだった。本を読んでいたのだ。"
+   }
+  ],
+  "steps": [
+   "前と後ろのどちらが原因かを確かめる。",
+   "後ろが結果なら so、後ろが根拠なら for。"
+  ],
+  "pitfalls": [
+   "結果の前に for を置く。",
+   "therefore を接続詞として使う。"
+  ],
+  "related": [
+   "SE-20",
+   "SE-02"
+  ]
+ },
+ {
+  "id": "SE-07",
+  "unit": "接続詞",
+  "title": "名詞節をつくる that",
+  "level": "基礎",
+  "pattern": "that S V（～ということ）が主語・目的語・補語になる",
+  "points": [
+   "that S V は「～ということ」という名詞のかたまり。目的語・補語・主語になる。",
+   "The problem [trouble / truth] is that ～ のように補語にもなる。The reason ～ is that … も because ではなく that が基本。",
+   "be sure [afraid / glad / aware] that ～ のように、形容詞の後にも that 節が続く。",
+   "that の後ろは「完全な文」（S・O が欠けていない）。欠けていれば what。"
+  ],
+  "examples": [
+   {
+    "en": "The trouble is that we have no time.",
+    "ja": "困ったことに時間がない。"
+   },
+   {
+    "en": "I'm afraid that the shop is closed today.",
+    "ja": "あいにく店は今日閉まっているようだ。"
+   }
+  ],
+  "steps": [
+   "空所の後ろが完全な文かどうかを確かめる。",
+   "完全な文で「～ということ」なら that、欠けていれば what。",
+   "The reason ～ is の後は that。"
+  ],
+  "pitfalls": [
+   "The reason ～ is because … としてしまう（試験では that が正解）。",
+   "後ろが完全な文なのに what を選ぶ。"
+  ],
+  "related": [
+   "SE-08",
+   "SE-10",
+   "SE-11"
+  ]
+ },
+ {
+  "id": "SE-08",
+  "unit": "接続詞",
+  "title": "同格の that",
+  "level": "基礎",
+  "pattern": "名詞（fact / news / idea / hope / rumor など）＋that＋完全な文",
+  "points": [
+   "fact・news・idea・belief・hope・rumor・conclusion などの名詞の後に that S V を置き、名詞の中身を説明する。",
+   "同格の that の後ろは完全な文。関係代名詞 that（後ろが不完全）と区別する。",
+   "which・what は同格の節をつくれない。"
+  ],
+  "examples": [
+   {
+    "en": "The news that the bridge had fallen shocked the town.",
+    "ja": "橋が落ちたというニュースは町に衝撃を与えた。"
+   },
+   {
+    "en": "The belief that cats bring good luck is common in Japan.",
+    "ja": "猫が幸運を招くという考えは日本では一般的だ。"
+   }
+  ],
+  "steps": [
+   "空所の前の名詞が「中身」を持つ名詞か確かめる。",
+   "後ろが完全な文なら同格の that。",
+   "名詞と that 節が離れている場合もある（The rumor spread that ～）。"
+  ],
+  "pitfalls": [
+   "which / what を入れる。",
+   "後ろの文が完全か不完全かを見ずに関係代名詞と決めつける。"
+  ],
+  "related": [
+   "SE-07",
+   "SE-10"
+  ]
+ },
+ {
+  "id": "SE-09",
+  "unit": "接続詞",
+  "title": "in that / except that",
+  "level": "基礎",
+  "pattern": "in that S V（～という点で）／ except that S V（～ということを除けば）",
+  "points": [
+   "前置詞の後に that 節は置けないのが原則。in that と except that は例外。",
+   "in that ～ ＝「～という点で・～なので」。",
+   "except that ～ ＝「～ということを除けば・ただし～」。"
+  ],
+  "examples": [
+   {
+    "en": "This car is better than that one in that it uses less fuel.",
+    "ja": "この車は燃料が少なくて済むという点であの車よりよい。"
+   },
+   {
+    "en": "The trip was perfect except that it rained on the last day.",
+    "ja": "最終日に雨が降ったことを除けば、旅行は完璧だった。"
+   }
+  ],
+  "steps": [
+   "空所の後ろが S V かどうか確かめる。",
+   "「点で」なら in that、「を除けば」なら except that。"
+  ],
+  "pitfalls": [
+   "in which / on that などと混同する。",
+   "because of / except for の後に S V を続ける。"
+  ],
+  "related": [
+   "SE-07"
+  ]
+ },
+ {
+  "id": "SE-10",
+  "unit": "接続詞",
+  "title": "接続詞 that と関係詞の識別",
+  "level": "基礎",
+  "pattern": "名詞＋that＋不完全な文（関係代名詞）／ 名詞＋that＋完全な文（同格）／ 時の名詞＋when",
+  "points": [
+   "後ろが不完全（主語や目的語が欠けている）なら関係代名詞、完全なら接続詞（同格）の that。",
+   "最上級・the only・the first・all・-thing などが先行詞のときは関係代名詞 that がよく使われる。",
+   "先行詞が「時」で後ろが完全な文なら関係副詞 when。先行詞と when が離れていることもある（The day will come when ～）。"
+  ],
+  "examples": [
+   {
+    "en": "This is the only bike that I can ride.",
+    "ja": "これが私の乗れる唯一の自転車だ。"
+   },
+   {
+    "en": "I still remember the summer when we first met.",
+    "ja": "私たちが初めて出会った夏を今でも覚えている。"
+   }
+  ],
+  "steps": [
+   "空所の後ろが完全な文か不完全な文かを調べる。",
+   "先行詞が何か（時・最上級など）を確かめる。",
+   "what は先行詞がないときだけ使う。"
+  ],
+  "pitfalls": [
+   "先行詞があるのに what を入れる。",
+   "離れた先行詞を見落として when を選べない。"
+  ],
+  "related": [
+   "SE-07",
+   "SE-08"
+  ]
+ },
+ {
+  "id": "SE-11",
+  "unit": "接続詞",
+  "title": "whether / if",
+  "level": "基礎",
+  "pattern": "whether [if] S V (or not)＝～かどうか ／ whether ～ or not＝～であろうとなかろうと",
+  "points": [
+   "「～かどうか」の名詞節は whether も if も使えるが、if は動詞の目的語のときだけ。",
+   "主語の位置・前置詞の後・whether or not（or not の直前）・to 不定詞の前（whether to do）は whether だけ。",
+   "whether ～ or not［A or B］は副詞節で「～であろうと（なかろうと）」の意味にもなる。"
+  ],
+  "examples": [
+   {
+    "en": "Whether the plan succeeds depends on you.",
+    "ja": "計画が成功するかどうかはあなたしだいだ。"
+   },
+   {
+    "en": "Ask her if she can join us.",
+    "ja": "私たちに加われるかどうか彼女に聞いてみて。"
+   }
+  ],
+  "steps": [
+   "空所の位置（主語・前置詞の後・動詞の目的語）を確かめる。",
+   "or not が直後にあるか、to do が続くかを見る。",
+   "「～かどうか」か「もし～なら」かを意味で判断する。"
+  ],
+  "pitfalls": [
+   "文頭の主語節や前置詞の後に if を置く。",
+   "if or not とする。"
+  ],
+  "related": [
+   "SE-07",
+   "SE-12"
+  ]
+ },
+ {
+  "id": "SE-12",
+  "unit": "接続詞",
+  "title": "時・条件の副詞節の時制",
+  "level": "基礎",
+  "pattern": "when / if / before / until / as soon as など＋現在形（未来のことでも）",
+  "points": [
+   "時・条件を表す副詞節の中では、未来のことでも現在形（完了なら現在完了形）を使う。",
+   "主節には will などを使ってよい。",
+   "ただし「いつ～するか」「～かどうか」の名詞節では未来のことに will を使う。"
+  ],
+  "examples": [
+   {
+    "en": "Let's start the meeting when everyone arrives.",
+    "ja": "全員がそろったら会議を始めよう。"
+   },
+   {
+    "en": "I don't know if it will snow tomorrow.",
+    "ja": "明日雪が降るかどうかわからない。"
+   }
+  ],
+  "steps": [
+   "when / if の節が副詞節（文の飾り）か名詞節（目的語）かを見分ける。",
+   "副詞節なら現在形、名詞節で未来なら will。",
+   "「～し終えたら」は現在完了形。"
+  ],
+  "pitfalls": [
+   "副詞節に will を入れる。",
+   "名詞節の if / when を副詞節と同じように現在形にする。"
+  ],
+  "related": [
+   "SE-11",
+   "SE-13"
+  ]
+ },
+ {
+  "id": "SE-13",
+  "unit": "接続詞",
+  "title": "時の接続詞 before / until / since / by the time / while",
+  "level": "基礎",
+  "pattern": "until＝～までずっと ／ by the time＝～までには ／ since＝～以来 ／ while＝～する間",
+  "points": [
+   "until [till] S V＝「～するまでずっと」（継続）。by the time S V＝「～するまでには」（期限）。",
+   "since S V（過去形）＝「～して以来」。主節は現在完了形が多い。It has been [is] 期間 since ～。",
+   "It won't be long before ～＝「まもなく～する」。not A until B＝「B して初めて A する」。",
+   "while S V＝「～する間に」。during は前置詞なので後ろは名詞。"
+  ],
+  "examples": [
+   {
+    "en": "Wait here until the rain stops.",
+    "ja": "雨がやむまでここで待ちなさい。"
+   },
+   {
+    "en": "It won't be long before the cherry trees bloom.",
+    "ja": "まもなく桜が咲くだろう。"
+   }
+  ],
+  "steps": [
+   "主節が「継続」か「期限までの完了」かを確かめる。",
+   "It won't be long / It has been … など決まった形を探す。",
+   "後ろが S V か名詞かで接続詞と前置詞を分ける。"
+  ],
+  "pitfalls": [
+   "「～までに」の意味で until を使う。",
+   "since の節に現在完了形を入れる。"
+  ],
+  "related": [
+   "SE-12",
+   "SE-14"
+  ]
+ },
+ {
+  "id": "SE-14",
+  "unit": "接続詞",
+  "title": "「～するとすぐに」",
+  "level": "基礎",
+  "pattern": "as soon as / the moment [minute / instant] S V ／ No sooner had S p.p. than ～ ／ Hardly [Scarcely] had S p.p. when [before] ～",
+  "points": [
+   "as soon as・the moment・the minute・the instant＋S V＝「～するとすぐに」。",
+   "S had no sooner p.p. than ～ ／ No sooner had S p.p. than ～。no sooner の相方は than。",
+   "S had hardly [scarcely] p.p. when [before] ～。hardly の相方は when / before。",
+   "No sooner / Hardly が文頭に出ると had S p.p. の倒置になる。"
+  ],
+  "examples": [
+   {
+    "en": "The moment she saw me, she started laughing.",
+    "ja": "私を見たとたん、彼女は笑い出した。"
+   },
+   {
+    "en": "No sooner had the train left than I remembered my umbrella.",
+    "ja": "電車が出るとすぐに、私は傘のことを思い出した。"
+   }
+  ],
+  "steps": [
+   "no sooner か hardly [scarcely] かを確かめ、相方（than / when）を選ぶ。",
+   "文頭に出ていれば倒置の形を選ぶ。"
+  ],
+  "pitfalls": [
+   "no sooner ～ when、hardly ～ than と相方を取り違える。",
+   "文頭の No sooner の後を普通の語順にする。"
+  ],
+  "related": [
+   "SE-13",
+   "SE-15"
+  ]
+ },
+ {
+  "id": "SE-15",
+  "unit": "接続詞",
+  "title": "every time / each time / next time / once",
+  "level": "基礎",
+  "pattern": "every [each] time S V＝～するたびに ／ next time S V＝今度～するとき ／ once S V＝いったん～すると",
+  "points": [
+   "every time・each time・next time・the first time などは名詞から生まれた接続詞で、後ろに S V が続く。",
+   "once S V＝「いったん～すると・～するとすぐ」。",
+   "時の副詞節なので、未来のことでも現在形を使う。"
+  ],
+  "examples": [
+   {
+    "en": "Every time I hear this song, I think of my hometown.",
+    "ja": "この歌を聞くたびに故郷を思い出す。"
+   },
+   {
+    "en": "Once you learn to swim, you never forget how.",
+    "ja": "いったん泳ぎを覚えれば、やり方は決して忘れない。"
+   }
+  ],
+  "steps": [
+   "空所の後ろに S V があるか確かめる。",
+   "「たびに」「今度」「いったん」のどの意味かを決める。"
+  ],
+  "pitfalls": [
+   "every time を前置詞のように at every time とする。",
+   "next time の節に will を入れる。"
+  ],
+  "related": [
+   "SE-12",
+   "SE-13"
+  ]
+ },
+ {
+  "id": "SE-16",
+  "unit": "接続詞",
+  "title": "目的 so that / in order that / lest / for fear that",
+  "level": "基礎",
+  "pattern": "so that S can [will] V＝～できるように ／ lest S (should) V＝～しないように",
+  "points": [
+   "so that S can [will / may] V＝「～するように・～できるように」（目的）。in order that も同じ意味で硬い表現。",
+   "lest S (should) V＝「～しないように」。lest 自体が否定の意味を含むので not を入れない。",
+   "for fear (that) S might [should / would] V＝「～するといけないから」。",
+   "コンマの後の , so that ～ は「その結果～」（結果）。"
+  ],
+  "examples": [
+   {
+    "en": "Speak louder so that everyone can hear you.",
+    "ja": "みんなに聞こえるようにもっと大きな声で話しなさい。"
+   },
+   {
+    "en": "He wrote down the number lest he (should) forget it.",
+    "ja": "忘れないように彼はその番号を書き留めた。"
+   }
+  ],
+  "steps": [
+   "「～するように」か「～しないように」かを決める。",
+   "lest の後には not がないか、助動詞の形を確かめる。"
+  ],
+  "pitfalls": [
+   "lest の後に not を入れて二重否定にする。",
+   "in order to と in order that を混同する。"
+  ],
+  "related": [
+   "SE-17",
+   "SE-03"
+  ]
+ },
+ {
+  "id": "SE-17",
+  "unit": "接続詞",
+  "title": "so ～ that（結果・程度）",
+  "level": "基礎",
+  "pattern": "so＋形容詞・副詞＋that S V ／ So＋形容詞＋be動詞＋S＋that ～（倒置）",
+  "points": [
+   "so＋形容詞・副詞＋that ～＝「とても…なので～」「～なほど…」。",
+   "so の後は形容詞・副詞（many / much＋名詞も可）。名詞が中心なら such。",
+   "So＋形容詞を文頭に出すと、後ろは V＋S の倒置になる。"
+  ],
+  "examples": [
+   {
+    "en": "The box was so heavy that I couldn't lift it.",
+    "ja": "その箱はとても重かったので私は持ち上げられなかった。"
+   },
+   {
+    "en": "So strong was the wind that the trees fell down.",
+    "ja": "風がとても強かったので木が倒れた。"
+   }
+  ],
+  "steps": [
+   "空所の後ろが形容詞・副詞か、名詞かを見る。",
+   "後ろに that 節があるかを確かめる。",
+   "文頭の So＋形容詞なら倒置の形を選ぶ。"
+  ],
+  "pitfalls": [
+   "so と very を混同する（very の後に that 節は続かない）。",
+   "文頭 So ～ の後を普通の語順にする。"
+  ],
+  "related": [
+   "SE-18",
+   "SE-16"
+  ]
+ },
+ {
+  "id": "SE-18",
+  "unit": "接続詞",
+  "title": "such ～ that と so / such の語順",
+  "level": "基礎",
+  "pattern": "such (a)＋形容詞＋名詞＋that ～ ／ so＋形容詞＋a＋名詞＋that ～",
+  "points": [
+   "such＋(a)＋形容詞＋名詞＋that ～＝「とても…な～なので」。",
+   "語順に注意：such a kind man ／ so kind a man。a の位置が逆になる。",
+   "Such is S that ～＝「S は非常なものなので～」（倒置）。"
+  ],
+  "examples": [
+   {
+    "en": "It was such a nice day that we went for a picnic.",
+    "ja": "とてもいい天気だったのでピクニックに出かけた。"
+   },
+   {
+    "en": "She is so good a player that everyone wants her on their team.",
+    "ja": "彼女はとても上手な選手なので、みんながチームに欲しがる。"
+   }
+  ],
+  "steps": [
+   "空所の後ろに名詞があるかを見る。",
+   "冠詞 a の位置で such と so を見分ける。"
+  ],
+  "pitfalls": [
+   "so a nice day、such nice a day など語順を誤る。",
+   "数えられない名詞・複数名詞に a をつける。"
+  ],
+  "related": [
+   "SE-17"
+  ]
+ },
+ {
+  "id": "SE-19",
+  "unit": "接続詞",
+  "title": "条件 if / unless / provided / in case",
+  "level": "基礎",
+  "pattern": "unless＝if not ／ provided [providing] (that)＝if ／ in case S V＝～する場合に備えて",
+  "points": [
+   "unless S V＝「～しない限り・～でなければ」（if ～ not）。unless の後に not は入れない。",
+   "provided [providing] (that) S V＝「～という条件で・もし～なら」。",
+   "in case S V＝「～する場合に備えて」。in case of は前置詞（後ろは名詞）。",
+   "unless＋過去分詞（unless asked）のように S＋be が省かれることがある。"
+  ],
+  "examples": [
+   {
+    "en": "You can't enter the hall unless you have a ticket.",
+    "ja": "チケットがなければホールに入れない。"
+   },
+   {
+    "en": "Take some snacks in case you get hungry.",
+    "ja": "お腹がすいた時に備えてお菓子を持っていきなさい。"
+   }
+  ],
+  "steps": [
+   "条件が「～なら」か「～でなければ」か「～に備えて」かを決める。",
+   "後ろが S V か名詞かを確かめる。"
+  ],
+  "pitfalls": [
+   "unless の後に not を入れる。",
+   "「備えて」の意味に if を使う・in case of の後に S V を続ける。"
+  ],
+  "related": [
+   "SE-03",
+   "SE-12"
+  ]
+ },
+ {
+  "id": "SE-20",
+  "unit": "接続詞",
+  "title": "理由 because / since / as / now that",
+  "level": "基礎",
+  "pattern": "because S V ／ since [as] S V ／ now that S V（今や～なので）",
+  "points": [
+   "because は理由を強く示す。Why ～? の答えにも使う。",
+   "since・as は相手も知っている理由を軽く添える。",
+   "now that S V＝「今や～なので」。",
+   "because of・due to・owing to は前置詞なので後ろは名詞。"
+  ],
+  "examples": [
+   {
+    "en": "Now that the exams are over, we can relax.",
+    "ja": "もう試験が終わったので、くつろげる。"
+   },
+   {
+    "en": "Since it was a holiday, the streets were quiet.",
+    "ja": "休日だったので通りは静かだった。"
+   }
+  ],
+  "steps": [
+   "後ろが S V か名詞かを確かめる。",
+   "文の意味が「理由」かを確かめる。",
+   "「今や～なので」なら now that。"
+  ],
+  "pitfalls": [
+   "because of の後に S V を続ける。",
+   "理由の節に so を加えて because ～, so … とする。"
+  ],
+  "related": [
+   "SE-06",
+   "SE-21"
+  ]
+ },
+ {
+  "id": "SE-21",
+  "unit": "接続詞",
+  "title": "譲歩 though / although / even if / even though",
+  "level": "基礎",
+  "pattern": "although [though] S V＝～だけれども ／ even if S V＝たとえ～でも（仮定）／ even though S V＝～なのに（事実）",
+  "points": [
+   "though・although＝「～だけれども」。",
+   "even though は事実について「～なのに」、even if は仮定について「たとえ～だとしても」。",
+   "despite・in spite of は前置詞なので後ろは名詞。"
+  ],
+  "examples": [
+   {
+    "en": "Although he was tired, he finished his report.",
+    "ja": "疲れていたが、彼は報告書を仕上げた。"
+   },
+   {
+    "en": "Even if it rains tomorrow, the game will be held.",
+    "ja": "たとえ明日雨が降っても試合は行われる。"
+   }
+  ],
+  "steps": [
+   "内容が事実か仮定かを確かめる。",
+   "後ろが S V か名詞かを見る。"
+  ],
+  "pitfalls": [
+   "仮定の内容に even though を使う。",
+   "although の後に but を重ねる。"
+  ],
+  "related": [
+   "SE-02",
+   "SE-22",
+   "SE-20"
+  ]
+ },
+ {
+  "id": "SE-22",
+  "unit": "接続詞",
+  "title": "形容詞・名詞・動詞＋as [though] S V（譲歩）",
+  "level": "基礎",
+  "pattern": "形容詞＋as S V ／ 無冠詞名詞＋as S V ／ 動詞＋as S may",
+  "points": [
+   "Young as he is ＝ Though he is young（若いけれども）。形容詞・副詞を前に出し、as [though] S V を続ける。",
+   "名詞を前に出すときは冠詞をつけない：Child as he was ～。",
+   "Try as you may [might] ～＝「どんなに努力しても」。",
+   "この形に although は使えない。"
+  ],
+  "examples": [
+   {
+    "en": "Small as it is, the room is very comfortable.",
+    "ja": "狭いけれど、その部屋はとても快適だ。"
+   },
+   {
+    "en": "Try as he might, he couldn't open the door.",
+    "ja": "どんなに頑張っても彼はドアを開けられなかった。"
+   }
+  ],
+  "steps": [
+   "文頭に形容詞・名詞・動詞が出ているか見る。",
+   "その後ろが as [though] S V になっている選択肢を選ぶ。"
+  ],
+  "pitfalls": [
+   "名詞に a をつける（A child as he was）。",
+   "although を使う・語順を Tired as was she とする。"
+  ],
+  "related": [
+   "SE-21",
+   "SE-24"
+  ]
+ },
+ {
+  "id": "SE-23",
+  "unit": "接続詞",
+  "title": "対比 while / whereas / when",
+  "level": "基礎",
+  "pattern": "S V, while [whereas] S V＝～だが一方… ／ when＝～なのに",
+  "points": [
+   "while・whereas＝「～だが一方…」と2つを対比する。",
+   "when は「～なのに（だというのに）」と意外さを表すことがある。",
+   "on the other hand は副詞句なので2つの節を直接つなげない。"
+  ],
+  "examples": [
+   {
+    "en": "My father likes coffee, while my mother prefers tea.",
+    "ja": "父はコーヒーが好きだが、母は紅茶の方が好きだ。"
+   },
+   {
+    "en": "Why do you take the bus when you could walk there in five minutes?",
+    "ja": "歩いて5分で行けるのに、どうしてバスに乗るの。"
+   }
+  ],
+  "steps": [
+   "2つの節の内容が対照的かを確かめる。",
+   "空所が節と節をつなぐ位置なら接続詞を選ぶ。"
+  ],
+  "pitfalls": [
+   "on the other hand・however で節をつなぐ。",
+   "during を while の代わりに使う。"
+  ],
+  "related": [
+   "SE-21",
+   "SE-02"
+  ]
+ },
+ {
+  "id": "SE-24",
+  "unit": "接続詞",
+  "title": "様態・比例の as / like / the way / as if",
+  "level": "基礎",
+  "pattern": "as S V（～のように・～につれて）／ the way S V ／ as if＋仮定法",
+  "points": [
+   "as S V＝「～のように」「～につれて」「～するとき」など意味が広い。比例は as ～ 比較級。",
+   "Just as A, so B＝「A と同じように B」。leave O as it is＝「そのままにしておく」。",
+   "the way S V＝「～のやり方で・～のように」。",
+   "as if [as though]＋仮定法＝「まるで～のように」。"
+  ],
+  "examples": [
+   {
+    "en": "Do it as I showed you.",
+    "ja": "私が見せたようにやりなさい。"
+   },
+   {
+    "en": "As the days got shorter, the leaves began to fall.",
+    "ja": "日が短くなるにつれて、木の葉が落ち始めた。"
+   }
+  ],
+  "steps": [
+   "意味が「ように」「つれて」「まるで」のどれかを決める。",
+   "as if の後なら仮定法（過去形・過去完了形）を選ぶ。"
+  ],
+  "pitfalls": [
+   "as if の後に現在形を入れて事実と同じ時制にする。",
+   "leave it as it is を leave it like it was などにする。"
+  ],
+  "related": [
+   "SE-22",
+   "SE-25"
+  ]
+ },
+ {
+  "id": "SE-25",
+  "unit": "接続詞",
+  "title": "as far as / as long as",
+  "level": "基礎",
+  "pattern": "as far as S V＝～する限りでは（範囲）／ as long as S V＝～しさえすれば・～する間は（条件・時間）",
+  "points": [
+   "as far as I know・as far as ～ is concerned＝「私の知る限り」「～に関する限り」（範囲）。",
+   "as long as S V＝「～しさえすれば」（条件）、「～する間は」（時間）。",
+   "as far as は距離「～まで」の意味でも使う（as far as the station）。"
+  ],
+  "examples": [
+   {
+    "en": "As far as I know, the store opens at ten.",
+    "ja": "私の知る限り、その店は10時に開く。"
+   },
+   {
+    "en": "You can stay here as long as you keep quiet.",
+    "ja": "静かにしていさえすれば、ここにいてよい。"
+   }
+  ],
+  "steps": [
+   "「範囲（知る・関する限り）」か「条件」かを決める。",
+   "know / be concerned / can see が続けば as far as。"
+  ],
+  "pitfalls": [
+   "「～しさえすれば」の意味に as far as を使う。",
+   "as far as I know を as long as I know とする。"
+  ],
+  "related": [
+   "SE-19",
+   "SE-24"
+  ]
+ }
+]

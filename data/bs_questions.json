@@ -1,0 +1,6212 @@
+[
+ {
+  "id": "BS-K-001",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "BS-01",
+  "type": "空所補充",
+  "stem": "My grandfather fixed the ( ) chair with some glue.",
+  "choices": [
+   "breaking",
+   "break",
+   "to break",
+   "broken"
+  ],
+  "answer": "broken",
+  "ja": "祖父は壊れたいすを接着剤で直した。",
+  "why": "いすは「壊された」側なので過去分詞 broken を名詞の前に置く。",
+  "wrong": {
+   "breaking": "「（何かを）壊しているいす」という能動の意味になってしまう。",
+   "break": "動詞の原形は名詞を修飾できない。",
+   "to break": "to V は名詞の前に置いて修飾できない。"
+  }
+ },
+ {
+  "id": "BS-K-002",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "BS-02",
+  "type": "空所補充",
+  "stem": "The language ( ) in Brazil is Portuguese.",
+  "choices": [
+   "speaking",
+   "spoken",
+   "spoke",
+   "speaks"
+  ],
+  "answer": "spoken",
+  "ja": "ブラジルで話されている言語はポルトガル語だ。",
+  "why": "言語は「話される」側なので過去分詞。",
+  "wrong": {
+   "speaking": "「言語が話している」という能動になってしまう。",
+   "spoke": "spoke は過去形で名詞を修飾できない。",
+   "speaks": "文の動詞 is があり、speaks は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-003",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "BS-03",
+  "type": "空所補充",
+  "stem": "The math problem still remains ( ).",
+  "choices": [
+   "solving",
+   "unsolved",
+   "to solve",
+   "solve"
+  ],
+  "answer": "unsolved",
+  "ja": "その数学の問題はいまだに解かれていない。",
+  "why": "問題は「解かれていない」状態なので un- のついた過去分詞。",
+  "wrong": {
+   "solving": "「問題が（何かを）解いている」になる。",
+   "to solve": "「まだ解かれていない」なら remains to be solved で、to solve は誤り。",
+   "solve": "remain の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-004",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "Don't leave your bike ( ) outside the station.",
+  "choices": [
+   "unlocked",
+   "unlocking",
+   "lock",
+   "locks"
+  ],
+  "answer": "unlocked",
+  "ja": "駅の外に自転車をかぎをかけずに置いておいてはいけない。",
+  "why": "leave O p.p. で「O を～された状態のままにする」。自転車は「かぎをかけられていない」ので unlocked。",
+  "wrong": {
+   "unlocking": "「自転車が（何かの）かぎを開けている」になる。",
+   "lock": "leave O の後に原形は置けない。",
+   "locks": "O の後に定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-005",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "BS-06",
+  "type": "空所補充",
+  "stem": "I got my computer ( ) by an expert.",
+  "choices": [
+   "check",
+   "checked",
+   "checking",
+   "to check"
+  ],
+  "answer": "checked",
+  "ja": "パソコンを専門家に点検してもらった。",
+  "why": "get O p.p. で「O を～してもらう」。パソコンは点検される側。",
+  "wrong": {
+   "check": "get O 原形 という形はない。",
+   "checking": "「パソコンが（何かを）点検している」になる。",
+   "to check": "get O to V は「O に～させる」で、パソコンが点検することになる。"
+  }
+ },
+ {
+  "id": "BS-K-006",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "BS-09",
+  "type": "空所補充",
+  "stem": "( ) in red, the old bridge stands out against the green hills.",
+  "choices": [
+   "Painted",
+   "Painting",
+   "Paint",
+   "Paints"
+  ],
+  "answer": "Painted",
+  "ja": "赤く塗られているので、その古い橋は緑の丘を背景に目立っている。",
+  "why": "主節の主語 the old bridge は「塗られる」側なので過去分詞。",
+  "wrong": {
+   "Painting": "橋が塗ることになり、意味が通らない。",
+   "Paint": "命令文になり、文がつながらない。",
+   "Paints": "主語のない三単現の動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-007",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "BS-11",
+  "type": "空所補充",
+  "stem": "( ) where to go, the tourists looked at their map again.",
+  "choices": [
+   "Knowing not",
+   "Not know",
+   "Don't know",
+   "Not knowing"
+  ],
+  "answer": "Not knowing",
+  "ja": "どこへ行けばよいかわからなかったので、観光客たちはもう一度地図を見た。",
+  "why": "分詞構文の否定は not を分詞の前に置く。",
+  "wrong": {
+   "Knowing not": "not は分詞の前に置く。",
+   "Not know": "原形では分詞構文にならない。",
+   "Don't know": "主語のない定形動詞で、接続詞もない。"
+  }
+ },
+ {
+  "id": "BS-K-008",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "BS-13",
+  "type": "空所補充",
+  "stem": "( ) from her smile, she must have passed the test.",
+  "choices": [
+   "Judged",
+   "Judging",
+   "Judge",
+   "Judges"
+  ],
+  "answer": "Judging",
+  "ja": "笑顔から判断すると、彼女はテストに合格したにちがいない。",
+  "why": "Judging from ～（～から判断すると）は慣用的な分詞構文。判断するのは話し手なので能動の ～ing。",
+  "wrong": {
+   "Judged": "「判断されると」という受動になり、意味が通らない。",
+   "Judge": "命令文になり、文がつながらない。",
+   "Judges": "主語のない三単現の動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-009",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "BS-14",
+  "type": "空所補充",
+  "stem": "She walked away with tears ( ) down her cheeks.",
+  "choices": [
+   "running",
+   "ran",
+   "run",
+   "to run"
+  ],
+  "answer": "running",
+  "ja": "彼女はほおに涙を流しながら歩き去った。",
+  "why": "涙が「流れている」という能動なので現在分詞。",
+  "wrong": {
+   "ran": "with O の後に過去形は置けない。",
+   "run": "run を過去分詞と見ると受動になり意味が通らない。",
+   "to run": "with O to V は「これから流れる（予定の）涙」となり、「流しながら」の状態を表せない。"
+  }
+ },
+ {
+  "id": "BS-K-010",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 1,
+  "card": "BS-15",
+  "type": "空所補充",
+  "stem": "The teacher was ( ) with our group's presentation.",
+  "choices": [
+   "pleasing",
+   "pleased",
+   "please",
+   "pleasure"
+  ],
+  "answer": "pleased",
+  "ja": "先生は私たちのグループの発表に満足した。",
+  "why": "be pleased with ～ で「～に満足する」。人は喜ばされる側。",
+  "wrong": {
+   "pleasing": "人が喜びを与える側になり、with ～ と合わない。",
+   "please": "be動詞の後に原形は置けない。",
+   "pleasure": "名詞では「先生＝喜び」となる。"
+  }
+ },
+ {
+  "id": "BS-K-011",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "BS-01",
+  "type": "空所補充",
+  "stem": "The ( ) baby woke up when the phone rang.",
+  "choices": [
+   "slept",
+   "sleeping",
+   "sleep",
+   "to sleep"
+  ],
+  "answer": "sleeping",
+  "ja": "電話が鳴ると、眠っていた赤ちゃんが目を覚ました。",
+  "why": "赤ちゃんが「眠っている」という能動・進行なので現在分詞。",
+  "wrong": {
+   "slept": "sleep は自動詞で、過去分詞を名詞の前に置いて「眠っている」の意味にはできない。",
+   "sleep": "動詞の原形は名詞を修飾できない。",
+   "to sleep": "to V は名詞の前に置けない。"
+  }
+ },
+ {
+  "id": "BS-K-012",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "BS-02",
+  "type": "空所補充",
+  "stem": "Who is the woman ( ) a red umbrella?",
+  "choices": [
+   "held",
+   "hold",
+   "holds",
+   "holding"
+  ],
+  "answer": "holding",
+  "ja": "赤い傘を持っている女性はだれですか。",
+  "why": "女性が傘を「持っている」という能動で、目的語があるので現在分詞。",
+  "wrong": {
+   "held": "過去分詞では受動になり、目的語 a red umbrella をとれない。",
+   "hold": "原形は名詞を修飾できない。",
+   "holds": "文の動詞 is があり、定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-013",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "Her jokes kept everyone ( ) during the long drive.",
+  "choices": [
+   "laughed",
+   "laughing",
+   "to laugh",
+   "laugh"
+  ],
+  "answer": "laughing",
+  "ja": "長いドライブの間、彼女の冗談でみんな笑いっぱなしだった。",
+  "why": "keep O ～ing で「O を～させ続ける」。みんなが笑っているので現在分詞。",
+  "wrong": {
+   "laughed": "人が「笑われる」ことになる。",
+   "to laugh": "keep O to V とは言わない。",
+   "laugh": "keep O の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-014",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "BS-05",
+  "type": "空所補充",
+  "stem": "Using simple words, the guide made herself ( ) to the tourists.",
+  "choices": [
+   "understand",
+   "understood",
+   "understanding",
+   "to understand"
+  ],
+  "answer": "understood",
+  "ja": "簡単な言葉を使って、ガイドは観光客に話を分かってもらった。",
+  "why": "make oneself understood で「自分の言うことを分かってもらう」。自分は理解される側。",
+  "wrong": {
+   "understand": "make O 原形 では「自分自身が理解する」となり意味が通らない。",
+   "understanding": "「自分が理解している」という能動になる。",
+   "to understand": "make O の後に to V は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-015",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "BS-07",
+  "type": "空所補充",
+  "stem": "I saw a girl ( ) her bike in the park.",
+  "choices": [
+   "rode",
+   "rides",
+   "riding",
+   "to ride"
+  ],
+  "answer": "riding",
+  "ja": "女の子が公園で自転車に乗っているのを見た。",
+  "why": "see O ～ing で「O が～しているのを見る」。",
+  "wrong": {
+   "rode": "過去形は O の後に置けない。",
+   "rides": "定形動詞は O の後に置けない。",
+   "to ride": "能動の知覚動詞の後に to V は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-016",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "BS-09",
+  "type": "空所補充",
+  "stem": "( ) by a famous architect, the museum attracts many visitors.",
+  "choices": [
+   "Designing",
+   "Designed",
+   "Design",
+   "Designs"
+  ],
+  "answer": "Designed",
+  "ja": "有名な建築家が設計したので、その美術館には多くの人が訪れる。",
+  "why": "美術館は「設計される」側なので過去分詞で始める分詞構文。",
+  "wrong": {
+   "Designing": "美術館が設計することになる。",
+   "Design": "命令文になり、文がつながらない。",
+   "Designs": "主語のない三単現の動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-017",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "BS-11",
+  "type": "空所補充",
+  "stem": "( ) feeling well, he stayed home from school.",
+  "choices": [
+   "Not",
+   "No",
+   "Don't",
+   "Doesn't"
+  ],
+  "answer": "Not",
+  "ja": "体調がよくなかったので、彼は学校を休んだ。",
+  "why": "分詞 feeling を否定するのは not。",
+  "wrong": {
+   "No": "no は名詞を否定する語で、分詞の前には置かない。",
+   "Don't": "don't の後には原形が来る。",
+   "Doesn't": "doesn't の後には原形が来る。"
+  }
+ },
+ {
+  "id": "BS-K-018",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "BS-14",
+  "type": "空所補充",
+  "stem": "The dog ran toward me with its tail ( ).",
+  "choices": [
+   "wagged",
+   "wagging",
+   "wag",
+   "to wag"
+  ],
+  "answer": "wagging",
+  "ja": "犬はしっぽを振りながら私のほうへ走ってきた。",
+  "why": "with O ～ing。しっぽが「振れている」という能動・進行なので現在分詞。",
+  "wrong": {
+   "wagged": "しっぽが「振られた」完了の状態になり、走りながら振っている様子を表せない。",
+   "wag": "with O の後に原形は置けない。",
+   "to wag": "with O to V は「これから振る（予定の）しっぽ」となり、「振りながら」の状態を表せない。"
+  }
+ },
+ {
+  "id": "BS-K-019",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "BS-14",
+  "type": "空所補充",
+  "stem": "With the windows ( ) all day, the room got very cold.",
+  "choices": [
+   "opening",
+   "opens",
+   "to open",
+   "open"
+  ],
+  "answer": "open",
+  "ja": "一日中窓が開いていたので、部屋はとても寒くなった。",
+  "why": "with O＋形容詞。窓が「開いている」状態は形容詞 open。",
+  "wrong": {
+   "opening": "「窓が開きつつある」となり、状態を表さない。",
+   "opens": "with O の後に定形動詞は置けない。",
+   "to open": "with O to V は「これから開ける（予定の）窓」となり、「開いている」状態を表せない。"
+  }
+ },
+ {
+  "id": "BS-K-020",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 2,
+  "card": "BS-15",
+  "type": "空所補充",
+  "stem": "I felt ( ) after the long walk.",
+  "choices": [
+   "tiring",
+   "tire",
+   "tired",
+   "tires"
+  ],
+  "answer": "tired",
+  "ja": "長い散歩の後で、私は疲れを感じた。",
+  "why": "私は疲れさせられた側なので過去分詞。",
+  "wrong": {
+   "tiring": "「私は（人を）疲れさせる」になる。",
+   "tire": "felt の後に原形は置けない。",
+   "tires": "felt の後に定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-021",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "BS-01",
+  "type": "空所補充",
+  "stem": "Workers cleared away the ( ) trees after the typhoon.",
+  "choices": [
+   "fell",
+   "to fall",
+   "falls",
+   "fallen"
+  ],
+  "answer": "fallen",
+  "ja": "台風の後、作業員たちが倒れた木を片づけた。",
+  "why": "「倒れてしまった木」という完了の意味なので、自動詞 fall の過去分詞 fallen。",
+  "wrong": {
+   "fell": "fell は過去形で、名詞を修飾できない。",
+   "to fall": "to V は名詞の前に置けない。",
+   "falls": "三単現の動詞は名詞を修飾できない。"
+  }
+ },
+ {
+  "id": "BS-K-022",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "BS-02",
+  "type": "空所補充",
+  "stem": "Most of the toys ( ) in this shop are handmade.",
+  "choices": [
+   "selling",
+   "sells",
+   "sold",
+   "sell"
+  ],
+  "answer": "sold",
+  "ja": "この店で売られているおもちゃのほとんどは手作りだ。",
+  "why": "おもちゃは「売られる」側なので過去分詞。",
+  "wrong": {
+   "selling": "「おもちゃが（何かを）売っている」となる。",
+   "sells": "文の動詞 are があり、定形動詞は置けない。",
+   "sell": "原形は名詞を修飾できない。"
+  }
+ },
+ {
+  "id": "BS-K-023",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "Don't leave the water ( ) while you brush your teeth.",
+  "choices": [
+   "running",
+   "ran",
+   "run",
+   "to run"
+  ],
+  "answer": "running",
+  "ja": "歯をみがく間、水を出しっぱなしにしてはいけない。",
+  "why": "leave O ～ing で「O を～させたままにする」。水が流れている状態なので現在分詞。",
+  "wrong": {
+   "ran": "ran は過去形で、O の後に置けない。",
+   "run": "leave O の後に原形は置けない。",
+   "to run": "leave O to V では「O に～をまかせる」となり意味が違う。"
+  }
+ },
+ {
+  "id": "BS-K-024",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "BS-05",
+  "type": "空所補充",
+  "stem": "The microphone didn't work, so the speaker had to shout to make himself ( ).",
+  "choices": [
+   "hear",
+   "hearing",
+   "heard",
+   "to hear"
+  ],
+  "answer": "heard",
+  "ja": "マイクが使えなかったので、話し手は声を届かせるために叫ばなければならなかった。",
+  "why": "make oneself heard で「自分の声を聞いてもらう」。自分は聞かれる側。",
+  "wrong": {
+   "hear": "「自分自身が聞く」となり意味が通らない。",
+   "hearing": "能動になり意味が通らない。",
+   "to hear": "make O の後に to V は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-025",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "BS-07",
+  "type": "空所補充",
+  "stem": "I saw the garbage ( ) by a truck early this morning.",
+  "choices": [
+   "collecting",
+   "collected",
+   "collect",
+   "to collect"
+  ],
+  "answer": "collected",
+  "ja": "今朝早く、ごみがトラックで回収されるのを見た。",
+  "why": "ごみは「回収される」側で by ～ が続くので see O p.p.。",
+  "wrong": {
+   "collecting": "「ごみが（何かを）集めている」になる。",
+   "collect": "原形ではごみが集めることになる。",
+   "to collect": "能動の知覚動詞の後に to V は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-026",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "BS-09",
+  "type": "空所補充",
+  "stem": "( ) with salt and pepper, the soup tasted much better.",
+  "choices": [
+   "Seasoning",
+   "Seasoned",
+   "Season",
+   "Seasons"
+  ],
+  "answer": "Seasoned",
+  "ja": "塩とこしょうで味つけされて、スープはずっとおいしくなった。",
+  "why": "スープは「味つけされる」側なので過去分詞。",
+  "wrong": {
+   "Seasoning": "スープが（何かに）味つけすることになる。",
+   "Season": "命令文になり、文がつながらない。",
+   "Seasons": "主語のない三単現の動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-027",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "BS-11",
+  "type": "空所補充",
+  "stem": "( ) enough money, I couldn't buy the book.",
+  "choices": [
+   "Having not",
+   "Not having",
+   "No having",
+   "Don't have"
+  ],
+  "answer": "Not having",
+  "ja": "お金が足りなかったので、その本を買えなかった。",
+  "why": "分詞構文の否定は Not ～ing。",
+  "wrong": {
+   "Having not": "not は分詞の前に置くのが原則。",
+   "No having": "no は分詞の前に置かない。",
+   "Don't have": "主語のない定形動詞で、接続詞もない。"
+  }
+ },
+ {
+  "id": "BS-K-028",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "BS-14",
+  "type": "空所補充",
+  "stem": "He came into the room with his hands ( ) his pockets.",
+  "choices": [
+   "of",
+   "at",
+   "from",
+   "in"
+  ],
+  "answer": "in",
+  "ja": "彼はポケットに両手を入れて部屋に入ってきた。",
+  "why": "with O＋前置詞句。手はポケットの「中に」あるので in。",
+  "wrong": {
+   "of": "of では手とポケットの位置関係を表せない。",
+   "at": "「ポケットのところで」となり意味が通らない。",
+   "from": "「ポケットから」では状態を表せない。"
+  }
+ },
+ {
+  "id": "BS-K-029",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "BS-14",
+  "type": "空所補充",
+  "stem": "She finished the race with her knee ( ).",
+  "choices": [
+   "bleeding",
+   "bled",
+   "bleed",
+   "to bleed"
+  ],
+  "answer": "bleeding",
+  "ja": "彼女はひざから血を流しながらレースを走り終えた。",
+  "why": "ひざが「出血している」という能動・進行なので現在分詞。",
+  "wrong": {
+   "bled": "bleed は自動詞で、過去分詞では状態を表せない。",
+   "bleed": "with O の後に原形は置けない。",
+   "to bleed": "with O to V は「これから出血する（予定の）ひざ」となり、「血を流しながら」の状態を表せない。"
+  }
+ },
+ {
+  "id": "BS-K-030",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 3,
+  "card": "BS-15",
+  "type": "空所補充",
+  "stem": "The news of the earthquake was ( ) to everyone.",
+  "choices": [
+   "shocking",
+   "shocked",
+   "shock",
+   "shocks"
+  ],
+  "answer": "shocking",
+  "ja": "地震の知らせはだれにとっても衝撃的だった。",
+  "why": "知らせは人にショックを与える側なので ～ing。",
+  "wrong": {
+   "shocked": "shocked は人がショックを受けたときに使う。",
+   "shock": "名詞なら a shock とする必要がある。",
+   "shocks": "be動詞の後に定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-031",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "BS-01",
+  "type": "空所補充",
+  "stem": "Do you know the name of that ( ) dog?",
+  "choices": [
+   "barked",
+   "bark",
+   "barking",
+   "to bark"
+  ],
+  "answer": "barking",
+  "ja": "あのほえている犬の名前を知っていますか。",
+  "why": "犬が「ほえている」という能動・進行なので現在分詞。",
+  "wrong": {
+   "barked": "bark は自動詞で、過去分詞では「ほえている」の意味にならない。",
+   "bark": "動詞の原形は名詞の前で修飾できない。",
+   "to bark": "to V は名詞の前に置けない。"
+  }
+ },
+ {
+  "id": "BS-K-032",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "BS-03",
+  "type": "空所補充",
+  "stem": "The rare book lay ( ) on the library shelf for years.",
+  "choices": [
+   "forgetting",
+   "forgot",
+   "forget",
+   "forgotten"
+  ],
+  "answer": "forgotten",
+  "ja": "その珍しい本は何年も図書館の棚で忘れられたままになっていた。",
+  "why": "本は「忘れられた」状態なので過去分詞。lie ＋ 分詞で「～の状態で置かれている」。",
+  "wrong": {
+   "forgetting": "「本が（何かを）忘れている」となる。",
+   "forgot": "forgot は過去形で、補語にならない。",
+   "forget": "lay の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-033",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "When I came home, I found the vase ( ).",
+  "choices": [
+   "breaking",
+   "broken",
+   "broke",
+   "to break"
+  ],
+  "answer": "broken",
+  "ja": "家に帰ると花びんが割れていた。",
+  "why": "find O p.p. で「O が～されているのに気づく」。花びんは割られた側。",
+  "wrong": {
+   "breaking": "「花びんが（何かを）割っている」になる。",
+   "broke": "broke は過去形で、O の後に置けない。",
+   "to break": "find O to V は「O が～だとわかる」で、ここでは意味が合わない。"
+  }
+ },
+ {
+  "id": "BS-K-034",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "BS-05",
+  "type": "空所補充",
+  "stem": "She spoke slowly to make herself ( ) by the children.",
+  "choices": [
+   "understand",
+   "understanding",
+   "understood",
+   "to understand"
+  ],
+  "answer": "understood",
+  "ja": "彼女は子どもたちに分かってもらえるようにゆっくり話した。",
+  "why": "by the children があるので受動の意味。make oneself understood。",
+  "wrong": {
+   "understand": "原形では受動の意味にならず、by ～ と合わない。",
+   "understanding": "能動の ～ing では by ～ と合わない。",
+   "to understand": "make O の後に to V は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-035",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "BS-08",
+  "type": "空所補充",
+  "stem": "( ) the box, she found a letter inside.",
+  "choices": [
+   "Opened",
+   "Open",
+   "To open",
+   "Opening"
+  ],
+  "answer": "Opening",
+  "ja": "箱を開けると、彼女は中に手紙を見つけた。",
+  "why": "接続詞も主語もないので分詞構文。彼女が開けるので ～ing。",
+  "wrong": {
+   "Opened": "過去形を文頭に置くと、主語のない定形動詞になる（過去分詞と見ても受動になる）。",
+   "Open": "命令文になり、コンマ以下とつながらない。",
+   "To open": "「箱を開けるために手紙を見つけた」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-K-036",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "BS-09",
+  "type": "空所補充",
+  "stem": "( ) in Canada, he speaks both English and French.",
+  "choices": [
+   "Born",
+   "Bearing",
+   "Bore",
+   "Bear"
+  ],
+  "answer": "Born",
+  "ja": "カナダで生まれたので、彼は英語とフランス語を両方話す。",
+  "why": "be born（生まれる）の受動の分詞構文。Being born の Being が省略された形。",
+  "wrong": {
+   "Bearing": "「（子を）産んで」という能動になる。",
+   "Bore": "主語のない過去形は置けない。",
+   "Bear": "命令文になり、文がつながらない。"
+  }
+ },
+ {
+  "id": "BS-K-037",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "BS-11",
+  "type": "空所補充",
+  "stem": "( ) a word of Russian, he had a hard time in Moscow.",
+  "choices": [
+   "Understanding not",
+   "Not understand",
+   "Not understanding",
+   "Didn't understand"
+  ],
+  "answer": "Not understanding",
+  "ja": "ロシア語がひと言もわからなかったので、彼はモスクワで苦労した。",
+  "why": "理由を表す分詞構文の否定。Not ～ing。",
+  "wrong": {
+   "Understanding not": "not は分詞の前に置く。",
+   "Not understand": "原形では分詞構文にならない。",
+   "Didn't understand": "主語のない定形動詞で、接続詞もない。"
+  }
+ },
+ {
+  "id": "BS-K-038",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "BS-14",
+  "type": "空所補充",
+  "stem": "Don't go out with your hair ( ).",
+  "choices": [
+   "wet",
+   "wetting",
+   "wets",
+   "to wet"
+  ],
+  "answer": "wet",
+  "ja": "髪がぬれたまま外出してはいけない。",
+  "why": "with O＋形容詞。髪が「ぬれた」状態なので形容詞 wet。",
+  "wrong": {
+   "wetting": "「髪が（何かを）ぬらしている」になる。",
+   "wets": "with O の後に定形動詞は置けない。",
+   "to wet": "with O to V は「これからぬらす（予定の）髪」となり、「ぬれたまま」の状態を表せない。"
+  }
+ },
+ {
+  "id": "BS-K-039",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "BS-15",
+  "type": "空所補充",
+  "stem": "The roller coaster ride was really ( ).",
+  "choices": [
+   "exciting",
+   "excited",
+   "excite",
+   "excitement"
+  ],
+  "answer": "exciting",
+  "ja": "ジェットコースターに乗るのは本当にわくわくした。",
+  "why": "乗り物は人をわくわくさせる側なので ～ing。",
+  "wrong": {
+   "excited": "excited は人が「わくわくした」と感じる側に使う。",
+   "excite": "be動詞の後に原形は置けない。",
+   "excitement": "名詞は really で修飾できない。"
+  }
+ },
+ {
+  "id": "BS-K-040",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 4,
+  "card": "BS-16",
+  "type": "空所補充",
+  "stem": "All the children were ( ) as animals for the school play.",
+  "choices": [
+   "dressing",
+   "wearing",
+   "wore",
+   "dressed"
+  ],
+  "answer": "dressed",
+  "ja": "子どもたちは全員、学芸会のために動物の衣装を着ていた。",
+  "why": "be dressed as ～ で「～の格好をしている」。dress は「服を着せる」という他動詞。",
+  "wrong": {
+   "dressing": "「（だれかに）服を着せていた」になる。",
+   "wearing": "wear の後には服が目的語として必要で、as ～ とはつながらない。",
+   "wore": "be動詞の後に過去形は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-041",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "BS-01",
+  "type": "空所補充",
+  "stem": "Heat the ( ) vegetables in the microwave for three minutes.",
+  "choices": [
+   "froze",
+   "frozen",
+   "freeze",
+   "to freeze"
+  ],
+  "answer": "frozen",
+  "ja": "冷凍野菜を電子レンジで3分温めて。",
+  "why": "野菜は「凍らされた」側なので過去分詞 frozen。",
+  "wrong": {
+   "froze": "froze は過去形で、名詞を修飾できない。",
+   "freeze": "動詞の原形は名詞を修飾できない。",
+   "to freeze": "to V は名詞の前に置けない。"
+  }
+ },
+ {
+  "id": "BS-K-042",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "BS-03",
+  "type": "空所補充",
+  "stem": "My cat sat ( ) at the birds outside the window.",
+  "choices": [
+   "stared",
+   "stare",
+   "staring",
+   "stares"
+  ],
+  "answer": "staring",
+  "ja": "うちの猫は窓の外の鳥をじっと見つめて座っていた。",
+  "why": "sit ～ing で「～しながら座っている」。猫が見つめているので現在分詞。",
+  "wrong": {
+   "stared": "stare は自動詞で、過去分詞では「見つめている」にならない。",
+   "stare": "sat の後に原形は置けない。",
+   "stares": "sat の後に定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-043",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "The guard caught a man ( ) into the museum at night.",
+  "choices": [
+   "sneaking",
+   "sneaked",
+   "to sneak",
+   "sneak"
+  ],
+  "answer": "sneaking",
+  "ja": "警備員は夜に博物館に忍び込もうとしている男を捕まえた。",
+  "why": "catch O ～ing で「O が～しているところを見つける」。",
+  "wrong": {
+   "sneaked": "男が「忍び込まれた」ことになる。",
+   "to sneak": "catch O to V とは言わない。",
+   "sneak": "catch O の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-044",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "BS-05",
+  "type": "空所補充",
+  "stem": "Our new teacher has a soft voice and can't make ( ) heard at the back of the classroom.",
+  "choices": [
+   "her",
+   "she",
+   "herself",
+   "hers"
+  ],
+  "answer": "herself",
+  "ja": "新しい先生は声が小さく、教室の後ろまで声が届かない。",
+  "why": "主語の teacher（女性）と同じ人物なので再帰代名詞 herself。",
+  "wrong": {
+   "her": "her では主語と別の人物を指してしまう。",
+   "she": "主格は目的語にならない。",
+   "hers": "所有代名詞では意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-K-045",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "BS-08",
+  "type": "空所補充",
+  "stem": "( ) very tired, she went to bed early.",
+  "choices": [
+   "Feeling",
+   "Felt",
+   "Feel",
+   "To feel"
+  ],
+  "answer": "Feeling",
+  "ja": "とても疲れていたので、彼女は早く寝た。",
+  "why": "理由を表す分詞構文。彼女が感じているので ～ing。",
+  "wrong": {
+   "Felt": "主語のない定形動詞になる。",
+   "Feel": "命令文になり、文がつながらない。",
+   "To feel": "「疲れを感じるために早く寝た」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-K-046",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "BS-09",
+  "type": "空所補充",
+  "stem": "( ) in the fridge, this cake will keep for three days.",
+  "choices": [
+   "Storing",
+   "Stored",
+   "Store",
+   "Stores"
+  ],
+  "answer": "Stored",
+  "ja": "冷蔵庫で保存すれば、このケーキは3日もつ。",
+  "why": "ケーキは「保存される」側なので過去分詞（条件）。",
+  "wrong": {
+   "Storing": "ケーキが（何かを）保存することになる。",
+   "Store": "命令文なら and が必要。",
+   "Stores": "主語のない三単現の動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-047",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "BS-12",
+  "type": "空所補充",
+  "stem": "( ) a lot of homework, I couldn't watch the game on TV.",
+  "choices": [
+   "There was",
+   "Being",
+   "There being",
+   "It being"
+  ],
+  "answer": "There being",
+  "ja": "宿題がたくさんあったので、テレビで試合を見られなかった。",
+  "why": "There is ～ を分詞構文にすると There being ～。",
+  "wrong": {
+   "There was": "接続詞がないので There was ～ をコンマで主節につなげない。",
+   "Being": "意味上の主語が I になってしまう。",
+   "It being": "「～がある」は There being で、It ではない。"
+  }
+ },
+ {
+  "id": "BS-K-048",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "BS-14",
+  "type": "空所補充",
+  "stem": "The old man sat on the bench with his hat ( ) over his eyes.",
+  "choices": [
+   "pulling",
+   "pull",
+   "to pull",
+   "pulled"
+  ],
+  "answer": "pulled",
+  "ja": "老人は帽子を目深にかぶってベンチに座っていた。",
+  "why": "帽子は「引き下げられた」状態なので過去分詞。",
+  "wrong": {
+   "pulling": "「帽子が（何かを）引っぱっている」になる。",
+   "pull": "with O の後に原形は置けない。",
+   "to pull": "with O to V は「これから引き下げる（予定の）帽子」となり、「目深にかぶった」状態を表せない。"
+  }
+ },
+ {
+  "id": "BS-K-049",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "BS-15",
+  "type": "空所補充",
+  "stem": "Everyone was ( ) to see snow in May.",
+  "choices": [
+   "surprising",
+   "surprised",
+   "surprise",
+   "surprises"
+  ],
+  "answer": "surprised",
+  "ja": "5月に雪が降るのを見てみんな驚いた。",
+  "why": "人は驚かされた側なので過去分詞。be surprised to V。",
+  "wrong": {
+   "surprising": "「みんなが（人を）驚かせる」となる。",
+   "surprise": "be動詞の後に原形は置けない。",
+   "surprises": "be動詞の後に定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-050",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 5,
+  "card": "BS-16",
+  "type": "空所補充",
+  "stem": "Our school is ( ) on top of a hill.",
+  "choices": [
+   "located",
+   "locating",
+   "locate",
+   "location"
+  ],
+  "answer": "located",
+  "ja": "私たちの学校は丘の上にある。",
+  "why": "be located ～ で「～に位置している」。locate は「置く」という他動詞。",
+  "wrong": {
+   "locating": "「学校が（何かを）置いている」になる。",
+   "locate": "be動詞の後に原形は置けない。",
+   "location": "名詞では「学校＝位置」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-K-051",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "BS-01",
+  "type": "空所補充",
+  "stem": "The firefighters rescued a man from the ( ) building.",
+  "choices": [
+   "burning",
+   "burn",
+   "burns",
+   "to burn"
+  ],
+  "answer": "burning",
+  "ja": "消防士たちは燃えている建物から男性を救出した。",
+  "why": "建物が「燃えている」という能動・進行なので現在分詞。",
+  "wrong": {
+   "burn": "動詞の原形は名詞の前で修飾できない。",
+   "burns": "三単現の動詞は名詞を修飾できない。",
+   "to burn": "to V は名詞の前に置けない。"
+  }
+ },
+ {
+  "id": "BS-K-052",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "BS-03",
+  "type": "空所補充",
+  "stem": "The shop remained ( ) during the New Year holidays.",
+  "choices": [
+   "closed",
+   "closing",
+   "to close",
+   "closes"
+  ],
+  "answer": "closed",
+  "ja": "その店は正月休みの間ずっと閉まっていた。",
+  "why": "店は「閉められた」状態なので過去分詞。",
+  "wrong": {
+   "closing": "「店が（何かを）閉めている」になる。",
+   "to close": "「まだ～されていない」なら remain to be closed となり、ここでは意味も形も合わない。",
+   "closes": "remain の後に定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-053",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "I want my essay ( ) by a native speaker.",
+  "choices": [
+   "correcting",
+   "corrects",
+   "corrected",
+   "to correct"
+  ],
+  "answer": "corrected",
+  "ja": "作文をネイティブスピーカーに直してもらいたい。",
+  "why": "want O p.p. で「O が～されることを望む」。作文は直される側。",
+  "wrong": {
+   "correcting": "「作文が（何かを）直している」になる。",
+   "corrects": "O の後に定形動詞は置けない。",
+   "to correct": "want O to V では作文が直すことになる。"
+  }
+ },
+ {
+  "id": "BS-K-054",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "BS-05",
+  "type": "空所補充",
+  "stem": "Speaking slowly will help you make ( ) understood abroad.",
+  "choices": [
+   "you",
+   "yourself",
+   "your",
+   "yours"
+  ],
+  "answer": "yourself",
+  "ja": "ゆっくり話せば、海外で話が通じやすくなる。",
+  "why": "make の主語は you なので、目的語は再帰代名詞 yourself。",
+  "wrong": {
+   "you": "make の意味上の主語 you と同じ人物を目的語にするときは再帰代名詞にする。",
+   "your": "所有格は目的語にならない。",
+   "yours": "所有代名詞では意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-K-055",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "BS-08",
+  "type": "空所補充",
+  "stem": "( ) the letter, he began to cry.",
+  "choices": [
+   "Reads",
+   "Read",
+   "Reading",
+   "Is reading"
+  ],
+  "answer": "Reading",
+  "ja": "その手紙を読むと、彼は泣き出した。",
+  "why": "時を表す分詞構文。彼が読むので ～ing。",
+  "wrong": {
+   "Reads": "主語のない三単現の動詞は置けない。",
+   "Read": "命令文になり、コンマ以下とつながらない。",
+   "Is reading": "主語のない定形動詞で、接続詞もない。"
+  }
+ },
+ {
+  "id": "BS-K-056",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "BS-09",
+  "type": "空所補充",
+  "stem": "( ) in the accident, the driver was taken to the hospital.",
+  "choices": [
+   "Injuring",
+   "Injure",
+   "Injured",
+   "To injure"
+  ],
+  "answer": "Injured",
+  "ja": "事故でけがをしたので、運転手は病院へ運ばれた。",
+  "why": "injure は「けがをさせる」。運転手はけがをさせられた側なので過去分詞。",
+  "wrong": {
+   "Injuring": "運転手がだれかにけがをさせたことになる。",
+   "Injure": "命令文になり、文がつながらない。",
+   "To injure": "「けがをさせるために」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-K-057",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "BS-12",
+  "type": "空所補充",
+  "stem": "( ) Sunday, the bank was closed.",
+  "choices": [
+   "Being",
+   "It being",
+   "It was",
+   "It is"
+  ],
+  "answer": "It being",
+  "ja": "日曜日だったので、銀行は閉まっていた。",
+  "why": "曜日を表す It は主節の主語 the bank と違うので残して It being。",
+  "wrong": {
+   "Being": "主語を落とすと「銀行が日曜日だった」ことになる。",
+   "It was": "接続詞がないので定形動詞は置けない。",
+   "It is": "接続詞がないうえ、時制も合わない。"
+  }
+ },
+ {
+  "id": "BS-K-058",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "BS-14",
+  "type": "空所補充",
+  "stem": "The singer walked onto the stage with all the lights ( ) on her.",
+  "choices": [
+   "shone",
+   "shine",
+   "to shine",
+   "shining"
+  ],
+  "answer": "shining",
+  "ja": "その歌手はすべての照明を浴びながら舞台に歩み出た。",
+  "why": "照明が「照らしている」という能動なので現在分詞。",
+  "wrong": {
+   "shone": "shine（照らす）はここでは自動詞で、過去分詞 shone では「照らしている」という進行中の状態を表せない。",
+   "shine": "with O の後に原形は置けない。",
+   "to shine": "with O to V は「これから照らす（予定の）照明」となり、「照らしている」状態を表せない。"
+  }
+ },
+ {
+  "id": "BS-K-059",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "BS-15",
+  "type": "空所補充",
+  "stem": "My little sister is very ( ) in insects.",
+  "choices": [
+   "interesting",
+   "interested",
+   "interest",
+   "interests"
+  ],
+  "answer": "interested",
+  "ja": "妹は虫にとても興味をもっている。",
+  "why": "be interested in ～ で「～に興味がある」。人は興味を感じる側。",
+  "wrong": {
+   "interesting": "「妹は面白い」となり、in insects と合わない。",
+   "interest": "be動詞の後に原形は置けない。",
+   "interests": "be動詞の後に定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-060",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 6,
+  "card": "BS-16",
+  "type": "空所補充",
+  "stem": "The flight was ( ) for three hours because of an engine problem.",
+  "choices": [
+   "delayed",
+   "delaying",
+   "delay",
+   "delays"
+  ],
+  "answer": "delayed",
+  "ja": "エンジンの不具合で、その便は3時間遅れた。",
+  "why": "delay は「遅らせる」。便は遅らされた側なので be delayed。",
+  "wrong": {
+   "delaying": "「便が（何かを）遅らせている」になる。",
+   "delay": "be動詞の後に原形は置けない。",
+   "delays": "be動詞の後に定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-061",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 7,
+  "card": "BS-02",
+  "type": "空所補充",
+  "stem": "I took a picture of a cat ( ) on the roof.",
+  "choices": [
+   "sits",
+   "sitting",
+   "sit",
+   "was sitting"
+  ],
+  "answer": "sitting",
+  "ja": "屋根の上に座っている猫の写真を撮った。",
+  "why": "a cat を後ろから修飾し、「座っている」という能動なので現在分詞。",
+  "wrong": {
+   "sits": "文の動詞 took があり、さらに定形動詞は置けない。",
+   "sit": "原形では名詞を修飾できない。",
+   "was sitting": "was sitting は定形動詞で、接続詞なしに置けない。"
+  }
+ },
+ {
+  "id": "BS-K-062",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 7,
+  "card": "BS-03",
+  "type": "空所補充",
+  "stem": "The kids came ( ) down the stairs when they smelled pancakes.",
+  "choices": [
+   "ran",
+   "run",
+   "running",
+   "runs"
+  ],
+  "answer": "running",
+  "ja": "パンケーキのにおいがすると、子どもたちは階段を駆け下りてきた。",
+  "why": "come ～ing で「～しながら来る」。走っている状態でやって来たので現在分詞。",
+  "wrong": {
+   "ran": "ran は過去形で、came の後に置けない。",
+   "run": "came の後に原形 run は置けない。",
+   "runs": "came の後に定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-063",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 7,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "Keep the windows ( ) while the air conditioner is on.",
+  "choices": [
+   "closing",
+   "to close",
+   "closed",
+   "closes"
+  ],
+  "answer": "closed",
+  "ja": "エアコンをつけている間は窓を閉めておいて。",
+  "why": "keep O p.p. で「O を～された状態にしておく」。窓は閉められる側。",
+  "wrong": {
+   "closing": "「窓が（何かを）閉めている」になる。",
+   "to close": "keep O to V とは言わない。",
+   "closes": "O の後に定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-064",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 7,
+  "card": "BS-06",
+  "type": "空所補充",
+  "stem": "I'm going to have my eyes ( ) next week.",
+  "choices": [
+   "test",
+   "testing",
+   "tested",
+   "to test"
+  ],
+  "answer": "tested",
+  "ja": "来週、目の検査をしてもらうつもりだ。",
+  "why": "have O p.p. で「O を～してもらう」。目は検査される側なので過去分詞。",
+  "wrong": {
+   "test": "have O 原形 では「目が検査する」ことになる。",
+   "testing": "「目が（何かを）検査している」になる。",
+   "to test": "have O の後に to V は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-065",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 7,
+  "card": "BS-08",
+  "type": "空所補充",
+  "stem": "My father was cooking dinner, ( ) a song.",
+  "choices": [
+   "singing",
+   "sang",
+   "sings",
+   "sung"
+  ],
+  "answer": "singing",
+  "ja": "父は歌を歌いながら夕食を作っていた。",
+  "why": "付帯状況（～しながら）を表す分詞構文。",
+  "wrong": {
+   "sang": "接続詞なしに2つ目の定形動詞は置けない。",
+   "sings": "接続詞なしに定形動詞は置けない。",
+   "sung": "過去分詞では受動になり、目的語 a song をとれない。"
+  }
+ },
+ {
+  "id": "BS-K-066",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 7,
+  "card": "BS-09",
+  "type": "空所補充",
+  "stem": "( ) at the noise, the cat ran away.",
+  "choices": [
+   "Frightening",
+   "Frighten",
+   "Frightens",
+   "Frightened"
+  ],
+  "answer": "Frightened",
+  "ja": "物音におびえて、猫は逃げ出した。",
+  "why": "猫は「おびえさせられた」側なので過去分詞。",
+  "wrong": {
+   "Frightening": "猫が物音をこわがらせることになる。",
+   "Frighten": "命令文になり、文がつながらない。",
+   "Frightens": "主語のない三単現の動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-067",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 7,
+  "card": "BS-12",
+  "type": "空所補充",
+  "stem": "The guests ( ) left, we began to clean up the room.",
+  "choices": [
+   "has",
+   "had",
+   "were",
+   "having"
+  ],
+  "answer": "having",
+  "ja": "客が帰ったので、私たちは部屋の片づけを始めた。",
+  "why": "主節より前の出来事で、主語 The guests が主節と異なるので独立分詞構文の完了形。",
+  "wrong": {
+   "has": "接続詞がないので定形動詞は置けず、主語とも一致しない。",
+   "had": "接続詞がないので定形動詞は置けない。",
+   "were": "were left だと「客が残された」となり、意味も形も合わない。"
+  }
+ },
+ {
+  "id": "BS-K-068",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 7,
+  "card": "BS-14",
+  "type": "空所補充",
+  "stem": "Don't leave home with the gas ( ).",
+  "choices": [
+   "turning",
+   "on",
+   "turn",
+   "to turn"
+  ],
+  "answer": "on",
+  "ja": "ガスをつけたまま家を出てはいけない。",
+  "why": "with O＋副詞。ガスが「ついている」状態は on。",
+  "wrong": {
+   "turning": "「ガスが回転している」となり意味が通らない。",
+   "turn": "with O の後に原形は置けない。",
+   "to turn": "with O to V は「これからひねる（予定の）ガス」となり、「ついたまま」の状態を表せない。"
+  }
+ },
+ {
+  "id": "BS-K-069",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 7,
+  "card": "BS-15",
+  "type": "空所補充",
+  "stem": "I got ( ) because I had nothing to do.",
+  "choices": [
+   "bored",
+   "boring",
+   "bore",
+   "bores"
+  ],
+  "answer": "bored",
+  "ja": "することが何もなかったので、私は退屈した。",
+  "why": "私は退屈させられた側なので過去分詞。",
+  "wrong": {
+   "boring": "「私は（人を）退屈させる人になった」となる。",
+   "bore": "got の後に原形は置けない。",
+   "bores": "got の後に定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-070",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 7,
+  "card": "BS-16",
+  "type": "空所補充",
+  "stem": "Luckily, no one was ( ) in the fire.",
+  "choices": [
+   "injured",
+   "injuring",
+   "injure",
+   "injury"
+  ],
+  "answer": "injured",
+  "ja": "幸い、その火事でけがをした人はいなかった。",
+  "why": "injure は「けがをさせる」。人はけがをさせられた側なので be injured。",
+  "wrong": {
+   "injuring": "「人が（だれかに）けがをさせていた」になる。",
+   "injure": "be動詞の後に原形は置けない。",
+   "injury": "名詞では「だれも＝けが」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-K-071",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 8,
+  "card": "BS-02",
+  "type": "空所補充",
+  "stem": "My father showed me some photos ( ) during his trip to Peru.",
+  "choices": [
+   "taken",
+   "taking",
+   "took",
+   "take"
+  ],
+  "answer": "taken",
+  "ja": "父はペルー旅行中に撮った写真を見せてくれた。",
+  "why": "写真は「撮られた」側なので過去分詞の後置修飾。",
+  "wrong": {
+   "taking": "「写真が（何かを）撮っている」という能動になる。",
+   "took": "took は過去形で、名詞を修飾できない。",
+   "take": "原形は名詞を修飾できない。"
+  }
+ },
+ {
+  "id": "BS-K-072",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 8,
+  "card": "BS-03",
+  "type": "空所補充",
+  "stem": "The old dog lay ( ) by the fire.",
+  "choices": [
+   "slept",
+   "sleep",
+   "sleeping",
+   "sleeps"
+  ],
+  "answer": "sleeping",
+  "ja": "老犬は暖炉のそばで眠っていた。",
+  "why": "lie ～ing で「～しながら横たわる」。眠っている状態なので現在分詞。",
+  "wrong": {
+   "slept": "slept は過去形（過去分詞）で、lay の補語として「眠っている」の意味にならない。",
+   "sleep": "lay の後に原形は置けない。",
+   "sleeps": "lay の後に定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-073",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 8,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "I found my little brother ( ) in the closet.",
+  "choices": [
+   "hid",
+   "hide",
+   "hides",
+   "hiding"
+  ],
+  "answer": "hiding",
+  "ja": "弟が押し入れに隠れているのを見つけた。",
+  "why": "find O ～ing で「O が～しているのを見つける」。弟が隠れているので現在分詞。",
+  "wrong": {
+   "hid": "hid は過去形で、O の後に置けない。",
+   "hide": "find O の後に原形は置けない。",
+   "hides": "O の後に定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-074",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 8,
+  "card": "BS-06",
+  "type": "空所補充",
+  "stem": "The old movie made me ( ) about my childhood.",
+  "choices": [
+   "thought",
+   "to think",
+   "thinking",
+   "think"
+  ],
+  "answer": "think",
+  "ja": "その古い映画は私に子どものころのことを思い出させた。",
+  "why": "make O 原形 で「O に～させる」。",
+  "wrong": {
+   "thought": "過去形・過去分詞は make O の後に置けない。",
+   "to think": "能動の make O の後に to V は置けない。",
+   "thinking": "make O の後に ～ing は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-075",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 8,
+  "card": "BS-08",
+  "type": "空所補充",
+  "stem": "( ) a student, I can get a discount at the museum.",
+  "choices": [
+   "Been",
+   "Be",
+   "Being",
+   "Is"
+  ],
+  "answer": "Being",
+  "ja": "学生なので、私は博物館で割引を受けられる。",
+  "why": "理由を表す分詞構文。be動詞は Being になる。",
+  "wrong": {
+   "Been": "過去分詞 been だけでは分詞構文にならない。",
+   "Be": "命令文になり、文がつながらない。",
+   "Is": "主語のない定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-076",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 8,
+  "card": "BS-09",
+  "type": "空所補充",
+  "stem": "( ) by people all over the world, the singer is always busy.",
+  "choices": [
+   "Loving",
+   "Love",
+   "Loves",
+   "Loved"
+  ],
+  "answer": "Loved",
+  "ja": "世界中の人々に愛されているので、その歌手はいつも忙しい。",
+  "why": "歌手は「愛される」側で by ～ が続くので過去分詞。",
+  "wrong": {
+   "Loving": "歌手が愛することになり、by ～ と合わない。",
+   "Love": "命令文になり、文がつながらない。",
+   "Loves": "主語のない三単現の動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-077",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 8,
+  "card": "BS-12",
+  "type": "空所補充",
+  "stem": "School ( ) over, the children ran out to play.",
+  "choices": [
+   "being",
+   "is",
+   "been",
+   "be"
+  ],
+  "answer": "being",
+  "ja": "学校が終わったので、子どもたちは遊びに飛び出した。",
+  "why": "主語 School が主節と異なる独立分詞構文。be動詞は being。",
+  "wrong": {
+   "is": "接続詞がないので定形動詞は置けない。",
+   "been": "過去分詞だけでは分詞構文にならない。",
+   "be": "原形は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-078",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 8,
+  "card": "BS-14",
+  "type": "空所補充",
+  "stem": "With night ( ) on, we hurried home.",
+  "choices": [
+   "coming",
+   "came",
+   "comes",
+   "come"
+  ],
+  "answer": "coming",
+  "ja": "夜が近づいてきたので、私たちは急いで家に帰った。",
+  "why": "with O ～ing。夜が「近づいてくる」という能動・進行なので現在分詞。",
+  "wrong": {
+   "came": "with O の後に過去形は置けない。",
+   "comes": "with O の後に定形動詞は置けない。",
+   "come": "come on を過去分詞と見ても「夜が来られる」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-K-079",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 8,
+  "card": "BS-15",
+  "type": "空所補充",
+  "stem": "We were ( ) with the result of the test.",
+  "choices": [
+   "disappointing",
+   "disappointed",
+   "disappoint",
+   "disappointment"
+  ],
+  "answer": "disappointed",
+  "ja": "私たちはテストの結果にがっかりした。",
+  "why": "私たちはがっかりさせられた側なので過去分詞。",
+  "wrong": {
+   "disappointing": "「私たちが（人を）がっかりさせる」になる。",
+   "disappoint": "be動詞の後に原形は置けない。",
+   "disappointment": "名詞では「私たち＝失望」となり、with ～ と合わない。"
+  }
+ },
+ {
+  "id": "BS-K-080",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 8,
+  "card": "BS-17",
+  "type": "空所補充",
+  "stem": "Working as she ( ) in a hospital, she knows a lot about medicine.",
+  "choices": [
+   "is",
+   "did",
+   "has",
+   "does"
+  ],
+  "answer": "does",
+  "ja": "なにしろ病院で働いているので、彼女は薬についてよく知っている。",
+  "why": "～ing as S do で分詞構文を強める。主語 she・主節が現在なので does。",
+  "wrong": {
+   "is": "現在分詞の強調には do 系を使う。",
+   "did": "主節が現在形なので did は合わない。",
+   "has": "has は現在分詞 Working を受けられない。"
+  }
+ },
+ {
+  "id": "BS-K-081",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 9,
+  "card": "BS-02",
+  "type": "空所補充",
+  "stem": "Do you know the man ( ) to Ms. Brown at the door?",
+  "choices": [
+   "talked",
+   "talks",
+   "talking",
+   "talk"
+  ],
+  "answer": "talking",
+  "ja": "玄関でブラウン先生と話している男性を知っていますか。",
+  "why": "男性が「話している」という能動なので現在分詞の後置修飾。",
+  "wrong": {
+   "talked": "talk は自動詞で、過去分詞では「話している」の意味にならない。",
+   "talks": "文の動詞 know があり、talks は置けない。",
+   "talk": "原形は名詞を修飾できない。"
+  }
+ },
+ {
+  "id": "BS-K-082",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 9,
+  "card": "BS-03",
+  "type": "空所補充",
+  "stem": "The baby kept ( ) all through the night.",
+  "choices": [
+   "cried",
+   "to cry",
+   "cry",
+   "crying"
+  ],
+  "answer": "crying",
+  "ja": "赤ちゃんは一晩中泣き続けた。",
+  "why": "keep ～ing で「～し続ける」。",
+  "wrong": {
+   "cried": "keep の後に過去分詞を置くと受動の意味になり、cry には合わない。",
+   "to cry": "keep は to V をとらない。",
+   "cry": "keep の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-083",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 9,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "The teacher kept the students ( ) until the bell rang.",
+  "choices": [
+   "worked",
+   "to work",
+   "working",
+   "work"
+  ],
+  "answer": "working",
+  "ja": "先生はベルが鳴るまで生徒たちに勉強を続けさせた。",
+  "why": "keep O ～ing で「O に～させ続ける」。生徒が取り組んでいるので現在分詞。",
+  "wrong": {
+   "worked": "生徒が「働かされた」受動の意味になり、keep O の補語として不自然。",
+   "to work": "keep O to V とは言わない。",
+   "work": "keep O の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-084",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 9,
+  "card": "BS-06",
+  "type": "空所補充",
+  "stem": "Please let me ( ) you with your bags.",
+  "choices": [
+   "helped",
+   "to help",
+   "helping",
+   "help"
+  ],
+  "answer": "help",
+  "ja": "荷物を運ぶのを手伝わせてください。",
+  "why": "let O 原形 で「O に～させてあげる」。",
+  "wrong": {
+   "helped": "私は「手伝われる」側ではない。",
+   "to help": "let O の後に to V は置けない。",
+   "helping": "let O の後に ～ing は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-085",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 9,
+  "card": "BS-08",
+  "type": "空所補充",
+  "stem": "( ) hard, you will pass the exam.",
+  "choices": [
+   "Studied",
+   "Study",
+   "Studies",
+   "Studying"
+  ],
+  "answer": "Studying",
+  "ja": "一生懸命勉強すれば、試験に合格するだろう。",
+  "why": "条件を表す分詞構文。you が勉強するので ～ing。",
+  "wrong": {
+   "Studied": "「勉強されると」と受動になり、意味が通らない。",
+   "Study": "命令文なら and が必要で、コンマだけではつながらない。",
+   "Studies": "主語のない三単現の動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-K-086",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 9,
+  "card": "BS-10",
+  "type": "空所補充",
+  "stem": "( ) the dishes, she sat down to watch TV.",
+  "choices": [
+   "Having been washed",
+   "Washed",
+   "Being washed",
+   "Having washed"
+  ],
+  "answer": "Having washed",
+  "ja": "皿を洗い終えてから、彼女は座ってテレビを見た。",
+  "why": "皿洗いはテレビを見るより前なので完了形の分詞構文 Having p.p.。彼女が洗うので能動。",
+  "wrong": {
+   "Having been washed": "彼女が「洗われた」という受動になる。",
+   "Washed": "Washed だと彼女が「洗われた」受動の分詞構文になる。",
+   "Being washed": "受動の進行で意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-K-087",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 9,
+  "card": "BS-13",
+  "type": "空所補充",
+  "stem": "( ) speaking, I don't like this plan.",
+  "choices": [
+   "Frank",
+   "Franked",
+   "Frankness",
+   "Frankly"
+  ],
+  "answer": "Frankly",
+  "ja": "率直に言えば、私はこの計画が好きではない。",
+  "why": "Frankly speaking（率直に言えば）は慣用的な分詞構文。",
+  "wrong": {
+   "Frank": "形容詞では speaking を修飾できない。",
+   "Franked": "franked という語はこの意味で使わない。",
+   "Frankness": "名詞では speaking を修飾できない。"
+  }
+ },
+ {
+  "id": "BS-K-088",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 9,
+  "card": "BS-14",
+  "type": "空所補充",
+  "stem": "He sat at his desk with his chin ( ) on his hand.",
+  "choices": [
+   "rested",
+   "rest",
+   "resting",
+   "to rest"
+  ],
+  "answer": "resting",
+  "ja": "彼はほおづえをついて机に向かっていた。",
+  "why": "あごが手の上に「のっている」という能動なので現在分詞。",
+  "wrong": {
+   "rested": "rest は「のっている」の意では自動詞で、過去分詞では状態を表せない。",
+   "rest": "with O の後に原形は置けない。",
+   "to rest": "with O to V は「これからのせる（予定の）あご」となり、「ほおづえをついている」状態を表せない。"
+  }
+ },
+ {
+  "id": "BS-K-089",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 9,
+  "card": "BS-15",
+  "type": "空所補充",
+  "stem": "That was an ( ) story.",
+  "choices": [
+   "amazed",
+   "amaze",
+   "amazing",
+   "amazes"
+  ],
+  "answer": "amazing",
+  "ja": "それは驚くべき話だった。",
+  "why": "話は人を驚かせる側なので ～ing。",
+  "wrong": {
+   "amazed": "amazed は人が驚いたときに使う。",
+   "amaze": "原形は名詞を修飾できない。",
+   "amazes": "定形動詞は名詞を修飾できない。"
+  }
+ },
+ {
+  "id": "BS-K-090",
+  "unit": "分詞",
+  "level": "基礎",
+  "set": 9,
+  "card": "BS-17",
+  "type": "空所補充",
+  "stem": "Built as it ( ) on soft ground, the old tower leans a little.",
+  "choices": [
+   "is",
+   "does",
+   "has",
+   "being"
+  ],
+  "answer": "is",
+  "ja": "なにしろやわらかい地盤の上に建てられているので、その古い塔は少し傾いている。",
+  "why": "過去分詞の強調は as S be。主節が現在なので is。",
+  "wrong": {
+   "does": "過去分詞（受動）を受けるのは be動詞。",
+   "has": "has では「建てた」という能動の完了になる。",
+   "being": "as S の後には定形の動詞が必要。"
+  }
+ },
+ {
+  "id": "BS-H-001",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 1,
+  "card": "BS-01",
+  "type": "空所補充",
+  "stem": "The ( ) cost of living is a serious problem for young families.",
+  "choices": [
+   "risen",
+   "raising",
+   "rose",
+   "rising"
+  ],
+  "answer": "rising",
+  "ja": "上がり続ける生活費は、若い家族にとって深刻な問題だ。",
+  "why": "生活費が「上がっている」という能動・進行なので、自動詞 rise の現在分詞。",
+  "wrong": {
+   "risen": "risen は「上がってしまった」で、進行中の上昇を表せず、名詞の前で使うのは不自然。",
+   "raising": "raise は「上げる」という他動詞で、生活費が何かを上げることになる。",
+   "rose": "rose は過去形で、名詞を修飾できない。"
+  }
+ },
+ {
+  "id": "BS-H-002",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 1,
+  "card": "BS-02",
+  "type": "空所補充",
+  "stem": "I received an email ( ) that the meeting had been canceled.",
+  "choices": [
+   "said",
+   "says",
+   "say",
+   "saying"
+  ],
+  "answer": "saying",
+  "ja": "会議が中止になったというメールを受け取った。",
+  "why": "メールが「～と書いてある（言っている）」という能動なので現在分詞。",
+  "wrong": {
+   "said": "「～と言われたメール」となり、that 節と合わない。",
+   "says": "文の動詞 received があり、定形動詞は置けない。",
+   "say": "原形は名詞を修飾できない。"
+  }
+ },
+ {
+  "id": "BS-H-003",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 1,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "Don't leave your clothes ( ) around on the floor.",
+  "choices": [
+   "lain",
+   "laying",
+   "laid",
+   "lying"
+  ],
+  "answer": "lying",
+  "ja": "服を床に散らかしたままにしてはいけない。",
+  "why": "leave O ～ing で「O を～させたままにする」。lie（横たわる・置かれている）の現在分詞は lying。",
+  "wrong": {
+   "lain": "lain は lie の過去分詞で、O の状態を表す補語にならない。",
+   "laying": "laying は lay（横たえる）の現在分詞で、目的語が必要。",
+   "laid": "laid は lay の過去分詞で、around on the floor とつながらない。"
+  }
+ },
+ {
+  "id": "BS-H-004",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 1,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "I'd like these photos ( ) on the club website.",
+  "choices": [
+   "posting",
+   "posted",
+   "post",
+   "posts"
+  ],
+  "answer": "posted",
+  "ja": "これらの写真をクラブのウェブサイトに載せてもらいたい。",
+  "why": "would like O p.p.。写真は「載せられる」側。",
+  "wrong": {
+   "posting": "写真が（何かを）載せることになる。",
+   "post": "would like O の後に原形は置けない。",
+   "posts": "O の後に定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-005",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 1,
+  "card": "BS-06",
+  "type": "空所補充",
+  "stem": "He had his bag ( ) at the airport.",
+  "choices": [
+   "searched",
+   "search",
+   "searching",
+   "to search"
+  ],
+  "answer": "searched",
+  "ja": "彼は空港でかばんを調べられた。",
+  "why": "have O p.p.（～される）。かばんは調べられる側なので過去分詞。",
+  "wrong": {
+   "search": "have O 原形 ではかばんが調べることになる。",
+   "searching": "かばんが調べていることになる。",
+   "to search": "have O の後に to V は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-006",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 1,
+  "card": "BS-07",
+  "type": "空所補充",
+  "stem": "Have you ever seen this play ( ) in English?",
+  "choices": [
+   "performing",
+   "performs",
+   "to perform",
+   "performed"
+  ],
+  "answer": "performed",
+  "ja": "この劇が英語で上演されるのを見たことがありますか。",
+  "why": "劇は「上演される」側なので see O p.p.。",
+  "wrong": {
+   "performing": "劇が演じることになる。",
+   "performs": "O の後に定形動詞は置けない。",
+   "to perform": "能動の知覚動詞の後に to V は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-007",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 1,
+  "card": "BS-08",
+  "type": "空所補充",
+  "stem": "( ) in a small town, she knows almost everyone there.",
+  "choices": [
+   "Lived",
+   "Living",
+   "Live",
+   "Lives"
+  ],
+  "answer": "Living",
+  "ja": "小さな町に住んでいるので、彼女はそこのほとんど全員を知っている。",
+  "why": "理由を表す分詞構文。彼女が住んでいるので ～ing。",
+  "wrong": {
+   "Lived": "live は自動詞で、Lived では主語のない過去形になる。",
+   "Live": "命令文になり、文がつながらない。",
+   "Lives": "主語のない三単現の動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-008",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 1,
+  "card": "BS-09",
+  "type": "空所補充",
+  "stem": "( ) with care, this camera will last for years.",
+  "choices": [
+   "Using",
+   "Use",
+   "Used",
+   "Uses"
+  ],
+  "answer": "Used",
+  "ja": "大切に使えば、このカメラは何年ももつだろう。",
+  "why": "カメラは「使われる」側なので過去分詞（条件）。",
+  "wrong": {
+   "Using": "カメラが使うことになる。",
+   "Use": "命令文なら and が必要。",
+   "Uses": "主語のない三単現の動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-009",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 1,
+  "card": "BS-12",
+  "type": "空所補充",
+  "stem": "( ) no seats left, we had to stand all the way.",
+  "choices": [
+   "There were",
+   "Being",
+   "It being",
+   "There being"
+  ],
+  "answer": "There being",
+  "ja": "空いている席がなかったので、私たちはずっと立っていなければならなかった。",
+  "why": "There is ～ の分詞構文は There being ～。",
+  "wrong": {
+   "There were": "接続詞がないので定形動詞は置けない。",
+   "Being": "意味上の主語が we になってしまう。",
+   "It being": "「～がある」の意味は There で表す。"
+  }
+ },
+ {
+  "id": "BS-H-010",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 1,
+  "card": "BS-15",
+  "type": "空所補充",
+  "stem": "I was ( ) to hear that you passed the exam.",
+  "choices": [
+   "delighting",
+   "delighted",
+   "delight",
+   "delightful"
+  ],
+  "answer": "delighted",
+  "ja": "あなたが試験に合格したと聞いてとてもうれしかった。",
+  "why": "私は「喜ばされた」側なので過去分詞。",
+  "wrong": {
+   "delighting": "私が（人を）喜ばせていることになる。",
+   "delight": "be動詞の後に原形は置けない。",
+   "delightful": "delightful は「（人を）楽しませる」で、人が感じる喜びを表さない。"
+  }
+ },
+ {
+  "id": "BS-H-011",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 2,
+  "card": "BS-01",
+  "type": "空所補充",
+  "stem": "Many ( ) workers are needed in the IT industry.",
+  "choices": [
+   "skilling",
+   "skill",
+   "skilled",
+   "skills"
+  ],
+  "answer": "skilled",
+  "ja": "IT業界では多くの熟練した労働者が必要とされている。",
+  "why": "skilled で「技能を身につけた・熟練した」。完了・受動の意味をもつ過去分詞の前置修飾。",
+  "wrong": {
+   "skilling": "skilling という形は名詞を修飾しない。",
+   "skill": "原形は名詞を修飾できない。",
+   "skills": "skills は名詞（複数）で、workers の前に置いて修飾できない。"
+  }
+ },
+ {
+  "id": "BS-H-012",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 2,
+  "card": "BS-02",
+  "type": "空所補充",
+  "stem": "The police questioned everyone ( ) in the accident.",
+  "choices": [
+   "involving",
+   "involved",
+   "involve",
+   "to involve"
+  ],
+  "answer": "involved",
+  "ja": "警察はその事故に関わった人全員から事情を聞いた。",
+  "why": "be involved in ～（～に関わる）。人は「関わらされた」側なので過去分詞の後置修飾。",
+  "wrong": {
+   "involving": "「人が（何かを）巻き込んでいる」となり、in ～ と合わない。",
+   "involve": "原形は名詞を修飾できない。",
+   "to involve": "「巻き込むべき人」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-H-013",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 2,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "Please don't leave the dishes ( ) in the sink.",
+  "choices": [
+   "unwashing",
+   "wash",
+   "washes",
+   "unwashed"
+  ],
+  "answer": "unwashed",
+  "ja": "流しに皿を洗わずに置いたままにしないでください。",
+  "why": "leave O p.p.。皿は「洗われていない」状態なので unwashed。",
+  "wrong": {
+   "unwashing": "unwashing という語はない。",
+   "wash": "leave O の後に原形は置けない。",
+   "washes": "O の後に定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-014",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 2,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "I found my name ( ) on the list of winners.",
+  "choices": [
+   "written",
+   "writing",
+   "wrote",
+   "write"
+  ],
+  "answer": "written",
+  "ja": "受賞者のリストに自分の名前が書かれているのを見つけた。",
+  "why": "find O p.p.。名前は「書かれた」側。",
+  "wrong": {
+   "writing": "名前が書くことになる。",
+   "wrote": "過去形は O の後に置けない。",
+   "write": "find O の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-015",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 2,
+  "card": "BS-06",
+  "type": "空所補充",
+  "stem": "My mother got me ( ) my room.",
+  "choices": [
+   "clean",
+   "cleaned",
+   "to clean",
+   "cleaning"
+  ],
+  "answer": "to clean",
+  "ja": "母は私に部屋を掃除させた。",
+  "why": "get O to V で「O に～させる」。",
+  "wrong": {
+   "clean": "get O の後に原形は置けない。",
+   "cleaned": "私が「掃除される」ことになる。",
+   "cleaning": "get O ～ing は「O を～し始めさせる」で、ここでは意味が合わない。"
+  }
+ },
+ {
+  "id": "BS-H-016",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 2,
+  "card": "BS-07",
+  "type": "空所補充",
+  "stem": "The boy was seen ( ) over the school fence.",
+  "choices": [
+   "climbing",
+   "climbed",
+   "climb",
+   "climbs"
+  ],
+  "answer": "climbing",
+  "ja": "その少年は学校のフェンスを乗り越えているところを見られた。",
+  "why": "see O ～ing の受動は be seen ～ing。",
+  "wrong": {
+   "climbed": "少年が「登られた」ことになる。",
+   "climb": "受動態では原形は to V になるので、原形は置けない。",
+   "climbs": "定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-017",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 2,
+  "card": "BS-08",
+  "type": "空所補充",
+  "stem": "( ) a doctor, my father is always busy.",
+  "choices": [
+   "Been",
+   "To be",
+   "Being",
+   "Is"
+  ],
+  "answer": "Being",
+  "ja": "医者なので、父はいつも忙しい。",
+  "why": "理由を表す分詞構文。be動詞は Being。",
+  "wrong": {
+   "Been": "過去分詞 been だけでは分詞構文にならない。",
+   "To be": "「医者になるために」となり意味が通らない。",
+   "Is": "主語のない定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-018",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 2,
+  "card": "BS-09",
+  "type": "空所補充",
+  "stem": "( ) in 1890, the school has a long history.",
+  "choices": [
+   "Founding",
+   "Found",
+   "Finding",
+   "Founded"
+  ],
+  "answer": "Founded",
+  "ja": "1890年に創立されたので、その学校には長い歴史がある。",
+  "why": "found（設立する）の過去分詞 founded。学校は設立された側。",
+  "wrong": {
+   "Founding": "学校が設立する側になる。",
+   "Found": "found は「設立する」の原形（または find の過去形）で、分詞構文にならない。",
+   "Finding": "「見つけている」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-H-019",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 2,
+  "card": "BS-12",
+  "type": "空所補充",
+  "stem": "( ) too cold to swim, we played volleyball on the beach.",
+  "choices": [
+   "Being",
+   "It was",
+   "It being",
+   "Having"
+  ],
+  "answer": "It being",
+  "ja": "泳ぐには寒すぎたので、私たちは浜辺でバレーボールをした。",
+  "why": "寒暖を表す It は主節の主語 we と違うので残して It being。",
+  "wrong": {
+   "Being": "主語を落とすと「私たちが寒すぎた」ことになる。",
+   "It was": "接続詞がないので定形動詞は置けない。",
+   "Having": "「寒すぎることを持って」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-H-020",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 2,
+  "card": "BS-15",
+  "type": "空所補充",
+  "stem": "Waiting in line for hours is ( ).",
+  "choices": [
+   "tired",
+   "tiring",
+   "tire",
+   "tires"
+  ],
+  "answer": "tiring",
+  "ja": "何時間も列に並んで待つのは疲れる。",
+  "why": "並んで待つことは人を疲れさせる側なので ～ing。",
+  "wrong": {
+   "tired": "待つことが疲れを感じることになる。",
+   "tire": "be動詞の後に原形は置けない。",
+   "tires": "be動詞の後に定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-021",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 3,
+  "card": "BS-02",
+  "type": "空所補充",
+  "stem": "How many tickets are there ( ) for tonight's show?",
+  "choices": [
+   "left",
+   "leaving",
+   "leaves",
+   "to leave"
+  ],
+  "answer": "left",
+  "ja": "今夜のショーのチケットはあと何枚残っていますか。",
+  "why": "チケットは「残された」側なので過去分詞 left の後置修飾。",
+  "wrong": {
+   "leaving": "チケットが（どこかを）去ることになる。",
+   "leaves": "文の動詞 are があり、定形動詞は置けない。",
+   "to leave": "「去るべきチケット」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-H-022",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 3,
+  "card": "BS-02",
+  "type": "空所補充",
+  "stem": "The bridge ( ) the two islands was completed last year.",
+  "choices": [
+   "connecting",
+   "connected",
+   "connects",
+   "is connecting"
+  ],
+  "answer": "connecting",
+  "ja": "その2つの島を結ぶ橋は昨年完成した。",
+  "why": "橋が島を「結ぶ」という能動で、目的語 the two islands があるので現在分詞。",
+  "wrong": {
+   "connected": "過去分詞だと受動になり、目的語をとれない。",
+   "connects": "文の動詞 was completed があり、定形動詞は置けない。",
+   "is connecting": "定形動詞が2つ並ぶことになる。"
+  }
+ },
+ {
+  "id": "BS-H-023",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 3,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "The smell of fresh bread kept customers ( ) into the bakery.",
+  "choices": [
+   "coming",
+   "came",
+   "come",
+   "to come"
+  ],
+  "answer": "coming",
+  "ja": "焼きたてのパンのにおいにつられて、客が次々とパン屋に入ってきた。",
+  "why": "keep O ～ing で「O に～させ続ける」。客が入ってくるので現在分詞。",
+  "wrong": {
+   "came": "過去形は O の後に置けない。",
+   "come": "keep O の後に原形は置けない。",
+   "to come": "keep O to V とは言わない。"
+  }
+ },
+ {
+  "id": "BS-H-024",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 3,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "Can you keep the fire ( ) while I get more wood?",
+  "choices": [
+   "burning",
+   "burned",
+   "burn",
+   "to burn"
+  ],
+  "answer": "burning",
+  "ja": "私がまきを取ってくる間、火を燃やし続けてくれる？",
+  "why": "keep O ～ing。火が「燃えている」状態なので現在分詞。",
+  "wrong": {
+   "burned": "「火が燃やされた」状態となり不自然。",
+   "burn": "keep O の後に原形は置けない。",
+   "to burn": "keep O to V とは言わない。"
+  }
+ },
+ {
+  "id": "BS-H-025",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 3,
+  "card": "BS-06",
+  "type": "空所補充",
+  "stem": "Her parents won't let her ( ) out late at night.",
+  "choices": [
+   "to go",
+   "go",
+   "going",
+   "gone"
+  ],
+  "answer": "go",
+  "ja": "両親は彼女が夜遅く外出するのを許さない。",
+  "why": "let O 原形。",
+  "wrong": {
+   "to go": "let O の後に to V は置けない。",
+   "going": "let O の後に ～ing は置けない。",
+   "gone": "let O の後に過去分詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-026",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 3,
+  "card": "BS-07",
+  "type": "空所補充",
+  "stem": "I watched the old house ( ) down.",
+  "choices": [
+   "pulling",
+   "pull",
+   "pulled",
+   "to pull"
+  ],
+  "answer": "pulled",
+  "ja": "私は古い家が取り壊されるのを見守った。",
+  "why": "家は「取り壊される」側なので watch O p.p.。",
+  "wrong": {
+   "pulling": "家が（何かを）引き倒すことになる。",
+   "pull": "原形では家が引き倒すことになる。",
+   "to pull": "知覚動詞の後に to V は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-027",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 3,
+  "card": "BS-08",
+  "type": "空所補充",
+  "stem": "( ) this medicine, you will feel better.",
+  "choices": [
+   "Taken",
+   "Take",
+   "Took",
+   "Taking"
+  ],
+  "answer": "Taking",
+  "ja": "この薬を飲めば、気分がよくなるだろう。",
+  "why": "条件を表す分詞構文。you が飲むので ～ing。",
+  "wrong": {
+   "Taken": "you が「飲まれる」ことになる。",
+   "Take": "命令文なら and が必要で、コンマだけではつながらない。",
+   "Took": "主語のない過去形は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-028",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 3,
+  "card": "BS-09",
+  "type": "空所補充",
+  "stem": "( ) by the strong wind, the fire spread quickly.",
+  "choices": [
+   "Driving",
+   "Driven",
+   "Drive",
+   "Drove"
+  ],
+  "answer": "Driven",
+  "ja": "強風にあおられて、火はすばやく燃え広がった。",
+  "why": "火は風に「駆り立てられる」側。by ～ が続くので過去分詞。",
+  "wrong": {
+   "Driving": "火が（何かを）駆り立てることになり、by ～ と合わない。",
+   "Drive": "命令文になり、文がつながらない。",
+   "Drove": "主語のない過去形は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-029",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 3,
+  "card": "BS-12",
+  "type": "空所補充",
+  "stem": "The meal ( ), the guests moved to the garden.",
+  "choices": [
+   "finished",
+   "finishing",
+   "was finished",
+   "finishes"
+  ],
+  "answer": "finished",
+  "ja": "食事が終わると、客は庭へ移った。",
+  "why": "主語 The meal が主節と異なる独立分詞構文。食事は「終えられた」側なので過去分詞。",
+  "wrong": {
+   "finishing": "食事が何かを終えていることになる。",
+   "was finished": "接続詞がないので定形動詞は置けない。",
+   "finishes": "接続詞がないので定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-030",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 3,
+  "card": "BS-15",
+  "type": "空所補充",
+  "stem": "We found the results of the experiment very ( ).",
+  "choices": [
+   "surprised",
+   "surprising",
+   "surprise",
+   "surprises"
+  ],
+  "answer": "surprising",
+  "ja": "私たちは実験の結果がとても意外だと思った。",
+  "why": "find O C。結果は人を驚かせる側なので ～ing。",
+  "wrong": {
+   "surprised": "結果が驚くことになる。",
+   "surprise": "名詞は very で修飾できない。",
+   "surprises": "定形動詞は補語にならない。"
+  }
+ },
+ {
+  "id": "BS-H-031",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 4,
+  "card": "BS-02",
+  "type": "空所補充",
+  "stem": "Anyone ( ) in the project should contact Ms. Ito.",
+  "choices": [
+   "interesting",
+   "interested",
+   "interest",
+   "to interest"
+  ],
+  "answer": "interested",
+  "ja": "その企画に興味のある人はだれでも伊藤さんに連絡してください。",
+  "why": "人は「興味をもたされた」側。interested in ～ が anyone を後ろから修飾する。",
+  "wrong": {
+   "interesting": "「面白い人」となり、in the project と合わない。",
+   "interest": "原形は名詞を修飾できない。",
+   "to interest": "「興味をもたせるべき人」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-H-032",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 4,
+  "card": "BS-02",
+  "type": "空所補充",
+  "stem": "Vegetables ( ) without chemicals are becoming popular.",
+  "choices": [
+   "growing",
+   "grow",
+   "grown",
+   "grew"
+  ],
+  "answer": "grown",
+  "ja": "農薬を使わずに育てられた野菜が人気になってきている。",
+  "why": "野菜は「育てられた」側なので過去分詞。",
+  "wrong": {
+   "growing": "「野菜が（何かを）育てている」になる。",
+   "grow": "文の動詞 are becoming があり、原形は置けない。",
+   "grew": "定形動詞は名詞を後ろから修飾できない。"
+  }
+ },
+ {
+  "id": "BS-H-033",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 4,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "When I opened the box, I found the cake ( ).",
+  "choices": [
+   "crushed",
+   "crushing",
+   "crush",
+   "to crush"
+  ],
+  "answer": "crushed",
+  "ja": "箱を開けると、ケーキがつぶれていた。",
+  "why": "find O p.p.。ケーキは「つぶされた」状態なので過去分詞。",
+  "wrong": {
+   "crushing": "ケーキが（何かを）つぶしていることになる。",
+   "crush": "find O の後に原形は置けない。",
+   "to crush": "find O to V では意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-H-034",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 4,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "The teacher noticed two students ( ) in the back of the classroom.",
+  "choices": [
+   "whispered",
+   "whispering",
+   "whispers",
+   "to whisper"
+  ],
+  "answer": "whispering",
+  "ja": "先生は教室の後ろで2人の生徒がひそひそ話しているのに気づいた。",
+  "why": "notice O ～ing。生徒が「ささやいている」ので現在分詞。",
+  "wrong": {
+   "whispered": "生徒が「ささやかれる」ことになる。",
+   "whispers": "O の後に定形動詞は置けない。",
+   "to whisper": "能動の notice O の後に to V は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-035",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 4,
+  "card": "BS-06",
+  "type": "空所補充",
+  "stem": "I'll have the porter ( ) your bags to your room.",
+  "choices": [
+   "to carry",
+   "carried",
+   "carries",
+   "carry"
+  ],
+  "answer": "carry",
+  "ja": "ポーターにあなたの荷物を部屋まで運ばせます。",
+  "why": "have O 原形 で「O に～してもらう」。",
+  "wrong": {
+   "to carry": "have O の後に to V は置けない。",
+   "carried": "ポーターが「運ばれる」ことになる。",
+   "carries": "O の後に定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-036",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 4,
+  "card": "BS-07",
+  "type": "空所補充",
+  "stem": "From the hill, we watched the sun ( ) behind the mountains.",
+  "choices": [
+   "to set",
+   "sets",
+   "setting",
+   "was setting"
+  ],
+  "answer": "setting",
+  "ja": "丘から、私たちは山の向こうに日が沈んでいくのを見守った。",
+  "why": "watch O ～ing。太陽が沈みつつある様子なので現在分詞。",
+  "wrong": {
+   "to set": "能動の知覚動詞の後に to V は置けない。",
+   "sets": "O の後に定形動詞は置けない。",
+   "was setting": "O の後に定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-037",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 4,
+  "card": "BS-08",
+  "type": "空所補充",
+  "stem": "The typhoon hit the island, ( ) great damage.",
+  "choices": [
+   "causing",
+   "caused",
+   "causes",
+   "to cause"
+  ],
+  "answer": "causing",
+  "ja": "台風が島を襲い、大きな被害をもたらした。",
+  "why": "結果・連続を表す分詞構文。台風が被害を「引き起こす」能動。",
+  "wrong": {
+   "caused": "接続詞なしに2つ目の定形動詞は置けない（過去分詞と見ても目的語をとれない）。",
+   "causes": "接続詞なしに定形動詞は置けない。",
+   "to cause": "「被害を出すために襲った」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-H-038",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 4,
+  "card": "BS-09",
+  "type": "空所補充",
+  "stem": "( ) by the loud thunder, the baby began to cry.",
+  "choices": [
+   "Woken",
+   "Waking",
+   "Woke",
+   "Wake"
+  ],
+  "answer": "Woken",
+  "ja": "大きな雷の音で目を覚まして、赤ちゃんは泣き出した。",
+  "why": "赤ちゃんは雷に「起こされた」側。by ～ が続くので wake の過去分詞 woken。",
+  "wrong": {
+   "Waking": "赤ちゃんが（だれかを）起こすことになり、by ～ と合わない。",
+   "Woke": "主語のない過去形は置けない。",
+   "Wake": "命令文になり、文がつながらない。"
+  }
+ },
+ {
+  "id": "BS-H-039",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 4,
+  "card": "BS-12",
+  "type": "空所補充",
+  "stem": "All the members ( ) present, the chairperson started the meeting.",
+  "choices": [
+   "are",
+   "been",
+   "being",
+   "were"
+  ],
+  "answer": "being",
+  "ja": "全員がそろったので、議長は会議を始めた。",
+  "why": "主語 All the members が主節と異なる独立分詞構文。be動詞は being。",
+  "wrong": {
+   "are": "接続詞がないので定形動詞は置けない。",
+   "been": "過去分詞だけでは分詞構文にならない。",
+   "were": "接続詞がないので定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-040",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 4,
+  "card": "BS-15",
+  "type": "空所補充",
+  "stem": "The students looked ( ) when the test was canceled.",
+  "choices": [
+   "relieved",
+   "relieving",
+   "relief",
+   "relieve"
+  ],
+  "answer": "relieved",
+  "ja": "テストが中止になると、生徒たちはほっとした様子だった。",
+  "why": "生徒は「安心させられた」側なので過去分詞。",
+  "wrong": {
+   "relieving": "生徒が（人を）安心させることになる。",
+   "relief": "名詞では look の補語として「安心そうに見える」を表せない。",
+   "relieve": "looked の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-041",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 5,
+  "card": "BS-02",
+  "type": "空所補充",
+  "stem": "Tourists ( ) the city in winter can enjoy the snow festival.",
+  "choices": [
+   "visited",
+   "visit",
+   "visiting",
+   "visits"
+  ],
+  "answer": "visiting",
+  "ja": "冬にその町を訪れる観光客は雪祭りを楽しめる。",
+  "why": "観光客が町を「訪れる」という能動で、目的語があるので現在分詞。",
+  "wrong": {
+   "visited": "観光客が「訪問される」ことになり、目的語 the city をとれない。",
+   "visit": "文の動詞 can enjoy があり、原形は置けない。",
+   "visits": "定形動詞は名詞を後ろから修飾できない。"
+  }
+ },
+ {
+  "id": "BS-H-042",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 5,
+  "card": "BS-03",
+  "type": "空所補充",
+  "stem": "The question remained ( ) for many years.",
+  "choices": [
+   "unanswered",
+   "unanswering",
+   "answering",
+   "to answer"
+  ],
+  "answer": "unanswered",
+  "ja": "その問いは何年も答えが出ないままだった。",
+  "why": "問いは「答えられていない」状態なので un- のついた過去分詞。",
+  "wrong": {
+   "unanswering": "unanswering という語はない。",
+   "answering": "「問いが（何かに）答えている」になる。",
+   "to answer": "remain to V は「まだ～されていない」の意で to be answered が必要。"
+  }
+ },
+ {
+  "id": "BS-H-043",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 5,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "The police caught the man ( ) into a house.",
+  "choices": [
+   "broken",
+   "broke",
+   "to break",
+   "breaking"
+  ],
+  "answer": "breaking",
+  "ja": "警察はその男が家に押し入ろうとしているところを捕まえた。",
+  "why": "catch O ～ing で「O が～しているところを捕らえる」。",
+  "wrong": {
+   "broken": "男が「壊された」ことになる。",
+   "broke": "過去形は O の後に置けない。",
+   "to break": "catch O to V とは言わない。"
+  }
+ },
+ {
+  "id": "BS-H-044",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 5,
+  "card": "BS-05",
+  "type": "空所補充",
+  "stem": "Even with my poor Spanish, I managed to make myself ( ).",
+  "choices": [
+   "understanding",
+   "understand",
+   "understood",
+   "to understand"
+  ],
+  "answer": "understood",
+  "ja": "下手なスペイン語でも、なんとか話を通じさせることができた。",
+  "why": "make oneself understood。自分は理解される側。",
+  "wrong": {
+   "understanding": "能動になり意味が通らない。",
+   "understand": "「自分自身が理解する」となる。",
+   "to understand": "make O の後に to V は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-045",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 5,
+  "card": "BS-06",
+  "type": "空所補充",
+  "stem": "Where did you get your watch ( )?",
+  "choices": [
+   "fix",
+   "fixing",
+   "to fix",
+   "fixed"
+  ],
+  "answer": "fixed",
+  "ja": "どこで時計を修理してもらったの？",
+  "why": "get O p.p. で「O を～してもらう」。時計は修理される側。",
+  "wrong": {
+   "fix": "get O の後に原形は置けない。",
+   "fixing": "時計が修理していることになる。",
+   "to fix": "時計が修理することになる。"
+  }
+ },
+ {
+  "id": "BS-H-046",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 5,
+  "card": "BS-07",
+  "type": "空所補充",
+  "stem": "I felt the ground ( ) under my feet.",
+  "choices": [
+   "shaken",
+   "shook",
+   "to shake",
+   "shaking"
+  ],
+  "answer": "shaking",
+  "ja": "足もとの地面が揺れているのを感じた。",
+  "why": "feel O ～ing。地面が揺れているので現在分詞。",
+  "wrong": {
+   "shaken": "地面が「揺すられた」となり不自然。",
+   "shook": "過去形は O の後に置けない。",
+   "to shake": "知覚動詞の後に to V は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-047",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 5,
+  "card": "BS-08",
+  "type": "空所補充",
+  "stem": "( ) that he was busy, I didn't call him.",
+  "choices": [
+   "Known",
+   "Knowing",
+   "Know",
+   "Knew"
+  ],
+  "answer": "Knowing",
+  "ja": "彼が忙しいのを知っていたので、私は電話しなかった。",
+  "why": "理由を表す分詞構文。私が知っているので ～ing。",
+  "wrong": {
+   "Known": "私が「知られる」ことになる。",
+   "Know": "命令文になり、文がつながらない。",
+   "Knew": "主語のない過去形は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-048",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 5,
+  "card": "BS-09",
+  "type": "空所補充",
+  "stem": "( ) by the heavy traffic, we were late for the concert.",
+  "choices": [
+   "Delaying",
+   "Delayed",
+   "Delay",
+   "Delays"
+  ],
+  "answer": "Delayed",
+  "ja": "ひどい渋滞で遅れて、私たちはコンサートに遅刻した。",
+  "why": "私たちは「遅らされた」側なので過去分詞。",
+  "wrong": {
+   "Delaying": "私たちが（何かを）遅らせることになる。",
+   "Delay": "命令文になり、文がつながらない。",
+   "Delays": "主語のない三単現の動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-049",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 5,
+  "card": "BS-13",
+  "type": "空所補充",
+  "stem": "( ) speaking, Japanese trains are very punctual.",
+  "choices": [
+   "General",
+   "Generalize",
+   "Generality",
+   "Generally"
+  ],
+  "answer": "Generally",
+  "ja": "一般的に言えば、日本の電車はとても時間に正確だ。",
+  "why": "Generally speaking（一般的に言えば）は慣用的な分詞構文。",
+  "wrong": {
+   "General": "形容詞では speaking を修飾できない。",
+   "Generalize": "動詞の原形は speaking を修飾できない。",
+   "Generality": "名詞では speaking を修飾できない。"
+  }
+ },
+ {
+  "id": "BS-H-050",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 5,
+  "card": "BS-15",
+  "type": "空所補充",
+  "stem": "It was an ( ) experience for me to fall over on the stage.",
+  "choices": [
+   "embarrassed",
+   "embarrass",
+   "embarrassment",
+   "embarrassing"
+  ],
+  "answer": "embarrassing",
+  "ja": "舞台の上で転んだのは私にとって恥ずかしい経験だった。",
+  "why": "経験は人を恥ずかしくさせる側なので ～ing。",
+  "wrong": {
+   "embarrassed": "経験が恥ずかしがることになる。",
+   "embarrass": "原形は名詞を修飾できない。",
+   "embarrassment": "名詞を並べた an embarrassment experience とは言わない。"
+  }
+ },
+ {
+  "id": "BS-H-051",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 6,
+  "card": "BS-02",
+  "type": "空所補充",
+  "stem": "Look at the mountain ( ) with snow.",
+  "choices": [
+   "covering",
+   "covers",
+   "covered",
+   "cover"
+  ],
+  "answer": "covered",
+  "ja": "雪におおわれた山を見て。",
+  "why": "山は雪に「おおわれた」側なので be covered with の過去分詞。",
+  "wrong": {
+   "covering": "「山が（何かを）おおっている」となり、with snow と合わない。",
+   "covers": "定形動詞は名詞を後ろから修飾できない。",
+   "cover": "原形は名詞を修飾できない。"
+  }
+ },
+ {
+  "id": "BS-H-052",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 6,
+  "card": "BS-03",
+  "type": "空所補充",
+  "stem": "The boy sat ( ) in his own thoughts.",
+  "choices": [
+   "losing",
+   "lose",
+   "lost",
+   "to lose"
+  ],
+  "answer": "lost",
+  "ja": "少年は物思いにふけって座っていた。",
+  "why": "be lost in thought（物思いにふける）。少年は「没頭させられた」状態なので過去分詞。",
+  "wrong": {
+   "losing": "「少年が（何かを）失っている」になる。",
+   "lose": "sat の後に原形は置けない。",
+   "to lose": "「失うために座った」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-H-053",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 6,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "We want the new rules ( ) to everyone clearly.",
+  "choices": [
+   "explaining",
+   "explain",
+   "explained",
+   "explains"
+  ],
+  "answer": "explained",
+  "ja": "私たちは新しい規則が全員にはっきり説明されることを望んでいる。",
+  "why": "want O p.p.。規則は「説明される」側。",
+  "wrong": {
+   "explaining": "規則が（何かを）説明していることになる。",
+   "explain": "want O の後に原形は置けない。",
+   "explains": "O の後に定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-054",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 6,
+  "card": "BS-05",
+  "type": "空所補充",
+  "stem": "It was so windy that I couldn't make myself ( ) on the phone.",
+  "choices": [
+   "heard",
+   "hearing",
+   "hear",
+   "to hear"
+  ],
+  "answer": "heard",
+  "ja": "風がとても強かったので、電話で自分の声を届かせられなかった。",
+  "why": "make oneself heard で「自分の声を聞いてもらう」。",
+  "wrong": {
+   "hearing": "能動になり意味が通らない。",
+   "hear": "「自分自身が聞く」となる。",
+   "to hear": "make O の後に to V は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-055",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 6,
+  "card": "BS-06",
+  "type": "空所補充",
+  "stem": "The teacher made us ( ) the poem by heart.",
+  "choices": [
+   "learn",
+   "to learn",
+   "learned",
+   "learning"
+  ],
+  "answer": "learn",
+  "ja": "先生は私たちにその詩を暗記させた。",
+  "why": "make O 原形 で「O に～させる」。",
+  "wrong": {
+   "to learn": "能動の make O の後に to V は置けない。",
+   "learned": "私たちが「覚えられる」ことになる。",
+   "learning": "make O の後に ～ing は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-056",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 6,
+  "card": "BS-07",
+  "type": "空所補充",
+  "stem": "Have you ever heard it ( ) that cats have nine lives?",
+  "choices": [
+   "say",
+   "saying",
+   "to say",
+   "said"
+  ],
+  "answer": "said",
+  "ja": "猫には九つの命があると言われるのを聞いたことがありますか。",
+  "why": "hear it said that ～ で「～と言われるのを聞く」。it は言われる側。",
+  "wrong": {
+   "say": "it が言うことになる。",
+   "saying": "it が言っていることになる。",
+   "to say": "知覚動詞の後に to V は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-057",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 6,
+  "card": "BS-08",
+  "type": "空所補充",
+  "stem": "( ) up the phone, she dialed her friend's number.",
+  "choices": [
+   "Picked",
+   "Picking",
+   "Pick",
+   "To pick"
+  ],
+  "answer": "Picking",
+  "ja": "受話器を取って、彼女は友人の番号を押した。",
+  "why": "連続した動作を表す分詞構文。彼女が取るので ～ing。",
+  "wrong": {
+   "Picked": "彼女が「取られる」ことになる。",
+   "Pick": "命令文になり、文がつながらない。",
+   "To pick": "「受話器を取るために番号を押した」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-H-058",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 6,
+  "card": "BS-10",
+  "type": "空所補充",
+  "stem": "( ) in a hurry, the letter was full of mistakes.",
+  "choices": [
+   "Having been written",
+   "Having written",
+   "Writing",
+   "Being writing"
+  ],
+  "answer": "Having been written",
+  "ja": "急いで書かれたので、その手紙は間違いだらけだった。",
+  "why": "手紙は「書かれた」側で、主節より前の出来事なので Having been p.p.。",
+  "wrong": {
+   "Having written": "手紙が（何かを）書いたことになる。",
+   "Writing": "手紙が書いていることになる。",
+   "Being writing": "Being writing という形はない。"
+  }
+ },
+ {
+  "id": "BS-H-059",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 6,
+  "card": "BS-14",
+  "type": "空所補充",
+  "stem": "Don't drive in the fog with your headlights ( ).",
+  "choices": [
+   "turning off",
+   "turn off",
+   "to turn off",
+   "off"
+  ],
+  "answer": "off",
+  "ja": "霧の中でヘッドライトを消したまま運転してはいけない。",
+  "why": "with O＋副詞。ライトが「消えている」状態は off。",
+  "wrong": {
+   "turning off": "ライトが（何かの）スイッチを切っていることになる。",
+   "turn off": "with O の後に原形は置けない。",
+   "to turn off": "with O to V は「これから消す（予定の）ライト」となり、「消えたまま」の状態を表せない。"
+  }
+ },
+ {
+  "id": "BS-H-060",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 6,
+  "card": "BS-15",
+  "type": "空所補充",
+  "stem": "She was ( ) by the difficult question.",
+  "choices": [
+   "confusing",
+   "confuse",
+   "confusion",
+   "confused"
+  ],
+  "answer": "confused",
+  "ja": "彼女はその難しい質問にとまどった。",
+  "why": "彼女は「混乱させられた」側。by ～ が続くので過去分詞。",
+  "wrong": {
+   "confusing": "彼女が人を混乱させることになり、by ～ と合わない。",
+   "confuse": "be動詞の後に原形は置けない。",
+   "confusion": "名詞では「彼女＝混乱」となる。"
+  }
+ },
+ {
+  "id": "BS-H-061",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 7,
+  "card": "BS-02",
+  "type": "空所補充",
+  "stem": "Most of the people ( ) to the party were her coworkers.",
+  "choices": [
+   "inviting",
+   "invited",
+   "invite",
+   "invites"
+  ],
+  "answer": "invited",
+  "ja": "パーティーに招かれた人のほとんどは彼女の同僚だった。",
+  "why": "人々は「招かれた」側なので過去分詞。",
+  "wrong": {
+   "inviting": "人々が（だれかを）招くことになる。",
+   "invite": "原形は名詞を修飾できない。",
+   "invites": "文の動詞 were があり、定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-062",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 7,
+  "card": "BS-03",
+  "type": "空所補充",
+  "stem": "After the storm, the village lay ( ) in deep snow.",
+  "choices": [
+   "buried",
+   "burying",
+   "bury",
+   "to bury"
+  ],
+  "answer": "buried",
+  "ja": "嵐の後、村は深い雪に埋もれていた。",
+  "why": "村は「埋められた」状態なので過去分詞。lie ＋ 分詞で「～の状態にある」。",
+  "wrong": {
+   "burying": "村が（何かを）埋めていることになる。",
+   "bury": "lay の後に原形は置けない。",
+   "to bury": "「埋めるために横たわる」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-H-063",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 7,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "The teacher left no mistake ( ) in my essay.",
+  "choices": [
+   "uncorrected",
+   "uncorrecting",
+   "correct",
+   "corrects"
+  ],
+  "answer": "uncorrected",
+  "ja": "先生は私の作文の間違いを一つ残らず直した。",
+  "why": "leave no ～ un-p.p. で「～を…しないままにしない」→すべて…する。",
+  "wrong": {
+   "uncorrecting": "uncorrecting という語はない。",
+   "correct": "leave O の後に原形は置けない（correct を形容詞と見ても意味が通らない）。",
+   "corrects": "O の後に定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-064",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 7,
+  "card": "BS-05",
+  "type": "空所補充",
+  "stem": "Could you make ( ) understood in Chinese when you were in Beijing?",
+  "choices": [
+   "you",
+   "yourself",
+   "your",
+   "yours"
+  ],
+  "answer": "yourself",
+  "ja": "北京にいたとき、中国語で話が通じましたか。",
+  "why": "主語 you と同じ人物なので再帰代名詞 yourself。",
+  "wrong": {
+   "you": "主語と同じ人物を目的語にするときは再帰代名詞にする。",
+   "your": "所有格は目的語にならない。",
+   "yours": "所有代名詞では意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-H-065",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 7,
+  "card": "BS-06",
+  "type": "空所補充",
+  "stem": "Let's get these posters ( ) before the festival.",
+  "choices": [
+   "printed",
+   "print",
+   "printing",
+   "to print"
+  ],
+  "answer": "printed",
+  "ja": "祭りの前にこのポスターを印刷してもらおう。",
+  "why": "get O p.p.。ポスターは「印刷される」側。",
+  "wrong": {
+   "print": "get O の後に原形は置けない。",
+   "printing": "ポスターが印刷していることになる。",
+   "to print": "ポスターが印刷することになる。"
+  }
+ },
+ {
+  "id": "BS-H-066",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 7,
+  "card": "BS-07",
+  "type": "空所補充",
+  "stem": "Did you notice anyone ( ) the room?",
+  "choices": [
+   "left",
+   "to leave",
+   "leaving",
+   "leaves"
+  ],
+  "answer": "leaving",
+  "ja": "だれかが部屋を出ていくのに気づきましたか。",
+  "why": "notice O ～ing。だれかが出ていくので現在分詞。",
+  "wrong": {
+   "left": "だれかが「残された」ことになり、目的語 the room と合わない。",
+   "to leave": "能動の知覚動詞の後に to V は置けない。",
+   "leaves": "O の後に定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-067",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 7,
+  "card": "BS-08",
+  "type": "空所補充",
+  "stem": "( ) in front of the mirror, she practiced her speech.",
+  "choices": [
+   "Stood",
+   "Standing",
+   "Stand",
+   "Stands"
+  ],
+  "answer": "Standing",
+  "ja": "鏡の前に立って、彼女はスピーチの練習をした。",
+  "why": "付帯状況の分詞構文。彼女が立っているので ～ing。",
+  "wrong": {
+   "Stood": "主語のない過去形は置けない。",
+   "Stand": "命令文になり、文がつながらない。",
+   "Stands": "主語のない三単現の動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-068",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 7,
+  "card": "BS-11",
+  "type": "空所補充",
+  "stem": "( ) from him for a long time, I'm worried about him.",
+  "choices": [
+   "Having heard not",
+   "Not having heard",
+   "Not heard",
+   "Not to hear"
+  ],
+  "answer": "Not having heard",
+  "ja": "長い間彼から便りがないので、私は彼のことが心配だ。",
+  "why": "主節より前から続く状態の否定なので Not having p.p.（not は先頭）。",
+  "wrong": {
+   "Having heard not": "not は分詞の前に置く。",
+   "Not heard": "Not heard だと私が「聞かれない」という受動になる。",
+   "Not to hear": "不定詞では理由の意味にならない。"
+  }
+ },
+ {
+  "id": "BS-H-069",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 7,
+  "card": "BS-14",
+  "type": "空所補充",
+  "stem": "With his son ( ) in Paris, he often visits France.",
+  "choices": [
+   "lived",
+   "lives",
+   "live",
+   "living"
+  ],
+  "answer": "living",
+  "ja": "息子がパリに住んでいるので、彼はよくフランスを訪れる。",
+  "why": "with O ～ing。息子が「住んでいる」という能動。",
+  "wrong": {
+   "lived": "live は自動詞で、過去分詞では状態を表せない。",
+   "lives": "with O の後に定形動詞は置けない。",
+   "live": "with O の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-070",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 7,
+  "card": "BS-15",
+  "type": "空所補充",
+  "stem": "Watching the stars at night is ( ) to me.",
+  "choices": [
+   "fascinated",
+   "fascinate",
+   "fascinating",
+   "fascination"
+  ],
+  "answer": "fascinating",
+  "ja": "夜に星を眺めるのは私にとって魅力的だ。",
+  "why": "星を眺めることは人を魅了する側なので ～ing。",
+  "wrong": {
+   "fascinated": "星を眺めることが魅了されることになる。",
+   "fascinate": "be動詞の後に原形は置けない。",
+   "fascination": "名詞では to me とつながらず、意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-H-071",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 8,
+  "card": "BS-02",
+  "type": "空所補充",
+  "stem": "Most of the students ( ) the school come from nearby towns.",
+  "choices": [
+   "attending",
+   "attended",
+   "attend",
+   "attends"
+  ],
+  "answer": "attending",
+  "ja": "その学校に通う生徒のほとんどは近くの町から来ている。",
+  "why": "生徒が学校に「通う」という能動で、目的語があるので現在分詞。",
+  "wrong": {
+   "attended": "過去分詞では受動になり、目的語 the school をとれない。",
+   "attend": "文の動詞 come があり、原形は置けない。",
+   "attends": "定形動詞は名詞を後ろから修飾できない。"
+  }
+ },
+ {
+  "id": "BS-H-072",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 8,
+  "card": "BS-03",
+  "type": "空所補充",
+  "stem": "She stood ( ) at the bus stop, checking her watch again and again.",
+  "choices": [
+   "waiting",
+   "waited",
+   "waits",
+   "wait"
+  ],
+  "answer": "waiting",
+  "ja": "彼女は何度も時計を見ながら、バス停に立って待っていた。",
+  "why": "stand ～ing で「～しながら立っている」。",
+  "wrong": {
+   "waited": "wait は自動詞で、過去分詞を補語にしても「待っている」にならない。",
+   "waits": "stood の後に定形動詞は置けない。",
+   "wait": "stood の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-073",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 8,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "Please keep me ( ) of any changes to the schedule.",
+  "choices": [
+   "informing",
+   "inform",
+   "to inform",
+   "informed"
+  ],
+  "answer": "informed",
+  "ja": "予定に変更があればいつでも知らせてください。",
+  "why": "keep O p.p.。私は「知らされた」状態にしておかれる側。",
+  "wrong": {
+   "informing": "私が（だれかに）知らせることになる。",
+   "inform": "keep O の後に原形は置けない。",
+   "to inform": "keep O to V とは言わない。"
+  }
+ },
+ {
+  "id": "BS-H-074",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 8,
+  "card": "BS-05",
+  "type": "空所補充",
+  "stem": "He couldn't make himself ( ) to the guide, so he used gestures.",
+  "choices": [
+   "understanding",
+   "understand",
+   "understood",
+   "to understand"
+  ],
+  "answer": "understood",
+  "ja": "彼はガイドに話が通じなかったので、身ぶりを使った。",
+  "why": "make oneself understood to ～ で「～に自分の言うことを分かってもらう」。",
+  "wrong": {
+   "understanding": "能動になり意味が通らない。",
+   "understand": "「自分自身が理解する」となる。",
+   "to understand": "make O の後に to V は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-075",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 8,
+  "card": "BS-07",
+  "type": "空所補充",
+  "stem": "I heard a baby ( ) in the next room.",
+  "choices": [
+   "cried",
+   "crying",
+   "to cry",
+   "cries"
+  ],
+  "answer": "crying",
+  "ja": "隣の部屋で赤ちゃんが泣いているのが聞こえた。",
+  "why": "hear O ～ing。赤ちゃんが泣いているので現在分詞。",
+  "wrong": {
+   "cried": "赤ちゃんが「泣かされた」ことになり不自然。",
+   "to cry": "能動の知覚動詞の後に to V は置けない。",
+   "cries": "O の後に定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-076",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 8,
+  "card": "BS-08",
+  "type": "空所補充",
+  "stem": "( ) at the station, I called my mother.",
+  "choices": [
+   "Arrived",
+   "Arrive",
+   "To arrive",
+   "Arriving"
+  ],
+  "answer": "Arriving",
+  "ja": "駅に着くと、私は母に電話した。",
+  "why": "時を表す分詞構文。私が着くので ～ing。",
+  "wrong": {
+   "Arrived": "arrive は自動詞で、Arrived では分詞構文にならない（主語のない過去形になる）。",
+   "Arrive": "命令文になり、文がつながらない。",
+   "To arrive": "「着くために電話した」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-H-077",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 8,
+  "card": "BS-08",
+  "type": "空所補充",
+  "stem": "My brother, ( ) a bad cold, stayed in bed all day.",
+  "choices": [
+   "had",
+   "has",
+   "having",
+   "have"
+  ],
+  "answer": "having",
+  "ja": "弟はひどい風邪をひいていたので、一日中寝ていた。",
+  "why": "主語と動詞の間に挿入された分詞構文（理由）。",
+  "wrong": {
+   "had": "文の動詞 stayed があり、had は置けない。",
+   "has": "定形動詞は置けない。",
+   "have": "原形は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-078",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 8,
+  "card": "BS-11",
+  "type": "空所補充",
+  "stem": "( ) how to drive, she took a taxi to the airport.",
+  "choices": [
+   "Knowing not",
+   "Not know",
+   "Not known",
+   "Not knowing"
+  ],
+  "answer": "Not knowing",
+  "ja": "運転のしかたを知らなかったので、彼女は空港までタクシーに乗った。",
+  "why": "理由を表す分詞構文の否定。not を分詞の前に置く。",
+  "wrong": {
+   "Knowing not": "not は分詞の前に置く。",
+   "Not know": "原形では分詞構文にならない。",
+   "Not known": "彼女が「知られていない」という受動になる。"
+  }
+ },
+ {
+  "id": "BS-H-079",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 8,
+  "card": "BS-14",
+  "type": "空所補充",
+  "stem": "She stood at the door with her coat ( ).",
+  "choices": [
+   "wearing",
+   "wore",
+   "on",
+   "wear"
+  ],
+  "answer": "on",
+  "ja": "彼女はコートを着たまま戸口に立っていた。",
+  "why": "with O＋副詞。コートが「身についている」状態は on。",
+  "wrong": {
+   "wearing": "コートが（何かを）着ていることになる。",
+   "wore": "with O の後に過去形は置けない。",
+   "wear": "with O の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-080",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 8,
+  "card": "BS-17",
+  "type": "空所補充",
+  "stem": "Coming as he ( ) from a family of doctors, he is naturally interested in medicine.",
+  "choices": [
+   "is",
+   "does",
+   "did",
+   "has"
+  ],
+  "answer": "does",
+  "ja": "なにしろ医者の家系の出なので、彼は当然医学に興味がある。",
+  "why": "現在分詞の強調は as S do。主語 he・主節が現在なので does。",
+  "wrong": {
+   "is": "現在分詞 Coming を受けるのは do 系。",
+   "did": "主節が現在なので did は合わない。",
+   "has": "has は Coming を受けられない。"
+  }
+ },
+ {
+  "id": "BS-H-081",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 9,
+  "card": "BS-02",
+  "type": "空所補充",
+  "stem": "The students ( ) part in the contest will receive a certificate.",
+  "choices": [
+   "taking",
+   "taken",
+   "take",
+   "took"
+  ],
+  "answer": "taking",
+  "ja": "コンテストに参加する生徒は証明書を受け取る。",
+  "why": "生徒が「参加する」という能動。take part in ～ の現在分詞で後置修飾。",
+  "wrong": {
+   "taken": "生徒が「取られる」となり意味が通らない。",
+   "take": "文の動詞 will receive があり、原形は置けない。",
+   "took": "定形動詞は名詞を後ろから修飾できない。"
+  }
+ },
+ {
+  "id": "BS-H-082",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 9,
+  "card": "BS-03",
+  "type": "空所補充",
+  "stem": "The old man came ( ) along the path with a cane.",
+  "choices": [
+   "limped",
+   "limping",
+   "limps",
+   "limp"
+  ],
+  "answer": "limping",
+  "ja": "老人がつえをついて足を引きずりながら小道をやって来た。",
+  "why": "come ～ing で「～しながら来る」。",
+  "wrong": {
+   "limped": "came の後に過去形は置けない。",
+   "limps": "came の後に定形動詞は置けない。",
+   "limp": "came の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-083",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 9,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "I need my uniform ( ) by Friday.",
+  "choices": [
+   "washed",
+   "wash",
+   "washes",
+   "to wash"
+  ],
+  "answer": "washed",
+  "ja": "金曜日までに制服を洗ってもらう必要がある。",
+  "why": "need O p.p. で「O が～される必要がある」。制服は洗われる側。",
+  "wrong": {
+   "wash": "need O の後に原形は置けない。",
+   "washes": "O の後に定形動詞は置けない。",
+   "to wash": "need O to V では制服が洗うことになる。"
+  }
+ },
+ {
+  "id": "BS-H-084",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 9,
+  "card": "BS-05",
+  "type": "空所補充",
+  "stem": "In a big group, you have to speak up to ( ) yourself heard.",
+  "choices": [
+   "let",
+   "take",
+   "make",
+   "keep"
+  ],
+  "answer": "make",
+  "ja": "大人数の中では、声を届かせるために大きな声で話さなければならない。",
+  "why": "make oneself heard の定型。",
+  "wrong": {
+   "let": "let O の後には原形が来て、p.p. は置けない。",
+   "take": "take O p.p. という形はない。",
+   "keep": "keep oneself heard とは言わない。"
+  }
+ },
+ {
+  "id": "BS-H-085",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 9,
+  "card": "BS-07",
+  "type": "空所補充",
+  "stem": "Can you smell the bread ( ) in the oven?",
+  "choices": [
+   "to bake",
+   "baking",
+   "bakes",
+   "was baking"
+  ],
+  "answer": "baking",
+  "ja": "オーブンでパンが焼けているにおいがする？",
+  "why": "smell O ～ing。パンが焼けている（進行中）ので現在分詞。",
+  "wrong": {
+   "to bake": "知覚動詞の後に to V は置けない。",
+   "bakes": "O の後に定形動詞は置けない。",
+   "was baking": "O の後に定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-086",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 9,
+  "card": "BS-08",
+  "type": "空所補充",
+  "stem": "She opened the door quietly, ( ) not to wake the baby.",
+  "choices": [
+   "tried",
+   "tries",
+   "trying",
+   "try"
+  ],
+  "answer": "trying",
+  "ja": "彼女は赤ちゃんを起こさないようにしながら、そっとドアを開けた。",
+  "why": "付帯状況を表す分詞構文。彼女が「～しようとしている」能動。",
+  "wrong": {
+   "tried": "接続詞なしに2つ目の定形動詞は置けない。",
+   "tries": "接続詞なしに定形動詞は置けない。",
+   "try": "接続詞なしに原形は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-087",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 9,
+  "card": "BS-09",
+  "type": "空所補充",
+  "stem": "( ) to grow freely, the tree became huge.",
+  "choices": [
+   "Allowing",
+   "Allow",
+   "Allows",
+   "Allowed"
+  ],
+  "answer": "Allowed",
+  "ja": "自由に伸びるにまかされて、その木は巨大になった。",
+  "why": "木は「許される」側なので過去分詞（be allowed to V）。",
+  "wrong": {
+   "Allowing": "木が（何かを）許すことになる。",
+   "Allow": "命令文になり、文がつながらない。",
+   "Allows": "主語のない三単現の動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-H-088",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 9,
+  "card": "BS-11",
+  "type": "空所補充",
+  "stem": "( ) by anyone, he left the room quietly.",
+  "choices": [
+   "Seen not",
+   "Not seeing",
+   "Not seen",
+   "Not saw"
+  ],
+  "answer": "Not seen",
+  "ja": "だれにも見られずに、彼は静かに部屋を出た。",
+  "why": "彼は「見られる」側なので過去分詞、否定の not は前に置く。",
+  "wrong": {
+   "Seen not": "not は分詞の前に置く。",
+   "Not seeing": "彼が見る側になり、by anyone と合わない。",
+   "Not saw": "過去形は分詞構文にならない。"
+  }
+ },
+ {
+  "id": "BS-H-089",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 9,
+  "card": "BS-14",
+  "type": "空所補充",
+  "stem": "With the exam ( ) only a week away, I can't relax.",
+  "choices": [
+   "been",
+   "being",
+   "is",
+   "to be"
+  ],
+  "answer": "being",
+  "ja": "試験がたった1週間後に迫っているので、私はくつろげない。",
+  "why": "with O being ～ の形。試験が「～である」状態を表す。",
+  "wrong": {
+   "been": "過去分詞 been だけでは状態を表せない。",
+   "is": "with O の後に定形動詞は置けない。",
+   "to be": "with O to V は「これから～する（予定の）O」の意で、「1週間後に迫っている」という今の状態を表せない。"
+  }
+ },
+ {
+  "id": "BS-H-090",
+  "unit": "分詞",
+  "level": "標準",
+  "set": 9,
+  "card": "BS-17",
+  "type": "空所補充",
+  "stem": "Born as she ( ) into a family of musicians, she started playing the piano at three.",
+  "choices": [
+   "did",
+   "was",
+   "is",
+   "had"
+  ],
+  "answer": "was",
+  "ja": "なにしろ音楽家の一家に生まれたので、彼女は3歳でピアノを始めた。",
+  "why": "過去分詞の強調は as S be。主節が過去なので was。",
+  "wrong": {
+   "did": "過去分詞（受動）を受けるのは be動詞。",
+   "is": "主節が過去なので is は合わない。",
+   "had": "had では「産んだ」という能動になる。"
+  }
+ },
+ {
+  "id": "BS-O-001",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 1,
+  "card": "BS-01",
+  "type": "空所補充",
+  "stem": "My uncle is a ( ) teacher who now grows vegetables in the countryside.",
+  "choices": [
+   "retire",
+   "retired",
+   "retires",
+   "retirement"
+  ],
+  "answer": "retired",
+  "ja": "叔父は退職した教師で、今はいなかで野菜を育てている。",
+  "why": "「退職してしまった」という完了の意味なので、自動詞 retire の過去分詞。",
+  "wrong": {
+   "retire": "原形は名詞を修飾できない。",
+   "retires": "定形動詞は名詞を修飾できない。",
+   "retirement": "名詞を並べた a retirement teacher とは言わない。"
+  }
+ },
+ {
+  "id": "BS-O-002",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 1,
+  "card": "BS-02",
+  "type": "空所補充",
+  "stem": "The website offers a lot of information ( ) to climate change.",
+  "choices": [
+   "relates",
+   "related",
+   "relate",
+   "relation"
+  ],
+  "answer": "related",
+  "ja": "そのウェブサイトは気候変動に関連した情報を多く提供している。",
+  "why": "情報は「関連づけられた」側。related to ～ が後ろから修飾する。",
+  "wrong": {
+   "relates": "定形動詞は名詞を後ろから修飾できない。",
+   "relate": "原形は名詞を修飾できない。",
+   "relation": "名詞では information を修飾できない。"
+  }
+ },
+ {
+  "id": "BS-O-003",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 1,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "The professor wanted all the papers ( ) in by Friday.",
+  "choices": [
+   "handing",
+   "hand",
+   "handed",
+   "hands"
+  ],
+  "answer": "handed",
+  "ja": "教授はすべてのレポートを金曜日までに提出させたかった。",
+  "why": "want O p.p.。レポートは「提出される」側。hand in ～ の過去分詞。",
+  "wrong": {
+   "handing": "レポートが提出することになる。",
+   "hand": "want O の後に原形は置けない。",
+   "hands": "O の後に定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-O-004",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 1,
+  "card": "BS-05",
+  "type": "空所補充",
+  "stem": "It took years of practice before she could ( ) herself understood in Japanese.",
+  "choices": [
+   "let",
+   "take",
+   "make",
+   "keep"
+  ],
+  "answer": "make",
+  "ja": "何年も練習して、ようやく彼女は日本語で話が通じるようになった。",
+  "why": "make oneself understood の定型。",
+  "wrong": {
+   "let": "let O の後には原形が来る。",
+   "take": "take O p.p. という形はない。",
+   "keep": "keep oneself understood とは言わない。"
+  }
+ },
+ {
+  "id": "BS-O-005",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 1,
+  "card": "BS-06",
+  "type": "空所補充",
+  "stem": "What made you ( ) your mind about the trip?",
+  "choices": [
+   "to change",
+   "change",
+   "changed",
+   "changing"
+  ],
+  "answer": "change",
+  "ja": "どうして旅行について考えを変えたのですか。",
+  "why": "make O 原形。無生物主語の make。",
+  "wrong": {
+   "to change": "能動の make O の後に to V は置けない。",
+   "changed": "you が「変えられる」ことになる。",
+   "changing": "make O の後に ～ing は置けない。"
+  }
+ },
+ {
+  "id": "BS-O-006",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 1,
+  "card": "BS-08",
+  "type": "空所補充",
+  "stem": "The earthquake struck the city early in the morning, ( ) hundreds of people homeless.",
+  "choices": [
+   "left",
+   "leaves",
+   "leaving",
+   "to leave"
+  ],
+  "answer": "leaving",
+  "ja": "地震が早朝にその町を襲い、何百人もの人が家を失った。",
+  "why": "結果を表す分詞構文。地震が人々を家のない状態に「する」能動。",
+  "wrong": {
+   "left": "接続詞なしに2つ目の定形動詞は置けない（過去分詞と見ても目的語をとれない）。",
+   "leaves": "接続詞なしに定形動詞は置けない。",
+   "to leave": "「家を失わせるために襲った」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-O-007",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 1,
+  "card": "BS-11",
+  "type": "空所補充",
+  "stem": "( ) the email, I didn't know the meeting had been moved.",
+  "choices": [
+   "Having read not",
+   "Not having read",
+   "Not read",
+   "Reading not"
+  ],
+  "answer": "Not having read",
+  "ja": "メールを読んでいなかったので、会議が変更されたことを知らなかった。",
+  "why": "主節より前の出来事の否定なので Not having p.p.。",
+  "wrong": {
+   "Having read not": "not は分詞の前に置く。",
+   "Not read": "Not read では私が「読まれない」という受動になる。",
+   "Reading not": "not は分詞の前に置く。"
+  }
+ },
+ {
+  "id": "BS-O-008",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 1,
+  "card": "BS-13",
+  "type": "空所補充",
+  "stem": "Weather ( ), the festival will be held in the park tomorrow.",
+  "choices": [
+   "permitted",
+   "permitting",
+   "permits",
+   "permit"
+  ],
+  "answer": "permitting",
+  "ja": "天気がよければ、祭りは明日公園で行われる。",
+  "why": "weather permitting（天気が許せば）は慣用的な独立分詞構文。",
+  "wrong": {
+   "permitted": "天気が「許される」ことになる。",
+   "permits": "接続詞がないので定形動詞は置けない。",
+   "permit": "原形は置けない。"
+  }
+ },
+ {
+  "id": "BS-O-009",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 1,
+  "card": "BS-15",
+  "type": "空所補充",
+  "stem": "It is ( ) how quickly young children learn new languages.",
+  "choices": [
+   "amazing",
+   "amazed",
+   "amaze",
+   "amazement"
+  ],
+  "answer": "amazing",
+  "ja": "幼い子どもが新しい言語をどれほど早く覚えるかは驚くべきことだ。",
+  "why": "It は how 以下の事がらで、人を驚かせる側なので ～ing。",
+  "wrong": {
+   "amazed": "事がらが驚くことになる。",
+   "amaze": "be動詞の後に原形は置けない。",
+   "amazement": "名詞では「It（その事がら）＝驚き」となり、補語として意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-O-010",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 1,
+  "card": "BS-17",
+  "type": "空所補充",
+  "stem": "Surrounded as it ( ) by mountains, the village gets little sunlight in winter.",
+  "choices": [
+   "is",
+   "does",
+   "has",
+   "being"
+  ],
+  "answer": "is",
+  "ja": "なにしろ山に囲まれているので、その村は冬にほとんど日が当たらない。",
+  "why": "過去分詞の強調は as S be。主節が現在なので is。",
+  "wrong": {
+   "does": "過去分詞（受動）を受けるのは be動詞。",
+   "has": "has では「囲んだ」という能動の完了になる。",
+   "being": "as S の後には定形の動詞が必要。"
+  }
+ },
+ {
+  "id": "BS-O-011",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 2,
+  "card": "BS-01",
+  "type": "空所補充",
+  "stem": "Volunteers joined the police in the search for the ( ) child.",
+  "choices": [
+   "missed",
+   "miss",
+   "misses",
+   "missing"
+  ],
+  "answer": "missing",
+  "ja": "ボランティアが警察とともに行方不明の子どもの捜索に加わった。",
+  "why": "missing で「行方不明の」。子どもが「いなくなっている」状態を表す現在分詞。",
+  "wrong": {
+   "missed": "missed は「（機会などを）逃された」で、行方不明の意味にならない。",
+   "miss": "原形は名詞を修飾できない。",
+   "misses": "定形動詞は名詞を修飾できない。"
+  }
+ },
+ {
+  "id": "BS-O-012",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 2,
+  "card": "BS-02",
+  "type": "空所補充",
+  "stem": "The money ( ) by the charity will go to schools in Africa.",
+  "choices": [
+   "raising",
+   "rose",
+   "raised",
+   "risen"
+  ],
+  "answer": "raised",
+  "ja": "その慈善団体が集めたお金はアフリカの学校に送られる。",
+  "why": "お金は「集められた」側。raise（集める・上げる）の過去分詞。",
+  "wrong": {
+   "raising": "お金が（何かを）集めることになり、by ～ と合わない。",
+   "rose": "rose は自動詞 rise の過去形で、名詞を修飾できない。",
+   "risen": "risen は自動詞 rise の過去分詞で、「集められた」の意味にならない。"
+  }
+ },
+ {
+  "id": "BS-O-013",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 2,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "The student was caught ( ) a smartphone during the exam.",
+  "choices": [
+   "using",
+   "used",
+   "use",
+   "uses"
+  ],
+  "answer": "using",
+  "ja": "その生徒は試験中にスマートフォンを使っているところを見つかった。",
+  "why": "catch O ～ing の受動は be caught ～ing。生徒が使っている。",
+  "wrong": {
+   "used": "生徒が「使われた」ことになり、目的語 a smartphone と合わない。",
+   "use": "be caught の後に原形は置けない。",
+   "uses": "定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-O-014",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 2,
+  "card": "BS-06",
+  "type": "空所補充",
+  "stem": "I won't have my students ( ) in the hallway.",
+  "choices": [
+   "running",
+   "ran",
+   "to run",
+   "runs"
+  ],
+  "answer": "running",
+  "ja": "生徒に廊下を走らせておくわけにはいかない。",
+  "why": "won't have O ～ing で「O に～させておかない（容認しない）」。",
+  "wrong": {
+   "ran": "過去形は O の後に置けない。",
+   "to run": "have O の後に to V は置けない。",
+   "runs": "O の後に定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-O-015",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 2,
+  "card": "BS-06",
+  "type": "空所補充",
+  "stem": "At the clinic, she was made ( ) for two hours.",
+  "choices": [
+   "wait",
+   "waited",
+   "to wait",
+   "waiting"
+  ],
+  "answer": "to wait",
+  "ja": "診療所で彼女は2時間待たされた。",
+  "why": "make O 原形 の受動は be made to V。",
+  "wrong": {
+   "wait": "受動態では原形は to V になる。",
+   "waited": "be made の後に過去分詞は置けない。",
+   "waiting": "be made ～ing という形はない。"
+  }
+ },
+ {
+  "id": "BS-O-016",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 2,
+  "card": "BS-08",
+  "type": "空所補充",
+  "stem": "( ) a stranger to the city, he soon lost his way.",
+  "choices": [
+   "Being",
+   "Having",
+   "Been",
+   "Was"
+  ],
+  "answer": "Being",
+  "ja": "その町に不案内だったので、彼はすぐに道に迷った。",
+  "why": "理由を表す分詞構文。be a stranger to ～ の be が Being になる。",
+  "wrong": {
+   "Having": "「見知らぬ人を持って」となり意味が通らない。",
+   "Been": "過去分詞 been だけでは分詞構文にならない。",
+   "Was": "主語のない定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-O-017",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 2,
+  "card": "BS-11",
+  "type": "空所補充",
+  "stem": "( ) by his teammates, the captain decided to resign.",
+  "choices": [
+   "Having been not supported",
+   "Not having supported",
+   "Not having been supported",
+   "Not supporting"
+  ],
+  "answer": "Not having been supported",
+  "ja": "チームメイトに支持されていなかったので、キャプテンは辞任することにした。",
+  "why": "主節より前の受動の否定なので Not having been p.p.。not は先頭に置く。",
+  "wrong": {
+   "Having been not supported": "not は分詞構文の先頭に置く。",
+   "Not having supported": "キャプテンが「支持しなかった」という能動になる。",
+   "Not supporting": "キャプテンが「支持しない」という能動になる。"
+  }
+ },
+ {
+  "id": "BS-O-018",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 2,
+  "card": "BS-13",
+  "type": "空所補充",
+  "stem": "Such ( ) the case, the event will be postponed until next month.",
+  "choices": [
+   "is",
+   "was",
+   "being",
+   "been"
+  ],
+  "answer": "being",
+  "ja": "そういうわけで、行事は来月に延期される。",
+  "why": "Such being the case（そういうわけで）は慣用的な独立分詞構文。",
+  "wrong": {
+   "is": "接続詞がないので定形動詞は置けない。",
+   "was": "接続詞がないので定形動詞は置けない。",
+   "been": "過去分詞だけでは分詞構文にならない。"
+  }
+ },
+ {
+  "id": "BS-O-019",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 2,
+  "card": "BS-15",
+  "type": "空所補充",
+  "stem": "To everyone's surprise, the final match was rather ( ).",
+  "choices": [
+   "disappointed",
+   "disappoint",
+   "disappointment",
+   "disappointing"
+  ],
+  "answer": "disappointing",
+  "ja": "みんなが驚いたことに、決勝戦はかなり期待外れだった。",
+  "why": "試合は人をがっかりさせる側なので ～ing。",
+  "wrong": {
+   "disappointed": "試合ががっかりすることになる。",
+   "disappoint": "be動詞の後に原形は置けない。",
+   "disappointment": "名詞なら a disappointment が必要で、rather の後に冠詞なしでは置けない。"
+  }
+ },
+ {
+  "id": "BS-O-020",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 2,
+  "card": "BS-17",
+  "type": "空所補充",
+  "stem": "Knowing as we ( ) how harmful plastic is to the ocean, we should use less of it.",
+  "choices": [
+   "are",
+   "have",
+   "did",
+   "do"
+  ],
+  "answer": "do",
+  "ja": "なにしろプラスチックが海にどれほど有害かを知っているのだから、私たちはその使用を減らすべきだ。",
+  "why": "現在分詞の強調は as S do。主節が現在なので do。",
+  "wrong": {
+   "are": "現在分詞 Knowing を受けるのは do 系。",
+   "have": "have は Knowing を受けられない。",
+   "did": "主節が現在なので did は合わない。"
+  }
+ },
+ {
+  "id": "BS-O-021",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 3,
+  "card": "BS-02",
+  "type": "空所補充",
+  "stem": "Patients ( ) from the flu should stay at home.",
+  "choices": [
+   "suffered",
+   "suffer",
+   "suffers",
+   "suffering"
+  ],
+  "answer": "suffering",
+  "ja": "インフルエンザにかかっている患者は家にいるべきだ。",
+  "why": "患者が「苦しんでいる」という能動なので現在分詞。suffer from ～。",
+  "wrong": {
+   "suffered": "suffer from は能動の自動詞的用法で、過去分詞では意味が通らない。",
+   "suffer": "文の動詞 should stay があり、原形は置けない。",
+   "suffers": "定形動詞は名詞を後ろから修飾できない。"
+  }
+ },
+ {
+  "id": "BS-O-022",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 3,
+  "card": "BS-02",
+  "type": "空所補充",
+  "stem": "This is a novel ( ) the lives of ordinary people during the war.",
+  "choices": [
+   "described",
+   "describes",
+   "describe",
+   "describing"
+  ],
+  "answer": "describing",
+  "ja": "これは戦時中の普通の人々の暮らしを描いた小説だ。",
+  "why": "小説が暮らしを「描く」という能動で、目的語をとるので現在分詞。",
+  "wrong": {
+   "described": "過去分詞では目的語 the lives をとれない。",
+   "describes": "文の動詞 is があり、定形動詞は置けない。",
+   "describe": "原形は名詞を修飾できない。"
+  }
+ },
+ {
+  "id": "BS-O-023",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 3,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "Keep your seat belt ( ) until the plane comes to a complete stop.",
+  "choices": [
+   "fastening",
+   "fastened",
+   "fasten",
+   "to fasten"
+  ],
+  "answer": "fastened",
+  "ja": "飛行機が完全に止まるまでシートベルトを締めたままにしてください。",
+  "why": "keep O p.p.。ベルトは「締められた」状態。",
+  "wrong": {
+   "fastening": "ベルトが（何かを）締めていることになる。",
+   "fasten": "keep O の後に原形は置けない。",
+   "to fasten": "keep O to V とは言わない。"
+  }
+ },
+ {
+  "id": "BS-O-024",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 3,
+  "card": "BS-06",
+  "type": "空所補充",
+  "stem": "The heavy snow caused the train ( ) for hours.",
+  "choices": [
+   "be delayed",
+   "delayed",
+   "to be delayed",
+   "being delayed"
+  ],
+  "answer": "to be delayed",
+  "ja": "大雪のため列車は何時間も遅れた。",
+  "why": "cause O to V。列車は「遅らされる」側なので to be p.p.。",
+  "wrong": {
+   "be delayed": "cause O の後に原形は置けない。",
+   "delayed": "cause O p.p. という形はない。",
+   "being delayed": "cause O ～ing という形はない。"
+  }
+ },
+ {
+  "id": "BS-O-025",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 3,
+  "card": "BS-06",
+  "type": "空所補充",
+  "stem": "I had my teeth ( ) at the dentist's.",
+  "choices": [
+   "cleaned",
+   "clean",
+   "cleaning",
+   "to clean"
+  ],
+  "answer": "cleaned",
+  "ja": "歯医者で歯をきれいにしてもらった。",
+  "why": "have O p.p.。歯は「きれいにされる」側。",
+  "wrong": {
+   "clean": "have O 原形 では歯がきれいにすることになる（clean を形容詞と見ても「きれいな歯を持った」となり不自然）。",
+   "cleaning": "歯がきれいにしていることになる。",
+   "to clean": "have O の後に to V は置けない。"
+  }
+ },
+ {
+  "id": "BS-O-026",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 3,
+  "card": "BS-09",
+  "type": "空所補充",
+  "stem": "( ) in 2020, the stadium can hold 50,000 people.",
+  "choices": [
+   "Completed",
+   "Completing",
+   "Complete",
+   "Completes"
+  ],
+  "answer": "Completed",
+  "ja": "2020年に完成したそのスタジアムは5万人を収容できる。",
+  "why": "スタジアムは「完成させられた」側なので過去分詞。",
+  "wrong": {
+   "Completing": "スタジアムが（何かを）完成させることになる。",
+   "Complete": "命令文になり、文がつながらない。",
+   "Completes": "主語のない三単現の動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-O-027",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 3,
+  "card": "BS-11",
+  "type": "空所補充",
+  "stem": "( ) used to such cold weather, many of the travelers caught colds.",
+  "choices": [
+   "Being not",
+   "Not been",
+   "No being",
+   "Not being"
+  ],
+  "answer": "Not being",
+  "ja": "そのような寒さに慣れていなかったので、旅行者の多くが風邪をひいた。",
+  "why": "be used to ～ の分詞構文の否定は Not being。",
+  "wrong": {
+   "Being not": "not は分詞の前に置く。",
+   "Not been": "過去分詞 been だけでは分詞構文にならない。",
+   "No being": "no は分詞の前に置かない。"
+  }
+ },
+ {
+  "id": "BS-O-028",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 3,
+  "card": "BS-13",
+  "type": "空所補充",
+  "stem": "( ) that you have a fever, you should stay home today.",
+  "choices": [
+   "Giving",
+   "Give",
+   "Gave",
+   "Given"
+  ],
+  "answer": "Given",
+  "ja": "熱があることを考えると、今日は家にいたほうがいい。",
+  "why": "Given that ～ で「～を考慮すると」。分詞由来の接続詞。",
+  "wrong": {
+   "Giving": "Giving that という形はない。",
+   "Give": "命令文になり、文がつながらない。",
+   "Gave": "主語のない過去形は置けない。"
+  }
+ },
+ {
+  "id": "BS-O-029",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 3,
+  "card": "BS-15",
+  "type": "空所補充",
+  "stem": "The film had such a ( ) ending that many in the audience were in tears.",
+  "choices": [
+   "moving",
+   "moved",
+   "move",
+   "moves"
+  ],
+  "answer": "moving",
+  "ja": "その映画はとても感動的な結末だったので、観客の多くが涙を流した。",
+  "why": "結末は人を感動させる側なので ～ing。",
+  "wrong": {
+   "moved": "結末が感動することになる。",
+   "move": "原形は名詞を修飾できない。",
+   "moves": "定形動詞は名詞を修飾できない。"
+  }
+ },
+ {
+  "id": "BS-O-030",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 3,
+  "card": "BS-18",
+  "type": "空所補充",
+  "stem": "Walking along the beach, ( ).",
+  "choices": [
+   "I found a beautiful shell",
+   "a beautiful shell was found",
+   "a beautiful shell caught my eye",
+   "the shell was beautiful"
+  ],
+  "answer": "I found a beautiful shell",
+  "ja": "浜辺を歩いていると、私はきれいな貝殻を見つけた。",
+  "why": "分詞構文の意味上の主語は主節の主語。歩いているのは「私」なので I が主語の文を選ぶ。",
+  "wrong": {
+   "a beautiful shell was found": "主語が貝殻になり、貝殻が浜辺を歩いたことになる。",
+   "a beautiful shell caught my eye": "主語が貝殻になり、貝殻が歩いたことになる。",
+   "the shell was beautiful": "主語が貝殻になり、貝殻が歩いたことになる。"
+  }
+ },
+ {
+  "id": "BS-O-031",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 4,
+  "card": "BS-02",
+  "type": "空所補充",
+  "stem": "Applications ( ) after the deadline will not be accepted.",
+  "choices": [
+   "receiving",
+   "received",
+   "receive",
+   "to receive"
+  ],
+  "answer": "received",
+  "ja": "締め切り後に届いた申込書は受け付けられない。",
+  "why": "申込書は「受け取られる」側なので過去分詞。",
+  "wrong": {
+   "receiving": "申込書が受け取ることになる。",
+   "receive": "文の動詞 will not be accepted があり、原形は置けない。",
+   "to receive": "「受け取るべき申込書」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-O-032",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 4,
+  "card": "BS-02",
+  "type": "空所補充",
+  "stem": "The tower, ( ) over a century ago, still attracts many visitors.",
+  "choices": [
+   "building",
+   "built",
+   "was built",
+   "builds"
+  ],
+  "answer": "built",
+  "ja": "その塔は1世紀以上前に建てられたが、今も多くの観光客を引きつけている。",
+  "why": "塔は「建てられた」側。挿入された過去分詞句が主語を修飾する。",
+  "wrong": {
+   "building": "塔が建てることになる。",
+   "was built": "文の動詞 attracts があり、接続詞なしに定形動詞は置けない。",
+   "builds": "定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-O-033",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 4,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "When I got back to the hotel, I found my room ( ) upside down.",
+  "choices": [
+   "turning",
+   "turn",
+   "to turn",
+   "turned"
+  ],
+  "answer": "turned",
+  "ja": "ホテルに戻ると、部屋がめちゃくちゃに荒らされていた。",
+  "why": "find O p.p.。部屋は「ひっくり返された」側なので過去分詞。",
+  "wrong": {
+   "turning": "部屋が（何かを）ひっくり返していることになる。",
+   "turn": "find O の後に原形は置けない。",
+   "to turn": "find O to V では意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-O-034",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 4,
+  "card": "BS-06",
+  "type": "空所補充",
+  "stem": "I finally got my roommate ( ) the music down.",
+  "choices": [
+   "turn",
+   "to turn",
+   "turned",
+   "turning"
+  ],
+  "answer": "to turn",
+  "ja": "やっとルームメイトに音楽の音量を下げさせた。",
+  "why": "get O to V で「O に～させる」。",
+  "wrong": {
+   "turn": "get O の後に原形は置けない。",
+   "turned": "ルームメイトが「下げられる」ことになる。",
+   "turning": "get O ～ing は「O を動き出させる」で、意味が合わない。"
+  }
+ },
+ {
+  "id": "BS-O-035",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 4,
+  "card": "BS-06",
+  "type": "空所補充",
+  "stem": "The heavy rain did not allow us ( ) the game.",
+  "choices": [
+   "to finish",
+   "finish",
+   "finished",
+   "finishing"
+  ],
+  "answer": "to finish",
+  "ja": "大雨のために私たちは試合を最後まで行えなかった。",
+  "why": "allow O to V で「O が～するのを許す」。",
+  "wrong": {
+   "finish": "allow O の後に原形は置けない。",
+   "finished": "私たちが「終えられる」ことになる。",
+   "finishing": "allow O ～ing という形はない。"
+  }
+ },
+ {
+  "id": "BS-O-036",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 4,
+  "card": "BS-09",
+  "type": "空所補充",
+  "stem": "( ) in terms of cost, the new system is far better than the old one.",
+  "choices": [
+   "Considering",
+   "Considered",
+   "Consider",
+   "To consider"
+  ],
+  "answer": "Considered",
+  "ja": "費用の点から考えると、新しいシステムは古いものよりはるかによい。",
+  "why": "システムは「考えられる」側なので過去分詞。",
+  "wrong": {
+   "Considering": "considering は「～を考えると」と目的語をとる語で、in terms of ～ が直後に来る形にはならない。",
+   "Consider": "命令文になり、文がつながらない。",
+   "To consider": "「考えるために」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-O-037",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 4,
+  "card": "BS-11",
+  "type": "空所補充",
+  "stem": "( ) satisfied with the result, the scientist repeated the experiment.",
+  "choices": [
+   "No",
+   "Nor",
+   "None",
+   "Not"
+  ],
+  "answer": "Not",
+  "ja": "結果に満足しなかったので、その科学者は実験をくり返した。",
+  "why": "受動の分詞構文 (Being) satisfied の否定は Not satisfied。",
+  "wrong": {
+   "No": "no は名詞を否定し、分詞の前には置かない。",
+   "Nor": "nor は前に否定があるときに使う接続詞。",
+   "None": "none は代名詞で分詞を否定できない。"
+  }
+ },
+ {
+  "id": "BS-O-038",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 4,
+  "card": "BS-13",
+  "type": "空所補充",
+  "stem": "You can borrow my car ( ) you bring it back by six.",
+  "choices": [
+   "provides",
+   "providing",
+   "to provide",
+   "provide"
+  ],
+  "answer": "providing",
+  "ja": "6時までに返してくれるなら、車を貸してあげよう。",
+  "why": "providing (that) ～ で「～という条件で」。分詞由来の接続詞。",
+  "wrong": {
+   "provides": "定形動詞は接続詞のはたらきをしない。",
+   "to provide": "不定詞は節をつなげない。",
+   "provide": "原形は接続詞のはたらきをしない。"
+  }
+ },
+ {
+  "id": "BS-O-039",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 4,
+  "card": "BS-15",
+  "type": "空所補充",
+  "stem": "The children were ( ) by the magician's tricks.",
+  "choices": [
+   "amazing",
+   "amazed",
+   "amaze",
+   "amazement"
+  ],
+  "answer": "amazed",
+  "ja": "子どもたちは手品師の技に驚嘆した。",
+  "why": "子どもは「驚かされた」側。by ～ が続くので過去分詞。",
+  "wrong": {
+   "amazing": "子どもが人を驚かせることになり、by ～ と合わない。",
+   "amaze": "be動詞の後に原形は置けない。",
+   "amazement": "名詞では「子ども＝驚き」となる。"
+  }
+ },
+ {
+  "id": "BS-O-040",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 4,
+  "card": "BS-19",
+  "type": "空所補充",
+  "stem": "Students may not leave the room unless ( ) to do so.",
+  "choices": [
+   "telling",
+   "tell",
+   "tells",
+   "told"
+  ],
+  "answer": "told",
+  "ja": "生徒は指示されないかぎり部屋を出てはいけない。",
+  "why": "unless (they are) told to ～。生徒は「言われる」側なので過去分詞。",
+  "wrong": {
+   "telling": "生徒が言う側になり、意味が通らない。",
+   "tell": "接続詞の後に主語なしで原形は置けない。",
+   "tells": "接続詞の後に主語なしで定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-O-041",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 5,
+  "card": "BS-02",
+  "type": "空所補充",
+  "stem": "The man ( ) the window yesterday has already apologized to us.",
+  "choices": [
+   "breaking",
+   "who broke",
+   "broken",
+   "broke"
+  ],
+  "answer": "who broke",
+  "ja": "昨日窓を割った男性はもう私たちに謝った。",
+  "why": "yesterday の1回きりの過去の動作なので、関係詞節で表す。",
+  "wrong": {
+   "breaking": "現在分詞の後置修飾は「（今）～している」が基本で、昨日の1回の動作は表しにくい。",
+   "broken": "男性が「壊された」ことになる。",
+   "broke": "文の動詞 has apologized があり、定形動詞を続けられない。"
+  }
+ },
+ {
+  "id": "BS-O-042",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 5,
+  "card": "BS-03",
+  "type": "空所補充",
+  "stem": "Despite the scandal, the minister's popularity remained largely ( ).",
+  "choices": [
+   "affect",
+   "unaffected",
+   "affecting",
+   "to affect"
+  ],
+  "answer": "unaffected",
+  "ja": "不祥事にもかかわらず、その大臣の人気はほとんど影響を受けなかった。",
+  "why": "人気は「影響を受けていない」状態なので un- のついた過去分詞。",
+  "wrong": {
+   "affect": "remain の後に原形は置けない。",
+   "affecting": "「人気が（何かに）影響を与えている」になる。",
+   "to affect": "remain to V は「まだ～されていない」の意で to be affected が必要。"
+  }
+ },
+ {
+  "id": "BS-O-043",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 5,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "We need the old water pipes ( ) before winter.",
+  "choices": [
+   "replace",
+   "replaces",
+   "replaced",
+   "to replace"
+  ],
+  "answer": "replaced",
+  "ja": "冬になる前に古い水道管を取り替えてもらう必要がある。",
+  "why": "need O p.p.。水道管は「取り替えられる」側。",
+  "wrong": {
+   "replace": "need O の後に原形は置けない。",
+   "replaces": "O の後に定形動詞は置けない。",
+   "to replace": "need O to V では水道管が取り替えることになる。"
+  }
+ },
+ {
+  "id": "BS-O-044",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 5,
+  "card": "BS-06",
+  "type": "空所補充",
+  "stem": "The teacher had us ( ) an essay on the environment.",
+  "choices": [
+   "to write",
+   "written",
+   "wrote",
+   "write"
+  ],
+  "answer": "write",
+  "ja": "先生は私たちに環境についての作文を書かせた。",
+  "why": "have O 原形 で「O に～させる」。",
+  "wrong": {
+   "to write": "have O の後に to V は置けない。",
+   "written": "私たちが「書かれる」ことになる。",
+   "wrote": "過去形は O の後に置けない。"
+  }
+ },
+ {
+  "id": "BS-O-045",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 5,
+  "card": "BS-06",
+  "type": "空所補充",
+  "stem": "Don't let yourself ( ) by such clever advertisements.",
+  "choices": [
+   "fooled",
+   "be fooled",
+   "to be fooled",
+   "fooling"
+  ],
+  "answer": "be fooled",
+  "ja": "そんな巧みな広告にだまされてはいけない。",
+  "why": "let O 原形。O が「だまされる」側なので be p.p.。",
+  "wrong": {
+   "fooled": "let O p.p. という形はない。",
+   "to be fooled": "let O の後に to V は置けない。",
+   "fooling": "自分が（人を）だますことになり、by ～ と合わない。"
+  }
+ },
+ {
+  "id": "BS-O-046",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 5,
+  "card": "BS-09",
+  "type": "空所補充",
+  "stem": "( ) with a serious problem, the manager called an emergency meeting.",
+  "choices": [
+   "Faced",
+   "Facing",
+   "Face",
+   "Faces"
+  ],
+  "answer": "Faced",
+  "ja": "深刻な問題に直面して、部長は緊急会議を招集した。",
+  "why": "be faced with ～（～に直面する）の分詞構文。",
+  "wrong": {
+   "Facing": "facing なら直後に目的語 a serious problem が必要で、with は不要。",
+   "Face": "命令文になり、文がつながらない。",
+   "Faces": "主語のない三単現の動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-O-047",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 5,
+  "card": "BS-12",
+  "type": "空所補充",
+  "stem": "( ) no objection, the plan was approved.",
+  "choices": [
+   "There was",
+   "Being",
+   "It being",
+   "There being"
+  ],
+  "answer": "There being",
+  "ja": "反対がなかったので、その計画は承認された。",
+  "why": "There is ～ の分詞構文は There being ～。",
+  "wrong": {
+   "There was": "接続詞がないので There was ～ をコンマで主節につなげない。",
+   "Being": "意味上の主語が the plan になってしまう。",
+   "It being": "「～がある」は There being で表す。"
+  }
+ },
+ {
+  "id": "BS-O-048",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 5,
+  "card": "BS-13",
+  "type": "空所補充",
+  "stem": "The plan has a few weak points, but all things ( ), it is the best one we have.",
+  "choices": [
+   "considering",
+   "consider",
+   "considered",
+   "to consider"
+  ],
+  "answer": "considered",
+  "ja": "その計画には弱点もいくつかあるが、すべてを考え合わせると、私たちが持つ中で最善の案だ。",
+  "why": "all things considered（すべてを考慮すると）は慣用的な独立分詞構文。物事は「考慮される」側。",
+  "wrong": {
+   "considering": "物事が考慮することになる。",
+   "consider": "原形は置けない。",
+   "to consider": "不定詞では慣用表現にならない。"
+  }
+ },
+ {
+  "id": "BS-O-049",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 5,
+  "card": "BS-15",
+  "type": "空所補充",
+  "stem": "The instructions were so ( ) that nobody knew what to do.",
+  "choices": [
+   "confused",
+   "confuse",
+   "confusing",
+   "confusion"
+  ],
+  "answer": "confusing",
+  "ja": "説明書がとてもわかりにくかったので、だれもどうしたらよいかわからなかった。",
+  "why": "説明書は人を混乱させる側なので ～ing。",
+  "wrong": {
+   "confused": "説明書が混乱していることになる。",
+   "confuse": "so の後に原形は置けない。",
+   "confusion": "名詞は so で修飾できない。"
+  }
+ },
+ {
+  "id": "BS-O-050",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 5,
+  "card": "BS-19",
+  "type": "空所補充",
+  "stem": "Once ( ), the decision cannot be changed.",
+  "choices": [
+   "making",
+   "make",
+   "made",
+   "makes"
+  ],
+  "answer": "made",
+  "ja": "いったん下されると、その決定は変えられない。",
+  "why": "Once (it is) made。決定は「下される」側なので過去分詞。",
+  "wrong": {
+   "making": "決定が（何かを）作ることになる。",
+   "make": "接続詞の後に主語なしで原形は置けない。",
+   "makes": "接続詞の後に主語なしで定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-O-051",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 6,
+  "card": "BS-02",
+  "type": "空所補充",
+  "stem": "Please fill out the form ( ) to this email and send it back.",
+  "choices": [
+   "attaching",
+   "attached",
+   "attaches",
+   "attach"
+  ],
+  "answer": "attached",
+  "ja": "このメールに添付した用紙に記入して返送してください。",
+  "why": "用紙は「添付された」側なので過去分詞。",
+  "wrong": {
+   "attaching": "用紙が（何かを）添付することになる。",
+   "attaches": "定形動詞は名詞を後ろから修飾できない。",
+   "attach": "原形は名詞を修飾できない。"
+  }
+ },
+ {
+  "id": "BS-O-052",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 6,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "The thieves searched the house and left no drawer ( ).",
+  "choices": [
+   "opening",
+   "unopened",
+   "to open",
+   "opens"
+  ],
+  "answer": "unopened",
+  "ja": "泥棒たちは家中を物色し、引き出しを一つ残らず開けた。",
+  "why": "leave no ～ un-p.p. で「～を…しないままにしない」→すべて…する。",
+  "wrong": {
+   "opening": "「引き出しが（何かを）開けている」になる。",
+   "to open": "leave no drawer to open では「開けるべき引き出しを残さない」となり、意味が違う。",
+   "opens": "O の後に定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-O-053",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 6,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "The comedian kept the audience ( ) for over two hours.",
+  "choices": [
+   "entertained",
+   "entertaining",
+   "entertain",
+   "entertainment"
+  ],
+  "answer": "entertained",
+  "ja": "そのコメディアンは2時間以上も観客を楽しませ続けた。",
+  "why": "keep O p.p.。観客は「楽しませられる」側。",
+  "wrong": {
+   "entertaining": "観客が（だれかを）楽しませることになる。",
+   "entertain": "keep O の後に原形は置けない。",
+   "entertainment": "名詞では「観客＝娯楽」となる。"
+  }
+ },
+ {
+  "id": "BS-O-054",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 6,
+  "card": "BS-06",
+  "type": "空所補充",
+  "stem": "She had her bag ( ) on the crowded train.",
+  "choices": [
+   "steal",
+   "stealing",
+   "to steal",
+   "stolen"
+  ],
+  "answer": "stolen",
+  "ja": "彼女は混んだ電車でバッグを盗まれた。",
+  "why": "バッグは「盗まれる」側なので have O 過去分詞（被害「Oを〜される」）。",
+  "wrong": {
+   "steal": "have O 原形は「Oに〜させる」。バッグが盗む側になり意味が通らない。",
+   "stealing": "have O ～ing は「Oに〜させておく」。バッグは盗む動作をしない。",
+   "to steal": "have O の後に to 不定詞は来ない。"
+  }
+ },
+ {
+  "id": "BS-O-055",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 6,
+  "card": "BS-06",
+  "type": "空所補充",
+  "stem": "The director had the actors ( ) the scene once more.",
+  "choices": [
+   "to repeat",
+   "repeated",
+   "repeat",
+   "repeats"
+  ],
+  "answer": "repeat",
+  "ja": "監督は俳優たちにその場面をもう一度演じさせた。",
+  "why": "have O 原形 で「O に～させる」。",
+  "wrong": {
+   "to repeat": "have O の後に to V は置けない。",
+   "repeated": "俳優が「くり返される」ことになる。",
+   "repeats": "O の後に定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-O-056",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 6,
+  "card": "BS-09",
+  "type": "空所補充",
+  "stem": "( ) during the war, the castle was rebuilt in 1960.",
+  "choices": [
+   "Destroyed",
+   "Destroying",
+   "Destroy",
+   "Having destroyed"
+  ],
+  "answer": "Destroyed",
+  "ja": "戦争中に破壊されたので、その城は1960年に再建された。",
+  "why": "城は「破壊された」側なので過去分詞。",
+  "wrong": {
+   "Destroying": "城が（何かを）破壊することになる。",
+   "Destroy": "命令文になり、文がつながらない。",
+   "Having destroyed": "城が（何かを）破壊したことになる。"
+  }
+ },
+ {
+  "id": "BS-O-057",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 6,
+  "card": "BS-12",
+  "type": "空所補充",
+  "stem": "( ) snowed all night, the trains were not running in the morning.",
+  "choices": [
+   "Having",
+   "It had",
+   "Being",
+   "It having"
+  ],
+  "answer": "It having",
+  "ja": "一晩中雪が降ったので、朝は電車が動いていなかった。",
+  "why": "天候の It は主節の主語と違うので残し、主節より前なので It having p.p.。",
+  "wrong": {
+   "Having": "主語を落とすと電車が雪を降らせたことになる。",
+   "It had": "接続詞がないので定形動詞は置けない。",
+   "Being": "Being snowed という形にならない。"
+  }
+ },
+ {
+  "id": "BS-O-058",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 6,
+  "card": "BS-14",
+  "type": "空所補充",
+  "stem": "She answered the door with a towel ( ) around her head.",
+  "choices": [
+   "wrapped",
+   "wrapping",
+   "wrap",
+   "to wrap"
+  ],
+  "answer": "wrapped",
+  "ja": "彼女は頭にタオルを巻いたまま玄関に出た。",
+  "why": "タオルは「巻かれた」状態なので過去分詞。",
+  "wrong": {
+   "wrapping": "タオルが（何かを）包んでいることになる。",
+   "wrap": "with O の後に原形は置けない。",
+   "to wrap": "with O to V は「これから巻く（予定の）タオル」となり、「巻いたまま」の状態を表せない。"
+  }
+ },
+ {
+  "id": "BS-O-059",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 6,
+  "card": "BS-15",
+  "type": "空所補充",
+  "stem": "The rapid rise in sea levels is ( ) to scientists.",
+  "choices": [
+   "alarmed",
+   "alarm",
+   "alarms",
+   "alarming"
+  ],
+  "answer": "alarming",
+  "ja": "海面の急上昇は科学者たちにとって憂慮すべきことだ。",
+  "why": "海面上昇は人を不安にさせる側なので ～ing。",
+  "wrong": {
+   "alarmed": "海面上昇が不安を感じることになる。",
+   "alarm": "名詞なら an alarm が必要で、意味も通らない。",
+   "alarms": "be動詞の後に定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-O-060",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 6,
+  "card": "BS-19",
+  "type": "空所補充",
+  "stem": "Though ( ) by many residents, the new road was built as planned.",
+  "choices": [
+   "opposed",
+   "opposing",
+   "oppose",
+   "opposes"
+  ],
+  "answer": "opposed",
+  "ja": "多くの住民に反対されたが、新しい道路は計画どおり建設された。",
+  "why": "Though (it was) opposed。道路は「反対される」側。by ～ が続くので過去分詞。",
+  "wrong": {
+   "opposing": "道路が反対することになり、by ～ と合わない。",
+   "oppose": "接続詞の後に主語なしで原形は置けない。",
+   "opposes": "接続詞の後に主語なしで定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-O-061",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 7,
+  "card": "BS-02",
+  "type": "空所補充",
+  "stem": "There are still several tasks ( ) to be done before we leave.",
+  "choices": [
+   "remained",
+   "remain",
+   "remaining",
+   "remains"
+  ],
+  "answer": "remaining",
+  "ja": "出発前にまだやるべき仕事がいくつか残っている。",
+  "why": "仕事が「残っている」という能動なので現在分詞。remain は自動詞。",
+  "wrong": {
+   "remained": "remain は自動詞で、過去分詞を後置しても受動の意味にならない。",
+   "remain": "原形は名詞を修飾できない。",
+   "remains": "There are の文で定形動詞を続けられない。"
+  }
+ },
+ {
+  "id": "BS-O-062",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 7,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "The sudden news left everyone ( ).",
+  "choices": [
+   "stunning",
+   "stun",
+   "stunned",
+   "to stun"
+  ],
+  "answer": "stunned",
+  "ja": "突然の知らせにだれもがぼう然とした。",
+  "why": "leave O p.p. で「O を～された状態にする」。人は「ぼう然とさせられた」側なので過去分詞。",
+  "wrong": {
+   "stunning": "人が（だれかを）ぼう然とさせることになる。",
+   "stun": "leave O の後に原形は置けない。",
+   "to stun": "leave O to V は「O に～をまかせる」で意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-O-063",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 7,
+  "card": "BS-05",
+  "type": "空所補充",
+  "stem": "Although she knew little Italian, she managed to make ( ) understood in Rome.",
+  "choices": [
+   "herself",
+   "her",
+   "she",
+   "hers"
+  ],
+  "answer": "herself",
+  "ja": "イタリア語をほとんど知らなかったが、彼女はローマでなんとか話を通じさせた。",
+  "why": "主語 she と同じ人物なので再帰代名詞。",
+  "wrong": {
+   "her": "her では主語と別の女性を指してしまう。",
+   "she": "主格は目的語にならない。",
+   "hers": "所有代名詞では意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-O-064",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 7,
+  "card": "BS-06",
+  "type": "空所補充",
+  "stem": "The company forced its employees ( ) overtime without pay.",
+  "choices": [
+   "work",
+   "worked",
+   "to work",
+   "working"
+  ],
+  "answer": "to work",
+  "ja": "その会社は社員に無給で残業させた。",
+  "why": "force O to V で「O に無理に～させる」。",
+  "wrong": {
+   "work": "force O の後に原形は置けない。",
+   "worked": "社員が「働かされた」受動の形は force O to be p.p. で、p.p. だけは置けない。",
+   "working": "force O ～ing という形はない。"
+  }
+ },
+ {
+  "id": "BS-O-065",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 7,
+  "card": "BS-07",
+  "type": "空所補充",
+  "stem": "The suspect was seen ( ) the bank with a large bag.",
+  "choices": [
+   "leaving",
+   "leave",
+   "left",
+   "leaves"
+  ],
+  "answer": "leaving",
+  "ja": "容疑者が大きなかばんを持って銀行を出ていくところを目撃された。",
+  "why": "see O ～ing の受動は be seen ～ing。",
+  "wrong": {
+   "leave": "受動態では原形は to V になるので、原形は置けない。",
+   "left": "容疑者が「置いていかれた」ことになり、目的語 the bank と合わない。",
+   "leaves": "定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-O-066",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 7,
+  "card": "BS-09",
+  "type": "空所補充",
+  "stem": "( ) alone in the dark house, the little girl began to cry.",
+  "choices": [
+   "Leaving",
+   "Leave",
+   "Left",
+   "To leave"
+  ],
+  "answer": "Left",
+  "ja": "暗い家にひとり残されて、少女は泣き出した。",
+  "why": "少女は「残された」側なので過去分詞。",
+  "wrong": {
+   "Leaving": "少女が（どこかを）去ることになる。",
+   "Leave": "命令文になり、文がつながらない。",
+   "To leave": "「去るために」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-O-067",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 7,
+  "card": "BS-12",
+  "type": "空所補充",
+  "stem": "Night ( ) on, the climbers decided to set up camp.",
+  "choices": [
+   "came",
+   "coming",
+   "comes",
+   "come"
+  ],
+  "answer": "coming",
+  "ja": "夜が近づいてきたので、登山者たちはキャンプを張ることにした。",
+  "why": "主語 Night が主節と異なる独立分詞構文。夜が来る能動なので coming。",
+  "wrong": {
+   "came": "接続詞がないので定形動詞は置けない。",
+   "comes": "接続詞がないので定形動詞は置けない。",
+   "come": "come on を過去分詞と見ても受動の意味にならない。"
+  }
+ },
+ {
+  "id": "BS-O-068",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 7,
+  "card": "BS-14",
+  "type": "空所補充",
+  "stem": "With the deadline ( ), we have to work faster.",
+  "choices": [
+   "approaching",
+   "approached",
+   "approach",
+   "to approach"
+  ],
+  "answer": "approaching",
+  "ja": "締め切りが迫っているので、私たちはもっと速く仕事をしなければならない。",
+  "why": "締め切りが「近づいている」という能動・進行なので現在分詞。",
+  "wrong": {
+   "approached": "締め切りが「近づかれた」ことになる。",
+   "approach": "with O の後に原形は置けない。",
+   "to approach": "with O to V は「これから近づく（予定の）締め切り」となり、「迫っている」状態を表せない。"
+  }
+ },
+ {
+  "id": "BS-O-069",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 7,
+  "card": "BS-15",
+  "type": "空所補充",
+  "stem": "I am ( ) with my current job, so I'm looking for a new one.",
+  "choices": [
+   "dissatisfying",
+   "dissatisfy",
+   "dissatisfied",
+   "dissatisfaction"
+  ],
+  "answer": "dissatisfied",
+  "ja": "今の仕事に不満なので、新しい仕事を探している。",
+  "why": "私は「不満にさせられた」側なので過去分詞。be dissatisfied with ～。",
+  "wrong": {
+   "dissatisfying": "私が（人を）不満にさせることになる。",
+   "dissatisfy": "be動詞の後に原形は置けない。",
+   "dissatisfaction": "名詞では「私＝不満」となる。"
+  }
+ },
+ {
+  "id": "BS-O-070",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 7,
+  "card": "BS-19",
+  "type": "空所補充",
+  "stem": "When ( ) about the incident, the mayor refused to comment.",
+  "choices": [
+   "asking",
+   "ask",
+   "asks",
+   "asked"
+  ],
+  "answer": "asked",
+  "ja": "その事件について尋ねられると、市長はコメントを拒否した。",
+  "why": "When (he was) asked。市長は「尋ねられる」側なので過去分詞。",
+  "wrong": {
+   "asking": "市長が尋ねる側になり、目的語もなく意味が通らない。",
+   "ask": "接続詞の後に主語なしで原形は置けない。",
+   "asks": "接続詞の後に主語なしで定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-O-071",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 8,
+  "card": "BS-02",
+  "type": "空所補充",
+  "stem": "Students ( ) to study abroad should consult the international office.",
+  "choices": [
+   "wished",
+   "wish",
+   "wishes",
+   "wishing"
+  ],
+  "answer": "wishing",
+  "ja": "留学を希望する学生は国際交流課に相談してください。",
+  "why": "学生が「希望する」という能動なので現在分詞。",
+  "wrong": {
+   "wished": "学生が「望まれる」ことになる。",
+   "wish": "文の動詞 should consult があり、原形は置けない。",
+   "wishes": "定形動詞は名詞を後ろから修飾できない。"
+  }
+ },
+ {
+  "id": "BS-O-072",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 8,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "She found herself ( ) by the people she trusted most.",
+  "choices": [
+   "betrayed",
+   "betraying",
+   "betray",
+   "to betray"
+  ],
+  "answer": "betrayed",
+  "ja": "気がつくと彼女は最も信頼していた人たちに裏切られていた。",
+  "why": "find oneself p.p.。彼女は「裏切られた」側。by ～ が続くので過去分詞。",
+  "wrong": {
+   "betraying": "彼女が裏切る側になり、by ～ と合わない。",
+   "betray": "find O の後に原形は置けない。",
+   "to betray": "find O to V では意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-O-073",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 8,
+  "card": "BS-05",
+  "type": "空所補充",
+  "stem": "In a debate, you must speak clearly to make yourself ( ).",
+  "choices": [
+   "heard",
+   "hear",
+   "hearing",
+   "to hear"
+  ],
+  "answer": "heard",
+  "ja": "討論では、自分の声を届かせるためにはっきり話さなければならない。",
+  "why": "make oneself heard。自分は「聞かれる」側。",
+  "wrong": {
+   "hear": "「自分自身が聞く」となる。",
+   "hearing": "能動になり意味が通らない。",
+   "to hear": "make O の後に to V は置けない。"
+  }
+ },
+ {
+  "id": "BS-O-074",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 8,
+  "card": "BS-06",
+  "type": "空所補充",
+  "stem": "His funny story made everyone in the room ( ).",
+  "choices": [
+   "laugh",
+   "to laugh",
+   "laughed",
+   "laughing"
+  ],
+  "answer": "laugh",
+  "ja": "彼の面白い話に部屋のみんなが笑った。",
+  "why": "make O 原形 で「O に～させる」。",
+  "wrong": {
+   "to laugh": "能動の make O の後に to V は置けない。",
+   "laughed": "人が「笑われる」ことになる。",
+   "laughing": "make O の後に ～ing は置けない。"
+  }
+ },
+ {
+  "id": "BS-O-075",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 8,
+  "card": "BS-07",
+  "type": "空所補充",
+  "stem": "I could feel my heart ( ) faster as my turn approached.",
+  "choices": [
+   "beating",
+   "beaten",
+   "to beat",
+   "beats"
+  ],
+  "answer": "beating",
+  "ja": "自分の番が近づくにつれて、心臓の鼓動が速くなるのを感じた。",
+  "why": "feel O ～ing。心臓が打っている（進行中）ので現在分詞。",
+  "wrong": {
+   "beaten": "心臓が「打ち負かされた」ことになる。",
+   "to beat": "能動の知覚動詞の後に to V は置けない。",
+   "beats": "O の後に定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-O-076",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 8,
+  "card": "BS-09",
+  "type": "空所補充",
+  "stem": "( ) to a hospital immediately, the injured man might have survived.",
+  "choices": [
+   "Taking",
+   "Took",
+   "Take",
+   "Taken"
+  ],
+  "answer": "Taken",
+  "ja": "すぐに病院に運ばれていたら、そのけが人は助かったかもしれない。",
+  "why": "仮定（条件）を表す分詞構文。けが人は「運ばれる」側。",
+  "wrong": {
+   "Taking": "けが人が（何かを）運ぶことになる。",
+   "Took": "主語のない過去形は置けない。",
+   "Take": "命令文になり、文がつながらない。"
+  }
+ },
+ {
+  "id": "BS-O-077",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 8,
+  "card": "BS-12",
+  "type": "空所補充",
+  "stem": "The last train ( ), we had to take a taxi home.",
+  "choices": [
+   "having left",
+   "has left",
+   "had left",
+   "to leave"
+  ],
+  "answer": "having left",
+  "ja": "終電が出てしまっていたので、私たちはタクシーで帰らなければならなかった。",
+  "why": "主語 The last train が主節と異なり、主節より前の出来事なので having p.p.。",
+  "wrong": {
+   "has left": "接続詞がないので定形動詞は置けない。",
+   "had left": "接続詞がないので定形動詞は置けない。",
+   "to leave": "「終電が出発するために」となり意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-O-078",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 8,
+  "card": "BS-14",
+  "type": "空所補充",
+  "stem": "The runner crossed the finish line with both arms ( ) high.",
+  "choices": [
+   "raising",
+   "raise",
+   "raised",
+   "risen"
+  ],
+  "answer": "raised",
+  "ja": "その走者は両腕を高く上げてゴールした。",
+  "why": "腕は「上げられた」状態なので raise の過去分詞。",
+  "wrong": {
+   "raising": "腕が（何かを）上げることになる。",
+   "raise": "with O の後に原形は置けない。",
+   "risen": "risen は自動詞 rise の過去分詞で、腕を上げる意味にならない。"
+  }
+ },
+ {
+  "id": "BS-O-079",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 8,
+  "card": "BS-15",
+  "type": "空所補充",
+  "stem": "Climbing stairs all day is ( ) for elderly people.",
+  "choices": [
+   "exhausted",
+   "exhaust",
+   "exhaustion",
+   "exhausting"
+  ],
+  "answer": "exhausting",
+  "ja": "一日中階段を上るのはお年寄りにとってひどく疲れることだ。",
+  "why": "階段を上ることは人を疲れさせる側なので ～ing。",
+  "wrong": {
+   "exhausted": "上ることが疲れていることになる。",
+   "exhaust": "be動詞の後に原形は置けない。",
+   "exhaustion": "名詞では for ～ と合わず、意味が通らない。"
+  }
+ },
+ {
+  "id": "BS-O-080",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 8,
+  "card": "BS-19",
+  "type": "空所補充",
+  "stem": "While ( ) in London, she visited many museums.",
+  "choices": [
+   "stayed",
+   "stay",
+   "stays",
+   "staying"
+  ],
+  "answer": "staying",
+  "ja": "ロンドンに滞在している間、彼女は多くの博物館を訪れた。",
+  "why": "While (she was) staying。彼女が「滞在している」という能動・進行。",
+  "wrong": {
+   "stayed": "stay は自動詞で、過去分詞では受動の意味にならない。",
+   "stay": "接続詞の後に主語なしで原形は置けない。",
+   "stays": "接続詞の後に主語なしで定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-O-081",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 9,
+  "card": "BS-02",
+  "type": "空所補充",
+  "stem": "Most of the energy ( ) in this country comes from fossil fuels.",
+  "choices": [
+   "consuming",
+   "consumed",
+   "consumes",
+   "consume"
+  ],
+  "answer": "consumed",
+  "ja": "この国で消費されるエネルギーの大半は化石燃料から得られている。",
+  "why": "エネルギーは「消費される」側なので過去分詞。",
+  "wrong": {
+   "consuming": "エネルギーが（何かを）消費することになる。",
+   "consumes": "文の動詞 comes があり、定形動詞は置けない。",
+   "consume": "原形は名詞を修飾できない。"
+  }
+ },
+ {
+  "id": "BS-O-082",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 9,
+  "card": "BS-04",
+  "type": "空所補充",
+  "stem": "We must not leave such an important matter ( ).",
+  "choices": [
+   "undeciding",
+   "deciding",
+   "decide",
+   "undecided"
+  ],
+  "answer": "undecided",
+  "ja": "そのような重要な問題を未決定のままにしてはならない。",
+  "why": "leave O p.p.。問題は「決定されていない」状態なので undecided。",
+  "wrong": {
+   "undeciding": "undeciding という語はない。",
+   "deciding": "「問題が（何かを）決めている」になる。",
+   "decide": "leave O の後に原形は置けない。"
+  }
+ },
+ {
+  "id": "BS-O-083",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 9,
+  "card": "BS-05",
+  "type": "空所補充",
+  "stem": "Although the instructions were complicated, the engineer made himself ( ) by using diagrams.",
+  "choices": [
+   "understanding",
+   "understood",
+   "to understand",
+   "understand"
+  ],
+  "answer": "understood",
+  "ja": "説明は複雑だったが、技術者は図を使って自分の言うことを分かってもらった。",
+  "why": "make oneself understood。自分は「理解される」側。",
+  "wrong": {
+   "understanding": "能動になり意味が通らない。",
+   "to understand": "make O の後に to V は置けない。",
+   "understand": "「自分自身が理解する」となる。"
+  }
+ },
+ {
+  "id": "BS-O-084",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 9,
+  "card": "BS-06",
+  "type": "空所補充",
+  "stem": "Don't let the children ( ) near the river by themselves.",
+  "choices": [
+   "to play",
+   "play",
+   "played",
+   "playing"
+  ],
+  "answer": "play",
+  "ja": "子どもたちだけで川の近くで遊ばせてはいけない。",
+  "why": "let O 原形。",
+  "wrong": {
+   "to play": "let O の後に to V は置けない。",
+   "played": "子どもが「遊ばれる」ことになる。",
+   "playing": "let O の後に ～ing は置けない。"
+  }
+ },
+ {
+  "id": "BS-O-085",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 9,
+  "card": "BS-07",
+  "type": "空所補充",
+  "stem": "We heard the results of the election ( ) on the radio.",
+  "choices": [
+   "announcing",
+   "announce",
+   "announced",
+   "to announce"
+  ],
+  "answer": "announced",
+  "ja": "私たちはラジオで選挙結果が発表されるのを聞いた。",
+  "why": "結果は「発表される」側なので hear O p.p.。",
+  "wrong": {
+   "announcing": "結果が発表することになる。",
+   "announce": "原形では結果が発表することになる。",
+   "to announce": "能動の知覚動詞の後に to V は置けない。"
+  }
+ },
+ {
+  "id": "BS-O-086",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 9,
+  "card": "BS-09",
+  "type": "空所補充",
+  "stem": "( ) by a professional, the photos looked like works of art.",
+  "choices": [
+   "Editing",
+   "Edited",
+   "Edit",
+   "Edits"
+  ],
+  "answer": "Edited",
+  "ja": "プロに編集されて、写真は芸術作品のようになった。",
+  "why": "写真は「編集される」側。by ～ が続くので過去分詞。",
+  "wrong": {
+   "Editing": "写真が（何かを）編集することになる。",
+   "Edit": "命令文になり、文がつながらない。",
+   "Edits": "主語のない三単現の動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-O-087",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 9,
+  "card": "BS-12",
+  "type": "空所補充",
+  "stem": "Everything ( ) ready, the ceremony began on time.",
+  "choices": [
+   "was",
+   "been",
+   "is",
+   "being"
+  ],
+  "answer": "being",
+  "ja": "すべての準備が整ったので、式は時間どおりに始まった。",
+  "why": "主語 Everything が主節と異なる独立分詞構文。be動詞は being。",
+  "wrong": {
+   "was": "接続詞がないので定形動詞は置けない。",
+   "been": "過去分詞だけでは分詞構文にならない。",
+   "is": "接続詞がないので定形動詞は置けない。"
+  }
+ },
+ {
+  "id": "BS-O-088",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 9,
+  "card": "BS-14",
+  "type": "空所補充",
+  "stem": "With so much work ( ) to do, I can't go out tonight.",
+  "choices": [
+   "leaving",
+   "left",
+   "leaves",
+   "to leave"
+  ],
+  "answer": "left",
+  "ja": "やるべき仕事がたくさん残っているので、今夜は出かけられない。",
+  "why": "仕事は「残された」側なので過去分詞。",
+  "wrong": {
+   "leaving": "仕事が（どこかを）去ることになる。",
+   "leaves": "with O の後に定形動詞は置けない。",
+   "to leave": "with O to V は「これから～する（予定の）O」の意で、仕事が「残された」状態を表せない（「やるべき」は後ろの to do が表している）。"
+  }
+ },
+ {
+  "id": "BS-O-089",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 9,
+  "card": "BS-15",
+  "type": "空所補充",
+  "stem": "The fans gave a ( ) sigh when their team finally scored.",
+  "choices": [
+   "relieving",
+   "relief",
+   "relieved",
+   "relieve"
+  ],
+  "answer": "relieved",
+  "ja": "ついにチームが得点すると、ファンはほっとため息をついた。",
+  "why": "ため息は「安心した」人の様子を表すので過去分詞（a relieved sigh）。",
+  "wrong": {
+   "relieving": "ため息が人を安心させることになる。",
+   "relief": "a relief sigh とは言わない。",
+   "relieve": "原形は名詞を修飾できない。"
+  }
+ },
+ {
+  "id": "BS-O-090",
+  "unit": "分詞",
+  "level": "応用",
+  "set": 9,
+  "card": "BS-19",
+  "type": "空所補充",
+  "stem": "If ( ) correctly, this machine is completely safe.",
+  "choices": [
+   "using",
+   "use",
+   "used",
+   "uses"
+  ],
+  "answer": "used",
+  "ja": "正しく使えば、この機械はまったく安全だ。",
+  "why": "If (it is) used。機械は「使われる」側なので過去分詞。",
+  "wrong": {
+   "using": "機械が使うことになる。",
+   "use": "接続詞の後に主語なしで原形は置けない。",
+   "uses": "接続詞の後に主語なしで定形動詞は置けない。"
+  }
+ }
+]

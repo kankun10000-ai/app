@@ -1,0 +1,2072 @@
+[
+ {
+  "id": "TO-K-001",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 1,
+  "card": "TO-01",
+  "type": "空所補充",
+  "stem": "My sister is interested in astronomy, and so ( ).",
+  "choices": [
+   "do I",
+   "I am",
+   "am I",
+   "did I"
+  ],
+  "answer": "am I",
+  "ja": "姉は天文学に興味があり、私もそうだ。",
+  "why": "前の文は be動詞の現在形 is。「私も」は So＋am＋I の倒置。",
+  "wrong": {
+   "I am": "So I am は「確かにそうだ」の語順。「私も」なら倒置して am I。",
+   "do I": "前の文は is interested（be動詞）なので do では受けない。",
+   "did I": "前の文は現在形。過去の did は時制が合わない。"
+  }
+ },
+ {
+  "id": "TO-K-002",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 1,
+  "card": "TO-01",
+  "type": "空所補充",
+  "stem": "Tom visited the science museum last Sunday, and so ( ) his cousin.",
+  "choices": [
+   "does",
+   "did",
+   "has",
+   "was"
+  ],
+  "answer": "did",
+  "ja": "トムは先週の日曜日に科学博物館を訪れ、いとこもそうした。",
+  "why": "一般動詞の過去形 visited を受けるので did。So＋did＋S の倒置。",
+  "wrong": {
+   "does": "前の文は visited（過去形）。現在形の does は時制が合わない。",
+   "was": "visited は一般動詞なので be動詞では受けない。",
+   "has": "前の文は現在完了ではなく過去形。"
+  }
+ },
+ {
+  "id": "TO-K-003",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 1,
+  "card": "TO-01",
+  "type": "空所補充",
+  "stem": "\"I'm going to watch the soccer game tonight.\" \"So ( ) I.\"",
+  "choices": [
+   "am",
+   "do",
+   "did",
+   "will"
+  ],
+  "answer": "am",
+  "ja": "「今夜はサッカーの試合を見るつもりだ。」「私もだよ。」",
+  "why": "be going to の be を使って So am I。",
+  "wrong": {
+   "do": "相手の文は be going to の文。be動詞の am で受ける。",
+   "will": "be going to の文は be動詞で受ける。will では受けない。",
+   "did": "今夜のことなので過去の did は合わない。"
+  }
+ },
+ {
+  "id": "TO-K-004",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 1,
+  "card": "TO-02",
+  "type": "空所補充",
+  "stem": "\"Look, the shop has closed early today.\" \"( ). Let's come back tomorrow.\"",
+  "choices": [
+   "So it does",
+   "So it is",
+   "So has it",
+   "So it has"
+  ],
+  "answer": "So it has",
+  "ja": "「見て、今日はお店が早く閉まっちゃったよ。」「本当だ。明日また来よう。」",
+  "why": "同じ店について「確かにそうだ」と認めるので So＋S＋V。has closed を受けて has。",
+  "wrong": {
+   "So has it": "倒置すると「ほかの店も」の意味。同じ店について「本当だ」なら倒置しない。",
+   "So it is": "相手の文は has closed（現在完了）なので has で受ける。",
+   "So it does": "完了形は does では受けない。"
+  }
+ },
+ {
+  "id": "TO-K-005",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 1,
+  "card": "TO-03",
+  "type": "空所補充",
+  "stem": "Never ( ) a single word of complaint.",
+  "choices": [
+   "did my grandmother say",
+   "my grandmother said",
+   "said my grandmother",
+   "did my grandmother said"
+  ],
+  "answer": "did my grandmother say",
+  "ja": "祖母は一度も不満を口にしなかった。",
+  "why": "否定語 Never が文頭に出たので倒置。一般動詞の過去なので did＋S＋原形。",
+  "wrong": {
+   "my grandmother said": "Never が文頭にあるので倒置が必要。",
+   "said my grandmother": "一般動詞はそのまま主語の前に出せない。did を補う。",
+   "did my grandmother said": "did の後ろの動詞は原形。said は過去形。"
+  }
+ },
+ {
+  "id": "TO-K-006",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 1,
+  "card": "TO-03",
+  "type": "空所補充",
+  "stem": "Little ( ) attention to the warning signs on the road.",
+  "choices": [
+   "paid the drivers",
+   "did the drivers pay",
+   "the drivers paid",
+   "did the drivers paid"
+  ],
+  "answer": "did the drivers pay",
+  "ja": "運転手たちは道路の警告標識にほとんど注意を払わなかった。",
+  "why": "Little（ほとんど～ない）が文頭に出たので倒置。一般動詞なので did＋S＋原形。",
+  "wrong": {
+   "the drivers paid": "否定の意味の Little が文頭なので倒置が必要。",
+   "paid the drivers": "一般動詞はそのまま主語の前に出せない。did を補う。",
+   "did the drivers paid": "did の後ろの動詞は原形。paid は過去形。"
+  }
+ },
+ {
+  "id": "TO-K-007",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 1,
+  "card": "TO-04",
+  "type": "空所補充",
+  "stem": "No sooner had the bell rung ( ) the students ran out of the classroom.",
+  "choices": [
+   "when",
+   "before",
+   "after",
+   "than"
+  ],
+  "answer": "than",
+  "ja": "ベルが鳴るとすぐに、生徒たちは教室から飛び出した。",
+  "why": "No sooner は比較級 sooner をふくむので than と組む。",
+  "wrong": {
+   "when": "when は hardly / scarcely の相方。no sooner とは組まない。",
+   "before": "before は hardly / scarcely と組むことはあるが、no sooner とは組まない。",
+   "after": "after では「～するとすぐ」の構文にならない。"
+  }
+ },
+ {
+  "id": "TO-K-008",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 1,
+  "card": "TO-05",
+  "type": "空所補充",
+  "stem": "Not until the teacher came back ( ) quiet.",
+  "choices": [
+   "the class became",
+   "the class did become",
+   "did the class become",
+   "became the class"
+  ],
+  "answer": "did the class become",
+  "ja": "先生が戻ってきてはじめて、クラスは静かになった。",
+  "why": "Not until ～ が文頭に出ると主節が倒置。一般動詞なので did＋S＋原形。",
+  "wrong": {
+   "the class became": "Not until ～ が文頭にあるので主節は倒置する。",
+   "became the class": "一般動詞はそのまま主語の前に出せない。did を補う。",
+   "the class did become": "did＋S の語順になっていないので倒置ではない。"
+  }
+ },
+ {
+  "id": "TO-K-009",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 1,
+  "card": "TO-06",
+  "type": "空所補充",
+  "stem": "So heavy ( ) that two men could not lift it.",
+  "choices": [
+   "the box were",
+   "did the box",
+   "was the box",
+   "the box was"
+  ],
+  "answer": "was the box",
+  "ja": "その箱はとても重かったので、大人二人でも持ち上げられなかった。",
+  "why": "So＋形容詞 heavy が文頭に出たので be＋S の倒置。",
+  "wrong": {
+   "the box was": "So＋形容詞が文頭に出ると倒置になる。S＋V のままにはできない。",
+   "did the box": "heavy は形容詞なので be動詞で受ける。did では「重い」と言えない。",
+   "the box were": "倒置していないうえ、the box は単数なので were は合わない。"
+  }
+ },
+ {
+  "id": "TO-K-010",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 1,
+  "card": "TO-07",
+  "type": "空所補充",
+  "stem": "The donation from a local company made ( ) the construction of a new library.",
+  "choices": [
+   "it possible",
+   "possibly",
+   "possible it",
+   "possible"
+  ],
+  "answer": "possible",
+  "ja": "地元企業からの寄付のおかげで、新しい図書館の建設が可能になった。",
+  "why": "O の the construction of ～ が長いので、C の possible が前に出た make＋C＋O の形。",
+  "wrong": {
+   "it possible": "it は後ろの to不定詞・that 節を指す形式目的語。ここには to も that もない。",
+   "possibly": "副詞は make の C になれない。",
+   "possible it": "it は不要で、語順も合わない。"
+  }
+ },
+ {
+  "id": "TO-K-011",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 2,
+  "card": "TO-01",
+  "type": "空所補充",
+  "stem": "This old laptop has broken down twice this year, and so ( ) my printer.",
+  "choices": [
+   "have",
+   "has",
+   "is",
+   "did"
+  ],
+  "answer": "has",
+  "ja": "この古いノートパソコンは今年2回故障したし、プリンターもそうだ。",
+  "why": "現在完了は have / has で受ける。主語 my printer が単数なので has。",
+  "wrong": {
+   "have": "倒置の後ろの主語 my printer は単数。have は合わない。",
+   "is": "前の文は現在完了 has broken。be動詞では受けない。",
+   "did": "完了形は has で受ける。did では受けない。"
+  }
+ },
+ {
+  "id": "TO-K-012",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 2,
+  "card": "TO-01",
+  "type": "空所補充",
+  "stem": "\"Dad will be late tonight.\" \"So ( ) Mom. She has a meeting.\"",
+  "choices": [
+   "will",
+   "does",
+   "is",
+   "did"
+  ],
+  "answer": "will",
+  "ja": "「お父さんは今夜遅くなるよ。」「お母さんもだよ。会議があるんだって。」",
+  "why": "助動詞 will の文は同じ will で受けるので So will＋S。",
+  "wrong": {
+   "does": "前の文は助動詞 will の文。同じ助動詞で受ける。",
+   "is": "前の文の動詞は will be。be だけを使って受けることはしない。",
+   "did": "今夜のことなので過去の did は合わない。"
+  }
+ },
+ {
+  "id": "TO-K-013",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 2,
+  "card": "TO-01",
+  "type": "空所補充",
+  "stem": "Emma doesn't eat meat, and ( ) does her brother.",
+  "choices": [
+   "so",
+   "neither",
+   "either",
+   "too"
+  ],
+  "answer": "neither",
+  "ja": "エマは肉を食べないし、弟も食べない。",
+  "why": "否定文への「～も…ない」なので neither＋does＋S。",
+  "wrong": {
+   "either": "either は文末で使う（her brother doesn't, either）。倒置の文頭には置かない。",
+   "so": "so は肯定の文への同意。前の文は doesn't で否定。",
+   "too": "too は肯定文の文末で使う。"
+  }
+ },
+ {
+  "id": "TO-K-014",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 2,
+  "card": "TO-02",
+  "type": "空所補充",
+  "stem": "\"Ms. Hara can speak four languages.\" \"( ). She grew up in Europe.\"",
+  "choices": [
+   "So she does",
+   "So can she",
+   "So does she",
+   "So she can"
+  ],
+  "answer": "So she can",
+  "ja": "「原先生は4か国語を話せるんだ。」「本当にそうだね。ヨーロッパで育ったから。」",
+  "why": "同じ原先生について「確かにそうだ」と認めるので So＋S＋V。can の文は can で受ける。",
+  "wrong": {
+   "So can she": "倒置すると「彼女も」の意味になる。原先生本人について「その通り」なので倒置しない。",
+   "So she does": "相手の文は助動詞 can の文なので can で受ける。",
+   "So does she": "語順も助動詞も合わない。"
+  }
+ },
+ {
+  "id": "TO-K-015",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 2,
+  "card": "TO-03",
+  "type": "空所補充",
+  "stem": "No longer ( ) in the old house by the river.",
+  "choices": [
+   "my grandmother lives",
+   "lives my grandmother",
+   "does my grandmother live",
+   "my grandmother does live"
+  ],
+  "answer": "does my grandmother live",
+  "ja": "祖母はもう川沿いの古い家には住んでいない。",
+  "why": "否定の No longer が文頭なので倒置。一般動詞の現在形なので does＋S＋原形。",
+  "wrong": {
+   "my grandmother lives": "No longer が文頭にあるので倒置が必要。",
+   "my grandmother does live": "does が主語の前に出ていないので倒置ではない。",
+   "lives my grandmother": "一般動詞はそのまま主語の前に出せない。does を補う。"
+  }
+ },
+ {
+  "id": "TO-K-016",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 2,
+  "card": "TO-03",
+  "type": "空所補充",
+  "stem": "Seldom ( ) late for school.",
+  "choices": [
+   "is Mika",
+   "Mika does",
+   "does Mika",
+   "Mika is"
+  ],
+  "answer": "is Mika",
+  "ja": "ミカはめったに学校に遅刻しない。",
+  "why": "準否定の Seldom が文頭なので倒置。be late の be が主語の前に出る。",
+  "wrong": {
+   "Mika is": "Seldom が文頭にあるので倒置が必要。",
+   "does Mika": "be late（遅れる）の文なので be動詞で倒置する。does の後ろに動詞もない。",
+   "Mika does": "倒置しておらず、be late の be もない。"
+  }
+ },
+ {
+  "id": "TO-K-017",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 2,
+  "card": "TO-04",
+  "type": "空所補充",
+  "stem": "Hardly had the baby fallen asleep ( ) the doorbell rang.",
+  "choices": [
+   "than",
+   "so",
+   "when",
+   "that"
+  ],
+  "answer": "when",
+  "ja": "赤ちゃんが寝ついたとたんに玄関のチャイムが鳴った。",
+  "why": "Hardly had S p.p. ～ when … で「～するとすぐに…」。",
+  "wrong": {
+   "than": "than は no sooner の相方。hardly とは組まない。",
+   "that": "that では「～するとすぐに」の意味にならない。",
+   "so": "so では前後がつながらない。"
+  }
+ },
+ {
+  "id": "TO-K-018",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 2,
+  "card": "TO-05",
+  "type": "空所補充",
+  "stem": "Only after he lost his wallet ( ) how careless he had been.",
+  "choices": [
+   "realized he",
+   "did he realize",
+   "he did realize",
+   "he realized"
+  ],
+  "answer": "did he realize",
+  "ja": "財布をなくして初めて、彼は自分がどれほど不注意だったかに気づいた。",
+  "why": "Only after ～ が文頭に出ると主節が倒置。一般動詞の過去なので did＋S＋原形。",
+  "wrong": {
+   "he realized": "Only＋副詞節が文頭にあるので主節は倒置する。",
+   "he did realize": "did が主語の前に出ていないので倒置ではない。",
+   "realized he": "一般動詞はそのまま主語の前に出せない。did を補う。"
+  }
+ },
+ {
+  "id": "TO-K-019",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 2,
+  "card": "TO-06",
+  "type": "空所補充",
+  "stem": "Such ( ) that everyone stayed indoors.",
+  "choices": [
+   "the heat was",
+   "did the heat",
+   "the heat did",
+   "was the heat"
+  ],
+  "answer": "was the heat",
+  "ja": "暑さがあまりにひどかったので、みんな家の中にいた。",
+  "why": "Such is[was]＋S that … で「S は非常なものなので…」。be＋S の語順。",
+  "wrong": {
+   "the heat was": "Such が文頭に出ると be＋S の語順になる。",
+   "did the heat": "Such was S that の形。did では受けられない。",
+   "the heat did": "倒置しておらず、be動詞もない。"
+  }
+ },
+ {
+  "id": "TO-K-020",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 2,
+  "card": "TO-08",
+  "type": "空所補充",
+  "stem": "Life in cities is different in many ways ( ) life in the countryside.",
+  "choices": [
+   "from",
+   "with",
+   "of",
+   "for"
+  ],
+  "answer": "from",
+  "ja": "都会の生活は多くの点で田舎の生活と違う。",
+  "why": "in many ways が挿入されて離れているが、different from ～（～と違う）のつながり。",
+  "wrong": {
+   "with": "different with という組み合わせはない。",
+   "of": "different of という組み合わせはない。",
+   "for": "different for では「～と違う」の意味にならない。"
+  }
+ },
+ {
+  "id": "TO-K-021",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 3,
+  "card": "TO-01",
+  "type": "空所補充",
+  "stem": "Our bus didn't arrive on time, and neither ( ) the trains.",
+  "choices": [
+   "was",
+   "did",
+   "does",
+   "were"
+  ],
+  "answer": "did",
+  "ja": "私たちのバスは時間通りに来なかったし、電車もそうだった。",
+  "why": "一般動詞の過去の否定 didn't arrive を受けるので neither did＋S。",
+  "wrong": {
+   "was": "前の文は一般動詞 arrive の否定 didn't。be動詞では受けない。",
+   "were": "主語は複数だが、一般動詞の文なので be動詞では受けない。",
+   "does": "前の文は過去形。現在の does は時制が合わない。"
+  }
+ },
+ {
+  "id": "TO-K-022",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 3,
+  "card": "TO-01",
+  "type": "空所補充",
+  "stem": "\"I like spicy food.\" \"( ).\"",
+  "choices": [
+   "So am I",
+   "Neither do I",
+   "So do I",
+   "So I do"
+  ],
+  "answer": "So do I",
+  "ja": "「私は辛い食べ物が好きだ。」「私も。」",
+  "why": "一般動詞の現在形 like への「私も」は So＋do＋I。",
+  "wrong": {
+   "So am I": "like は一般動詞なので be動詞では受けない。",
+   "So I do": "倒置しない So I do は「確かにそうだ」の意味。「私も」にならない。",
+   "Neither do I": "neither は否定の文への同意。相手の文は肯定。"
+  }
+ },
+ {
+  "id": "TO-K-023",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 3,
+  "card": "TO-01",
+  "type": "空所補充",
+  "stem": "My father can speak French, and so ( ) my mother.",
+  "choices": [
+   "is",
+   "does",
+   "has",
+   "can"
+  ],
+  "answer": "can",
+  "ja": "父はフランス語が話せて、母も話せる。",
+  "why": "助動詞 can の文なので so can＋S。",
+  "wrong": {
+   "does": "前の文は助動詞 can の文。同じ助動詞で受ける。",
+   "is": "be動詞の文ではない。",
+   "has": "完了形の文ではない。"
+  }
+ },
+ {
+  "id": "TO-K-024",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 3,
+  "card": "TO-02",
+  "type": "空所補充",
+  "stem": "\"You forgot your umbrella again!\" \"Oh, so I ( ).\"",
+  "choices": [
+   "did",
+   "have",
+   "was",
+   "do"
+  ],
+  "answer": "did",
+  "ja": "「また傘を忘れたね！」「あ、本当だ。」",
+  "why": "自分のことを指摘されて「確かにそうだ」と認めるので So＋S＋V。過去形 forgot を受けて did。",
+  "wrong": {
+   "do": "相手の文は forgot（過去形）なので現在の do は合わない。",
+   "was": "forgot は一般動詞なので be動詞では受けない。",
+   "have": "相手の文は現在完了ではなく過去形。"
+  }
+ },
+ {
+  "id": "TO-K-025",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 3,
+  "card": "TO-03",
+  "type": "空所補充",
+  "stem": "Under no circumstances ( ) the animals at the zoo.",
+  "choices": [
+   "should feed visitors",
+   "should visitors feed",
+   "visitors should feed",
+   "feed visitors should"
+  ],
+  "answer": "should visitors feed",
+  "ja": "どんな場合でも、来園者は動物園の動物にえさをやってはいけない。",
+  "why": "Under no circumstances（どんな場合でも～ない）が文頭なので should＋S＋原形。",
+  "wrong": {
+   "visitors should feed": "Under no circumstances は否定の副詞句なので倒置が必要。",
+   "feed visitors should": "助動詞 should が主語の前に出る形にする。",
+   "should feed visitors": "should の直後に主語が来る。visitors の位置がおかしい。"
+  }
+ },
+ {
+  "id": "TO-K-026",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 3,
+  "card": "TO-04",
+  "type": "空所補充",
+  "stem": "No sooner ( ) the bell than the students rushed out of the classroom.",
+  "choices": [
+   "has the teacher rung",
+   "the teacher had rung",
+   "did the teacher rang",
+   "had the teacher rung"
+  ],
+  "answer": "had the teacher rung",
+  "ja": "先生がベルを鳴らすとすぐに、生徒たちは教室から飛び出した。",
+  "why": "否定語 No sooner が文頭に出ると疑問文の語順に倒置する。主節が過去なので had＋S＋過去分詞。",
+  "wrong": {
+   "has the teacher rung": "主節が過去（rushed）なので、現在完了ではなく過去完了を使う。",
+   "the teacher had rung": "No sooner が文頭にあるので倒置が必要。S＋had の語順は不可。",
+   "did the teacher rang": "did の後は原形（ring）が来る。また No sooner ～ than では過去完了を使う。"
+  }
+ },
+ {
+  "id": "TO-K-027",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 3,
+  "card": "TO-05",
+  "type": "空所補充",
+  "stem": "Only when it gets dark ( ) the stars.",
+  "choices": [
+   "we can see",
+   "see we can",
+   "can we see",
+   "can see we"
+  ],
+  "answer": "can we see",
+  "ja": "暗くなって初めて星が見える。",
+  "why": "Only when ～ が文頭に出ると主節が倒置。助動詞 can＋S＋原形。",
+  "wrong": {
+   "we can see": "Only when ～ が文頭にあるので主節は倒置する。",
+   "see we can": "助動詞 can が主語の前に出る形にする。",
+   "can see we": "can の直後に主語が来る。"
+  }
+ },
+ {
+  "id": "TO-K-028",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 3,
+  "card": "TO-06",
+  "type": "空所補充",
+  "stem": "So fast ( ) that nobody could catch him.",
+  "choices": [
+   "did the boy run",
+   "was the boy",
+   "the boy ran",
+   "ran the boy"
+  ],
+  "answer": "did the boy run",
+  "ja": "その少年はとても速く走ったので、誰も追いつけなかった。",
+  "why": "So＋副詞 fast が文頭に出たので、一般動詞の過去は did＋S＋原形で倒置。",
+  "wrong": {
+   "the boy ran": "So＋副詞が文頭に出ると倒置になる。",
+   "was the boy": "fast は「速く」という副詞で run を修飾している。be動詞では受けない。",
+   "ran the boy": "一般動詞はそのまま主語の前に出せない。did を補う。"
+  }
+ },
+ {
+  "id": "TO-K-029",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 3,
+  "card": "TO-06",
+  "type": "空所補充",
+  "stem": "( ) that the game was put off.",
+  "choices": [
+   "Such was the storm",
+   "Such the storm was",
+   "So was the storm",
+   "So the storm was"
+  ],
+  "answer": "Such was the storm",
+  "ja": "嵐がとてもひどかったので、試合は延期された。",
+  "why": "Such was＋S that … で「S があまりにひどかったので」。",
+  "wrong": {
+   "Such the storm was": "Such が文頭に出ると be＋S の語順になる。",
+   "So the storm was": "So の後ろには形容詞・副詞が必要。名詞の程度を言うなら Such。",
+   "So was the storm": "So was the storm は「嵐もそうだった」の意味になり、that 節とつながらない。"
+  }
+ },
+ {
+  "id": "TO-K-030",
+  "unit": "特殊構文",
+  "level": "基礎",
+  "set": 3,
+  "card": "TO-08",
+  "type": "空所補充",
+  "stem": "Young birds depend for their food ( ) their parents.",
+  "choices": [
+   "at",
+   "on",
+   "with",
+   "of"
+  ],
+  "answer": "on",
+  "ja": "ひな鳥はえさを親鳥に頼っている。",
+  "why": "for their food が挿入されているが、depend on ～（～に頼る）のつながり。",
+  "wrong": {
+   "of": "depend of という組み合わせはない。",
+   "with": "depend with という組み合わせはない。",
+   "at": "depend at という組み合わせはない。"
+  }
+ },
+ {
+  "id": "TO-H-001",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 1,
+  "card": "TO-01",
+  "type": "空所補充",
+  "stem": "My father used to play baseball in high school, and so ( ) my uncle.",
+  "choices": [
+   "used",
+   "was",
+   "had",
+   "did"
+  ],
+  "answer": "did",
+  "ja": "父は高校時代に野球をしていたし、おじもそうだった。",
+  "why": "used to は一般動詞扱いなので過去の did で受ける。",
+  "wrong": {
+   "was": "used to は一般動詞扱い。be動詞では受けない。",
+   "used": "used を主語の前に出す倒置はしない。did で受ける。",
+   "had": "前の文は過去完了ではない。"
+  }
+ },
+ {
+  "id": "TO-H-002",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 1,
+  "card": "TO-01",
+  "type": "空所補充",
+  "stem": "Kenta can't come to the party on Saturday, and his brother can't come ( ).",
+  "choices": [
+   "so",
+   "too",
+   "either",
+   "neither"
+  ],
+  "answer": "either",
+  "ja": "ケンタは土曜日のパーティーに来られないし、弟も来られない。",
+  "why": "否定文の文末で「～も（…ない）」を表すのは either。",
+  "wrong": {
+   "neither": "can't にさらに neither を重ねると二重否定になる。",
+   "too": "too は肯定文の「～も」。否定文には either。",
+   "so": "文末の so では「～も」の意味にならない。"
+  }
+ },
+ {
+  "id": "TO-H-003",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 1,
+  "card": "TO-01",
+  "type": "空所補充",
+  "stem": "Mr. Sato won't come to the meeting, and ( ) will his assistant.",
+  "choices": [
+   "neither",
+   "either",
+   "also",
+   "so"
+  ],
+  "answer": "neither",
+  "ja": "佐藤さんは会議に来ないし、助手も来ない。",
+  "why": "否定文への同意で、助動詞 will を使った倒置 neither will＋S。",
+  "wrong": {
+   "either": "either は倒置の文頭には置かない（his assistant won't, either）。",
+   "so": "前の文は won't で否定。so は肯定への同意。",
+   "also": "also の後ろで助動詞と主語を倒置する形はない。"
+  }
+ },
+ {
+  "id": "TO-H-004",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 1,
+  "card": "TO-02",
+  "type": "空所補充",
+  "stem": "\"Your little brother has grown a lot this year.\" \"( ). He's taller than me now.\"",
+  "choices": [
+   "So has he",
+   "So does he",
+   "So he has",
+   "So he is"
+  ],
+  "answer": "So he has",
+  "ja": "「弟さん、今年はずいぶん大きくなったね。」「本当に。今では僕より背が高いよ。」",
+  "why": "同じ弟について「確かにそうだ」と認めるので So＋S＋V。has grown を受けて has。",
+  "wrong": {
+   "So has he": "倒置すると「彼もそうだ」の意味。同じ弟について「本当に」と認めるので倒置しない。",
+   "So he is": "has grown（現在完了）は has で受ける。",
+   "So does he": "完了形は does で受けない。語順も合わない。"
+  }
+ },
+ {
+  "id": "TO-H-005",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 1,
+  "card": "TO-03",
+  "type": "空所補充",
+  "stem": "Not only ( ) the piano, but she also writes her own songs.",
+  "choices": [
+   "she plays",
+   "she does play",
+   "plays she",
+   "does she play"
+  ],
+  "answer": "does she play",
+  "ja": "彼女はピアノを弾くだけでなく、自分の曲も作っている。",
+  "why": "Not only が文頭に出ると疑問文の語順。一般動詞の現在形なので does＋S＋原形。",
+  "wrong": {
+   "she plays": "Not only が文頭にあるので倒置が必要。",
+   "plays she": "一般動詞はそのまま主語の前に出せない。does を補う。",
+   "she does play": "does が主語の前に出ていないので倒置ではない。"
+  }
+ },
+ {
+  "id": "TO-H-006",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 1,
+  "card": "TO-03",
+  "type": "空所補充",
+  "stem": "Never ( ) to anyone about what happened that night.",
+  "choices": [
+   "he spoke",
+   "did he speak",
+   "spoke he",
+   "he did speak"
+  ],
+  "answer": "did he speak",
+  "ja": "彼はあの夜に起きたことを誰にも一度も話さなかった。",
+  "why": "Never が文頭に出たので疑問文の語順。一般動詞の過去なので did＋S＋原形。",
+  "wrong": {
+   "he spoke": "Never が文頭にあるので倒置が必要。",
+   "spoke he": "一般動詞はそのまま主語の前に出せない。did を補う。",
+   "he did speak": "did が主語の前に出ていないので倒置ではない。"
+  }
+ },
+ {
+  "id": "TO-H-007",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 1,
+  "card": "TO-09",
+  "type": "空所補充",
+  "stem": "It was in this room ( ) the famous writer was born.",
+  "choices": [
+   "that",
+   "who",
+   "which",
+   "what"
+  ],
+  "answer": "that",
+  "ja": "その有名な作家が生まれたのはこの部屋だった。",
+  "why": "副詞句 in this room を強調する It was ～ that。that 以下は完全な文になる。",
+  "wrong": {
+   "which": "which の後ろには欠けた要素が必要。the famous writer was born は完全な文。",
+   "what": "what は先行詞をふくむ関係代名詞で、this room の後ろには使えない。",
+   "who": "who は人を受ける。強調されているのは場所の副詞句。"
+  }
+ },
+ {
+  "id": "TO-H-008",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 1,
+  "card": "TO-09",
+  "type": "空所補充",
+  "stem": "It was my grandparents that ( ) me how to fish when I was little.",
+  "choices": [
+   "they taught",
+   "taught",
+   "teaching",
+   "was taught"
+  ],
+  "answer": "taught",
+  "ja": "幼いころ私に魚の釣り方を教えてくれたのは祖父母だった。",
+  "why": "主語 my grandparents を強調した強調構文なので、that の直後は主語の欠けた taught。",
+  "wrong": {
+   "they taught": "主語の my grandparents を強調しているので that 以下に主語は入らない。",
+   "was taught": "受け身では me how to fish を続けられず、主語の数とも合わない。",
+   "teaching": "that 以下には述語動詞が必要。ing 形だけでは文にならない。"
+  }
+ },
+ {
+  "id": "TO-H-009",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 1,
+  "card": "TO-09",
+  "type": "空所補充",
+  "stem": "It is not the price but the design ( ) makes this chair popular.",
+  "choices": [
+   "what",
+   "it",
+   "so",
+   "that"
+  ],
+  "answer": "that",
+  "ja": "このいすの人気の理由は値段ではなくデザインだ。",
+  "why": "not A but B を主語として強調する It is ～ that。that の直後に主語が欠けている。",
+  "wrong": {
+   "what": "what は先行詞をふくむので the design の後ろには置けない。",
+   "it": "it では makes の主語が重なり、強調構文の形にならない。",
+   "so": "so では前後がつながらない。"
+  }
+ },
+ {
+  "id": "TO-H-010",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 1,
+  "card": "TO-10",
+  "type": "空所補充",
+  "stem": "Who was it ( ) left the lights on?",
+  "choices": [
+   "what",
+   "it",
+   "that",
+   "which"
+  ],
+  "answer": "that",
+  "ja": "電気をつけっぱなしにしたのはいったい誰だったの？",
+  "why": "疑問詞 Who を強調する Who was it that ～。that の直後は主語が欠けている。",
+  "wrong": {
+   "what": "Who was it の後ろに what は続かない。",
+   "it": "it を重ねると強調構文の形にならない。",
+   "which": "which は人には使わない。強調構文では that を使う。"
+  }
+ },
+ {
+  "id": "TO-H-011",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 2,
+  "card": "TO-01",
+  "type": "空所補充",
+  "stem": "The students in Class A did well on the test, and so ( ) the students in Class B.",
+  "choices": [
+   "were",
+   "do",
+   "was",
+   "did"
+  ],
+  "answer": "did",
+  "ja": "A組の生徒たちはテストの成績がよく、B組の生徒たちもそうだった。",
+  "why": "一般動詞の過去 did well を受けるので so did＋S。",
+  "wrong": {
+   "was": "did well は一般動詞の文。be動詞では受けない。",
+   "were": "主語は複数だが、一般動詞の文なので be動詞では受けない。",
+   "do": "前の文は過去形。現在の do は時制が合わない。"
+  }
+ },
+ {
+  "id": "TO-H-012",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 2,
+  "card": "TO-01",
+  "type": "空所補充",
+  "stem": "My sister has never been on a plane, and ( ) my grandparents.",
+  "choices": [
+   "neither have",
+   "neither has",
+   "so have",
+   "either have"
+  ],
+  "answer": "neither have",
+  "ja": "姉は飛行機に乗ったことが一度もないし、祖父母もない。",
+  "why": "never の文は否定文。現在完了で主語が複数なので neither have＋S。",
+  "wrong": {
+   "neither has": "後ろの主語 my grandparents は複数なので have。",
+   "so have": "never をふくむ否定の文なので so は使えない。",
+   "either have": "either は倒置の文頭に置かない。"
+  }
+ },
+ {
+  "id": "TO-H-013",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 2,
+  "card": "TO-01",
+  "type": "空所補充",
+  "stem": "She had already left when I called, and so ( ) her roommate.",
+  "choices": [
+   "was",
+   "had",
+   "has",
+   "did"
+  ],
+  "answer": "had",
+  "ja": "私が電話したとき彼女はすでに出かけていたし、ルームメイトもそうだった。",
+  "why": "過去完了 had left を受けるので so had＋S。",
+  "wrong": {
+   "did": "前の文は過去完了 had left なので had で受ける。",
+   "was": "be動詞の文ではない。",
+   "has": "電話したのは過去のことなので現在の has は合わない。"
+  }
+ },
+ {
+  "id": "TO-H-014",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 2,
+  "card": "TO-03",
+  "type": "空所補充",
+  "stem": "Rarely ( ) a word in class, but his reports are excellent.",
+  "choices": [
+   "he says",
+   "he does say",
+   "does he say",
+   "says he"
+  ],
+  "answer": "does he say",
+  "ja": "彼は授業中めったに発言しないが、レポートはすばらしい。",
+  "why": "準否定の Rarely が文頭なので does＋S＋原形の倒置。",
+  "wrong": {
+   "he says": "Rarely が文頭にあるので倒置が必要。",
+   "says he": "一般動詞はそのまま主語の前に出せない。does を補う。",
+   "he does say": "does が主語の前に出ていないので倒置ではない。"
+  }
+ },
+ {
+  "id": "TO-H-015",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 2,
+  "card": "TO-03",
+  "type": "空所補充",
+  "stem": "Not a single mistake ( ) in her essay.",
+  "choices": [
+   "I did find",
+   "I found",
+   "found I",
+   "did I find"
+  ],
+  "answer": "did I find",
+  "ja": "彼女の作文には間違いが一つも見つからなかった。",
+  "why": "否定語をふくむ Not a single mistake（目的語）が文頭に出たので did＋S＋原形。",
+  "wrong": {
+   "I found": "否定語をふくむ目的語が文頭に出ているので倒置が必要。",
+   "found I": "一般動詞はそのまま主語の前に出せない。did を補う。",
+   "I did find": "did が主語の前に出ていないので倒置ではない。"
+  }
+ },
+ {
+  "id": "TO-H-016",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 2,
+  "card": "TO-04",
+  "type": "空所補充",
+  "stem": "Hardly ( ) the room when the phone rang.",
+  "choices": [
+   "has she entered",
+   "she entered",
+   "had she entered",
+   "she had entered"
+  ],
+  "answer": "had she entered",
+  "ja": "彼女が部屋に入ったとたんに電話が鳴った。",
+  "why": "Hardly had S p.p. ～ when … の形。先に起きたことを過去完了の倒置で表す。",
+  "wrong": {
+   "she had entered": "Hardly が文頭にあるので had＋S の倒置にする。",
+   "has she entered": "電話が鳴ったのは過去。先に起きたことは過去完了で表す。",
+   "she entered": "倒置しておらず、過去完了にもなっていない。"
+  }
+ },
+ {
+  "id": "TO-H-017",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 2,
+  "card": "TO-09",
+  "type": "空所補充",
+  "stem": "It was not until the next morning ( ) I noticed the mistake.",
+  "choices": [
+   "that",
+   "then",
+   "before",
+   "since"
+  ],
+  "answer": "that",
+  "ja": "翌朝になって初めて私はその間違いに気づいた。",
+  "why": "It is not until ～ that …（～して初めて…）の強調構文。",
+  "wrong": {
+   "since": "since では「～になって初めて」の構文にならない。",
+   "before": "before では It was not until と組み合わない。",
+   "then": "then は副詞で、文と文をつなげない。"
+  }
+ },
+ {
+  "id": "TO-H-018",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 2,
+  "card": "TO-09",
+  "type": "空所補充",
+  "stem": "It was the old bridge ( ) the engineers decided to repair first.",
+  "choices": [
+   "what",
+   "that",
+   "where",
+   "when"
+  ],
+  "answer": "that",
+  "ja": "技術者たちが最初に修理すると決めたのはその古い橋だった。",
+  "why": "repair の目的語 the old bridge を強調した強調構文。that 以下に目的語の欠落がある。",
+  "wrong": {
+   "where": "repair の目的語が欠けているので、関係副詞 where は使えない。",
+   "when": "時を表す語句を強調しているのではない。",
+   "what": "what は先行詞をふくむので the old bridge の後ろには置けない。"
+  }
+ },
+ {
+  "id": "TO-H-019",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 2,
+  "card": "TO-09",
+  "type": "空所補充",
+  "stem": "It was for his kindness, not his wealth, ( ) everyone respected the old man.",
+  "choices": [
+   "that",
+   "because",
+   "which",
+   "why"
+  ],
+  "answer": "that",
+  "ja": "みんながその老人を尊敬していたのは、財産のためではなく親切さのためだった。",
+  "why": "副詞句 for his kindness を強調する It was ～ that。that 以下は完全な文。",
+  "wrong": {
+   "why": "強調構文では that を使う。why は reason などの後ろで使う関係副詞。",
+   "because": "for his kindness に because を重ねると理由の表現が二重になる。",
+   "which": "which の後ろには欠けた要素が必要。everyone respected the old man は完全な文。"
+  }
+ },
+ {
+  "id": "TO-H-020",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 2,
+  "card": "TO-10",
+  "type": "空所補充",
+  "stem": "Which of these cakes was it ( ) you baked yourself?",
+  "choices": [
+   "when",
+   "it",
+   "what",
+   "that"
+  ],
+  "answer": "that",
+  "ja": "これらのケーキのうち、あなたが自分で焼いたのはいったいどれなの？",
+  "why": "Which of these cakes を強調する Wh＋was it that。that 以下は baked の目的語が欠けている。",
+  "wrong": {
+   "what": "疑問詞の強調構文では that でつなぐ。",
+   "when": "時を表す語句を強調しているのではなく、baked の目的語が欠けている。",
+   "it": "it を重ねると強調構文の形にならない。"
+  }
+ },
+ {
+  "id": "TO-H-021",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 3,
+  "card": "TO-01",
+  "type": "空所補充",
+  "stem": "Jack is good at chess, and his sister is, ( ).",
+  "choices": [
+   "either",
+   "neither",
+   "too",
+   "so"
+  ],
+  "answer": "too",
+  "ja": "ジャックはチェスが得意で、妹も得意だ。",
+  "why": "肯定文の文末で「～も」を表すのは too。",
+  "wrong": {
+   "either": "either は否定文の「～も」。前の文は肯定。",
+   "so": "so は文頭で倒置して使う（so is his sister）。文末には置かない。",
+   "neither": "neither は否定への同意。前の文は肯定。"
+  }
+ },
+ {
+  "id": "TO-H-022",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 3,
+  "card": "TO-01",
+  "type": "空所補充",
+  "stem": "\"Our team has been practicing since six this morning.\" \"So ( ) theirs.\"",
+  "choices": [
+   "is",
+   "has",
+   "have",
+   "does"
+  ],
+  "answer": "has",
+  "ja": "「私たちのチームは今朝6時から練習しているんだ。」「彼らのチームもだよ。」",
+  "why": "現在完了進行形は has で受ける。theirs＝their team（単数）なので has。",
+  "wrong": {
+   "have": "theirs はここでは their team（単数）を指すので has。",
+   "is": "前の文は has been practicing（現在完了進行形）。has で受ける。",
+   "does": "完了形は does では受けない。"
+  }
+ },
+ {
+  "id": "TO-H-023",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 3,
+  "card": "TO-03",
+  "type": "空所補充",
+  "stem": "In no way ( ) responsible for the accident.",
+  "choices": [
+   "the driver was",
+   "did the driver",
+   "the driver did",
+   "was the driver"
+  ],
+  "answer": "was the driver",
+  "ja": "運転手にはその事故の責任はまったくなかった。",
+  "why": "否定の副詞句 In no way（まったく～ない）が文頭なので be＋S の倒置。",
+  "wrong": {
+   "the driver was": "In no way が文頭にあるので倒置が必要。",
+   "did the driver": "be responsible の文なので be動詞で倒置する。",
+   "the driver did": "倒置しておらず、be動詞もない。"
+  }
+ },
+ {
+  "id": "TO-H-024",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 3,
+  "card": "TO-06",
+  "type": "空所補充",
+  "stem": "So hard ( ) that she passed the exam easily.",
+  "choices": [
+   "Yui studied",
+   "did Yui study",
+   "studied Yui",
+   "was Yui"
+  ],
+  "answer": "did Yui study",
+  "ja": "ユイはとても熱心に勉強したので、楽に試験に合格した。",
+  "why": "So＋副詞 hard が文頭に出たので、一般動詞の過去は did＋S＋原形で倒置。",
+  "wrong": {
+   "Yui studied": "So＋副詞が文頭に出ると倒置になる。",
+   "was Yui": "hard は「熱心に」という副詞で study を修飾している。be動詞では受けない。",
+   "studied Yui": "一般動詞はそのまま主語の前に出せない。did を補う。"
+  }
+ },
+ {
+  "id": "TO-H-025",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 3,
+  "card": "TO-09",
+  "type": "空所補充",
+  "stem": "It was with great care ( ) the doctor examined the baby.",
+  "choices": [
+   "how",
+   "which",
+   "that",
+   "who"
+  ],
+  "answer": "that",
+  "ja": "医者が赤ちゃんを診察したのは、細心の注意を払ってのことだった。",
+  "why": "副詞句 with great care を強調する It was ～ that。",
+  "wrong": {
+   "which": "which の後ろには欠けた要素が必要。the doctor examined the baby は完全な文。",
+   "how": "強調構文では how を使わない。",
+   "who": "強調されているのは人ではなく副詞句 with great care。"
+  }
+ },
+ {
+  "id": "TO-H-026",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 3,
+  "card": "TO-09",
+  "type": "空所補充",
+  "stem": "It is you, not your brother, ( ) responsible for this.",
+  "choices": [
+   "that are",
+   "that is",
+   "who is",
+   "that be"
+  ],
+  "answer": "that are",
+  "ja": "これに責任があるのは、君のお兄さんではなく君だ。",
+  "why": "主語 you を強調した強調構文。that の後ろの動詞は you に合わせて are。",
+  "wrong": {
+   "that is": "強調構文の that 以下の動詞は、強調された you に合わせる。",
+   "who is": "強調された you に合わせると is ではなく are。",
+   "that be": "動詞の形は原形ではなく、you に合わせた are。"
+  }
+ },
+ {
+  "id": "TO-H-027",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 3,
+  "card": "TO-09",
+  "type": "空所補充",
+  "stem": "It was the second question, not the first, ( ) most students got wrong.",
+  "choices": [
+   "that",
+   "what",
+   "it",
+   "where"
+  ],
+  "answer": "that",
+  "ja": "ほとんどの生徒が間違えたのは、1問目ではなく2問目だった。",
+  "why": "got wrong の目的語を強調した強調構文。that 以下に目的語の欠落がある。",
+  "wrong": {
+   "where": "got の目的語が欠けているので、関係副詞 where は使えない。",
+   "it": "it では got wrong の目的語が重なり、強調構文の形にならない。",
+   "what": "what は先行詞をふくむので名詞の後ろには置けない。"
+  }
+ },
+ {
+  "id": "TO-H-028",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 3,
+  "card": "TO-10",
+  "type": "空所補充",
+  "stem": "Where was it ( ) your parents spent their honeymoon?",
+  "choices": [
+   "where",
+   "what",
+   "which",
+   "that"
+  ],
+  "answer": "that",
+  "ja": "ご両親が新婚旅行を過ごしたのはいったいどこなの？",
+  "why": "疑問詞 Where を強調する Where was it that ～。that 以下は完全な文。",
+  "wrong": {
+   "which": "疑問詞の強調構文では that でつなぐ。",
+   "what": "Where was it の後ろに what は続かない。",
+   "where": "Where を文頭に出しているので、where を重ねることはできない。"
+  }
+ },
+ {
+  "id": "TO-H-029",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 3,
+  "card": "TO-10",
+  "type": "空所補充",
+  "stem": "\"( ) was it that you saw the strange light in the sky?\" \"Last night, around ten.\"",
+  "choices": [
+   "Who",
+   "Which",
+   "When",
+   "What"
+  ],
+  "answer": "When",
+  "ja": "「空に不思議な光を見たのはいったいいつ？」「昨夜の10時ごろ。」",
+  "why": "that 以下は完全な文なので副詞の疑問詞。答えが時なので When。",
+  "wrong": {
+   "What": "that 以下（you saw the strange light）は完全な文で、名詞の欠落がない。",
+   "Which": "that 以下に名詞の欠落がないので which は使えない。",
+   "Who": "that 以下に主語・目的語の欠落がない。答えも人ではない。"
+  }
+ },
+ {
+  "id": "TO-H-030",
+  "unit": "特殊構文",
+  "level": "標準",
+  "set": 3,
+  "card": "TO-10",
+  "type": "空所補充",
+  "stem": "Do you know who ( ) that painted this picture?",
+  "choices": [
+   "was that",
+   "it was",
+   "that was",
+   "was it"
+  ],
+  "answer": "it was",
+  "ja": "この絵を描いたのはいったい誰だったか知っていますか。",
+  "why": "疑問詞の強調構文が間接疑問になると 疑問詞＋it＋was＋that の語順。",
+  "wrong": {
+   "was it": "Do you know の後ろの間接疑問なので平叙文の語順にする。",
+   "that was": "強調構文の it が抜けている。",
+   "was that": "it が抜け、語順も疑問文のまま。"
+  }
+ },
+ {
+  "id": "TO-O-001",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 1,
+  "card": "TO-01",
+  "type": "空所補充",
+  "stem": "Neither of the twins had seen the film before, and ( ).",
+  "choices": [
+   "neither had I",
+   "neither I had",
+   "so had I",
+   "either had I"
+  ],
+  "answer": "neither had I",
+  "ja": "双子のどちらもその映画を見たことがなかったし、私も見たことがなかった。",
+  "why": "主語 Neither of the twins で文全体が否定。過去完了を受けて neither had I。",
+  "wrong": {
+   "neither I had": "neither を文頭に出したら had＋S の倒置にする。",
+   "so had I": "前の文は Neither of ～ で否定の内容。so は使えない。",
+   "either had I": "either は倒置の文頭に置かない。"
+  }
+ },
+ {
+  "id": "TO-O-002",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 1,
+  "card": "TO-01",
+  "type": "空所補充",
+  "stem": "The first plan didn't work, and ( ) the second one.",
+  "choices": [
+   "so did",
+   "neither didn't",
+   "either did",
+   "neither did"
+  ],
+  "answer": "neither did",
+  "ja": "最初の計画はうまくいかなかったし、二番目の計画もだめだった。",
+  "why": "否定の過去形 didn't work を受けるので neither did＋S。",
+  "wrong": {
+   "neither didn't": "neither はそれだけで否定。didn't を重ねると二重否定になる。",
+   "so did": "前の文は否定なので so は使えない。",
+   "either did": "either は倒置の文頭に置かない。"
+  }
+ },
+ {
+  "id": "TO-O-003",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 1,
+  "card": "TO-02",
+  "type": "空所補充",
+  "stem": "\"This soup needs more salt.\" \"( ). I'll add some.\"",
+  "choices": [
+   "So it is",
+   "So it does",
+   "So is it",
+   "So does it"
+  ],
+  "answer": "So it does",
+  "ja": "「このスープ、もっと塩が必要だね。」「本当だ。足しておくよ。」",
+  "why": "同じスープについて「確かにそうだ」と認めるので So＋S＋V。needs を受けて does。",
+  "wrong": {
+   "So does it": "倒置すると「ほかの物も」の意味になる。同じスープについて「その通り」なので倒置しない。",
+   "So it is": "needs は一般動詞なので be動詞では受けない。",
+   "So is it": "語順も動詞も合わない。"
+  }
+ },
+ {
+  "id": "TO-O-004",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 1,
+  "card": "TO-03",
+  "type": "空所補充",
+  "stem": "Not since the war ( ) such a cold winter.",
+  "choices": [
+   "did the country experienced",
+   "the country has experienced",
+   "has the country experienced",
+   "has experienced the country"
+  ],
+  "answer": "has the country experienced",
+  "ja": "戦争以来、この国はこれほど寒い冬を経験したことがない。",
+  "why": "否定の Not since ～ が文頭なので倒置。since と組む現在完了 has＋S＋p.p.。",
+  "wrong": {
+   "the country has experienced": "Not since ～ は否定の副詞句なので倒置が必要。",
+   "did the country experienced": "did の後ろの動詞は原形。また since と結びつくのは現在完了。",
+   "has experienced the country": "has の直後に主語が来る。"
+  }
+ },
+ {
+  "id": "TO-O-005",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 1,
+  "card": "TO-03",
+  "type": "空所補充",
+  "stem": "At no time ( ) that the plan might fail.",
+  "choices": [
+   "did it occur to us",
+   "it did occur to us",
+   "occurred it to us",
+   "it occurred to us"
+  ],
+  "answer": "did it occur to us",
+  "ja": "その計画が失敗するかもしれないとは、一度も思わなかった。",
+  "why": "At no time（一度も～ない）が文頭なので倒置。it occurs to 人 の一般動詞を did＋S＋原形にする。",
+  "wrong": {
+   "it occurred to us": "At no time が文頭にあるので倒置が必要。",
+   "it did occur to us": "did が主語の前に出ていないので倒置ではない。",
+   "occurred it to us": "一般動詞はそのまま主語の前に出せない。did を補う。"
+  }
+ },
+ {
+  "id": "TO-O-006",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 1,
+  "card": "TO-03",
+  "type": "空所補充",
+  "stem": "She didn't call me, nor ( ) me an email.",
+  "choices": [
+   "she did send",
+   "did she send",
+   "she sent",
+   "sent she"
+  ],
+  "answer": "did she send",
+  "ja": "彼女は私に電話をしてこなかったし、メールも送ってこなかった。",
+  "why": "否定の接続詞 nor の後ろは倒置。一般動詞の過去なので did＋S＋原形。",
+  "wrong": {
+   "she sent": "nor の後ろは倒置して疑問文の語順にする。",
+   "sent she": "一般動詞はそのまま主語の前に出せない。did を補う。",
+   "she did send": "did が主語の前に出ていないので倒置ではない。"
+  }
+ },
+ {
+  "id": "TO-O-007",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 1,
+  "card": "TO-05",
+  "type": "空所補充",
+  "stem": "Only when ( ) the final page did I understand the title of the novel.",
+  "choices": [
+   "reached I",
+   "did I reach",
+   "I reached",
+   "had I reached"
+  ],
+  "answer": "I reached",
+  "ja": "最後のページにたどり着いて初めて、私はその小説の題名の意味がわかった。",
+  "why": "Only when 節の中は倒置しない。倒置するのは後ろの主節。",
+  "wrong": {
+   "did I reach": "倒置するのは主節（did I understand）だけ。when 節の中は普通の語順。",
+   "had I reached": "when 節の中は倒置しない。",
+   "reached I": "when 節の中は普通の語順のまま。"
+  }
+ },
+ {
+  "id": "TO-O-008",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 1,
+  "card": "TO-09",
+  "type": "空所補充",
+  "stem": "It was only after the guests had left ( ) how tired she was.",
+  "choices": [
+   "did she notice",
+   "when she noticed",
+   "that did she notice",
+   "that she noticed"
+  ],
+  "answer": "that she noticed",
+  "ja": "客が帰ってから初めて、彼女は自分がどれほど疲れているかに気づいた。",
+  "why": "It was only after ～ that … の強調構文。that 以下は平叙文の語順で倒置しない。",
+  "wrong": {
+   "did she notice": "It was ～ that の強調構文なので that が必要。",
+   "that did she notice": "強調構文の that 以下は倒置しない。",
+   "when she noticed": "強調構文では when ではなく that でつなぐ。"
+  }
+ },
+ {
+  "id": "TO-O-009",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 1,
+  "card": "TO-09",
+  "type": "空所補充",
+  "stem": "It is I who ( ) to blame for the delay.",
+  "choices": [
+   "is",
+   "are",
+   "am",
+   "be"
+  ],
+  "answer": "am",
+  "ja": "遅れの責任があるのは私だ。",
+  "why": "主語 I を強調した強調構文。who の後ろの動詞は I に合わせて am。",
+  "wrong": {
+   "is": "強調構文の who 以下の動詞は、強調された I に合わせる。",
+   "are": "強調された I に合わせると am。",
+   "be": "動詞の形は原形ではなく、I に合わせた am。"
+  }
+ },
+ {
+  "id": "TO-O-010",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 1,
+  "card": "TO-10",
+  "type": "空所補充",
+  "stem": "To whom was it ( ) you lent your dictionary?",
+  "choices": [
+   "which",
+   "what",
+   "whom",
+   "that"
+  ],
+  "answer": "that",
+  "ja": "あなたが辞書を貸した相手はいったい誰なの？",
+  "why": "To whom を強調する Wh＋was it that。that 以下は lent ～ to 人 の to 人 が欠けた形。",
+  "wrong": {
+   "whom": "To whom を文頭に出しているので whom を重ねることはできない。",
+   "which": "疑問詞の強調構文では that でつなぐ。",
+   "what": "To whom was it の後ろに what は続かない。"
+  }
+ },
+ {
+  "id": "TO-O-011",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 2,
+  "card": "TO-01",
+  "type": "空所補充",
+  "stem": "If you go to the festival, ( ).",
+  "choices": [
+   "so will I",
+   "so am I",
+   "I will so",
+   "so do I"
+  ],
+  "answer": "so will I",
+  "ja": "あなたが祭りに行くなら、私も行く。",
+  "why": "主節は未来のことなので、will を使って so will I。",
+  "wrong": {
+   "so do I": "祭りに行くのはこれからのこと。現在形 do では未来を表せない。",
+   "so am I": "be動詞の文ではない。",
+   "I will so": "so を文頭に出して so＋will＋I の倒置にする。"
+  }
+ },
+ {
+  "id": "TO-O-012",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 2,
+  "card": "TO-01",
+  "type": "空所補充",
+  "stem": "None of the students could answer the question, and ( ) the teacher.",
+  "choices": [
+   "so could",
+   "neither could",
+   "neither couldn't",
+   "either could"
+  ],
+  "answer": "neither could",
+  "ja": "生徒は誰もその問題に答えられなかったし、先生も答えられなかった。",
+  "why": "主語 None of ～ で文全体が否定。助動詞 could を使って neither could＋S。",
+  "wrong": {
+   "neither couldn't": "neither はそれだけで否定。couldn't を重ねると二重否定になる。",
+   "so could": "None of ～ の文は否定の内容なので so は使えない。",
+   "either could": "either は倒置の文頭に置かない。"
+  }
+ },
+ {
+  "id": "TO-O-013",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 2,
+  "card": "TO-03",
+  "type": "空所補充",
+  "stem": "By no means ( ) to give up their dream.",
+  "choices": [
+   "are the members going",
+   "are going the members",
+   "do the members go",
+   "the members are going"
+  ],
+  "answer": "are the members going",
+  "ja": "メンバーたちは決して夢をあきらめるつもりはない。",
+  "why": "By no means（決して～ない）が文頭なので、be going to の be が主語の前に出る。",
+  "wrong": {
+   "the members are going": "By no means が文頭にあるので倒置が必要。",
+   "do the members go": "be going to の文なので be動詞で倒置する。",
+   "are going the members": "be動詞の直後に主語が来る。"
+  }
+ },
+ {
+  "id": "TO-O-014",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 2,
+  "card": "TO-03",
+  "type": "空所補充",
+  "stem": "Not for a moment ( ) that he was lying.",
+  "choices": [
+   "believed I",
+   "I didn't believe",
+   "I believed",
+   "did I believe"
+  ],
+  "answer": "did I believe",
+  "ja": "彼がうそをついているとは一瞬たりとも思わなかった。",
+  "why": "Not for a moment（一瞬も～ない）が文頭なので did＋S＋原形の倒置。",
+  "wrong": {
+   "I believed": "Not for a moment は否定の副詞句なので倒置が必要。",
+   "believed I": "一般動詞はそのまま主語の前に出せない。did を補う。",
+   "I didn't believe": "倒置しておらず、not を重ねると二重否定にもなる。"
+  }
+ },
+ {
+  "id": "TO-O-015",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 2,
+  "card": "TO-03",
+  "type": "空所補充",
+  "stem": "Not once ( ) her promise to help us.",
+  "choices": [
+   "she broke",
+   "she has broken",
+   "has she broken",
+   "did she broke"
+  ],
+  "answer": "has she broken",
+  "ja": "彼女は私たちを助けるという約束を一度も破ったことがない。",
+  "why": "Not once（一度も～ない）が文頭なので疑問文の語順。現在完了 has＋S＋p.p.。",
+  "wrong": {
+   "she has broken": "Not once が文頭にあるので倒置が必要。",
+   "did she broke": "did の後ろの動詞は原形。",
+   "she broke": "倒置していない。"
+  }
+ },
+ {
+  "id": "TO-O-016",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 2,
+  "card": "TO-05",
+  "type": "空所補充",
+  "stem": "Only rarely ( ) in this part of the country.",
+  "choices": [
+   "is it snow",
+   "does it snow",
+   "it snows",
+   "snows it"
+  ],
+  "answer": "does it snow",
+  "ja": "この地方ではめったに雪が降らない。",
+  "why": "Only rarely が文頭に出ると倒置。一般動詞の現在形なので does＋S＋原形。",
+  "wrong": {
+   "it snows": "Only＋副詞が文頭にあるので倒置が必要。",
+   "snows it": "一般動詞はそのまま主語の前に出せない。does を補う。",
+   "is it snow": "snow は動詞なので be動詞で倒置しない。"
+  }
+ },
+ {
+  "id": "TO-O-017",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 2,
+  "card": "TO-05",
+  "type": "空所補充",
+  "stem": "Only by working together ( ) this difficult problem.",
+  "choices": [
+   "can solve we",
+   "solve we can",
+   "can we solve",
+   "we can solve"
+  ],
+  "answer": "can we solve",
+  "ja": "協力することによってのみ、この難しい問題を解決できる。",
+  "why": "Only by ～ が文頭に出たので助動詞 can＋S＋原形の倒置。",
+  "wrong": {
+   "we can solve": "Only＋副詞句が文頭にあるので倒置が必要。",
+   "solve we can": "助動詞 can が主語の前に出る形にする。",
+   "can solve we": "can の直後に主語が来る。"
+  }
+ },
+ {
+  "id": "TO-O-018",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 2,
+  "card": "TO-09",
+  "type": "空所補充",
+  "stem": "It was not until she read the letter ( ) the truth.",
+  "choices": [
+   "did she know",
+   "that did she know",
+   "when she knew",
+   "that she knew"
+  ],
+  "answer": "that she knew",
+  "ja": "手紙を読んで初めて、彼女は真実を知った。",
+  "why": "It was not until ～ that … の強調構文。that 以下は平叙文の語順。",
+  "wrong": {
+   "did she know": "It was ～ that の強調構文なので that が必要。",
+   "when she knew": "強調構文では when ではなく that でつなぐ。",
+   "that did she know": "強調構文の that 以下は倒置しない。"
+  }
+ },
+ {
+  "id": "TO-O-019",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 2,
+  "card": "TO-09",
+  "type": "空所補充",
+  "stem": "It was the person sitting next to me on the train ( ) my wallet.",
+  "choices": [
+   "that found",
+   "found",
+   "that found it",
+   "that he found"
+  ],
+  "answer": "that found",
+  "ja": "私の財布を見つけてくれたのは、電車で隣に座っていた人だった。",
+  "why": "主語を強調した強調構文なので、that の直後に動詞 found が来る。",
+  "wrong": {
+   "that he found": "主語を強調しているので that 以下に主語 he は入らない。",
+   "found": "強調構文の that が抜けている。",
+   "that found it": "my wallet が目的語なので it を加えると目的語が重なる。"
+  }
+ },
+ {
+  "id": "TO-O-020",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 2,
+  "card": "TO-10",
+  "type": "空所補充",
+  "stem": "I wonder ( ) that made her so angry.",
+  "choices": [
+   "it was what",
+   "what it was",
+   "what was it",
+   "was it what"
+  ],
+  "answer": "what it was",
+  "ja": "彼女をあんなに怒らせたのはいったい何だったのだろう。",
+  "why": "疑問詞の強調構文が間接疑問になると 疑問詞＋it＋was＋that の語順。",
+  "wrong": {
+   "what was it": "I wonder の後ろの間接疑問なので平叙文の語順にする。",
+   "it was what": "疑問詞 what が先頭に来る。",
+   "was it what": "疑問詞が先頭に来ず、語順も疑問文のまま。"
+  }
+ },
+ {
+  "id": "TO-O-021",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 3,
+  "card": "TO-01",
+  "type": "空所補充",
+  "stem": "Mr. Kato had never driven abroad before, and ( ) his wife.",
+  "choices": [
+   "neither has",
+   "neither had",
+   "so had",
+   "nor hadn't"
+  ],
+  "answer": "neither had",
+  "ja": "加藤さんはそれまで外国で運転したことがなかったし、奥さんもなかった。",
+  "why": "never をふくむ過去完了の否定を受けて neither had＋S。",
+  "wrong": {
+   "neither has": "前の文は過去完了なので had。",
+   "nor hadn't": "nor はそれだけで否定。hadn't を重ねると二重否定になる。",
+   "so had": "never をふくむ否定の文なので so は使えない。"
+  }
+ },
+ {
+  "id": "TO-O-022",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 3,
+  "card": "TO-01",
+  "type": "空所補充",
+  "stem": "Ken was told to stay home, and so ( ) his brother.",
+  "choices": [
+   "did",
+   "had",
+   "was",
+   "were"
+  ],
+  "answer": "was",
+  "ja": "ケンは家にいるように言われ、弟もそうだった。",
+  "why": "受け身 was told の be動詞を使い、主語が単数なので so was＋S。",
+  "wrong": {
+   "did": "前の文は was told（受け身）。be動詞で受ける。",
+   "had": "前の文は過去完了ではない。",
+   "were": "後ろの主語 his brother は単数。"
+  }
+ },
+ {
+  "id": "TO-O-023",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 3,
+  "card": "TO-03",
+  "type": "空所補充",
+  "stem": "Nowhere else ( ) such fresh fish at such low prices.",
+  "choices": [
+   "can you buy",
+   "can't you buy",
+   "buy you can",
+   "you can buy"
+  ],
+  "answer": "can you buy",
+  "ja": "これほど新鮮な魚をこんなに安く買える場所はほかにない。",
+  "why": "否定の Nowhere else（ほかのどこでも～ない）が文頭なので can＋S＋原形。",
+  "wrong": {
+   "you can buy": "Nowhere else が文頭にあるので倒置が必要。",
+   "buy you can": "助動詞 can が主語の前に出る形にする。",
+   "can't you buy": "Nowhere がすでに否定なので can't を重ねると二重否定になる。"
+  }
+ },
+ {
+  "id": "TO-O-024",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 3,
+  "card": "TO-03",
+  "type": "空所補充",
+  "stem": "No longer ( ) open to tourists.",
+  "choices": [
+   "the old castle does",
+   "does the old castle",
+   "the old castle is",
+   "is the old castle"
+  ],
+  "answer": "is the old castle",
+  "ja": "その古城はもう観光客に公開されていない。",
+  "why": "否定の No longer が文頭なので倒置。be open の be が主語の前に出る。",
+  "wrong": {
+   "the old castle is": "No longer が文頭にあるので倒置が必要。",
+   "does the old castle": "be open（開いている）の文なので be動詞で倒置する。",
+   "the old castle does": "倒置しておらず、be動詞もない。"
+  }
+ },
+ {
+  "id": "TO-O-025",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 3,
+  "card": "TO-03",
+  "type": "空所補充",
+  "stem": "Hardly ever ( ) to watch TV these days.",
+  "choices": [
+   "I have time",
+   "I do have time",
+   "am I having time",
+   "do I have time"
+  ],
+  "answer": "do I have time",
+  "ja": "最近はテレビを見る時間がほとんどない。",
+  "why": "Hardly ever（ほとんど～ない）が文頭なので do＋S＋原形の倒置。",
+  "wrong": {
+   "I have time": "準否定の Hardly ever が文頭にあるので倒置が必要。",
+   "am I having time": "have time（時間がある）は状態を表すので進行形にしない。",
+   "I do have time": "do が主語の前に出ていないので倒置ではない。"
+  }
+ },
+ {
+  "id": "TO-O-026",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 3,
+  "card": "TO-05",
+  "type": "空所補充",
+  "stem": "Only then ( ) the importance of her advice.",
+  "choices": [
+   "did I realize",
+   "I did realize",
+   "realized I",
+   "I realized"
+  ],
+  "answer": "did I realize",
+  "ja": "そのとき初めて、私は彼女の助言の大切さに気づいた。",
+  "why": "Only then（そのとき初めて）が文頭なので did＋S＋原形の倒置。",
+  "wrong": {
+   "I realized": "Only then が文頭にあるので倒置が必要。",
+   "realized I": "一般動詞はそのまま主語の前に出せない。did を補う。",
+   "I did realize": "did が主語の前に出ていないので倒置ではない。"
+  }
+ },
+ {
+  "id": "TO-O-027",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 3,
+  "card": "TO-05",
+  "type": "空所補充",
+  "stem": "Only if you finish your homework ( ) go out.",
+  "choices": [
+   "you will be allowed to",
+   "will you be allowed to",
+   "you are allowed to",
+   "allowed you will be to"
+  ],
+  "answer": "will you be allowed to",
+  "ja": "宿題を終わらせた場合にだけ、外出を許される。",
+  "why": "Only if ～ が文頭に出ると主節が倒置。will＋S＋be allowed to。",
+  "wrong": {
+   "you will be allowed to": "Only if ～ が文頭にあるので主節は倒置する。",
+   "you are allowed to": "倒置していない。",
+   "allowed you will be to": "助動詞 will が主語の前に出る形にする。"
+  }
+ },
+ {
+  "id": "TO-O-028",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 3,
+  "card": "TO-09",
+  "type": "空所補充",
+  "stem": "It was through volunteer work ( ) many good friends.",
+  "choices": [
+   "where I made",
+   "that I made them",
+   "that I made",
+   "which I made"
+  ],
+  "answer": "that I made",
+  "ja": "私がたくさんのよい友だちを作ったのは、ボランティア活動を通じてだった。",
+  "why": "副詞句 through volunteer work を強調する It was ～ that。that 以下は完全な文。",
+  "wrong": {
+   "that I made them": "make の目的語 many good friends がすでにあるので them は不要。",
+   "where I made": "強調構文では where を使わず that でつなぐ。",
+   "which I made": "which の後ろには欠けた要素が必要。また前置詞句は which で受けない。"
+  }
+ },
+ {
+  "id": "TO-O-029",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 3,
+  "card": "TO-09",
+  "type": "空所補充",
+  "stem": "It was the noise from the construction site ( ) me awake all night.",
+  "choices": [
+   "that it kept",
+   "that kept",
+   "where kept",
+   "what kept"
+  ],
+  "answer": "that kept",
+  "ja": "私を一晩中眠らせなかったのは、工事現場の騒音だった。",
+  "why": "主語を強調した強調構文なので、that の直後に動詞 kept が来る。",
+  "wrong": {
+   "that it kept": "主語を強調しているので that 以下に主語 it は入らない。",
+   "where kept": "強調構文では where を使わない。where の後ろに主語もない。",
+   "what kept": "what は先行詞をふくむので名詞の後ろには置けない。"
+  }
+ },
+ {
+  "id": "TO-O-030",
+  "unit": "特殊構文",
+  "level": "応用",
+  "set": 3,
+  "card": "TO-10",
+  "type": "空所補充",
+  "stem": "( ) is it that keeps you so busy these days?",
+  "choices": [
+   "Why",
+   "How",
+   "What",
+   "Where"
+  ],
+  "answer": "What",
+  "ja": "最近あなたをそんなに忙しくさせているのはいったい何なの？",
+  "why": "that 以下は主語が欠けているので、名詞の疑問詞 What。",
+  "wrong": {
+   "Why": "that の直後に主語がなく keeps が来ているので、主語になる疑問詞が必要。",
+   "How": "how は副詞なので keeps の主語になれない。",
+   "Where": "where は副詞なので keeps の主語になれない。"
+  }
+ }
+]

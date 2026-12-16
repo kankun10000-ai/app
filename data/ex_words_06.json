@@ -1,0 +1,4907 @@
+{
+ "renewable|adj": {
+  "ja": "再生可能な",
+  "note": "renewable energy＝再生可能エネルギー",
+  "ex": {
+   "en": "The town plans to get all its electricity from ( ) sources such as wind by 2040.",
+   "ans": "renewable",
+   "ch": [
+    "renewable",
+    "toxic",
+    "temporary",
+    "typical"
+   ],
+   "ja": "その町は2040年までに、風力などの再生可能な供給源から全電力を得る計画だ。"
+  }
+ },
+ "responsible|adj": {
+  "ja": "責任がある・責任感のある",
+  "note": "be responsible for ～に責任がある",
+  "ex": {
+   "en": "As a ( ) citizen, you should vote in every election.",
+   "ans": "responsible",
+   "ch": [
+    "responsible",
+    "similar",
+    "toxic",
+    "severe"
+   ],
+   "ja": "責任ある市民として、すべての選挙で投票すべきだ。"
+  }
+ },
+ "scientific|adj": {
+  "ja": "科学的な",
+  "note": "science 名 科学／scientist 名 科学者",
+  "ex": {
+   "en": "The researchers need more ( ) evidence before they can say the new medicine is safe.",
+   "ans": "scientific",
+   "ch": [
+    "scientific",
+    "renewable",
+    "toxic",
+    "temporary"
+   ],
+   "ja": "研究者たちは、新薬が安全だと言えるまでにさらなる科学的証拠を必要としている。"
+  }
+ },
+ "severe|adj": {
+  "ja": "厳しい・深刻な",
+  "note": "severe pain 激痛／severe weather",
+  "ex": {
+   "en": "The village had a ( ) shortage of water after three months without rain.",
+   "ans": "severe",
+   "ch": [
+    "severe",
+    "renewable",
+    "scientific",
+    "sustainable"
+   ],
+   "ja": "3か月雨が降らず、その村は深刻な水不足に陥った。"
+  }
+ },
+ "significant|adj": {
+  "ja": "重要な・著しい",
+  "note": "significance 名 重要性",
+  "ex": {
+   "en": "Online shopping has made a ( ) change in the way people buy books.",
+   "ans": "significant",
+   "ch": [
+    "significant",
+    "toxic",
+    "renewable",
+    "responsible"
+   ],
+   "ja": "ネット通販は、人々の本の買い方に大きな変化をもたらした。"
+  }
+ },
+ "significantly|adv": {
+  "ja": "著しく・大幅に",
+  "note": "＝considerably",
+  "ex": {
+   "en": "Thanks to the new bike lanes, traffic accidents in the city have dropped ( ).",
+   "ans": "significantly",
+   "ch": [
+    "significantly",
+    "typically",
+    "thus",
+    "additionally"
+   ],
+   "ja": "新しい自転車専用レーンのおかげで、市内の交通事故は大幅に減った。"
+  }
+ },
+ "similar|adj": {
+  "ja": "似ている",
+  "note": "be similar to ～に似ている",
+  "ex": {
+   "en": "My sister and I have ( ) tastes in music, so we often go to concerts together.",
+   "ans": "similar",
+   "ch": [
+    "similar",
+    "severe",
+    "toxic",
+    "renewable"
+   ],
+   "ja": "姉と私は音楽の好みが似ているので、よく一緒にコンサートに行く。"
+  }
+ },
+ "social|adj": {
+  "ja": "社会の・社交の",
+  "note": "society 名 社会",
+  "ex": {
+   "en": "Volunteering at the food bank helped him improve his ( ) skills.",
+   "ans": "social",
+   "ch": [
+    "social",
+    "toxic",
+    "renewable",
+    "severe"
+   ],
+   "ja": "フードバンクでのボランティアは、彼が人付き合いの能力を高めるのに役立った。"
+  }
+ },
+ "specific|adj": {
+  "ja": "明確な・特定の",
+  "note": "specify 動 明記する",
+  "ex": {
+   "en": "Could you give me a ( ) date for the meeting instead of saying \"sometime next week\"?",
+   "ans": "specific",
+   "ch": [
+    "specific",
+    "toxic",
+    "severe",
+    "renewable"
+   ],
+   "ja": "「来週のどこか」ではなく、会議の具体的な日付を教えてもらえますか。"
+  }
+ },
+ "sustainable|adj": {
+  "ja": "持続可能な",
+  "note": "sustain 動 維持する",
+  "ex": {
+   "en": "The farmers are trying to find a ( ) way to grow rice without damaging the soil.",
+   "ans": "sustainable",
+   "ch": [
+    "sustainable",
+    "toxic",
+    "severe",
+    "abstract"
+   ],
+   "ja": "農家の人々は、土壌を傷めずに米を育てる持続可能な方法を探している。"
+  }
+ },
+ "temporary|adj": {
+  "ja": "一時的な",
+  "note": "⇔ permanent 永久的な",
+  "ex": {
+   "en": "While the library is being repaired, books are kept in a ( ) building near the station.",
+   "ans": "temporary",
+   "ch": [
+    "temporary",
+    "toxic",
+    "severe",
+    "abstract"
+   ],
+   "ja": "図書館の修理中、本は駅近くの仮の建物に保管されている。"
+  }
+ },
+ "thus|adv": {
+  "ja": "このように・したがって",
+  "note": "＝therefore",
+  "ex": {
+   "en": "The bridge was closed for repairs; ( ), we had to take a long way around.",
+   "ans": "thus",
+   "ch": [
+    "thus",
+    "typically",
+    "significantly",
+    "barely"
+   ],
+   "ja": "橋が修理で通行止めだったので、私たちは遠回りしなければならなかった。"
+  }
+ },
+ "toxic|adj": {
+  "ja": "有毒な",
+  "note": "toxin 名 毒素",
+  "ex": {
+   "en": "The factory was fined for dumping ( ) chemicals into the river.",
+   "ans": "toxic",
+   "ch": [
+    "toxic",
+    "unique",
+    "social",
+    "abstract"
+   ],
+   "ja": "その工場は川に有毒な化学物質を捨てたため罰金を科された。"
+  }
+ },
+ "typical|adj": {
+  "ja": "典型的な",
+  "note": "be typical of ～に特有の・らしい",
+  "ex": {
+   "en": "Rice, miso soup, and grilled fish make up a ( ) Japanese breakfast.",
+   "ans": "typical",
+   "ch": [
+    "typical",
+    "toxic",
+    "severe",
+    "responsible"
+   ],
+   "ja": "ご飯、みそ汁、焼き魚で典型的な日本の朝食になる。"
+  }
+ },
+ "typically|adv": {
+  "ja": "典型的に・普通は",
+  "note": "＝usually",
+  "ex": {
+   "en": "In this region, the rainy season ( ) begins in early June.",
+   "ans": "typically",
+   "ch": [
+    "typically",
+    "thus",
+    "additionally",
+    "accordingly"
+   ],
+   "ja": "この地域では、梅雨はふつう6月上旬に始まる。"
+  }
+ },
+ "unique|adj": {
+  "ja": "独特の・唯一の",
+  "note": "be unique to ～に特有の",
+  "ex": {
+   "en": "Each snowflake has a ( ) shape, so no two are exactly alike.",
+   "ans": "unique",
+   "ch": [
+    "unique",
+    "toxic",
+    "severe",
+    "aggressive"
+   ],
+   "ja": "雪の結晶はそれぞれ独自の形をしているので、まったく同じものは2つとない。"
+  }
+ },
+ "abstract|adj": {
+  "ja": "抽象的な",
+  "note": "⇔ concrete 具体的な",
+  "ex": {
+   "en": "Young children often find ( ) ideas like \"justice\" hard to understand.",
+   "ans": "abstract",
+   "ch": [
+    "abstract",
+    "toxic",
+    "bare",
+    "renewable"
+   ],
+   "ja": "幼い子どもは「正義」のような抽象的な考えを理解しにくいことが多い。"
+  }
+ },
+ "accordingly|adv": {
+  "ja": "それに応じて",
+  "note": "文頭では「したがって」の意",
+  "ex": {
+   "en": "The weather forecast said it would snow, so we dressed ( ).",
+   "ans": "accordingly",
+   "ch": [
+    "accordingly",
+    "annually",
+    "automatically",
+    "barely"
+   ],
+   "ja": "天気予報で雪になると言っていたので、私たちはそれに合った服装をした。"
+  }
+ },
+ "additionally|adv": {
+  "ja": "さらに・加えて",
+  "note": "＝in addition, moreover",
+  "ex": {
+   "en": "The hotel offers free breakfast. ( ), guests can use the pool at no cost.",
+   "ans": "Additionally",
+   "ch": [
+    "Additionally",
+    "Barely",
+    "Roughly",
+    "Mentally"
+   ],
+   "ja": "そのホテルは朝食が無料だ。さらに、宿泊客はプールを無料で使える。"
+  }
+ },
+ "aggressive|adj": {
+  "ja": "攻撃的な",
+  "note": "aggression 名 攻撃（性）",
+  "ex": {
+   "en": "Some drivers become ( ) and honk their horns when they are stuck in traffic.",
+   "ans": "aggressive",
+   "ch": [
+    "aggressive",
+    "abstract",
+    "renewable",
+    "scientific"
+   ],
+   "ja": "渋滞にはまると攻撃的になってクラクションを鳴らす運転手もいる。"
+  }
+ },
+ "alert|adj": {
+  "ja": "油断のない",
+  "note": "be alert to ～に油断なく注意している",
+  "ex": {
+   "en": "The guard dog was ( ) to every small sound around the house.",
+   "ans": "alert",
+   "ch": [
+    "alert",
+    "toxic",
+    "abstract",
+    "bare"
+   ],
+   "ja": "番犬は家の周りのどんな小さな音にも油断なく注意を払っていた。"
+  }
+ },
+ "ambitious|adj": {
+  "ja": "野心的な",
+  "note": "ambition 名 野心",
+  "ex": {
+   "en": "The ( ) young player dreams of playing in the World Cup someday.",
+   "ans": "ambitious",
+   "ch": [
+    "ambitious",
+    "toxic",
+    "blank",
+    "bare"
+   ],
+   "ja": "その野心的な若い選手は、いつかワールドカップでプレーすることを夢見ている。"
+  }
+ },
+ "annoying|adj": {
+  "ja": "いらいらさせる",
+  "note": "annoyed（人が）いらいらした",
+  "ex": {
+   "en": "The ( ) noise from the construction site kept me awake all night.",
+   "ans": "annoying",
+   "ch": [
+    "annoying",
+    "abstract",
+    "scientific",
+    "ambitious"
+   ],
+   "ja": "工事現場からのうるさい騒音で、私は一晩中眠れなかった。"
+  }
+ },
+ "annually|adv": {
+  "ja": "毎年・年に一度",
+  "note": "annual 形 毎年の",
+  "ex": {
+   "en": "The music festival in our town is held ( ), usually in August.",
+   "ans": "annually",
+   "ch": [
+    "annually",
+    "barely",
+    "basically",
+    "additionally"
+   ],
+   "ja": "私たちの町の音楽祭は毎年、たいてい8月に開かれる。"
+  }
+ },
+ "apparent|adj": {
+  "ja": "明白な",
+  "note": "apparently 副 どうやら～らしい",
+  "ex": {
+   "en": "It soon became ( ) that nobody had read the instructions.",
+   "ans": "apparent",
+   "ch": [
+    "apparent",
+    "toxic",
+    "ambitious",
+    "bare"
+   ],
+   "ja": "誰も説明書を読んでいなかったことがすぐに明らかになった。"
+  }
+ },
+ "automatically|adv": {
+  "ja": "自動的に",
+  "note": "automatic 形 自動の",
+  "ex": {
+   "en": "The lights in the hallway turn on ( ) when someone walks by.",
+   "ans": "automatically",
+   "ch": [
+    "automatically",
+    "annually",
+    "barely",
+    "accordingly"
+   ],
+   "ja": "廊下の明かりは、誰かが通ると自動的につく。"
+  }
+ },
+ "bare|adj": {
+  "ja": "裸の・むき出しの",
+  "note": "barefoot 副 素足で",
+  "ex": {
+   "en": "It is dangerous to walk on the hot sand in ( ) feet.",
+   "ans": "bare",
+   "ch": [
+    "bare",
+    "blank",
+    "abstract",
+    "toxic"
+   ],
+   "ja": "熱い砂の上を素足で歩くのは危険だ。"
+  }
+ },
+ "barely|adv": {
+  "ja": "かろうじて",
+  "note": "＝hardly と区別（barelyは「なんとか～する」）",
+  "ex": {
+   "en": "I was so tired that I could ( ) keep my eyes open during the lecture.",
+   "ans": "barely",
+   "ch": [
+    "barely",
+    "annually",
+    "basically",
+    "automatically"
+   ],
+   "ja": "とても疲れていて、講義中かろうじて目を開けていられるほどだった。"
+  }
+ },
+ "basically|adv": {
+  "ja": "基本的に",
+  "note": "basic 形 基本の",
+  "ex": {
+   "en": "( ), the game is simple: you just have to throw the ball into the basket.",
+   "ans": "Basically",
+   "ch": [
+    "Basically",
+    "Barely",
+    "Annually",
+    "Automatically"
+   ],
+   "ja": "基本的にそのゲームは簡単で、ボールをかごに投げ入れるだけだ。"
+  }
+ },
+ "blank|adj": {
+  "ja": "白紙の・空欄の",
+  "note": "名 空欄",
+  "ex": {
+   "en": "Please don't leave any questions ( ) on the answer sheet.",
+   "ans": "blank",
+   "ch": [
+    "blank",
+    "bare",
+    "bold",
+    "broad"
+   ],
+   "ja": "解答用紙の問題を空欄のままにしないでください。"
+  }
+ },
+ "blind|adj": {
+  "ja": "目の見えない",
+  "note": "be blind to ～に気づかない",
+  "ex": {
+   "en": "The ( ) man walked safely along the street with the help of his guide dog.",
+   "ans": "blind",
+   "ch": [
+    "blind",
+    "bold",
+    "blank",
+    "broad"
+   ],
+   "ja": "その目の見えない男性は盲導犬の助けで安全に通りを歩いた。"
+  }
+ },
+ "bold|adj": {
+  "ja": "大胆な",
+  "note": "太字の の意も",
+  "ex": {
+   "en": "It was a ( ) decision to quit her job and start a business with no savings.",
+   "ans": "bold",
+   "ch": [
+    "bold",
+    "blind",
+    "blank",
+    "bare"
+   ],
+   "ja": "貯金もないのに仕事を辞めて起業するとは大胆な決断だった。"
+  }
+ },
+ "bound|adj": {
+  "ja": "きっと～する・～行きの",
+  "note": "be bound for ～行きの",
+  "ex": {
+   "en": "This train is ( ) for Osaka, so please check before you get on.",
+   "ans": "bound",
+   "ch": [
+    "bound",
+    "bold",
+    "blank",
+    "broad"
+   ],
+   "ja": "この電車は大阪行きなので、乗る前に確認してください。"
+  }
+ },
+ "brilliant|adj": {
+  "ja": "輝かしい・見事な",
+  "note": "＝excellent, bright",
+  "ex": {
+   "en": "Using an empty bottle as a flower vase was a ( ) idea.",
+   "ans": "brilliant",
+   "ch": [
+    "brilliant",
+    "blind",
+    "bare",
+    "blank"
+   ],
+   "ja": "空きびんを花びんとして使うのは見事なアイデアだった。"
+  }
+ },
+ "broad|adj": {
+  "ja": "幅の広い",
+  "note": "⇔ narrow／abroad 副 海外に",
+  "ex": {
+   "en": "The new road is ( ) enough for two trucks to pass each other.",
+   "ans": "broad",
+   "ch": [
+    "broad",
+    "blind",
+    "bold",
+    "bare"
+   ],
+   "ja": "新しい道路は、トラック2台がすれ違えるほど広い。"
+  }
+ },
+ "casual|adj": {
+  "ja": "くだけた・普段着の",
+  "note": "⇔ formal",
+  "ex": {
+   "en": "You can wear ( ) clothes like jeans to the school festival party.",
+   "ans": "casual",
+   "ch": [
+    "casual",
+    "classical",
+    "blind",
+    "bare"
+   ],
+   "ja": "文化祭の打ち上げにはジーンズのような普段着で来てよい。"
+  }
+ },
+ "classical|adj": {
+  "ja": "古典の",
+  "note": "classic（定番の・一流の）と区別",
+  "ex": {
+   "en": "Students in this course read ( ) Greek and Roman literature.",
+   "ans": "classical",
+   "ch": [
+    "classical",
+    "casual",
+    "conscious",
+    "considerable"
+   ],
+   "ja": "この講座の学生は古代ギリシャ・ローマの古典文学を読む。"
+  }
+ },
+ "concrete|adj": {
+  "ja": "具体的な",
+  "note": "⇔ abstract 抽象的な",
+  "ex": {
+   "en": "Your essay would be stronger if you gave some ( ) examples.",
+   "ans": "concrete",
+   "ch": [
+    "concrete",
+    "conscious",
+    "cruel",
+    "contrary"
+   ],
+   "ja": "具体的な例を挙げれば、君の作文はもっと説得力が出るだろう。"
+  }
+ },
+ "conscious|adj": {
+  "ja": "意識している・意識のある",
+  "note": "⇔ unconscious／be conscious of",
+  "ex": {
+   "en": "The man was hit on the head but remained ( ) until the ambulance arrived.",
+   "ans": "conscious",
+   "ch": [
+    "conscious",
+    "concrete",
+    "cruel",
+    "considerable"
+   ],
+   "ja": "男性は頭を打ったが、救急車が来るまで意識を保っていた。"
+  }
+ },
+ "considerable|adj": {
+  "ja": "かなりの",
+  "note": "considerate（思いやりのある）と区別",
+  "ex": {
+   "en": "Building the new stadium will cost a ( ) amount of money.",
+   "ans": "considerable",
+   "ch": [
+    "considerable",
+    "conscious",
+    "cruel",
+    "contrary"
+   ],
+   "ja": "新しいスタジアムの建設にはかなりの費用がかかるだろう。"
+  }
+ },
+ "contaminated|adj": {
+  "ja": "汚染された",
+  "note": "＝polluted",
+  "ex": {
+   "en": "After the flood, people were warned not to drink the ( ) well water.",
+   "ans": "contaminated",
+   "ch": [
+    "contaminated",
+    "convincing",
+    "conscious",
+    "contemporary"
+   ],
+   "ja": "洪水の後、人々は汚染された井戸水を飲まないよう警告された。"
+  }
+ },
+ "contemporary|adj": {
+  "ja": "現代の・同時代の",
+  "note": "名 同時代の人",
+  "ex": {
+   "en": "The museum's new wing displays ( ) art by young artists from Asia.",
+   "ans": "contemporary",
+   "ch": [
+    "contemporary",
+    "contrary",
+    "cruel",
+    "contaminated"
+   ],
+   "ja": "美術館の新館には、アジアの若手芸術家による現代アートが展示されている。"
+  }
+ },
+ "contrary|adj": {
+  "ja": "反対の",
+  "note": "contrary to ～に反して",
+  "ex": {
+   "en": "The two scientists reached ( ) conclusions from the same data.",
+   "ans": "contrary",
+   "ch": [
+    "contrary",
+    "contemporary",
+    "considerable",
+    "conscious"
+   ],
+   "ja": "その2人の科学者は同じデータから正反対の結論に達した。"
+  }
+ },
+ "conventional|adj": {
+  "ja": "従来の・型にはまった",
+  "note": "convention 名 慣習・大会",
+  "ex": {
+   "en": "Instead of a ( ) wedding, they got married on top of a mountain.",
+   "ans": "conventional",
+   "ch": [
+    "conventional",
+    "contrary",
+    "cruel",
+    "convincing"
+   ],
+   "ja": "ふつうの結婚式ではなく、2人は山の頂上で結婚した。"
+  }
+ },
+ "convincing|adj": {
+  "ja": "説得力のある",
+  "note": "convince 人 of ～に…を確信させる",
+  "ex": {
+   "en": "The lawyer presented ( ) evidence that her client was innocent.",
+   "ans": "convincing",
+   "ch": [
+    "convincing",
+    "cruel",
+    "contrary",
+    "conscious"
+   ],
+   "ja": "弁護士は依頼人が無実であるという説得力のある証拠を示した。"
+  }
+ },
+ "cruel|adj": {
+  "ja": "残酷な",
+  "note": "cruelty 名 残酷さ",
+  "ex": {
+   "en": "It is ( ) to leave a dog tied up outside in the freezing cold.",
+   "ans": "cruel",
+   "ch": [
+    "cruel",
+    "casual",
+    "concrete",
+    "classical"
+   ],
+   "ja": "凍えるような寒さの中、犬を外につないだままにするのは残酷だ。"
+  }
+ },
+ "deadly|adj": {
+  "ja": "致命的な",
+  "note": "-lyだが形容詞／＝fatal",
+  "ex": {
+   "en": "The snake's bite can be ( ) if it is not treated quickly.",
+   "ans": "deadly",
+   "ch": [
+    "deadly",
+    "decent",
+    "delicate",
+    "dull"
+   ],
+   "ja": "そのヘビにかまれると、すぐに治療しなければ命に関わることがある。"
+  }
+ },
+ "decent|adj": {
+  "ja": "きちんとした・まともな",
+  "note": "発音[díːsnt]",
+  "ex": {
+   "en": "After working hard for years, he finally found a ( ) job with good pay.",
+   "ans": "decent",
+   "ch": [
+    "decent",
+    "deadly",
+    "dull",
+    "desperate"
+   ],
+   "ja": "何年も懸命に働いた末、彼はついに給料のよいまともな仕事を見つけた。"
+  }
+ },
+ "delicate|adj": {
+  "ja": "繊細な・壊れやすい",
+  "note": "＝fragile",
+  "ex": {
+   "en": "Please handle these old glass ornaments carefully because they are very ( ).",
+   "ans": "delicate",
+   "ch": [
+    "delicate",
+    "decent",
+    "deadly",
+    "eager"
+   ],
+   "ja": "これらの古いガラスの飾りはとても壊れやすいので、丁寧に扱ってください。"
+  }
+ },
+ "demanding|adj": {
+  "ja": "要求が厳しい・きつい",
+  "note": "demand 動 要求する",
+  "ex": {
+   "en": "Being a nurse is a ( ) job that requires both skill and patience.",
+   "ans": "demanding",
+   "ch": [
+    "demanding",
+    "disposable",
+    "evil",
+    "eager"
+   ],
+   "ja": "看護師は技術と忍耐の両方が求められる大変な仕事だ。"
+  }
+ },
+ "desperate|adj": {
+  "ja": "必死の・絶望的な",
+  "note": "be desperate for ～が欲しくてたまらない",
+  "ex": {
+   "en": "The lost hikers were ( ) for food and water after two days in the forest.",
+   "ans": "desperate",
+   "ch": [
+    "desperate",
+    "decent",
+    "delicate",
+    "ethical"
+   ],
+   "ja": "森で2日過ごした遭難者たちは、食料と水を必死に求めていた。"
+  }
+ },
+ "disposable|adj": {
+  "ja": "使い捨ての",
+  "note": "dispose of ～を処分する",
+  "ex": {
+   "en": "Our cafeteria stopped using ( ) chopsticks to reduce waste.",
+   "ans": "disposable",
+   "ch": [
+    "disposable",
+    "desperate",
+    "ethical",
+    "eager"
+   ],
+   "ja": "うちの学食はごみを減らすため、使い捨ての箸の使用をやめた。"
+  }
+ },
+ "dull|adj": {
+  "ja": "退屈な・鈍い",
+  "note": "⇔ sharp（鈍い⇔鋭い）",
+  "ex": {
+   "en": "The movie was so ( ) that half the audience fell asleep.",
+   "ans": "dull",
+   "ch": [
+    "dull",
+    "eager",
+    "ethical",
+    "ethnic"
+   ],
+   "ja": "その映画はとても退屈で、観客の半分が眠ってしまった。"
+  }
+ },
+ "eager|adj": {
+  "ja": "熱心な・しきりに～したがる",
+  "note": "be eager to do／be eager for",
+  "ex": {
+   "en": "The ( ) students crowded around the scientist to ask questions about robots.",
+   "ans": "eager",
+   "ch": [
+    "eager",
+    "dull",
+    "evil",
+    "disposable"
+   ],
+   "ja": "熱心な生徒たちは、ロボットについて質問しようと科学者の周りに集まった。"
+  }
+ },
+ "economical|adj": {
+  "ja": "経済的な・安上がりの",
+  "note": "economic（経済の）と区別",
+  "ex": {
+   "en": "Riding a bicycle to work is more ( ) than driving a car every day.",
+   "ans": "economical",
+   "ch": [
+    "economical",
+    "ethnic",
+    "evil",
+    "enthusiastic"
+   ],
+   "ja": "自転車で通勤するほうが、毎日車を運転するより安上がりだ。"
+  }
+ },
+ "efficiently|adv": {
+  "ja": "効率よく",
+  "note": "efficient 形／efficiency 名",
+  "ex": {
+   "en": "With the new software, the office can process orders more ( ).",
+   "ans": "efficiently",
+   "ch": [
+    "efficiently",
+    "entirely",
+    "financially",
+    "globally"
+   ],
+   "ja": "新しいソフトのおかげで、事務所は注文をより効率よく処理できる。"
+  }
+ },
+ "enthusiastic|adj": {
+  "ja": "熱心な・熱狂的な",
+  "note": "be enthusiastic about ～に熱中している",
+  "ex": {
+   "en": "The fans gave the band an ( ) welcome at the airport.",
+   "ans": "enthusiastic",
+   "ch": [
+    "enthusiastic",
+    "ethical",
+    "evil",
+    "economical"
+   ],
+   "ja": "ファンは空港でそのバンドを熱狂的に出迎えた。"
+  }
+ },
+ "entirely|adv": {
+  "ja": "まったく・完全に",
+  "note": "＝completely",
+  "ex": {
+   "en": "The room was ( ) dark except for one small candle.",
+   "ans": "entirely",
+   "ch": [
+    "entirely",
+    "efficiently",
+    "globally",
+    "financially"
+   ],
+   "ja": "小さなろうそく1本を除いて、部屋は真っ暗だった。"
+  }
+ },
+ "ethical|adj": {
+  "ja": "倫理的な",
+  "note": "ethics 名 倫理",
+  "ex": {
+   "en": "Is it ( ) to test new cosmetics on animals?",
+   "ans": "ethical",
+   "ch": [
+    "ethical",
+    "ethnic",
+    "extraordinary",
+    "false"
+   ],
+   "ja": "新しい化粧品を動物で試験するのは倫理的だろうか。"
+  }
+ },
+ "ethnic|adj": {
+  "ja": "民族の",
+  "note": "ethnic minority 少数民族",
+  "ex": {
+   "en": "Toronto is home to many ( ) groups, each with its own food and festivals.",
+   "ans": "ethnic",
+   "ch": [
+    "ethnic",
+    "ethical",
+    "evil",
+    "false"
+   ],
+   "ja": "トロントには多くの民族集団が暮らし、それぞれ独自の料理や祭りがある。"
+  }
+ },
+ "evil|adj": {
+  "ja": "邪悪な",
+  "note": "名 悪",
+  "ex": {
+   "en": "In the story, the brave princess defeats the ( ) witch who lives in the tower.",
+   "ans": "evil",
+   "ch": [
+    "evil",
+    "false",
+    "humid",
+    "ethnic"
+   ],
+   "ja": "その物語では、勇敢な王女が塔に住む邪悪な魔女を倒す。"
+  }
+ },
+ "extraordinary|adj": {
+  "ja": "並外れた",
+  "note": "⇔ ordinary 普通の",
+  "ex": {
+   "en": "The athlete has ( ) strength and can lift twice her own weight.",
+   "ans": "extraordinary",
+   "ch": [
+    "extraordinary",
+    "false",
+    "humid",
+    "evil"
+   ],
+   "ja": "その選手は並外れた力を持ち、自分の体重の2倍を持ち上げられる。"
+  }
+ },
+ "false|adj": {
+  "ja": "誤った・偽の",
+  "note": "⇔ true",
+  "ex": {
+   "en": "The rumor that the school would close turned out to be ( ).",
+   "ans": "false",
+   "ch": [
+    "false",
+    "evil",
+    "humid",
+    "harsh"
+   ],
+   "ja": "学校が閉校になるといううわさは誤りだとわかった。"
+  }
+ },
+ "financially|adv": {
+  "ja": "経済的に",
+  "note": "financial 形 財政の",
+  "ex": {
+   "en": "He wants to become ( ) independent from his parents after college.",
+   "ans": "financially",
+   "ch": [
+    "financially",
+    "globally",
+    "annually",
+    "automatically"
+   ],
+   "ja": "彼は大学卒業後、親から経済的に自立したいと思っている。"
+  }
+ },
+ "globally|adv": {
+  "ja": "世界的に",
+  "note": "global 形 世界的な",
+  "ex": {
+   "en": "The company sells its smartphones ( ), not just in Japan.",
+   "ans": "globally",
+   "ch": [
+    "globally",
+    "financially",
+    "lately",
+    "mentally"
+   ],
+   "ja": "その会社は日本だけでなく世界中でスマートフォンを販売している。"
+  }
+ },
+ "harsh|adj": {
+  "ja": "厳しい",
+  "note": "＝severe",
+  "ex": {
+   "en": "The judge was criticized for giving such a ( ) punishment for a small crime.",
+   "ans": "harsh",
+   "ch": [
+    "harsh",
+    "humid",
+    "ideal",
+    "historic"
+   ],
+   "ja": "その裁判官は、小さな罪にあれほど厳しい罰を与えたことで批判された。"
+  }
+ },
+ "historic|adj": {
+  "ja": "歴史上重要な",
+  "note": "historical（歴史の）と区別",
+  "ex": {
+   "en": "The signing of the peace treaty was a ( ) moment for both countries.",
+   "ans": "historic",
+   "ch": [
+    "historic",
+    "humid",
+    "inexpensive",
+    "informative"
+   ],
+   "ja": "平和条約の調印は両国にとって歴史的な瞬間だった。"
+  }
+ },
+ "horrible|adj": {
+  "ja": "恐ろしい・ひどい",
+  "note": "＝terrible",
+  "ex": {
+   "en": "I had a ( ) dream about being chased by a giant spider.",
+   "ans": "horrible",
+   "ch": [
+    "horrible",
+    "humid",
+    "ideal",
+    "historic"
+   ],
+   "ja": "巨大なクモに追いかけられる恐ろしい夢を見た。"
+  }
+ },
+ "humid|adj": {
+  "ja": "湿気の多い",
+  "note": "humidity 名 湿度",
+  "ex": {
+   "en": "Bread goes moldy quickly in ( ) weather, so keep it in the fridge.",
+   "ans": "humid",
+   "ch": [
+    "humid",
+    "historic",
+    "ideal",
+    "informative"
+   ],
+   "ja": "湿気の多い天気だとパンはすぐにかびるので、冷蔵庫に入れておきなさい。"
+  }
+ },
+ "ideal|adj": {
+  "ja": "理想的な",
+  "note": "be ideal for ～にぴったりだ",
+  "ex": {
+   "en": "Nobody would go hungry in a truly ( ) world.",
+   "ans": "ideal",
+   "ch": [
+    "ideal",
+    "humid",
+    "historic",
+    "harsh"
+   ],
+   "ja": "本当に理想的な世界なら、誰も飢えることはないだろう。"
+  }
+ },
+ "incredible|adj": {
+  "ja": "信じられない",
+  "note": "＝unbelievable",
+  "ex": {
+   "en": "It's ( ) that the little girl solved the puzzle in under a minute.",
+   "ans": "incredible",
+   "ch": [
+    "incredible",
+    "inexpensive",
+    "informative",
+    "historic"
+   ],
+   "ja": "その小さな女の子が1分足らずでパズルを解いたなんて信じられない。"
+  }
+ },
+ "inexpensive|adj": {
+  "ja": "安価な",
+  "note": "＝cheap（cheapより「安っぽい」含みがない）",
+  "ex": {
+   "en": "The guesthouse was clean and ( ), so we saved money for sightseeing.",
+   "ans": "inexpensive",
+   "ch": [
+    "inexpensive",
+    "humid",
+    "mandatory",
+    "harsh"
+   ],
+   "ja": "その宿は清潔で安かったので、観光のためのお金を節約できた。"
+  }
+ },
+ "informative|adj": {
+  "ja": "有益な情報の多い",
+  "note": "inform 動 知らせる",
+  "ex": {
+   "en": "The museum guide gave us a short but ( ) talk about dinosaurs.",
+   "ans": "informative",
+   "ch": [
+    "informative",
+    "humid",
+    "obese",
+    "toxic"
+   ],
+   "ja": "博物館のガイドは恐竜について短いが有益な話をしてくれた。"
+  }
+ },
+ "instantly|adv": {
+  "ja": "直ちに",
+  "note": "＝immediately",
+  "ex": {
+   "en": "The soup powder dissolves ( ) in hot water.",
+   "ans": "instantly",
+   "ch": [
+    "instantly",
+    "lately",
+    "locally",
+    "mentally"
+   ],
+   "ja": "そのスープの粉はお湯にすぐに溶ける。"
+  }
+ },
+ "lately|adv": {
+  "ja": "最近",
+  "note": "現在完了形とよく使う",
+  "ex": {
+   "en": "Have you seen Ken ( )? He hasn't come to club practice.",
+   "ans": "lately",
+   "ch": [
+    "lately",
+    "instantly",
+    "locally",
+    "normally"
+   ],
+   "ja": "最近ケンを見かけた？部活に来ていないんだ。"
+  }
+ },
+ "locally|adv": {
+  "ja": "地元で",
+  "note": "local 形 地元の",
+  "ex": {
+   "en": "This restaurant uses vegetables grown ( ) on nearby farms.",
+   "ans": "locally",
+   "ch": [
+    "locally",
+    "lately",
+    "mentally",
+    "globally"
+   ],
+   "ja": "このレストランは近くの農場で地元で育った野菜を使っている。"
+  }
+ },
+ "mandatory|adj": {
+  "ja": "義務的な",
+  "note": "＝compulsory ⇔ optional",
+  "ex": {
+   "en": "Wearing a helmet is ( ) for all students who ride bikes to school.",
+   "ans": "mandatory",
+   "ch": [
+    "mandatory",
+    "obese",
+    "nutritious",
+    "humid"
+   ],
+   "ja": "自転車通学の生徒は全員ヘルメットの着用が義務だ。"
+  }
+ },
+ "maximum|adj": {
+  "ja": "最大限の",
+  "note": "⇔ minimum",
+  "ex": {
+   "en": "The ( ) speed on this road is 50 kilometers per hour.",
+   "ans": "maximum",
+   "ch": [
+    "maximum",
+    "nutritious",
+    "native",
+    "obese"
+   ],
+   "ja": "この道路の最高速度は時速50キロだ。"
+  }
+ },
+ "mentally|adv": {
+  "ja": "精神的に",
+  "note": "mental 形 精神の",
+  "ex": {
+   "en": "After the long exam, I felt ( ) exhausted.",
+   "ans": "mentally",
+   "ch": [
+    "mentally",
+    "locally",
+    "lately",
+    "normally"
+   ],
+   "ja": "長い試験の後、私は精神的にくたくただった。"
+  }
+ },
+ "minimal|adj": {
+  "ja": "最小限の",
+  "note": "minimum 名 最小限",
+  "ex": {
+   "en": "The new washing machine uses only a ( ) amount of water.",
+   "ans": "minimal",
+   "ch": [
+    "minimal",
+    "native",
+    "obese",
+    "nutritious"
+   ],
+   "ja": "新しい洗濯機はごくわずかな量の水しか使わない。"
+  }
+ },
+ "narrow|adj": {
+  "ja": "狭い",
+  "note": "⇔ broad, wide",
+  "ex": {
+   "en": "The street was too ( ) for the bus to turn around.",
+   "ans": "narrow",
+   "ch": [
+    "narrow",
+    "native",
+    "nutritious",
+    "obese"
+   ],
+   "ja": "その通りは狭すぎてバスが方向転換できなかった。"
+  }
+ },
+ "native|adj": {
+  "ja": "母国の・原産の",
+  "note": "native to ～原産の／native speaker",
+  "ex": {
+   "en": "The kiwi is a bird ( ) to New Zealand.",
+   "ans": "native",
+   "ch": [
+    "native",
+    "narrow",
+    "obese",
+    "optional"
+   ],
+   "ja": "キーウィはニュージーランド原産の鳥だ。"
+  }
+ },
+ "normally|adv": {
+  "ja": "普通は",
+  "note": "＝usually",
+  "ex": {
+   "en": "I ( ) walk to school, but today I took the bus because of the rain.",
+   "ans": "normally",
+   "ch": [
+    "normally",
+    "lately",
+    "mentally",
+    "locally"
+   ],
+   "ja": "ふだんは歩いて登校するが、今日は雨なのでバスに乗った。"
+  }
+ },
+ "nowadays|adv": {
+  "ja": "最近・今日では",
+  "note": "過去と対比した「今では」",
+  "ex": {
+   "en": "Smartphones are so common ( ) that even young children use them.",
+   "ans": "nowadays",
+   "ch": [
+    "nowadays",
+    "mentally",
+    "physically",
+    "legally"
+   ],
+   "ja": "今ではスマートフォンがとても普及していて、幼い子どもまで使っている。"
+  }
+ },
+ "nutritious|adj": {
+  "ja": "栄養のある",
+  "note": "nutrition 名 栄養",
+  "ex": {
+   "en": "Spinach is cheap and ( ), so my mother puts it in many dishes.",
+   "ans": "nutritious",
+   "ch": [
+    "nutritious",
+    "obese",
+    "outdated",
+    "narrow"
+   ],
+   "ja": "ほうれん草は安くて栄養があるので、母はいろいろな料理に入れる。"
+  }
+ },
+ "obese|adj": {
+  "ja": "肥満の",
+  "note": "obesity 名 肥満",
+  "ex": {
+   "en": "Doctors warn that eating too much fast food can make children ( ).",
+   "ans": "obese",
+   "ch": [
+    "obese",
+    "nutritious",
+    "outdated",
+    "optional"
+   ],
+   "ja": "ファストフードの食べすぎは子どもを肥満にしうると医師は警告している。"
+  }
+ },
+ "obvious|adj": {
+  "ja": "明らかな",
+  "note": "obviously 副 明らかに",
+  "ex": {
+   "en": "It was ( ) from her smile that she had passed the exam.",
+   "ans": "obvious",
+   "ch": [
+    "obvious",
+    "obese",
+    "outdated",
+    "optional"
+   ],
+   "ja": "彼女の笑顔から、試験に合格したことは明らかだった。"
+  }
+ },
+ "optional|adj": {
+  "ja": "任意の",
+  "note": "option 名 選択肢",
+  "ex": {
+   "en": "Club activities are ( ) at our school, so you don't have to join one.",
+   "ans": "optional",
+   "ch": [
+    "optional",
+    "obese",
+    "outdated",
+    "overseas"
+   ],
+   "ja": "うちの学校では部活動は任意なので、入らなくてもよい。"
+  }
+ },
+ "outdated|adj": {
+  "ja": "時代遅れの",
+  "note": "＝old-fashioned, out-of-date",
+  "ex": {
+   "en": "The library replaced its ( ) computers with new ones.",
+   "ans": "outdated",
+   "ch": [
+    "outdated",
+    "obese",
+    "optional",
+    "overweight"
+   ],
+   "ja": "図書館は時代遅れのコンピューターを新しいものに入れ替えた。"
+  }
+ },
+ "outstanding|adj": {
+  "ja": "目立った・傑出した",
+  "note": "未払いの・未解決の の意も",
+  "ex": {
+   "en": "She received an award for her ( ) work as a volunteer.",
+   "ans": "outstanding",
+   "ch": [
+    "outstanding",
+    "outdated",
+    "overweight",
+    "obese"
+   ],
+   "ja": "彼女はボランティアとしての傑出した働きで賞を受けた。"
+  }
+ },
+ "overseas|adj": {
+  "ja": "海外の",
+  "note": "副 海外へ（go overseas）",
+  "ex": {
+   "en": "The number of ( ) tourists visiting Kyoto has increased again.",
+   "ans": "overseas",
+   "ch": [
+    "overseas",
+    "outdated",
+    "overweight",
+    "obese"
+   ],
+   "ja": "京都を訪れる海外からの観光客の数が再び増えている。"
+  }
+ },
+ "overweight|adj": {
+  "ja": "太りすぎの",
+  "note": "obeseより婉曲な表現",
+  "ex": {
+   "en": "The vet said our cat was ( ) and needed to eat less.",
+   "ans": "overweight",
+   "ch": [
+    "overweight",
+    "overseas",
+    "outstanding",
+    "portable"
+   ],
+   "ja": "獣医はうちの猫が太りすぎなので食べる量を減らす必要があると言った。"
+  }
+ },
+ "permanent|adj": {
+  "ja": "永久的な",
+  "note": "⇔ temporary 一時的な",
+  "ex": {
+   "en": "After living in Canada for five years, he became a ( ) resident.",
+   "ans": "permanent",
+   "ch": [
+    "permanent",
+    "portable",
+    "polluted",
+    "primary"
+   ],
+   "ja": "カナダに5年住んだ後、彼は永住者になった。"
+  }
+ },
+ "permanently|adv": {
+  "ja": "永久に",
+  "note": "⇔ temporarily",
+  "ex": {
+   "en": "The old theater closed ( ) after sixty years.",
+   "ans": "permanently",
+   "ch": [
+    "permanently",
+    "physically",
+    "possibly",
+    "roughly"
+   ],
+   "ja": "その古い劇場は60年の歴史を経て永久に閉館した。"
+  }
+ },
+ "physically|adv": {
+  "ja": "身体的に",
+  "note": "physical 形 身体の・物理的な",
+  "ex": {
+   "en": "Swimming is a great way to stay ( ) fit.",
+   "ans": "physically",
+   "ch": [
+    "physically",
+    "permanently",
+    "possibly",
+    "roughly"
+   ],
+   "ja": "水泳は体を健康に保つすばらしい方法だ。"
+  }
+ },
+ "polluted|adj": {
+  "ja": "汚染された",
+  "note": "pollution 名 汚染",
+  "ex": {
+   "en": "Fish can no longer live in the ( ) lake near the factory.",
+   "ans": "polluted",
+   "ch": [
+    "polluted",
+    "portable",
+    "profitable",
+    "proper"
+   ],
+   "ja": "工場近くの汚染された湖には、もう魚が住めない。"
+  }
+ },
+ "portable|adj": {
+  "ja": "携帯用の",
+  "note": "port（運ぶ）＋able",
+  "ex": {
+   "en": "A ( ) speaker is useful for playing music at a picnic.",
+   "ans": "portable",
+   "ch": [
+    "portable",
+    "polluted",
+    "permanent",
+    "primary"
+   ],
+   "ja": "持ち運びできるスピーカーはピクニックで音楽をかけるのに便利だ。"
+  }
+ },
+ "possibly|adv": {
+  "ja": "ひょっとすると",
+  "note": "Could you possibly ～?＝丁寧な依頼",
+  "ex": {
+   "en": "Could you ( ) lend me your umbrella until tomorrow?",
+   "ans": "possibly",
+   "ch": [
+    "possibly",
+    "permanently",
+    "physically",
+    "roughly"
+   ],
+   "ja": "明日まで傘を貸していただけないでしょうか。"
+  }
+ },
+ "primary|adj": {
+  "ja": "主要な・最初の",
+  "note": "primary school 小学校",
+  "ex": {
+   "en": "Rice is the ( ) source of energy for many people in Asia.",
+   "ans": "primary",
+   "ch": [
+    "primary",
+    "polluted",
+    "portable",
+    "rapid"
+   ],
+   "ja": "米はアジアの多くの人々にとって主なエネルギー源だ。"
+  }
+ },
+ "profitable|adj": {
+  "ja": "利益になる",
+  "note": "profit 名 利益",
+  "ex": {
+   "en": "Selling homemade bread online turned out to be very ( ) for the young couple.",
+   "ans": "profitable",
+   "ch": [
+    "profitable",
+    "psychological",
+    "polluted",
+    "portable"
+   ],
+   "ja": "手作りパンのネット販売は、その若い夫婦にとって大きな利益になった。"
+  }
+ },
+ "proper|adj": {
+  "ja": "適切な",
+  "note": "properly 副 適切に",
+  "ex": {
+   "en": "Make sure you use the ( ) tools when you fix the bicycle.",
+   "ans": "proper",
+   "ch": [
+    "proper",
+    "rude",
+    "raw",
+    "rapid"
+   ],
+   "ja": "自転車を修理するときは、必ず適切な道具を使いなさい。"
+  }
+ },
+ "psychological|adj": {
+  "ja": "心理的な",
+  "note": "psychology 名 心理学",
+  "ex": {
+   "en": "Losing a pet can cause serious ( ) stress for children.",
+   "ans": "psychological",
+   "ch": [
+    "psychological",
+    "profitable",
+    "portable",
+    "polluted"
+   ],
+   "ja": "ペットを失うことは、子どもに深刻な心理的ストレスを与えうる。"
+  }
+ },
+ "rapid|adj": {
+  "ja": "速い・急速な",
+  "note": "rapidly 副",
+  "ex": {
+   "en": "The patient made a ( ) recovery and was back at school within a week.",
+   "ans": "rapid",
+   "ch": [
+    "rapid",
+    "rude",
+    "raw",
+    "remote"
+   ],
+   "ja": "その患者は急速に回復し、1週間もしないうちに学校に戻った。"
+  }
+ },
+ "rare|adj": {
+  "ja": "まれな・珍しい",
+  "note": "rarely 副 めったに～ない",
+  "ex": {
+   "en": "Meeting a famous actor on the street is a ( ) experience.",
+   "ans": "rare",
+   "ch": [
+    "rare",
+    "rude",
+    "rapid",
+    "raw"
+   ],
+   "ja": "街で有名な俳優に会うのはめったにない経験だ。"
+  }
+ },
+ "rarely|adv": {
+  "ja": "めったに～ない",
+  "note": "準否定語＝seldom",
+  "ex": {
+   "en": "It ( ) snows in this part of Kyushu, so the children were excited to see it.",
+   "ans": "rarely",
+   "ch": [
+    "rarely",
+    "roughly",
+    "possibly",
+    "physically"
+   ],
+   "ja": "九州のこの地域ではめったに雪が降らないので、子どもたちは雪を見て大喜びした。"
+  }
+ },
+ "reasonable|adj": {
+  "ja": "合理的な・手ごろな",
+  "note": "値段が手ごろな の意も重要",
+  "ex": {
+   "en": "His request to leave early was ( ), so the teacher agreed.",
+   "ans": "reasonable",
+   "ch": [
+    "reasonable",
+    "remote",
+    "regular",
+    "rewarding"
+   ],
+   "ja": "早退したいという彼の申し出は妥当だったので、先生は認めた。"
+  }
+ },
+ "regular|adj": {
+  "ja": "規則的な・定期的な",
+  "note": "regularly 副",
+  "ex": {
+   "en": "Getting ( ) exercise helps you sleep better at night.",
+   "ans": "regular",
+   "ch": [
+    "regular",
+    "remote",
+    "rude",
+    "reusable"
+   ],
+   "ja": "定期的に運動すると夜よく眠れる。"
+  }
+ },
+ "remote|adj": {
+  "ja": "遠く離れた",
+  "note": "remote control リモコン",
+  "ex": {
+   "en": "The island is so ( ) that the ferry comes only once a week.",
+   "ans": "remote",
+   "ch": [
+    "remote",
+    "regular",
+    "rude",
+    "reusable"
+   ],
+   "ja": "その島はとても離れているので、フェリーは週に1便しか来ない。"
+  }
+ },
+ "reusable|adj": {
+  "ja": "再利用可能な",
+  "note": "reuse 動 再利用する",
+  "ex": {
+   "en": "Bring a ( ) shopping bag instead of buying a plastic one.",
+   "ans": "reusable",
+   "ch": [
+    "reusable",
+    "remote",
+    "rewarding",
+    "rude"
+   ],
+   "ja": "レジ袋を買う代わりに、繰り返し使える買い物袋を持参しよう。"
+  }
+ },
+ "rewarding|adj": {
+  "ja": "やりがいのある",
+  "note": "reward 名 報酬",
+  "ex": {
+   "en": "Teaching children to read was the most ( ) experience of her life.",
+   "ans": "rewarding",
+   "ch": [
+    "rewarding",
+    "reusable",
+    "routine",
+    "rural"
+   ],
+   "ja": "子どもたちに読み方を教えたことは、彼女の人生で最もやりがいのある経験だった。"
+  }
+ },
+ "roughly|adv": {
+  "ja": "おおよそ",
+  "note": "＝about, approximately",
+  "ex": {
+   "en": "It takes ( ) twenty minutes to walk from here to the station.",
+   "ans": "roughly",
+   "ch": [
+    "roughly",
+    "rarely",
+    "permanently",
+    "mentally"
+   ],
+   "ja": "ここから駅まで歩いておよそ20分かかる。"
+  }
+ },
+ "routine|adj": {
+  "ja": "日常の・決まりきった",
+  "note": "名 日課",
+  "ex": {
+   "en": "Checking the tire pressure is a ( ) task for bus drivers.",
+   "ans": "routine",
+   "ch": [
+    "routine",
+    "rural",
+    "rude",
+    "rewarding"
+   ],
+   "ja": "タイヤの空気圧の点検は、バスの運転手にとって日常の作業だ。"
+  }
+ },
+ "rude|adj": {
+  "ja": "失礼な",
+  "note": "⇔ polite",
+  "ex": {
+   "en": "It is ( ) to talk loudly on the phone on a crowded train.",
+   "ans": "rude",
+   "ch": [
+    "rude",
+    "rural",
+    "routine",
+    "senior"
+   ],
+   "ja": "混んだ電車で大声で電話するのは失礼だ。"
+  }
+ },
+ "rural|adj": {
+  "ja": "田舎の",
+  "note": "⇔ urban 都市の",
+  "ex": {
+   "en": "The bus runs only twice a day in this ( ) part of the prefecture.",
+   "ans": "rural",
+   "ch": [
+    "rural",
+    "rude",
+    "senior",
+    "sharp"
+   ],
+   "ja": "県内のこの田舎の地域では、バスは1日に2本しか走っていない。"
+  }
+ },
+ "satisfied|adj": {
+  "ja": "満足した",
+  "note": "be satisfied with ～に満足している",
+  "ex": {
+   "en": "The customer was not ( ) with the service and asked to see the manager.",
+   "ans": "satisfied",
+   "ch": [
+    "satisfied",
+    "senior",
+    "sensitive",
+    "sharp"
+   ],
+   "ja": "その客はサービスに満足せず、責任者を呼ぶよう求めた。"
+  }
+ },
+ "senior|adj": {
+  "ja": "年上の・上級の",
+  "note": "be senior to ～より年上（thanは不可）",
+  "ex": {
+   "en": "Ken is two years ( ) to me, so I call him \"senpai.\"",
+   "ans": "senior",
+   "ch": [
+    "senior",
+    "sensitive",
+    "sharp",
+    "solar"
+   ],
+   "ja": "ケンは私より2歳年上なので、「先輩」と呼んでいる。"
+  }
+ },
+ "sensitive|adj": {
+  "ja": "敏感な",
+  "note": "sensible（分別のある）と区別",
+  "ex": {
+   "en": "My skin is very ( ) to the sun, so I always wear sunscreen.",
+   "ans": "sensitive",
+   "ch": [
+    "sensitive",
+    "senior",
+    "solar",
+    "stable"
+   ],
+   "ja": "私の肌は日光にとても敏感なので、いつも日焼け止めを塗る。"
+  }
+ },
+ "sharp|adj": {
+  "ja": "鋭い",
+  "note": "⇔ dull 鈍い",
+  "ex": {
+   "en": "Be careful—the edge of this knife is very ( ).",
+   "ans": "sharp",
+   "ch": [
+    "sharp",
+    "solar",
+    "stable",
+    "steady"
+   ],
+   "ja": "気をつけて、このナイフの刃はとても鋭いよ。"
+  }
+ },
+ "solar|adj": {
+  "ja": "太陽の",
+  "note": "lunar 月の",
+  "ex": {
+   "en": "The school installed ( ) panels on its roof to make electricity.",
+   "ans": "solar",
+   "ch": [
+    "solar",
+    "sharp",
+    "stable",
+    "senior"
+   ],
+   "ja": "学校は発電のため屋上に太陽光パネルを設置した。"
+  }
+ },
+ "somewhat|adv": {
+  "ja": "いくぶん",
+  "note": "＝a little, rather",
+  "ex": {
+   "en": "The test was ( ) easier than I had expected.",
+   "ans": "somewhat",
+   "ch": [
+    "somewhat",
+    "specifically",
+    "steadily",
+    "temporarily"
+   ],
+   "ja": "テストは思っていたよりいくぶん易しかった。"
+  }
+ },
+ "specifically|adv": {
+  "ja": "特に・具体的に",
+  "note": "specific 形 特定の",
+  "ex": {
+   "en": "This book was written ( ) for high school students learning English.",
+   "ans": "specifically",
+   "ch": [
+    "specifically",
+    "somewhat",
+    "steadily",
+    "temporarily"
+   ],
+   "ja": "この本は英語を学ぶ高校生のために特別に書かれた。"
+  }
+ },
+ "stable|adj": {
+  "ja": "安定した",
+  "note": "stability 名 安定",
+  "ex": {
+   "en": "The patient's condition is now ( ), and she can leave the hospital soon.",
+   "ans": "stable",
+   "ch": [
+    "stable",
+    "solar",
+    "sharp",
+    "senior"
+   ],
+   "ja": "その患者の容態は今は安定しており、まもなく退院できる。"
+  }
+ },
+ "steadily|adv": {
+  "ja": "着実に",
+  "note": "steady 形 着実な",
+  "ex": {
+   "en": "The number of visitors to the museum has increased ( ) every year.",
+   "ans": "steadily",
+   "ch": [
+    "steadily",
+    "specifically",
+    "sincerely",
+    "gratefully"
+   ],
+   "ja": "その博物館の来館者数は毎年着実に増えている。"
+  }
+ },
+ "steady|adj": {
+  "ja": "安定した・ぐらつかない",
+  "note": "steadily 副 着実に",
+  "ex": {
+   "en": "Please hold the ladder ( ) while I climb up to fix the light.",
+   "ans": "steady",
+   "ch": [
+    "steady",
+    "strict",
+    "tiny",
+    "thick"
+   ],
+   "ja": "電気を直すために登るから、はしごをしっかり押さえていて。"
+  }
+ },
+ "strict|adj": {
+  "ja": "厳しい",
+  "note": "be strict with 人／about 物事",
+  "ex": {
+   "en": "Our basketball coach is ( ) about being on time for practice.",
+   "ans": "strict",
+   "ch": [
+    "strict",
+    "steady",
+    "tiny",
+    "thick"
+   ],
+   "ja": "うちのバスケ部のコーチは練習の時間厳守に厳しい。"
+  }
+ },
+ "surprisingly|adv": {
+  "ja": "驚いたことに",
+  "note": "surprising 形 驚くべき",
+  "ex": {
+   "en": "( ), the shy boy won the speech contest.",
+   "ans": "Surprisingly",
+   "ch": [
+    "Surprisingly",
+    "Steadily",
+    "Temporarily",
+    "Specifically"
+   ],
+   "ja": "驚いたことに、その内気な少年がスピーチコンテストで優勝した。"
+  }
+ },
+ "technical|adj": {
+  "ja": "技術的な・専門的な",
+  "note": "technique 名 技術",
+  "ex": {
+   "en": "The game was delayed because of a ( ) problem with the scoreboard.",
+   "ans": "technical",
+   "ch": [
+    "technical",
+    "thick",
+    "urban",
+    "unemployed"
+   ],
+   "ja": "得点掲示板の技術的な問題で試合が遅れた。"
+  }
+ },
+ "temporarily|adv": {
+  "ja": "一時的に",
+  "note": "temporary 形 一時的な",
+  "ex": {
+   "en": "The website is ( ) unavailable due to maintenance.",
+   "ans": "temporarily",
+   "ch": [
+    "temporarily",
+    "steadily",
+    "sincerely",
+    "gratefully"
+   ],
+   "ja": "そのウェブサイトはメンテナンスのため一時的に利用できない。"
+  }
+ },
+ "thick|adj": {
+  "ja": "厚い",
+  "note": "⇔ thin",
+  "ex": {
+   "en": "The book is so ( ) that it will take me a month to finish.",
+   "ans": "thick",
+   "ch": [
+    "thick",
+    "tiny",
+    "urban",
+    "upcoming"
+   ],
+   "ja": "その本はとても分厚いので、読み終えるのに1か月かかるだろう。"
+  }
+ },
+ "tiny|adj": {
+  "ja": "ごく小さい",
+  "note": "＝very small",
+  "ex": {
+   "en": "The kitten was so ( ) that it fit in the palm of my hand.",
+   "ans": "tiny",
+   "ch": [
+    "tiny",
+    "thick",
+    "tough",
+    "urban"
+   ],
+   "ja": "その子猫はとても小さくて、私の手のひらに収まった。"
+  }
+ },
+ "tough|adj": {
+  "ja": "堅い・困難な",
+  "note": "難しい・たくましい の意も",
+  "ex": {
+   "en": "This steak is too ( ) to cut with a normal knife.",
+   "ans": "tough",
+   "ch": [
+    "tough",
+    "upcoming",
+    "urban",
+    "unemployed"
+   ],
+   "ja": "このステーキは堅すぎて普通のナイフでは切れない。"
+  }
+ },
+ "unemployed|adj": {
+  "ja": "失業した",
+  "note": "unemployment 名 失業",
+  "ex": {
+   "en": "After the factory closed, hundreds of workers were ( ).",
+   "ans": "unemployed",
+   "ch": [
+    "unemployed",
+    "unfair",
+    "upcoming",
+    "urban"
+   ],
+   "ja": "工場が閉鎖された後、何百人もの労働者が失業した。"
+  }
+ },
+ "unexpectedly|adv": {
+  "ja": "思いがけなく",
+  "note": "expect 動 予期する",
+  "ex": {
+   "en": "My uncle visited us ( ) without calling first.",
+   "ans": "unexpectedly",
+   "ch": [
+    "unexpectedly",
+    "temporarily",
+    "steadily",
+    "specifically"
+   ],
+   "ja": "おじが前もって電話もせず、思いがけなく訪ねてきた。"
+  }
+ },
+ "unfair|adj": {
+  "ja": "不公平な",
+  "note": "⇔ fair",
+  "ex": {
+   "en": "It's ( ) that only the older students can use the new gym.",
+   "ans": "unfair",
+   "ch": [
+    "unfair",
+    "upcoming",
+    "urgent",
+    "urban"
+   ],
+   "ja": "上級生しか新しい体育館を使えないのは不公平だ。"
+  }
+ },
+ "upcoming|adj": {
+  "ja": "今度の・近づいている",
+  "note": "＝forthcoming",
+  "ex": {
+   "en": "The students are practicing hard for the ( ) chorus contest.",
+   "ans": "upcoming",
+   "ch": [
+    "upcoming",
+    "unfair",
+    "urban",
+    "wealthy"
+   ],
+   "ja": "生徒たちは今度の合唱コンクールに向けて一生懸命練習している。"
+  }
+ },
+ "urban|adj": {
+  "ja": "都市の",
+  "note": "⇔ rural 田舎の",
+  "ex": {
+   "en": "Traffic jams are a common problem in ( ) areas.",
+   "ans": "urban",
+   "ch": [
+    "urban",
+    "unfair",
+    "upcoming",
+    "visual"
+   ],
+   "ja": "交通渋滞は都市部でよくある問題だ。"
+  }
+ },
+ "urgent|adj": {
+  "ja": "緊急の",
+  "note": "urgency 名 緊急",
+  "ex": {
+   "en": "The flood victims are in ( ) need of clean water and medicine.",
+   "ans": "urgent",
+   "ch": [
+    "urgent",
+    "urban",
+    "visual",
+    "wealthy"
+   ],
+   "ja": "洪水の被災者は、きれいな水と薬を緊急に必要としている。"
+  }
+ },
+ "visual|adj": {
+  "ja": "視覚の",
+  "note": "vision 名 視力・展望",
+  "ex": {
+   "en": "The teacher used maps and photos as ( ) aids in the history class.",
+   "ans": "visual",
+   "ch": [
+    "visual",
+    "wealthy",
+    "willing",
+    "urban"
+   ],
+   "ja": "先生は歴史の授業で地図や写真を視覚教材として使った。"
+  }
+ },
+ "wealthy|adj": {
+  "ja": "裕福な",
+  "note": "wealth 名 富／＝rich",
+  "ex": {
+   "en": "The ( ) businessman donated a large sum of money to the hospital.",
+   "ans": "wealthy",
+   "ch": [
+    "wealthy",
+    "willing",
+    "visual",
+    "urban"
+   ],
+   "ja": "その裕福な実業家は病院に多額のお金を寄付した。"
+  }
+ },
+ "willing|adj": {
+  "ja": "喜んで～する",
+  "note": "be willing to do 進んで～する",
+  "ex": {
+   "en": "She is always a ( ) helper when the club needs volunteers.",
+   "ans": "willing",
+   "ch": [
+    "willing",
+    "wealthy",
+    "visual",
+    "urgent"
+   ],
+   "ja": "部でボランティアが必要なとき、彼女はいつも進んで手伝ってくれる。"
+  }
+ },
+ "acid|adj": {
+  "ja": "酸性の",
+  "note": "名 酸／acid rain 酸性雨",
+  "ex": {
+   "en": "Blueberries grow best in ( ) soil with plenty of water.",
+   "ans": "acid",
+   "ch": [
+    "acid",
+    "alien",
+    "antique",
+    "armed"
+   ],
+   "ja": "ブルーベリーは水の多い酸性の土で最もよく育つ。"
+  }
+ },
+ "alien|adj": {
+  "ja": "外国の・異質な",
+  "note": "be alien to ～にとって異質だ",
+  "ex": {
+   "en": "Life in a big city felt completely ( ) to the girl from the countryside.",
+   "ans": "alien",
+   "ch": [
+    "alien",
+    "acid",
+    "antique",
+    "armed"
+   ],
+   "ja": "田舎出身の少女にとって、大都会の生活はまったくなじみのないものに感じられた。"
+  }
+ },
+ "antique|adj": {
+  "ja": "骨董の",
+  "note": "名 骨董品",
+  "ex": {
+   "en": "My aunt collects ( ) clocks that are over a hundred years old.",
+   "ans": "antique",
+   "ch": [
+    "antique",
+    "armed",
+    "acid",
+    "bald"
+   ],
+   "ja": "おばは100年以上前の骨董の時計を集めている。"
+  }
+ },
+ "armed|adj": {
+  "ja": "武装した",
+  "note": "arms 名 武器",
+  "ex": {
+   "en": "The police officers were ( ) with guns because the criminal was dangerous.",
+   "ans": "armed",
+   "ch": [
+    "armed",
+    "bald",
+    "bent",
+    "chilly"
+   ],
+   "ja": "犯人が危険だったので、警官たちは銃で武装していた。"
+  }
+ },
+ "bald|adj": {
+  "ja": "はげた",
+  "note": "go bald はげる",
+  "ex": {
+   "en": "My grandfather went ( ) in his forties, so he always wears a hat.",
+   "ans": "bald",
+   "ch": [
+    "bald",
+    "bent",
+    "chilly",
+    "damp"
+   ],
+   "ja": "祖父は40代ではげたので、いつも帽子をかぶっている。"
+  }
+ },
+ "bent|adj": {
+  "ja": "曲がった・熱中した",
+  "note": "be bent on ～に熱中して・決心して",
+  "ex": {
+   "en": "The old nail was ( ), so I couldn't hammer it into the board.",
+   "ans": "bent",
+   "ch": [
+    "bent",
+    "bald",
+    "damp",
+    "deaf"
+   ],
+   "ja": "古いくぎが曲がっていたので、板に打ち込めなかった。"
+  }
+ },
+ "chilly|adj": {
+  "ja": "肌寒い",
+  "note": "chill 名 冷気",
+  "ex": {
+   "en": "The classroom felt ( ) because someone had left the window open all morning.",
+   "ans": "chilly",
+   "ch": [
+    "chilly",
+    "bald",
+    "deaf",
+    "dumb"
+   ],
+   "ja": "誰かが午前中ずっと窓を開けっぱなしにしていたので、教室は肌寒かった。"
+  }
+ },
+ "content|adj": {
+  "ja": "満足して",
+  "note": "be content with ～に満足している",
+  "ex": {
+   "en": "The cat lay ( ) in the warm sunshine, purring softly.",
+   "ans": "content",
+   "ch": [
+    "content",
+    "chilly",
+    "greedy",
+    "dizzy"
+   ],
+   "ja": "猫は暖かい日なたで満足そうに横たわり、静かにのどを鳴らしていた。"
+  }
+ },
+ "damp|adj": {
+  "ja": "湿った",
+  "note": "＝slightly wet",
+  "ex": {
+   "en": "Don't put on that shirt; it's still ( ) from the wash.",
+   "ans": "damp",
+   "ch": [
+    "damp",
+    "deaf",
+    "dizzy",
+    "dumb"
+   ],
+   "ja": "そのシャツは着ないで。洗濯してまだ湿っているから。"
+  }
+ },
+ "deaf|adj": {
+  "ja": "耳が聞こえない",
+  "note": "be deaf to ～に耳を貸さない",
+  "ex": {
+   "en": "My grandmother is a little ( ), so please speak loudly.",
+   "ans": "deaf",
+   "ch": [
+    "deaf",
+    "damp",
+    "greedy",
+    "holy"
+   ],
+   "ja": "祖母は少し耳が遠いので、大きな声で話してください。"
+  }
+ },
+ "dizzy|adj": {
+  "ja": "めまいがする",
+  "note": "feel dizzy めまいがする",
+  "ex": {
+   "en": "I felt ( ) after riding the roller coaster three times.",
+   "ans": "dizzy",
+   "ch": [
+    "dizzy",
+    "damp",
+    "deaf",
+    "holy"
+   ],
+   "ja": "ジェットコースターに3回乗った後、めまいがした。"
+  }
+ },
+ "dumb|adj": {
+  "ja": "口のきけない",
+  "note": "be struck dumb（驚いて）口がきけなくなる",
+  "ex": {
+   "en": "She was struck ( ) with surprise and couldn't say a word.",
+   "ans": "dumb",
+   "ch": [
+    "dumb",
+    "greedy",
+    "holy",
+    "jealous"
+   ],
+   "ja": "彼女は驚きのあまり口がきけず、一言も言えなかった。"
+  }
+ },
+ "environmentally|adv": {
+  "ja": "環境的に",
+  "note": "environmentally friendly 環境配慮の",
+  "ex": {
+   "en": "The company switched to ( ) friendly packaging made from paper.",
+   "ans": "environmentally",
+   "ch": [
+    "environmentally",
+    "gratefully",
+    "legally",
+    "politically"
+   ],
+   "ja": "その会社は紙でできた環境にやさしい包装に切り替えた。"
+  }
+ },
+ "gratefully|adv": {
+  "ja": "感謝して",
+  "note": "grateful 形 感謝している",
+  "ex": {
+   "en": "The family ( ) accepted the food and blankets from the volunteers.",
+   "ans": "gratefully",
+   "ch": [
+    "gratefully",
+    "legally",
+    "politically",
+    "environmentally"
+   ],
+   "ja": "その家族はボランティアからの食料と毛布を感謝して受け取った。"
+  }
+ },
+ "greedy|adj": {
+  "ja": "貪欲な",
+  "note": "greed 名 貪欲",
+  "ex": {
+   "en": "The ( ) king wanted all the gold in the kingdom for himself.",
+   "ans": "greedy",
+   "ch": [
+    "greedy",
+    "harmless",
+    "holy",
+    "loose"
+   ],
+   "ja": "その貪欲な王は国中の金をすべて自分のものにしたがった。"
+  }
+ },
+ "harmless|adj": {
+  "ja": "無害な",
+  "note": "⇔ harmful 有害な",
+  "ex": {
+   "en": "Most spiders in Japan are ( ) to humans, so don't be afraid.",
+   "ans": "harmless",
+   "ch": [
+    "harmless",
+    "greedy",
+    "holy",
+    "logical"
+   ],
+   "ja": "日本のクモのほとんどは人間に無害なので、怖がらなくていい。"
+  }
+ },
+ "holy|adj": {
+  "ja": "神聖な",
+  "note": "＝sacred",
+  "ex": {
+   "en": "Every year, many pilgrims travel to the ( ) city of Jerusalem.",
+   "ans": "holy",
+   "ch": [
+    "holy",
+    "logical",
+    "loose",
+    "messy"
+   ],
+   "ja": "毎年、多くの巡礼者が聖地エルサレムを訪れる。"
+  }
+ },
+ "jealous|adj": {
+  "ja": "嫉妬深い・ねたんで",
+  "note": "be jealous of ＝ envy",
+  "ex": {
+   "en": "My dog gets ( ) whenever I pet the neighbor's cat.",
+   "ans": "jealous",
+   "ch": [
+    "jealous",
+    "logical",
+    "loose",
+    "messy"
+   ],
+   "ja": "私が隣の家の猫をなでると、うちの犬はいつもやきもちを焼く。"
+  }
+ },
+ "legally|adv": {
+  "ja": "法的に・合法的に",
+  "note": "legal 形 合法の",
+  "ex": {
+   "en": "In Japan, you can ( ) drive a car from the age of eighteen.",
+   "ans": "legally",
+   "ch": [
+    "legally",
+    "politically",
+    "gratefully",
+    "environmentally"
+   ],
+   "ja": "日本では18歳から法的に車を運転できる。"
+  }
+ },
+ "logical|adj": {
+  "ja": "論理的な・筋の通った",
+  "note": "logic 名 論理",
+  "ex": {
+   "en": "It is ( ) to bring an umbrella when the sky is so dark.",
+   "ans": "logical",
+   "ch": [
+    "logical",
+    "loose",
+    "messy",
+    "memorable"
+   ],
+   "ja": "空がこんなに暗いときは、傘を持っていくのが理にかなっている。"
+  }
+ },
+ "loose|adj": {
+  "ja": "ゆるい",
+  "note": "発音[lúːs]／lose と区別",
+  "ex": {
+   "en": "This button is ( ), so I need to sew it back on.",
+   "ans": "loose",
+   "ch": [
+    "loose",
+    "logical",
+    "messy",
+    "neat"
+   ],
+   "ja": "このボタンがゆるんでいるので、縫い付け直す必要がある。"
+  }
+ },
+ "memorable|adj": {
+  "ja": "記憶すべき・覚えやすい",
+  "note": "memory 名 記憶",
+  "ex": {
+   "en": "The song has a simple, ( ) melody that everyone can hum.",
+   "ans": "memorable",
+   "ch": [
+    "memorable",
+    "messy",
+    "loose",
+    "naughty"
+   ],
+   "ja": "その歌は誰でも口ずさめる、シンプルで覚えやすいメロディーだ。"
+  }
+ },
+ "messy|adj": {
+  "ja": "散らかった・乱雑な",
+  "note": "mess 名 散らかり",
+  "ex": {
+   "en": "My handwriting gets ( ) when I write too fast.",
+   "ans": "messy",
+   "ch": [
+    "messy",
+    "memorable",
+    "nuclear",
+    "holy"
+   ],
+   "ja": "急いで書きすぎると、私の字は乱雑になる。"
+  }
+ },
+ "naughty|adj": {
+  "ja": "いたずらな",
+  "note": "＝mischievous",
+  "ex": {
+   "en": "The ( ) boy hid his sister's shoes as a joke.",
+   "ans": "naughty",
+   "ch": [
+    "naughty",
+    "neat",
+    "nuclear",
+    "odd"
+   ],
+   "ja": "そのいたずらっ子は冗談で妹の靴を隠した。"
+  }
+ },
+ "neat|adj": {
+  "ja": "きちんとした",
+  "note": "＝tidy",
+  "ex": {
+   "en": "Her handwriting is so ( ) that everyone can read it easily.",
+   "ans": "neat",
+   "ch": [
+    "neat",
+    "naughty",
+    "nuclear",
+    "outgoing"
+   ],
+   "ja": "彼女の字はとてもきれいなので、誰でも簡単に読める。"
+  }
+ },
+ "nuclear|adj": {
+  "ja": "核の・原子力の",
+  "note": "nuclear power plant 原子力発電所",
+  "ex": {
+   "en": "The country promised to stop testing ( ) weapons.",
+   "ans": "nuclear",
+   "ch": [
+    "nuclear",
+    "neat",
+    "odd",
+    "pale"
+   ],
+   "ja": "その国は核兵器の実験をやめると約束した。"
+  }
+ },
+ "odd|adj": {
+  "ja": "奇妙な",
+  "note": "odd number 奇数（⇔ even number）",
+  "ex": {
+   "en": "It's ( ) that the store is closed on a Saturday afternoon.",
+   "ans": "odd",
+   "ch": [
+    "odd",
+    "outgoing",
+    "pale",
+    "nuclear"
+   ],
+   "ja": "土曜の午後にその店が閉まっているのは妙だ。"
+  }
+ },
+ "outgoing|adj": {
+  "ja": "外向的な",
+  "note": "＝sociable",
+  "ex": {
+   "en": "Being ( ), Mika quickly made friends at her new school.",
+   "ans": "outgoing",
+   "ch": [
+    "outgoing",
+    "odd",
+    "pale",
+    "precious"
+   ],
+   "ja": "外向的なので、ミカは新しい学校ですぐに友だちができた。"
+  }
+ },
+ "pale|adj": {
+  "ja": "青白い",
+  "note": "turn pale 青ざめる",
+  "ex": {
+   "en": "You look ( ). Are you feeling sick?",
+   "ans": "pale",
+   "ch": [
+    "pale",
+    "plain",
+    "precious",
+    "raw"
+   ],
+   "ja": "顔色が悪いよ。気分が悪いの？"
+  }
+ },
+ "plain|adj": {
+  "ja": "明白な・簡素な",
+  "note": "＝clear, obvious",
+  "ex": {
+   "en": "It was ( ) to everyone that the team was tired.",
+   "ans": "plain",
+   "ch": [
+    "plain",
+    "pale",
+    "precious",
+    "raw"
+   ],
+   "ja": "チームが疲れていることは誰の目にも明らかだった。"
+  }
+ },
+ "politically|adv": {
+  "ja": "政治的に",
+  "note": "political 形 政治の",
+  "ex": {
+   "en": "The decision to raise taxes is ( ) difficult for the government.",
+   "ans": "politically",
+   "ch": [
+    "politically",
+    "gratefully",
+    "sincerely",
+    "environmentally"
+   ],
+   "ja": "増税の決定は政府にとって政治的に難しい。"
+  }
+ },
+ "precious|adj": {
+  "ja": "貴重な",
+  "note": "＝valuable",
+  "ex": {
+   "en": "Time with family is more ( ) than money.",
+   "ans": "precious",
+   "ch": [
+    "precious",
+    "raw",
+    "rough",
+    "pale"
+   ],
+   "ja": "家族と過ごす時間はお金より大切だ。"
+  }
+ },
+ "raw|adj": {
+  "ja": "生の",
+  "note": "raw material 原料",
+  "ex": {
+   "en": "In Japan, people often eat ( ) fish as sashimi.",
+   "ans": "raw",
+   "ch": [
+    "raw",
+    "rough",
+    "pale",
+    "shallow"
+   ],
+   "ja": "日本では人々はよく生の魚を刺身として食べる。"
+  }
+ },
+ "recyclable|adj": {
+  "ja": "リサイクル可能な",
+  "note": "recycle 動",
+  "ex": {
+   "en": "Please put ( ) items like cans and bottles in the blue box.",
+   "ans": "recyclable",
+   "ch": [
+    "recyclable",
+    "rough",
+    "selfish",
+    "shallow"
+   ],
+   "ja": "缶やびんなどリサイクルできるものは青い箱に入れてください。"
+  }
+ },
+ "rough|adj": {
+  "ja": "粗い・荒れた",
+  "note": "⇔ smooth／大まかな の意も",
+  "ex": {
+   "en": "The sea was too ( ) for the small fishing boats to go out.",
+   "ans": "rough",
+   "ch": [
+    "rough",
+    "selfish",
+    "secondhand",
+    "sour"
+   ],
+   "ja": "海が荒れすぎていて、小さな漁船は出航できなかった。"
+  }
+ },
+ "secondhand|adj": {
+  "ja": "中古の",
+  "note": "＝used",
+  "ex": {
+   "en": "This shop sells ( ) clothes that are still in good condition.",
+   "ans": "secondhand",
+   "ch": [
+    "secondhand",
+    "selfish",
+    "shallow",
+    "sour"
+   ],
+   "ja": "この店はまだ状態のよい古着を売っている。"
+  }
+ },
+ "selfish|adj": {
+  "ja": "わがままな",
+  "note": "＝self-centered",
+  "ex": {
+   "en": "Don't be so ( ); let your little brother play with the game too.",
+   "ans": "selfish",
+   "ch": [
+    "selfish",
+    "shallow",
+    "solid",
+    "sour"
+   ],
+   "ja": "そんなに自分勝手にしないで、弟にもそのゲームで遊ばせてあげなさい。"
+  }
+ },
+ "shallow|adj": {
+  "ja": "浅い",
+  "note": "⇔ deep",
+  "ex": {
+   "en": "The river is ( ) here, so the children can safely walk across.",
+   "ans": "shallow",
+   "ch": [
+    "shallow",
+    "selfish",
+    "solid",
+    "sore"
+   ],
+   "ja": "この辺りは川が浅いので、子どもたちは安全に歩いて渡れる。"
+  }
+ },
+ "sincerely|adv": {
+  "ja": "心から",
+  "note": "Sincerely yours（手紙の結び）",
+  "ex": {
+   "en": "I ( ) apologize for the trouble I caused you.",
+   "ans": "sincerely",
+   "ch": [
+    "sincerely",
+    "politically",
+    "legally",
+    "environmentally"
+   ],
+   "ja": "ご迷惑をおかけしたことを心からおわびします。"
+  }
+ },
+ "smooth|adj": {
+  "ja": "なめらかな",
+  "note": "⇔ rough",
+  "ex": {
+   "en": "The baby's skin is soft and ( ).",
+   "ans": "smooth",
+   "ch": [
+    "smooth",
+    "sour",
+    "steep",
+    "tight"
+   ],
+   "ja": "赤ちゃんの肌はやわらかくてすべすべしている。"
+  }
+ },
+ "solid|adj": {
+  "ja": "固体の・頑丈な",
+  "note": "liquid 液体の／gas 気体",
+  "ex": {
+   "en": "Ice is the ( ) form of water.",
+   "ans": "solid",
+   "ch": [
+    "solid",
+    "sore",
+    "sour",
+    "steep"
+   ],
+   "ja": "氷は水の固体の形である。"
+  }
+ },
+ "sore|adj": {
+  "ja": "痛い",
+  "note": "sore throat のどの痛み",
+  "ex": {
+   "en": "I have a ( ) throat, so I'll stay home today.",
+   "ans": "sore",
+   "ch": [
+    "sore",
+    "sour",
+    "steep",
+    "tight"
+   ],
+   "ja": "のどが痛いので、今日は家にいます。"
+  }
+ },
+ "sour|adj": {
+  "ja": "すっぱい",
+  "note": "sweet 甘い／bitter 苦い と並べて覚える",
+  "ex": {
+   "en": "The milk smelled ( ) because it had been left out all day.",
+   "ans": "sour",
+   "ch": [
+    "sour",
+    "splendid",
+    "steep",
+    "tight"
+   ],
+   "ja": "一日中出しっぱなしだったので、牛乳はすっぱいにおいがした。"
+  }
+ },
+ "splendid|adj": {
+  "ja": "すばらしい",
+  "note": "＝wonderful, magnificent",
+  "ex": {
+   "en": "From the top floor, we had a ( ) view of the fireworks.",
+   "ans": "splendid",
+   "ch": [
+    "splendid",
+    "steep",
+    "sour",
+    "talkative"
+   ],
+   "ja": "最上階から花火のすばらしい眺めを楽しんだ。"
+  }
+ },
+ "steep|adj": {
+  "ja": "険しい・急な",
+  "note": "値段が法外な の意も",
+  "ex": {
+   "en": "The stairs to the old temple are so ( ) that some visitors hold the handrail.",
+   "ans": "steep",
+   "ch": [
+    "steep",
+    "splendid",
+    "talkative",
+    "tight"
+   ],
+   "ja": "古いお寺へ続く石段はとても急なので、手すりにつかまる参拝者もいる。"
+  }
+ },
+ "talkative|adj": {
+  "ja": "おしゃべりな",
+  "note": "＝chatty",
+  "ex": {
+   "en": "The ( ) taxi driver told us stories about the city the whole ride.",
+   "ans": "talkative",
+   "ch": [
+    "talkative",
+    "tight",
+    "ugly",
+    "visible"
+   ],
+   "ja": "おしゃべりなタクシー運転手は、乗っている間ずっと町の話をしてくれた。"
+  }
+ },
+ "tight|adj": {
+  "ja": "きつい",
+  "note": "⇔ loose",
+  "ex": {
+   "en": "These shoes are too ( ); I need a bigger size.",
+   "ans": "tight",
+   "ch": [
+    "tight",
+    "ugly",
+    "weird",
+    "visible"
+   ],
+   "ja": "この靴はきつすぎる。もっと大きいサイズが必要だ。"
+  }
+ },
+ "ugly|adj": {
+  "ja": "醜い",
+  "note": "⇔ beautiful",
+  "ex": {
+   "en": "In the fairy tale, the ( ) duckling grows into a beautiful swan.",
+   "ans": "ugly",
+   "ch": [
+    "ugly",
+    "tight",
+    "visible",
+    "weird"
+   ],
+   "ja": "そのおとぎ話では、みにくいアヒルの子が美しい白鳥に成長する。"
+  }
+ },
+ "up-to-date|adj": {
+  "ja": "最新の",
+  "note": "⇔ out-of-date",
+  "ex": {
+   "en": "This map isn't ( ), so some of the new roads are missing.",
+   "ans": "up-to-date",
+   "ch": [
+    "up-to-date",
+    "visible",
+    "weird",
+    "tight"
+   ],
+   "ja": "この地図は最新ではないので、新しい道路がいくつか載っていない。"
+  }
+ },
+ "visible|adj": {
+  "ja": "目に見える",
+  "note": "⇔ invisible",
+  "ex": {
+   "en": "On a clear day, Mt. Fuji is ( ) from my classroom window.",
+   "ans": "visible",
+   "ch": [
+    "visible",
+    "weird",
+    "ugly",
+    "tight"
+   ],
+   "ja": "晴れた日には、教室の窓から富士山が見える。"
+  }
+ },
+ "weird|adj": {
+  "ja": "気味の悪い・奇妙な",
+  "note": "＝strange",
+  "ex": {
+   "en": "It felt ( ) to walk into my old school as a visitor.",
+   "ans": "weird",
+   "ch": [
+    "weird",
+    "visible",
+    "tight",
+    "up-to-date"
+   ],
+   "ja": "母校に訪問者として入るのは不思議な感じがした。"
+  }
+ },
+ "accommodate|v": {
+  "ja": "収容する・適応させる",
+  "note": "accommodation 名 宿泊施設",
+  "ex": {
+   "en": "The school changed its schedule to ( ) students who work part-time.",
+   "ans": "accommodate",
+   "ch": [
+    "accommodate",
+    "alleviate",
+    "allude",
+    "allot"
+   ],
+   "ja": "学校はアルバイトをしている生徒に配慮して時間割を変更した。"
+  }
+ },
+ "accumulate|v": {
+  "ja": "蓄積する",
+  "note": "＝pile up",
+  "ex": {
+   "en": "Dust tends to ( ) on top of the bookshelf if you don't clean it.",
+   "ans": "accumulate",
+   "ch": [
+    "accumulate",
+    "accommodate",
+    "advocate",
+    "allude"
+   ],
+   "ja": "掃除をしないと、本棚の上にほこりがたまりやすい。"
+  }
+ },
+ "acknowledge|v": {
+  "ja": "認める",
+  "note": "＝admit",
+  "ex": {
+   "en": "The minister refused to ( ) that the plan had failed.",
+   "ans": "acknowledge",
+   "ch": [
+    "acknowledge",
+    "alleviate",
+    "accumulate",
+    "allocate"
+   ],
+   "ja": "大臣はその計画が失敗したことを認めようとしなかった。"
+  }
+ },
+ "advocate|v": {
+  "ja": "主張する・擁護する",
+  "note": "名 支持者／advocate ～ing",
+  "ex": {
+   "en": "The group strongly ( ) the use of bicycles instead of cars in the city center.",
+   "ans": "advocates",
+   "ch": [
+    "advocates",
+    "alleviates",
+    "alludes",
+    "appeases"
+   ],
+   "ja": "その団体は、都心では車の代わりに自転車を使うことを強く主張している。"
+  }
+ },
+ "alleviate|v": {
+  "ja": "緩和する",
+  "note": "＝relieve",
+  "ex": {
+   "en": "The new subway line should ( ) traffic jams in the city center.",
+   "ans": "alleviate",
+   "ch": [
+    "alleviate",
+    "allude",
+    "arouse",
+    "ascribe"
+   ],
+   "ja": "新しい地下鉄の路線は、都心の交通渋滞を緩和するはずだ。"
+  }
+ },
+ "allocate|v": {
+  "ja": "割り当てる",
+  "note": "allocate A to B",
+  "ex": {
+   "en": "The city decided to ( ) more money to public libraries.",
+   "ans": "allocate",
+   "ch": [
+    "allocate",
+    "allude",
+    "arouse",
+    "attest"
+   ],
+   "ja": "市は公立図書館にもっと予算を割り当てることを決めた。"
+  }
+ },
+ "allot|v": {
+  "ja": "割り当てる",
+  "note": "過去形・過去分詞は allotted",
+  "ex": {
+   "en": "The city has ( ) this land for a new children's playground.",
+   "ans": "allotted",
+   "ch": [
+    "allotted",
+    "alluded",
+    "aroused",
+    "attested"
+   ],
+   "ja": "市はこの土地を新しい子ども用の遊び場に割り当てた。"
+  }
+ },
+ "allude|v": {
+  "ja": "ほのめかす・言及する",
+  "note": "allude to ～をほのめかす",
+  "ex": {
+   "en": "The novel's title ( ) to an old Japanese folk tale.",
+   "ans": "alludes",
+   "ch": [
+    "alludes",
+    "allots",
+    "arouses",
+    "ascribes"
+   ],
+   "ja": "その小説の題名は、古い日本の民話をそれとなく示している。"
+  }
+ },
+ "alter|v": {
+  "ja": "変える",
+  "note": "alteration 名 変更",
+  "ex": {
+   "en": "The tailor ( ) my suit so that it fits better.",
+   "ans": "altered",
+   "ch": [
+    "altered",
+    "attested",
+    "alluded",
+    "ascribed"
+   ],
+   "ja": "仕立て屋は私のスーツがもっと体に合うように直してくれた。"
+  }
+ },
+ "anticipate|v": {
+  "ja": "予想する",
+  "note": "＝expect",
+  "ex": {
+   "en": "We did not ( ) such a large crowd at the bake sale.",
+   "ans": "anticipate",
+   "ch": [
+    "anticipate",
+    "appease",
+    "ascribe",
+    "attest"
+   ],
+   "ja": "焼き菓子販売にあんなに大勢の人が来るとは予想していなかった。"
+  }
+ },
+ "appease|v": {
+  "ja": "なだめる",
+  "note": "＝calm, soothe",
+  "ex": {
+   "en": "The mother gave the crying child a toy to ( ) him.",
+   "ans": "appease",
+   "ch": [
+    "appease",
+    "ascribe",
+    "assert",
+    "attest"
+   ],
+   "ja": "母親は泣いている子をなだめるためにおもちゃを与えた。"
+  }
+ },
+ "arouse|v": {
+  "ja": "刺激する・呼び起こす",
+  "note": "arouse suspicion 疑いを招く",
+  "ex": {
+   "en": "The strange smell from the empty house ( ) suspicion among the neighbors.",
+   "ans": "aroused",
+   "ch": [
+    "aroused",
+    "ascribed",
+    "asserted",
+    "attained"
+   ],
+   "ja": "空き家からの異様なにおいが、近所の人々の疑いを招いた。"
+  }
+ },
+ "ascribe|v": {
+  "ja": "～のせいにする",
+  "note": "ascribe A to B ＝ attribute",
+  "ex": {
+   "en": "Some people ( ) the old castle's strange noises to ghosts.",
+   "ans": "ascribe",
+   "ch": [
+    "ascribe",
+    "arouse",
+    "assess",
+    "attain"
+   ],
+   "ja": "古城の奇妙な物音を幽霊のせいにする人もいる。"
+  }
+ },
+ "assert|v": {
+  "ja": "断言する",
+  "note": "assertion 名 主張",
+  "ex": {
+   "en": "The scientist ( ) that the new vaccine would be ready within a year.",
+   "ans": "asserted",
+   "ch": [
+    "asserted",
+    "assessed",
+    "attained",
+    "assimilated"
+   ],
+   "ja": "その科学者は、新しいワクチンは1年以内に完成すると断言した。"
+  }
+ },
+ "assess|v": {
+  "ja": "評価する",
+  "note": "assessment 名 評価",
+  "ex": {
+   "en": "Teachers ( ) students' progress through tests and projects.",
+   "ans": "assess",
+   "ch": [
+    "assess",
+    "attain",
+    "attest",
+    "bestow"
+   ],
+   "ja": "教師はテストや課題を通して生徒の進歩を評価する。"
+  }
+ },
+ "assimilate|v": {
+  "ja": "吸収する・同化する",
+  "note": "assimilate into ～に溶け込む",
+  "ex": {
+   "en": "It took the immigrants several years to ( ) into the local community.",
+   "ans": "assimilate",
+   "ch": [
+    "assimilate",
+    "attest",
+    "bestow",
+    "bolster"
+   ],
+   "ja": "移民たちが地域社会に溶け込むには数年かかった。"
+  }
+ },
+ "attain|v": {
+  "ja": "達成する・到達する",
+  "note": "＝achieve",
+  "ex": {
+   "en": "Very few climbers have ( ) the summit of this mountain in winter.",
+   "ans": "attained",
+   "ch": [
+    "attained",
+    "attested",
+    "bestowed",
+    "cited"
+   ],
+   "ja": "冬にこの山の頂上に到達した登山者はごくわずかだ。"
+  }
+ },
+ "attest|v": {
+  "ja": "証明する",
+  "note": "attest to ～を証明する",
+  "ex": {
+   "en": "The doctor was asked to ( ) that the athlete was healthy enough to compete.",
+   "ans": "attest",
+   "ch": [
+    "attest",
+    "bestow",
+    "cite",
+    "cease"
+   ],
+   "ja": "医師はその選手が競技に出られるほど健康であることを証明するよう求められた。"
+  }
+ },
+ "attribute|v": {
+  "ja": "～のせいにする・～に帰する",
+  "note": "attribute A to B",
+  "ex": {
+   "en": "The coach ( ) the team's victory to hours of practice in the heat.",
+   "ans": "attributed",
+   "ch": [
+    "attributed",
+    "authorized",
+    "bestowed",
+    "cited"
+   ],
+   "ja": "コーチはチームの勝利を、暑さの中での長時間の練習のおかげだと考えた。"
+  }
+ },
+ "authorize|v": {
+  "ja": "権限を与える・認可する",
+  "note": "authority 名 権限",
+  "ex": {
+   "en": "Only the manager can ( ) refunds for returned items.",
+   "ans": "authorize",
+   "ch": [
+    "authorize",
+    "bolster",
+    "cease",
+    "cite"
+   ],
+   "ja": "返品の払い戻しを認可できるのは店長だけだ。"
+  }
+ },
+ "bestow|v": {
+  "ja": "授ける",
+  "note": "bestow A on B",
+  "ex": {
+   "en": "The university ( ) an honorary degree on the famous novelist.",
+   "ans": "bestowed",
+   "ch": [
+    "bestowed",
+    "bolstered",
+    "ceased",
+    "cited"
+   ],
+   "ja": "大学はその有名な小説家に名誉学位を授与した。"
+  }
+ },
+ "bolster|v": {
+  "ja": "強化する",
+  "note": "＝strengthen",
+  "ex": {
+   "en": "The good test results ( ) her confidence before the final exam.",
+   "ans": "bolstered",
+   "ch": [
+    "bolstered",
+    "bestowed",
+    "ceased",
+    "cited"
+   ],
+   "ja": "よいテスト結果は、期末試験前の彼女の自信を強めた。"
+  }
+ },
+ "cease|v": {
+  "ja": "やめる・終わる",
+  "note": "cease to do／cease ～ing",
+  "ex": {
+   "en": "The factory ( ) production after the earthquake.",
+   "ans": "ceased",
+   "ch": [
+    "ceased",
+    "cited",
+    "clarified",
+    "compiled"
+   ],
+   "ja": "その工場は地震の後、生産を停止した。"
+  }
+ },
+ "cite|v": {
+  "ja": "引用する",
+  "note": "citation 名 引用",
+  "ex": {
+   "en": "In your report, be sure to ( ) the sources of your information.",
+   "ans": "cite",
+   "ch": [
+    "cite",
+    "cease",
+    "compel",
+    "comply"
+   ],
+   "ja": "レポートでは、情報の出典を必ず示しなさい。"
+  }
+ },
+ "clarify|v": {
+  "ja": "明らかにする",
+  "note": "clear＋-ify",
+  "ex": {
+   "en": "The new rules ( ) who is allowed to use the music room after school.",
+   "ans": "clarify",
+   "ch": [
+    "clarify",
+    "compel",
+    "comply",
+    "comprise"
+   ],
+   "ja": "新しい規則は、放課後に誰が音楽室を使えるかを明確にしている。"
+  }
+ },
+ "compel|v": {
+  "ja": "強制する",
+  "note": "feel compelled to do せざるを得ない",
+  "ex": {
+   "en": "We felt ( ) to apologize after seeing how upset she was.",
+   "ans": "compelled",
+   "ch": [
+    "compelled",
+    "complied",
+    "comprised",
+    "compiled"
+   ],
+   "ja": "彼女がひどく動揺しているのを見て、私たちは謝らずにはいられなかった。"
+  }
+ },
+ "compensate|v": {
+  "ja": "償う・補う",
+  "note": "compensate for ～を償う・補う",
+  "ex": {
+   "en": "He works hard to ( ) for his lack of experience.",
+   "ans": "compensate",
+   "ch": [
+    "compensate",
+    "comprise",
+    "compromise",
+    "conceal"
+   ],
+   "ja": "彼は経験不足を補うために一生懸命働いている。"
+  }
+ },
+ "compile|v": {
+  "ja": "編集する・まとめる",
+  "note": "compilation 名 編集",
+  "ex": {
+   "en": "The students ( ) a list of local plants for their science project.",
+   "ans": "compiled",
+   "ch": [
+    "compiled",
+    "complied",
+    "compelled",
+    "condemned"
+   ],
+   "ja": "生徒たちは理科の課題のために地元の植物の一覧をまとめた。"
+  }
+ },
+ "comply|v": {
+  "ja": "従う",
+  "note": "comply with ＝ obey",
+  "ex": {
+   "en": "The company refused to ( ) with the court's order to pay the workers.",
+   "ans": "comply",
+   "ch": [
+    "comply",
+    "compile",
+    "conceal",
+    "condemn"
+   ],
+   "ja": "その会社は労働者に賃金を払えという裁判所の命令に従うことを拒んだ。"
+  }
+ },
+ "comprise|v": {
+  "ja": "含む・構成する",
+  "note": "＝consist of／be comprised of",
+  "ex": {
+   "en": "The committee ( ) five teachers and three parents.",
+   "ans": "comprises",
+   "ch": [
+    "comprises",
+    "compromises",
+    "conceals",
+    "condemns"
+   ],
+   "ja": "その委員会は教師5人と保護者3人で構成されている。"
+  }
+ },
+ "compromise|v": {
+  "ja": "妥協する",
+  "note": "名 妥協",
+  "ex": {
+   "en": "If you never ( ), you will find it hard to work in a team.",
+   "ans": "compromise",
+   "ch": [
+    "compromise",
+    "comprise",
+    "conceal",
+    "condemn"
+   ],
+   "ja": "決して妥協しないなら、チームで働くのは難しいだろう。"
+  }
+ },
+ "conceal|v": {
+  "ja": "隠す",
+  "note": "＝hide",
+  "ex": {
+   "en": "The thief ( ) the stolen jewels inside a hollow book.",
+   "ans": "concealed",
+   "ch": [
+    "concealed",
+    "condemned",
+    "confronted",
+    "contaminated"
+   ],
+   "ja": "泥棒は盗んだ宝石を中をくりぬいた本の中に隠した。"
+  }
+ },
+ "condemn|v": {
+  "ja": "非難する",
+  "note": "condemn A for B",
+  "ex": {
+   "en": "Leaders around the world ( ) the attack on innocent people.",
+   "ans": "condemned",
+   "ch": [
+    "condemned",
+    "concealed",
+    "contemplated",
+    "contradicted"
+   ],
+   "ja": "世界中の指導者が罪のない人々への攻撃を非難した。"
+  }
+ },
+ "confront|v": {
+  "ja": "直面する・立ち向かう",
+  "note": "be confronted with ～に直面する",
+  "ex": {
+   "en": "Every generation must ( ) new challenges such as climate change.",
+   "ans": "confront",
+   "ch": [
+    "confront",
+    "conceal",
+    "contaminate",
+    "convey"
+   ],
+   "ja": "どの世代も気候変動のような新たな課題に立ち向かわなければならない。"
+  }
+ },
+ "contaminate|v": {
+  "ja": "汚染する",
+  "note": "contamination 名 汚染",
+  "ex": {
+   "en": "Oil from the sunken ship could ( ) the fishing grounds.",
+   "ans": "contaminate",
+   "ch": [
+    "contaminate",
+    "contemplate",
+    "contradict",
+    "convert"
+   ],
+   "ja": "沈没船から漏れた油が漁場を汚染するおそれがある。"
+  }
+ },
+ "contemplate|v": {
+  "ja": "熟考する・じっと見つめる",
+  "note": "contemplate ～ing",
+  "ex": {
+   "en": "He sat by the lake and ( ) his future for hours.",
+   "ans": "contemplated",
+   "ch": [
+    "contemplated",
+    "contradicted",
+    "contaminated",
+    "converted"
+   ],
+   "ja": "彼は湖のそばに座り、何時間も自分の将来についてじっくり考えた。"
+  }
+ },
+ "contradict|v": {
+  "ja": "否定する・矛盾する",
+  "note": "contradiction 名 矛盾",
+  "ex": {
+   "en": "His actions ( ) what he says about protecting nature.",
+   "ans": "contradict",
+   "ch": [
+    "contradict",
+    "contemplate",
+    "convey",
+    "curb"
+   ],
+   "ja": "彼の行動は、自然保護について彼が言っていることと矛盾している。"
+  }
+ },
+ "convert|v": {
+  "ja": "変える・転換する",
+  "note": "convert A into B",
+  "ex": {
+   "en": "This machine ( ) seawater into safe drinking water.",
+   "ans": "converts",
+   "ch": [
+    "converts",
+    "conveys",
+    "curbs",
+    "curtails"
+   ],
+   "ja": "この機械は海水を安全な飲み水に変える。"
+  }
+ },
+ "convey|v": {
+  "ja": "運ぶ・伝える",
+  "note": "伝える の意も重要",
+  "ex": {
+   "en": "A trolley ( ) the patient from the ambulance to the emergency room.",
+   "ans": "conveyed",
+   "ch": [
+    "conveyed",
+    "converted",
+    "curbed",
+    "curtailed"
+   ],
+   "ja": "ストレッチャーが患者を救急車から救急処置室へ運んだ。"
+  }
+ },
+ "cope|v": {
+  "ja": "対処する",
+  "note": "cope with ＝ deal with",
+  "ex": {
+   "en": "Sleep and exercise can help you ( ) with stress during exams.",
+   "ans": "cope",
+   "ch": [
+    "cope",
+    "curb",
+    "deem",
+    "deter"
+   ],
+   "ja": "睡眠と運動は試験期間中のストレスに対処するのに役立つ。"
+  }
+ },
+ "curb|v": {
+  "ja": "抑制する",
+  "note": "＝restrain／名 歩道の縁石",
+  "ex": {
+   "en": "Try to ( ) your spending if you want to save for the trip.",
+   "ans": "curb",
+   "ch": [
+    "curb",
+    "cope",
+    "deem",
+    "dedicate"
+   ],
+   "ja": "旅行のために貯金したいなら、出費を抑えるようにしなさい。"
+  }
+ },
+ "curtail|v": {
+  "ja": "削減する・短縮する",
+  "note": "＝cut short",
+  "ex": {
+   "en": "Due to budget cuts, the museum had to ( ) its opening hours.",
+   "ans": "curtail",
+   "ch": [
+    "curtail",
+    "cope",
+    "deem",
+    "deduce"
+   ],
+   "ja": "予算削減のため、博物館は開館時間を短縮しなければならなかった。"
+  }
+ },
+ "dedicate|v": {
+  "ja": "捧げる",
+  "note": "dedicate A to B AをBに捧げる",
+  "ex": {
+   "en": "The singer ( ) her new album to her late grandmother.",
+   "ans": "dedicated",
+   "ch": [
+    "dedicated",
+    "deduced",
+    "deemed",
+    "denoted"
+   ],
+   "ja": "その歌手は新しいアルバムを亡き祖母に捧げた。"
+  }
+ },
+ "deduce|v": {
+  "ja": "推論する",
+  "note": "＝infer／deduction 名",
+  "ex": {
+   "en": "Can you ( ) the age of this tree by counting its rings?",
+   "ans": "deduce",
+   "ch": [
+    "deduce",
+    "dedicate",
+    "demolish",
+    "depict"
+   ],
+   "ja": "年輪を数えて、この木の年齢を推定できますか。"
+  }
+ },
+ "deem|v": {
+  "ja": "～とみなす",
+  "note": "deem O (to be) C",
+  "ex": {
+   "en": "The bridge was ( ) unsafe after the inspection.",
+   "ans": "deemed",
+   "ch": [
+    "deemed",
+    "deduced",
+    "depicted",
+    "denoted"
+   ],
+   "ja": "点検の結果、その橋は危険だとみなされた。"
+  }
+ },
+ "degenerate|v": {
+  "ja": "退化する・悪化する",
+  "note": "degenerate into ～に悪化する",
+  "ex": {
+   "en": "Without treatment, the patient's eyesight may ( ) over time.",
+   "ans": "degenerate",
+   "ch": [
+    "degenerate",
+    "demolish",
+    "deplore",
+    "depict"
+   ],
+   "ja": "治療しなければ、その患者の視力は次第に衰えるかもしれない。"
+  }
+ },
+ "demolish|v": {
+  "ja": "取り壊す",
+  "note": "＝tear down",
+  "ex": {
+   "en": "The workers used a huge machine to ( ) the old bridge in two days.",
+   "ans": "demolish",
+   "ch": [
+    "demolish",
+    "denote",
+    "depict",
+    "deplore"
+   ],
+   "ja": "作業員たちは巨大な機械を使って、2日で古い橋を取り壊した。"
+  }
+ },
+ "denote|v": {
+  "ja": "示す・意味する",
+  "note": "＝indicate",
+  "ex": {
+   "en": "On this map, red dots ( ) train stations.",
+   "ans": "denote",
+   "ch": [
+    "denote",
+    "deplete",
+    "deplore",
+    "deprive"
+   ],
+   "ja": "この地図では、赤い点が駅を表している。"
+  }
+ },
+ "depict|v": {
+  "ja": "描く",
+  "note": "＝portray／depiction 名",
+  "ex": {
+   "en": "The painting ( ) farmers working in a rice field.",
+   "ans": "depicts",
+   "ch": [
+    "depicts",
+    "deprives",
+    "deplores",
+    "deters"
+   ],
+   "ja": "その絵は田んぼで働く農民たちを描いている。"
+  }
+ },
+ "deplete|v": {
+  "ja": "枯渇させる",
+  "note": "depletion 名 枯渇",
+  "ex": {
+   "en": "Overfishing has ( ) the number of tuna in the ocean.",
+   "ans": "depleted",
+   "ch": [
+    "depleted",
+    "deplored",
+    "deprived",
+    "deterred"
+   ],
+   "ja": "乱獲によって海のマグロの数は激減した。"
+  }
+ },
+ "deplore|v": {
+  "ja": "遺憾に思う・強く非難する",
+  "note": "deplorable 形 嘆かわしい",
+  "ex": {
+   "en": "Many citizens ( ) the violence at the protest.",
+   "ans": "deplored",
+   "ch": [
+    "deplored",
+    "depleted",
+    "derived",
+    "devised"
+   ],
+   "ja": "多くの市民が抗議活動での暴力を嘆いた。"
+  }
+ },
+ "deprive|v": {
+  "ja": "奪う",
+  "note": "deprive A of B",
+  "ex": {
+   "en": "The noise from the construction ( ) the neighbors of sleep.",
+   "ans": "deprived",
+   "ch": [
+    "deprived",
+    "derived",
+    "designated",
+    "deterred"
+   ],
+   "ja": "工事の騒音で近所の人々は眠れなかった。"
+  }
+ },
+ "derive|v": {
+  "ja": "引き出す・由来する",
+  "note": "be derived from ～に由来する",
+  "ex": {
+   "en": "Many English words are ( ) from Latin.",
+   "ans": "derived",
+   "ch": [
+    "derived",
+    "deprived",
+    "devised",
+    "detested"
+   ],
+   "ja": "多くの英単語はラテン語に由来している。"
+  }
+ },
+ "designate|v": {
+  "ja": "指名する・指定する",
+  "note": "designate A as B",
+  "ex": {
+   "en": "The coach ( ) Mika to lead the warm-up exercises.",
+   "ans": "designated",
+   "ch": [
+    "designated",
+    "deteriorated",
+    "detested",
+    "devastated"
+   ],
+   "ja": "コーチは準備運動の指揮役にミカを指名した。"
+  }
+ },
+ "deter|v": {
+  "ja": "思いとどまらせる",
+  "note": "deter A from ～ing",
+  "ex": {
+   "en": "High fines ( ) people from throwing trash on the street.",
+   "ans": "deter",
+   "ch": [
+    "deter",
+    "detest",
+    "devise",
+    "divert"
+   ],
+   "ja": "高額の罰金は、人々が路上にごみを捨てるのを思いとどまらせる。"
+  }
+ },
+ "deteriorate|v": {
+  "ja": "悪化する",
+  "note": "＝worsen",
+  "ex": {
+   "en": "Her health began to ( ) after she stopped eating properly.",
+   "ans": "deteriorate",
+   "ch": [
+    "deteriorate",
+    "detest",
+    "devise",
+    "disclose"
+   ],
+   "ja": "ちゃんと食事をとらなくなってから、彼女の健康は悪化し始めた。"
+  }
+ },
+ "detest|v": {
+  "ja": "ひどく嫌う",
+  "note": "＝hate strongly",
+  "ex": {
+   "en": "My cat ( ) baths and runs away whenever she sees the tub.",
+   "ans": "detests",
+   "ch": [
+    "detests",
+    "devises",
+    "diminishes",
+    "discloses"
+   ],
+   "ja": "うちの猫はお風呂が大嫌いで、浴槽を見るたびに逃げ出す。"
+  }
+ },
+ "devastate|v": {
+  "ja": "荒廃させる",
+  "note": "devastating 形 壊滅的な",
+  "ex": {
+   "en": "The typhoon ( ) the small fishing village.",
+   "ans": "devastated",
+   "ch": [
+    "devastated",
+    "devised",
+    "disclosed",
+    "dismissed"
+   ],
+   "ja": "台風はその小さな漁村を壊滅させた。"
+  }
+ },
+ "devise|v": {
+  "ja": "考案する",
+  "note": "device 名 装置",
+  "ex": {
+   "en": "The engineers ( ) a new way to clean the river.",
+   "ans": "devised",
+   "ch": [
+    "devised",
+    "diminished",
+    "disclosed",
+    "dismissed"
+   ],
+   "ja": "技術者たちは川をきれいにする新しい方法を考え出した。"
+  }
+ },
+ "diminish|v": {
+  "ja": "減らす・減る",
+  "note": "＝reduce, decrease",
+  "ex": {
+   "en": "The painkiller slowly ( ) my terrible headache.",
+   "ans": "diminished",
+   "ch": [
+    "diminished",
+    "disclosed",
+    "dismissed",
+    "disrupted"
+   ],
+   "ja": "鎮痛剤でひどい頭痛が徐々に和らいだ。"
+  }
+ },
+ "disclose|v": {
+  "ja": "暴露する・公表する",
+  "note": "＝reveal／disclosure 名",
+  "ex": {
+   "en": "The singer finally ( ) that she had been secretly married for two years.",
+   "ans": "disclosed",
+   "ch": [
+    "disclosed",
+    "dismissed",
+    "disputed",
+    "dissuaded"
+   ],
+   "ja": "その歌手はついに、2年前からひそかに結婚していたことを明かした。"
+  }
+ },
+ "dismiss|v": {
+  "ja": "解雇する・解散させる",
+  "note": "＝fire／退ける の意も",
+  "ex": {
+   "en": "The teacher ( ) the class early because of the typhoon warning.",
+   "ans": "dismissed",
+   "ch": [
+    "dismissed",
+    "disputed",
+    "dissuaded",
+    "distorted"
+   ],
+   "ja": "台風警報のため、先生は早めにクラスを解散させた。"
+  }
+ },
+ "dispute|v": {
+  "ja": "議論する・異議を唱える",
+  "note": "名 論争",
+  "ex": {
+   "en": "Nobody ( ) the fact that the earth goes around the sun.",
+   "ans": "disputes",
+   "ch": [
+    "disputes",
+    "dissuades",
+    "distorts",
+    "diverts"
+   ],
+   "ja": "地球が太陽の周りを回っているという事実に異議を唱える人はいない。"
+  }
+ },
+ "disrupt|v": {
+  "ja": "混乱させる・中断させる",
+  "note": "disruption 名 混乱",
+  "ex": {
+   "en": "A power outage ( ) train service for several hours.",
+   "ans": "disrupted",
+   "ch": [
+    "disrupted",
+    "dissuaded",
+    "distorted",
+    "dwindled"
+   ],
+   "ja": "停電で列車の運行が数時間乱れた。"
+  }
+ },
+ "dissuade|v": {
+  "ja": "思いとどまらせる",
+  "note": "dissuade A from ～ing",
+  "ex": {
+   "en": "The heavy rain finally ( ) us from going to the beach.",
+   "ans": "dissuaded",
+   "ch": [
+    "dissuaded",
+    "distorted",
+    "dwindled",
+    "emancipated"
+   ],
+   "ja": "大雨のせいで、私たちはとうとう海へ行くのを思いとどまった。"
+  }
+ },
+ "distort|v": {
+  "ja": "ゆがめる",
+  "note": "distortion 名 ゆがみ",
+  "ex": {
+   "en": "The curved mirror ( ) my face and made me look funny.",
+   "ans": "distorted",
+   "ch": [
+    "distorted",
+    "diverted",
+    "dwindled",
+    "emancipated"
+   ],
+   "ja": "曲がった鏡が私の顔をゆがめて、おかしな顔に見せた。"
+  }
+ },
+ "divert|v": {
+  "ja": "そらす・転用する",
+  "note": "divert A from B",
+  "ex": {
+   "en": "Police ( ) traffic away from the accident site.",
+   "ans": "diverted",
+   "ch": [
+    "diverted",
+    "distorted",
+    "dwindled",
+    "embarked"
+   ],
+   "ja": "警察は事故現場から車の流れを迂回させた。"
+  }
+ },
+ "dwindle|v": {
+  "ja": "だんだん減る",
+  "note": "＝decrease gradually",
+  "ex": {
+   "en": "The number of children in the village has ( ) to just twelve.",
+   "ans": "dwindled",
+   "ch": [
+    "dwindled",
+    "diverted",
+    "embarked",
+    "emitted"
+   ],
+   "ja": "その村の子どもの数はわずか12人にまで減った。"
+  }
+ },
+ "emancipate|v": {
+  "ja": "解放する",
+  "note": "emancipation 名 解放",
+  "ex": {
+   "en": "Lincoln is famous for helping to ( ) slaves in the United States.",
+   "ans": "emancipate",
+   "ch": [
+    "emancipate",
+    "embark",
+    "emit",
+    "enact"
+   ],
+   "ja": "リンカーンはアメリカで奴隷の解放に尽力したことで有名だ。"
+  }
+ },
+ "embark|v": {
+  "ja": "乗船する・着手する",
+  "note": "embark on ～に乗り出す",
+  "ex": {
+   "en": "More than 3,000 passengers ( ) at Yokohama for the round-the-world cruise.",
+   "ans": "embarked",
+   "ch": [
+    "embarked",
+    "emitted",
+    "enacted",
+    "endowed"
+   ],
+   "ja": "3,000人以上の乗客が世界一周クルーズのため横浜で乗船した。"
+  }
+ },
+ "embrace|v": {
+  "ja": "抱きしめる・受け入れる",
+  "note": "＝accept willingly",
+  "ex": {
+   "en": "The town quickly ( ) the idea of a weekly farmers' market.",
+   "ans": "embraced",
+   "ch": [
+    "embraced",
+    "emitted",
+    "enacted",
+    "endowed"
+   ],
+   "ja": "町は毎週の朝市という案をすぐに受け入れた。"
+  }
+ },
+ "emit|v": {
+  "ja": "放出する",
+  "note": "emission 名 排出",
+  "ex": {
+   "en": "Old cars ( ) more carbon dioxide than newer models.",
+   "ans": "emit",
+   "ch": [
+    "emit",
+    "enact",
+    "endow",
+    "enforce"
+   ],
+   "ja": "古い車は新しい型より多くの二酸化炭素を排出する。"
+  }
+ },
+ "enact|v": {
+  "ja": "制定する",
+  "note": "＝pass (a law)",
+  "ex": {
+   "en": "Congress ( ) a new law to protect endangered species.",
+   "ans": "enacted",
+   "ch": [
+    "enacted",
+    "endowed",
+    "enlightened",
+    "entailed"
+   ],
+   "ja": "議会は絶滅危惧種を守る新しい法律を制定した。"
+  }
+ },
+ "endorse|v": {
+  "ja": "是認する・支持する",
+  "note": "endorsement 名 支持",
+  "ex": {
+   "en": "Several famous athletes ( ) the new sports drink.",
+   "ans": "endorsed",
+   "ch": [
+    "endorsed",
+    "endowed",
+    "enrolled",
+    "entailed"
+   ],
+   "ja": "何人かの有名選手がその新しいスポーツ飲料を推奨した。"
+  }
+ },
+ "endow|v": {
+  "ja": "寄付する・授ける",
+  "note": "be endowed with（才能）に恵まれている",
+  "ex": {
+   "en": "The wealthy woman ( ) the university with a new library.",
+   "ans": "endowed",
+   "ch": [
+    "endowed",
+    "enrolled",
+    "entailed",
+    "entitled"
+   ],
+   "ja": "その裕福な女性は大学に新しい図書館を寄贈した。"
+  }
+ },
+ "enforce|v": {
+  "ja": "施行する・強制する",
+  "note": "enforcement 名 施行",
+  "ex": {
+   "en": "The police strictly ( ) the speed limit near schools.",
+   "ans": "enforce",
+   "ch": [
+    "enforce",
+    "enhance",
+    "enroll",
+    "entail"
+   ],
+   "ja": "警察は学校の近くで速度制限を厳しく取り締まっている。"
+  }
+ },
+ "enhance|v": {
+  "ja": "高める",
+  "note": "＝improve",
+  "ex": {
+   "en": "Adding a little salt can ( ) the sweetness of fruit.",
+   "ans": "enhance",
+   "ch": [
+    "enhance",
+    "enroll",
+    "entail",
+    "eradicate"
+   ],
+   "ja": "少し塩を加えると果物の甘さを引き立てることができる。"
+  }
+ },
+ "enlighten|v": {
+  "ja": "啓発する・教える",
+  "note": "enlightenment 名 啓発",
+  "ex": {
+   "en": "Could you ( ) me on how this new app works?",
+   "ans": "enlighten",
+   "ch": [
+    "enlighten",
+    "enroll",
+    "entail",
+    "erode"
+   ],
+   "ja": "この新しいアプリの仕組みを教えてもらえますか。"
+  }
+ },
+ "enroll|v": {
+  "ja": "登録する・入学する",
+  "note": "enroll in ～に登録する",
+  "ex": {
+   "en": "More than 300 students ( ) in the online course last year.",
+   "ans": "enrolled",
+   "ch": [
+    "enrolled",
+    "entailed",
+    "eroded",
+    "escalated"
+   ],
+   "ja": "昨年は300人以上の学生がそのオンライン講座に登録した。"
+  }
+ },
+ "entail|v": {
+  "ja": "伴う",
+  "note": "＝involve",
+  "ex": {
+   "en": "Starting a business ( ) a lot of risk.",
+   "ans": "entails",
+   "ch": [
+    "entails",
+    "erodes",
+    "escalates",
+    "exacerbates"
+   ],
+   "ja": "事業を始めることには多くの危険が伴う。"
+  }
+ },
+ "entitle|v": {
+  "ja": "資格を与える・題をつける",
+  "note": "be entitled to ～の資格がある",
+  "ex": {
+   "en": "All employees are ( ) to ten days of paid holiday a year.",
+   "ans": "entitled",
+   "ch": [
+    "entitled",
+    "eroded",
+    "exceeded",
+    "excluded"
+   ],
+   "ja": "全従業員は年に10日の有給休暇を取る資格がある。"
+  }
+ },
+ "eradicate|v": {
+  "ja": "根絶する",
+  "note": "＝wipe out",
+  "ex": {
+   "en": "Doctors hope to ( ) polio from the world completely.",
+   "ans": "eradicate",
+   "ch": [
+    "eradicate",
+    "erode",
+    "escalate",
+    "exceed"
+   ],
+   "ja": "医師たちはポリオを世界から完全に根絶したいと願っている。"
+  }
+ },
+ "erode|v": {
+  "ja": "浸食する",
+  "note": "erosion 名 浸食",
+  "ex": {
+   "en": "Waves have slowly ( ) the cliffs along the coast.",
+   "ans": "eroded",
+   "ch": [
+    "eroded",
+    "escalated",
+    "exceeded",
+    "executed"
+   ],
+   "ja": "波が海岸沿いの崖を少しずつ浸食してきた。"
+  }
+ },
+ "escalate|v": {
+  "ja": "激化する",
+  "note": "escalation 名 激化",
+  "ex": {
+   "en": "The argument between the two neighbors ( ) into a fight.",
+   "ans": "escalated",
+   "ch": [
+    "escalated",
+    "exceeded",
+    "excluded",
+    "executed"
+   ],
+   "ja": "隣人同士の口論は激化してけんかになった。"
+  }
+ },
+ "exacerbate|v": {
+  "ja": "悪化させる",
+  "note": "＝make worse",
+  "ex": {
+   "en": "Scratching the rash will only ( ) the itching.",
+   "ans": "exacerbate",
+   "ch": [
+    "exacerbate",
+    "exceed",
+    "exclude",
+    "execute"
+   ],
+   "ja": "発疹をかくと、かゆみがひどくなるだけだ。"
+  }
+ },
+ "exceed|v": {
+  "ja": "超える",
+  "note": "excess 名 超過／excessive 形",
+  "ex": {
+   "en": "The number of applicants ( ) the number of available seats.",
+   "ans": "exceeded",
+   "ch": [
+    "exceeded",
+    "excluded",
+    "executed",
+    "exploited"
+   ],
+   "ja": "応募者数が定員を上回った。"
+  }
+ },
+ "exclude|v": {
+  "ja": "締め出す・除外する",
+  "note": "⇔ include",
+  "ex": {
+   "en": "The price of the tour ( ) meals, so bring extra money for lunch.",
+   "ans": "excludes",
+   "ch": [
+    "excludes",
+    "exceeds",
+    "executes",
+    "extracts"
+   ],
+   "ja": "ツアー料金には食事が含まれていないので、昼食代を多めに持ってきてください。"
+  }
+ },
+ "execute|v": {
+  "ja": "実行する",
+  "note": "処刑する の意も",
+  "ex": {
+   "en": "The computer will ( ) your commands as soon as you press Enter.",
+   "ans": "execute",
+   "ch": [
+    "execute",
+    "exploit",
+    "extract",
+    "exterminate"
+   ],
+   "ja": "エンターキーを押すとすぐに、コンピューターが命令を実行する。"
+  }
+ },
+ "exploit|v": {
+  "ja": "搾取する・利用する",
+  "note": "開発する・活用する の意も",
+  "ex": {
+   "en": "Farmers on this island ( ) the strong winds to produce electricity.",
+   "ans": "exploit",
+   "ch": [
+    "exploit",
+    "extract",
+    "flee",
+    "foster"
+   ],
+   "ja": "この島の農家は強い風を利用して発電している。"
+  }
+ },
+ "exterminate|v": {
+  "ja": "根絶する・駆除する",
+  "note": "＝destroy completely",
+  "ex": {
+   "en": "Some people fear that hunting could ( ) the last wild tigers in the region.",
+   "ans": "exterminate",
+   "ch": [
+    "exterminate",
+    "extract",
+    "flourish",
+    "fluctuate"
+   ],
+   "ja": "狩猟がその地域に最後に残った野生のトラを絶滅させるのではと心配する人もいる。"
+  }
+ },
+ "extract|v": {
+  "ja": "抽出する",
+  "note": "名 抽出物・抜粋",
+  "ex": {
+   "en": "Olive oil is ( ) by pressing olives.",
+   "ans": "extracted",
+   "ch": [
+    "extracted",
+    "exterminated",
+    "fostered",
+    "formulated"
+   ],
+   "ja": "オリーブオイルはオリーブを搾って抽出される。"
+  }
+ },
+ "flee|v": {
+  "ja": "逃げる",
+  "note": "flee-fled-fled",
+  "ex": {
+   "en": "Thousands of people ( ) their homes when the volcano erupted.",
+   "ans": "fled",
+   "ch": [
+    "fled",
+    "flourished",
+    "fluctuated",
+    "halted"
+   ],
+   "ja": "火山が噴火したとき、何千人もの人々が家から逃げた。"
+  }
+ },
+ "flourish|v": {
+  "ja": "繁栄する",
+  "note": "＝thrive, prosper",
+  "ex": {
+   "en": "The arts ( ) in Kyoto during the Heian period.",
+   "ans": "flourished",
+   "ch": [
+    "flourished",
+    "fled",
+    "fluctuated",
+    "growled"
+   ],
+   "ja": "平安時代、京都では芸術が栄えた。"
+  }
+ },
+ "fluctuate|v": {
+  "ja": "変動する",
+  "note": "fluctuation 名 変動",
+  "ex": {
+   "en": "Vegetable prices ( ) depending on the weather.",
+   "ans": "fluctuate",
+   "ch": [
+    "fluctuate",
+    "flee",
+    "foster",
+    "fulfill"
+   ],
+   "ja": "野菜の値段は天候によって変動する。"
+  }
+ },
+ "formulate|v": {
+  "ja": "策定する・まとめる",
+  "note": "formula 名 公式",
+  "ex": {
+   "en": "The committee met to ( ) a plan for reducing waste.",
+   "ans": "formulate",
+   "ch": [
+    "formulate",
+    "fluctuate",
+    "flee",
+    "growl"
+   ],
+   "ja": "委員会はごみ削減の計画を立てるために集まった。"
+  }
+ },
+ "foster|v": {
+  "ja": "育成する・里子として育てる",
+  "note": "foster parent 里親",
+  "ex": {
+   "en": "The couple decided to ( ) two children whose parents could not care for them.",
+   "ans": "foster",
+   "ch": [
+    "foster",
+    "flee",
+    "growl",
+    "halt"
+   ],
+   "ja": "その夫婦は、親が世話をできない2人の子どもを里子として育てることにした。"
+  }
+ },
+ "fulfill|v": {
+  "ja": "果たす・満たす",
+  "note": "fulfill a promise 約束を果たす",
+  "ex": {
+   "en": "You must ( ) all the requirements before you can graduate.",
+   "ans": "fulfill",
+   "ch": [
+    "fulfill",
+    "flee",
+    "growl",
+    "hamper"
+   ],
+   "ja": "卒業するには、すべての要件を満たさなければならない。"
+  }
+ },
+ "growl|v": {
+  "ja": "うなる",
+  "note": "動物が低くうなる／腹が鳴る",
+  "ex": {
+   "en": "My stomach ( ) loudly during the quiet test.",
+   "ans": "growled",
+   "ch": [
+    "growled",
+    "halted",
+    "hampered",
+    "hindered"
+   ],
+   "ja": "静かなテスト中に、私のおなかが大きく鳴った。"
+  }
+ },
+ "halt|v": {
+  "ja": "止まる・止める",
+  "note": "名 come to a halt 止まる",
+  "ex": {
+   "en": "The referee ( ) the game because of lightning.",
+   "ans": "halted",
+   "ch": [
+    "halted",
+    "growled",
+    "impaired",
+    "inherited"
+   ],
+   "ja": "審判は雷のため試合を中断した。"
+  }
+ },
+ "hamper|v": {
+  "ja": "妨げる",
+  "note": "＝hinder, impede",
+  "ex": {
+   "en": "Heavy rain ( ) the search for the missing climber.",
+   "ans": "hampered",
+   "ch": [
+    "hampered",
+    "growled",
+    "inherited",
+    "migrated"
+   ],
+   "ja": "大雨が行方不明の登山者の捜索を妨げた。"
+  }
+ },
+ "hinder|v": {
+  "ja": "妨げる",
+  "note": "hinder A from ～ing",
+  "ex": {
+   "en": "Lack of sleep can ( ) your ability to concentrate.",
+   "ans": "hinder",
+   "ch": [
+    "hinder",
+    "growl",
+    "inherit",
+    "migrate"
+   ],
+   "ja": "睡眠不足は集中力を妨げることがある。"
+  }
+ },
+ "impair|v": {
+  "ja": "損なう・弱める",
+  "note": "＝damage, weaken",
+  "ex": {
+   "en": "Smoke from the forest fire ( ) the pilots' view of the runway.",
+   "ans": "impaired",
+   "ch": [
+    "impaired",
+    "implied",
+    "inferred",
+    "inherited"
+   ],
+   "ja": "森林火災の煙で、パイロットたちは滑走路が見えにくくなった。"
+  }
+ },
+ "impede|v": {
+  "ja": "妨げる",
+  "note": "＝hinder／impediment 名",
+  "ex": {
+   "en": "Fallen trees ( ) the rescue team's progress up the mountain.",
+   "ans": "impeded",
+   "ch": [
+    "impeded",
+    "implied",
+    "inferred",
+    "inherited"
+   ],
+   "ja": "倒木が救助隊の山を登る進行を妨げた。"
+  }
+ },
+ "implement|v": {
+  "ja": "実行する・実施する",
+  "note": "名 道具",
+  "ex": {
+   "en": "The school will ( ) a new uniform policy next April.",
+   "ans": "implement",
+   "ch": [
+    "implement",
+    "imply",
+    "infer",
+    "induce"
+   ],
+   "ja": "学校は来年4月に新しい制服規定を実施する。"
+  }
+ },
+ "imply|v": {
+  "ja": "暗に意味する",
+  "note": "infer（推論する）と区別",
+  "ex": {
+   "en": "Her silence seemed to ( ) that she disagreed.",
+   "ans": "imply",
+   "ch": [
+    "imply",
+    "infer",
+    "inherit",
+    "inhibit"
+   ],
+   "ja": "彼女の沈黙は、反対だということを暗に示しているようだった。"
+  }
+ },
+ "incorporate|v": {
+  "ja": "組み込む",
+  "note": "incorporate A into B",
+  "ex": {
+   "en": "The chef ( ) local ingredients into his French dishes.",
+   "ans": "incorporates",
+   "ch": [
+    "incorporates",
+    "inherits",
+    "intimidates",
+    "migrates"
+   ],
+   "ja": "そのシェフはフランス料理に地元の食材を取り入れている。"
+  }
+ },
+ "incur|v": {
+  "ja": "招く・負う",
+  "note": "incur debt 借金を負う",
+  "ex": {
+   "en": "If you return the book late, you will ( ) a fine.",
+   "ans": "incur",
+   "ch": [
+    "incur",
+    "inherit",
+    "integrate",
+    "intimidate"
+   ],
+   "ja": "本の返却が遅れると、罰金を科されることになる。"
+  }
+ },
+ "induce|v": {
+  "ja": "説いて～させる・誘発する",
+  "note": "induce 人 to do",
+  "ex": {
+   "en": "This medicine may ( ) sleepiness, so don't drive after taking it.",
+   "ans": "induce",
+   "ch": [
+    "induce",
+    "inherit",
+    "integrate",
+    "intimidate"
+   ],
+   "ja": "この薬は眠気を引き起こすことがあるので、服用後は運転しないこと。"
+  }
+ },
+ "infer|v": {
+  "ja": "推論する",
+  "note": "infer A from B",
+  "ex": {
+   "en": "From his accent, I ( ) that he was from Osaka.",
+   "ans": "inferred",
+   "ch": [
+    "inferred",
+    "inherited",
+    "inhibited",
+    "integrated"
+   ],
+   "ja": "なまりから、私は彼が大阪出身だと推測した。"
+  }
+ },
+ "inherit|v": {
+  "ja": "相続する・受け継ぐ",
+  "note": "inheritance 名 相続",
+  "ex": {
+   "en": "Many children ( ) the color of their eyes from their parents.",
+   "ans": "inherit",
+   "ch": [
+    "inherit",
+    "inhibit",
+    "integrate",
+    "intimidate"
+   ],
+   "ja": "多くの子どもは目の色を親から受け継ぐ。"
+  }
+ },
+ "inhibit|v": {
+  "ja": "抑制する",
+  "note": "＝restrain／inhibition 名",
+  "ex": {
+   "en": "Cold temperatures ( ) the growth of bacteria in food.",
+   "ans": "inhibit",
+   "ch": [
+    "inhibit",
+    "integrate",
+    "intimidate",
+    "jeopardize"
+   ],
+   "ja": "低温は食品中の細菌の増殖を抑える。"
+  }
+ },
+ "integrate|v": {
+  "ja": "統合する",
+  "note": "integrate A into B",
+  "ex": {
+   "en": "The new app ( ) maps, weather, and train schedules in one screen.",
+   "ans": "integrates",
+   "ch": [
+    "integrates",
+    "intimidates",
+    "jeopardizes",
+    "mandates"
+   ],
+   "ja": "その新しいアプリは地図、天気、列車の時刻表を1つの画面にまとめている。"
+  }
+ },
+ "intimidate|v": {
+  "ja": "脅す・怖がらせる",
+  "note": "intimidate 人 into ～ing",
+  "ex": {
+   "en": "The bigger boys tried to ( ) him into giving them his lunch money.",
+   "ans": "intimidate",
+   "ch": [
+    "intimidate",
+    "integrate",
+    "mandate",
+    "migrate"
+   ],
+   "ja": "体の大きい少年たちは、彼を脅して昼食代を巻き上げようとした。"
+  }
+ },
+ "jeopardize|v": {
+  "ja": "危うくする",
+  "note": "jeopardy 名 危険",
+  "ex": {
+   "en": "Skipping practice could ( ) your place on the team.",
+   "ans": "jeopardize",
+   "ch": [
+    "jeopardize",
+    "mandate",
+    "migrate",
+    "mislead"
+   ],
+   "ja": "練習をさぼると、チームでの立場が危うくなるかもしれない。"
+  }
+ },
+ "mandate|v": {
+  "ja": "義務づける",
+  "note": "名 命令・権限／mandatory 形",
+  "ex": {
+   "en": "The new law ( ) that all cars have rear cameras.",
+   "ans": "mandates",
+   "ch": [
+    "mandates",
+    "migrates",
+    "misleads",
+    "mitigates"
+   ],
+   "ja": "新しい法律は、すべての車に後方カメラを付けることを義務づけている。"
+  }
+ },
+ "migrate|v": {
+  "ja": "移住する・渡る",
+  "note": "migration 名 移住",
+  "ex": {
+   "en": "Every autumn, these birds ( ) south to warmer countries.",
+   "ans": "migrate",
+   "ch": [
+    "migrate",
+    "mislead",
+    "mitigate",
+    "modify"
+   ],
+   "ja": "毎年秋、これらの鳥は南の暖かい国へ渡る。"
+  }
+ },
+ "mislead|v": {
+  "ja": "誤解させる",
+  "note": "mislead-misled-misled",
+  "ex": {
+   "en": "The advertisement ( ) customers into thinking the product was free.",
+   "ans": "misled",
+   "ch": [
+    "misled",
+    "mitigated",
+    "modified",
+    "negotiated"
+   ],
+   "ja": "その広告は客に商品が無料だと誤解させた。"
+  }
+ },
+ "mitigate|v": {
+  "ja": "緩和する",
+  "note": "＝alleviate",
+  "ex": {
+   "en": "Planting trees in cities can help ( ) the effects of heat waves.",
+   "ans": "mitigate",
+   "ch": [
+    "mitigate",
+    "negotiate",
+    "oversee",
+    "plummet"
+   ],
+   "ja": "都市に木を植えることは、熱波の影響を和らげるのに役立つ。"
+  }
+ },
+ "modify|v": {
+  "ja": "修正する",
+  "note": "modification 名 修正",
+  "ex": {
+   "en": "The teacher ( ) the lesson plan after seeing that the students were confused.",
+   "ans": "modified",
+   "ch": [
+    "modified",
+    "negotiated",
+    "outweighed",
+    "plummeted"
+   ],
+   "ja": "生徒たちが混乱しているのを見て、先生は授業計画を修正した。"
+  }
+ },
+ "negotiate|v": {
+  "ja": "交渉する",
+  "note": "negotiation 名 交渉",
+  "ex": {
+   "en": "The union is trying to ( ) higher wages with the company.",
+   "ans": "negotiate",
+   "ch": [
+    "negotiate",
+    "oversee",
+    "plummet",
+    "prescribe"
+   ],
+   "ja": "労働組合は会社と賃上げの交渉をしようとしている。"
+  }
+ },
+ "offset|v": {
+  "ja": "相殺する",
+  "note": "offset-offset-offset",
+  "ex": {
+   "en": "The higher price is ( ) by the product's longer life.",
+   "ans": "offset",
+   "ch": [
+    "offset",
+    "overseen",
+    "prescribed",
+    "restricted"
+   ],
+   "ja": "価格が高い分は、製品の寿命の長さで埋め合わされる。"
+  }
+ },
+ "outweigh|v": {
+  "ja": "上回る",
+  "note": "＝be greater than",
+  "ex": {
+   "en": "For most people, the benefits of exercise far ( ) the risks.",
+   "ans": "outweigh",
+   "ch": [
+    "outweigh",
+    "oversee",
+    "prescribe",
+    "restrict"
+   ],
+   "ja": "ほとんどの人にとって、運動の利点は危険をはるかに上回る。"
+  }
+ },
+ "oversee|v": {
+  "ja": "監督する",
+  "note": "＝supervise",
+  "ex": {
+   "en": "A senior engineer will ( ) the construction of the new bridge.",
+   "ans": "oversee",
+   "ch": [
+    "oversee",
+    "outweigh",
+    "plummet",
+    "revitalize"
+   ],
+   "ja": "上級技師が新しい橋の建設を監督する。"
+  }
+ },
+ "plummet|v": {
+  "ja": "急落する",
+  "note": "⇔ soar 急上昇する",
+  "ex": {
+   "en": "Sales of the magazine ( ) after the internet became popular.",
+   "ans": "plummeted",
+   "ch": [
+    "plummeted",
+    "prescribed",
+    "restricted",
+    "subsidized"
+   ],
+   "ja": "インターネットが普及した後、その雑誌の売り上げは急落した。"
+  }
+ },
+ "prescribe|v": {
+  "ja": "処方する",
+  "note": "prescription 名 処方箋",
+  "ex": {
+   "en": "The doctor ( ) some medicine for my cough.",
+   "ans": "prescribed",
+   "ch": [
+    "prescribed",
+    "plummeted",
+    "restricted",
+    "revitalized"
+   ],
+   "ja": "医者はせき止めの薬を処方してくれた。"
+  }
+ },
+ "restrict|v": {
+  "ja": "制限する",
+  "note": "restrict A to B",
+  "ex": {
+   "en": "The park ( ) the number of visitors to protect the wildlife.",
+   "ans": "restricts",
+   "ch": [
+    "restricts",
+    "revitalizes",
+    "soars",
+    "spurs"
+   ],
+   "ja": "その公園は野生生物を守るため入園者数を制限している。"
+  }
+ },
+ "revitalize|v": {
+  "ja": "活性化する",
+  "note": "re＋vital＋-ize",
+  "ex": {
+   "en": "The mayor hopes the new shopping street will ( ) the downtown area.",
+   "ans": "revitalize",
+   "ch": [
+    "revitalize",
+    "soar",
+    "surge",
+    "thrive"
+   ],
+   "ja": "市長は新しい商店街が中心街を活性化させることを期待している。"
+  }
+ },
+ "soar|v": {
+  "ja": "舞い上がる・急上昇する",
+  "note": "物価が急騰する の意も",
+  "ex": {
+   "en": "The kite ( ) high into the blue sky.",
+   "ans": "soared",
+   "ch": [
+    "soared",
+    "spurred",
+    "subsidized",
+    "sustained"
+   ],
+   "ja": "たこは青空高く舞い上がった。"
+  }
+ },
+ "spur|v": {
+  "ja": "促す・拍車をかける",
+  "note": "on the spur of the moment とっさに",
+  "ex": {
+   "en": "The success of the anime ( ) many young people to visit the town.",
+   "ans": "spurred",
+   "ch": [
+    "spurred",
+    "soared",
+    "surged",
+    "thrived"
+   ],
+   "ja": "そのアニメのヒットに刺激されて、多くの若者がその町を訪れた。"
+  }
+ },
+ "subsidize|v": {
+  "ja": "補助金を出す",
+  "note": "subsidy 名 補助金",
+  "ex": {
+   "en": "The government ( ) solar panels to make them cheaper for families.",
+   "ans": "subsidizes",
+   "ch": [
+    "subsidizes",
+    "surges",
+    "thrives",
+    "unveils"
+   ],
+   "ja": "政府は家庭向けに安くするため太陽光パネルに補助金を出している。"
+  }
+ },
+ "surge|v": {
+  "ja": "急増する",
+  "note": "名 急増",
+  "ex": {
+   "en": "Demand for umbrellas ( ) during the long rainy season.",
+   "ans": "surged",
+   "ch": [
+    "surged",
+    "sustained",
+    "unveiled",
+    "underestimated"
+   ],
+   "ja": "長い梅雨の間、傘の需要が急増した。"
+  }
+ },
+ "sustain|v": {
+  "ja": "支える・維持する",
+  "note": "sustainable 形 持続可能な",
+  "ex": {
+   "en": "The small farm produces enough food to ( ) a family of five.",
+   "ans": "sustain",
+   "ch": [
+    "sustain",
+    "surge",
+    "thrive",
+    "unveil"
+   ],
+   "ja": "その小さな農場は5人家族を養えるだけの食料を生産している。"
+  }
+ },
+ "thrive|v": {
+  "ja": "繁栄する・よく育つ",
+  "note": "＝flourish",
+  "ex": {
+   "en": "Cactuses ( ) in hot, dry places where other plants die.",
+   "ans": "thrive",
+   "ch": [
+    "thrive",
+    "unveil",
+    "underestimate",
+    "abate"
+   ],
+   "ja": "サボテンは他の植物が枯れてしまう暑く乾いた場所でよく育つ。"
+  }
+ },
+ "underestimate|v": {
+  "ja": "過小評価する",
+  "note": "⇔ overestimate",
+  "ex": {
+   "en": "Never ( ) how long it will take to write a report.",
+   "ans": "underestimate",
+   "ch": [
+    "underestimate",
+    "unveil",
+    "thrive",
+    "abate"
+   ],
+   "ja": "レポートを書くのにかかる時間を決して甘く見てはいけない。"
+  }
+ },
+ "unveil|v": {
+  "ja": "公表する・初公開する",
+  "note": "veil（覆い）を取る",
+  "ex": {
+   "en": "The car maker ( ) its first flying car at the show.",
+   "ans": "unveiled",
+   "ch": [
+    "unveiled",
+    "underestimated",
+    "abated",
+    "thrived"
+   ],
+   "ja": "その自動車メーカーは展示会で初の空飛ぶ車を公開した。"
+  }
+ },
+ "abate|v": {
+  "ja": "和らぐ・減じる",
+  "note": "＝subside",
+  "ex": {
+   "en": "We waited in the café until the storm ( ).",
+   "ans": "abated",
+   "ch": [
+    "abated",
+    "unveiled",
+    "sustained",
+    "underestimated"
+   ],
+   "ja": "私たちは嵐がおさまるまでカフェで待った。"
+  }
+ }
+}
