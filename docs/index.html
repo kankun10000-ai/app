@@ -938,7 +938,8 @@ function lexQ(kind, it, type){
   return {it, type, opts: shuffle([it, ...ds]), ch: null, ans: it[key], key};
 }
 function startLex(items, label, key){
-  st = {view:"quiz", lex:true, kind:st.kind, si:st.si, items, i:0, res:[], label, key, type:lexType, back:st.back}; lexQuiz();
+  // セット内の出題順は毎回ランダム
+  st = {view:"quiz", lex:true, kind:st.kind, si:st.si, items:shuffle([...items]), i:0, res:[], label, key, type:lexType, back:st.back}; lexQuiz();
 }
 // ---- リスニングモード：問題の英語（つづり）と日本語をかくし、音声だけで答える
 const LSN = () => !!SET().lsn;
@@ -1000,7 +1001,7 @@ function unit(u, tab="drill"){
    <div class="seg">${T.map(([k,n]) => `<button data-tab="${k}" aria-pressed="${k===tab}">${n}</button>`).join("")}</div>
    <div class="row"><button class="btn sm" id="toHome">← 単元一覧</button>${tab==="review"&&wrong.length?`<button class="btn main" id="rev">復習スタート</button>`:""}</div>`);
 }
-function start(list, label, key){ st = {view:"quiz", list:list.map(q=>q.id), i:0, res:[], label, key, u:st.u, back:st.back}; quiz(); }
+function start(list, label, key){ st = {view:"quiz", list:shuffle(list.map(q=>q.id)), i:0, res:[], label, key, u:st.u, back:st.back}; quiz(); }
 function pick(q){
   if (q.stem) return [...q.choices].sort(() => Math.random()-0.5);
   const others = q.choices.filter(c => c!==q.answer).sort(() => Math.random()-0.5).slice(0,3);
