@@ -438,6 +438,17 @@ main,.sheet .body{zoom:var(--z,1)}
 .gxbtns .again{background:#ff4f8b;color:#fff;box-shadow:0 4px 0 #b8245a}
 .gxskip{position:absolute;right:14px;top:max(14px,env(safe-area-inset-top,0px));min-height:48px;padding:0 18px;border:2px solid rgba(255,255,255,.5);border-radius:24px;background:rgba(0,0,0,.25);color:#fff;font:900 15px "Zen Maru Gothic",sans-serif}
 #gx.reveal .gxskip{display:none}
+/* 10連：開いたらカプセルをかくし、10体を5×2で並べる */
+#gx.multi.reveal .gxstage{display:none}
+#gx.multi .gxinfo{max-width:400px;padding:0 12px}
+.gx10{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:10px 0 4px;padding:10px 8px;border-radius:18px;background:rgba(20,8,30,.72)}
+.gx10 button{position:relative;border:2px solid rgba(255,255,255,.25);border-radius:14px;background:rgba(255,255,255,.12);color:#fff;padding:4px 2px 3px;display:flex;flex-direction:column;align-items:center;font-family:inherit;animation:gxsp .45s cubic-bezier(.3,1.7,.5,1) both}
+.gx10 button.r2{border-color:#ffb3d1;background:rgba(255,170,210,.22)}
+.gx10 button.r3{border-color:#ffd54a;background:rgba(255,200,60,.28);box-shadow:0 0 12px rgba(255,210,60,.8)}
+.gx10 .mkw{width:100%;height:62px}
+.gx10 small{display:block;width:100%;font-size:9px;font-weight:700;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+.gx10 i{font-style:normal;font-size:10px;color:#ffd54a;line-height:1}
+.gx10 em{position:absolute;top:-6px;right:-4px;font-style:normal;background:#ff4f8b;border-radius:8px;padding:0 5px;font-size:9px;font-weight:900}
 .cf{position:absolute;left:50%;top:44%;width:10px;height:14px;border-radius:2px;background:var(--c);pointer-events:none;animation:cfly var(--d) cubic-bezier(.15,.6,.4,1) forwards}
 .cf.s{clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);width:18px;height:18px;border-radius:0}
 @keyframes cfly{0%{transform:translate(0,0) rotate(0) scale(.4);opacity:1}100%{transform:translate(var(--x),var(--y)) rotate(var(--r)) scale(1);opacity:0}}
@@ -1060,8 +1071,9 @@ function result(){
   // タイムは各問の解答時間（ミリ秒）の合計。1問ごとに秒を切り捨てて足すと、王冠の秒数とずれるため
   const n = st.res.filter(r=>r.ok).length, tms = st.res.reduce((a,r) => a + (r.ms ?? r.sec*1000), 0), tsec = Math.round(tms/1000);
   if (st.key){ rec.best[st.key] = Math.max(rec.best[st.key] ?? 0, n); save(); }
-  // 王冠：単語・熟語のセットを、全問正解かつ10問の解答時間の合計10秒以内で解いたら付く（解説を読む時間は数えない）
-  const crown = !!(st.lex && st.key && st.res.length && st.res.length===st.items.length && st.res.every(r => r.ok) && tms <= 10000);
+  const CROWN_MS = 13000;  // 王冠の目標タイム（10問の合計）
+  // 王冠：単語・熟語のセットを、全問正解かつ10問の解答時間の合計13秒以内で解いたら付く（解説を読む時間は数えない）
+  const crown = !!(st.lex && st.key && st.res.length && st.res.length===st.items.length && st.res.every(r => r.ok) && tms <= CROWN_MS);
   const crownNew = crown && !(rec.crown||{})[st.key];
   if (crown){ (rec.crown ||= {})[st.key] = 1; save(); }
   st.view = "result"; st.miss = st.res.filter(r=>!r.ok).map(r=>r.id);
@@ -1074,7 +1086,7 @@ function result(){
   render(st.label, "結果", `<div class="clear"><p>${esc(st.label)}</p><h2>${stars>=2?"セットクリア！":"おつかれさま！"}</h2>
    <div class="stars">${STAR(stars>=1)}${STAR(stars>=2?2:0)}${STAR(stars>=3)}</div></div>
    ${crown?`<div class="crownget"><span>👑</span>${crownNew?"王冠ゲット！":"王冠キープ！"}<small>全問正解・${st.res.length}問 ${(tms/1000).toFixed(1)}秒</small></div>`
-     : st.lex && st.key && n===N && N ? `<p style="text-align:center;font-size:12px;font-weight:700;color:var(--sub);margin:0 0 8px">👑 王冠まであと ${((tms-10000)/1000).toFixed(1)}秒（今回 ${(tms/1000).toFixed(1)}秒・目標 10秒）</p>` : ""}
+     : st.lex && st.key && n===N && N ? `<p style="text-align:center;font-size:12px;font-weight:700;color:var(--sub);margin:0 0 8px">👑 王冠まであと ${((tms-CROWN_MS)/1000).toFixed(1)}秒（今回 ${(tms/1000).toFixed(1)}秒・目標 ${CROWN_MS/1000}秒）</p>` : ""}
    <div class="talk">${bimg()}<span>${say}</span></div>
    <div class="rstat"><div><b style="color:var(--ok)">${n}<small style="font-size:.6em">/${N}</small></b><span>正解</span></div><div><b>${st.lex ? (tms/1000).toFixed(1)+"<small style=\"font-size:.55em\">秒</small>" : mmss(tsec)}</b><span>タイム</span></div><div><b style="color:var(--red)">${mx}</b><span>最大れんぞく</span></div></div>
    ${tk?`<div class="tick"><span style="font-size:28px">🎫</span><p><b>ガチャ券 ${tk}枚</b><br>妖精をお迎えしよう</p><button id="gachaGo">引く</button></div>`:`<div style="height:14px"></div>`}
@@ -1118,6 +1130,7 @@ document.addEventListener("click", e => {
   if (t.dataset.cont){ const l = rec.last; if (l?.t==="s" && LEX[l.kind]?.st[l.si]){ mode = l.kind; return stage(l.kind, l.si); } return unit(l?.t==="u" && unitQs(l.u).length ? l.u : "文型"); }
   if (t.id==="pull") return pull(false);
   if (t.id==="pullR") return pull(true);
+  if (t.id==="pull10") return pull10();
   if (t.dataset.mk){ const m = MK.find(x => x.id===t.dataset.mk); if (m && G().got[m.id]) showMk(m); return; }
   if (t.dataset.sv){ const [k,v] = t.dataset.sv.split("|"); rec.set = Object.assign(SET(), {[k]: k==="theme"?v:+v}); save(); applyTheme(); return showSettings(); }
   if (t.id==="resetAll"){ if (t.dataset.armed){ const s = rec.set; rec = {q:{}, best:{}, days:{}, set:s}; save(); hideCard(); return home(); }
@@ -1209,9 +1222,9 @@ function gacha(){
   render("妖精ガチャ", `チケット ${g.tk}枚${g.rt ? `・レア ${g.rt}枚` : ""}`,
   MK.length ? `<div class="machine" id="mach">${machineSVG()}</div>
    <div class="rstat" style="margin:8px 0 12px"><div><b>${g.tk}</b><span>🎫 ガチャ券</span></div><div><b style="color:#B07800">${g.rt}</b><span>🌟 レア券</span></div><div><b>${have}</b><span>あつめた</span></div></div>
-   <div class="box"><p style="font-size:14px">正解10問で🎫1枚・今日の目標達成で🎫1枚・7日連続で🌟レア1枚<br>あと <b style="color:var(--red)">${10 - g.cc % 10}問</b> 正解で次の🎫</p></div>`
+   <div class="box"><p style="font-size:14px">正解10問で🎫1枚・今日の目標達成で🎫1枚・7日連続で🌟レア1枚<br>🎫10枚で10連（★2以上が1体以上かならず出る）<br>あと <b style="color:var(--red)">${10 - g.cc % 10}問</b> 正解で次の🎫</p></div>`
    : `<p class="empty">妖精を準備中です</p>`,
-  `<div class="row"><button class="btn main" id="pull" ${g.tk && MK.length ? "" : "disabled"}>🎫 チケットで引く</button>${g.rt ? `<button class="btn main" id="pullR" style="background:#d39a00;box-shadow:0 5px 0 #9c7100">🌟 レアで引く</button>` : ""}</div>`,
+  `<div class="row"><button class="btn main" id="pull" ${g.tk && MK.length ? "" : "disabled"}>🎫 1回引く</button><button class="btn main" id="pull10" style="background:#7b4bd6;box-shadow:0 5px 0 #53309b" ${g.tk >= 10 && MK.length ? "" : "disabled"}>🎫 10連（10枚）</button></div>${g.rt ? `<div class="row" style="margin-top:8px"><button class="btn main" id="pullR" style="background:#d39a00;box-shadow:0 5px 0 #9c7100">🌟 レアで引く（${g.rt}枚）</button></div>` : ""}`,
   {right:["settings","gear","設定"], tab:"gacha"});
 }
 function zukan(){
@@ -1223,33 +1236,52 @@ function zukan(){
      return `<button data-mk="${m.id}" class="${n ? "" : "no"}" aria-label="${n ? esc(m.name) : "まだ出ていない妖精"}">${mkArt(m)}<small>${n ? esc(m.name) : "？？？"}</small>${n ? `<i>${"★".repeat(m.r)}</i>` : ""}${n && m.id===navMk()?.id ? `<em class="navb">ナビ</em>` : ""}</button>`; }).join("")}</div>`
    : `<p class="empty">妖精を準備中です</p>`, "",{right:["settings","gear","設定"], tab:"zukan"});
 }
+// レア度を決める（ふつう券：★1 70%・★2 25%・★3 5%／レア券：★2 75%・★3 25%）
+function rollR(rare){
+  const w = rare ? {1:0, 2:75, 3:25} : {1:70, 2:25, 3:5};
+  let x = Math.random() * 100; for (const k of [1,2,3]){ if ((x -= w[k]) < 0) return k; } return 3;
+}
+// そのレア度の妖精を1体えらんで図鑑に入れる（まだ持っていない子が出やすい）
+function rollMk(r){
+  const g = G(); let pool = MK.filter(m => m.r === r); if (!pool.length) pool = MK;
+  const fresh = pool.filter(m => !g.got[m.id]); if (fresh.length && Math.random() < 0.7) pool = fresh;
+  const m = pool[Math.floor(Math.random() * pool.length)], isNew = !g.got[m.id];
+  g.got[m.id] = (g.got[m.id] || 0) + 1; g.n++; return {m, isNew};
+}
+function pullStart(run){
+  pulling = true; $("#mach")?.classList.add("spin"); sfx("roll"); buzz(30);
+  document.querySelectorAll("#foot button").forEach(b => b.disabled = true);
+  setTimeout(run, 1300);
+}
 function pull(rare){
   const g = G(); if (pulling || !MK.length || (rare ? !g.rt : !g.tk)) return;
   rare ? g.rt-- : g.tk--;
-  const w = rare ? {1:0, 2:75, 3:25} : {1:70, 2:25, 3:5};
-  let x = Math.random() * 100, r = 3; for (const k of [1,2,3]){ if ((x -= w[k]) < 0){ r = k; break; } }
-  let pool = MK.filter(m => m.r === r); if (!pool.length) pool = MK;
-  const fresh = pool.filter(m => !g.got[m.id]); if (fresh.length && Math.random() < 0.7) pool = fresh;
-  const m = pool[Math.floor(Math.random() * pool.length)], isNew = !g.got[m.id];
-  g.got[m.id] = (g.got[m.id] || 0) + 1; g.n++; const first = !g.nav && g.n===1; if (first) g.nav = m.id; save();
-  pulling = true; $("#mach")?.classList.add("spin"); sfx("roll"); buzz(30);
-  document.querySelectorAll("#foot button").forEach(b => b.disabled = true);
-  setTimeout(() => gxRun(m, isNew, first), 1300);
+  const {m, isNew} = rollMk(rollR(rare)), first = !g.nav && g.n===1; if (first) g.nav = m.id; save();
+  pullStart(() => gxRun(m, isNew, first));
+}
+// 10連：🎫10枚で10回。★2以上が1体も出なかったら、10体目を★2以上にする
+function pull10(){
+  const g = G(); if (pulling || !MK.length || g.tk < 10) return;
+  g.tk -= 10; const n0 = g.n, rs = Array.from({length:10}, () => rollR(false));
+  if (rs.every(r => r === 1)) rs[9] = Math.random() < 0.85 ? 2 : 3;
+  const list = rs.map(rollMk), best = list.reduce((a, b) => b.m.r > a.m.r ? b : a);
+  const first = !g.nav && n0 === 0; if (first) g.nav = list[0].m.id; save();
+  pullStart(() => gxRun(best.m, best.isNew, first, list));
 }
 // ---- ガチャ演出：①カプセルが落ちてくる ②ゆらゆら（タップ待ち）③ブルブル→パカッ！ ④妖精登場
 let gxS = null, gxT = [];
 const gxLater = (f, ms) => gxT.push(setTimeout(f, ms));
 const PAST = ["#ff8fb1","#8fd0ff","#ffd76a","#b9a2ff","#8fe0b8","#ffb37a"];
-function gxRun(m, isNew, first){
-  gxT.forEach(clearTimeout); gxT = []; gxS = {m, isNew, first, step:0};
-  const gx = $("#gx"); gx.className = `r${m.r}`; gx.hidden = false;
+function gxRun(m, isNew, first, multi){
+  gxT.forEach(clearTimeout); gxT = []; gxS = {m, isNew, first, multi, step:0};
+  const gx = $("#gx"); gx.className = `r${m.r}` + (multi ? " multi" : ""); gx.hidden = false;
   $("#gcap").style.setProperty("--cc", pickL(PAST)); $("#gxmk").innerHTML = mkArt(m); $("#gxinfo").innerHTML = ""; $("#gxmsg").textContent = "";
   void gx.offsetWidth; gx.classList.add("drop");
   tone([[900,0,.5,"sine",.06],[300,.05,.5,"sine",.04]].map((x,i) => [x[0] - i*200, x[1], x[2], x[3], x[4]]));
   gxLater(() => { tone([[140,0,.18,"triangle",.3]]); buzz(40); }, 540);
   gxLater(() => { tone([[160,0,.12,"triangle",.18]]); }, 800);
   gxLater(() => { gx.classList.add("ready"); gxS.step = 1;
-    $("#gxmsg").textContent = m.r===3 ? "な、なにか すごい予感…！？" : m.r===2 ? "キラキラ光ってる…！" : "タップしてあけてね！";
+    $("#gxmsg").textContent = (gxS.multi ? "10連！" : "") + (m.r===3 ? "な、なにか すごい予感…！？" : m.r===2 ? "キラキラ光ってる…！" : "タップしてあけてね！");
     if (m.r===3){ tone(Array.from({length:6}, (_,i) => [523*Math.pow(1.122,i), i*.09, .25, "sine", .09])); buzz([40,60,40]); }
     if (m.r===2) tone([[1319,0,.2,"sine",.08],[1760,.12,.3,"sine",.07]]);
     gxLater(gxOpen, 4000); }, 1000);
@@ -1275,7 +1307,14 @@ function confetti(n, r){
     gx.appendChild(e); setTimeout(() => e.remove(), 2000); }
 }
 function gxInfo(){
-  const {m, isNew, first} = gxS, g = G(), more = g.tk || g.rt;
+  const {m, isNew, first, multi} = gxS, g = G(), more = g.tk || g.rt;
+  if (multi){
+    const nNew = multi.filter(x => x.isNew).length;
+    $("#gxinfo").innerHTML = `<h3 style="font-size:22px">10連の結果</h3><p>${nNew ? `あたらしい妖精 <b style="color:#ffd54a">${nNew}体</b>！` : "みんな また会えたね！"}${first ? "　✨1体目がナビゲーターになったよ" : ""}</p>
+     <p style="font-size:12px;opacity:.8;margin:0">妖精をタップすると紹介が出るよ</p><div class="gx10">${multi.map((x, i) => `<button data-mk10="${i}" class="r${x.m.r}" style="animation-delay:${(i * .08).toFixed(2)}s">${mkArt(x.m)}<small>${esc(x.m.name)}</small><i>${"★".repeat(x.m.r)}</i>${x.isNew ? `<em>NEW</em>` : ""}</button>`).join("")}</div>
+     <div class="gxbtns"><button id="gxClose">とじる</button>${g.tk >= 10 ? `<button class="again" id="gxAgain">もう10連（🎫${g.tk}）</button>` : ""}</div>`;
+    return;
+  }
   $("#gxinfo").innerHTML = `<div class="st">${[1,2,3].map(i => i <= m.r ? `<span>★</span>` : `<i>★</i>`).join("")}</div>
    <h3>${esc(m.name)}${isNew ? `<span class="nw">NEW</span>` : ""}</h3><p>${esc(m.desc || "")}</p>
    ${first ? `<div class="nav1">✨ ナビゲーターになったよ！</div>` : isNew ? "" : `<p>また会えたね！（${g.got[m.id]}回目）</p>`}
@@ -1287,11 +1326,12 @@ function gxSkip(){
 }
 function gxClose(again){
   gxT.forEach(clearTimeout); gxT = []; $("#gx").hidden = true; document.querySelectorAll("#gx .cf").forEach(e => e.remove());
-  pulling = false; gxS = null; gacha(); refreshMascot();
-  if (again){ const g = G(); pull(!!g.rt && !g.tk ? true : !!g.rt); }
+  const multi = !!gxS?.multi; pulling = false; gxS = null; gacha(); refreshMascot();
+  if (again){ const g = G(); if (multi) pull10(); else pull(!!g.rt && !g.tk ? true : !!g.rt); }
 }
 $("#gx").addEventListener("click", e => {
-  const id = e.target.id;
+  const id = e.target.id, c = e.target.closest("[data-mk10]");
+  if (c && gxS?.multi){ const x = gxS.multi[+c.dataset.mk10]; sfx("tap"); return toast(`${"★".repeat(x.m.r)} ${x.m.name}：${x.m.desc || ""}`); }
   if (id==="gxSkip" || id==="gxskip") return gxSkip();
   if (id==="gxClose") return gxClose(false);
   if (id==="gxAgain") return gxClose(true);
