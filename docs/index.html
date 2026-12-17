@@ -566,19 +566,33 @@ main,.sheet .body{zoom:var(--z,1)}
  #cover .fsay{animation:sayp .35s cubic-bezier(.3,1.6,.5,1)}
  @keyframes sayp{from{transform:translateX(-50%) scale(.5);opacity:0}}
 }
-/* ---- スマホ横向き：左に問題・右に選択肢（利き手の設定で左右を入れかえる）。JSの fit() が .land を付ける */
-.app.land{max-width:none;display:grid;grid-template-columns:minmax(0,1fr) auto auto;grid-template-rows:auto minmax(0,1fr) auto;grid-template-areas:"hd hd hd" "mn mn nv" "ft ft nv";padding:0 env(safe-area-inset-right,0px) 0 env(safe-area-inset-left,0px)}
-:root[data-hand=l] .app.land{grid-template-columns:auto auto minmax(0,1fr);grid-template-areas:"hd hd hd" "nv mn mn" "nv ft ft"}
-.app.land.quiz{grid-template-areas:"hd hd hd" "mn ft nv" "mn ft nv"}:root[data-hand=l] .app.land.quiz{grid-template-areas:"hd hd hd" "nv ft mn" "nv ft mn"}
-.app.land>header{grid-area:hd;height:calc(50px + env(safe-area-inset-top,0px))}
+/* ---- スマホ横向き：左右2つのパネルに分ける（利き手の設定で左右を入れかえる）。JSの fit() が .land を付ける
+   問題を解く画面：[ 問題・解説 | 選択肢パネル ]　それ以外：[ 画面 | 切りかえ | メニュー ] */
+.app.land{--sw:min(40vw,340px);max-width:none;display:grid;grid-template-columns:minmax(0,1fr) auto auto;grid-template-rows:auto minmax(0,1fr);grid-template-areas:"hd ft nv" "mn ft nv";padding:0 env(safe-area-inset-right,0px) 0 env(safe-area-inset-left,0px)}
+:root[data-hand=l] .app.land{grid-template-columns:auto auto minmax(0,1fr);grid-template-areas:"nv ft hd" "nv ft mn"}
+.app.land>header{grid-area:hd;height:calc(50px + env(safe-area-inset-top,0px));padding-left:18px;padding-right:12px}
 .app.land>header h1{font-size:18px}.app.land>header p{margin:0;font-size:12px}.app.land .hb{width:42px;height:40px}
-.app.land>main{grid-area:mn;padding-bottom:14px}
-.app.land>footer{grid-area:ft;width:auto;height:auto!important;overflow-y:auto;justify-content:flex-end;padding:6px 12px max(10px,env(safe-area-inset-bottom,0px))}
-.app.land.quiz>footer{width:min(46vw,380px)}.app.land.ans>footer{width:min(36vw,280px)}.app.land>footer .grid{height:min(176px,calc(100vh - 160px))}
-.app.land>.tabbar{grid-area:nv;grid-template-columns:none;grid-auto-rows:minmax(0,1fr);width:74px;border-radius:24px 0 0 0;box-shadow:-4px 0 16px rgba(120,70,60,.08);padding:6px 4px max(6px,env(safe-area-inset-bottom,0px))}
-:root[data-hand=l] .app.land>.tabbar{border-radius:0 24px 0 0;box-shadow:4px 0 16px rgba(120,70,60,.08)}
+.app.land>main{grid-area:mn;padding:4px 18px 16px}
+/* 横のパネル（選択肢・切りかえ） */
+.app.land>footer{grid-area:ft;height:auto!important;overflow-y:auto;display:flex;flex-direction:column;justify-content:center;gap:10px;padding:max(12px,env(safe-area-inset-top,0px)) 14px max(12px,env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--sh) 45%,var(--bg));border-radius:28px 0 0 28px;box-shadow:inset 6px 0 12px -8px rgba(120,70,60,.25)}
+:root[data-hand=l] .app.land>footer{border-radius:0 28px 28px 0;box-shadow:inset -6px 0 12px -8px rgba(120,70,60,.25)}
+.app.land>footer{width:var(--sw)}.app.land.quiz>footer{justify-content:flex-end}
+.app.land.quiz:not(.ans)>footer .grid{flex:1 1 auto;height:auto;max-height:230px;grid-template-rows:1fr 1fr}
+.app.land.quiz>footer .row .btn{min-height:46px}
+.app.land.ans>footer .btn{min-height:60px}.app.land>footer .optg{margin:0 0 auto}
+.app.land>footer .xchips{grid-template-columns:1fr;margin:0 0 auto;gap:8px}.app.land>footer .xchips button{flex-direction:row;justify-content:flex-start;gap:10px;padding:0 16px;font-size:15px;min-height:50px}
+/* 学習画面の「文法・単語・熟語」は縦に並べる */
+.app.land>footer .mtabs{grid-template-columns:none;width:96px;gap:8px}.app.land>footer .mtabs button{flex-direction:column;gap:2px;min-height:76px;font-size:15px}
+.app.land>footer:has(>.mtabs){width:auto;background:none;box-shadow:none;padding-left:8px;padding-right:8px}
+/* メニューは端に縦に並べる */
+.app.land>.tabbar{grid-area:nv;grid-template-columns:none;grid-auto-rows:minmax(0,1fr);width:76px;border-radius:26px 0 0 26px;box-shadow:-4px 0 16px rgba(120,70,60,.1);padding:max(8px,env(safe-area-inset-top,0px)) 4px max(8px,env(safe-area-inset-bottom,0px))}
+:root[data-hand=l] .app.land>.tabbar{border-radius:0 26px 26px 0;box-shadow:4px 0 16px rgba(120,70,60,.1)}
 .app.land>.tabbar button{min-height:0}
-.app.land #cover{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);grid-template-rows:auto minmax(0,1fr);grid-template-areas:"t b" "f b";gap:0 28px;align-items:center;justify-items:center;padding:max(10px,env(safe-area-inset-top,0px)) max(24px,env(safe-area-inset-right,0px)) max(10px,env(safe-area-inset-bottom,0px)) max(24px,env(safe-area-inset-left,0px))}
+/* 一覧やホームは広い画面を2列で使う */
+.app.land .ulist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.app.land .ucard{min-height:96px}.app.land>footer .seg{margin:0}.app.land>footer .seg button{font-size:13px;white-space:nowrap;min-height:44px;padding:0 4px}.app.land>footer>.btn{min-height:50px}.app.land .ulist>.lvh{grid-column:1/-1;margin:4px 0 0}.app.land .sets{grid-template-columns:repeat(3,minmax(0,1fr))}
+.hcol{display:contents}.app.land .hcol{display:block}.app.land main:has(>.hcol){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px;align-content:start}
+.app.land .hcol>.rvw:first-child{margin-top:0}.app.land .hcol>.hcont{margin-top:12px}.app.land #cover{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);grid-template-rows:auto minmax(0,1fr);grid-template-areas:"t b" "f b";gap:0 28px;align-items:center;justify-items:center;padding:max(10px,env(safe-area-inset-top,0px)) max(24px,env(safe-area-inset-right,0px)) max(10px,env(safe-area-inset-bottom,0px)) max(24px,env(safe-area-inset-left,0px))}
 :root[data-hand=l] .app.land #cover{grid-template-columns:minmax(0,340px) minmax(0,1fr);grid-template-areas:"b t" "b f"}
 .app.land #cover .t{grid-area:t}.app.land #cover .tbtns{grid-area:b;padding:0}.app.land #cover .spacer{display:none}
 .app.land #cover .fairy{grid-area:f;padding:24px 40px 0;align-self:start}.app.land #cover .mascot{width:105px;height:140px}.app.land #cover .fshadow{margin-top:8px}
@@ -773,15 +787,15 @@ function today(){
   const tile = (k, name, p, sub) => { const [bg,fg,d] = IC[k];
     return `<button data-mode="${k}"><div class="ic" style="background:${bg};color:${fg}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${d}</svg></div><b>${name}</b><small>${p}%・${sub}</small></button>`; };
   render(`おかえり、${PNe()}♪`, `${now.getMonth()+1}月${now.getDate()}日（${WEEK[now.getDay()]}）${sk?`　🔥 ${sk}日連続`:""}`,
-  `<div class="htalk">${bimg()}<span>${say}</span></div>
+  `<div class="hcol"><div class="htalk">${bimg()}<span>${say}</span></div>
    <div class="hgoal"><div class="hring"><svg viewBox="0 0 96 96" width="96" height="96"><circle cx="48" cy="48" r="${r}" fill="none" stroke="var(--pink)" stroke-width="11"/>${td.n?`<circle cx="48" cy="48" r="${r}" fill="none" stroke="#E0578A" stroke-width="11" stroke-linecap="round" stroke-dasharray="${(L*pct).toFixed(1)} ${L.toFixed(1)}" transform="rotate(-90 48 48)"/>`:""}</svg><div><b>${td.n}</b><span>/ ${goal}問</span></div></div>
      <div style="flex:1"><p class="gl">きょうの目標</p><p class="gm">${left?`あと <span style="color:var(--red)">${left}問</span> で<br>ガチャ券ゲット！`:"目標たっせい！<br>すごいね♪"}</p><span class="pill">🎫 ガチャ券 ${g.tk + g.rt}枚</span></div></div>
-   <button class="hcont" data-cont="1"><small>つづきから・${esc(cont.s)}</small><div class="r"><b>${esc(cont.n)}<em>${cont.m}%</em></b><span class="go">はじめる ▶</span></div><div class="bar" style="background:rgba(255,255,255,.3)"><i style="width:${cont.m}%;background:#fff"></i></div></button>
-   <div class="rvw"><h3>今日の復習<small>まちがえた問題＋忘れたころの問題</small></h3>
+   <button class="hcont" data-cont="1"><small>つづきから・${esc(cont.s)}</small><div class="r"><b>${esc(cont.n)}<em>${cont.m}%</em></b><span class="go">はじめる ▶</span></div><div class="bar" style="background:rgba(255,255,255,.3)"><i style="width:${cont.m}%;background:#fff"></i></div></button></div>
+   <div class="hcol"><div class="rvw"><h3>今日の復習<small>まちがえた問題＋忘れたころの問題</small></h3>
    ${dg+dw+di ? rvRow("gram",dg,"問","📘")+rvRow("word",dw,"語","🔤")+rvRow("idiom",di,"個","💬") : `<p>復習はぜんぶ終わってるよ🎉<br>新しいセットに進もう！</p>`}</div>
    <h3 class="hsec">学習メニュー</h3>
    <div class="hmenu">${tile("gram","文法",gp,`復習${rv}`)}${tile("word","単語",pc(lexDone(WORDS),WORDS.length),`${lexDone(WORDS)}語`)}${tile("idiom","熟語",pc(lexDone(IDIOMS),IDIOMS.length),`${lexDone(IDIOMS)}個`)}</div>
-   ${MK.length?`<button class="zban" data-nav="zukan">${MK[0].img?`<img src="${esc(MK[0].img)}" alt="">`:""}<p><b>妖精図鑑　${have} / ${MK.length}</b><br>正解10問でガチャ券1枚。あつめてみよう！</p><span style="font-size:22px">›</span></button>`:""}`,
+   ${MK.length?`<button class="zban" data-nav="zukan">${MK[0].img?`<img src="${esc(MK[0].img)}" alt="">`:""}<p><b>妖精図鑑　${have} / ${MK.length}</b><br>正解10問でガチャ券1枚。あつめてみよう！</p><span style="font-size:22px">›</span></button>`:""}</div>`,
   "", {right:["settings","gear","設定"], tab:"today"});
 }
 
@@ -999,6 +1013,7 @@ function lexAnswer(k){
   ${ex}${optInfo}<p class="gloss" id="gloss"></p>`;
   $("#main").scrollTop = 0;
   $("#foot").innerHTML = `<div class="row"><button class="btn sm xsay" id="say" aria-label="発音を聞く">🔊<small>聞く</small></button><button class="btn main" id="next">${st.i+1<st.items.length?"次の問題へ →":"結果を見る"}</button></div>`;
+  if ($("#app").classList.contains("land")) $("#foot").prepend($("#main .optg"));   // 横向きでは選択肢の意味を横のパネルへ
   if (SET().auto) speak(it.w);
 }
 const radarRO = new ResizeObserver(() => drawRadar());
@@ -1069,6 +1084,7 @@ function answer(c){
   <div class="xchips"><button data-ex="v"><span>📖</span>単語の意味</button><button data-ex="o"><span>🔍</span>ほかの選択肢</button><button data-card="${card.id}"><span>📘</span>ルール</button></div>`;
   $("#main").scrollTop = 0;
   $("#foot").innerHTML = `<div class="row"><button class="btn sm xsay" id="say" aria-label="全文を聞く">🔊<small>聞く</small></button><button class="btn main" id="next">${st.i+1<st.list.length?"次の問題へ →":"結果を見る"}</button></div>`;
+  if ($("#app").classList.contains("land")) $("#foot").prepend($("#main .xchips"));   // 横向きでは解説のボタンを横のパネルへ
 }
 const verdictHTML = (ok, ans, pick) => `<div class="verdict${ok?"":" bad"}" role="status">${bimg()}<div class="vt"><span class="${ok?"o":"x"}">${ok?"せいかい！":"ざんねん…"}</span><small class="vs">${line(ok?"ok":"ng")}</small></div><div class="va"><small>答え</small><b>${esc(ans)}</b>${ok?"":`<small class="yp">あなた：${esc(pick)}</small>`}</div></div>`;
 function result(){
