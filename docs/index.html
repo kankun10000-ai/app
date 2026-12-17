@@ -442,8 +442,8 @@ main,.sheet .body{zoom:var(--z,1)}
 .cf.s{clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);width:18px;height:18px;border-radius:0}
 @keyframes cfly{0%{transform:translate(0,0) rotate(0) scale(.4);opacity:1}100%{transform:translate(var(--x),var(--y)) rotate(var(--r)) scale(1);opacity:0}}
 /* ---- 学習をえらぶ画面 */
-.mtabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;background:var(--panel);border-radius:24px;padding:6px;box-shadow:0 4px 0 var(--sh);margin-bottom:14px;position:sticky;top:-10px;z-index:3}
-.mtabs button{min-height:58px;border:0;border-radius:18px;background:none;font:900 17px "Zen Maru Gothic",sans-serif;color:var(--sub);display:flex;align-items:center;justify-content:center;gap:6px}
+.mtabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;background:var(--panel);border-radius:24px;padding:6px;box-shadow:0 4px 0 var(--sh)}
+.mtabs button{min-height:52px;border:0;border-radius:18px;background:none;font:900 17px "Zen Maru Gothic",sans-serif;color:var(--sub);display:flex;align-items:center;justify-content:center;gap:6px}
 .mtabs button span{font-size:20px}
 .mtabs button[aria-pressed=true]{background:var(--red);color:#fff;box-shadow:0 3px 0 var(--redd)}
 .lsum{display:flex;align-items:center;gap:12px;background:linear-gradient(135deg,var(--pink),var(--panel) 70%);border-radius:26px;padding:12px 16px 14px 8px;box-shadow:0 4px 0 var(--sh);margin-bottom:16px}
@@ -816,10 +816,10 @@ function home(m){
   }
   const [ic] = BLOOM(sum.p);
   render("学習をえらぶ", mode==="gram" ? "単元をタップしてスタート" : "ステージをタップしてスタート",
-  `${tabs}<div class="lsum">${bimg()}<div><p>${sum.t}</p><div class="lsp"><b>${sum.p}<small>%</small></b><span>${ic}</span></div><div class="lsbar"><i style="width:${sum.p}%"></i></div><small>${sum.s}</small></div></div>
+  `<div class="lsum">${bimg()}<div><p>${sum.t}</p><div class="lsp"><b>${sum.p}<small>%</small></b><span>${ic}</span></div><div class="lsbar"><i style="width:${sum.p}%"></i></div><small>${sum.s}</small></div></div>
    <div class="ulist">${list}</div>
    <p class="legendf">${["🌱 たね","🌿 め","🌷 つぼみ","🌸 さいた","💐 まんかい"].join("　")}</p>`,
-  "", {right:["settings","gear","設定"], tab:"learn"});
+  tabs, {right:["settings","gear","設定"], tab:"learn"});  // 文法・単語・熟語の切りかえは下のメニューのすぐ上に置く
   if (recI > 2) requestAnimationFrame(() => $(".ucard.rec")?.scrollIntoView({block:"center"}));
 }
 function flipTo(i){ const fl = $("#flip"); if (!fl) return; const n = fl.children.length; homeSel[mode] = (i + n) % n;
