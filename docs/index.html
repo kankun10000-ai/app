@@ -1026,7 +1026,7 @@ function quiz(keep){
   `<div class="grid${q.stem?" en4 gram":""}">${st.shown.map(c => `<button data-c="${esc(c)}" class="${q.stem?"en":""}">${esc(c)}</button>`).join("")}</div>
    <div class="row" style="margin-top:8px"><button class="btn sm" id="quit">中断</button><button class="btn sm" id="say">${L?"もう一度聞く":"全文を聞く"}</button></div>`, {quiz:1});
   if (L) setTimeout(() => speak(lsnText()), 350);
-  const t0 = Date.now(); timer = setInterval(() => { st.sec = Math.floor((Date.now()-t0)/1000); const e = $("#tm"); if (e) e.textContent = mmss(st.sec); }, 500);
+  const t0 = st.t0 = Date.now(); timer = setInterval(() => { st.sec = Math.floor((Date.now()-t0)/1000); const e = $("#tm"); if (e) e.textContent = mmss(st.sec); }, 500);
 }
 function markSVG(ok){
   return ok ? `<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="38" fill="none" stroke="var(--ok)" stroke-width="12"/></svg>`
@@ -1035,7 +1035,7 @@ function markSVG(ok){
 function answer(c){
   if (st.chosen) return; clearInterval(timer);
   const q = qs.find(x => x.id===st.list[st.i]); st.chosen = c;
-  const ok = c===q.answer; st.res.push({id:q.id, ok, sec:st.sec, txt:sentence(q), ans:q.answer});
+  const ok = c===q.answer; st.res.push({id:q.id, ok, sec:st.sec, ms:Date.now()-st.t0, txt:sentence(q), ans:q.answer});
   const r = rec.q[q.id] || {c:0,w:0}; ok ? r.c++ : r.w++; r.last = ok; r.t = st.sec; mark(r, ok); sfx(ok ? "ok" : "ng"); buzz(ok ? 25 : [60, 50, 60]); rec.q[q.id] = r; logDay(ok, st.sec); reward(ok); save();
   const card = cards[q.card];
   const vs = [...new Set((sentence(q).match(/[A-Za-z']+/g) || []).map(w => w.toLowerCase()))].filter(w => !SKIP.has(w) && meaning(w));
@@ -1055,10 +1055,10 @@ function answer(c){
 }
 const verdictHTML = (ok, ans, pick) => `<div class="verdict${ok?"":" bad"}" role="status">${bimg()}<div class="vt"><span class="${ok?"o":"x"}">${ok?"せいかい！":"ざんねん…"}</span><small class="vs">${line(ok?"ok":"ng")}</small></div><div class="va"><small>答え</small><b>${esc(ans)}</b>${ok?"":`<small class="yp">あなた：${esc(pick)}</small>`}</div></div>`;
 function result(){
-  const n = st.res.filter(r=>r.ok).length, tsec = st.res.reduce((a,r)=>a+r.sec,0);
+  // タイムは各問の解答時間（ミリ秒）の合計。1問ごとに秒を切り捨てて足すと、王冠の秒数とずれるため
+  const n = st.res.filter(r=>r.ok).length, tms = st.res.reduce((a,r) => a + (r.ms ?? r.sec*1000), 0), tsec = Math.round(tms/1000);
   if (st.key){ rec.best[st.key] = Math.max(rec.best[st.key] ?? 0, n); save(); }
   // 王冠：単語・熟語のセットを、全問正解かつ10問の解答時間の合計10秒以内で解いたら付く（解説を読む時間は数えない）
-  const tms = st.res.reduce((a,r) => a + (r.ms||0), 0);
   const crown = !!(st.lex && st.key && st.res.length && st.res.length===st.items.length && st.res.every(r => r.ok) && tms <= 10000);
   const crownNew = crown && !(rec.crown||{})[st.key];
   if (crown){ (rec.crown ||= {})[st.key] = 1; save(); }
@@ -1074,7 +1074,7 @@ function result(){
    ${crown?`<div class="crownget"><span>👑</span>${crownNew?"王冠ゲット！":"王冠キープ！"}<small>全問正解・${st.res.length}問 ${(tms/1000).toFixed(1)}秒</small></div>`
      : st.lex && st.key && n===N && N ? `<p style="text-align:center;font-size:12px;font-weight:700;color:var(--sub);margin:0 0 8px">👑 王冠まであと ${((tms-10000)/1000).toFixed(1)}秒（今回 ${(tms/1000).toFixed(1)}秒・目標 10秒）</p>` : ""}
    <div class="talk">${bimg()}<span>${say}</span></div>
-   <div class="rstat"><div><b style="color:var(--ok)">${n}<small style="font-size:.6em">/${N}</small></b><span>正解</span></div><div><b>${mmss(tsec)}</b><span>タイム</span></div><div><b style="color:var(--red)">${mx}</b><span>最大れんぞく</span></div></div>
+   <div class="rstat"><div><b style="color:var(--ok)">${n}<small style="font-size:.6em">/${N}</small></b><span>正解</span></div><div><b>${st.lex ? (tms/1000).toFixed(1)+"<small style=\"font-size:.55em\">秒</small>" : mmss(tsec)}</b><span>タイム</span></div><div><b style="color:var(--red)">${mx}</b><span>最大れんぞく</span></div></div>
    ${tk?`<div class="tick"><span style="font-size:28px">🎫</span><p><b>ガチャ券 ${tk}枚</b><br>妖精をお迎えしよう</p><button id="gachaGo">引く</button></div>`:`<div style="height:14px"></div>`}
    <h3 class="hsec" style="margin-top:4px">${st.miss.length?`まちがえた問題（${st.miss.length}）`:"解いた問題"}</h3>
   <ul class="res">${st.res.filter(r => !st.miss.length || !r.ok).map(r => `<li><b class="${r.ok?"o":"x"}">${r.ok?"○":"×"}</b><span><span class="en">${esc(r.txt)}</span><br><small style="color:var(--sub)">${st.lex?"":"答え "}${esc(r.ans)} ／ ${mmss(r.sec)}</small></span></li>`).join("")}</ul>`,
