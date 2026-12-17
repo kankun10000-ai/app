@@ -177,7 +177,7 @@ h2{font-size:17px;margin:4px 0 10px}
 .opt{margin:4px 0 14px}.opt h4{margin:0 0 6px}
 .danger{color:var(--ng)!important;border-color:var(--ng)!important}
 #rot{display:none;position:fixed;inset:0;z-index:20;background:var(--red);color:#fff;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:18px;padding:20px}
-
+@media (orientation:landscape) and (max-height:520px){#rot{display:flex}}
 /* iPad・タブレット：スマホの画面を少し広げてから、画面いっぱいに拡大して表示（JSの fit() が --s などを決める） */
 .app.tab{position:absolute;top:0;left:var(--ax,0);max-width:none;width:var(--aw);height:var(--ah);margin:0;transform:scale(var(--s,1));transform-origin:0 0;border-radius:0}
 body.tab{background:light-dark(#f3e4d6,#0f0c0d) radial-gradient(circle at 20px 20px,light-dark(#ecd6c4,#1c1617) 3px,transparent 4px) 0 0/40px 40px}
@@ -566,26 +566,10 @@ main,.sheet .body{zoom:var(--z,1)}
  #cover .fsay{animation:sayp .35s cubic-bezier(.3,1.6,.5,1)}
  @keyframes sayp{from{transform:translateX(-50%) scale(.5);opacity:0}}
 }
-/* ---- スマホ横向き：左に問題・右に選択肢（利き手の設定で左右を入れかえる）。JSの fit() が .land を付ける */
-.app.land{max-width:none;display:grid;grid-template-columns:minmax(0,1fr) auto auto;grid-template-rows:auto minmax(0,1fr) auto;grid-template-areas:"hd hd hd" "mn mn nv" "ft ft nv";padding:0 env(safe-area-inset-right,0px) 0 env(safe-area-inset-left,0px)}
-:root[data-hand=l] .app.land{grid-template-columns:auto auto minmax(0,1fr);grid-template-areas:"hd hd hd" "nv mn mn" "nv ft ft"}
-.app.land.quiz{grid-template-areas:"hd hd hd" "mn ft nv" "mn ft nv"}:root[data-hand=l] .app.land.quiz{grid-template-areas:"hd hd hd" "nv ft mn" "nv ft mn"}
-.app.land>header{grid-area:hd;height:calc(50px + env(safe-area-inset-top,0px))}
-.app.land>header h1{font-size:18px}.app.land>header p{margin:0;font-size:12px}.app.land .hb{width:42px;height:40px}
-.app.land>main{grid-area:mn;padding-bottom:14px}
-.app.land>footer{grid-area:ft;width:auto;height:auto!important;overflow-y:auto;justify-content:flex-end;padding:6px 12px max(10px,env(safe-area-inset-bottom,0px))}
-.app.land.quiz>footer{width:min(46vw,380px)}.app.land.ans>footer{width:min(36vw,280px)}.app.land>footer .grid{height:min(176px,calc(100vh - 160px))}
-.app.land>.tabbar{grid-area:nv;grid-template-columns:none;grid-auto-rows:minmax(0,1fr);width:74px;border-radius:24px 0 0 0;box-shadow:-4px 0 16px rgba(120,70,60,.08);padding:6px 4px max(6px,env(safe-area-inset-bottom,0px))}
-:root[data-hand=l] .app.land>.tabbar{border-radius:0 24px 0 0;box-shadow:4px 0 16px rgba(120,70,60,.08)}
-.app.land>.tabbar button{min-height:0}
-.app.land #cover{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);grid-template-rows:auto minmax(0,1fr);grid-template-areas:"t b" "f b";gap:0 28px;align-items:center;justify-items:center;padding:max(10px,env(safe-area-inset-top,0px)) max(24px,env(safe-area-inset-right,0px)) max(10px,env(safe-area-inset-bottom,0px)) max(24px,env(safe-area-inset-left,0px))}
-:root[data-hand=l] .app.land #cover{grid-template-columns:minmax(0,340px) minmax(0,1fr);grid-template-areas:"b t" "b f"}
-.app.land #cover .t{grid-area:t}.app.land #cover .tbtns{grid-area:b;padding:0}.app.land #cover .spacer{display:none}
-.app.land #cover .fairy{grid-area:f;padding:24px 40px 0;align-self:start}.app.land #cover .mascot{width:105px;height:140px}.app.land #cover .fshadow{margin-top:8px}
-.app.land .slots>div{max-height:100%;overflow-y:auto}.app.land #cover[hidden]{display:none}body.land{background:light-dark(#f3e4d6,#0f0c0d)}</style>
+</style>
 </head>
 <body>
-
+<div id="rot">スマホを縦向きにしてお使いください</div>
 <div class="app" id="app">
 <section id="cover" aria-label="表紙"><canvas id="cv" aria-hidden="true"></canvas><div class="t"><h1><span class="sub" id="cvName">あなたと妖精の</span>英語レッスン♪</h1><p id="today">文法・単語・熟語</p></div><div class="spacer"></div><button class="fairy" id="fairy" aria-label="妖精（タップするとあいさつ）"><span class="fsay" id="fsay" hidden></span><span class="fbody"><img class="mascot" id="mascot" alt="" hidden></span><i class="fshadow"></i></button><div class="spacer"></div><div class="tbtns"><button class="tb" id="newg">さいしょからはじめる</button><button class="tb main" id="contg">つづきからはじめる</button></div>
 <div class="slots" id="slots" hidden></div></section>
@@ -862,8 +846,8 @@ function drawRadar(){
 }
 
 // ---- 学習記録（日付ごと）・設定・表紙のダッシュボード
-const SET = () => Object.assign({rate:0.9, auto:1, goal:30, theme:"auto", snd:1, vib:1, fs:1, hand:"r"}, rec.set || {});
-function applyTheme(){ const th = SET().theme; document.documentElement.style.setProperty("--z", SET().fs); document.documentElement.dataset.hand = SET().hand; if (th==="auto") delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = th; }
+const SET = () => Object.assign({rate:0.9, auto:1, goal:30, theme:"auto", snd:1, vib:1, fs:1}, rec.set || {});
+function applyTheme(){ const th = SET().theme; document.documentElement.style.setProperty("--z", SET().fs); if (th==="auto") delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = th; }
 const dkey = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
 function logDay(ok, sec){ rec.days = rec.days || {}; const k = dkey(), d = rec.days[k] || (rec.days[k] = {n:0, c:0, t:0}); d.n++; if (ok) d.c++; d.t += Math.min(sec||0, 300); }
 function streak(){ const D = rec.days || {}; let n = 0; const d = new Date(); if (!D[dkey(d)]) d.setDate(d.getDate()-1); while (D[dkey(d)]){ n++; d.setDate(d.getDate()-1); } return n; }
@@ -916,7 +900,6 @@ function showSettings(){
   ${opt("vib","振動（対応する端末のみ）",[[1,"オン"],[0,"オフ"]])}
   ${opt("fs","文字の大きさ",[[1,"ふつう"],[1.1,"大きめ"],[1.2,"特大"]])}
   ${opt("theme","画面の色",[["auto","端末に合わせる"],["light","ライト"],["dark","ダーク"]])}
-  ${opt("hand","利き手（スマホを横にしたとき、選択肢を置く側）",[["r","右手（選択肢が右）"],["l","左手（選択肢が左）"]])}
   <div class="opt"><h4>ホーム画面に置く</h4><p class="empty" style="padding:0">ブラウザのメニューから「ホーム画面に追加」を選ぶと、アプリのように全画面で開けます（iPhoneは共有ボタン→ホーム画面に追加）。</p></div>
   <div class="opt"><h4>セーブ</h4><p class="empty" style="padding:0 0 8px">いまは <b style="color:var(--red)">スロット${cur}</b> に自動でセーブしています。</p><button class="btn sm" id="toTitle" style="width:100%">タイトルへもどる（スロットを切りかえ）</button></div>
   <div class="opt"><h4>学習記録</h4><button class="btn sm danger" id="resetAll" style="width:100%">学習記録をすべて消す</button>
@@ -1134,7 +1117,7 @@ document.addEventListener("click", e => {
   if (t.id==="pull") return pull(false);
   if (t.id==="pullR") return pull(true);
   if (t.dataset.mk){ const m = MK.find(x => x.id===t.dataset.mk); if (m && G().got[m.id]) showMk(m); return; }
-  if (t.dataset.sv){ const [k,v] = t.dataset.sv.split("|"); rec.set = Object.assign(SET(), {[k]: k==="theme"||k==="hand"?v:+v}); save(); applyTheme(); return showSettings(); }
+  if (t.dataset.sv){ const [k,v] = t.dataset.sv.split("|"); rec.set = Object.assign(SET(), {[k]: k==="theme"?v:+v}); save(); applyTheme(); return showSettings(); }
   if (t.id==="resetAll"){ if (t.dataset.armed){ const s = rec.set; rec = {q:{}, best:{}, days:{}, set:s}; save(); hideCard(); return home(); }
     t.dataset.armed = 1; t.textContent = "本当に消しますか？もう一度タップで削除"; return; }
   if (t.dataset.day){ calSel = t.dataset.day; return renderDash(); }
@@ -1330,8 +1313,7 @@ const cv = $("#cv"), cx = cv.getContext("2d");
 // ---- iPad・タブレット対応：短い辺が600px以上なら、画面を広げて拡大する
 let SC = 1;
 function fit(){
-  const vw = innerWidth, vh = innerHeight, app = $("#app"), tab = Math.min(vw, vh) >= 600, land = !tab && vw > vh;
-  app.classList.toggle("land", land); document.body.classList.toggle("land", land);   // スマホ横向き：2列の画面
+  const vw = innerWidth, vh = innerHeight, app = $("#app"), tab = Math.min(vw, vh) >= 600;
   app.classList.toggle("tab", tab); document.body.classList.toggle("tab", tab);
   if (!tab){ SC = 1; return; }
   SC = Math.max(1, Math.min(vh/900, vw/520, 1.6));
@@ -1437,7 +1419,7 @@ function showSlots(m){
 function enterApp(){
   $("#slots").hidden = true; $("#cover").hidden = true; cancelAnimationFrame(raf); fairyOff();
   applyTheme(); refreshMascot(); applyName(); today(); if (needOb()) obStep(1); else if (!rec.name) obStep("name1"); else { $("#ob").hidden = true; }
-  try { speechSynthesis.getVoices();  } catch(e) {}
+  try { speechSynthesis.getVoices(); if (SC === 1 && !$("#app").classList.contains("tab")) window.screen.orientation?.lock?.("portrait")?.catch(()=>{}); } catch(e) {}
 }
 $("#newg").addEventListener("click", () => showSlots("new"));
 $("#contg").addEventListener("click", () => showSlots("load"));
