@@ -528,6 +528,7 @@ main,.sheet .body{zoom:var(--z,1)}
 #cover .tb{min-height:64px;border:0;border-radius:40px;background:#fff;color:var(--red);font:900 20px "Zen Maru Gothic",sans-serif;box-shadow:0 5px 0 #e9d3c3,0 8px 18px rgba(80,40,60,.2)}
 #cover .tb.main{background:var(--red);color:#fff;box-shadow:0 5px 0 var(--redd),0 8px 18px rgba(80,40,60,.25)}
 #cover .tb[disabled]{opacity:.55;cursor:default}
+#cover .ver{flex:none;align-self:center;margin:0;padding:2px 12px;border-radius:20px;background:rgba(255,255,255,.85);font:700 12px "Zen Maru Gothic",sans-serif;color:#4d6a48}
 #cover>.slots{position:absolute;inset:0;z-index:5;background:rgba(74,59,63,.45);display:flex;align-items:flex-end;padding:0}
 #cover>.slots[hidden]{display:none}
 .slots>div{width:100%;background:#FFF6EC;color:#4A3B3F;border-radius:28px 28px 0 0;padding:18px 16px max(16px,env(safe-area-inset-bottom,0px));color-scheme:light}
@@ -571,7 +572,7 @@ main,.sheet .body{zoom:var(--z,1)}
 <body>
 <div id="rot">スマホを縦向きにしてお使いください</div>
 <div class="app" id="app">
-<section id="cover" aria-label="表紙"><canvas id="cv" aria-hidden="true"></canvas><div class="t"><h1><span class="sub" id="cvName">あなたと妖精の</span>英語レッスン♪</h1><p id="today">文法・単語・熟語</p></div><div class="spacer"></div><button class="fairy" id="fairy" aria-label="妖精（タップするとあいさつ）"><span class="fsay" id="fsay" hidden></span><span class="fbody"><img class="mascot" id="mascot" alt="" hidden></span><i class="fshadow"></i></button><div class="spacer"></div><div class="tbtns"><button class="tb" id="newg">さいしょからはじめる</button><button class="tb main" id="contg">つづきからはじめる</button></div>
+<section id="cover" aria-label="表紙"><canvas id="cv" aria-hidden="true"></canvas><div class="t"><h1><span class="sub" id="cvName">あなたと妖精の</span>英語レッスン♪</h1><p id="today">文法・単語・熟語</p></div><div class="spacer"></div><button class="fairy" id="fairy" aria-label="妖精（タップするとあいさつ）"><span class="fsay" id="fsay" hidden></span><span class="fbody"><img class="mascot" id="mascot" alt="" hidden></span><i class="fshadow"></i></button><div class="spacer"></div><div class="tbtns"><button class="tb" id="newg">さいしょからはじめる</button><button class="tb main" id="contg">つづきからはじめる</button></div><p class="ver">ver __APPVER__</p>
 <div class="slots" id="slots" hidden></div></section>
 <section id="ob" aria-label="はじめての案内" hidden></section>
 <header><button class="hb" id="hL" hidden></button><div class="ht"><h1 id="ttl">妖精の英語レッスン♪</h1><p id="subttl"></p></div><button class="hb" id="hR" hidden></button></header>
@@ -903,7 +904,8 @@ function showSettings(){
   <div class="opt"><h4>ホーム画面に置く</h4><p class="empty" style="padding:0">ブラウザのメニューから「ホーム画面に追加」を選ぶと、アプリのように全画面で開けます（iPhoneは共有ボタン→ホーム画面に追加）。</p></div>
   <div class="opt"><h4>セーブ</h4><p class="empty" style="padding:0 0 8px">いまは <b style="color:var(--red)">スロット${cur}</b> に自動でセーブしています。</p><button class="btn sm" id="toTitle" style="width:100%">タイトルへもどる（スロットを切りかえ）</button></div>
   <div class="opt"><h4>学習記録</h4><button class="btn sm danger" id="resetAll" style="width:100%">学習記録をすべて消す</button>
-  <p class="empty" style="padding:6px 0 0">記録はこの端末のブラウザにだけ保存されています。</p></div>`;
+  <p class="empty" style="padding:6px 0 0">記録はこの端末のブラウザにだけ保存されています。</p></div>
+  <div class="opt"><h4>アプリのバージョン</h4><p class="empty" style="padding:0">ver __APPVER__（__APPDATE__ 更新）</p></div>`;
   $("#sheet").hidden = false; $("#sheetBody").scrollTop = 0;
 }
 

@@ -48,12 +48,21 @@ for m in mokeke:
         m.pop('img', None)
 print(len(mokeke), 'mokeke', sum(1 for m in mokeke if m.get('img')), 'with images')
 data = json.dumps({'cards': cards, 'questions': questions, 'vocab': vocab, 'words': words, 'idioms': idioms, 'stages': stages, 'mokeke': mokeke}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
-html = open(os.path.join(D, 'src', 'template.html'), encoding='utf-8').read().replace('/*DATA*/', data)
+# バージョン：VERSION ファイルの番号（更新のたびに上げる）とビルドした日付をタイトル画面・設定に出す
+import datetime
+ver = open(os.path.join(D, 'VERSION'), encoding='utf-8').read().strip()
+vdate = datetime.date.today().strftime('%Y/%m/%d').replace('/0', '/')
+html = open(os.path.join(D, 'src', 'template.html'), encoding='utf-8').read().replace('/*DATA*/', data).replace('__APPVER__', ver).replace('__APPDATE__', vdate)
+print('version', ver, vdate)
 os.makedirs(os.path.join(D, 'dist'), exist_ok=True)
 open(os.path.join(D, 'dist', 'index.html'), 'w', encoding='utf-8').write(html)
 # ホーム画面に置くためのファイル（manifest・sw.js・アイコン）
 for f in glob.glob(os.path.join(D, 'src', 'pwa', '*')):
     shutil.copy(f, os.path.join(D, 'dist'))
+# sw.js の保存箱の名前にバージョンを入れ、更新したら古い保存分を入れかえる
+swp = os.path.join(D, 'dist', 'sw.js')
+sw = open(swp, encoding='utf-8').read().replace('"suzu-mokeke-v1"', '"suzu-mokeke-v' + ver + '"')
+open(swp, 'w', encoding='utf-8').write(sw)
 print(len(cards), 'cards', len(questions), 'questions ->', os.path.join(D, 'dist', 'index.html'))
 # GitHub Pages 用：dist/ を docs/ にそのまま写す（main ブランチの /docs を公開している）
 docs = os.path.join(D, 'docs')
