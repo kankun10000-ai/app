@@ -482,6 +482,8 @@ main,.sheet .body{zoom:var(--z,1)}
 .sx .sb{flex:1;min-width:0}.sx b{display:block;font-size:16px}
 .sx .ss{display:block;line-height:1;font-size:15px;letter-spacing:1px}.sx .ss i{font-style:normal;color:var(--line)}.sx .ss i.on{color:#FFC83D;text-shadow:0 1px 0 #e0a800}
 .sx small{display:block;font-size:11px;color:var(--sub);font-weight:700}
+.set.sx{position:relative}.sx .crown{position:absolute;top:-9px;left:6px;font-size:22px;line-height:1;filter:drop-shadow(0 1px 0 #e0a800);transform:rotate(-14deg)}
+.crownget{margin:2px auto 10px;max-width:320px;text-align:center;background:linear-gradient(135deg,#FFF4C2,#FFE08A);border-radius:16px;padding:8px 12px;box-shadow:0 3px 0 #e0b84a;font-weight:800;color:#8a5a00}.crownget span{font-size:26px;vertical-align:-4px;margin-right:4px}.crownget small{display:block;font-size:11px;font-weight:700;color:#a06c00}
 .sx small.new{display:inline-block;margin-top:3px;background:var(--okbg);color:var(--ok);border-radius:999px;padding:1px 8px}
 .sx.perfect{box-shadow:0 0 0 2px #FFC83D,0 4px 0 #e8b53a}
 /* ---- リスニングモード */
@@ -783,9 +785,9 @@ const gauge = (p, col) => { const [ic, nm] = BLOOM(p);
   return `<div class="gz"><span class="gzi" aria-hidden="true">${ic}</span><div class="gzb"><i style="width:${Math.max(p, p ? 4 : 0)}%;background:${col}"></i>${[25,50,75].map(x => `<u style="left:${x}%"></u>`).join("")}</div><span class="gzt"><b>${p}</b>%<small>${nm}</small></span></div>`; };
 // 単元・ステージ画面の上のカードと、セットのタイル（最高点で★0〜3）
 const uhead = (num, name, sub, p, bg, fg) => `<div class="uhead" style="--ub:${bg};--uf:${fg}"><span class="unum">${num}</span><div class="ubody"><b>${name}</b><small>${sub}</small>${gauge(p, fg)}</div>${bimg()}</div>`;
-function setTile(b, attr, num, label, extra){
+function setTile(b, attr, num, label, extra, crown){
   const s = b==null ? -1 : b >= 10 ? 3 : b >= 7 ? 2 : b >= 4 ? 1 : 0;
-  return `<button class="set sx${s===3?" perfect":s>=0?" tried":""}" ${attr}><span class="sn">${num}</span><span class="sb"><b>${label}</b>
+  return `<button class="set sx${s===3?" perfect":s>=0?" tried":""}" ${attr}>${crown?`<span class="crown" aria-label="王冠">👑</span>`:""}<span class="sn">${num}</span><span class="sb"><b>${label}</b>
    ${s<0 ? `<small class="new">未挑戦</small>` : `<span class="ss">${[1,2,3].map(i => `<i class="${i<=s?"on":""}">★</i>`).join("")}</span><small>最高 ${b}/10${extra?`・${extra}`:""}</small>`}</span></button>`; }
 function home(m){
   if (m) mode = m;
@@ -914,7 +916,7 @@ function stage(kind, si, tab="drill"){
   let body = "";
   const lc = LVC[L.meta[si].lv] || "#C93A6E";
   if (tab==="drill") body = uhead(esc(L.meta[si].g.slice(0,2)), `英検${L.meta[si].lv}・${L.meta[si].g}`, `${list.length}${L.unit}・覚えた ${lexDone(list)}`, Math.round(lexMs(list)*100), `color-mix(in srgb,${lc} 14%,var(--panel))`, lc)
-    + `<div class="sets">${chunk(list,10).map((g,k) => setTile(rec.best[`${kind}|${si}|${k}|${lexType}`], `data-g="${k}"`, k+1, `${k*10+1}〜${k*10+g.length}`, `覚えた ${lexDone(g)}/${g.length}`)).join("")}</div>`;
+    + `<div class="sets">${chunk(list,10).map((g,k) => setTile(rec.best[`${kind}|${si}|${k}|${lexType}`], `data-g="${k}"`, k+1, `${k*10+1}〜${k*10+g.length}`, `覚えた ${lexDone(g)}/${g.length}`, (rec.crown||{})[`${kind}|${si}|${k}|${lexType}`])).join("")}</div>`;
   if (tab==="list") body = `<ul class="wl">${list.map(it => { const r = rec.q[it.id];
       return `<li><b class="${r?(r.last?"o":"x"):""}">${r?(r.last?"○":"×"):"・"}</b><button class="w en" data-w="${esc(it.w)}">${esc(it.w)}</button><span>${esc(it.ja)}</span></li>`; }).join("")}</ul>`;
   if (tab==="review") body = wrong.length ? `<p>前回まちがえた${L.unit}が <b>${wrong.length}</b> あります。</p><ul class="wl">${wrong.map(it=>`<li><b class="x">×</b><button class="w en" data-w="${esc(it.w)}">${esc(it.w)}</button><span>${esc(it.ja)}</span></li>`).join("")}</ul>` : `<p class="empty">復習待ちはありません。間違えた${L.unit}がここにたまります。</p>`;
@@ -961,12 +963,12 @@ function lexQuiz(keep){
    <div class="row" style="margin-top:8px"><button class="btn sm" id="quit">中断</button><button class="btn sm" id="say">${L?"もう一度聞く":c.type==="r"?"答えを聞く":"発音を聞く"}</button></div>`, {quiz:1});
   st.choices = choices;
   if (L) setTimeout(() => speak(lsnText()), 350); else if (c.type==="m" && SET().auto) speak(it.w);
-  const t0 = Date.now(); timer = setInterval(() => { st.sec = Math.floor((Date.now()-t0)/1000); const e = $("#tm"); if (e) e.textContent = mmss(st.sec); }, 500);
+  const t0 = st.t0 = Date.now(); timer = setInterval(() => { st.sec = Math.floor((Date.now()-t0)/1000); const e = $("#tm"); if (e) e.textContent = mmss(st.sec); }, 500);
 }
 function lexAnswer(k){
   if (st.chosen != null) return; clearInterval(timer);
   const c = st.cur, it = c.it, pick = st.choices[k]; st.chosen = k;
-  const ok = pick===c.ans; st.res.push({id:it.id, ok, sec:st.sec, txt:it.w, ans:it.ja});
+  const ok = pick===c.ans; st.res.push({id:it.id, ok, sec:st.sec, ms:Date.now()-st.t0, txt:it.w, ans:it.ja});
   const r = rec.q[it.id] || {c:0,w:0}; ok ? r.c++ : r.w++; r.last = ok; r.t = st.sec; mark(r, ok); sfx(ok ? "ok" : "ng"); buzz(ok ? 25 : [60, 50, 60]); rec.q[it.id] = r; logDay(ok, st.sec); reward(ok); save();
   const ex = it.ex ? `<div class="box xs"><h4>例文</h4><p class="en" style="font-size:16px;font-weight:700">${wbtn(it.ex.en.replace("( )", it.ex.ans))}</p><p style="font-size:14px;color:var(--sub)">${esc(it.ex.ja)}</p></div>` : "";
   const cls = x => x===c.ans ? "ok" : x===pick ? "ng" : "";
@@ -1054,6 +1056,10 @@ const verdictHTML = (ok, ans, pick) => `<div class="verdict${ok?"":" bad"}" role
 function result(){
   const n = st.res.filter(r=>r.ok).length, tsec = st.res.reduce((a,r)=>a+r.sec,0);
   if (st.key){ rec.best[st.key] = Math.max(rec.best[st.key] ?? 0, n); save(); }
+  // 王冠：単語・熟語のセットを、全問正解かつ1問ずつ10秒以内で解いたら付く
+  const crown = !!(st.lex && st.key && st.res.length && st.res.length===st.items.length && st.res.every(r => r.ok && r.ms <= 10000));
+  const crownNew = crown && !(rec.crown||{})[st.key];
+  if (crown){ (rec.crown ||= {})[st.key] = 1; save(); }
   st.view = "result"; st.miss = st.res.filter(r=>!r.ok).map(r=>r.id);
   const N = st.res.length, rt = N ? n/N : 0, stars = rt===1 ? 3 : rt>=.7 ? 2 : rt>=.4 ? 1 : 0;
   let mx = 0, cur = 0; for (const r of st.res){ cur = r.ok ? cur+1 : 0; mx = Math.max(mx, cur); }
@@ -1063,6 +1069,7 @@ function result(){
   const say = stars===3 ? "ぜんもん正解！<br>天才かも…！" : stars===2 ? "いい調子！<br>あと少しで満点だよ" : stars===1 ? "おしい！まちがえた<br>問題を見なおそう" : "だいじょうぶ、<br>もう一度やってみよう！";
   render(st.label, "結果", `<div class="clear"><p>${esc(st.label)}</p><h2>${stars>=2?"セットクリア！":"おつかれさま！"}</h2>
    <div class="stars">${STAR(stars>=1)}${STAR(stars>=2?2:0)}${STAR(stars>=3)}</div></div>
+   ${crown?`<div class="crownget"><span>👑</span>${crownNew?"王冠ゲット！":"王冠キープ！"}<small>全問正解・1問10秒以内</small></div>`:""}
    <div class="talk">${bimg()}<span>${say}</span></div>
    <div class="rstat"><div><b style="color:var(--ok)">${n}<small style="font-size:.6em">/${N}</small></b><span>正解</span></div><div><b>${mmss(tsec)}</b><span>タイム</span></div><div><b style="color:var(--red)">${mx}</b><span>最大れんぞく</span></div></div>
    ${tk?`<div class="tick"><span style="font-size:28px">🎫</span><p><b>ガチャ券 ${tk}枚</b><br>妖精をお迎えしよう</p><button id="gachaGo">引く</button></div>`:`<div style="height:14px"></div>`}
