@@ -1056,8 +1056,9 @@ const verdictHTML = (ok, ans, pick) => `<div class="verdict${ok?"":" bad"}" role
 function result(){
   const n = st.res.filter(r=>r.ok).length, tsec = st.res.reduce((a,r)=>a+r.sec,0);
   if (st.key){ rec.best[st.key] = Math.max(rec.best[st.key] ?? 0, n); save(); }
-  // 王冠：単語・熟語のセットを、全問正解かつ1問ずつ10秒以内で解いたら付く
-  const crown = !!(st.lex && st.key && st.res.length && st.res.length===st.items.length && st.res.every(r => r.ok && r.ms <= 10000));
+  // 王冠：単語・熟語のセットを、全問正解かつ10問の解答時間の合計10秒以内で解いたら付く（解説を読む時間は数えない）
+  const tms = st.res.reduce((a,r) => a + (r.ms||0), 0);
+  const crown = !!(st.lex && st.key && st.res.length && st.res.length===st.items.length && st.res.every(r => r.ok) && tms <= 10000);
   const crownNew = crown && !(rec.crown||{})[st.key];
   if (crown){ (rec.crown ||= {})[st.key] = 1; save(); }
   st.view = "result"; st.miss = st.res.filter(r=>!r.ok).map(r=>r.id);
@@ -1069,7 +1070,8 @@ function result(){
   const say = stars===3 ? "ぜんもん正解！<br>天才かも…！" : stars===2 ? "いい調子！<br>あと少しで満点だよ" : stars===1 ? "おしい！まちがえた<br>問題を見なおそう" : "だいじょうぶ、<br>もう一度やってみよう！";
   render(st.label, "結果", `<div class="clear"><p>${esc(st.label)}</p><h2>${stars>=2?"セットクリア！":"おつかれさま！"}</h2>
    <div class="stars">${STAR(stars>=1)}${STAR(stars>=2?2:0)}${STAR(stars>=3)}</div></div>
-   ${crown?`<div class="crownget"><span>👑</span>${crownNew?"王冠ゲット！":"王冠キープ！"}<small>全問正解・1問10秒以内</small></div>`:""}
+   ${crown?`<div class="crownget"><span>👑</span>${crownNew?"王冠ゲット！":"王冠キープ！"}<small>全問正解・${st.res.length}問 ${(tms/1000).toFixed(1)}秒</small></div>`
+     : st.lex && st.key && n===N && N ? `<p style="text-align:center;font-size:12px;font-weight:700;color:var(--sub);margin:0 0 8px">👑 王冠まであと ${((tms-10000)/1000).toFixed(1)}秒（今回 ${(tms/1000).toFixed(1)}秒・目標 10秒）</p>` : ""}
    <div class="talk">${bimg()}<span>${say}</span></div>
    <div class="rstat"><div><b style="color:var(--ok)">${n}<small style="font-size:.6em">/${N}</small></b><span>正解</span></div><div><b>${mmss(tsec)}</b><span>タイム</span></div><div><b style="color:var(--red)">${mx}</b><span>最大れんぞく</span></div></div>
    ${tk?`<div class="tick"><span style="font-size:28px">🎫</span><p><b>ガチャ券 ${tk}枚</b><br>妖精をお迎えしよう</p><button id="gachaGo">引く</button></div>`:`<div style="height:14px"></div>`}
