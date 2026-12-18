@@ -605,12 +605,41 @@ main,.sheet .body{zoom:var(--z,1)}
 .pgdots .d[aria-current] i{width:22px;background:var(--red)}
 .pgdots span{font:800 14px Figtree,sans-serif;color:var(--sub);min-width:58px;text-align:center}
 .sheet>div.tall{height:92%}.sheet>div.tall>.body{flex:1 1 auto;min-height:0}
+/* ---- ホームを1画面に収める（ver 1.3.2） */
+body:not(.tab) #main .htalk{margin:0 0 8px;align-items:center}
+body:not(.tab) #main .htalk img{width:44px;height:58px}
+body:not(.tab) #main .htalk span{margin-bottom:0;padding:7px 12px;font-size:13px;line-height:1.45;border-radius:16px 16px 16px 4px}
+#main .hgoal{padding:10px 14px;border-radius:22px;gap:12px}
+#main .hring{width:70px;height:70px}#main .hring svg{width:100%;height:100%}
+#main .hring b{font-size:20px}#main .hring span{font-size:10px}
+#main .hgoal .gm{margin:0 0 4px;font-size:15px}
+#main .hcont{padding:10px 16px;margin-top:10px;border-radius:22px}
+#main .hcont b{font-size:19px}
+#main .hcont .go{padding:6px 14px;font-size:14px}
+#main .rvw{padding:8px 10px;margin-top:10px;border-radius:20px}
+#main .rvw h3{margin:2px 4px 2px;font-size:15px}
+#main .rvw button{min-height:44px;margin-top:6px;font-size:15px}
+#main .rvw button b{font-size:18px}
+#main .rvw p{font-size:13px;margin:2px 4px}
+body:not(.tab) #main .hsec{display:none}
+body:not(.tab) #main .hmenu{margin-top:10px;gap:8px}
+body:not(.tab) #main .hmenu button{min-height:0;padding:8px 4px 7px;border-radius:18px}
+body:not(.tab) #main .hmenu .ic{width:32px;height:32px;margin:0 auto 2px;border-radius:11px}
+body:not(.tab) #main .hmenu .ic svg{width:18px;height:18px}
+body:not(.tab) #main .hmenu b{font-size:14px;line-height:1.4}body:not(.tab) #main .hmenu small{font-size:11px}
+#main .zban{margin-top:10px;padding:6px 12px;border-radius:18px}
+#main .zban img{width:30px;height:40px}
+#main .zban p{font-size:12px;line-height:1.4}#main .rvw:has(>button:nth-of-type(3)){display:grid;grid-template-columns:1fr 1fr;column-gap:6px}
+#main .rvw:has(>button:nth-of-type(3))>:not(button){grid-column:1/-1}
+#main .rvw:has(>button:nth-of-type(3)) button{padding:0 10px;gap:6px;font-size:14px}
+#main .rvw:has(>button:nth-of-type(3)) button i{display:none}@media (max-height:740px){#main .htalk,#main .zban{display:none}}  /* 背の低いスマホ（iPhone SE など）は、妖精のひとことを省いて1画面に */
+#main .rvw:has(>button:nth-of-type(3))~.hsec{display:none}
 </style>
 </head>
 <body>
 <div id="rot">スマホを縦向きにしてお使いください</div>
 <div class="app" id="app">
-<section id="cover" aria-label="表紙"><canvas id="cv" aria-hidden="true"></canvas><div class="t"><h1><span class="sub" id="cvName">あなたと妖精の</span>英語レッスン♪</h1><p id="today">文法・単語・熟語</p></div><div class="spacer"></div><button class="fairy" id="fairy" aria-label="妖精（タップするとあいさつ）"><span class="fsay" id="fsay" hidden></span><span class="fbody"><img class="mascot" id="mascot" alt="" hidden></span><i class="fshadow"></i></button><div class="spacer"></div><div class="tbtns"><button class="tb" id="newg">さいしょからはじめる</button><button class="tb main" id="contg">つづきからはじめる</button></div><p class="ver">ver 1.3.1</p>
+<section id="cover" aria-label="表紙"><canvas id="cv" aria-hidden="true"></canvas><div class="t"><h1><span class="sub" id="cvName">あなたと妖精の</span>英語レッスン♪</h1><p id="today">文法・単語・熟語</p></div><div class="spacer"></div><button class="fairy" id="fairy" aria-label="妖精（タップするとあいさつ）"><span class="fsay" id="fsay" hidden></span><span class="fbody"><img class="mascot" id="mascot" alt="" hidden></span><i class="fshadow"></i></button><div class="spacer"></div><div class="tbtns"><button class="tb" id="newg">さいしょからはじめる</button><button class="tb main" id="contg">つづきからはじめる</button></div><p class="ver">ver 1.3.2</p>
 <div class="slots" id="slots" hidden></div></section>
 <section id="ob" aria-label="はじめての案内" hidden></section>
 <header><button class="hb" id="hL" hidden></button><div class="ht"><h1 id="ttl">妖精の英語レッスン♪</h1><p id="subttl"></p></div><button class="hb" id="hR" hidden></button></header>
@@ -1072,7 +1101,7 @@ function showSettings(){
   <div class="opt"><h4>セーブ</h4><p class="empty" style="padding:0 0 8px">いまは <b style="color:var(--red)">スロット${cur}</b> に自動でセーブしています。</p><button class="btn sm" id="toTitle" style="width:100%">タイトルへもどる（スロットを切りかえ）</button></div>
   <div class="opt"><h4>学習記録</h4><button class="btn sm danger" id="resetAll" style="width:100%">学習記録をすべて消す</button>
   <p class="empty" style="padding:6px 0 0">記録はこの端末のブラウザにだけ保存されています。</p></div>
-  <div class="opt"><h4>アプリのバージョン</h4><p class="empty" style="padding:0">ver 1.3.1（2026/12/19 更新）</p></div>`;
+  <div class="opt"><h4>アプリのバージョン</h4><p class="empty" style="padding:0">ver 1.3.2（2026/12/19 更新）</p></div>`;
   $("#sheet").hidden = false; $("#sheetBody").scrollTop = 0;
 }
 
