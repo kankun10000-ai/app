@@ -474,6 +474,7 @@ main,.sheet .body{zoom:var(--z,1)}
 .lsbar{height:14px;border-radius:999px;background:var(--panel);box-shadow:inset 0 0 0 2px var(--line);overflow:hidden;margin:2px 0 6px}
 .lsbar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#ff9ec4,#e0578a);min-width:0}
 .lsum>div>small{font-size:12px;color:var(--sub);font-weight:700}
+.lsum{gap:10px;padding:8px 14px 8px 8px;border-radius:20px;margin-bottom:12px}.lsum img{width:38px;height:50px}.lsum>div{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:8px}.lsum .lsp{gap:4px}.lsum .lsp b{font-size:24px}.lsum .lsp b small{font-size:13px}.lsum .lsp span{font-size:18px}.lsum .lsbar{grid-column:1/-1;height:10px;margin:3px 0 4px}.lsum>div>small{grid-column:1/-1;line-height:1.3}
 .ulist{display:flex;flex-direction:column;gap:12px}
 .ucard{position:relative;display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:0;border-radius:24px;padding:14px 12px 14px 14px;background:var(--panel);box-shadow:0 4px 0 var(--sh);color:var(--ink);min-height:104px}
 .ucard::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;border-radius:24px 0 0 24px;background:var(--uf)}
@@ -687,7 +688,7 @@ const ICON = {
 // ---- 縦スクロールをやめて、横にめくるページ送りにする（入りきらない画面だけ）
 const PG = {busy:0, keep:new Map(), wt:0};
 const PG_KEEP = ".flip,.row,.kpi,.status,.seg,.bar,.mark,.verdict,.grid,.machine,svg,canvas,table,button,label,input,select,textarea,p,h1,h2,h3,h4,h5,[data-keep]";
-const PG_HEAD = "h1,h2,h3,h4,h5,.keepnext";
+const PG_HEAD = "h1,h2,h3,h4,h5,.keepnext", PG_GRP = ".lvh";
 function pgSplittable(n){
   if (n.nodeType !== 1 || n.children.length < 2 || n.matches(PG_KEEP)) return false;
   for (const c of n.childNodes) if (c.nodeType === 3 && c.textContent.trim()) return false;
@@ -747,7 +748,15 @@ function paginate(box){
         if (first && !pgSplittable(first)) node.append(first);
         if (used && over()){ node.remove(); const c = heads(par); newPage(); cur().append(...c, node); used = c.length; }
         if (first) first.remove();
-        stack.push([node, node]); for (const k of kids) place(k); stack.pop(); return;
+        stack.push([node, node]);
+        for (let i = 0; i < kids.length; i++){ const k = kids[i];
+          if (k.nodeType === 1 && k.matches(PG_GRP)){   // 見出し＋その中身がこのページに入りきらなければ、次のページから始める
+            let j = i + 1; while (j < kids.length && !(kids[j].nodeType === 1 && kids[j].matches(PG_GRP))) j++;
+            const g = kids.slice(i, j); cur().append(...g); const o = over(); g.forEach(e => e.remove());
+            if (o && used) newPage();
+            g.forEach(place); i = j - 1; continue; }
+          place(k); }
+        stack.pop(); return;
       }
       if (!used){ used++; return; }                 // 1ページより大きい部品は、そのまま置く
       node.remove(); const c = heads(par); newPage(); cur().append(...c, node); used = c.length + 1;
