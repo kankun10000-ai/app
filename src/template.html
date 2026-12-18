@@ -594,7 +594,7 @@ main,.sheet .body{zoom:var(--z,1)}
 .paged{display:flex!important;flex-direction:row!important;overflow-x:auto!important;overflow-y:hidden!important;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;padding-left:0!important;padding-right:0!important;gap:0!important}
 .paged::-webkit-scrollbar,.pg::-webkit-scrollbar{display:none}
 .pg{flex:0 0 100%;min-width:100%;scroll-snap-align:start;scroll-snap-stop:always;overflow-y:auto;overflow-x:hidden;scrollbar-width:none;padding:0 var(--pgr,16px) 0 var(--pgl,16px);display:flow-root}
-.pgx{display:none!important}.app.tight .peek,.app.tight .qmeta{display:none}
+.pgx{display:none!important}#mainPin{flex:none;zoom:var(--z,1);position:relative;z-index:1}#mainPin[hidden]{display:none}#mainPin>:last-child{margin-bottom:0}#mainPin .legendf{margin:-4px 0 6px;text-align:center}.app.tight .peek,.app.tight .qmeta{display:none}
 .pgm,.pgm *{animation:none!important;transition:none!important}
 .pgdots{flex:none;display:flex;align-items:center;justify-content:center;gap:2px;height:32px;margin-top:-6px;user-select:none;-webkit-user-select:none;position:relative;z-index:2}
 .pgdots[hidden]{display:none}
@@ -634,7 +634,13 @@ body:not(.tab) #main .hmenu b{font-size:14px;line-height:1.4}body:not(.tab) #mai
 #main .rvw:has(>button:nth-of-type(3)) button{padding:0 10px;gap:6px;font-size:14px}
 #main .rvw:has(>button:nth-of-type(3)) button i{display:none}@media (max-height:740px){#main .htalk,#main .zban{display:none}}  /* 背の低いスマホ（iPhone SE など）は、妖精のひとことを省いて1画面に */
 #main .rvw:has(>button:nth-of-type(3))~.hsec{display:none}
-</style>
+/* ---- 学習の記録を1画面に：カレンダーは残りの高さに合わせて伸び縮み（ver 1.3.3） */
+#main .dash{display:flex;flex-direction:column;height:100%}
+#main .dash>*{flex:none}
+#main .dash .cal{flex:1 1 0;min-height:0;max-height:calc(18px + 6 * 50px);grid-template-rows:18px;grid-auto-rows:minmax(0,1fr)}
+#main .dash .cal button{aspect-ratio:auto;min-height:0}
+#main .dash .calh{margin:8px 0 4px}#main .dash .calh button{height:38px}
+#main .dash .calinfo{min-height:0}</style>
 </head>
 <body>
 <div id="rot">スマホを縦向きにしてお使いください</div>
@@ -643,7 +649,7 @@ body:not(.tab) #main .hmenu b{font-size:14px;line-height:1.4}body:not(.tab) #mai
 <div class="slots" id="slots" hidden></div></section>
 <section id="ob" aria-label="はじめての案内" hidden></section>
 <header><button class="hb" id="hL" hidden></button><div class="ht"><h1 id="ttl">妖精の英語レッスン♪</h1><p id="subttl"></p></div><button class="hb" id="hR" hidden></button></header>
-<main id="main"></main>
+<div id="mainPin" hidden></div><main id="main"></main>
 <footer id="foot"></footer>
 <nav class="tabbar" id="tabbar" aria-label="メインメニュー" hidden>
 <button data-nav="today"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1z"/></svg>ホーム</button>
@@ -702,9 +708,9 @@ const unitQs = u => qs.filter(q => (q.unit || "文型") === u);
 const acc = list => { let a=0,n=0; for (const q of list){ const r=rec.q[q.id]; if(r){n++; if(r.last) a++;} } return {a,n}; };
 const mmss = s => `${Math.floor(s/60)}:${String(s%60).padStart(2,"0")}`;
 // 単語の意味：基本語辞書 → 単語帳（語形変化をゆるく戻して探す）
-const LEXJ = {}; for (const x of (DATA.words||[])) { const k = x.w.toLowerCase(); if (!LEXJ[k]) LEXJ[k] = x.ja; }
+const LEXJ = {}; for (const x of [...(DATA.words||[]), ...(DATA.idioms||[])]) { const k = x.w.toLowerCase(); if (!LEXJ[k]) LEXJ[k] = x.ja; }
 const stems = w => [w, w.replace(/'s$/,""), w.replace(/ies$/,"y"), w.replace(/ied$/,"y"), w.replace(/es$/,""), w.replace(/s$/,""), w.replace(/ed$/,""), w.replace(/d$/,""), w.replace(/ing$/,""), w.replace(/ing$/,"e"), w.replace(/([a-z])\1(ed|ing)$/,"$1"), w.replace(/ly$/,"")];
-const meaning = w => { const l = w.toLowerCase(); for (const s of stems(l)) { if (V[s]) return V[s]; if (LEXJ[s]) return LEXJ[s]; } };
+const meaning = w => { const l = w.toLowerCase().replace(/^'+|'+$/g, ""); for (const s of stems(l)) { if (V[s]) return V[s]; if (LEXJ[s]) return LEXJ[s]; } };
 
 function speak(text){
   try { const u = new SpeechSynthesisUtterance(text); u.lang = "en-US"; u.rate = SET().rate;
@@ -717,7 +723,7 @@ const ICON = {
 // ---- 縦スクロールをやめて、横にめくるページ送りにする（入りきらない画面だけ）
 const PG = {busy:0, keep:new Map(), wt:0};
 const PG_KEEP = ".flip,.row,.kpi,.status,.seg,.bar,.mark,.verdict,.grid,.machine,svg,canvas,table,button,label,input,select,textarea,p,h1,h2,h3,h4,h5,[data-keep]";
-const PG_HEAD = "h1,h2,h3,h4,h5,.keepnext", PG_GRP = ".lvh";
+const PG_HEAD = "h1,h2,h3,h4,h5,.keepnext", PG_GRP = ".lvh", PG_PIN = ".lsum,.uhead,.seg,.legendf";
 function pgSplittable(n){
   if (n.nodeType !== 1 || n.children.length < 2 || n.matches(PG_KEEP)) return false;
   for (const c of n.childNodes) if (c.nodeType === 3 && c.textContent.trim()) return false;
@@ -727,7 +733,7 @@ function pgSplittable(n){
 }
 function pgKey(box){
   if (box.id === "main"){ const a = $("#app").classList; if (a.contains("ans") || a.contains("quiz")) return "";
-    let v = ""; try { v = st && st.view || ""; } catch(e){} return "m:" + v + ":" + $("#ttl").textContent + ":" + $("#subttl").textContent; }
+    let v = ""; try { v = st && st.view || ""; } catch(e){} let z = ""; try { if (v === "zukan") z = zr; } catch(e){} return "m:" + v + z + ":" + $("#ttl").textContent + ":" + $("#subttl").textContent; }
   const h = box.querySelector("h3,h4"); return "s:" + (h ? h.textContent : "");
 }
 function unpage(box){
@@ -737,24 +743,40 @@ function unpage(box){
   box.querySelectorAll(".pgx").forEach(e => e.classList.remove("pgx"));
   box.classList.remove("paged");
 }
+function pgRestorePins(box){   // 固定していた部品を、もとの位置にもどす（中身が入れかわっていたら捨てる）
+  const pin = $("#mainPin"); if (box.id !== "main" || !pin) return;
+  const els = [...pin.children], cs = [], tw = document.createTreeWalker(box, NodeFilter.SHOW_COMMENT);
+  while (tw.nextNode()) if (tw.currentNode.data === "pgpin") cs.push(tw.currentNode);
+  cs.forEach((c, i) => { if (els[i]) c.replaceWith(els[i]); else c.remove(); });
+  pin.replaceChildren(); pin.hidden = true;
+}
+function pgPin(box){           // 進みぐあい・図鑑のレア度など、上の部品は固定して横にめくらない
+  const pin = $("#mainPin"); if (box.id !== "main" || !pin) return;
+  const els = [...box.children].filter(e => e.matches(PG_PIN)); if (!els.length) return;
+  const cs = getComputedStyle(box); pin.style.padding = `${cs.paddingTop} ${cs.paddingRight} 0 ${cs.paddingLeft}`;
+  for (const e of els){ e.replaceWith(document.createComment("pgpin")); pin.append(e); }
+  pin.hidden = false;
+}
 function paginate(box){
   if (PG.busy || !box || !box.isConnected || box.closest("[hidden]")) return;
   PG.busy = 1;
   try {
-    unpage(box); box.classList.add("pgm");
+    unpage(box); pgRestorePins(box); box.classList.add("pgm");
     const dots = box._dots || (box._dots = document.createElement("div"));
     if (!dots.isConnected){ dots.className = "pgdots"; dots.setAttribute("aria-label", "ページ"); box.after(dots);
       dots.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; e.stopPropagation(); sfx("tap");
         pgGo(box, b.dataset.pgi != null ? +b.dataset.pgi : pgIdx(box) + (+b.dataset.pgd)); }); }
     dots.hidden = true; box._n = 1;
     const sh = box.closest(".sheet>div"); if (sh) sh.classList.remove("tall");
-    const app = $("#app").classList, qz = box.id === "main" && app.contains("quiz") && !app.contains("ans");
+    let vw = ""; try { vw = st && st.view || ""; } catch(e){}
+    const app = $("#app").classList, qz = box.id === "main" && ((app.contains("quiz") && !app.contains("ans")) || vw === "rec");
     if (box.id === "main"){ app.remove("tight"); box.style.zoom = ""; }
     if (qz){ if (box.scrollHeight > box.clientHeight + 2) app.add("tight");
       if (box.scrollHeight > box.clientHeight + 2){ const z = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--z")) || 1;
         box.style.zoom = Math.max(0.7, z * box.clientHeight / box.scrollHeight * 0.97); }
       return; }   // 問題画面は分けない（入りきらなければ飾りを隠す）
     if (box.scrollHeight <= box.clientHeight + 2) return;
+    pgPin(box); if (box.id === "main" && box.scrollHeight <= box.clientHeight + 2) return;
     dots.hidden = false; if (sh) sh.classList.add("tall");
     const cs = getComputedStyle(box); box.style.setProperty("--pgl", cs.paddingLeft); box.style.setProperty("--pgr", cs.paddingRight);
     box.classList.add("paged");
@@ -793,7 +815,7 @@ function paginate(box){
     newPage(); for (const n of src) place(n);
     for (const e of made) if (!e.children.length) e.classList.add("pgx");
     const n = box._n = [...box.children].filter(e => e.classList.contains("pg")).length;
-    if (n < 2){ unpage(box); dots.hidden = true; if (sh) sh.classList.remove("tall"); box._n = 1; return; }
+    if (n < 2){ unpage(box); pgRestorePins(box); dots.hidden = true; if (sh) sh.classList.remove("tall"); box._n = 1; return; }
     const key = box._key = pgKey(box), i = Math.min(key ? PG.keep.get(key) || 0 : 0, n - 1);
     box.scrollLeft = i * box.clientWidth; pgDots(box, i);
   } finally { box.classList.remove("pgm"); PG.busy = 0; pgMO.takeRecords(); }
@@ -1299,7 +1321,7 @@ document.addEventListener("click", e => {
   if (t.dataset.w){ const w = t.dataset.w; speak(w);
     document.querySelectorAll(".w.on").forEach(x=>x.classList.remove("on")); t.classList.add("on");
     const g = t.closest("#sheet") ? null : $("#gloss"); const m = meaning(w);
-    if (g) g.innerHTML = `<b>${esc(w)}</b>　${m?esc(m):"（基本語）"}`; return; }
+    if (g) g.innerHTML = `<b>${esc(w)}</b>　${m?esc(m):"（意味は準備中）"}`; return; }
   if (t.dataset.act==="cover"){ showCover(); return; }
   if (t.dataset.act==="settings") return showSettings();
   if (t.id==="toTitle"){ hideCard(); return showCover(); }
