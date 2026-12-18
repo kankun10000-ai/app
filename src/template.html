@@ -640,7 +640,23 @@ body:not(.tab) #main .hmenu b{font-size:14px;line-height:1.4}body:not(.tab) #mai
 #main .dash .cal{flex:1 1 0;min-height:0;max-height:calc(18px + 6 * 50px);grid-template-rows:18px;grid-auto-rows:minmax(0,1fr)}
 #main .dash .cal button{aspect-ratio:auto;min-height:0}
 #main .dash .calh{margin:8px 0 4px}#main .dash .calh button{height:38px}
-#main .dash .calinfo{min-height:0}</style>
+#main .dash .calinfo{min-height:0}
+/* ---- 図鑑：1ページ20体（4列×5段）・ナビゲーターは上に固定（ver 1.3.4） */
+.znav{display:flex;align-items:center;gap:10px;width:100%;border:0;text-align:left;background:var(--panel);border-radius:18px;padding:6px 12px 6px 8px;box-shadow:0 3px 0 var(--sh);margin-bottom:10px;color:var(--ink);outline:3px solid var(--red);outline-offset:-3px}
+.znav .mkw{width:44px;height:44px;flex:none}
+.znav span{flex:1;min-width:0}.znav small{display:block;font-size:11px;font-weight:700;color:var(--red)}
+.znav b{display:block;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.znav em{font-style:normal;font-size:11px;color:var(--sub);flex:none}
+#main .zukan.zp{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+#main .pg>.zukan.zp{height:100%;grid-template-rows:repeat(5,minmax(0,1fr))}
+#main .zukan.zp+.zukan.zp{margin-top:6px}
+#main .zukan.zp button{display:flex;flex-direction:column;min-height:0;padding:4px 3px 2px;border-radius:14px}
+#main .zukan.zp .mkw{flex:1 1 0;min-height:0;aspect-ratio:auto;width:100%}
+#main .zukan.zp .mkw img{width:100%;height:100%}#main>.zukan.zp .mkw{flex:none;aspect-ratio:1;height:auto}
+#main .zukan.zp small{font-size:10px;line-height:1.3;flex:none}
+#main .zukan.zp i{font-size:8px;right:4px;top:2px}
+#main .zukan.zp .navb{font-size:9px;padding:0 5px;left:3px;top:3px}
+</style>
 </head>
 <body>
 <div id="rot">スマホを縦向きにしてお使いください</div>
@@ -723,7 +739,7 @@ const ICON = {
 // ---- 縦スクロールをやめて、横にめくるページ送りにする（入りきらない画面だけ）
 const PG = {busy:0, keep:new Map(), wt:0};
 const PG_KEEP = ".flip,.row,.kpi,.status,.seg,.bar,.mark,.verdict,.grid,.machine,svg,canvas,table,button,label,input,select,textarea,p,h1,h2,h3,h4,h5,[data-keep]";
-const PG_HEAD = "h1,h2,h3,h4,h5,.keepnext", PG_GRP = ".lvh", PG_PIN = ".lsum,.uhead,.seg,.legendf";
+const PG_HEAD = "h1,h2,h3,h4,h5,.keepnext", PG_GRP = ".lvh", PG_PIN = ".lsum,.uhead,.seg,.legendf,.znav";
 function pgSplittable(n){
   if (n.nodeType !== 1 || n.children.length < 2 || n.matches(PG_KEEP)) return false;
   for (const c of n.childNodes) if (c.nodeType === 3 && c.textContent.trim()) return false;
@@ -1442,10 +1458,10 @@ function gacha(){
 function zukan(){
   st = {view:"zukan"}; const g = G(), have = MK.filter(m => g.got[m.id]).length;
   render("妖精図鑑", `あつめた ${have} / ${MK.length}`,
-  MK.length ? `${have ? "" : `<div class="htalk">${bimg()}<span>まだ仲間がいないよ。<br>ガチャを引くとここにふえていくよ♪</span></div>`}<div class="seg" style="margin-bottom:12px">${[1,2,3].map(r => { const l = MK.filter(m => m.r===r);
+  MK.length ? `${have ? "" : `<div class="htalk">${bimg()}<span>まだ仲間がいないよ。<br>ガチャを引くとここにふえていくよ♪</span></div>`}${(() => { const nv = have ? navMk() : null; return nv ? `<button class="znav" data-mk="${nv.id}">${mkArt(nv)}<span><small>いまのナビゲーター</small><b>${esc(nv.name)}</b></span><em>妖精をタップして変更</em></button>` : ""; })()}<div class="seg" style="margin-bottom:12px">${[1,2,3].map(r => { const l = MK.filter(m => m.r===r);
      return `<button data-zr="${r}" aria-pressed="${r===zr}">${"★".repeat(r)} ${l.filter(m => g.got[m.id]).length}/${l.length}</button>`; }).join("")}</div>
-   <div class="zukan">${MK.filter(m => m.r===zr).map(m => { const n = g.got[m.id] || 0;
-     return `<button data-mk="${m.id}" class="${n ? "" : "no"}" aria-label="${n ? esc(m.name) : "まだ出ていない妖精"}">${mkArt(m)}<small>${n ? esc(m.name) : "？？？"}</small>${n ? `<i>${"★".repeat(m.r)}</i>` : ""}${n && m.id===navMk()?.id ? `<em class="navb">ナビ</em>` : ""}</button>`; }).join("")}</div>`
+   ${chunk(MK.filter(m => m.r===zr), 20).map(pg => `<div class="zukan zp" data-keep>${pg.map(m => { const n = g.got[m.id] || 0;
+     return `<button data-mk="${m.id}" class="${n ? "" : "no"}" aria-label="${n ? esc(m.name) : "まだ出ていない妖精"}">${mkArt(m)}<small>${n ? esc(m.name) : "？？？"}</small>${n ? `<i>${"★".repeat(m.r)}</i>` : ""}${n && m.id===navMk()?.id ? `<em class="navb">ナビ</em>` : ""}</button>`; }).join("")}</div>`).join("")}`
    : `<p class="empty">妖精を準備中です</p>`, "",{right:["settings","gear","設定"], tab:"zukan"});
 }
 // レア度を決める（ふつう券：★1 70%・★2 25%・★3 5%／レア券：★2 75%・★3 25%）
