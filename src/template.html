@@ -374,7 +374,7 @@ header{height:calc(74px + env(safe-area-inset-top,0px))}
 #ob .obf{display:flex;flex-direction:column;gap:10px}
 /* 動き */
 @media (prefers-reduced-motion:no-preference){
- #main.enter>*{animation:rise .32s ease-out both}
+ #main.enter>*,#main.enter>.pg>*{animation:rise .32s ease-out both}#main.enter>.pg{animation:none}
  #main.enter>*:nth-child(2){animation-delay:.04s}#main.enter>*:nth-child(3){animation-delay:.08s}#main.enter>*:nth-child(4){animation-delay:.12s}#main.enter>*:nth-child(5){animation-delay:.16s}#main.enter>*:nth-child(n+6){animation-delay:.2s}
  @keyframes rise{from{opacity:0;transform:translateY(10px)}}
  .verdict{animation:vpop .42s cubic-bezier(.3,1.6,.5,1)}.verdict.bad{animation:vshake .45s}
@@ -588,6 +588,22 @@ main,.sheet .body{zoom:var(--z,1)}
  #cover .fsay{animation:sayp .35s cubic-bezier(.3,1.6,.5,1)}
  @keyframes sayp{from{transform:translateX(-50%) scale(.5);opacity:0}}
 }
+
+/* ---- 縦スクロールをやめて、横にめくるページ送り（はみ出す画面だけ） */
+.paged{display:flex!important;flex-direction:row!important;overflow-x:auto!important;overflow-y:hidden!important;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;padding-left:0!important;padding-right:0!important;gap:0!important}
+.paged::-webkit-scrollbar,.pg::-webkit-scrollbar{display:none}
+.pg{flex:0 0 100%;min-width:100%;scroll-snap-align:start;scroll-snap-stop:always;overflow-y:auto;overflow-x:hidden;scrollbar-width:none;padding:0 var(--pgr,16px) 0 var(--pgl,16px);display:flow-root}
+.pgx{display:none!important}.app.tight .peek,.app.tight .qmeta{display:none}
+.pgm,.pgm *{animation:none!important;transition:none!important}
+.pgdots{flex:none;display:flex;align-items:center;justify-content:center;gap:2px;height:32px;margin-top:-6px;user-select:none;-webkit-user-select:none;position:relative;z-index:2}
+.pgdots[hidden]{display:none}
+.pgdots button{border:0;background:none;min-width:34px;height:32px;padding:0;display:flex;align-items:center;justify-content:center;color:var(--sub);font:800 20px/1 Figtree,sans-serif}
+.pgdots button[disabled]{opacity:.25;cursor:default}
+.pgdots .d{min-width:16px}
+.pgdots .d i{display:block;width:8px;height:8px;border-radius:4px;background:color-mix(in srgb,var(--sub) 35%,transparent);transition:width .2s,background .2s}
+.pgdots .d[aria-current] i{width:22px;background:var(--red)}
+.pgdots span{font:800 14px Figtree,sans-serif;color:var(--sub);min-width:58px;text-align:center}
+.sheet>div.tall{height:92%}.sheet>div.tall>.body{flex:1 1 auto;min-height:0}
 </style>
 </head>
 <body>
@@ -645,7 +661,7 @@ const cards = Object.fromEntries(DATA.cards.map(c => [c.id, c]));
 const qs = DATA.questions, V = DATA.vocab;
 let st = {view:"home"}, timer = 0;
 
-const words = s => s.match(/[A-Za-z']+|[^A-Za-z']+/g) || [];
+const words = s => s.match(/[A-Za-z\u00C0-\u024F']+|[^A-Za-z\u00C0-\u024F']+/g) || [];
 const wbtn = s => words(s).map(t => /[A-Za-z]/.test(t) ? `<button class="w" data-w="${esc(t)}">${esc(t)}</button>` : esc(t)).join("");
 const isQ = q => /^(Could|Will|Would|Do|Are|Can)$/.test(q.parts[0][0]);
 const sentence = q => q.stem ? q.stem.replace("( )", q.answer) : q.parts.map(p => p[0]).join(" ") + (isQ(q) ? "?" : ".");
@@ -668,6 +684,108 @@ function speak(text){
 const ICON = {
   home:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5.5 9.5V20h13V9.5"/></svg>`,
   gear:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg>`};
+// ---- 縦スクロールをやめて、横にめくるページ送りにする（入りきらない画面だけ）
+const PG = {busy:0, keep:new Map(), wt:0};
+const PG_KEEP = ".flip,.row,.kpi,.status,.seg,.bar,.mark,.verdict,.grid,.machine,svg,canvas,table,button,label,input,select,textarea,p,h1,h2,h3,h4,h5,[data-keep]";
+const PG_HEAD = "h1,h2,h3,h4,h5,.keepnext";
+function pgSplittable(n){
+  if (n.nodeType !== 1 || n.children.length < 2 || n.matches(PG_KEEP)) return false;
+  for (const c of n.childNodes) if (c.nodeType === 3 && c.textContent.trim()) return false;
+  const cs = getComputedStyle(n), d = cs.display;
+  if (d === "block" || d === "flow-root" || d === "grid" || d === "list-item") return true;
+  return d === "flex" && (cs.flexDirection.startsWith("column") || cs.flexWrap !== "nowrap");
+}
+function pgKey(box){
+  if (box.id === "main"){ const a = $("#app").classList; if (a.contains("ans") || a.contains("quiz")) return "";
+    let v = ""; try { v = st && st.view || ""; } catch(e){} return "m:" + v + ":" + $("#ttl").textContent + ":" + $("#subttl").textContent; }
+  const h = box.querySelector("h3,h4"); return "s:" + (h ? h.textContent : "");
+}
+function unpage(box){
+  const pages = [...box.children].filter(e => e.classList.contains("pg"));
+  const merge = (orig, clone) => { for (const k of [...clone.childNodes]) { if (k._pgo) merge(k._pgo, k); else orig.append(k); } };
+  for (const p of pages){ for (const k of [...p.childNodes]) { if (k._pgo) merge(k._pgo, k); else box.append(k); } p.remove(); }
+  box.querySelectorAll(".pgx").forEach(e => e.classList.remove("pgx"));
+  box.classList.remove("paged");
+}
+function paginate(box){
+  if (PG.busy || !box || !box.isConnected || box.closest("[hidden]")) return;
+  PG.busy = 1;
+  try {
+    unpage(box); box.classList.add("pgm");
+    const dots = box._dots || (box._dots = document.createElement("div"));
+    if (!dots.isConnected){ dots.className = "pgdots"; dots.setAttribute("aria-label", "ページ"); box.after(dots);
+      dots.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; e.stopPropagation(); sfx("tap");
+        pgGo(box, b.dataset.pgi != null ? +b.dataset.pgi : pgIdx(box) + (+b.dataset.pgd)); }); }
+    dots.hidden = true; box._n = 1;
+    const sh = box.closest(".sheet>div"); if (sh) sh.classList.remove("tall");
+    const app = $("#app").classList, qz = box.id === "main" && app.contains("quiz") && !app.contains("ans");
+    if (box.id === "main"){ app.remove("tight"); box.style.zoom = ""; }
+    if (qz){ if (box.scrollHeight > box.clientHeight + 2) app.add("tight");
+      if (box.scrollHeight > box.clientHeight + 2){ const z = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--z")) || 1;
+        box.style.zoom = Math.max(0.7, z * box.clientHeight / box.scrollHeight * 0.97); }
+      return; }   // 問題画面は分けない（入りきらなければ飾りを隠す）
+    if (box.scrollHeight <= box.clientHeight + 2) return;
+    dots.hidden = false; if (sh) sh.classList.add("tall");
+    const cs = getComputedStyle(box); box.style.setProperty("--pgl", cs.paddingLeft); box.style.setProperty("--pgr", cs.paddingRight);
+    box.classList.add("paged");
+    const src = [...box.childNodes], made = [];
+    let page, stack = [], used = 0;
+    const newPage = () => { page = document.createElement("div"); page.className = "pg"; box.append(page); used = 0;
+      let par = page; stack = stack.map(([o]) => { const c = o.cloneNode(false); c.removeAttribute("id"); c._pgo = o; made.push(c); par.append(c); par = c; return [o, c]; }); };
+    const cur = () => stack.length ? stack[stack.length-1][1] : page;
+    const over = () => page.scrollHeight > page.clientHeight + 1;
+    const heads = par => { const c = []; let h = par.lastElementChild;
+      while (h && h.matches(PG_HEAD) && used > c.length + 1){ c.unshift(h); h = h.previousElementSibling; }
+      c.forEach(e => e.remove()); return c; };
+    const place = node => {
+      const par = cur(); par.append(node);
+      if (node.nodeType !== 1) return;
+      if (!over()){ used++; return; }
+      if (pgSplittable(node)){
+        const kids = [...node.childNodes]; node.replaceChildren(); made.push(node);
+        const first = kids.find(k => k.nodeType === 1);
+        if (first && !pgSplittable(first)) node.append(first);
+        if (used && over()){ node.remove(); const c = heads(par); newPage(); cur().append(...c, node); used = c.length; }
+        if (first) first.remove();
+        stack.push([node, node]); for (const k of kids) place(k); stack.pop(); return;
+      }
+      if (!used){ used++; return; }                 // 1ページより大きい部品は、そのまま置く
+      node.remove(); const c = heads(par); newPage(); cur().append(...c, node); used = c.length + 1;
+    };
+    newPage(); for (const n of src) place(n);
+    for (const e of made) if (!e.children.length) e.classList.add("pgx");
+    const n = box._n = [...box.children].filter(e => e.classList.contains("pg")).length;
+    if (n < 2){ unpage(box); dots.hidden = true; if (sh) sh.classList.remove("tall"); box._n = 1; return; }
+    const key = box._key = pgKey(box), i = Math.min(key ? PG.keep.get(key) || 0 : 0, n - 1);
+    box.scrollLeft = i * box.clientWidth; pgDots(box, i);
+  } finally { box.classList.remove("pgm"); PG.busy = 0; pgMO.takeRecords(); }
+}
+const pgIdx = box => box.classList.contains("paged") ? Math.round(box.scrollLeft / Math.max(1, box.clientWidth)) : 0;
+function pgGo(box, i){ if (!box.classList.contains("paged")) return; i = Math.max(0, Math.min(box._n - 1, i));
+  box.scrollTo({left: i * box.clientWidth, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"}); }
+function pgDots(box, i){
+  const d = box._dots, n = box._n; if (!d || d.hidden) return; d._i = i;
+  d.innerHTML = `<button data-pgd="-1" aria-label="前のページ"${i ? "" : " disabled"}>‹</button>` +
+    (n <= 9 ? Array.from({length:n}, (_, k) => `<button class="d" data-pgi="${k}" aria-label="${k+1}ページ目"${k === i ? ' aria-current="page"' : ""}><i></i></button>`).join("")
+            : `<span>${i+1} / ${n}</span>`) +
+    `<button data-pgd="1" aria-label="次のページ"${i < n - 1 ? "" : " disabled"}>›</button>`;
+}
+const pgMO = new MutationObserver(recs => { if (PG.busy) return; new Set(recs.map(r => r.target)).forEach(paginate); });
+for (const b of [$("#main"), $("#sheetBody")]){
+  pgMO.observe(b, {childList:true});
+  b.addEventListener("scroll", () => { if (!b.classList.contains("paged") || PG.busy) return; const i = pgIdx(b);
+    if (b._key) PG.keep.set(b._key, i); if (b._dots && b._dots._i !== i) pgDots(b, i); }, {passive:true});
+  b.addEventListener("wheel", e => { if (!b.classList.contains("paged") || Math.abs(e.deltaY) <= Math.abs(e.deltaX) || Math.abs(e.deltaY) < 4) return;
+    const p = e.target.closest(".pg"); if (p && p.scrollHeight > p.clientHeight + 1) return;
+    e.preventDefault(); const now = Date.now(); if (now - PG.wt < 450) return; PG.wt = now; pgGo(b, pgIdx(b) + (e.deltaY > 0 ? 1 : -1)); }, {passive:false});
+}
+let pgRT = 0; addEventListener("resize", () => { clearTimeout(pgRT); pgRT = setTimeout(() => { paginate($("#main")); if (!$("#sheet").hidden) paginate($("#sheetBody")); }, 180); });
+addEventListener("keydown", e => {
+  if (e.key !== "ArrowLeft" && e.key !== "ArrowRight" || !$("#cover").hidden || e.target.closest("input,textarea,select")) return;
+  const box = $("#sheet").hidden ? $("#main") : $("#sheetBody"); if (!box.classList.contains("paged")) return;
+  let v = ""; try { v = st && st.view || ""; } catch(err){} if (box.id === "main" && v === "home") return;
+  pgGo(box, pgIdx(box) + (e.key === "ArrowRight" ? 1 : -1));
+});
 function render(title, sub, main, foot, hdr={}){
   clearInterval(timer);
   $("#ttl").textContent = title; $("#subttl").textContent = sub;
@@ -888,7 +1006,7 @@ function drawRadar(){
 
 // ---- 学習記録（日付ごと）・設定・表紙のダッシュボード
 const SET = () => Object.assign({rate:0.9, auto:1, goal:30, theme:"auto", snd:1, vib:1, fs:1}, rec.set || {});
-function applyTheme(){ const th = SET().theme; document.documentElement.style.setProperty("--z", SET().fs); if (th==="auto") delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = th; }
+function applyTheme(){ const th = SET().theme; document.documentElement.style.setProperty("--z", SET().fs); setTimeout(() => { try { paginate($("#main")); if (!$("#sheet").hidden) paginate($("#sheetBody")); } catch(e){} }, 0); if (th==="auto") delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = th; }
 const dkey = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
 function logDay(ok, sec){ rec.days = rec.days || {}; const k = dkey(), d = rec.days[k] || (rec.days[k] = {n:0, c:0, t:0}); d.n++; if (ok) d.c++; d.t += Math.min(sec||0, 300); }
 function streak(){ const D = rec.days || {}; let n = 0; const d = new Date(); if (!D[dkey(d)]) d.setDate(d.getDate()-1); while (D[dkey(d)]){ n++; d.setDate(d.getDate()-1); } return n; }
@@ -1081,7 +1199,7 @@ function answer(c){
   const ok = c===q.answer, unk = c===UNK; if (unk) unkSet(q.id, 1); else if (ok) unkSet(q.id, 0); st.res.push({id:q.id, ok, sec:st.sec, ms:Date.now()-st.t0, txt:sentence(q), ans:q.answer});
   const r = rec.q[q.id] || {c:0,w:0}; ok ? r.c++ : r.w++; r.last = ok; r.t = st.sec; mark(r, ok); sfx(ok ? "ok" : unk ? "tap" : "ng"); buzz(ok ? 25 : unk ? 15 : [60, 50, 60]); rec.q[q.id] = r; logDay(ok, st.sec); reward(ok); save();
   const card = cards[q.card];
-  const vs = [...new Set((sentence(q).match(/[A-Za-z']+/g) || []).map(w => w.toLowerCase()))].filter(w => !SKIP.has(w) && meaning(w));
+  const vs = [...new Set((sentence(q).match(/[A-Za-z\u00C0-\u024F']+/g) || []).map(w => w.toLowerCase()))].filter(w => !SKIP.has(w) && meaning(w));
   const others = st.shown.filter(x => x!==q.answer && x!==c);
   // 解説は1画面に収める：大事なもの（答え・文の形・和訳・理由）だけ出し、単語の意味とほかの選択肢はボタンで開く
   st.exv = `<h3>単語の意味</h3><p class="empty" style="padding:0 0 6px">単語をタップすると発音します</p><dl class="vocab" style="font-size:16px">${vs.map(w => `<dt><button class="w" data-w="${esc(w)}">${esc(w)}</button></dt><dd>${esc(meaning(w))}</dd>`).join("") || "<dd>（基本の単語だけの文です）</dd>"}</dl>`;
