@@ -346,6 +346,16 @@ header{height:calc(74px + env(safe-area-inset-top,0px))}
 .rvw button{display:flex;align-items:center;gap:10px;width:100%;min-height:58px;border:0;border-radius:16px;background:var(--bg);margin-top:8px;padding:0 14px;font-weight:900;font-size:16px;color:var(--ink)}
 .rvw button b{margin-left:auto;font:800 20px Figtree,sans-serif;color:var(--red)}.rvw button i{font-style:normal;color:var(--sub)}
 .rvw p{margin:4px 4px 2px;font-size:14px;color:var(--sub)}
+.verdict.unk{background:#FFF4D6!important}.verdict.unk .vt span.u{color:#A86E00}
+.btn.unkb{background:#FFF1C9;color:#8A5A00;white-space:nowrap;flex:1.25;font-size:15px;padding:0 6px}
+.rvw button.unkrow{background:#FFF6DA}.rvw button.unkrow b{color:#A86E00}
+.uks{background:var(--panel);border-radius:20px;padding:12px;box-shadow:0 4px 0 var(--sh);margin-bottom:14px}
+.uks h3{margin:2px 4px 10px;font-size:17px;display:flex;align-items:baseline}.uks h3 b{margin-left:auto;font:800 20px Figtree,sans-serif;color:#A86E00}.uks h3 b small{font-size:12px;color:var(--sub);margin-left:2px}
+.uks .btn{width:100%;min-height:52px;font-size:17px;padding:0 12px}
+.uks ul{list-style:none;margin:10px 0 0;padding:0}
+.uks li{display:flex;align-items:center;gap:8px;padding:9px 4px;border-top:1px solid rgba(0,0,0,.07)}
+.uks li div{flex:1;min-width:0}.uks li p{margin:0;font-weight:700;font-size:15px;line-height:1.35}.uks li small{display:block;color:var(--sub);font-size:13px;margin-top:2px}
+.ukx{flex:none;width:36px;height:36px;border:0;border-radius:50%;background:var(--bg);color:var(--sub);font-size:15px}
 /* はじめての案内 */
 #ob{position:absolute;inset:0;z-index:13;background:var(--bg);display:flex;flex-direction:column;padding:max(20px,env(safe-area-inset-top,0px)) 22px max(18px,env(safe-area-inset-bottom,0px));text-align:center}
 #ob[hidden]{display:none}
@@ -583,7 +593,7 @@ main,.sheet .body{zoom:var(--z,1)}
 <body>
 <div id="rot">スマホを縦向きにしてお使いください</div>
 <div class="app" id="app">
-<section id="cover" aria-label="表紙"><canvas id="cv" aria-hidden="true"></canvas><div class="t"><h1><span class="sub" id="cvName">あなたと妖精の</span>英語レッスン♪</h1><p id="today">文法・単語・熟語</p></div><div class="spacer"></div><button class="fairy" id="fairy" aria-label="妖精（タップするとあいさつ）"><span class="fsay" id="fsay" hidden></span><span class="fbody"><img class="mascot" id="mascot" alt="" hidden></span><i class="fshadow"></i></button><div class="spacer"></div><div class="tbtns"><button class="tb" id="newg">さいしょからはじめる</button><button class="tb main" id="contg">つづきからはじめる</button></div><p class="ver">ver 1.1.0</p>
+<section id="cover" aria-label="表紙"><canvas id="cv" aria-hidden="true"></canvas><div class="t"><h1><span class="sub" id="cvName">あなたと妖精の</span>英語レッスン♪</h1><p id="today">文法・単語・熟語</p></div><div class="spacer"></div><button class="fairy" id="fairy" aria-label="妖精（タップするとあいさつ）"><span class="fsay" id="fsay" hidden></span><span class="fbody"><img class="mascot" id="mascot" alt="" hidden></span><i class="fshadow"></i></button><div class="spacer"></div><div class="tbtns"><button class="tb" id="newg">さいしょからはじめる</button><button class="tb main" id="contg">つづきからはじめる</button></div><p class="ver">ver 1.2.0</p>
 <div class="slots" id="slots" hidden></div></section>
 <section id="ob" aria-label="はじめての案内" hidden></section>
 <header><button class="hb" id="hL" hidden></button><div class="ht"><h1 id="ttl">妖精の英語レッスン♪</h1><p id="subttl"></p></div><button class="hb" id="hR" hidden></button></header>
@@ -722,6 +732,25 @@ function startReview(k){
   if (k==="gram"){ st = {u: l[0].unit || "文型", back:"today"}; return start(l, "今日の復習・文法", null); }
   st = {kind:k, si:l[0].si, back:"today"}; startLex(l, `今日の復習・${LEX[k].name}`, null);
 }
+// ---- わからないリスト：問題画面の「わからない」で入り、あとで正解すると外れる
+const UNK = "わからない";
+const UNKK = [["gram","文法","📘","問"],["word","単語","🔤","語"],["idiom","熟語","💬","個"]];
+const unkList = k => { const u = rec.unk || {}; return k==="gram" ? qs.filter(q => u[q.id]) : (k==="word" ? WORDS : IDIOMS).filter(it => u[it.id]); };
+const unkN = () => UNKK.reduce((a, [k]) => a + unkList(k).length, 0);
+function unkSet(id, on){ rec.unk ||= {}; if (on) rec.unk[id] = Date.now(); else delete rec.unk[id]; }
+function startUnk(k){
+  const l = shuffle(unkList(k)).slice(0, 10); if (!l.length) return;
+  if (k==="gram"){ st = {u: l[0].unit || "文型", back:"unk"}; return start(l, "わからないリスト・文法", null); }
+  st = {kind:k, si:l[0].si, back:"unk"}; startLex(l, `わからないリスト・${LEX[k].name}`, null);
+}
+function unkView(){
+  st = {view:"unk"};
+  const row = (id, en, ja) => `<li><div><p class="en">${esc(en)}</p><small>${esc(ja)}</small></div><button class="ukx" data-unkdel="${esc(id)}" aria-label="リストから外す">✕</button></li>`;
+  const sec = ([k, name, ic, u]) => { const l = unkList(k); if (!l.length) return "";
+    return `<div class="uks"><h3>${ic} ${name}<b>${l.length}<small>${u}</small></b></h3><button class="btn main" data-unkgo="${k}">練習する${l.length>10?"（10問ずつ）":""}</button><ul>${l.map(it => k==="gram" ? row(it.id, sentence(it), it.ja) : row(it.id, it.w, it.ja)).join("")}</ul></div>`; };
+  const body = UNKK.map(sec).join("");
+  render("わからないリスト", "正解するとリストから外れるよ", body || `<p class="empty">リストは空っぽだよ。<br>問題画面の「🤔 わからない」をおすと、ここにたまるよ。</p>`, "", {tab:"today"});
+}
 // ---- はじめての案内（3ステップ）
 const needOb = () => !rec.ob && !Object.keys(rec.days || {}).length;
 function obStep(s){
@@ -774,7 +803,7 @@ function today(){
      <div style="flex:1"><p class="gl">きょうの目標</p><p class="gm">${left?`あと <span style="color:var(--red)">${left}問</span> で<br>ガチャ券ゲット！`:"目標たっせい！<br>すごいね♪"}</p><span class="pill">🎫 ガチャ券 ${g.tk + g.rt}枚</span></div></div>
    <button class="hcont" data-cont="1"><small>つづきから・${esc(cont.s)}</small><div class="r"><b>${esc(cont.n)}<em>${cont.m}%</em></b><span class="go">はじめる ▶</span></div><div class="bar" style="background:rgba(255,255,255,.3)"><i style="width:${cont.m}%;background:#fff"></i></div></button>
    <div class="rvw"><h3>今日の復習<small>まちがえた問題＋忘れたころの問題</small></h3>
-   ${dg+dw+di ? rvRow("gram",dg,"問","📘")+rvRow("word",dw,"語","🔤")+rvRow("idiom",di,"個","💬") : `<p>復習はぜんぶ終わってるよ🎉<br>新しいセットに進もう！</p>`}</div>
+   ${dg+dw+di ? rvRow("gram",dg,"問","📘")+rvRow("word",dw,"語","🔤")+rvRow("idiom",di,"個","💬") : `<p>復習はぜんぶ終わってるよ🎉<br>新しいセットに進もう！</p>`}${unkN() ? `<button data-unk="1" class="unkrow"><span style="font-size:20px">🤔</span>わからないリスト<b>${unkN()}<small style="font-size:12px;color:var(--sub)">問</small></b></button>` : ""}</div>
    <h3 class="hsec">学習メニュー</h3>
    <div class="hmenu">${tile("gram","文法",gp,`復習${rv}`)}${tile("word","単語",pc(lexDone(WORDS),WORDS.length),`${lexDone(WORDS)}語`)}${tile("idiom","熟語",pc(lexDone(IDIOMS),IDIOMS.length),`${lexDone(IDIOMS)}個`)}</div>
    ${MK.length?`<button class="zban" data-nav="zukan">${MK[0].img?`<img src="${esc(MK[0].img)}" alt="">`:""}<p><b>妖精図鑑　${have} / ${MK.length}</b><br>正解10問でガチャ券1枚。あつめてみよう！</p><span style="font-size:22px">›</span></button>`:""}`,
@@ -916,7 +945,7 @@ function showSettings(){
   <div class="opt"><h4>セーブ</h4><p class="empty" style="padding:0 0 8px">いまは <b style="color:var(--red)">スロット${cur}</b> に自動でセーブしています。</p><button class="btn sm" id="toTitle" style="width:100%">タイトルへもどる（スロットを切りかえ）</button></div>
   <div class="opt"><h4>学習記録</h4><button class="btn sm danger" id="resetAll" style="width:100%">学習記録をすべて消す</button>
   <p class="empty" style="padding:6px 0 0">記録はこの端末のブラウザにだけ保存されています。</p></div>
-  <div class="opt"><h4>アプリのバージョン</h4><p class="empty" style="padding:0">ver 1.1.0（2026/12/17 更新）</p></div>`;
+  <div class="opt"><h4>アプリのバージョン</h4><p class="empty" style="padding:0">ver 1.2.0（2026/12/19 更新）</p></div>`;
   $("#sheet").hidden = false; $("#sheetBody").scrollTop = 0;
 }
 
@@ -974,23 +1003,23 @@ function lexQuiz(keep){
     : `<p class="q">空所に入る最も適切なものを選びなさい。</p><p class="sent en">${wbtn(it.ex.en)}</p>`;
   render(st.label, L ? "音声を聞いて答える" : c.type==="r" ? "答えをえらぶ" : "単語をタップすると発音", `${statusRow({level:LEX[st.kind].name})}<div class="qcard">${prompt}${L?"":`<p class="gloss" id="gloss">　</p>`}</div>${peek(L?"耳をすませて♪":c.type==="r"?"どの英語かな？":"タップで発音が<br>聞けるよ♪")}`,
   `<div class="grid ${c.type==="m"?"ja4":"en4"}">${choices.map((x,k) => `<button data-k="${k}" class="${c.type==="m"?"":"en"}">${esc(x)}</button>`).join("")}</div>
-   <div class="row" style="margin-top:8px"><button class="btn sm" id="quit">中断</button><button class="btn sm" id="say">${L?"もう一度聞く":c.type==="r"?"答えを聞く":"発音を聞く"}</button></div>`, {quiz:1});
+   <div class="row" style="margin-top:8px"><button class="btn sm" id="quit">中断</button><button class="btn sm unkb" id="unk">🤔 わからない</button><button class="btn sm" id="say">${L?"もう一度聞く":c.type==="r"?"答えを聞く":"発音を聞く"}</button></div>`, {quiz:1});
   st.choices = choices;
   if (L) setTimeout(() => speak(lsnText()), 350); else if (c.type==="m" && SET().auto) speak(it.w);
   const t0 = st.t0 = Date.now(); timer = setInterval(() => { st.sec = Math.floor((Date.now()-t0)/1000); const e = $("#tm"); if (e) e.textContent = mmss(st.sec); }, 500);
 }
 function lexAnswer(k){
   if (st.chosen != null) return; clearInterval(timer);
-  const c = st.cur, it = c.it, pick = st.choices[k]; st.chosen = k;
-  const ok = pick===c.ans; st.res.push({id:it.id, ok, sec:st.sec, ms:Date.now()-st.t0, txt:it.w, ans:it.ja});
-  const r = rec.q[it.id] || {c:0,w:0}; ok ? r.c++ : r.w++; r.last = ok; r.t = st.sec; mark(r, ok); sfx(ok ? "ok" : "ng"); buzz(ok ? 25 : [60, 50, 60]); rec.q[it.id] = r; logDay(ok, st.sec); reward(ok); save();
+  const unk = k < 0, c = st.cur, it = c.it, pick = unk ? UNK : st.choices[k]; st.chosen = k;
+  const ok = pick===c.ans; if (unk) unkSet(it.id, 1); else if (ok) unkSet(it.id, 0); st.res.push({id:it.id, ok, sec:st.sec, ms:Date.now()-st.t0, txt:it.w, ans:it.ja});
+  const r = rec.q[it.id] || {c:0,w:0}; ok ? r.c++ : r.w++; r.last = ok; r.t = st.sec; mark(r, ok); sfx(ok ? "ok" : unk ? "tap" : "ng"); buzz(ok ? 25 : unk ? 15 : [60, 50, 60]); rec.q[it.id] = r; logDay(ok, st.sec); reward(ok); save();
   const ex = it.ex ? `<div class="box xs"><h4>例文</h4><p class="en" style="font-size:16px;font-weight:700">${wbtn(it.ex.en.replace("( )", it.ex.ans))}</p><p style="font-size:14px;color:var(--sub)">${esc(it.ex.ja)}</p></div>` : "";
   const cls = x => x===c.ans ? "ok" : x===pick ? "ng" : "";
   const optInfo = c.opts ? `<div class="optg">${c.opts.map(o => `<div class="${cls(o[c.key])}"><button class="w en" data-w="${esc(o.w)}">${esc(o.w)}</button><span>${esc(o.ja)}</span></div>`).join("")}</div>`
     : `<div class="optg">${c.ch.map(x => `<div class="${cls(x)}"><button class="w en" data-w="${esc(x)}">${esc(x)}</button></div>`).join("")}</div>`;
   $("#app").classList.add("ans");
-  $("#main").innerHTML = `<div class="mark">${markSVG(ok)}</div>${statusRow({level:LEX[st.kind].name})}
-  ${verdictHTML(ok, c.ans, pick)}
+  $("#main").innerHTML = `<div class="mark">${markSVG(ok, unk)}</div>${statusRow({level:LEX[st.kind].name})}
+  ${verdictHTML(ok, c.ans, pick, unk)}
   <div class="head xs"><button class="w en" data-w="${esc(it.w)}">${esc(it.w)}</button><span class="badge">${esc(POSJ[it.pos]||it.cat||"")}</span><p>${esc(it.ja)}</p>${it.note?`<small>${esc(it.note)}</small>`:""}</div>
   ${ex}${optInfo}<p class="gloss" id="gloss"></p>`;
   $("#main").scrollTop = 0;
@@ -1037,19 +1066,20 @@ function quiz(keep){
   render(st.label, L ? "音声を聞いて答える" : "単語をタップすると発音と意味", `${statusRow(q)}
   <div class="qcard">${card}</div>${peek(L?"耳をすませて♪":"わからない単語は<br>タップしてね♪")}`,
   `<div class="grid${q.stem?" en4 gram":""}">${st.shown.map(c => `<button data-c="${esc(c)}" class="${q.stem?"en":""}">${esc(c)}</button>`).join("")}</div>
-   <div class="row" style="margin-top:8px"><button class="btn sm" id="quit">中断</button><button class="btn sm" id="say">${L?"もう一度聞く":"全文を聞く"}</button></div>`, {quiz:1});
+   <div class="row" style="margin-top:8px"><button class="btn sm" id="quit">中断</button><button class="btn sm unkb" id="unk">🤔 わからない</button><button class="btn sm" id="say">${L?"もう一度聞く":"全文を聞く"}</button></div>`, {quiz:1});
   if (L) setTimeout(() => speak(lsnText()), 350);
   const t0 = st.t0 = Date.now(); timer = setInterval(() => { st.sec = Math.floor((Date.now()-t0)/1000); const e = $("#tm"); if (e) e.textContent = mmss(st.sec); }, 500);
 }
-function markSVG(ok){
+function markSVG(ok, unk){
+  if (unk) return `<svg viewBox="0 0 100 100"><text x="50" y="80" text-anchor="middle" font-size="86" font-weight="900" fill="#E0A21A">?</text></svg>`;
   return ok ? `<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="38" fill="none" stroke="var(--ok)" stroke-width="12"/></svg>`
             : `<svg viewBox="0 0 100 100"><path d="M22 22 78 78M78 22 22 78" stroke="var(--ng)" stroke-width="12" stroke-linecap="round"/></svg>`;
 }
 function answer(c){
   if (st.chosen) return; clearInterval(timer);
   const q = qs.find(x => x.id===st.list[st.i]); st.chosen = c;
-  const ok = c===q.answer; st.res.push({id:q.id, ok, sec:st.sec, ms:Date.now()-st.t0, txt:sentence(q), ans:q.answer});
-  const r = rec.q[q.id] || {c:0,w:0}; ok ? r.c++ : r.w++; r.last = ok; r.t = st.sec; mark(r, ok); sfx(ok ? "ok" : "ng"); buzz(ok ? 25 : [60, 50, 60]); rec.q[q.id] = r; logDay(ok, st.sec); reward(ok); save();
+  const ok = c===q.answer, unk = c===UNK; if (unk) unkSet(q.id, 1); else if (ok) unkSet(q.id, 0); st.res.push({id:q.id, ok, sec:st.sec, ms:Date.now()-st.t0, txt:sentence(q), ans:q.answer});
+  const r = rec.q[q.id] || {c:0,w:0}; ok ? r.c++ : r.w++; r.last = ok; r.t = st.sec; mark(r, ok); sfx(ok ? "ok" : unk ? "tap" : "ng"); buzz(ok ? 25 : unk ? 15 : [60, 50, 60]); rec.q[q.id] = r; logDay(ok, st.sec); reward(ok); save();
   const card = cards[q.card];
   const vs = [...new Set((sentence(q).match(/[A-Za-z']+/g) || []).map(w => w.toLowerCase()))].filter(w => !SKIP.has(w) && meaning(w));
   const others = st.shown.filter(x => x!==q.answer && x!==c);
@@ -1057,16 +1087,16 @@ function answer(c){
   st.exv = `<h3>単語の意味</h3><p class="empty" style="padding:0 0 6px">単語をタップすると発音します</p><dl class="vocab" style="font-size:16px">${vs.map(w => `<dt><button class="w" data-w="${esc(w)}">${esc(w)}</button></dt><dd>${esc(meaning(w))}</dd>`).join("") || "<dd>（基本の単語だけの文です）</dd>"}</dl>`;
   st.exo = `<h3>ほかの選択肢が違う理由</h3><ul style="font-size:16px">${others.map(o => `<li><b>${esc(o)}</b>：${esc(q.wrong[o])}</li>`).join("")}</ul>`;
   $("#app").classList.add("ans");
-  $("#main").innerHTML = `<div class="mark">${markSVG(ok)}</div>${statusRow(q)}
-  ${verdictHTML(ok, q.answer, c)}
+  $("#main").innerHTML = `<div class="mark">${markSVG(ok, unk)}</div>${statusRow(q)}
+  ${verdictHTML(ok, q.answer, c, unk)}
   <div class="xcard">${q.stem ? `<p class="sent en xs">${blankHTML(q.stem, q.answer)}</p>` : parse(q.parts)}<p class="ja">${esc(q.ja)}</p><p class="gloss" id="gloss"></p></div>
   <div class="box ok xs"><h4>なぜ「${esc(q.answer)}」？</h4><p>${esc(q.why)}</p></div>
-  ${ok?"":`<div class="box ng xs"><h4>「${esc(c)}」ではない理由</h4><p>${esc(q.wrong[c])}</p></div>`}
+  ${ok||unk?"":`<div class="box ng xs"><h4>「${esc(c)}」ではない理由</h4><p>${esc(q.wrong[c])}</p></div>`}
   <div class="xchips"><button data-ex="v"><span>📖</span>単語の意味</button><button data-ex="o"><span>🔍</span>ほかの選択肢</button><button data-card="${card.id}"><span>📘</span>ルール</button></div>`;
   $("#main").scrollTop = 0;
   $("#foot").innerHTML = `<div class="row"><button class="btn sm xsay" id="say" aria-label="全文を聞く">🔊<small>聞く</small></button><button class="btn main" id="next">${st.i+1<st.list.length?"次の問題へ →":"結果を見る"}</button></div>`;
 }
-const verdictHTML = (ok, ans, pick) => `<div class="verdict${ok?"":" bad"}" role="status">${bimg()}<div class="vt"><span class="${ok?"o":"x"}">${ok?"せいかい！":"ざんねん…"}</span><small class="vs">${line(ok?"ok":"ng")}</small></div><div class="va"><small>答え</small><b>${esc(ans)}</b>${ok?"":`<small class="yp">あなた：${esc(pick)}</small>`}</div></div>`;
+const verdictHTML = (ok, ans, pick, unk) => `<div class="verdict${ok?"":unk?" bad unk":" bad"}" role="status">${bimg()}<div class="vt"><span class="${ok?"o":unk?"u":"x"}">${ok?"せいかい！":unk?"あとで復習！":"ざんねん…"}</span><small class="vs">${unk?"わからないリストに入れたよ":line(ok?"ok":"ng")}</small></div><div class="va"><small>答え</small><b>${esc(ans)}</b>${ok?"":`<small class="yp">あなた：${esc(pick)}</small>`}</div></div>`;
 function result(){
   // タイムは各問の解答時間（ミリ秒）の合計。1問ごとに秒を切り捨てて足すと、王冠の秒数とずれるため
   const n = st.res.filter(r=>r.ok).length, tms = st.res.reduce((a,r) => a + (r.ms ?? r.sec*1000), 0), tsec = Math.round(tms/1000);
@@ -1092,8 +1122,8 @@ function result(){
    ${tk?`<div class="tick"><span style="font-size:28px">🎫</span><p><b>ガチャ券 ${tk}枚</b><br>妖精をお迎えしよう</p><button id="gachaGo">引く</button></div>`:`<div style="height:14px"></div>`}
    <h3 class="hsec" style="margin-top:4px">${st.miss.length?`まちがえた問題（${st.miss.length}）`:"解いた問題"}</h3>
   <ul class="res">${st.res.filter(r => !st.miss.length || !r.ok).map(r => `<li><b class="${r.ok?"o":"x"}">${r.ok?"○":"×"}</b><span><span class="en">${esc(r.txt)}</span><br><small style="color:var(--sub)">${st.lex?"":"答え "}${esc(r.ans)} ／ ${mmss(r.sec)}</small></span></li>`).join("")}</ul>`,
-  `<div class="row">${st.miss.length?`<button class="btn main" id="retry">まちがえた ${st.miss.length}問 をもう一度</button>`:`<button class="btn main" id="toUnit">${st.lex?"ステージにもどる":"単元にもどる"}</button>`}</div>
-   <div class="row" style="margin-top:10px">${st.miss.length?`<button class="btn sm" id="toUnit">${st.lex?"ステージへ":"単元へ"}</button>`:""}<button class="btn sm" data-nav="today">ホームへ</button></div>`);
+  `<div class="row">${st.miss.length?`<button class="btn main" id="retry">まちがえた ${st.miss.length}問 をもう一度</button>`:`<button class="btn main" id="toUnit">${st.back==="unk"?"わからないリストへ":st.lex?"ステージにもどる":"単元にもどる"}</button>`}</div>
+   <div class="row" style="margin-top:10px">${st.miss.length?`<button class="btn sm" id="toUnit">${st.back==="unk"?"リストへ":st.lex?"ステージへ":"単元へ"}</button>`:""}<button class="btn sm" data-nav="today">ホームへ</button></div>`);
 }
 function showCard(id){
   const c = cards[id]; if (!c) return;
@@ -1149,6 +1179,10 @@ document.addEventListener("click", e => {
   if (t.dataset.ltab) return stage(st.kind, st.si, t.dataset.ltab);
   if (t.dataset.g){ const k = +t.dataset.g, L = LEX[st.kind];
     return startLex(chunk(L.st[st.si],10)[k], `${sname(st.kind, st.si)} ${k+1}　${TYPES.find(x=>x[0]===lexType)[1]}`, `${st.kind}|${st.si}|${k}|${lexType}`); }
+  if (t.id==="unk"){ if (st.view==="quiz") return st.lex ? lexAnswer(-1) : answer(UNK); return; }
+  if (t.dataset.unkgo) return startUnk(t.dataset.unkgo);
+  if (t.dataset.unkdel){ unkSet(t.dataset.unkdel, 0); save(); sfx("tap"); return unkView(); }
+  if (t.dataset.unk) return unkView();
   if (t.dataset.k) return lexAnswer(+t.dataset.k);
   if (t.dataset.c) return answer(t.dataset.c);
   if (t.id==="lsn"){ rec.set = Object.assign({}, rec.set, {lsn: LSN() ? 0 : 1}); save(); sfx("tap");
@@ -1158,7 +1192,7 @@ document.addEventListener("click", e => {
   if (t.id==="say"){ if (st.lex){ const it = st.items[st.i]; return speak(st.chosen!=null && it.ex ? it.ex.en.replace("( )", it.ex.ans) : it.w); }
     const q = qs.find(x => x.id===st.list[st.i]); return speak(sentence(q)); }
   if (t.id==="next"){ st.i++; return st.i<(st.lex?st.items.length:st.list.length) ? (st.lex?lexQuiz():quiz()) : result(); }
-  if (t.id==="quit"||t.id==="toUnit") return st.back ? today() : st.lex ? stage(st.kind, st.si) : unit(st.u);
+  if (t.id==="quit"||t.id==="toUnit") return st.back==="unk" ? unkView() : st.back ? today() : st.lex ? stage(st.kind, st.si) : unit(st.u);
   if (t.id==="rev"){ const w = unitQs(st.u).filter(q=>rec.q[q.id]&&!rec.q[q.id].last); return start(w, `${st.u} 復習`, null); }
   if (t.id==="lrev"){ const w = LEX[st.kind].st[st.si].filter(it=>rec.q[it.id]&&!rec.q[it.id].last); return startLex(w, `${sname(st.kind, st.si)} 復習`, null); }
   if (t.id==="retry"){ if (st.lex){ const all = st.items; return startLex(st.miss.map(id=>all.find(x=>x.id===id)), `${LEX[st.kind].name} やり直し`, null); }
