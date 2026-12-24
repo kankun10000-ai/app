@@ -1,5 +1,5 @@
 """data/*_cards.json と data/*_questions.json を template.html に埋め込み dist/index.html を作る。"""
-import json, glob, os
+import json, glob, os, datetime
 D = os.path.dirname(os.path.abspath(__file__))
 cards, questions = [], []
 for f in sorted(glob.glob(os.path.join(D, 'data', '*_cards.json'))):
@@ -47,7 +47,12 @@ for m in mokeke:
     else:
         m.pop('img', None)
 print(len(mokeke), 'mokeke', sum(1 for m in mokeke if m.get('img')), 'with images')
-data = json.dumps({'cards': cards, 'questions': questions, 'vocab': vocab, 'words': words, 'idioms': idioms, 'stages': stages, 'mokeke': mokeke}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+# メールボックス：data/mails.json（id は配布ごとに新しくする。from〜to の間だけ受けとれる）
+mails = opt('mails.json')
+assert len({m['id'] for m in mails}) == len(mails), 'mail id が重複'
+for m in mails:
+    assert datetime.date.fromisoformat(m['from']) <= datetime.date.fromisoformat(m['to']), m['id']
+data = json.dumps({'cards': cards, 'questions': questions, 'vocab': vocab, 'words': words, 'idioms': idioms, 'stages': stages, 'mokeke': mokeke, 'mails': mails}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 # バージョン：VERSION ファイルの番号（更新のたびに上げる）とビルドした日付をタイトル画面・設定に出す
 import datetime
 ver = open(os.path.join(D, 'VERSION'), encoding='utf-8').read().strip()

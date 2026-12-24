@@ -685,6 +685,38 @@ body:not(.tab) #main .hmenu b{font-size:14px;line-height:1.4}body:not(.tab) #mai
 #myed .hint{margin:0 0 8px;font-size:13px;line-height:1.6;color:var(--sub)}
 #myed .bl{border:0;border-radius:12px;background:var(--pink);color:var(--ink);font:700 13px "Zen Maru Gothic",sans-serif;min-height:36px;padding:0 12px;margin:0 0 8px}
 #myed .pnerr{margin:4px 0 0}
+
+/* ---- 背の低いスマホ：級ごとのカードが1画面に入るまで、段階的に小さくする（ver 1.5.0・pgFit が付ける） */
+.fit1 #mainPin .legendf{display:none}
+.fit1 .ulist{gap:8px}.fit1 .lvh{margin-top:4px}
+.fit1 .ucard{min-height:0;padding:8px 12px 8px 16px;border-radius:20px}
+.fit2 .ucard{padding:6px 12px 6px 16px}
+.fit2 .unum{width:42px;height:42px;border-radius:14px}.fit2 .uarr{width:30px;height:30px;font-size:20px}
+.fit2 .ubody{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:baseline;column-gap:8px}
+.fit2 .ubody>b{font-size:16px}.fit2 .ubody>small{margin:0;font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fit2 .ucard.rec .ubody>small{padding-right:62px}
+.fit2 .gz{grid-column:1/-1}.fit2 .gzt{white-space:nowrap}.fit2 .gzt small{display:inline;margin-left:3px}
+.fit2 .uhead .ubody{display:block}
+.fit3 .lsum{padding:5px 14px 7px;margin-bottom:6px}.fit3 .lsum img,.fit3 .lsum>div>small{display:none}
+.fit3 .lsum .lsp b{font-size:18px}.fit3 .lsum .lsbar{height:7px;margin:1px 0 0}
+.fit3 #mainPin{padding-top:4px!important}.fit3 #main{padding-top:4px;padding-bottom:8px}
+.fit3 .lvh span{padding:2px 12px;font-size:13px}
+.fit4 .ulist{gap:6px}.fit4 .ucard{padding:3px 10px 3px 14px;border-radius:16px}
+.fit4 .unum{width:34px;height:34px;border-radius:11px}.fit4 .unum.sm{font-size:12px}.fit4 .uarr{width:26px;height:26px;font-size:17px}
+.fit4 .ubody>b{font-size:15px}.fit4 .gzi{font-size:15px}.fit4 .gzb{height:9px}.fit4 .gzt b{font-size:14px}
+.fit4 footer{padding-top:4px;padding-bottom:6px}.fit4 .mtabs{padding:4px;border-radius:18px}.fit4 .mtabs button{min-height:42px}
+.fit4 .tabbar button{min-height:52px}.fit4 .tabbar{padding-top:2px}
+/* ---- メールボックス（ver 1.5.0） */
+.hb{position:relative}
+.hb .mbn{position:absolute;right:-5px;top:-5px;min-width:22px;height:22px;box-sizing:border-box;padding:0 5px;border-radius:11px;background:var(--red);color:#fff;font:800 13px/22px Figtree,sans-serif;font-style:normal;text-align:center}
+.mailc{background:var(--panel);border-radius:22px;padding:16px;box-shadow:0 4px 0 var(--sh);margin-bottom:14px}
+.mailc.new{outline:3px solid var(--red);outline-offset:-3px}
+.mailc h3{margin:0;font-size:19px;display:flex;align-items:center;gap:8px}.mailc h3 span{font-size:28px}
+.mailc time{display:block;margin:2px 0 8px;font-size:12px;font-weight:700;color:var(--sub)}
+.mailc p{margin:0;font-size:15px;line-height:1.7}
+.mailc .gift{display:flex;align-items:center;justify-content:center;gap:8px;margin:12px 0;padding:10px;border-radius:16px;background:var(--pink);font-weight:900;font-size:18px}
+.mailc .gift span{font-size:26px}
+.mailc .btn{width:100%}
 </style>
 </head>
 <body>
@@ -765,8 +797,23 @@ function speak(text){
     speechSynthesis.cancel(); speechSynthesis.speak(u); } catch(e) {}
 }
 const ICON = {
+  mail:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7.5 8 6 8-6"/></svg>`,
   home:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5.5 9.5V20h13V9.5"/></svg>`,
   gear:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg>`};
+// 単語・熟語の一覧：いちばん長い級が1ページに入るまで、段階的に小さくする（それでも無理なら縮小）
+const FITS = ["fit1","fit2","fit3","fit4"];
+function pgFit(box){
+  const ul = box.querySelector(".ulist"); if (!ul || !ul.querySelector(".lvh")) return;
+  const app = $("#app").classList, src = [...box.childNodes], p = document.createElement("div");
+  p.className = "pg"; p.append(...src); box.append(p); ul.style.zoom = "";
+  const hs = [...ul.querySelectorAll(".lvh")];
+  const need = () => { const end = ul.getBoundingClientRect().bottom, m = parseFloat(getComputedStyle(hs[0]).marginTop) || 0;
+    return Math.max(...hs.map((h, i) => (hs[i+1] ? hs[i+1].getBoundingClientRect().top : end) - h.getBoundingClientRect().top)) + m + 2; };
+  const have = () => p.getBoundingClientRect().height;
+  for (const f of FITS){ if (need() <= have()) break; app.add(f); }
+  if (need() > have()) ul.style.zoom = Math.max(.5, have() / need() * .98);
+  box.append(...src); p.remove();
+}
 // ---- 縦スクロールをやめて、横にめくるページ送りにする（入りきらない画面だけ）
 const PG = {busy:0, keep:new Map(), wt:0};
 const PG_KEEP = ".flip,.row,.kpi,.status,.seg,.bar,.mark,.verdict,.grid,.machine,svg,canvas,table,button,label,input,select,textarea,p,h1,h2,h3,h4,h5,[data-keep]";
@@ -817,7 +864,7 @@ function paginate(box){
     const sh = box.closest(".sheet>div"); if (sh) sh.classList.remove("tall");
     let vw = ""; try { vw = st && st.view || ""; } catch(e){}
     const app = $("#app").classList, qz = box.id === "main" && ((app.contains("quiz") && !app.contains("ans")) || vw === "rec");
-    if (box.id === "main"){ app.remove("tight"); box.style.zoom = ""; }
+    if (box.id === "main"){ app.remove("tight", ...FITS); box.style.zoom = ""; }
     if (qz){ if (box.scrollHeight > box.clientHeight + 2) app.add("tight");
       if (box.scrollHeight > box.clientHeight + 2){ const z = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--z")) || 1;
         box.style.zoom = Math.max(0.7, z * box.clientHeight / box.scrollHeight * 0.97); }
@@ -826,7 +873,7 @@ function paginate(box){
     pgPin(box); if (box.id === "main" && box.scrollHeight <= box.clientHeight + 2) return;
     dots.hidden = false; if (sh) sh.classList.add("tall");
     const cs = getComputedStyle(box); box.style.setProperty("--pgl", cs.paddingLeft); box.style.setProperty("--pgr", cs.paddingRight);
-    box.classList.add("paged");
+    box.classList.add("paged"); if (box.id === "main") pgFit(box);
     const src = [...box.childNodes], made = [];
     let page, stack = [], used = 0;
     const newPage = () => { page = document.createElement("div"); page.className = "pg"; box.append(page); used = 0;
@@ -1136,7 +1183,30 @@ function today(){
    <h3 class="hsec">学習メニュー</h3>
    <div class="hmenu">${tile("gram","文法",gp,`復習${rv}`)}${tile("word","単語",pc(lexDone(WORDS),WORDS.length),`${lexDone(WORDS)}語`)}${tile("idiom","熟語",pc(lexDone(IDIOMS),IDIOMS.length),`${lexDone(IDIOMS)}個`)}</div>
    ${MK.length?`<button class="zban" data-nav="zukan">${MK[0].img?`<img src="${esc(MK[0].img)}" alt="">`:""}<p><b>妖精図鑑　${have} / ${MK.length}</b><br>正解10問でガチャ券1枚。あつめてみよう！</p><span style="font-size:22px">›</span></button>`:""}`,
-  "", {right:["settings","gear","設定"], tab:"today"});
+  "", {left:["mail","mail","メール"], right:["settings","gear","設定"], tab:"today"});
+  const mn = mailNew().length; if (mn){ const b = $("#hL"); b.insertAdjacentHTML("beforeend", `<em class="mbn">${mn}</em>`); b.setAttribute("aria-label", `メール（新しいメール ${mn}通）`); }
+  if (mn && mailTold !== cur && !needOb() && $("#cover").hidden){ mailTold = cur; toast(`📮 メールが ${mn}通 とどいているよ`); }
+}
+// ---- メールボックス：data/mails.json のお知らせとプレゼント。受けとりはセーブごとに1回だけ
+const MAILS = DATA.mails || []; let mailTold = 0;
+const mailGot = m => (rec.mail || {})[m.id];
+const mailOpen = m => m.from <= dkey() && m.to >= dkey();
+const mailNew = () => MAILS.filter(m => mailOpen(m) && !mailGot(m));
+const mdj = d => { const [, m, x] = d.split("-").map(Number); return `${m}月${x}日`; };
+function mailView(){
+  st = {view:"mail"};
+  const l = MAILS.filter(m => mailOpen(m) || mailGot(m)).sort((a, b) => a.from < b.from ? 1 : -1), g = G();
+  const body = l.map(m => { const got = mailGot(m), n = m.gift?.tk || 0;
+    return `<div class="mailc${got ? "" : " new"}" data-keep><h3><span>${m.icon || "📮"}</span>${esc(m.title)}</h3><time>${mdj(m.from)}${n && !got ? `・${mdj(m.to)}まで受けとれます` : ""}</time><p>${esc(m.body).replace(/\{name\}/g, PNe()).replace(/\n/g, "<br>")}</p>
+     ${n ? `<div class="gift"><span>🎫</span>ガチャ券 ${n}枚</div>${got ? `<button class="btn" data-nav="gacha">受けとりました ✓　ガチャへ</button>` : `<button class="btn main" data-mail="${m.id}">🎁 受けとる</button>`}` : ""}</div>`; }).join("");
+  // プレゼントのないお知らせは、開いたら読んだことにする
+  const rd = l.filter(m => !m.gift && !mailGot(m)); if (rd.length){ rec.mail ||= {}; rd.forEach(m => rec.mail[m.id] = Date.now()); save(); }
+  render("メール", `いまのガチャ券 ${g.tk + g.rt}枚`, body || `<p class="empty">新しいメールはないよ。<br>お知らせやプレゼントがここにとどくよ♪</p>`, "", {right:["settings","gear","設定"], tab:"today"});
+}
+function mailTake(id){
+  const m = MAILS.find(x => x.id===id); if (!m || !m.gift || mailGot(m) || !mailOpen(m)) return mailView();
+  G().tk += m.gift.tk; (rec.mail ||= {})[m.id] = Date.now(); save();
+  sfx("get"); buzz([30, 40, 30]); mailView(); toast(`🎁 ガチャ券 ${m.gift.tk}枚 を受けとったよ！`);
 }
 
 // 学習度＝その単元（ステージ）の問題のうち、最後に解いたとき正解だった割合（0〜1）
@@ -1478,6 +1548,8 @@ document.addEventListener("click", e => {
   if (t.dataset.myq){ const [k, ty] = t.dataset.myq.split("|"); return startMy(k, ty); }
   if (t.dataset.act==="cover"){ showCover(); return; }
   if (t.dataset.act==="settings") return showSettings();
+  if (t.dataset.act==="mail") return mailView();
+  if (t.dataset.mail) return mailTake(t.dataset.mail);
   if (t.id==="toTitle"){ hideCard(); return showCover(); }
   if (t.id==="gachaGo") return gacha();
   if (t.dataset.zr){ zr = +t.dataset.zr; return zukan(); }
@@ -1495,7 +1567,7 @@ document.addEventListener("click", e => {
   if (t.id==="pull10") return pull10();
   if (t.dataset.mk){ const m = MK.find(x => x.id===t.dataset.mk); if (m && G().got[m.id]) showMk(m); return; }
   if (t.dataset.sv){ const [k,v] = t.dataset.sv.split("|"); rec.set = Object.assign(SET(), {[k]: k==="theme"?v:+v}); save(); applyTheme(); return showSettings(); }
-  if (t.id==="resetAll"){ if (t.dataset.armed){ const s = rec.set; const my = rec.my; rec = {q:{}, best:{}, days:{}, set:s}; if (my) rec.my = my; save(); hideCard(); return home(); }
+  if (t.id==="resetAll"){ if (t.dataset.armed){ const s = rec.set; const {my, mail} = rec; rec = {q:{}, best:{}, days:{}, set:s}; if (my) rec.my = my; if (mail) rec.mail = mail; save(); hideCard(); return home(); }
     t.dataset.armed = 1; t.textContent = "本当に消しますか？もう一度タップで削除"; return; }
   if (t.dataset.day){ calSel = t.dataset.day; return renderDash(); }
   if (t.id==="calPrev"||t.id==="calNext"){ calM.setMonth(calM.getMonth() + (t.id==="calNext"?1:-1)); calSel = null; return renderDash(); }
