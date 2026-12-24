@@ -659,14 +659,41 @@ body:not(.tab) #main .hmenu b{font-size:14px;line-height:1.4}body:not(.tab) #mai
 /* ---- 「つぎはここ！」：札はカードの上の辺に内側からぶら下げ、赤い枠もカードの内側に（ver 1.3.5） */
 .ucard.rec{box-shadow:0 4px 0 var(--redd);outline:3px solid var(--red);outline-offset:-3px}
 .ucard.rec::before{top:3px;bottom:3px;left:3px;width:7px;border-radius:21px 0 0 21px}
-.ucard .ribbon{top:0;right:22px;border-radius:0 0 12px 12px;padding:3px 12px 4px;font-size:11px;line-height:1.2;box-shadow:none;z-index:1;white-space:nowrap}</style>
+.ucard .ribbon{top:0;right:22px;border-radius:0 0 12px 12px;padding:3px 12px 4px;font-size:11px;line-height:1.2;box-shadow:none;z-index:1;white-space:nowrap}
+/* ---- じぶんの問題（ver 1.4.0） */
+.mtabs{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+.mtabs button{gap:3px;font-size:15px;padding:0;white-space:nowrap}.mtabs button span{font-size:15px}
+.mybar{display:grid;grid-template-columns:1.3fr 1fr;gap:10px;margin-bottom:14px}
+.mybar .btn{min-height:56px;font-size:16px;padding:0 8px}
+.mygo{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mygo .btn:only-child{grid-column:1/-1}
+.uks .mygo .btn{font-size:15px}
+.uks li p,.uks li small{overflow-wrap:anywhere}
+#myed{position:absolute;inset:0;z-index:13;background:var(--bg);display:flex;flex-direction:column;padding:max(12px,env(safe-area-inset-top,0px)) 16px max(12px,env(safe-area-inset-bottom,0px))}
+#myed[hidden]{display:none}
+#myed .mh{display:flex;align-items:center;justify-content:space-between;flex:none;margin-bottom:8px}
+#myed .mh h2{margin:0;font-size:20px}
+#myed .mb{flex:1;min-height:0;overflow-y:auto;width:100%;max-width:620px;margin:0 auto;padding:0 2px}
+#myed .mf{flex:none;width:100%;max-width:620px;margin:10px auto 0;display:flex;gap:10px}
+#myed .mf .btn{min-height:56px;flex:1}#myed .mf .danger{flex:0 0 34%;font-size:15px}
+#myed .seg button{min-height:44px;font-size:16px}
+#myed label{display:block;font-size:13px;font-weight:700;color:var(--sub);margin:0 0 8px}
+#myed label em{font-style:normal;color:var(--red);margin-left:4px}
+#myed input,#myed textarea,#myed select{display:block;box-sizing:border-box;width:100%;margin-top:3px;border:2px solid var(--line);border-radius:14px;background:var(--panel);color:var(--ink);font:700 16px "Zen Maru Gothic",sans-serif;padding:8px 12px;min-height:44px;outline:none;resize:none}
+#myed input:focus,#myed textarea:focus,#myed select:focus{border-color:var(--red)}
+#myed ::placeholder{color:var(--sub);opacity:.45;font-weight:500}
+#myed .two{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}
+#myed .hint{margin:0 0 8px;font-size:13px;line-height:1.6;color:var(--sub)}
+#myed .bl{border:0;border-radius:12px;background:var(--pink);color:var(--ink);font:700 13px "Zen Maru Gothic",sans-serif;min-height:36px;padding:0 12px;margin:0 0 8px}
+#myed .pnerr{margin:4px 0 0}
+</style>
 </head>
 <body>
 <div id="rot">スマホを縦向きにしてお使いください</div>
 <div class="app" id="app">
-<section id="cover" aria-label="表紙"><canvas id="cv" aria-hidden="true"></canvas><div class="t"><h1><span class="sub" id="cvName">あなたと妖精の</span>英語レッスン♪</h1><p id="today">文法・単語・熟語</p></div><div class="spacer"></div><button class="fairy" id="fairy" aria-label="妖精（タップするとあいさつ）"><span class="fsay" id="fsay" hidden></span><span class="fbody"><img class="mascot" id="mascot" alt="" hidden></span><i class="fshadow"></i></button><div class="spacer"></div><div class="tbtns"><button class="tb" id="newg">さいしょからはじめる</button><button class="tb main" id="contg">つづきからはじめる</button></div><p class="ver">ver 1.3.5</p>
+<section id="cover" aria-label="表紙"><canvas id="cv" aria-hidden="true"></canvas><div class="t"><h1><span class="sub" id="cvName">あなたと妖精の</span>英語レッスン♪</h1><p id="today">文法・単語・熟語</p></div><div class="spacer"></div><button class="fairy" id="fairy" aria-label="妖精（タップするとあいさつ）"><span class="fsay" id="fsay" hidden></span><span class="fbody"><img class="mascot" id="mascot" alt="" hidden></span><i class="fshadow"></i></button><div class="spacer"></div><div class="tbtns"><button class="tb" id="newg">さいしょからはじめる</button><button class="tb main" id="contg">つづきからはじめる</button></div><p class="ver">ver 1.4.0</p>
 <div class="slots" id="slots" hidden></div></section>
 <section id="ob" aria-label="はじめての案内" hidden></section>
+<section id="myed" role="dialog" aria-modal="true" aria-label="問題の追加" hidden></section>
 <header><button class="hb" id="hL" hidden></button><div class="ht"><h1 id="ttl">妖精の英語レッスン♪</h1><p id="subttl"></p></div><button class="hb" id="hR" hidden></button></header>
 <div id="mainPin" hidden></div><main id="main"></main>
 <footer id="foot"></footer>
@@ -729,7 +756,8 @@ const mmss = s => `${Math.floor(s/60)}:${String(s%60).padStart(2,"0")}`;
 // 単語の意味：基本語辞書 → 単語帳（語形変化をゆるく戻して探す）
 const LEXJ = {}; for (const x of [...(DATA.words||[]), ...(DATA.idioms||[])]) { const k = x.w.toLowerCase(); if (!LEXJ[k]) LEXJ[k] = x.ja; }
 const stems = w => [w, w.replace(/'s$/,""), w.replace(/ies$/,"y"), w.replace(/ied$/,"y"), w.replace(/es$/,""), w.replace(/s$/,""), w.replace(/ed$/,""), w.replace(/d$/,""), w.replace(/ing$/,""), w.replace(/ing$/,"e"), w.replace(/([a-z])\1(ed|ing)$/,"$1"), w.replace(/ly$/,"")];
-const meaning = w => { const l = w.toLowerCase().replace(/^'+|'+$/g, ""); for (const s of stems(l)) { if (V[s]) return V[s]; if (LEXJ[s]) return LEXJ[s]; } };
+const meaning = w => { const l = w.toLowerCase().replace(/^'+|'+$/g, ""); for (const s of stems(l)) { if (V[s]) return V[s]; if (LEXJ[s]) return LEXJ[s]; }
+  return (rec.my||[]).find(x => x.t!=="q" && x.w.toLowerCase()===l)?.ja; };
 
 function speak(text){
   try { const u = new SpeechSynthesisUtterance(text); u.lang = "en-US"; u.rate = SET().rate;
@@ -923,7 +951,7 @@ function line(k, x={}){ const h = new Date().getHours(), nm = navMk()?.name || "
 const GAP = [0, 1, 3, 7, 14, 30];
 const due = r => r && (!r.last || (r.d && Date.now() - r.d >= GAP[Math.min(r.b||0, 5)] * 864e5 - 36e5));
 function mark(r, ok){ r.d = Date.now(); r.b = ok ? Math.min((r.b||0) + 1, 5) : 0; }
-const dueList = k => k==="gram" ? qs.filter(q => due(rec.q[q.id])) : (k==="word" ? WORDS : IDIOMS).filter(it => due(rec.q[it.id]));
+const dueList = k => k==="gram" ? [...qs, ...myG()].filter(q => due(rec.q[q.id])) : [...(k==="word" ? WORDS : IDIOMS), ...myLex(k)].filter(it => due(rec.q[it.id]));
 function startReview(k){
   const l = shuffle(dueList(k)).slice(0, 10); if (!l.length) return;
   if (k==="gram"){ st = {u: l[0].unit || "文型", back:"today"}; return start(l, "今日の復習・文法", null); }
@@ -932,7 +960,7 @@ function startReview(k){
 // ---- わからないリスト：問題画面の「わからない」で入り、あとで正解すると外れる
 const UNK = "わからない";
 const UNKK = [["gram","文法","📘","問"],["word","単語","🔤","語"],["idiom","熟語","💬","個"]];
-const unkList = k => { const u = rec.unk || {}; return k==="gram" ? qs.filter(q => u[q.id]) : (k==="word" ? WORDS : IDIOMS).filter(it => u[it.id]); };
+const unkList = k => { const u = rec.unk || {}; return k==="gram" ? [...qs, ...myG()].filter(q => u[q.id]) : [...(k==="word" ? WORDS : IDIOMS), ...myLex(k)].filter(it => u[it.id]); };
 const unkN = () => UNKK.reduce((a, [k]) => a + unkList(k).length, 0);
 function unkSet(id, on){ rec.unk ||= {}; if (on) rec.unk[id] = Date.now(); else delete rec.unk[id]; }
 function startUnk(k){
@@ -947,6 +975,110 @@ function unkView(){
     return `<div class="uks"><h3>${ic} ${name}<b>${l.length}<small>${u}</small></b></h3><button class="btn main" data-unkgo="${k}">練習する${l.length>10?"（10問ずつ）":""}</button><ul>${l.map(it => k==="gram" ? row(it.id, sentence(it), it.ja) : row(it.id, it.w, it.ja)).join("")}</ul></div>`; };
   const body = UNKK.map(sec).join("");
   render("わからないリスト", "正解するとリストから外れるよ", body || `<p class="empty">リストは空っぽだよ。<br>問題画面の「🤔 わからない」をおすと、ここにたまるよ。</p>`, "", {tab:"today"});
+}
+// ---- じぶんの問題：単語・熟語・4択を自分で登録して解く（セーブごとに rec.my へ保存）
+const MYK = [["q","4択問題","✏️","問"],["w","単語","🔤","語"],["i","熟語","💬","個"]];
+const mtabs = () => `<div class="mtabs" role="tablist">${[["gram","文法","📘"],["word","単語","🔤"],["idiom","熟語","💬"],["my","じぶん","✏️"]].map(([k,t,i]) => `<button data-mode="${k}" role="tab" aria-pressed="${k===mode}"><span>${i}</span>${t}</button>`).join("")}</div>`;
+const myOf = t => (rec.my || []).filter(x => x.t===t);
+const myLex = kind => myOf(kind==="word" ? "w" : "i").map(x => ({id:x.id, w:x.w, ja:x.ja, pos:x.pos||"", my:1, ...(x.en ? {ex:{en:x.en, ans:"", ja:x.exja||""}} : {})}));
+const myG = () => myOf("q").map(x => ({id:x.id, my:1, unit:"じぶんの問題", level:"じぶん", stem:x.stem, choices:[x.ans, ...x.ng], answer:x.ans, ja:x.ja||"", why:x.why||"", wrong:{}}));
+const findQ = f => qs.find(f) || myG().find(f);
+function myView(){
+  mode = "my"; st = {view:"my"};
+  const sec = ([t, name, ic, u]) => { const l = myOf(t); if (!l.length) return "";
+    const ok = l.filter(x => rec.q[x.id]?.last).length, ten = l.length > 10 ? "（10問）" : "";
+    return `<div class="uks"><h3>${ic} ${name}<b>${l.length}<small>${u}・正解 ${ok}</small></b></h3><div class="mygo">${t==="q" ? `<button class="btn main" data-myq="q|m">練習する${ten}</button>` : `<button class="btn main" data-myq="${t}|m">意味をえらぶ</button><button class="btn main" data-myq="${t}|r">英語をえらぶ</button>`}</div>
+     <ul>${l.slice().reverse().map(x => `<li><div><p class="en">${esc(t==="q" ? x.stem : x.w)}</p><small>${esc(t==="q" ? "答え：" + x.ans : x.ja)}</small></div><button class="ukx" data-my="e:${x.id}" aria-label="直す">✎</button></li>`).join("")}</ul></div>`; };
+  const body = MYK.map(sec).join("");
+  render("じぶんの問題", "自分で作った問題で練習しよう",
+  `<div class="mybar"><button class="btn main" data-my="new">＋ 問題を追加</button><button class="btn" data-my="bulk">まとめて追加</button></div>${body || `<p class="empty">まだ問題がないよ。<br>テストに出る単語や、まちがえた問題を<br>「＋ 問題を追加」から入れてみよう♪</p>`}`,
+  mtabs(), {right:["settings","gear","設定"], tab:"learn"});
+}
+// まだ正解していないものを先に、10問まで出す
+function startMy(t, type){
+  const src = t==="q" ? myG() : myLex(t==="w" ? "word" : "idiom"), rest = x => rec.q[x.id]?.last ? 1 : 0;
+  const l = shuffle(src).sort((a, b) => rest(a) - rest(b)).slice(0, 10); if (!l.length) return;
+  if (t==="q"){ st = {u:"じぶんの問題", back:"my"}; return start(l, "じぶんの4択問題", null); }
+  const kind = t==="w" ? "word" : "idiom"; lexType = type; st = {kind, back:"my"};
+  startLex(l, `じぶんの${LEX[kind].name}　${TYPES.find(x => x[0]===type)[1]}`, null);
+}
+// ---- 入力画面
+let myE = null;   // {id:直している問題, t:種類, bulk:まとめて}
+const mySel = (id, list, v) => `<select id="${id}">${list.map(([k,n]) => `<option value="${k}"${k===v?" selected":""}>${n}</option>`).join("")}</select>`;
+const myFld = (id, label, v, max, ph, need) => `<label>${label}${need?"<em>必須</em>":""}<input id="${id}" maxlength="${max}" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(v||"")}" placeholder="${ph||""}"></label>`;
+function myForm(){
+  const E = myE, x = (E.id && (rec.my||[]).find(y => y.id===E.id)) || {}, t = E.t, w = t==="w";
+  const kinds = E.bulk ? [["w","単語"],["i","熟語"]] : [["q","4択問題"],["w","単語"],["i","熟語"]];
+  const seg = E.id ? "" : `<div class="seg">${kinds.map(([k,n]) => `<button data-my="t:${k}" aria-pressed="${k===t}">${n}</button>`).join("")}</div>`;
+  const body = E.bulk ? `<p class="hint">1行に1つずつ「英語, 意味」の形で入れてね。<br>Excelの表（英語の列と意味の列）をコピーして貼ることもできるよ。</p><label>${w?"単語":"熟語"}のリスト<textarea id="myB" rows="11" autocapitalize="off" spellcheck="false" placeholder="${w?"apple, りんご&#10;borrow, 借りる":"look after, 世話をする&#10;give up, あきらめる"}"></textarea></label>`
+    : t==="q" ? `<label>問題文<em>必須</em><textarea id="myS" rows="2" maxlength="300" autocapitalize="off" spellcheck="false" placeholder="She ( ) to school every day.">${esc(x.stem||"")}</textarea></label><button class="bl" data-my="blank">( ) 空所を入れる</button>
+      <div class="two">${myFld("myA","正解",x.ans,60,"goes",1)}${myFld("myN0","まちがい 1",x.ng?.[0],60,"go",1)}${myFld("myN1","まちがい 2",x.ng?.[1],60,"going")}${myFld("myN2","まちがい 3",x.ng?.[2],60,"gone")}</div>
+      ${myFld("myJ","和訳",x.ja,200,"彼女は毎日学校に行きます。")}<label>解説<textarea id="myY" rows="2" maxlength="400" placeholder="主語が She なので動詞に s が付く。">${esc(x.why||"")}</textarea></label>`
+    : `${myFld("myW",w?"英単語":"英熟語",x.w,80,w?"borrow":"look after",1)}${myFld("myJ","意味",x.ja,80,w?"借りる":"世話をする",1)}
+      ${w ? `<label>品詞（えらぶと、同じ品詞の選択肢が出るよ）${mySel("myP",[["","えらばない"],...Object.entries(POSJ)],x.pos||"")}</label>` : ""}
+      ${myFld("myX","例文",x.en,200,w?"Can I borrow your pen?":"I look after my dog.")}${myFld("myXJ","例文の和訳",x.exja,200,w?"ペンを借りてもいい？":"私は犬の世話をします。")}`;
+  const ed = $("#myed");
+  ed.innerHTML = `<div class="mh"><h2>${E.id ? "問題を直す" : E.bulk ? "まとめて追加" : "問題を追加"}</h2><button class="ukx" data-my="close" aria-label="閉じる">✕</button></div>
+   <div class="mb">${seg}${body}<p class="pnerr" id="myErr" role="alert" hidden></p></div>
+   <div class="mf">${E.id ? `<button class="btn danger" data-my="del">消す</button>` : ""}<button class="btn main" data-my="save">${E.id ? "保存する" : "追加する"}</button></div>`;
+  ed.hidden = false;
+}
+const myErr = (m, f) => { const e = $("#myErr"); e.textContent = m; e.hidden = false; e.scrollIntoView({block:"nearest"}); if (f) $(f).focus(); };
+const myVal = id => ($("#"+id)?.value || "").replace(/\s+/g, " ").trim();
+const myId = () => "my-" + Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+// 「英語, 意味」の1行を分ける（タブ・カンマ・＝・：、または英語と日本語の間の空白）
+function myLine(l){
+  const m = l.match(/^\s*([^\t,，、=＝:：]+?)\s*[\t,，、=＝:：]\s*(.+?)\s*$/) || l.match(/^\s*([\x21-\x7E][\x20-\x7E]*?)\s+([^\x00-\x7F].*?)\s*$/);
+  if (!m || !/[A-Za-z]/.test(m[1])) return null;
+  return {w:m[1].slice(0, 80), ja:m[2].replace(/\s+/g, " ").slice(0, 80)};
+}
+function mySave(){
+  const E = myE, has = (t, w) => (rec.my||[]).some(x => x.t===t && x.id!==E.id && x.w.toLowerCase()===w.toLowerCase());
+  if (E.bulk){
+    const lines = $("#myB").value.split(/\r?\n/).filter(l => l.trim()); if (!lines.length) return myErr("リストを入れてね", "#myB");
+    const bad = []; let n = 0, dup = 0; rec.my ||= [];
+    for (const l of lines){ const p = myLine(l); if (!p) bad.push(l); else if (has(E.t, p.w)) dup++; else { rec.my.push({id:myId(), t:E.t, ...p}); n++; } }
+    if (n) myStore();
+    if (!bad.length){ myClose(); return toast(`${n}個 追加したよ${dup ? `（同じもの ${dup}個はとばしました）` : ""}`); }
+    $("#myB").value = bad.join("\n");
+    return myErr(`${n}個 追加しました。${dup ? `同じもの ${dup}個はとばしました。` : ""}残りの ${bad.length}行は「英語, 意味」の形に直してね`);
+  }
+  let x;
+  if (E.t==="q"){
+    const stem = myVal("myS").replace(/[(（]\s*[)）]|[_＿]{2,}/g, "( )"), ans = myVal("myA"), ng = ["myN0","myN1","myN2"].map(myVal).filter(Boolean);
+    if (!stem) return myErr("問題文を入れてね", "#myS");
+    if (stem.split("( )").length > 2) return myErr("空所は1つだけにしてね", "#myS");
+    if (!ans) return myErr("正解を入れてね", "#myA");
+    if (!ng.length) return myErr("まちがいの選択肢を1つ以上入れてね", "#myN0");
+    if (new Set([ans, ...ng]).size !== ng.length + 1) return myErr("同じ選択肢が2つあるよ", "#myA");
+    if ([ans, ...ng].includes(UNK)) return myErr(`「${UNK}」は選択肢に使えないよ`, "#myA");
+    x = {t:"q", stem, ans, ng, ja:myVal("myJ"), why:myVal("myY")};
+  } else {
+    const w = myVal("myW"), ja = myVal("myJ");
+    if (!w) return myErr("英語を入れてね", "#myW");
+    if (!ja) return myErr("意味を入れてね", "#myJ");
+    if (has(E.t, w)) return myErr(`「${w}」はもう追加してあるよ`, "#myW");
+    x = {t:E.t, w, ja, pos:myVal("myP"), en:myVal("myX"), exja:myVal("myXJ")};
+  }
+  rec.my ||= [];
+  if (E.id){ const i = rec.my.findIndex(y => y.id===E.id); rec.my[i] = {id:E.id, ...x}; if (!myStore()) return; myClose(); return toast("保存したよ"); }
+  rec.my.push({id:myId(), ...x}); if (!myStore()) return;
+  sfx("ok"); myForm(); toast(`追加したよ（ぜんぶで ${rec.my.length}問）`);   // 続けて入力できるように、画面は開いたまま
+}
+// 保存できたかを確かめる（端末の空きがないとき、消えたまま気づかないのを防ぐ）
+function myStore(){ save(); const ok = (readSlot(cur)?.my || []).length === rec.my.length; if (!ok) myErr("保存できませんでした。端末の空き容量を確かめてね"); return ok; }
+function myClose(){ $("#myed").hidden = true; $("#myed").innerHTML = ""; myE = null; myView(); }
+function myAct(a, b){
+  if (a==="new"){ myE = {t:"q"}; return myForm(); }
+  if (a==="bulk"){ myE = {t:"w", bulk:1}; return myForm(); }
+  if (a==="close") return myClose();
+  if (a==="save") return mySave();
+  if (a==="blank"){ const s = $("#myS"), p = s.selectionStart ?? s.value.length; if (/[(（]\s*[)）]/.test(s.value)) return myErr("空所は1つだけにしてね", "#myS");
+    s.setRangeText("( )", p, s.selectionEnd ?? p, "end"); return s.focus(); }
+  if (a==="del"){ if (!b.dataset.armed){ b.dataset.armed = 1; b.textContent = "本当に消す？"; return; }
+    const id = myE.id; rec.my = rec.my.filter(x => x.id!==id); delete rec.q[id]; if (rec.unk) delete rec.unk[id]; save(); myClose(); return toast("消したよ"); }
+  if (a.startsWith("t:")){ const keep = myE.bulk ? $("#myB").value : ""; myE.t = a.slice(2); myForm(); if (keep) $("#myB").value = keep; return; }
+  if (a.startsWith("e:")){ const x = (rec.my||[]).find(y => y.id===a.slice(2)); if (x){ myE = {id:x.id, t:x.t}; myForm(); } }
 }
 // ---- はじめての案内（3ステップ）
 const needOb = () => !rec.ob && !Object.keys(rec.days || {}).length;
@@ -1029,8 +1161,9 @@ function setTile(b, attr, num, label, extra, crown){
    ${s<0 ? `<small class="new">未挑戦</small>` : `<span class="ss">${[1,2,3].map(i => `<i class="${i<=s?"on":""}">★</i>`).join("")}</span><small>最高 ${b}/10${extra?`・${extra}`:""}</small>`}</span></button>`; }
 function home(m){
   if (m) mode = m;
+  if (mode==="my") return myView();
   st = {view:"home"}; const L = LEX[mode];
-  const tabs = `<div class="mtabs" role="tablist">${[["gram","文法","📘"],["word","単語","🔤"],["idiom","熟語","💬"]].map(([k,t,i]) => `<button data-mode="${k}" role="tab" aria-pressed="${k===mode}"><span>${i}</span>${t}</button>`).join("")}</div>`;
+  const tabs = mtabs();
   let sum, list, recI;
   if (mode==="gram"){
     const all = acc(qs), ms = UNITS.map(u => Math.round(mastery(u)*100)), tot = qs.length ? Math.round(all.a/qs.length*100) : 0;
@@ -1141,8 +1274,8 @@ function showSettings(){
   <div class="opt"><h4>ホーム画面に置く</h4><p class="empty" style="padding:0">ブラウザのメニューから「ホーム画面に追加」を選ぶと、アプリのように全画面で開けます（iPhoneは共有ボタン→ホーム画面に追加）。</p></div>
   <div class="opt"><h4>セーブ</h4><p class="empty" style="padding:0 0 8px">いまは <b style="color:var(--red)">スロット${cur}</b> に自動でセーブしています。</p><button class="btn sm" id="toTitle" style="width:100%">タイトルへもどる（スロットを切りかえ）</button></div>
   <div class="opt"><h4>学習記録</h4><button class="btn sm danger" id="resetAll" style="width:100%">学習記録をすべて消す</button>
-  <p class="empty" style="padding:6px 0 0">記録はこの端末のブラウザにだけ保存されています。</p></div>
-  <div class="opt"><h4>アプリのバージョン</h4><p class="empty" style="padding:0">ver 1.3.5（2026/12/19 更新）</p></div>`;
+  <p class="empty" style="padding:6px 0 0">「じぶんの問題」は消えずに残ります。</p>  <p class="empty" style="padding:6px 0 0">記録はこの端末のブラウザにだけ保存されています。</p></div>
+  <div class="opt"><h4>アプリのバージョン</h4><p class="empty" style="padding:0">ver 1.4.0（2026/12/25 更新）</p></div>`;
   $("#sheet").hidden = false; $("#sheetBody").scrollTop = 0;
 }
 
@@ -1168,10 +1301,10 @@ function stage(kind, si, tab="drill"){
 }
 const shuffle = a => a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(p=>p[1]);
 function lexQ(kind, it, type){
-  if (type==="c" && !it.ex) type = "m";
+  if (type==="c" && !it.ex?.ch) type = "m";
   if (type==="c") return {it, type, ch: shuffle(it.ex.ch), ans: it.ex.ans};
   const all = kind==="word" ? WORDS : IDIOMS, stg = LEX[kind].st[it.si] || all;
-  const key = type==="m" ? "ja" : "w", same = x => x!==it && x[key]!==it[key] && (kind!=="word" || x.pos===it.pos);
+  const key = type==="m" ? "ja" : "w", same = x => x!==it && x[key]!==it[key] && (kind!=="word" || !it.pos || x.pos===it.pos);
   let pool = shuffle(stg.filter(same)); if (pool.length < 3) pool = pool.concat(shuffle(all.filter(x => same(x) && !pool.includes(x))));
   const ds = []; for (const x of pool){ if (!ds.some(d => d[key]===x[key])) ds.push(x); if (ds.length===3) break; }
   return {it, type, opts: shuffle([it, ...ds]), ch: null, ans: it[key], key};
@@ -1188,7 +1321,7 @@ const lsnSw = () => `<button class="lsn" id="lsn" role="switch" aria-checked="${
 const lsnBox = msg => `<div class="lsnbox"><button class="lsnplay" id="lplay" aria-label="もう一度聞く"><svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><b>${msg}</b><small>🔊 をタップするともう一度聞けます</small></div>`;
 const blankSay = s => s.replace("( )", ", ..., ");   // 空所は「間」をあけて読む
 const lsnText = () => { if (st.lex){ const c = st.cur; return c.type==="c" ? blankSay(c.it.ex.en) : c.it.w; }
-  const q = qs.find(x => x.id===st.list[st.i]); return q.stem ? blankSay(q.stem) : sentence(q); };
+  const q = findQ(x => x.id===st.list[st.i]); return q.stem ? blankSay(q.stem) : sentence(q); };
 function lexQuiz(keep){
   const it = st.items[st.i]; st.chosen = null; st.sec = 0;
   if (!keep) st.cur = lexQ(st.kind, it, st.type);
@@ -1257,9 +1390,9 @@ const peek = msg => { const r = st.res, n = r.length; let cb = 0; for (let k = n
   const m = cb >= 5 ? line("combo5", {n:cb}) : cb >= 3 ? line("combo3") : n >= 2 && !r[n-1].ok && !r[n-2].ok ? line("miss2") : n ? line("hint") : msg;
   return `<div class="peek"><span>${m}</span>${bimg()}</div>`; };
 function quiz(keep){
-  const q = qs.find(x => x.id===st.list[st.i]), L = LSN(); st.chosen = null; st.sec = 0; if (!keep) st.shown = pick(q);
-  const card = L ? (q.stem ? `<p class="q">英文を聞いて、空所に入るものを選びなさい。</p>${lsnBox("空所のところは間があきます")}` : `<p class="q">英文を聞いて、文型を答えなさい。</p>${lsnBox("よく聞いてね")}`)
-    : `${q.stem ? `<p class="q">空所に入る最も適切なものを選びなさい。</p><p class="sent en">${blankHTML(q.stem)}</p>` : `<p class="q">次の英文の文型を答えなさい。</p><p class="sent en">${wbtn(sentence(q))}</p>`}<p class="gloss" id="gloss">　</p>`;
+  const q = findQ(x => x.id===st.list[st.i]), L = LSN(); st.chosen = null; st.sec = 0; if (!keep) st.shown = pick(q);
+  const card = L ? (q.stem ? `<p class="q">${q.stem.includes("( )") ? "英文を聞いて、空所に入るものを選びなさい。" : "問題を聞いて、正しい答えを選びなさい。"}</p>${lsnBox(q.stem.includes("( )") ? "空所のところは間があきます" : "よく聞いてね")}` : `<p class="q">英文を聞いて、文型を答えなさい。</p>${lsnBox("よく聞いてね")}`)
+    : `${q.stem ? `<p class="q">${q.stem.includes("( )") ? "空所に入る最も適切なものを選びなさい。" : "正しい答えを選びなさい。"}</p><p class="sent en">${blankHTML(q.stem)}</p>` : `<p class="q">次の英文の文型を答えなさい。</p><p class="sent en">${wbtn(sentence(q))}</p>`}<p class="gloss" id="gloss">　</p>`;
   render(st.label, L ? "音声を聞いて答える" : "単語をタップすると発音と意味", `${statusRow(q)}
   <div class="qcard">${card}</div>${peek(L?"耳をすませて♪":"わからない単語は<br>タップしてね♪")}`,
   `<div class="grid${q.stem?" en4 gram":""}">${st.shown.map(c => `<button data-c="${esc(c)}" class="${q.stem?"en":""}">${esc(c)}</button>`).join("")}</div>
@@ -1274,7 +1407,7 @@ function markSVG(ok, unk){
 }
 function answer(c){
   if (st.chosen) return; clearInterval(timer);
-  const q = qs.find(x => x.id===st.list[st.i]); st.chosen = c;
+  const q = findQ(x => x.id===st.list[st.i]); st.chosen = c;
   const ok = c===q.answer, unk = c===UNK; if (unk) unkSet(q.id, 1); else if (ok) unkSet(q.id, 0); st.res.push({id:q.id, ok, sec:st.sec, ms:Date.now()-st.t0, txt:sentence(q), ans:q.answer});
   const r = rec.q[q.id] || {c:0,w:0}; ok ? r.c++ : r.w++; r.last = ok; r.t = st.sec; mark(r, ok); sfx(ok ? "ok" : unk ? "tap" : "ng"); buzz(ok ? 25 : unk ? 15 : [60, 50, 60]); rec.q[q.id] = r; logDay(ok, st.sec); reward(ok); save();
   const card = cards[q.card];
@@ -1287,9 +1420,9 @@ function answer(c){
   $("#main").innerHTML = `<div class="mark">${markSVG(ok, unk)}</div>${statusRow(q)}
   ${verdictHTML(ok, q.answer, c, unk)}
   <div class="xcard">${q.stem ? `<p class="sent en xs">${blankHTML(q.stem, q.answer)}</p>` : parse(q.parts)}<p class="ja">${esc(q.ja)}</p><p class="gloss" id="gloss"></p></div>
-  <div class="box ok xs"><h4>なぜ「${esc(q.answer)}」？</h4><p>${esc(q.why)}</p></div>
-  ${ok||unk?"":`<div class="box ng xs"><h4>「${esc(c)}」ではない理由</h4><p>${esc(q.wrong[c])}</p></div>`}
-  <div class="xchips"><button data-ex="v"><span>📖</span>単語の意味</button><button data-ex="o"><span>🔍</span>ほかの選択肢</button><button data-card="${card.id}"><span>📘</span>ルール</button></div>`;
+  ${q.why ? `<div class="box ok xs"><h4>${q.my ? "解説" : `なぜ「${esc(q.answer)}」？`}</h4><p>${esc(q.why)}</p></div>` : ""}
+  ${ok||unk||!q.wrong[c]?"":`<div class="box ng xs"><h4>「${esc(c)}」ではない理由</h4><p>${esc(q.wrong[c])}</p></div>`}
+  <div class="xchips"><button data-ex="v"><span>📖</span>単語の意味</button>${q.my ? "" : `<button data-ex="o"><span>🔍</span>ほかの選択肢</button><button data-card="${card.id}"><span>📘</span>ルール</button>`}</div>`;
   $("#main").scrollTop = 0;
   $("#foot").innerHTML = `<div class="row"><button class="btn sm xsay" id="say" aria-label="全文を聞く">🔊<small>聞く</small></button><button class="btn main" id="next">${st.i+1<st.list.length?"次の問題へ →":"結果を見る"}</button></div>`;
 }
@@ -1319,8 +1452,8 @@ function result(){
    ${tk?`<div class="tick"><span style="font-size:28px">🎫</span><p><b>ガチャ券 ${tk}枚</b><br>妖精をお迎えしよう</p><button id="gachaGo">引く</button></div>`:`<div style="height:14px"></div>`}
    <h3 class="hsec" style="margin-top:4px">${st.miss.length?`まちがえた問題（${st.miss.length}）`:"解いた問題"}</h3>
   <ul class="res">${st.res.filter(r => !st.miss.length || !r.ok).map(r => `<li><b class="${r.ok?"o":"x"}">${r.ok?"○":"×"}</b><span><span class="en">${esc(r.txt)}</span><br><small style="color:var(--sub)">${st.lex?"":"答え "}${esc(r.ans)} ／ ${mmss(r.sec)}</small></span></li>`).join("")}</ul>`,
-  `<div class="row">${st.miss.length?`<button class="btn main" id="retry">まちがえた ${st.miss.length}問 をもう一度</button>`:`<button class="btn main" id="toUnit">${st.back==="unk"?"わからないリストへ":st.lex?"ステージにもどる":"単元にもどる"}</button>`}</div>
-   <div class="row" style="margin-top:10px">${st.miss.length?`<button class="btn sm" id="toUnit">${st.back==="unk"?"リストへ":st.lex?"ステージへ":"単元へ"}</button>`:""}<button class="btn sm" data-nav="today">ホームへ</button></div>`);
+  `<div class="row">${st.miss.length?`<button class="btn main" id="retry">まちがえた ${st.miss.length}問 をもう一度</button>`:`<button class="btn main" id="toUnit">${st.back==="unk"?"わからないリストへ":st.back==="my"?"じぶんの問題へ":st.lex?"ステージにもどる":"単元にもどる"}</button>`}</div>
+   <div class="row" style="margin-top:10px">${st.miss.length?`<button class="btn sm" id="toUnit">${st.back==="unk"||st.back==="my"?"リストへ":st.lex?"ステージへ":"単元へ"}</button>`:""}<button class="btn sm" data-nav="today">ホームへ</button></div>`);
 }
 function showCard(id){
   const c = cards[id]; if (!c) return;
@@ -1341,6 +1474,8 @@ document.addEventListener("click", e => {
     document.querySelectorAll(".w.on").forEach(x=>x.classList.remove("on")); t.classList.add("on");
     const g = t.closest("#sheet") ? null : $("#gloss"); const m = meaning(w);
     if (g) g.innerHTML = `<b>${esc(w)}</b>　${m?esc(m):"（意味は準備中）"}`; return; }
+  if (t.dataset.my) return myAct(t.dataset.my, t);
+  if (t.dataset.myq){ const [k, ty] = t.dataset.myq.split("|"); return startMy(k, ty); }
   if (t.dataset.act==="cover"){ showCover(); return; }
   if (t.dataset.act==="settings") return showSettings();
   if (t.id==="toTitle"){ hideCard(); return showCover(); }
@@ -1360,7 +1495,7 @@ document.addEventListener("click", e => {
   if (t.id==="pull10") return pull10();
   if (t.dataset.mk){ const m = MK.find(x => x.id===t.dataset.mk); if (m && G().got[m.id]) showMk(m); return; }
   if (t.dataset.sv){ const [k,v] = t.dataset.sv.split("|"); rec.set = Object.assign(SET(), {[k]: k==="theme"?v:+v}); save(); applyTheme(); return showSettings(); }
-  if (t.id==="resetAll"){ if (t.dataset.armed){ const s = rec.set; rec = {q:{}, best:{}, days:{}, set:s}; save(); hideCard(); return home(); }
+  if (t.id==="resetAll"){ if (t.dataset.armed){ const s = rec.set; const my = rec.my; rec = {q:{}, best:{}, days:{}, set:s}; if (my) rec.my = my; save(); hideCard(); return home(); }
     t.dataset.armed = 1; t.textContent = "本当に消しますか？もう一度タップで削除"; return; }
   if (t.dataset.day){ calSel = t.dataset.day; return renderDash(); }
   if (t.id==="calPrev"||t.id==="calNext"){ calM.setMonth(calM.getMonth() + (t.id==="calNext"?1:-1)); calSel = null; return renderDash(); }
@@ -1387,13 +1522,13 @@ document.addEventListener("click", e => {
     return t.setAttribute("aria-checked", LSN()); }
   if (t.id==="lplay" || (t.id==="say" && LON() && st.chosen==null)) return speak(lsnText());
   if (t.id==="say"){ if (st.lex){ const it = st.items[st.i]; return speak(st.chosen!=null && it.ex ? it.ex.en.replace("( )", it.ex.ans) : it.w); }
-    const q = qs.find(x => x.id===st.list[st.i]); return speak(sentence(q)); }
+    const q = findQ(x => x.id===st.list[st.i]); return speak(sentence(q)); }
   if (t.id==="next"){ st.i++; return st.i<(st.lex?st.items.length:st.list.length) ? (st.lex?lexQuiz():quiz()) : result(); }
-  if (t.id==="quit"||t.id==="toUnit") return st.back==="unk" ? unkView() : st.back ? today() : st.lex ? stage(st.kind, st.si) : unit(st.u);
+  if (t.id==="quit"||t.id==="toUnit") return st.back==="unk" ? unkView() : st.back==="my" ? myView() : st.back ? today() : st.lex ? stage(st.kind, st.si) : unit(st.u);
   if (t.id==="rev"){ const w = unitQs(st.u).filter(q=>rec.q[q.id]&&!rec.q[q.id].last); return start(w, `${st.u} 復習`, null); }
   if (t.id==="lrev"){ const w = LEX[st.kind].st[st.si].filter(it=>rec.q[it.id]&&!rec.q[it.id].last); return startLex(w, `${sname(st.kind, st.si)} 復習`, null); }
-  if (t.id==="retry"){ if (st.lex){ const all = st.items; return startLex(st.miss.map(id=>all.find(x=>x.id===id)), `${LEX[st.kind].name} やり直し`, null); }
-    return start(st.miss.map(id=>qs.find(q=>q.id===id)), `${st.u} やり直し`, null); }
+  if (t.id==="retry"){ if (st.lex){ const all = st.items; return startLex(st.miss.map(id=>all.find(x=>x.id===id)), `${st.back==="my" ? "じぶんの" : ""}${LEX[st.kind].name} やり直し`, null); }
+    return start(st.miss.map(id=>findQ(q=>q.id===id)), `${st.u} やり直し`, null); }
   if (t.id==="toHome") return home();
   if (t.id==="prevU") return flipTo(homeSel[mode]-1);
   if (t.id==="nextU") return flipTo(homeSel[mode]+1);
