@@ -717,12 +717,17 @@ body:not(.tab) #main .hmenu b{font-size:14px;line-height:1.4}body:not(.tab) #mai
 .mailc .gift{display:flex;align-items:center;justify-content:center;gap:8px;margin:12px 0;padding:10px;border-radius:16px;background:var(--pink);font-weight:900;font-size:18px}
 .mailc .gift span{font-size:26px}
 .mailc .btn{width:100%}
+
+/* ---- 新しい版のお知らせ（ver 1.5.1） */
+#upd{position:absolute;left:12px;right:12px;top:calc(8px + env(safe-area-inset-top,0px));z-index:12;display:flex;align-items:center;gap:10px;background:#fff7d6;color:#6a4200;border:2px solid #f2c94c;border-radius:20px;padding:8px 8px 8px 16px;font-weight:700;font-size:14px;line-height:1.4;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+#upd[hidden],.app.quiz #upd{display:none}
+#upd span{flex:1}#upd .btn{min-height:44px;padding:0 18px;font-size:15px;border-radius:14px}
 </style>
 </head>
 <body>
 <div id="rot">スマホを縦向きにしてお使いください</div>
 <div class="app" id="app">
-<section id="cover" aria-label="表紙"><canvas id="cv" aria-hidden="true"></canvas><div class="t"><h1><span class="sub" id="cvName">あなたと妖精の</span>英語レッスン♪</h1><p id="today">文法・単語・熟語</p></div><div class="spacer"></div><button class="fairy" id="fairy" aria-label="妖精（タップするとあいさつ）"><span class="fsay" id="fsay" hidden></span><span class="fbody"><img class="mascot" id="mascot" alt="" hidden></span><i class="fshadow"></i></button><div class="spacer"></div><div class="tbtns"><button class="tb" id="newg">さいしょからはじめる</button><button class="tb main" id="contg">つづきからはじめる</button></div><p class="ver">ver 1.5.0</p>
+<section id="cover" aria-label="表紙"><canvas id="cv" aria-hidden="true"></canvas><div class="t"><h1><span class="sub" id="cvName">あなたと妖精の</span>英語レッスン♪</h1><p id="today">文法・単語・熟語</p></div><div class="spacer"></div><button class="fairy" id="fairy" aria-label="妖精（タップするとあいさつ）"><span class="fsay" id="fsay" hidden></span><span class="fbody"><img class="mascot" id="mascot" alt="" hidden></span><i class="fshadow"></i></button><div class="spacer"></div><div class="tbtns"><button class="tb" id="newg">さいしょからはじめる</button><button class="tb main" id="contg">つづきからはじめる</button></div><p class="ver">ver 1.5.1</p>
 <div class="slots" id="slots" hidden></div></section>
 <section id="ob" aria-label="はじめての案内" hidden></section>
 <section id="myed" role="dialog" aria-modal="true" aria-label="問題の追加" hidden></section>
@@ -737,6 +742,7 @@ body:not(.tab) #main .hmenu b{font-size:14px;line-height:1.4}body:not(.tab) #mai
 <button data-nav="rec"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 19V11M12 19V5M19 19v-6"/></svg>記録</button>
 </nav>
 <div id="gx" hidden aria-live="polite"><div class="gxrays"></div><div class="gxstage"><div class="gcap" id="gcap"><div class="ct"></div><div class="cb"></div><i class="cbd"></i></div><div class="gxmk" id="gxmk"></div></div><p class="gxmsg" id="gxmsg"></p><div class="gxinfo" id="gxinfo"></div><div class="gxflash"></div><button class="gxskip" id="gxskip">スキップ ▶▶</button></div>
+<div id="upd" role="status" hidden><span></span><button class="btn main" id="updGo">更新する</button></div>
 <div class="toast" id="toast" role="status" hidden></div>
 <div class="sheet" id="sheet" hidden><div role="dialog" aria-modal="true"><div class="body" id="sheetBody"></div><div class="foot"><button class="btn" id="cls">閉じる</button></div></div></div>
 </div>
@@ -1345,7 +1351,7 @@ function showSettings(){
   <div class="opt"><h4>セーブ</h4><p class="empty" style="padding:0 0 8px">いまは <b style="color:var(--red)">スロット${cur}</b> に自動でセーブしています。</p><button class="btn sm" id="toTitle" style="width:100%">タイトルへもどる（スロットを切りかえ）</button></div>
   <div class="opt"><h4>学習記録</h4><button class="btn sm danger" id="resetAll" style="width:100%">学習記録をすべて消す</button>
   <p class="empty" style="padding:6px 0 0">「じぶんの問題」は消えずに残ります。</p>  <p class="empty" style="padding:6px 0 0">記録はこの端末のブラウザにだけ保存されています。</p></div>
-  <div class="opt"><h4>アプリのバージョン</h4><p class="empty" style="padding:0">ver 1.5.0（2026/12/25 更新）</p></div>`;
+  <div class="opt"><h4>アプリのバージョン</h4><p class="empty" style="padding:0">ver 1.5.1（2026/12/25 更新）</p></div>`;
   $("#sheet").hidden = false; $("#sheetBody").scrollTop = 0;
 }
 
@@ -1917,7 +1923,27 @@ titleBtns();
 today();
 refreshMascot(); applyName();
 // ホーム画面に置いたとき用：電波がなくても開けるように一度読んだものを保存
-try { if ("serviceWorker" in navigator && window.top === window && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {}); } catch(e) {}
+const TOPWIN = (() => { try { return window.top === window; } catch(e) { return false; } })();
+let swReg = null;
+try { if ("serviceWorker" in navigator && TOPWIN && location.protocol === "https:") navigator.serviceWorker.register("sw.js", {updateViaCache:"none"}).then(r => { swReg = r; }).catch(() => {}); } catch(e) {}
+// ---- 新しい版の確認：ホーム画面のアプリは閉じても裏で動き続けるので、もどってきたときにも version.json を見に行く
+const APPV = "1.5.1"; let updT = 0;
+const newer = (a, b) => { const x = String(a).split(".").map(Number), y = b.split(".").map(Number); for (let i = 0; i < 3; i++) if ((x[i]||0) !== (y[i]||0)) return (x[i]||0) > (y[i]||0); return false; };
+async function checkUpd(){
+  if (!TOPWIN || document.hidden || Date.now() - updT < 30000) return; updT = Date.now();
+  try {
+    const r = await fetch("version.json?t=" + Date.now(), {cache:"no-store"}); if (!r.ok) return;
+    const v = (await r.json()).v; if (!/^\d+\.\d+\.\d+$/.test(v) || !newer(v, APPV)) return;
+    swReg?.update().catch(() => {});
+    let tried = null; try { tried = sessionStorage.getItem("egdrill.upd"); } catch(e) {}
+    // タイトル画面なら自動で切りかえる（同じ版で2回はくり返さない）。それ以外はボタンでお知らせ
+    if (!$("#cover").hidden && $("#slots").hidden && tried !== v){ try { sessionStorage.setItem("egdrill.upd", v); } catch(e) { return; } location.reload(); return; }
+    $("#upd span").textContent = `新しい版（ver ${v}）があるよ`; $("#upd").hidden = false;
+  } catch(e) {}
+}
+$("#updGo").addEventListener("click", e => { e.stopPropagation(); save(); location.reload(); });
+document.addEventListener("visibilitychange", checkUpd); addEventListener("pageshow", checkUpd); addEventListener("online", checkUpd);
+checkUpd();
 }
 </script>
 </body>

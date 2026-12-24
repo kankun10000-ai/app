@@ -64,6 +64,8 @@ open(os.path.join(D, 'dist', 'index.html'), 'w', encoding='utf-8').write(html)
 # ホーム画面に置くためのファイル（manifest・sw.js・アイコン）
 for f in glob.glob(os.path.join(D, 'src', 'pwa', '*')):
     shutil.copy(f, os.path.join(D, 'dist'))
+# アプリが新しい版に気づくための番号
+json.dump({'v': ver}, open(os.path.join(D, 'dist', 'version.json'), 'w', encoding='utf-8'))
 # sw.js の保存箱の名前にバージョンを入れ、更新したら古い保存分を入れかえる
 swp = os.path.join(D, 'dist', 'sw.js')
 sw = open(swp, encoding='utf-8').read().replace('"suzu-mokeke-v1"', '"suzu-mokeke-v' + ver + '"')
