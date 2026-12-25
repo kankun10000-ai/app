@@ -1,5 +1,5 @@
 // 一度読んだページ・画像を保存して、電波がなくても開けるようにする
-const C = "suzu-mokeke-v1.6.0";
+const C = "suzu-mokeke-v1.7.0";
 // 保存するときも、ブラウザの一時保存ではなくサーバーの最新を確かめる
 const fresh = u => new Request(u, {cache: "no-cache"});
 self.addEventListener("install", e => { e.waitUntil(caches.open(C).then(c => c.addAll(["./", "index.html", "manifest.webmanifest", "icon-192.png"].map(fresh))).catch(() => {})); self.skipWaiting(); });

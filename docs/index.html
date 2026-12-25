@@ -733,23 +733,34 @@ body:not(.tab) #main .hmenu b{font-size:14px;line-height:1.4}body:not(.tab) #mai
 .spw .ng{color:var(--ng)}.spw .ok{color:var(--ok)}
 .spn{text-align:center;font-size:13px;font-weight:700;color:var(--sub);margin:4px 0 0}
 .kbd{display:flex;flex-direction:column;gap:6px;touch-action:manipulation;user-select:none;-webkit-user-select:none}
-.kbd>div{display:flex;gap:4px;justify-content:center}
-.kbd button{flex:0 1 9.4%;min-width:0;height:50px;padding:0;border:0;border-radius:10px;background:var(--panel);color:var(--ink);box-shadow:0 3px 0 var(--sh);font:800 20px Figtree,sans-serif;touch-action:manipulation}
+.kbd>div{display:flex;gap:4px;justify-content:center;margin:0 -10px}
+.kbd button{flex:1 1 0;min-width:0;height:62px;padding:0;border:0;border-radius:10px;background:var(--panel);color:var(--ink);box-shadow:0 3px 0 var(--sh);font:800 25px Figtree,sans-serif;touch-action:manipulation}
 .kbd button:active{background:var(--pink);transform:translateY(2px)}
-.kbd button.bs{flex:0 1 18%;font-size:18px}
+.kbd button.bs{flex:1.5 1 0;font-size:21px}
 .sprow{display:flex;gap:8px;margin-top:10px}.sprow .btn{min-height:56px;padding:0 6px}
 .sprow #say{flex:0 0 58px;font-size:20px}.sprow .main{flex:1.5}
 .app.quiz:has(.kbd) footer{height:auto}
 .verdict .va b,.verdict .va .yp{overflow-wrap:anywhere}
 @media (max-width:350px){.verdict .va b{font-size:15px}.app.ans .verdict img{display:none}}
-@media (max-height:700px){.kbd button{height:44px}.sprow{margin-top:8px}.sprow .btn{min-height:50px}}
-@media (max-height:600px){.kbd{gap:5px}.kbd button{height:37px;font-size:18px}.sprow .btn{min-height:44px}.app.quiz:has(.kbd) .spn{margin:0}}
+@media (min-width:700px){.kbd button{height:72px;font-size:28px}}
+@media (max-height:700px){.kbd button{height:54px}.sprow{margin-top:8px}.sprow .btn{min-height:50px}}
+@media (max-height:600px){.kbd{gap:5px}.kbd button{height:44px;font-size:22px}.sprow .btn{min-height:44px}.app.quiz:has(.kbd) .spn{margin:0}}
+
+/* ---- フリック入力（ver 1.7.0） */
+.kbd.flk{display:grid;grid-template-columns:repeat(3,1fr) .7fr;gap:6px;max-width:460px;margin:0 auto;width:100%}
+.kbd.flk button{position:relative;width:100%}
+.kbd.flk .fk{touch-action:none}
+.fk span{position:absolute;font-size:14px;color:var(--sub);line-height:1;pointer-events:none}
+.fk .d1{left:14%;top:50%;transform:translateY(-50%)}.fk .d2{left:50%;top:3px;transform:translateX(-50%)}.fk .d3{right:14%;top:50%;transform:translateY(-50%)}
+.kbd.flk .fk.on{background:var(--pink);transform:none;z-index:5}
+.fk.on::after{content:attr(data-now);position:absolute;left:50%;bottom:calc(100% + 6px);transform:translateX(-50%);min-width:54px;height:54px;line-height:54px;border-radius:16px;background:var(--red);color:#fff;font-size:30px;text-align:center;box-shadow:0 6px 16px rgba(0,0,0,.25);pointer-events:none}
+.kbd.flk .bs{grid-column:4;grid-row:1/4;height:auto;font-size:20px}
 </style>
 </head>
 <body>
 <div id="rot">スマホを縦向きにしてお使いください</div>
 <div class="app" id="app">
-<section id="cover" aria-label="表紙"><canvas id="cv" aria-hidden="true"></canvas><div class="t"><h1><span class="sub" id="cvName">あなたと妖精の</span>英語レッスン♪</h1><p id="today">文法・単語・熟語</p></div><div class="spacer"></div><button class="fairy" id="fairy" aria-label="妖精（タップするとあいさつ）"><span class="fsay" id="fsay" hidden></span><span class="fbody"><img class="mascot" id="mascot" alt="" hidden></span><i class="fshadow"></i></button><div class="spacer"></div><div class="tbtns"><button class="tb" id="newg">さいしょからはじめる</button><button class="tb main" id="contg">つづきからはじめる</button></div><p class="ver">ver 1.6.0</p>
+<section id="cover" aria-label="表紙"><canvas id="cv" aria-hidden="true"></canvas><div class="t"><h1><span class="sub" id="cvName">あなたと妖精の</span>英語レッスン♪</h1><p id="today">文法・単語・熟語</p></div><div class="spacer"></div><button class="fairy" id="fairy" aria-label="妖精（タップするとあいさつ）"><span class="fsay" id="fsay" hidden></span><span class="fbody"><img class="mascot" id="mascot" alt="" hidden></span><i class="fshadow"></i></button><div class="spacer"></div><div class="tbtns"><button class="tb" id="newg">さいしょからはじめる</button><button class="tb main" id="contg">つづきからはじめる</button></div><p class="ver">ver 1.7.0</p>
 <div class="slots" id="slots" hidden></div></section>
 <section id="ob" aria-label="はじめての案内" hidden></section>
 <section id="myed" role="dialog" aria-modal="true" aria-label="問題の追加" hidden></section>
@@ -1315,7 +1326,7 @@ function drawRadar(){
 }
 
 // ---- 学習記録（日付ごと）・設定・表紙のダッシュボード
-const SET = () => Object.assign({rate:0.9, auto:1, goal:30, theme:"auto", snd:1, vib:1, fs:1, spl:0, fill:100}, rec.set || {});
+const SET = () => Object.assign({rate:0.9, auto:1, goal:30, theme:"auto", snd:1, vib:1, fs:1, spl:0, fill:100, kb:0}, rec.set || {});
 function applyTheme(){ const th = SET().theme; document.documentElement.style.setProperty("--z", SET().fs); setTimeout(() => { try { paginate($("#main")); if (!$("#sheet").hidden) paginate($("#sheetBody")); } catch(e){} }, 0); if (th==="auto") delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = th; }
 const dkey = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
 function logDay(ok, sec){ rec.days = rec.days || {}; const k = dkey(), d = rec.days[k] || (rec.days[k] = {n:0, c:0, t:0}); d.n++; if (ok) d.c++; d.t += Math.min(sec||0, 300); }
@@ -1365,6 +1376,7 @@ function showSettings(){
   ${opt("rate","発音の速さ",[[0.7,"ゆっくり"],[0.9,"ふつう"],[1.1,"はやい"]])}
   ${opt("auto","単語・熟語の自動発音",[[1,"オン"],[0,"オフ"]])}
   ${opt("spl","「英語をえらぶ」の答え方",[[0,"4択"],[1,"スペル入力"]])}
+  ${opt("kb","スペル入力の文字の打ち方",[[0,"キーボード"],[1,"フリック"]])}
   ${opt("fill","スペル入力の穴埋め（空らんの多さ）",FILLS)}
   ${opt("goal","1日の目標問題数",[[10,"10問"],[30,"30問"],[50,"50問"],[100,"100問"]])}
   ${opt("snd","効果音",[[1,"オン"],[0,"オフ"]])}
@@ -1375,7 +1387,7 @@ function showSettings(){
   <div class="opt"><h4>セーブ</h4><p class="empty" style="padding:0 0 8px">いまは <b style="color:var(--red)">スロット${cur}</b> に自動でセーブしています。</p><button class="btn sm" id="toTitle" style="width:100%">タイトルへもどる（スロットを切りかえ）</button></div>
   <div class="opt"><h4>学習記録</h4><button class="btn sm danger" id="resetAll" style="width:100%">学習記録をすべて消す</button>
   <p class="empty" style="padding:6px 0 0">「じぶんの問題」は消えずに残ります。</p>  <p class="empty" style="padding:6px 0 0">記録はこの端末のブラウザにだけ保存されています。</p></div>
-  <div class="opt"><h4>アプリのバージョン</h4><p class="empty" style="padding:0">ver 1.6.0（2026/12/25 更新）</p></div>`;
+  <div class="opt"><h4>アプリのバージョン</h4><p class="empty" style="padding:0">ver 1.7.0（2026/12/25 更新）</p></div>`;
   $("#sheet").hidden = false; $("#sheetBody").scrollTop = 0;
 }
 
@@ -1395,7 +1407,7 @@ function stage(kind, si, tab="drill"){
   const T = [["drill","演習"],["list",`一覧 ${list.length}`],["review",`復習 ${wrong.length}`]];
   render(`${L.name}　${sname(kind, si)}`, {drill:"出題形式とセットをえらぶ",list:"タップで発音",review:"間違えたものをもう一度"}[tab], body,
   `${tab==="drill"?`<div class="seg type">${TYPES.filter(([k])=>k!=="c"||hasEx).map(([k,n]) => `<button data-type="${k}" aria-pressed="${k===lexType}">${n}</button>`).join("")}</div>`:""}
-   ${tab==="drill"?(lexType==="m"?`<div class="lsnrow">${lsnSw()}<small>文字をかくして音声だけで解く</small></div>`:lexType==="r"?`<div class="lsnrow"><button class="lsn" id="splsw" role="switch" aria-checked="${!!SET().spl}"><i></i>⌨️ スペル入力</button><small>${SET().spl?`空らん：${FILLS.find(f=>f[0]===SET().fill)[1]}（設定で変更）`:"4択のかわりに、つづりを打って答える"}</small></div>`:`<div class="lsnrow"><small>🎧 リスニングは「意味をえらぶ」で使えます</small></div>`):""}
+   ${tab==="drill"?(lexType==="m"?`<div class="lsnrow">${lsnSw()}<small>文字をかくして音声だけで解く</small></div>`:lexType==="r"?`<div class="lsnrow"><button class="lsn" id="splsw" role="switch" aria-checked="${!!SET().spl}"><i></i>⌨️ スペル入力</button><small>${SET().spl?`${SET().kb?"フリック":"キーボード"}・空らん${FILLS.find(f=>f[0]===SET().fill)[1]}<br>（設定で変更）`:"4択のかわりに、つづりを打って答える"}</small></div>`:`<div class="lsnrow"><small>🎧 リスニングは「意味をえらぶ」で使えます</small></div>`):""}
    <div class="seg">${T.map(([k,n]) => `<button data-ltab="${k}" aria-pressed="${k===tab}">${n}</button>`).join("")}</div>
    <div class="row"><button class="btn sm" id="toHome">← ステージ一覧</button>${tab==="review"&&wrong.length?`<button class="btn main" id="lrev">復習スタート</button>`:""}</div>`);
 }
@@ -1434,8 +1446,25 @@ function spKey(k){
   else { if (c.pos >= g.length) return; g[c.pos].v = k; let p = c.pos + 1; while (p < g.length && g[p].v) p++; if (p >= g.length){ const e = g.findIndex(x => !x.v); if (e >= 0) p = e; } c.pos = p; }
   spDraw();
 }
-const KBD = () => `<div class="kbd">${["qwertyuiop","asdfghjkl","zxcvbnm"].map((r, i) => `<div>${[...r].map(k => `<button data-kb="${k}">${k}</button>`).join("")}${i===2 ? `<button class="bs" data-kb="bs" aria-label="1文字消す">⌫</button>` : ""}</div>`).join("")}</div>
+const KBD = () => SET().kb ? FLK() : `<div class="kbd">${["qwertyuiop","asdfghjkl","zxcvbnm"].map((r, i) => `<div>${[...r].map(k => `<button data-kb="${k}">${k}</button>`).join("")}${i===2 ? `<button class="bs" data-kb="bs" aria-label="1文字消す">⌫</button>` : ""}</div>`).join("")}</div>
    <div class="sprow"><button class="btn sm" id="say" aria-label="答えを聞く">🔊</button><button class="btn sm unkb" id="unk">🤔 わからない</button><button class="btn main" data-kb="go" id="spgo" disabled>決定</button></div>`;
+// フリック：スマホの英字キーと同じ並び。タップで1文字目、左・上・右にはらって2〜4文字目
+const FKEYS = ["abc","def","ghi","jkl","mno","pqrs","tuv","wxyz"];
+const FLK = () => `<div class="kbd flk"><button id="say" aria-label="答えを聞く">🔊</button>${FKEYS.map(k => `<button class="fk" data-fk="${k}" aria-label="${[...k].join(" ")}">${k[0]}${[...k].slice(1).map((c, i) => `<span class="d${i+1}">${c}</span>`).join("")}</button>`).join("")}<button class="bs" data-kb="bs" aria-label="1文字消す">⌫</button></div>
+   <div class="sprow"><button class="btn sm unkb" id="unk">🤔 わからない</button><button class="btn main" data-kb="go" id="spgo" disabled>決定</button></div>`;
+const fks = new Map();   // 押している指ごとに記録（速く打つと指が重なるため）
+const fkChar = (k, dx, dy) => Math.hypot(dx, dy) < 16 ? k[0] : Math.abs(dx) > Math.abs(dy) ? k[dx < 0 ? 1 : 3] || "" : dy < 0 ? k[2] : "";
+document.addEventListener("pointerdown", e => {
+  const b = e.target.closest?.(".fk"); if (!b || e.button) return;
+  e.preventDefault(); try { b.setPointerCapture(e.pointerId); } catch(x) {}
+  fks.set(e.pointerId, {b, x:e.clientX, y:e.clientY}); b.dataset.now = b.dataset.fk[0]; b.classList.add("on");
+});
+document.addEventListener("pointermove", e => { const f = fks.get(e.pointerId); if (f) f.b.dataset.now = fkChar(f.b.dataset.fk, e.clientX - f.x, e.clientY - f.y); });
+const fkEnd = ok => e => {
+  const f = fks.get(e.pointerId); if (!f) return; fks.delete(e.pointerId); f.b.classList.remove("on");
+  if (ok && f.b.isConnected){ const c = fkChar(f.b.dataset.fk, e.clientX - f.x, e.clientY - f.y); if (c) spKey(c); }
+};
+document.addEventListener("pointerup", fkEnd(1)); document.addEventListener("pointercancel", fkEnd(0));
 document.addEventListener("keydown", e => {
   if (!st.lex || st.view!=="quiz" || st.cur?.type!=="s" || !$("#cover").hidden || !$("#sheet").hidden || e.ctrlKey || e.metaKey || e.altKey) return;
   if (st.chosen!=null){ if (e.key==="Enter" && !e.repeat){ e.preventDefault(); $("#next")?.click(); } return; }
@@ -1639,7 +1668,7 @@ document.addEventListener("click", e => {
   if (t.id==="pullR") return pull(true);
   if (t.id==="pull10") return pull10();
   if (t.dataset.mk){ const m = MK.find(x => x.id===t.dataset.mk); if (m && G().got[m.id]) showMk(m); return; }
-  if (t.dataset.sv){ const [k,v] = t.dataset.sv.split("|"); rec.set = Object.assign(SET(), {[k]: k==="theme"?v:+v}); save(); applyTheme(); if (st.view==="stage" && (k==="spl"||k==="fill")) stage(st.kind, st.si, st.tab); return showSettings(); }
+  if (t.dataset.sv){ const [k,v] = t.dataset.sv.split("|"); rec.set = Object.assign(SET(), {[k]: k==="theme"?v:+v}); save(); applyTheme(); if (st.view==="stage" && (k==="spl"||k==="fill"||k==="kb")) stage(st.kind, st.si, st.tab); return showSettings(); }
   if (t.id==="resetAll"){ if (t.dataset.armed){ const s = rec.set; const {my, mail} = rec; rec = {q:{}, best:{}, days:{}, set:s}; if (my) rec.my = my; if (mail) rec.mail = mail; save(); hideCard(); return home(); }
     t.dataset.armed = 1; t.textContent = "本当に消しますか？もう一度タップで削除"; return; }
   if (t.dataset.day){ calSel = t.dataset.day; return renderDash(); }
@@ -1660,6 +1689,7 @@ document.addEventListener("click", e => {
   if (t.dataset.unkgo) return startUnk(t.dataset.unkgo);
   if (t.dataset.unkdel){ unkSet(t.dataset.unkdel, 0); save(); sfx("tap"); return unkView(); }
   if (t.dataset.unk) return unkView();
+  if (t.dataset.fk){ if (!e.detail) spKey(t.dataset.fk[0]); return; }
   if (t.dataset.kb) return spKey(t.dataset.kb);
   if (t.dataset.spi){ st.cur.pos = +t.dataset.spi; return spDraw(); }
   if (t.id==="splsw"){ rec.set = Object.assign({}, rec.set, {spl: SET().spl ? 0 : 1}); save(); sfx("tap"); return stage(st.kind, st.si, "drill"); }
@@ -1997,7 +2027,7 @@ const TOPWIN = (() => { try { return window.top === window; } catch(e) { return 
 let swReg = null;
 try { if ("serviceWorker" in navigator && TOPWIN && location.protocol === "https:") navigator.serviceWorker.register("sw.js", {updateViaCache:"none"}).then(r => { swReg = r; }).catch(() => {}); } catch(e) {}
 // ---- 新しい版の確認：ホーム画面のアプリは閉じても裏で動き続けるので、もどってきたときにも version.json を見に行く
-const APPV = "1.6.0"; let updT = 0;
+const APPV = "1.7.0"; let updT = 0;
 const newer = (a, b) => { const x = String(a).split(".").map(Number), y = b.split(".").map(Number); for (let i = 0; i < 3; i++) if ((x[i]||0) !== (y[i]||0)) return (x[i]||0) > (y[i]||0); return false; };
 async function checkUpd(){
   if (!TOPWIN || document.hidden || Date.now() - updT < 30000) return; updT = Date.now();
