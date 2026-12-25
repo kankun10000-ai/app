@@ -722,12 +722,34 @@ body:not(.tab) #main .hmenu b{font-size:14px;line-height:1.4}body:not(.tab) #mai
 #upd{position:absolute;left:12px;right:12px;top:calc(8px + env(safe-area-inset-top,0px));z-index:12;display:flex;align-items:center;gap:10px;background:#fff7d6;color:#6a4200;border:2px solid #f2c94c;border-radius:20px;padding:8px 8px 8px 16px;font-weight:700;font-size:14px;line-height:1.4;box-shadow:0 6px 18px rgba(0,0,0,.18)}
 #upd[hidden],.app.quiz #upd{display:none}
 #upd span{flex:1}#upd .btn{min-height:44px;padding:0 18px;font-size:15px;border-radius:14px}
+
+/* ---- スペル入力（ver 1.6.0） */
+.spw{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 14px;margin:10px 0 4px}
+.spw>span{display:flex;gap:var(--sg,3px)}
+.spw i,.spw button{font:800 calc(var(--sw)*.78)/1 Figtree,sans-serif;font-style:normal;width:var(--sw);height:calc(var(--sw)*1.32);display:flex;align-items:center;justify-content:center;padding:0;border:0;background:none;color:var(--ink)}
+.spw i.p{width:auto;color:var(--sub);padding:0 1px}
+.spw button{border-bottom:3px solid var(--sub);border-radius:6px 6px 0 0;background:var(--bg);touch-action:manipulation}
+.spw button.cur{border-color:var(--red);background:var(--pink)}
+.spw .ng{color:var(--ng)}.spw .ok{color:var(--ok)}
+.spn{text-align:center;font-size:13px;font-weight:700;color:var(--sub);margin:4px 0 0}
+.kbd{display:flex;flex-direction:column;gap:6px;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.kbd>div{display:flex;gap:4px;justify-content:center}
+.kbd button{flex:0 1 9.4%;min-width:0;height:50px;padding:0;border:0;border-radius:10px;background:var(--panel);color:var(--ink);box-shadow:0 3px 0 var(--sh);font:800 20px Figtree,sans-serif;touch-action:manipulation}
+.kbd button:active{background:var(--pink);transform:translateY(2px)}
+.kbd button.bs{flex:0 1 18%;font-size:18px}
+.sprow{display:flex;gap:8px;margin-top:10px}.sprow .btn{min-height:56px;padding:0 6px}
+.sprow #say{flex:0 0 58px;font-size:20px}.sprow .main{flex:1.5}
+.app.quiz:has(.kbd) footer{height:auto}
+.verdict .va b,.verdict .va .yp{overflow-wrap:anywhere}
+@media (max-width:350px){.verdict .va b{font-size:15px}.app.ans .verdict img{display:none}}
+@media (max-height:700px){.kbd button{height:44px}.sprow{margin-top:8px}.sprow .btn{min-height:50px}}
+@media (max-height:600px){.kbd{gap:5px}.kbd button{height:37px;font-size:18px}.sprow .btn{min-height:44px}.app.quiz:has(.kbd) .spn{margin:0}}
 </style>
 </head>
 <body>
 <div id="rot">スマホを縦向きにしてお使いください</div>
 <div class="app" id="app">
-<section id="cover" aria-label="表紙"><canvas id="cv" aria-hidden="true"></canvas><div class="t"><h1><span class="sub" id="cvName">あなたと妖精の</span>英語レッスン♪</h1><p id="today">文法・単語・熟語</p></div><div class="spacer"></div><button class="fairy" id="fairy" aria-label="妖精（タップするとあいさつ）"><span class="fsay" id="fsay" hidden></span><span class="fbody"><img class="mascot" id="mascot" alt="" hidden></span><i class="fshadow"></i></button><div class="spacer"></div><div class="tbtns"><button class="tb" id="newg">さいしょからはじめる</button><button class="tb main" id="contg">つづきからはじめる</button></div><p class="ver">ver 1.5.1</p>
+<section id="cover" aria-label="表紙"><canvas id="cv" aria-hidden="true"></canvas><div class="t"><h1><span class="sub" id="cvName">あなたと妖精の</span>英語レッスン♪</h1><p id="today">文法・単語・熟語</p></div><div class="spacer"></div><button class="fairy" id="fairy" aria-label="妖精（タップするとあいさつ）"><span class="fsay" id="fsay" hidden></span><span class="fbody"><img class="mascot" id="mascot" alt="" hidden></span><i class="fshadow"></i></button><div class="spacer"></div><div class="tbtns"><button class="tb" id="newg">さいしょからはじめる</button><button class="tb main" id="contg">つづきからはじめる</button></div><p class="ver">ver 1.6.0</p>
 <div class="slots" id="slots" hidden></div></section>
 <section id="ob" aria-label="はじめての案内" hidden></section>
 <section id="myed" role="dialog" aria-modal="true" aria-label="問題の追加" hidden></section>
@@ -1053,7 +1075,7 @@ function startMy(t, type){
   const l = shuffle(src).sort((a, b) => rest(a) - rest(b)).slice(0, 10); if (!l.length) return;
   if (t==="q"){ st = {u:"じぶんの問題", back:"my"}; return start(l, "じぶんの4択問題", null); }
   const kind = t==="w" ? "word" : "idiom"; lexType = type; st = {kind, back:"my"};
-  startLex(l, `じぶんの${LEX[kind].name}　${TYPES.find(x => x[0]===type)[1]}`, null);
+  startLex(l, `じぶんの${LEX[kind].name}　${lexTN()}`, null);
 }
 // ---- 入力画面
 let myE = null;   // {id:直している問題, t:種類, bulk:まとめて}
@@ -1293,7 +1315,7 @@ function drawRadar(){
 }
 
 // ---- 学習記録（日付ごと）・設定・表紙のダッシュボード
-const SET = () => Object.assign({rate:0.9, auto:1, goal:30, theme:"auto", snd:1, vib:1, fs:1}, rec.set || {});
+const SET = () => Object.assign({rate:0.9, auto:1, goal:30, theme:"auto", snd:1, vib:1, fs:1, spl:0, fill:100}, rec.set || {});
 function applyTheme(){ const th = SET().theme; document.documentElement.style.setProperty("--z", SET().fs); setTimeout(() => { try { paginate($("#main")); if (!$("#sheet").hidden) paginate($("#sheetBody")); } catch(e){} }, 0); if (th==="auto") delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = th; }
 const dkey = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
 function logDay(ok, sec){ rec.days = rec.days || {}; const k = dkey(), d = rec.days[k] || (rec.days[k] = {n:0, c:0, t:0}); d.n++; if (ok) d.c++; d.t += Math.min(sec||0, 300); }
@@ -1342,6 +1364,8 @@ function showSettings(){
   <div class="opt"><h4>あなたの名前</h4><div class="pnrow"><input id="pnSet" class="pname" maxlength="8" autocomplete="off" value="${esc(rec.name||"")}" placeholder="名前（8文字まで）"><button class="btn sm" id="pnSave">変更</button></div><p class="pnerr" id="pnerr" hidden>名前を入れてね</p></div>
   ${opt("rate","発音の速さ",[[0.7,"ゆっくり"],[0.9,"ふつう"],[1.1,"はやい"]])}
   ${opt("auto","単語・熟語の自動発音",[[1,"オン"],[0,"オフ"]])}
+  ${opt("spl","「英語をえらぶ」の答え方",[[0,"4択"],[1,"スペル入力"]])}
+  ${opt("fill","スペル入力の穴埋め（空らんの多さ）",FILLS)}
   ${opt("goal","1日の目標問題数",[[10,"10問"],[30,"30問"],[50,"50問"],[100,"100問"]])}
   ${opt("snd","効果音",[[1,"オン"],[0,"オフ"]])}
   ${opt("vib","振動（対応する端末のみ）",[[1,"オン"],[0,"オフ"]])}
@@ -1351,7 +1375,7 @@ function showSettings(){
   <div class="opt"><h4>セーブ</h4><p class="empty" style="padding:0 0 8px">いまは <b style="color:var(--red)">スロット${cur}</b> に自動でセーブしています。</p><button class="btn sm" id="toTitle" style="width:100%">タイトルへもどる（スロットを切りかえ）</button></div>
   <div class="opt"><h4>学習記録</h4><button class="btn sm danger" id="resetAll" style="width:100%">学習記録をすべて消す</button>
   <p class="empty" style="padding:6px 0 0">「じぶんの問題」は消えずに残ります。</p>  <p class="empty" style="padding:6px 0 0">記録はこの端末のブラウザにだけ保存されています。</p></div>
-  <div class="opt"><h4>アプリのバージョン</h4><p class="empty" style="padding:0">ver 1.5.1（2026/12/25 更新）</p></div>`;
+  <div class="opt"><h4>アプリのバージョン</h4><p class="empty" style="padding:0">ver 1.6.0（2026/12/25 更新）</p></div>`;
   $("#sheet").hidden = false; $("#sheetBody").scrollTop = 0;
 }
 
@@ -1364,19 +1388,61 @@ function stage(kind, si, tab="drill"){
   let body = "";
   const lc = LVC[L.meta[si].lv] || "#C93A6E";
   if (tab==="drill") body = uhead(esc(L.meta[si].g.slice(0,2)), `英検${L.meta[si].lv}・${L.meta[si].g}`, `${list.length}${L.unit}・覚えた ${lexDone(list)}`, Math.round(lexMs(list)*100), `color-mix(in srgb,${lc} 14%,var(--panel))`, lc)
-    + `<div class="sets">${chunk(list,10).map((g,k) => setTile(rec.best[`${kind}|${si}|${k}|${lexType}`], `data-g="${k}"`, k+1, `${k*10+1}〜${k*10+g.length}`, `覚えた ${lexDone(g)}/${g.length}`, (rec.crown||{})[`${kind}|${si}|${k}|${lexType}`])).join("")}</div>`;
+    + `<div class="sets">${chunk(list,10).map((g,k) => setTile(rec.best[`${kind}|${si}|${k}|${lexT()}`], `data-g="${k}"`, k+1, `${k*10+1}〜${k*10+g.length}`, `覚えた ${lexDone(g)}/${g.length}`, (rec.crown||{})[`${kind}|${si}|${k}|${lexT()}`])).join("")}</div>`;
   if (tab==="list") body = `<ul class="wl">${list.map(it => { const r = rec.q[it.id];
       return `<li><b class="${r?(r.last?"o":"x"):""}">${r?(r.last?"○":"×"):"・"}</b><button class="w en" data-w="${esc(it.w)}">${esc(it.w)}</button><span>${esc(it.ja)}</span></li>`; }).join("")}</ul>`;
   if (tab==="review") body = wrong.length ? `<p>前回まちがえた${L.unit}が <b>${wrong.length}</b> あります。</p><ul class="wl">${wrong.map(it=>`<li><b class="x">×</b><button class="w en" data-w="${esc(it.w)}">${esc(it.w)}</button><span>${esc(it.ja)}</span></li>`).join("")}</ul>` : `<p class="empty">復習待ちはありません。間違えた${L.unit}がここにたまります。</p>`;
   const T = [["drill","演習"],["list",`一覧 ${list.length}`],["review",`復習 ${wrong.length}`]];
   render(`${L.name}　${sname(kind, si)}`, {drill:"出題形式とセットをえらぶ",list:"タップで発音",review:"間違えたものをもう一度"}[tab], body,
   `${tab==="drill"?`<div class="seg type">${TYPES.filter(([k])=>k!=="c"||hasEx).map(([k,n]) => `<button data-type="${k}" aria-pressed="${k===lexType}">${n}</button>`).join("")}</div>`:""}
-   ${tab==="drill"?(lexType==="m"?`<div class="lsnrow">${lsnSw()}<small>文字をかくして音声だけで解く</small></div>`:`<div class="lsnrow"><small>🎧 リスニングは「意味をえらぶ」で使えます</small></div>`):""}
+   ${tab==="drill"?(lexType==="m"?`<div class="lsnrow">${lsnSw()}<small>文字をかくして音声だけで解く</small></div>`:lexType==="r"?`<div class="lsnrow"><button class="lsn" id="splsw" role="switch" aria-checked="${!!SET().spl}"><i></i>⌨️ スペル入力</button><small>${SET().spl?`空らん：${FILLS.find(f=>f[0]===SET().fill)[1]}（設定で変更）`:"4択のかわりに、つづりを打って答える"}</small></div>`:`<div class="lsnrow"><small>🎧 リスニングは「意味をえらぶ」で使えます</small></div>`):""}
    <div class="seg">${T.map(([k,n]) => `<button data-ltab="${k}" aria-pressed="${k===tab}">${n}</button>`).join("")}</div>
    <div class="row"><button class="btn sm" id="toHome">← ステージ一覧</button>${tab==="review"&&wrong.length?`<button class="btn main" id="lrev">復習スタート</button>`:""}</div>`);
 }
 const shuffle = a => a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(p=>p[1]);
+// ---- スペル入力：「英語をえらぶ」を、4択のかわりに画面のキーボードでつづりを打って答える
+const FILLS = [[30,"少し"],[50,"半分"],[75,"多め"],[100,"全部"]];
+const lexT = () => lexType==="r" && SET().spl ? "s" : lexType;
+const lexTN = () => lexT()==="s" ? "スペル入力" : TYPES.find(x => x[0]===lexType)[1];
+const spW = w => w.split(" / ")[0];   // 「give up A / give A up」は最初の形で答える
+// 1文字ずつに分ける。A・~ing・one's・文末の do・( ) の中などは、はじめから見せておく
+function spCells(w){
+  const ts = spW(w).split(" "); let par = 0; const out = [];
+  ts.forEach((t, ti) => { if (t.includes("(")) par = 1;
+    const fix = par || t.includes("~") || /^[A-HJ-Z]$/.test(t) || /^(one's|oneself|\.+)$/.test(t) || (t==="do" && ti===ts.length-1 && ti>0);
+    out.push([...t].map(c => ({c, let:/[A-Za-z]/.test(c), fix:!!fix, gap:!fix && /[A-Za-z]/.test(c), v:""}))); if (t.includes(")")) par = 0; });
+  const all = out.flat().filter(x => x.gap); if (!all.length) return null;
+  const n = Math.max(1, Math.round(all.length * SET().fill / 100));
+  if (n < all.length){ const keep = new Set(shuffle(all.slice(1)).slice(0, all.length - n)); if (n < all.length * .6){ keep.delete([...keep][0]); keep.add(all[0]); } all.forEach(x => { if (keep.has(x)) x.gap = false; }); }
+  return out;
+}
+const spGaps = () => st.cur.cells.flat().filter(x => x.gap);
+const spText = () => st.cur.cells.map(t => t.map(x => x.gap ? x.v || "＿" : x.c).join("")).join(" ");
+const spOK = (it, kind, t) => [it, ...(kind==="word" ? WORDS : IDIOMS).filter(x => x.ja===it.ja)].some(x => spW(x.w).toLowerCase()===t.toLowerCase());
+function spHTML(done){
+  const c = st.cur, mx = Math.max(...c.cells.map(t => t.length)); let n = -1;
+  return `<div class="spw en" style="--sw:${Math.max(9, Math.min(30, Math.floor((Math.min(innerWidth, 430) - (done ? 112 : 78) - mx*(mx>11 ? 2 : 3)) / mx)))}px;--sg:${mx>11 ? 2 : 3}px">${c.cells.map(t => `<span>${t.map(x => {
+    if (!x.gap) return `<i class="${x.let ? "" : "p"}">${esc(x.c)}</i>`; n++;
+    return done ? `<i class="${x.v.toLowerCase()===x.c.toLowerCase() ? "ok" : "ng"}">${x.v || "＿"}</i>` : `<button data-spi="${n}" class="${n===c.pos ? "cur" : ""}" aria-label="${n+1}文字目">${x.v}</button>`; }).join("")}</span>`).join("")}</div>`;
+}
+function spDraw(){ const b = $("#spbox"); if (!b) return; b.innerHTML = spHTML(); const g = spGaps(); $("#spgo").disabled = g.some(x => !x.v); }
+function spKey(k){
+  if (st.view!=="quiz" || st.cur?.type!=="s" || st.chosen!=null) return;
+  const g = spGaps(), c = st.cur;
+  if (k==="go"){ if (g.every(x => x.v)){ st.choices = [spText()]; lexAnswer(0); } return; }
+  if (k==="bs"){ if (!(c.pos < g.length && g[c.pos].v)) c.pos = Math.max(0, c.pos - 1); g[c.pos].v = ""; }
+  else { if (c.pos >= g.length) return; g[c.pos].v = k; let p = c.pos + 1; while (p < g.length && g[p].v) p++; if (p >= g.length){ const e = g.findIndex(x => !x.v); if (e >= 0) p = e; } c.pos = p; }
+  spDraw();
+}
+const KBD = () => `<div class="kbd">${["qwertyuiop","asdfghjkl","zxcvbnm"].map((r, i) => `<div>${[...r].map(k => `<button data-kb="${k}">${k}</button>`).join("")}${i===2 ? `<button class="bs" data-kb="bs" aria-label="1文字消す">⌫</button>` : ""}</div>`).join("")}</div>
+   <div class="sprow"><button class="btn sm" id="say" aria-label="答えを聞く">🔊</button><button class="btn sm unkb" id="unk">🤔 わからない</button><button class="btn main" data-kb="go" id="spgo" disabled>決定</button></div>`;
+document.addEventListener("keydown", e => {
+  if (!st.lex || st.view!=="quiz" || st.cur?.type!=="s" || !$("#cover").hidden || !$("#sheet").hidden || e.ctrlKey || e.metaKey || e.altKey) return;
+  if (st.chosen!=null){ if (e.key==="Enter" && !e.repeat){ e.preventDefault(); $("#next")?.click(); } return; }
+  const k = /^[a-z]$/i.test(e.key) ? e.key.toLowerCase() : e.key==="Backspace" ? "bs" : e.key==="Enter" && !e.repeat ? "go" : ""; if (k){ e.preventDefault(); spKey(k); }
+});
 function lexQ(kind, it, type){
+  if (type==="s"){ const cells = spCells(it.w); if (cells) return {it, type, cells, pos:0, ans:it.w}; type = "r"; }
   if (type==="c" && !it.ex?.ch) type = "m";
   if (type==="c") return {it, type, ch: shuffle(it.ex.ch), ans: it.ex.ans};
   const all = kind==="word" ? WORDS : IDIOMS, stg = LEX[kind].st[it.si] || all;
@@ -1387,7 +1453,7 @@ function lexQ(kind, it, type){
 }
 function startLex(items, label, key){
   // セット内の出題順は毎回ランダム
-  st = {view:"quiz", lex:true, kind:st.kind, si:st.si, items:shuffle([...items]), i:0, res:[], label, key, type:lexType, back:st.back}; lexQuiz();
+  st = {view:"quiz", lex:true, kind:st.kind, si:st.si, items:shuffle([...items]), i:0, res:[], label, key, type:lexT(), back:st.back}; lexQuiz();
 }
 // ---- リスニングモード：問題の英語（つづり）と日本語をかくし、音声だけで答える
 const LSN = () => !!SET().lsn;
@@ -1402,13 +1468,14 @@ function lexQuiz(keep){
   const it = st.items[st.i]; st.chosen = null; st.sec = 0;
   if (!keep) st.cur = lexQ(st.kind, it, st.type);
   const c = st.cur, L = LON();
-  const choices = c.ch || c.opts.map(o => o[c.key]);
+  const sp = c.type==="s", choices = sp ? [] : c.ch || c.opts.map(o => o[c.key]);
   const prompt = L ? `<p class="q">${c.type==="c" ? "英文を聞いて、空所に入るものを選びなさい。" : "聞こえた英語の意味を選びなさい。"}</p>${lsnBox(c.type==="c" ? "空所のところは間があきます" : "よく聞いてね")}`
     : c.type==="m" ? `<p class="q">意味として正しいものを選びなさい。</p><p class="big en"><button class="w" data-w="${esc(it.w)}">${esc(it.w)}</button></p>`
+    : sp ? `<p class="q">この意味を表す英語のつづりを入れなさい。</p><p class="big">${esc(it.ja)}</p><div id="spbox">${spHTML()}</div><p class="spn">${(n => n>1 ? n+"語・" : "")(c.cells.filter(t => !t[0].fix).length)}${c.cells.flat().filter(x => x.let && !x.fix).length}文字</p>`
     : c.type==="r" ? `<p class="q">この意味を表す英語を選びなさい。</p><p class="big">${esc(it.ja)}</p>`
     : `<p class="q">空所に入る最も適切なものを選びなさい。</p><p class="sent en">${wbtn(it.ex.en)}</p>`;
-  render(st.label, L ? "音声を聞いて答える" : c.type==="r" ? "答えをえらぶ" : "単語をタップすると発音", `${statusRow({level:LEX[st.kind].name})}<div class="qcard">${prompt}${L?"":`<p class="gloss" id="gloss">　</p>`}</div>${peek(L?"耳をすませて♪":c.type==="r"?"どの英語かな？":"タップで発音が<br>聞けるよ♪")}`,
-  `<div class="grid ${c.type==="m"?"ja4":"en4"}">${choices.map((x,k) => `<button data-k="${k}" class="${c.type==="m"?"":"en"}">${esc(x)}</button>`).join("")}</div>
+  render(st.label, L ? "音声を聞いて答える" : sp ? "つづりを打って「決定」" : c.type==="r" ? "答えをえらぶ" : "単語をタップすると発音", `${statusRow({level:LEX[st.kind].name})}<div class="qcard">${prompt}${L||sp?"":`<p class="gloss" id="gloss">　</p>`}</div>${peek(L?"耳をすませて♪":sp?"つづりを<br>思い出そう♪":c.type==="r"?"どの英語かな？":"タップで発音が<br>聞けるよ♪")}`,
+  sp ? KBD() : `<div class="grid ${c.type==="m"?"ja4":"en4"}">${choices.map((x,k) => `<button data-k="${k}" class="${c.type==="m"?"":"en"}">${esc(x)}</button>`).join("")}</div>
    <div class="row" style="margin-top:8px"><button class="btn sm" id="quit">中断</button><button class="btn sm unkb" id="unk">🤔 わからない</button><button class="btn sm" id="say">${L?"もう一度聞く":c.type==="r"?"答えを聞く":"発音を聞く"}</button></div>`, {quiz:1});
   st.choices = choices;
   if (L) setTimeout(() => speak(lsnText()), 350); else if (c.type==="m" && SET().auto) speak(it.w);
@@ -1417,17 +1484,17 @@ function lexQuiz(keep){
 function lexAnswer(k){
   if (st.chosen != null) return; clearInterval(timer);
   const unk = k < 0, c = st.cur, it = c.it, pick = unk ? UNK : st.choices[k]; st.chosen = k;
-  const ok = pick===c.ans; if (unk) unkSet(it.id, 1); else if (ok) unkSet(it.id, 0); st.res.push({id:it.id, ok, sec:st.sec, ms:Date.now()-st.t0, txt:it.w, ans:it.ja});
+  const ok = !unk && (c.type==="s" ? spOK(it, st.kind, pick) : pick===c.ans); if (unk) unkSet(it.id, 1); else if (ok) unkSet(it.id, 0); st.res.push({id:it.id, ok, sec:st.sec, ms:Date.now()-st.t0, txt:it.w, ans:it.ja});
   const r = rec.q[it.id] || {c:0,w:0}; ok ? r.c++ : r.w++; r.last = ok; r.t = st.sec; mark(r, ok); sfx(ok ? "ok" : unk ? "tap" : "ng"); buzz(ok ? 25 : unk ? 15 : [60, 50, 60]); rec.q[it.id] = r; logDay(ok, st.sec); reward(ok); save();
   const ex = it.ex ? `<div class="box xs"><h4>例文</h4><p class="en" style="font-size:16px;font-weight:700">${wbtn(it.ex.en.replace("( )", it.ex.ans))}</p><p style="font-size:14px;color:var(--sub)">${esc(it.ex.ja)}</p></div>` : "";
   const cls = x => x===c.ans ? "ok" : x===pick ? "ng" : "";
-  const optInfo = c.opts ? `<div class="optg">${c.opts.map(o => `<div class="${cls(o[c.key])}"><button class="w en" data-w="${esc(o.w)}">${esc(o.w)}</button><span>${esc(o.ja)}</span></div>`).join("")}</div>`
+  const optInfo = c.type==="s" ? (ok || unk ? "" : `<div class="box ng xs"><h4>あなたのつづり</h4>${spHTML(1)}</div>`) : c.opts ? `<div class="optg">${c.opts.map(o => `<div class="${cls(o[c.key])}"><button class="w en" data-w="${esc(o.w)}">${esc(o.w)}</button><span>${esc(o.ja)}</span></div>`).join("")}</div>`
     : `<div class="optg">${c.ch.map(x => `<div class="${cls(x)}"><button class="w en" data-w="${esc(x)}">${esc(x)}</button></div>`).join("")}</div>`;
   $("#app").classList.add("ans");
   $("#main").innerHTML = `<div class="mark">${markSVG(ok, unk)}</div>${statusRow({level:LEX[st.kind].name})}
   ${verdictHTML(ok, c.ans, pick, unk)}
   <div class="head xs"><button class="w en" data-w="${esc(it.w)}">${esc(it.w)}</button><span class="badge">${esc(POSJ[it.pos]||it.cat||"")}</span><p>${esc(it.ja)}</p>${it.note?`<small>${esc(it.note)}</small>`:""}</div>
-  ${ex}${optInfo}<p class="gloss" id="gloss"></p>`;
+  ${c.type==="s" ? optInfo+ex : ex+optInfo}<p class="gloss" id="gloss"></p>`;
   $("#main").scrollTop = 0;
   $("#foot").innerHTML = `<div class="row"><button class="btn sm xsay" id="say" aria-label="発音を聞く">🔊<small>聞く</small></button><button class="btn main" id="next">${st.i+1<st.items.length?"次の問題へ →":"結果を見る"}</button></div>`;
   if (SET().auto) speak(it.w);
@@ -1507,7 +1574,7 @@ function result(){
   // タイムは各問の解答時間（ミリ秒）の合計。1問ごとに秒を切り捨てて足すと、王冠の秒数とずれるため
   const n = st.res.filter(r=>r.ok).length, tms = st.res.reduce((a,r) => a + (r.ms ?? r.sec*1000), 0), tsec = Math.round(tms/1000);
   if (st.key){ rec.best[st.key] = Math.max(rec.best[st.key] ?? 0, n); save(); }
-  const CROWN_MS = 13000;  // 王冠の目標タイム（10問の合計）
+  const CROWN_MS = st.type==="s" ? 60000 : 13000;  // 王冠の目標タイム（10問の合計）。スペル入力は打つ時間がかかるので60秒
   // 王冠：単語・熟語のセットを、全問正解かつ10問の解答時間の合計13秒以内で解いたら付く（解説を読む時間は数えない）
   const crown = !!(st.lex && st.key && st.res.length && st.res.length===st.items.length && st.res.every(r => r.ok) && tms <= CROWN_MS);
   const crownNew = crown && !(rec.crown||{})[st.key];
@@ -1572,7 +1639,7 @@ document.addEventListener("click", e => {
   if (t.id==="pullR") return pull(true);
   if (t.id==="pull10") return pull10();
   if (t.dataset.mk){ const m = MK.find(x => x.id===t.dataset.mk); if (m && G().got[m.id]) showMk(m); return; }
-  if (t.dataset.sv){ const [k,v] = t.dataset.sv.split("|"); rec.set = Object.assign(SET(), {[k]: k==="theme"?v:+v}); save(); applyTheme(); return showSettings(); }
+  if (t.dataset.sv){ const [k,v] = t.dataset.sv.split("|"); rec.set = Object.assign(SET(), {[k]: k==="theme"?v:+v}); save(); applyTheme(); if (st.view==="stage" && (k==="spl"||k==="fill")) stage(st.kind, st.si, st.tab); return showSettings(); }
   if (t.id==="resetAll"){ if (t.dataset.armed){ const s = rec.set; const {my, mail} = rec; rec = {q:{}, best:{}, days:{}, set:s}; if (my) rec.my = my; if (mail) rec.mail = mail; save(); hideCard(); return home(); }
     t.dataset.armed = 1; t.textContent = "本当に消しますか？もう一度タップで削除"; return; }
   if (t.dataset.day){ calSel = t.dataset.day; return renderDash(); }
@@ -1588,11 +1655,14 @@ document.addEventListener("click", e => {
   if (t.dataset.type){ lexType = t.dataset.type; return stage(st.kind, st.si, "drill"); }
   if (t.dataset.ltab) return stage(st.kind, st.si, t.dataset.ltab);
   if (t.dataset.g){ const k = +t.dataset.g, L = LEX[st.kind];
-    return startLex(chunk(L.st[st.si],10)[k], `${sname(st.kind, st.si)} ${k+1}　${TYPES.find(x=>x[0]===lexType)[1]}`, `${st.kind}|${st.si}|${k}|${lexType}`); }
+    return startLex(chunk(L.st[st.si],10)[k], `${sname(st.kind, st.si)} ${k+1}　${lexTN()}`, `${st.kind}|${st.si}|${k}|${lexT()}`); }
   if (t.id==="unk"){ if (st.view==="quiz") return st.lex ? lexAnswer(-1) : answer(UNK); return; }
   if (t.dataset.unkgo) return startUnk(t.dataset.unkgo);
   if (t.dataset.unkdel){ unkSet(t.dataset.unkdel, 0); save(); sfx("tap"); return unkView(); }
   if (t.dataset.unk) return unkView();
+  if (t.dataset.kb) return spKey(t.dataset.kb);
+  if (t.dataset.spi){ st.cur.pos = +t.dataset.spi; return spDraw(); }
+  if (t.id==="splsw"){ rec.set = Object.assign({}, rec.set, {spl: SET().spl ? 0 : 1}); save(); sfx("tap"); return stage(st.kind, st.si, "drill"); }
   if (t.dataset.k) return lexAnswer(+t.dataset.k);
   if (t.dataset.c) return answer(t.dataset.c);
   if (t.id==="lsn"){ rec.set = Object.assign({}, rec.set, {lsn: LSN() ? 0 : 1}); save(); sfx("tap");
@@ -1927,7 +1997,7 @@ const TOPWIN = (() => { try { return window.top === window; } catch(e) { return 
 let swReg = null;
 try { if ("serviceWorker" in navigator && TOPWIN && location.protocol === "https:") navigator.serviceWorker.register("sw.js", {updateViaCache:"none"}).then(r => { swReg = r; }).catch(() => {}); } catch(e) {}
 // ---- 新しい版の確認：ホーム画面のアプリは閉じても裏で動き続けるので、もどってきたときにも version.json を見に行く
-const APPV = "1.5.1"; let updT = 0;
+const APPV = "1.6.0"; let updT = 0;
 const newer = (a, b) => { const x = String(a).split(".").map(Number), y = b.split(".").map(Number); for (let i = 0; i < 3; i++) if ((x[i]||0) !== (y[i]||0)) return (x[i]||0) > (y[i]||0); return false; };
 async function checkUpd(){
   if (!TOPWIN || document.hidden || Date.now() - updT < 30000) return; updT = Date.now();
